@@ -1,6 +1,6 @@
 # Stansted Airport arrest: Met seeks footage over East Ham girl's death
 
-**A man of 48 detained at the airport on Friday is still in police custody. Detectives have opened a murder inquiry into the teenager's death.**
+**A man detained at the airport on Friday is still in police custody. Detectives have opened a murder inquiry into the teenager's death.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 28 November 2026, 14:05 (UK time). Section: News. Topic: Police.
 
