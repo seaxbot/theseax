@@ -30,6 +30,7 @@ A post-mortem examination will take place in due course, and neighbourhood offic
 - [Metro](https://metro.co.uk/2026/11/28/girl-16-found-murdered-east-london-man-48-arrested-stansted-29826275/)
 - [The Standard](https://www.standard.co.uk/news/uk/stansted-airport-metropolitan-police-police-east-ham-london-b1306819.html)
 - [Daily Mail](https://www.dailymail.com/news/article-16328851/Girl-dead-London-man-arrested-murder-Stansted-airport.html)
+- [Greatest Hits Radio Essex](https://hellorayo.co.uk/greatest-hits/essex/news/murder-investigation-launched-newham-death-of-teenage-girl)
 
 ---
 Story page: https://theseax.com/story/stansted-airport-arrest-east-ham-girl-16-murder-investigation/

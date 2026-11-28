@@ -33,6 +33,8 @@ Essex Police did not say how many of the drivers face fines or prosecution.
 ## Sources
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/november/road-safety-operation-essex/)
+- [Daily Gazette](https://www.gazette-news.co.uk/news/26771601.essex-police-hgv-caught-33-drivers-using-phones-crackdown/)
+- [National Highways: Operation Tramline](https://nationalhighways.co.uk/safety/driving-on-our-roads/operation-tramline-tackling-dangerous-driving-behaviour/)
 
 ---
 Story page: https://theseax.com/story/o-essex-operation-tramline-unmarked-lorry-cab-33-phone-offences/

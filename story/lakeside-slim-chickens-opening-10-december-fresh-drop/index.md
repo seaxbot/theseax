@@ -28,6 +28,7 @@ Jitenda Thakur, general manager of the Lakeside restaurant, said the firm was pr
 - [East Anglia Gazette](https://www.eastangliagazette.com/deals/free-chicken-for-life-up-for-grabs-as-slim-chickens-opens-new-lakeside-restaurant/)
 - [Your Thurrock](https://www.yourthurrock.com/2026/11/06/slim-chickens-set-to-open-new-lakeside-restaurant-this-christmas/)
 - [Daily Gazette](https://www.gazette-news.co.uk/news/26768466.slim-chickens-open-lakeside-branch-food-giveaway/)
+- [Your Thurrock](https://www.yourthurrock.com/2026/11/28/free-chicken-for-life-up-for-grabs-as-slim-chickens-set-to-open-at-lakeside/)
 
 ---
 Story page: https://theseax.com/story/lakeside-slim-chickens-opening-10-december-fresh-drop/
