@@ -1,6 +1,6 @@
 # Southend Vulcan XL426 marks 40 years with hangar open day
 
-**The Vulcan Restoration Trust is opening its Southend Airport hangar to mark the former RAF bomber's arrival in 1986.**
+**The Vulcan Restoration Trust is opening its Southend Airport hangar. Visitors can see the old RAF bomber up close.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend Airport, Southend, Essex, England. Published: Thursday 26 November 2026, 08:27 (UK time). Section: News. Topic: What's On.
 
