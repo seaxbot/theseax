@@ -541,6 +541,10 @@
   "town": "Harlow",
   "w": 1200
  },
+ "harlow-memorial-university-campus-sale-next-step": {
+  "none": "no road called Signal Hill near Harlow",
+  "sig": "[[\"Signal Hill\"], \"Harlow\", null]"
+ },
  "harlow-river-way-bridge-closed-edinburgh-way": {
   "after": 0,
   "h": 750,
