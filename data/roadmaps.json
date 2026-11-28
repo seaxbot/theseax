@@ -972,5 +972,16 @@
  "wix-eight-homes-refused-road-safety-tendring": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "writtle-christmas-tractor-run-air-ambulance-5-december-2026": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-11-28T17:40:20Z",
+  "road": "Fox Burrows Lane",
+  "sig": "[[\"Fox Burrows Lane\"], \"Writtle\", null]",
+  "src": "/img/maps/writtle-christmas-tractor-run-air-ambulance-5-december-2026.svg",
+  "town": "Writtle",
+  "w": 1200
  }
 }
