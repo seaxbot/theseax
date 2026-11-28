@@ -16,7 +16,7 @@ Southend United moved up a place in the National League table by winning at Hart
 
 The opener came after 25 minutes. Omochere was brought down in the box by goalkeeper Max Merrick, who then saved the striker's penalty, only for full-back McAdam to reach the rebound first and turn it in. It was McAdam's second goal of the week after he scored in Tuesday's 2-0 win at Forest Green Rovers. Hartlepool's Luke Charman forced a save from Joe Duncan just before half-time and went close again soon after the restart. Omochere then doubled the lead on 58 minutes.
 
-Charman pulled one back five minutes later from a Cole Deeming cross, and the home side pushed for a leveller, but Southend held out. Hartlepool manager Pete Wild told the Hartlepool Mail his team "didn't get what we deserved". Dyer used his bench in the second half, sending on Omari Patrick, Harry Cardwell and Oli Coker among his changes. The game kicked off at 5.30pm, a slot Dyer had called a "shambles" for travelling supporters.
+Charman pulled one back five minutes later from a Cole Deeming cross, and the home side pushed for a leveller, but Southend held out. Hartlepool manager Pete Wild said afterwards that his team "didn't get what we deserved". Dyer used his bench in the second half, sending on Omari Patrick and Harry Cardwell among his changes. The game kicked off at 5.30pm, a slot Dyer had called a "shambles" for travelling supporters.
 
 ## Sources
 
