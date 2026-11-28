@@ -24,6 +24,8 @@ A post-mortem examination will take place in due course, and neighbourhood offic
 
 - [Metropolitan Police](https://news.met.police.uk/news/murder-investigation-launched-following-death-of-teenage-girl-in-newham-515549)
 - [London Now](https://www.london-now.co.uk/news/26771580.grosvenor-gardens-east-ham-murder-probe---man-arrested/)
+- [LBC](https://www.lbc.co.uk/article/man-arrested-stansted-airport-murder-girl-16-5HjdngH_2/)
+- [GB News](https://www.gbnews.com/news/stansted-news-man-arrested-suspicion-of-murdering-teenage-girl-london)
 
 ---
 Story page: https://theseax.com/story/stansted-airport-arrest-east-ham-girl-16-murder-investigation/
