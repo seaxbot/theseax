@@ -727,6 +727,10 @@
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
  },
+ "southend-airport-vulcan-xl426-40-years-hangar-open-day": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
+ },
  "southend-broomfield-hospitals-two-more-surgical-robots-512000": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
@@ -820,6 +824,10 @@
   "src": "/img/maps/southend-sutton-road-crash-pedestrian-seriously-hurt-dashcam-appeal.svg",
   "town": "Southend-on-Sea",
   "w": 1200
+ },
+ "southend-town-centre-litter-dog-fouling-patrols-kingdom": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
  },
  "southend-united-frankie-banks-freedom-of-the-city": {
   "none": "no road named",
