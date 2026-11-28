@@ -2411,5 +2411,21 @@
   "licenseUrl": "",
   "source": "",
   "addedBy": "owner, 28 Nov 2026 17:29 (owner sent the Essex County Fire and Rescue Service / Harlow Fire Station Facebook post and said 'Put this live'; the service's own picture, used with credit under the owner's rule of 25 Nov on official bodies' pictures; this story only)"
+ },
+ {
+  "generic": true,
+  "ids": [],
+  "match": "\\b([Pp]arking (tickets?|fines?|penalt(y|ies)|charges? notices?|enforcement|wardens?|attendants?)|[Pp]enalty [Cc]harge [Nn]otices?|PCNs?|[Tt]raffic wardens?|[Cc]ivil enforcement officers?|[Ff]ined for parking|[Tt]icketed)\\b",
+  "notMatch": "\\b(assault\\w*|attack\\w*|abuse\\w*|threaten\\w*|stabb?\\w*|punch\\w*|spat|died|dies|death|dead|killed|fatal\\w*|inquest|court|jailed|sentenced|charged|arrest\\w*|crash\\w*|collision\\w*)\\b",
+  "name": "A penalty charge notice lying on a wet road beside a yellow line",
+  "label": "Library image",
+  "wide": "/img/people/parking-ticket-wide.jpg",
+  "og": "/img/people/parking-ticket-og.jpg",
+  "creator": "",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 28 Nov 2026 20:35: \"Use this for parking ticket stories\" (his own photo of a South Essex Parking Partnership penalty charge notice; parking tickets, fines, penalty charge notices and parking enforcement; not car park charges, permits or free parking, and not attacks on wardens, crashes or court cases)"
  }
 ]
