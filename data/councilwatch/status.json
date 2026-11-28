@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T06:33:55.543493+00:00",
+ "at": "2026-11-28T16:27:27.401079+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -62,7 +62,7 @@
    "meetings": 17,
    "changed": 0,
    "state": "ok",
-   "note": "per-council time cap reached"
+   "note": ""
   },
   "brentwood": {
    "name": "Brentwood Borough Council",
@@ -144,7 +144,7 @@
   "maldon": 18,
   "tendring": 2,
   "harlow": 2,
-  "basildon": 9,
+  "basildon": 19,
   "brentwood": 2,
   "uttlesford": 2,
   "rochford": 1,
