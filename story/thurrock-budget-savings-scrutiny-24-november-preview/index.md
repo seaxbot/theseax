@@ -1,18 +1,26 @@
-# Thurrock says SEND support is safe as councillors scrutinise budget cuts
+# Thurrock councillors clash over £1.67m adult social care cuts
 
-**Thurrock's draft savings for 2027/28 have been before scrutiny councillors. The council insists SEND support will not be cut.**
+**Opposition councillors say they were given too little detail on Thurrock's planned savings. The council leader says nothing is decided yet.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Thurrock, Essex, England. Published: Monday 23 November 2026, 23:40 (UK time). Updated: Wednesday 25 November 2026, 14:43. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Thurrock, Essex, England. Published: Monday 23 November 2026, 23:40 (UK time). Updated: Saturday 28 November 2026, 14:59. Section: News. Topic: Politics.
 
 ## Key points
 
-- Second car permit would go from £40 to £62
-- SEND savings cover taxi transport, not education support
-- Full council sets the 2027/28 budget in February
+- £14.34m of provisional savings planned for 2027/28 and 2028/29
+- A £480,000 plan covers day services and carer support
+- Full council sets the budget in February 2027
 
 ## The story
 
-Thurrock councillors examined the council's draft savings for 2027/28 at the corporate overview and scrutiny committee on Tuesday 24 November. Your Thurrock reported on 25 November that the plans lean on cutting temporary accommodation costs through homelessness prevention, reforming adult social care and SEND transport, using more technology and getting more from council property. The council said it is not proposing any cut to SEND provision. The transport savings relate to taxi arrangements, not to children's education support.
+Thurrock's plans to take £1.67m out of adult social care and health over two years drew sharp questions at the council's corporate overview and scrutiny committee on Tuesday 24 November. A Local Democracy Reporting Service account, published by Your Thurrock on 28 November, says the adult care savings are part of £14.34m of provisional cuts for 2027/28 and 2028/29.
+
+Labour councillor Aaron Green said members had been given no business cases or quality assessments to judge the plans. He asked how they could scrutinise more than £1m of cuts to adult care without them. Conservative councillor Qaisar Abbas asked what a £480,000 proposal on adult day services and carer support would mean for day centres, disabled adults and unpaid carers.
+
+Council leader Richard Bingley called the criticism a bit harsh. He said the proposals were still being worked up and members could ask for more detail after the meeting. The £480,000 plan was "not a fixed decision, not a firm decision", he said, and the council was looking at other day-centre providers. Chief executive Debbie Ward said full business cases would need more work with service users and staff.
+
+## Earlier: what the savings plan contains
+
+Your Thurrock reported on 25 November that the plans lean on cutting temporary accommodation costs through homelessness prevention, reforming adult social care and SEND transport, using more technology and getting more from council property. The council said it is not proposing any cut to SEND provision. The transport savings relate to taxi arrangements, not to children's education support.
 
 Council leader Richard Bingley said the council "still faces significant financial challenges". He said new financial controls now cover procurement, property and community grants. Councillor Sara Poyntz, cabinet member for finance, called them "challenging decisions, but they are responsible decisions".
 
@@ -24,15 +32,17 @@ The council would also stop buying new mobile phones for staff. Checks found a s
 
 ## Why the council is cutting
 
-Thurrock is still recovering from failed investments that left it deep in debt. According to the council, a quarter of its yearly revenue budget goes on debt linked to those investments. It still needs more than £60m of exceptional financial support from the government. Councillor Sara Poyntz, cabinet member for finance, said: "I want to be clear that these are just proposals at this stage." She added that residents would be consulted on the plans.
+Thurrock is still recovering from failed investments that left it deep in debt. According to the council, a quarter of its yearly revenue budget goes on debt linked to those investments. Over 2027/28 and 2028/29 it must find £27.3m of savings under the financial plan agreed with the government. It still needs more than £60m of exceptional financial support from the government. Councillor Sara Poyntz, cabinet member for finance, said: "I want to be clear that these are just proposals at this stage." She added that residents would be consulted on the plans.
 
 ## What happens next
 
-Scrutiny councillors can make recommendations but cannot block the plans. The council says the proposals now move through the budget process, including a public consultation, and the full council will consider the 2027/28 budget in February 2027. Even if the permit rises survive that process, they would need a separate decision before they start.
+Scrutiny councillors can make recommendations but cannot block the plans. Cabinet is due to consider the budget on Wednesday 16 December, Thurrock Nub News reported. The council says the proposals then move through the budget process, including a public consultation, and the full council will consider the 2027/28 budget in February 2027. Even if the permit rises survive that process, they would need a separate decision before they start.
 
 ## Sources
 
 - [Thurrock Council](https://www.thurrock.gov.uk/news/proposed-council-budget-savings-published-scrutiny-council-continues-its-journey-financial)
+- [Your Thurrock](https://www.yourthurrock.com/2026/11/28/plans-to-save-millions-at-cash-strapped-thurrock-council-sparks-row-over-adult-social-care/)
+- [Yellow Advertiser](https://www.yellowad.co.uk/plans-to-save-millions-at-cash-strapped-thurrock-council-sparks-row-over-adult-social-care/)
 - [Your Thurrock](https://www.yourthurrock.com/2026/11/25/budget-proposals-to-support-long-term-recovery-while-protecting-valued-services-discussed-at-overview-and-scrutiny/)
 - [Your Thurrock](https://www.yourthurrock.com/2026/11/23/thurrock-households-with-more-than-one-car-could-be-hit-with-higher-parking-charges/)
 - [Your Thurrock](https://www.yourthurrock.com/2026/11/23/thurrock-council-could-stop-buying-mobile-phones-for-staff/)

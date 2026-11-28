@@ -26,6 +26,10 @@ A post-mortem examination will take place in due course, and neighbourhood offic
 - [London Now](https://www.london-now.co.uk/news/26771580.grosvenor-gardens-east-ham-murder-probe---man-arrested/)
 - [LBC](https://www.lbc.co.uk/article/man-arrested-stansted-airport-murder-girl-16-5HjdngH_2/)
 - [GB News](https://www.gbnews.com/news/stansted-news-man-arrested-suspicion-of-murdering-teenage-girl-london)
+- [Sky News](https://news.sky.com/story/man-arrested-on-suspicion-of-murdering-16-year-old-girl-in-east-london-13617507)
+- [Metro](https://metro.co.uk/2026/11/28/girl-16-found-murdered-east-london-man-48-arrested-stansted-29826275/)
+- [The Standard](https://www.standard.co.uk/news/uk/stansted-airport-metropolitan-police-police-east-ham-london-b1306819.html)
+- [Daily Mail](https://www.dailymail.com/news/article-16328851/Girl-dead-London-man-arrested-murder-Stansted-airport.html)
 
 ---
 Story page: https://theseax.com/story/stansted-airport-arrest-east-ham-girl-16-murder-investigation/

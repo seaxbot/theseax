@@ -23,7 +23,7 @@ Essex County Fire and Rescue Service shared the station's post, calling it a hap
 
 ## Sources
 
-- [Essex County Fire and Rescue Service](https://www.essex-fire.gov.uk/)
+- [Essex County Fire and Rescue Service](https://www.essex-fire.gov.uk/incidents/crews-rescue-dog-and-owner-river-2026-11-28-09-19)
 
 ---
 Story page: https://theseax.com/story/harlow-hector-labradoodle-river-rescue-sled/
