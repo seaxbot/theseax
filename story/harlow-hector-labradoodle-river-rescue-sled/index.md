@@ -1,4 +1,4 @@
-# Harlow firefighters cross river on rescue sled to free Hector the Labradoodle
+# Sled dog for a day: Harlow firefighters ferry Hector the Labradoodle to safety
 
 **He was stuck in thick brambles on the far bank. Crews from three stations brought him back to his owner.**
 
