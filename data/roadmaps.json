@@ -526,6 +526,10 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-hector-labradoodle-river-rescue-sled": {
+  "none": "no road named",
+  "sig": "[[], \"Harlow\", null]"
+ },
  "harlow-market-square-first-phase-rebuild-finished": {
   "after": 0,
   "h": 750,
