@@ -901,6 +901,17 @@
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
  },
+ "southend-tunbridge-road-residents-parking-zone-tr-consultation": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-11-29T16:46:28Z",
+  "road": "Tunbridge Road",
+  "sig": "[[\"Tunbridge Road\", \"Tickfield Avenue\", \"Crowborough Road\", \"Carnarvon Road\", \"Penhurst Avenue\"], \"Southend-on-Sea\", null]",
+  "src": "/img/maps/southend-tunbridge-road-residents-parking-zone-tr-consultation.svg",
+  "town": "Southend-on-Sea",
+  "w": 1200
+ },
  "southend-united-frankie-banks-freedom-of-the-city": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
