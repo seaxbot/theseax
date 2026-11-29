@@ -14,7 +14,7 @@
    "place": "Essex",
    "noWhere": true,
    "weight": 6,
-   "headline": "4,290 Essex children are living in temporary accommodation, with two councils missing from the count",
+   "headline": "4,290 Essex children live in temporary accommodation, with two councils missing",
    "summary": "Harlow, Thurrock and Chelmsford have some of England's highest rates of homeless households outside London, a Seax analysis of new government figures shows.",
    "points": [
     "Chelmsford has 125 more children in temporary accommodation than a year ago",
@@ -89,10 +89,6 @@
     {
      "name": "GOV.UK: tables on homelessness",
      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness"
-    },
-    {
-     "name": "Shelter: get help",
-     "url": "https://england.shelter.org.uk/get_help/helpline"
     }
    ],
    "researched": true,
