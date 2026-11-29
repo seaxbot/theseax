@@ -2,7 +2,7 @@
 
 **A woman was left with bruising to her face after an argument in Nelson Grove. Police want to speak to this woman.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Nelson Grove, Chelmsford, Essex, England. Published: Sunday 29 November 2026, 14:21 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Nelson Grove, Chelmsford, Essex, England. Published: Sunday 29 November 2026, 14:21 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
