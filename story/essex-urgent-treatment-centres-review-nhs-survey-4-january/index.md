@@ -40,6 +40,7 @@ If you are unwell and unsure where to go, NHS 111 can advise by phone or online 
 - [NHS Essex: urgent treatment centres and minor injuries units](https://www.essex.icb.nhs.uk/health/support/urgent-treatment-and-minor-injury-units/)
 - [NHS Essex: Thurrock minor injuries unit plan](https://www.essex.icb.nhs.uk/?p=7969)
 - [Your Harlow](https://www.yourharlow.com/2026/11/29/share-your-views-and-help-shape-plans-for-urgent-and-emergency-care-services/)
+- [Your Harlow](https://yourharlow.com/2026/11/29/share-your-views-and-help-shape-plans-for-urgent-and-emergency-care-services)
 
 ---
 Story page: https://theseax.com/story/essex-urgent-treatment-centres-review-nhs-survey-4-january/
