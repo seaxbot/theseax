@@ -24,6 +24,8 @@ Essex County Fire and Rescue Service shared the station's post, calling it a hap
 ## Sources
 
 - [Essex County Fire and Rescue Service](https://www.essex-fire.gov.uk/incidents/crews-rescue-dog-and-owner-river-2026-11-28-09-19)
+- [Your Harlow](https://www.yourharlow.com/2026/11/29/harlow-fire-crews-rescue-hector-the-labradoodle-from-river/)
+- [Greatest Hits Radio Essex](https://hellorayo.co.uk/greatest-hits/essex/news/firefighters-rescue-dog-and-owner-stuck-in-brambles-on-river-lea)
 
 ---
 Story page: https://theseax.com/story/harlow-hector-labradoodle-river-rescue-sled/

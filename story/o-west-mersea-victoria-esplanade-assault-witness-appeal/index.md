@@ -2,7 +2,7 @@
 
 **A woman in her 60s was hurt in an assault on West Mersea's seafront. Police want to hear from anyone who saw it.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: West Mersea, Victoria Esplanade, Essex, England. Published: Sunday 29 November 2026, 11:50 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: West Mersea, Victoria Esplanade, Essex, England. Published: Sunday 29 November 2026, 11:50 (UK time). Section: Courts. Topic: Police.
 
 ## Key points
 
