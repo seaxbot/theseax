@@ -2128,7 +2128,8 @@ def own_banner(it):
             'padding:7px 10px 7px 12px;border-left:5px solid #a8781a">' + (OWN_ICON_INV if inv else OWN_ICON_DATA) + ("Seax Investigates" if inv else "Seax Analysis") + '</b>'
             # investigations say just SEAX INVESTIGATES, no "Original reporting" (owner, 21 Nov 2026)
             + (lambda t: ('<span style="background:#fbf3dc;color:#4a3b10;font-size:12px;font-weight:600;padding:7px 10px;display:inline-flex;align-items:center">' + t + '</span>') if t else "")(
-                "Exclusive" if it.get("exclusive") else "" if inv else "Original data journalism") + '</div>')
+                # no "Exclusive" here: the kicker underneath already says it (owner, 29 Nov 2026)
+                "" if inv else "Original data journalism") + '</div>')
 
 
 def link_box(it):
@@ -2220,6 +2221,11 @@ def story_page(sec, it, more):
         meta.append(f'<time datetime="{iso(t)}">{E(uk_long(t))}</time>')
     if it.get("hideSource") is True:
         pass  # owner, 22 Nov 2026: no "Reported by"/"First reported by" line on stories like reader-sent appeals
+    elif src and sec != "councilwatch" and it.get("original") in ("report", "data"):
+        # owner, 29 Nov 2026: our own investigations and analysis are credited to The Seax, with the source of the
+        # documents or data named after it ("First reported by <ministry>" undersold our own work)
+        own_data = it.get("original") == "data" or bool(it.get("charts"))
+        meta.append(f"<span>{'Analysis by The Seax · Data: ' if own_data else 'Reporting by The Seax · Source: '}{E(src)}</span>")
     elif src and sec != "councilwatch" and it.get("researched") is True:
         # owner's rule 22 Nov 2026: say who had it first, and make clear we have added our own reporting
         meta.append(f"<span>First reported by {E(src)} · Additional reporting by The Seax</span>")
@@ -2232,7 +2238,7 @@ def story_page(sec, it, more):
         org = f'<div class="org">{E(SECTION_LABEL[sec])} · {E(it["org"])}</div>'
     readfull = ""
     if surl:
-        readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else "Read the original report" if it.get("researched") is True else "Read the full story"}</div><div class="src">{E(src or host(surl))}</div></div>
+        readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else ("See the figures for yourself" if (it.get("original") == "data" or it.get("charts")) else "See the source for yourself") if it.get("original") in ("report", "data") else "Read the original report" if it.get("researched") is True else "Read the full story"}</div><div class="src">{E(src or host(surl))}</div></div>
 <a class="go" href="{E(surl)}" target="_blank" rel="noopener">Open at {E(host(surl) or src)} ↗</a></div>"""
     if it.get("hideSource") is True and surl and any(f"]({surl})" in str(x) for x in (it.get("body") or [])):
         readfull = ""  # owner, 22 Nov 2026: the appeal link is already in the story text, so don't repeat it in a box
