@@ -2224,8 +2224,12 @@ def story_page(sec, it, more):
     elif src and sec != "councilwatch" and it.get("original") in ("report", "data"):
         # owner, 29 Nov 2026: our own investigations and analysis are credited to The Seax, with the source of the
         # documents or data named after it ("First reported by <ministry>" undersold our own work)
-        own_data = it.get("original") == "data" or bool(it.get("charts"))
-        meta.append(f"<span>{'Analysis by The Seax · Data: ' if own_data else 'Reporting by The Seax · Source: '}{E(src)}</span>")
+        # "credit": "analysis" on an investigation built on figures gives it the analysis wording; a source already
+        # written as "The Seax, from X" is shown as just X
+        own_data = it.get("original") == "data" or it.get("credit") == "analysis"
+        _src = re.sub(r"^The Seax,? from (the )?", "", src).strip() or src
+        _src = _src[:1].upper() + _src[1:]
+        meta.append(f"<span>{'Analysis by The Seax · Data: ' if own_data else 'Reporting by The Seax · Source: '}{E(_src)}</span>")
     elif src and sec != "councilwatch" and it.get("researched") is True:
         # owner's rule 22 Nov 2026: say who had it first, and make clear we have added our own reporting
         meta.append(f"<span>First reported by {E(src)} · Additional reporting by The Seax</span>")
@@ -2238,7 +2242,7 @@ def story_page(sec, it, more):
         org = f'<div class="org">{E(SECTION_LABEL[sec])} · {E(it["org"])}</div>'
     readfull = ""
     if surl:
-        readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else ("See the figures for yourself" if (it.get("original") == "data" or it.get("charts")) else "See the source for yourself") if it.get("original") in ("report", "data") else "Read the original report" if it.get("researched") is True else "Read the full story"}</div><div class="src">{E(src or host(surl))}</div></div>
+        readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else ("See the figures for yourself" if (it.get("original") == "data" or it.get("credit") == "analysis") else "See the source for yourself") if it.get("original") in ("report", "data") else "Read the original report" if it.get("researched") is True else "Read the full story"}</div><div class="src">{E(src or host(surl))}</div></div>
 <a class="go" href="{E(surl)}" target="_blank" rel="noopener">Open at {E(host(surl) or src)} ↗</a></div>"""
     if it.get("hideSource") is True and surl and any(f"]({surl})" in str(x) for x in (it.get("body") or [])):
         readfull = ""  # owner, 22 Nov 2026: the appeal link is already in the story text, so don't repeat it in a box
@@ -2263,8 +2267,16 @@ def story_page(sec, it, more):
 
     _shown = set(re.findall(r'href="/story/([a-z0-9-]+)/"', interested))
     more = [(s, m) for s, m in more if m.get("id") not in _shown]
+    # owner, 29 Nov 2026: the side panel shows our own Seax Investigates work first, then today's other headlines in
+    # red, instead of "More from Essex"
+    own_side = [(s, m) for s, m in STORY_CTX.get("own", []) if m.get("id") != sid and m.get("id") not in _shown][:4]
+    _own_ids = {m["id"] for _, m in own_side}
+    more = [(s, m) for s, m in more if m.get("id") not in _own_ids]
+    own_html = "".join(
+        f'<a class="rel" href="/story/{E(m["id"])}/" style="--c:#a8781a"><i></i><b>{E(m["headline"])}</b><span>{"Exclusive · " if m.get("exclusive") else ""}{E(m.get("place") or "Essex")}</span></a>'
+        for s, m in own_side)
     more_html = "".join(
-        f'<a class="rel" href="/story/{E(m["id"])}/" style="--c:{ICON_COLOUR.get(icon_of(m, s), "#3a3f4b")}"><i></i><b>{E(m["headline"])}</b><span>{E(m.get("place") or "Essex")}</span></a>'
+        f'<a class="rel" href="/story/{E(m["id"])}/" style="--c:#c8102e"><i></i><b style="color:#c8102e">{E(m["headline"])}</b><span>{E(m.get("place") or "Essex")}</span></a>'
         for s, m in more)
     fig = "" if card in ("countyhall", "harlowcouncil-1", "harlowcouncil-2", "tiptree", "tiptree-2", "statefayre", "harlowcollege", "colchestercastle", "fog", "zoo", "gaswork", "datacentre", "remembrance", "food", "c2c", "bus", "pool", "homeless", "dental", "postoffice", "security", "historybooks", "southendfireworks", "frinton", "elizabethline", "rosecrown", "chelmsfordcathedral", "greateranglia", "liverpoolst") or is_zoo(it, sec) or is_stansted(it, sec) or is_mersea(it, sec) or is_food(it, sec) or is_c2c(it, sec) or it.get("showMap") is True else stock_figure(it, sec)
     if not fig and card in LIBRARY_PHOTOS:
@@ -2383,7 +2395,8 @@ def story_page(sec, it, more):
   {tip}
 </article>
 <aside>
-  <h3>More from Essex</h3>
+  {('<h3>Seax Investigates</h3>' + own_html + '<a class="front" href="/investigates/" style="margin-bottom:22px;display:inline-block">All our investigations →</a>') if own_html else ''}
+  <h3>Today's other headlines</h3>
   {more_html}
   <a class="front" href="/">Go to the front page →</a>
 </aside>
@@ -3840,6 +3853,12 @@ def main():
     seen = set()
     top = sorted([(s, it) for s, it in items if s in ("news", "sport")],
                  key=lambda x: (-(x[1].get("weight") or 3), -((parse_t(x[1].get("time")) or NOW).timestamp())))
+    # side panel (owner, 29 Nov 2026): our own investigations and analysis, newest first; then today's headlines
+    STORY_CTX["own"] = sorted([(s, x) for s, x in items if x.get("original") in ("report", "data")],
+                              key=lambda x: -((parse_t(x[1].get("time")) or NOW).timestamp()))
+    _today = [x for x in top if (parse_t(x[1].get("updated") or x[1].get("time")) or NOW) > NOW - timedelta(hours=24)]
+    if len(_today) >= 8:
+        top = _today
     for sec, it in items:
         if it["id"] in seen:
             continue

@@ -1,6 +1,6 @@
 {
- "publishAt": "2026-11-29T06:30:00Z",
- "note": "Owner's Sunday lead (29 Nov 2026, 01:28; headline, exclusive label and Seax Investigates set by the owner at 01:52): to go live and lead from 06:30 unless something bigger knocks it off the top. Do not change the wording: any change needs the triple check again.",
+ "publishAt": "2026-11-29T06:00:00Z",
+ "note": "Owner's Sunday lead (29 Nov 2026, 01:28; headline, exclusive label and Seax Investigates set by the owner at 01:52): to go live and lead from 06:00 (owner, 02:03: 'you can publish from 0600') unless something bigger knocks it off the top. Do not change the wording: any change needs the triple check again.",
  "items": [
   {
    "section": "stories",
@@ -99,7 +99,8 @@
    "researched": true,
    "desk": "owner",
    "researchNote": "Seax Analysis (owner's choice of Sunday lead, 29 Nov 2026). MHCLG detailed local authority tables for April to June 2026, January to March 2026 (revised) and April to June 2025 (revised), raw sheets in data/sources/homelessness-2026-11/, recount in tools/datadesk/ta_recount_2026_11.py, charts in tools/datadesk/ta_charts_2026_11.py. Owner asked for the Basildon and Epping Forest lines to be checked five times: see verified notes.",
-   "exclusive": true
+   "exclusive": true,
+   "credit": "analysis"
   }
  ],
  "verifyNotes": {
