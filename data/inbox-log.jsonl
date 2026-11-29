@@ -175,3 +175,5 @@
 {"at": "2026-11-29T13:26:42Z", "stage": "inbox", "unhandled": 1}
 {"at": "2026-11-29T13:26:42Z", "stage": "done", "handled": 1, "stories": [], "events": 0, "flags": 1, "left": 0, "error": "web fetch of Ofsted report page not permitted, report not read"}
 {"at":"2026-11-29T17:21:22Z","stage":"started"}
+{"at": "2026-11-29T17:21:44Z", "stage": "inbox", "unhandled": 1}
+{"at": "2026-11-29T17:21:51Z", "stage": "done", "handled": 1, "stories": [], "events": 0, "flags": 1, "left": 0}
