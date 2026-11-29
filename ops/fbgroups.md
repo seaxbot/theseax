@@ -157,7 +157,9 @@ Eighteen more public groups were joined in the early hours of 22 Nov (in data/fb
 - Add each joined group to data/fb-groups.json with status "on", perWeek 2, and record the join in the log. Do not post in a group on the day it was joined.
 
 ## Stop rules
-Set "paused": true in data/fb-group-log.json with the reason, push, stop the run, and report, if Facebook shows any of: a warning or restriction on the Page or the account, "you're temporarily blocked", a security check or CAPTCHA, a login screen, or more than 2 declines in one day. Only the owner unpauses. Never attempt a CAPTCHA or a login.
+Set "paused": true in data/fb-group-log.json with the reason, push, stop the run, and report, if Facebook shows any of: a warning or restriction on the Page or the account, "you're temporarily blocked", a security check or CAPTCHA, or a login screen. Only the owner unpauses. Never attempt a CAPTCHA or a login.
+
+NO LIMIT ON DECLINES OR REMOVALS (owner, 29 Nov 2026: "unpause facebook groups and have no limits on declines or removals from now on"). Declines and removals by groups never pause the desk and never end a run, however many there are in a day. This replaces the old "more than 2 declines in one day" rule and wins over any older line in this file or in a task's prompt that says to stop or pause for declines, removals or unconfirmed posts, including "two posts in a row did not appear". For each one: log the result (a post found in neither the posted nor the pending list is logged "unconfirmed" and treated as removed), set that one group to "off" with the reason so the desk does not keep posting into a group that deletes it, give the story to the next group on its list as "If a post is removed or declined" says, and carry on to the run's limit. Report the day's count of declines and removals in the summary without "ALERT:". The desk still pauses for a warning, restriction or block from Facebook itself, a security check or a login screen: those come from Facebook, not from a group.
 
 ## Upkeep
 - Before adding a group, read its "Group by" banner and rules.
