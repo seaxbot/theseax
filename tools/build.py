@@ -3470,6 +3470,7 @@ def rss(title, link, desc, self_url, items):
 <language>en-gb</language>
 <lastBuildDate>{format_datetime(NOW)}</lastBuildDate>
 <atom:link href="{E(self_url)}" rel="self" type="application/rss+xml"/>
+<atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
 <image><url>{SITE}/icons/icon-192.png</url><title>{E(title)}</title><link>{E(link)}</link></image>"""]
     for it in items:
         out.append("<item>" + "".join([

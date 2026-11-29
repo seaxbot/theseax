@@ -70,6 +70,9 @@ enough. Do not repeat a lead already sent in the last seven days unless somethin
 Give:
 - **Top five leads for today**, ranked. Each: a working headline, two sentences on the story, why it matters to Essex
   readers, the source with a link, what is confirmed and what still needs checking, and how long it would take.
+- **Court follow-ups** (owner, 29 Nov 2026: follow our own court stories to the end): run `python3 tools/casewatch.py`. List hearings in the next three days, hearings that have passed with no result story yet, and up to five charge stories with no next hearing date found, newest first. Names searched on Google for our court stories bring the most clicks.
+- **Search check**: from searchconsole.json "inspected", how many of the checked stories Google has indexed and the newest indexed one; and the two pages with the most impressions and a click rate under 2%, with the queries they are shown for ("pageQueries"), as candidates for a clearer search title.
+- **Freedom of Information**: ops/foi-drafts.md holds requests ready for the owner to send. Until he says he has sent them, remind him in one line once a week (Mondays). Suggest one new request when a lead needs figures no public dataset has.
 - **Own-data ideas**: up to three stories only The Seax could do from official open data, with the dataset named.
 - **Diary**: what is happening in Essex today and tomorrow that the site should be ready for.
 - **Everything else**: short one-line items of interest the site has not covered.

@@ -56,6 +56,17 @@ def main():
         print(f"indexnow: HTTP {e.code} {e.read()[:200]!r} for {len(urls)} URL(s)")
     for u in urls[:20]:
         print("  ", u)
+    # Tell the open feed hub (WebSub) that the feeds changed: Google and feed readers subscribe to it, so new
+    # stories are fetched in minutes instead of waiting for the next crawl (29 Nov 2026: Search Console showed
+    # stories from the last two days still unknown to Google). No key needed. Never fails the run.
+    try:
+        import urllib.parse
+        feeds = [f"{SITE}/feed.xml", f"{SITE}/news-sitemap.xml"]
+        data = urllib.parse.urlencode([("hub.mode", "publish")] + [("hub.url", f) for f in feeds]).encode()
+        with urllib.request.urlopen(urllib.request.Request("https://pubsubhubbub.appspot.com/", data=data), timeout=30) as r:
+            print(f"websub: pinged hub for {len(feeds)} feed(s), HTTP {r.status}")
+    except Exception as e:
+        print(f"websub: {e}")
     return 0
 
 
