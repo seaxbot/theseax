@@ -660,6 +660,10 @@
   "none": "no road named",
   "sig": "[[], \"Buckhurst Hill\", null]"
  },
+ "loughton-tg-jones-closing-9-january-fourth-essex-shop": {
+  "none": "no road named",
+  "sig": "[[], \"Brentwood\", null]"
+ },
  "lower-thames-crossing-electric-haulers-carbon-neutral-build": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
@@ -834,6 +838,10 @@
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
  "southend-pier-trains-firm-restart-date-pressure": {
+  "none": "no road named",
+  "sig": "[[], \"Southend-on-Sea\", null]"
+ },
+ "southend-queensway-new-road-layout-open-summer-2027": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
