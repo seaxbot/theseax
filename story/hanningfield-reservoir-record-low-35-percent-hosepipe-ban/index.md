@@ -35,6 +35,7 @@ To refill the reservoirs, the region needs about 20% more rain than usual over t
 - [Essex & Suffolk Water: water resources](https://www.eswater.co.uk/help-and-support/water/water-resources/)
 - [BBC News (via Yahoo News)](https://www.yahoo.com/news/weather-news/articles/water-reservoir-lowest-ever-level-181530520.html)
 - [Essex & Suffolk Water: hosepipe ban](https://www.eswater.co.uk/temporaryuseban)
+- [Environment Agency: dry weather and drought report, 20 to 26 November](https://www.gov.uk/government/publications/dry-weather-and-drought-in-england-2026-summary-reports/dry-weather-and-drought-in-england-20-to-26-november-2026)
 
 ---
 Story page: https://theseax.com/story/hanningfield-reservoir-record-low-35-percent-hosepipe-ban/
