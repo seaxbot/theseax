@@ -1,12 +1,11 @@
 # Tendring to remove all 55 recycling banks in December and January
 
-**Tendring District Council is taking away its 55 recycling bank sites. It says home glass collections have made them unnecessary.**
+**Tendring District Council is taking away every recycling bank site it runs. It says home glass collections have made them unnecessary.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton-on-Sea, Essex, England. Published: Sunday 29 November 2026, 09:23 (UK time). Section: News. Topic: Politics.
 
 ## Key points
 
-- 55 council-run sites will go
 - Glass collected rose from 165.8 to 281.4 tonnes in a month
 - Sites with several banks lose them in stages
 
