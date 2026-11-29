@@ -1,0 +1,33 @@
+name: One-off temporary accommodation data
+# Downloads the official MHCLG homelessness tables (April to June 2026 and 2025) and saves the temporary
+# accommodation sheets as CSV on the "ta-data" branch for an owner-reviewed story. Delete after use.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/oneoff-ta.yml"]
+permissions:
+  contents: write
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          pip -q install pandas odfpy openpyxl
+          mkdir -p /tmp/ta && cd /tmp/ta
+          curl -sSL -o 2026q2.ods "https://assets.publishing.service.gov.uk/media/6b05a39cd2f0c0b2b3138ef4/StatutoryHomelessness_Apr-Jun2026_DetailedLocalAuthorityData_202606.ods"
+          curl -sSL -o 2025q2.xlsx "https://assets.publishing.service.gov.uk/media/6a2c1fe0e50716856ed4b008/Detailed_LA_202506_revised_corrected.xlsx"
+          ls -la
+          python3 - <<'PY'
+          import pandas as pd
+          for f, eng in (("2026q2.ods", "odf"), ("2025q2.xlsx", "openpyxl")):
+              x = pd.ExcelFile(f, engine=eng)
+              print(f, x.sheet_names)
+              for s in x.sheet_names:
+                  if s.upper().startswith("TA") or s.upper() in ("A1", "CONTENTS", "NOTES"):
+                      x.parse(s, header=None).to_csv(f.split(".")[0] + "_" + s.replace(" ", "_") + ".csv", index=False, header=False)
+          PY
+          rm -f 2026q2.ods 2025q2.xlsx
+          git init -q -b ta-data && git config user.name "The Seax stats" && git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "TA data" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ta-data
