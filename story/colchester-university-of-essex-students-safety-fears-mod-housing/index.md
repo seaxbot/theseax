@@ -21,6 +21,7 @@ Some students told the BBC they feared for their safety, as soldiers would not w
 - [BBC News](https://www.yahoo.com/news/world/articles/students-conflicted-over-plan-mod-063413033.html)
 - [Daily Gazette](https://www.gazette-news.co.uk/news/26757640.essex-students-raise-security-fears-mod-housing-plan/)
 - [Daily Gazette: students protest](https://www.gazette-news.co.uk/news/26766244.essex-students-protest-proposed-mod-accommodation-deal/)
+- [Daily Gazette: 80% of students oppose plan](https://www.gazette-news.co.uk/news/26766780.80-per-cent-essex-students-oppose-military-housing-plan/)
 
 ---
 Story page: https://theseax.com/story/colchester-university-of-essex-students-safety-fears-mod-housing/
