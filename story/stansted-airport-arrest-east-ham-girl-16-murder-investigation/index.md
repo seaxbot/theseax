@@ -1,28 +1,34 @@
-# Stansted Airport arrest: Met seeks footage over East Ham girl's death
+# Man arrested at Stansted charged with murder of East Ham girl, 16
 
-**A man detained at the airport on Friday is still in police custody. Detectives have opened a murder inquiry into the teenager's death.**
+**Milon Matubber, 48, is due at Ealing Magistrates' Court on Monday. Police have named the girl as Wania Islam.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 28 November 2026, 14:05 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 28 November 2026, 14:05 (UK time). Updated: Sunday 29 November 2026, 13:52. Section: News. Topic: Police.
 
 ## Key points
 
-- Arrest made on Friday evening; the man is still in custody
+- Arrested at Stansted Airport on Friday evening
 - Met Homicide Command is leading the inquiry
 - Appeal line: 101, quoting CAD 4208/27NOV
 
 ## The story
 
-A 48-year-old man was arrested on suspicion of murder at Stansted Airport on the evening of Friday 27 November, the Metropolitan Police said on Saturday 28 November. He remains in police custody.
+Milon Matubber, 48, of Grosvenor Gardens, Newham, was charged on Sunday 29 November with the murder of 16-year-old Wania Islam, the Metropolitan Police said. He is due to appear at Ealing Magistrates' Court on Monday 30 November.
 
-The arrest came hours after officers were called to a home in Grosvenor Gardens, East Ham, at about 3.40pm on Friday 27 November, following reports of concern for the welfare of a teenage girl. Police went to the address with the London Ambulance Service and London's Air Ambulance, but the 16-year-old was pronounced dead at the scene. She has not been named.
+He was arrested at Stansted Airport on the evening of Friday 27 November. Earlier that day, at about 3.40pm, officers and the London Ambulance Service were called to a home in Grosvenor Gardens, East Ham, after reports of concern for the welfare of a teenage girl. Wania was pronounced dead at the scene.
 
-The Met's Homicide Command is leading the investigation. Detective Chief Superintendent Jo Lloyd, who leads policing in north east London, said officers believe it was an isolated incident and have no evidence of any wider risk to the public. The girl's family have been told and are being supported by specially trained officers.
+Her family are being supported by specialist officers. Newham councillor Mehmood Mirza told the BBC she was an "ordinary girl" who was studying for her GCSEs. People from the area held a candlelit vigil in Grosvenor Gardens on Saturday evening.
 
-A post-mortem examination will take place in due course, and neighbourhood officers will stay in the area over the coming days. Police want to hear from anyone with information, CCTV, dashcam or mobile phone footage from the area. They can call 101, quoting CAD 4208/27NOV.
+Detective Chief Inspector Wayne Jolley, who is leading the investigation, said his thoughts were with Wania's friends and family. "Although a man has been charged, our inquiries are continuing at pace," he said.
+
+Police are asking anyone with footage or information to come forward, saying even a small detail could prove vital. Call 101, quoting CAD 4208/27NOV.
 
 ## Sources
 
-- [Metropolitan Police](https://news.met.police.uk/news/murder-investigation-launched-following-death-of-teenage-girl-in-newham-515549)
+- [Metropolitan Police](https://news.met.police.uk/news/man-due-in-court-following-newham-murder-515555)
+- [Metropolitan Police (arrest)](https://news.met.police.uk/news/murder-investigation-launched-following-death-of-teenage-girl-in-newham-515549)
+- [ITV News](https://www.itv.com/news/2026-11-29/man-charged-with-murder-of-16-year-old-girl-in-newham)
+- [GB News](https://gbnews.com/news/stansted-man-charged-murdering-teenage-girl-london-news)
+- [London Now](https://www.london-now.co.uk/news/26772464.grosvenor-gardens-east-ham-teen-girl-murder--man-charged/)
 - [London Now](https://www.london-now.co.uk/news/26771580.grosvenor-gardens-east-ham-murder-probe---man-arrested/)
 - [LBC](https://www.lbc.co.uk/article/man-arrested-stansted-airport-murder-girl-16-5HjdngH_2/)
 - [GB News](https://www.gbnews.com/news/stansted-news-man-arrested-suspicion-of-murdering-teenage-girl-london)
