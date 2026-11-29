@@ -1,6 +1,6 @@
 # Southend shed destroyed by fire started by discarded cigarettes
 
-**A fire that began in a bin in Southend spread to a shed, fences and a neighbour's house in the early hours of Sunday.**
+**A bin fire in Southend spread to a shed, fences and a neighbour's house early on Sunday. Discarded smoking materials started it.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Sunday 29 November 2026, 15:18 (UK time). Section: Public Services. Topic: Fire.
 
