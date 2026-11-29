@@ -2508,5 +2508,22 @@
   "source": "https://www.facebook.com/southendcitycouncil",
   "plainCaption": "How the rebuilt Queensway could look. Picture: Southend City Council",
   "addedBy": "owner, 29 Nov 2026 17:35: \"Use this for Queensway Southend rebuilding stories\" (Southend City Council's Better Queensway artist's impression, posted on its Facebook page; not crashes, crime, deaths or fires on Queensway)"
+ },
+ {
+  "ids": [
+   "chelmsford-shire-hall-150800-heritage-lottery-grant-study"
+  ],
+  "match": "\\bShire Hall\\b",
+  "notMatch": "\\b(crash\\w*|collision\\w*|died|dies|death|dead|body|killed|fatal\\w*|injur\\w*|stabb?\\w*|assault\\w*|attack\\w*|arrest\\w*|charged|jailed|sentenced|court case|inquest|police|fire|blaze)\\b",
+  "name": "The front of Shire Hall in Tindal Square, Chelmsford",
+  "label": "Picture",
+  "wide": "/img/people/chelmsford-shire-hall-wide.jpg",
+  "og": "/img/people/chelmsford-shire-hall-og.jpg",
+  "creator": "Richard Kelly",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Shire_Hall,_Chelmsford.jpg",
+  "addedBy": "owner, 29 Nov 2026 18:30 (Shire Hall grant story scheduled for 06:00 on 30 Nov; Wikimedia Commons photo of the front of the building, CC BY-SA 4.0, Richard Kelly; Commons photo of the exact place, so allowed under the 23 Nov picture rule; not crime, deaths or fires)"
  }
 ]
