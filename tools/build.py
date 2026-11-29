@@ -2267,8 +2267,8 @@ def story_page(sec, it, more):
 
     _shown = set(re.findall(r'href="/story/([a-z0-9-]+)/"', interested))
     more = [(s, m) for s, m in more if m.get("id") not in _shown]
-    # owner, 29 Nov 2026: the side panel shows our own Seax Investigates work first, then today's other headlines in
-    # red, instead of "More from Essex"
+    # owner, 29 Nov 2026: the side panel shows our own Seax Investigates work, then one red link to the front page
+    # ("Today's other headlines"), with no other stories listed, instead of "More from Essex"
     own_side = [(s, m) for s, m in STORY_CTX.get("own", []) if m.get("id") != sid and m.get("id") not in _shown][:4]
     _own_ids = {m["id"] for _, m in own_side}
     more = [(s, m) for s, m in more if m.get("id") not in _own_ids]
@@ -2396,9 +2396,7 @@ def story_page(sec, it, more):
 </article>
 <aside>
   {('<h3>Seax Investigates</h3>' + own_html + '<a class="front" href="/investigates/" style="margin-bottom:22px;display:inline-block">All our investigations →</a>') if own_html else ''}
-  <h3>Today's other headlines</h3>
-  {more_html}
-  <a class="front" href="/">Go to the front page →</a>
+  <a class="front" href="/" style="color:#c8102e">Today's other headlines →</a>
 </aside>
 </main>
 {newsletter_box()}
