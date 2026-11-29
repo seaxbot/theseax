@@ -903,6 +903,10 @@
   "none": "no road named",
   "sig": "[[], \"Stansted\", null]"
  },
+ "stansted-jet2-strasbourg-christmas-market-flights": {
+  "none": "no road named",
+  "sig": "[[], \"Stansted\", null]"
+ },
  "stanway-dyers-heath-road-closures-fiveways-roundabout-december": {
   "after": 5,
   "h": 750,
