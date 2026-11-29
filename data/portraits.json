@@ -2488,5 +2488,25 @@
   "licenseUrl": "",
   "source": "https://www.facebook.com/EPChelmsford",
   "addedBy": "owner, 29 Nov 2026 14:28 (Essex Police Chelmsford District Facebook appeal, crime ref 42/184716/26; owner supplied screenshots; remove once police say she is identified, arrested or charged)"
+ },
+ {
+  "generic": true,
+  "ids": [
+   "southend-queensway-new-road-layout-open-summer-2027",
+   "o-southend-better-queensway-cabinet-investment-partnership"
+  ],
+  "match": "\\b(Better Queensway|Queensway)\\b",
+  "notMatch": "\\b(crash\\w*|collision\\w*|died|dies|death|dead|body|killed|fatal\\w*|injur\\w*|stabb?\\w*|assault\\w*|attack\\w*|arrest\\w*|charged|jailed|sentenced|court|inquest|police|fire|blaze)\\b",
+  "name": "Artist's impression of the rebuilt Queensway in Southend, with trees, cycle lanes and two-lane road",
+  "label": "Picture",
+  "wide": "/img/people/better-queensway-plan-wide.jpg",
+  "og": "/img/people/better-queensway-plan-og.jpg",
+  "creator": "Southend City Council",
+  "provider": "Southend City Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.facebook.com/southendcitycouncil",
+  "plainCaption": "How the rebuilt Queensway could look. Picture: Southend City Council",
+  "addedBy": "owner, 29 Nov 2026 17:35: \"Use this for Queensway Southend rebuilding stories\" (Southend City Council's Better Queensway artist's impression, posted on its Facebook page; not crashes, crime, deaths or fires on Queensway)"
  }
 ]
