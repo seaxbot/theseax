@@ -39,8 +39,9 @@ Newest entries at the bottom of each section. Rules for this file are in ops/gro
 - **Desks:** newsroom, sport, inbox, bulletin, Facebook Page and X all published on Sat 28 Nov. The Facebook groups desk (17:41, 19:41, 20:41) and the Essex Police Facebook desk (20:05) each ended in under a minute and made no commits: most likely Chrome on the owner's computer could not be reached. Not confirmed.
 - **Done:** lead text in the page for every desk-set lead; c2c £2m story corrected. Both checked: PageSpeed run at 00:21 and the corrections page.
 - **Scored:** accessibility 96 to 100 (kept). Phone performance 90 with a non-photo lead.
-- **Held or failed:** the scheduled task for this desk could not be created from the session (refused by the permission system). Bathing water ratings could not go in the news diary because the diary needs a date and none is published.
+- **Held or failed:** Bathing water ratings could not go in the news diary because the diary needs a date and none is published.
 - **Next:** see ops/growth-backlog.md items 1 to 3.
-- **Needs you:** create the scheduled task; Search Console access; ADMIRALTY key; sender address for outreach.
+- **Scheduled:** the desk now runs Monday, Wednesday and Friday at 10:43 UK time (created 29 Nov 00:27; first run Mon 30 Nov). It runs in the cloud, so it cannot use the browser on the owner's computer: speed is judged with tools/pagecheck.py unless a browser is reachable.
+- **Needs you:** Search Console access; ADMIRALTY key; sender address for outreach.
 - finished
 
