@@ -1,6 +1,6 @@
-# Braintree Town beaten 2-0 at Salisbury despite facing ten men after half-time
+# Braintree Town beaten 2-0 away at Salisbury in National League South
 
-**The Braintree side had an extra man for the whole second half in Wiltshire but could not find a goal in the National League South.**
+**Braintree had an extra man for the whole second half in Wiltshire but could not find a goal.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Friday 13 November 2026, 07:20 (UK time). Section: Sport. Topic: Football.
 
