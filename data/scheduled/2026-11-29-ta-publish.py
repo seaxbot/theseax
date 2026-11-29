@@ -38,6 +38,9 @@ base = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=Tr
 ed = json.load(open("edition.json"))
 if not any(x.get("id") == ID for x in ed.get("stories", [])):
     sys.exit("STOP: story not in edition after publish")
+live = next(x for x in ed["stories"] if x["id"] == ID)
+if len(live.get("body") or []) != len(s["items"][0]["body"]) or live.get("singleSource"):
+    print("ALERT: the published story was shortened by the source policy (%d of %d paragraphs). Tell the owner." % (len(live.get("body") or []), len(s["items"][0]["body"])))
 head = next(x["headline"] for x in ed["stories"] if x["id"] == ID)
 old = ed.get("lead") or {}
 top = [old["id"]] if old.get("id") and old["id"] != ID else []

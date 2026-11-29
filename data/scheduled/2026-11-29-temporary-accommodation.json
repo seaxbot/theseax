@@ -88,6 +88,10 @@
    "url": "https://www.gov.uk/government/statistics/statutory-homelessness-in-england-april-to-june-2026",
    "also": [
     {
+     "name": "GOV.UK: detailed local authority tables, April to June 2026",
+     "url": "https://assets.publishing.service.gov.uk/media/6b05a39cd2f0c0b2b3138ef4/StatutoryHomelessness_Apr-Jun2026_DetailedLocalAuthorityData_202606.ods"
+    },
+    {
      "name": "GOV.UK: tables on homelessness",
      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness"
     }
