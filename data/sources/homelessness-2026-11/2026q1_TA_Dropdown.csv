@@ -1,0 +1,152 @@
+"TA Dropdown- Temporary accommodation data area comparison dropdown, January to March 2026, England",,,,
+Return to contents,,,,
+"This worksheet contains six tables, presented next to each other with one blank row in between each table. ",,,,
+Some cells refer to notes which can be found in a table on the notes worksheet.  ,,,,
+"Some shorthand is used in this table, [z] = not applicable, TA = temporary accommodation, LA = local authority, HA = housing association, PRS = private rented sector",,,,
+"The data in these tables is from the worksheets TA1 to TA6, there is more detailed data available in each individual table, the purpose of this sheet is for oversight of specific national, regional or local authority data on households in temporary accommodation.",,,,
+"A drop down menu is available in cells B8 and D8, these filter the corresponding columns data (B and C, and D and E) based on chosen region or local authority. Two area filters are provided to enable easy comparison across between different geographies.",,,,
+,ENGLAND,,London,
+Type of temporary accommodation provided - Table TA1,Number of households,% of households,Number of households (2),% of households (2)
+"Households in TA 
+
+Total
+
+[note 34]",135530,[z],75960,[z]
+"Households in private sector accommodation leased by authority or registered provider
+
+Total",26670,0.1967830000737844,17410,0.2291995787256451
+"Households in nightly paid, privately managed accommodation, self-contained
+
+Total",51360,0.37895668855603926,36240,0.47709320695102686
+"Households in LA or HA stock
+
+Total",33890,0.2500553383014831,14220,0.1872037914691943
+"Households in B&Bs including shared annexes
+
+Total",12230,0.09023832361838707,3570,0.046998420221169034
+"Households in hostels, including reception centres, emergency units and refuges
+
+Total",6810,0.050247177746624364,2780,0.03659820958399158
+"Households in any other type of TA, including private landlord and not known 
+
+Total
+
+[note 35]",4580,0.03379325610565927,1740,0.022906793048973143
+"Households in duty owed, no accommodation secured 
+
+Total
+
+[note 37]",3300,0.02434885265254925,590,0.007767245918904687
+"Households in TA with children
+
+Total",86440,0.6377923706928356,51170,0.6736440231700895
+"Households in private sector accommodation leased by authority or registered provider
+
+With children",19470,0.14365823065004057,12710,0.16732490784623485
+"Households in nightly paid, privately managed accommodation, self-contained
+
+With children",35220,0.2598686637644802,25000,0.3291205897840969
+"Households in LA or HA stock
+
+With children",23250,0.17154873459750608,10070,0.13256977356503422
+"Households in B&Bs including shared annexes
+
+With children",1900,0.014019036375710175,440,0.005792522380200105
+"Households in hostels, including reception centres, emergency units and refuges
+
+With children",3520,0.025972109496052536,1780,0.0234333859926277
+"Households in any other type of TA, including private landlord and not known 
+
+With children
+
+[note 35]",3080,0.022725595809045967,1180,0.015534491837809373
+"Households in duty owed, no accommodation secured 
+
+With children
+
+[note 37]",1840,0.013576329963845644,340,0.004476040021063717
+,,,,
+Household composition - Table TA2,Number of households,% of households,Number of households (2),% of households (2)
+"Households with dependent child or children 
+
+Total",86440,0.6377923706928356,51160,0.6735123749341759
+"Adult only households
+
+Total",49070,0.3620600605032096,24780,0.32622432859399686
+"One adult with dependent child or children 
+
+Male",4300,0.031727292850291446,2120,0.027909426013691417
+"One adult with dependent child or children 
+
+Female",43810,0.32324946506308566,26580,0.3499210110584518
+"One adult with dependent child or children 
+
+Sex not known or other",560,0.00413192651073563,50,0.0006582411795681938
+"One adult, adult only household
+
+Male",23090,0.17036818416586733,10040,0.1321748288572933
+"One adult, adult only household
+
+Female",15660,0.1155463734966428,8000,0.105318588730911
+"One adult, adult only household
+
+Sex not known or other",630,0.004648417324577585,100,0.0013164823591363876
+"All other household types/ Not known
+
+[note 38]",30,0.00022135320593226593,20,0.0002632964718272775
+,,,,
+Duty under which temporary accommodation provided - Table TA3,Number of households,% of households,Number of households (2),% of households (2)
+"Households in TA
+
+Section 193 duty- priority need and unintentionally homeless 
+
+[note 40]",99570,0.7346712904891906,62940,0.8285939968404423
+"Households in TA
+
+Interim- pending enquiries, intentionally homeless, review appeal, awaiting referral 
+
+[note 41]",27310,0.2015052018003394,10960,0.14428646656134808
+"Households in TA
+
+Section 189B power- emergency accommodation 
+
+[note 42]",820,0.006050320962148602,180,0.002369668246445498
+"Households in TA
+
+Duty ended, remains accommodated at end of quarter 
+
+[note 43]",3090,0.02279938021102339,1820,0.023959978936282253
+"Households in TA
+
+Duty not classifiable 
+
+[note 44]",4750,0.03504759093927544,60,0.0007898894154818325
+,,,,
+Age of main applicants in temporary accommodation - Table TA5,Number of households,% of households,Number of households (2),% of households (2)
+16 to 17,80,0.0005902752158193757,10,0.00013164823591363875
+18 to 24,12140,0.08957426400059028,4760,0.06266456029489205
+25 to 34,34690,0.2559580904596768,18730,0.24657714586624538
+35 to 44,42650,0.31469047443370474,23570,0.31029489204844657
+45 to 54,28800,0.21249907769497528,17780,0.2340705634544497
+55 to 64,12250,0.09038589242234192,8000,0.105318588730911
+65 to 74,3700,0.02730022873164613,2370,0.031200631911532384
+75 and over,1200,0.008854128237290636,730,0.009610321221695629
+Not known,40,0.00029513760790968787,30,0.00039494470774091627
+,,,,
+Ethnicity of main applicants in temporary accommodation - Table TA6,Number of households,% of households,Number of households (2),% of households (2)
+"Asian or Asian British
+
+Total",18290,0.1349516712167048,12210,0.16074249605055294
+"Black or African or Caribbean or Black British
+
+Total",30370,0.22408322880543052,22790,0.30002632964718273
+"Mixed or Multiple ethnic groups
+
+Total",6130,0.04522983841215967,4140,0.054502369668246446
+"Other ethnic group
+
+Total",12980,0.09577215376669372,7990,0.10518694049499737
+"White
+
+Total",48760,0.35977274404190956,15310,0.20155344918378093
+Not known,19000,0.14019036375710175,13530,0.17812006319115323

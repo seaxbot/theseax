@@ -1826,6 +1826,20 @@
  },
  {
   "ids": [
+   "essex-children-temporary-accommodation-june-2026"
+  ],
+  "name": "A child holding a teddy bear in a room with a suitcase",
+  "label": "Picture",
+  "wide": "/img/people/child-teddy-temporary-room-wide.jpg",
+  "og": "/img/people/child-teddy-temporary-room-og.jpg",
+  "creator": "",
+  "provider": "",
+  "source": "",
+  "plainCaption": "Illustrative image.",
+  "addedBy": "owner, 29 Nov 2026 01:28 (owner-supplied lead picture for the temporary accommodation analysis; no credit needed; labelled as an illustrative image because it does not show a real family from the story)"
+ },
+ {
+  "ids": [
    "essex-energy-bills-price-cap-rise-26-percent-january-2027",
    "basildon-100-household-energy-payment-65000-homes-bands-a-d"
   ],

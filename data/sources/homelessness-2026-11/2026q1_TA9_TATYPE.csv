@@ -1,0 +1,330 @@
+"Table TA9_TA Type - Number of households owed a temporary accommodation duty who are in another local authority area, by type of temporary accommodation secured as at 31 March 2026, [note 1], [note 36]",,,,,,,,
+Return to contents,,,,,,,,
+This worksheet contains one table.,,,,,,,,
+Some cells refer to notes which can be found in a table on the notes worksheet.  ,,,,,,,,
+"Some shorthand is used in this table, [z] = not applicable, [x] = missing data, [c] = data suppressed, TA = temporary accommodation, B&B's = bed and breakfast hotels, LA = local authority, HA = housing association",,,,,,,,
+Organisation Identification Code,Area Name,"Households owed a TA duty in another LA
+
+Total
+
+[note 36]","Placed in temporary accommodation in another LA
+
+B&B's including shared annexes","Placed in temporary accommodation in another LA
+
+Nightly paid, privately managed accommodation, self-contained","Placed in temporary accommodation in another LA
+
+Hostels, including reception centres, emergency units and refuges","Placed in temporary accommodation in another LA
+
+Private sector accommodation","Placed in temporary accommodation in another LA
+
+LA or HA stock","Placed in temporary accommodation in another LA
+
+Any other type of TA (including private landlord and not known)"
+E92000001,ENGLAND,42760,3450,29170,310,7870,1100,860
+E12000007,London,35360,1900,25570,160,6460,850,430
+[z],Rest of England,7400,1550,3610,150,1410,250,430
+E12000001,North East,70,40,20,0,0,0,0
+E12000002,North West,1810,250,450,30,1050,10,20
+E12000003,Yorkshire and The Humber,30,30,0,0,0,0,0
+E12000004,East Midlands,300,140,80,50,0,10,10
+E12000005,West Midlands,750,160,220,10,30,10,320
+E12000006,East of England,1150,210,730,20,40,140,20
+E12000007,London,35360,1900,25570,160,6460,850,430
+E12000008,South East,2860,520,1930,10,300,60,40
+E12000009,South West,430,200,170,30,0,20,10
+E07000223,Adur,95,42,10,0,43,0,0
+E07000032,Amber Valley,5,4,0,0,0,0,1
+E07000224,Arun,[c],[c],[c],[c],[c],[c],[c]
+E07000170,Ashfield,[c],[c],[c],[c],[c],[c],[c]
+E07000105,Ashford,[x],[x],[x],[x],[x],[x],[x]
+E07000200,Babergh,25,15,0,0,0,10,0
+E09000002,Barking and Dagenham,88,19,9,0,60,0,0
+E09000003,Barnet,1628,47,1327,1,146,107,0
+E08000038,Barnsley,5,5,0,0,0,0,0
+E07000066,Basildon,[x],[x],[x],[x],[x],[x],[x]
+E07000084,Basingstoke and Deane,[c],[c],[c],[c],[c],[c],[c]
+E07000171,Bassetlaw,[c],[c],[c],[c],[c],[c],[c]
+E06000022,Bath and North East Somerset,21,13,7,0,0,1,0
+E06000055,Bedford,28,3,25,0,0,0,0
+E09000004,Bexley,17,2,7,1,4,3,0
+E08000025,Birmingham,530,52,161,0,1,1,315
+E07000129,Blaby,38,3,27,0,3,0,5
+E06000008,Blackburn with Darwen,[c],[c],[c],[c],[c],[c],[c]
+E06000009,Blackpool,[c],[c],[c],[c],[c],[c],[c]
+E07000033,Bolsover,[c],[c],[c],[c],[c],[c],[c]
+E08000001,Bolton,[c],[c],[c],[c],[c],[c],[c]
+E07000136,Boston,[c],[c],[c],[c],[c],[c],[c]
+E06000058,"Bournemouth, Christchurch and Poole",10,1,0,9,0,0,0
+E06000036,Bracknell Forest,[c],[c],[c],[c],[c],[c],[c]
+E08000032,Bradford,[c],[c],[c],[c],[c],[c],[c]
+E07000067,Braintree,[c],[c],[c],[c],[c],[c],[c]
+E07000143,Breckland,8,1,7,0,0,0,0
+E09000005,Brent,827,16,644,0,0,17,150
+E07000068,Brentwood,11,5,6,0,0,0,0
+E06000043,Brighton and Hove,284,102,94,0,77,3,8
+E06000023,"Bristol, City of",[x],[x],[x],[x],[x],[x],[x]
+E07000144,Broadland,74,1,11,4,0,57,1
+E09000006,Bromley,1313,0,1256,0,0,57,0
+E07000234,Bromsgrove,9,3,0,6,0,0,0
+E07000095,Broxbourne,31,0,31,0,0,0,0
+E07000172,Broxtowe,[c],[c],[c],[c],[c],[c],[c]
+E06000060,Buckinghamshire,8,0,5,0,0,3,0
+E07000117,Burnley,[c],[c],[c],[c],[c],[c],[c]
+E08000002,Bury,57,42,14,0,0,1,0
+E08000033,Calderdale,[c],[c],[c],[c],[c],[c],[c]
+E07000008,Cambridge,21,20,0,0,0,0,1
+E09000007,Camden,911,283,624,1,0,3,0
+E07000192,Cannock Chase,6,5,1,0,0,0,0
+E07000106,Canterbury,76,3,72,0,0,0,1
+E07000069,Castle Point,[x],[x],[x],[x],[x],[x],[x]
+E06000056,Central Bedfordshire,15,1,2,0,0,12,0
+E07000130,Charnwood,[c],[c],[c],[c],[c],[c],[c]
+E07000070,Chelmsford,217,28,171,5,8,0,5
+E07000078,Cheltenham,[c],[c],[c],[c],[c],[c],[c]
+E07000177,Cherwell,[c],[c],[c],[c],[c],[c],[c]
+E06000049,Cheshire East,[c],[c],[c],[c],[c],[c],[c]
+E06000050,Cheshire West and Chester,[c],[c],[c],[c],[c],[c],[c]
+E07000034,Chesterfield,[c],[c],[c],[c],[c],[c],[c]
+E07000225,Chichester,51,6,30,0,14,0,1
+E07000118,Chorley,[c],[c],[c],[c],[c],[c],[c]
+E09000001,City of London,40,6,32,1,0,0,1
+E07000071,Colchester,[c],[c],[c],[c],[c],[c],[c]
+E06000052,Cornwall,[c],[c],[c],[c],[c],[c],[c]
+E07000079,Cotswold,17,14,2,0,0,0,1
+E06000047,County Durham,7,7,0,0,0,0,0
+E08000026,Coventry,8,0,6,0,2,0,0
+E07000226,Crawley,112,11,101,0,0,0,0
+E09000008,Croydon,853,4,671,0,177,1,0
+E06000063,Cumberland,[c],[c],[c],[c],[c],[c],[c]
+E07000096,Dacorum,[c],[c],[c],[c],[c],[c],[c]
+E06000005,Darlington,7,2,4,0,0,1,0
+E07000107,Dartford,222,0,207,0,9,1,5
+E06000015,Derby,[c],[c],[c],[c],[c],[c],[c]
+E07000035,Derbyshire Dales,[c],[c],[c],[c],[c],[c],[c]
+E08000017,Doncaster,11,11,0,0,0,0,0
+E06000059,Dorset,[c],[c],[c],[c],[c],[c],[c]
+E07000108,Dover,38,3,35,0,0,0,0
+E08000027,Dudley,[c],[c],[c],[c],[c],[c],[c]
+E09000009,Ealing,1089,63,354,30,562,73,7
+E07000009,East Cambridgeshire,[c],[c],[c],[c],[c],[c],[c]
+E07000040,East Devon,[c],[c],[c],[c],[c],[c],[c]
+E07000085,East Hampshire,9,3,4,1,0,1,0
+E07000242,East Hertfordshire,37,32,5,0,0,0,0
+E07000137,East Lindsey,6,2,0,1,0,3,0
+E06000011,East Riding of Yorkshire,[c],[c],[c],[c],[c],[c],[c]
+E07000193,East Staffordshire,[c],[c],[c],[c],[c],[c],[c]
+E07000244,East Suffolk,46,0,46,0,0,0,0
+E07000061,Eastbourne,17,2,8,0,0,7,0
+E07000086,Eastleigh,21,13,4,2,0,1,1
+E07000207,Elmbridge,44,0,44,0,0,0,0
+E09000010,Enfield,860,1,790,0,25,33,11
+E07000072,Epping Forest,55,14,20,0,12,2,7
+E07000208,Epsom and Ewell,112,8,102,0,1,1,0
+E07000036,Erewash,[c],[c],[c],[c],[c],[c],[c]
+E07000041,Exeter,[c],[c],[c],[c],[c],[c],[c]
+E07000087,Fareham,[c],[c],[c],[c],[c],[c],[c]
+E07000010,Fenland,[c],[c],[c],[c],[c],[c],[c]
+E07000112,Folkestone and Hythe,38,2,36,0,0,0,0
+E07000080,Forest of Dean,27,15,7,0,0,5,0
+E07000119,Fylde,11,10,1,0,0,0,0
+E08000037,Gateshead,[c],[c],[c],[c],[c],[c],[c]
+E07000173,Gedling,[c],[c],[c],[c],[c],[c],[c]
+E07000081,Gloucester,19,10,5,0,0,4,0
+E07000088,Gosport,7,3,3,0,0,0,1
+E07000109,Gravesham,30,0,30,0,0,0,0
+E07000145,Great Yarmouth,[c],[c],[c],[c],[c],[c],[c]
+E09000011,Greenwich,712,40,653,0,9,9,1
+E07000209,Guildford,6,4,2,0,0,0,0
+E09000012,Hackney,1798,257,1441,5,49,4,42
+E06000006,Halton,[c],[c],[c],[c],[c],[c],[c]
+E09000013,Hammersmith and Fulham,986,34,349,0,600,0,3
+E07000131,Harborough,31,3,26,0,0,1,1
+E09000014,Haringey,1472,61,1271,0,139,1,0
+E07000073,Harlow,[c],[c],[c],[c],[c],[c],[c]
+E09000015,Harrow,658,8,445,0,137,66,2
+E07000089,Hart,7,5,2,0,0,0,0
+E06000001,Hartlepool,[c],[c],[c],[c],[c],[c],[c]
+E07000062,Hastings,16,4,12,0,0,0,0
+E07000090,Havant,53,16,36,0,0,1,0
+E09000016,Havering,213,40,119,0,51,2,1
+E06000019,"Herefordshire, County of",[c],[c],[c],[c],[c],[c],[c]
+E07000098,Hertsmere,24,6,17,0,0,0,1
+E07000037,High Peak,[c],[c],[c],[c],[c],[c],[c]
+E09000017,Hillingdon,571,4,560,1,0,2,4
+E07000132,Hinckley and Bosworth,24,20,4,0,0,0,0
+E07000227,Horsham,12,7,4,0,0,0,1
+E09000018,Hounslow,182,19,48,0,114,0,1
+E07000011,Huntingdonshire,16,6,10,0,0,0,0
+E07000120,Hyndburn,7,7,0,0,0,0,0
+E07000202,Ipswich,[c],[c],[c],[c],[c],[c],[c]
+E06000046,Isle of Wight,[c],[c],[c],[c],[c],[c],[c]
+E06000053,Isles of Scilly,[c],[c],[c],[c],[c],[c],[c]
+E09000019,Islington,1265,1,1077,1,19,152,15
+E09000020,Kensington and Chelsea,642,35,38,2,536,22,9
+E07000146,King's Lynn and West Norfolk,[c],[c],[c],[c],[c],[c],[c]
+E06000010,"Kingston upon Hull, City of",[c],[c],[c],[c],[c],[c],[c]
+E09000021,Kingston upon Thames,335,22,281,3,28,1,0
+E08000034,Kirklees,[c],[c],[c],[c],[c],[c],[c]
+E08000011,Knowsley,[c],[c],[c],[c],[c],[c],[c]
+E09000022,Lambeth,2501,0,2142,0,265,1,93
+E07000121,Lancaster,[c],[c],[c],[c],[c],[c],[c]
+E08000035,Leeds,[c],[c],[c],[c],[c],[c],[c]
+E06000016,Leicester,[c],[c],[c],[c],[c],[c],[c]
+E07000063,Lewes,35,15,19,0,0,1,0
+E09000023,Lewisham,1070,1,700,0,290,72,7
+E07000194,Lichfield,[x],[x],[x],[x],[x],[x],[x]
+E07000138,Lincoln,10,8,2,0,0,0,0
+E08000012,Liverpool,[c],[c],[c],[c],[c],[c],[c]
+E06000032,Luton,88,1,55,0,15,14,3
+E07000110,Maidstone,16,2,12,0,0,2,0
+E07000074,Maldon,21,0,21,0,0,0,0
+E07000235,Malvern Hills,19,15,1,0,0,2,1
+E08000003,Manchester,1065,3,19,0,1041,1,1
+E07000174,Mansfield,[c],[c],[c],[c],[c],[c],[c]
+E06000035,Medway,98,0,97,0,0,0,1
+E07000133,Melton,[c],[c],[c],[c],[c],[c],[c]
+E09000024,Merton,542,19,522,0,1,0,0
+E07000042,Mid Devon,[c],[c],[c],[c],[c],[c],[c]
+E07000203,Mid Suffolk,12,4,0,0,0,7,1
+E07000228,Mid Sussex,46,9,34,0,0,1,2
+E06000002,Middlesbrough,17,4,13,0,0,0,0
+E06000042,Milton Keynes,62,0,49,0,13,0,0
+E07000210,Mole Valley,10,4,6,0,0,0,0
+E07000091,New Forest,[c],[c],[c],[c],[c],[c],[c]
+E07000175,Newark and Sherwood,[c],[c],[c],[c],[c],[c],[c]
+E08000021,Newcastle upon Tyne,[c],[c],[c],[c],[c],[c],[c]
+E07000195,Newcastle-under-Lyme,9,6,3,0,0,0,0
+E09000025,Newham,3173,101,2608,1,457,0,6
+E07000043,North Devon,[c],[c],[c],[c],[c],[c],[c]
+E07000038,North East Derbyshire,[c],[c],[c],[c],[c],[c],[c]
+E06000012,North East Lincolnshire,[x],[x],[x],[x],[x],[x],[x]
+E07000099,North Hertfordshire,11,8,2,1,0,0,0
+E07000139,North Kesteven,12,5,3,1,1,2,0
+E06000013,North Lincolnshire,[c],[c],[c],[c],[c],[c],[c]
+E07000147,North Norfolk,14,3,11,0,0,0,0
+E06000061,North Northamptonshire,[c],[c],[c],[c],[c],[c],[c]
+E06000024,North Somerset,11,6,4,0,0,1,0
+E08000022,North Tyneside,8,8,0,0,0,0,0
+E07000218,North Warwickshire,5,0,5,0,0,0,0
+E07000134,North West Leicestershire,5,1,0,4,0,0,0
+E06000065,North Yorkshire,8,5,2,1,0,0,0
+E06000057,Northumberland,15,15,0,0,0,0,0
+E07000148,Norwich,9,0,9,0,0,0,0
+E06000018,Nottingham,27,0,2,24,0,1,0
+E07000219,Nuneaton and Bedworth,10,1,9,0,0,0,0
+E07000135,Oadby and Wigston,95,69,7,16,0,0,3
+E08000004,Oldham,31,1,24,0,1,0,5
+E07000178,Oxford,86,40,22,0,4,15,5
+E07000122,Pendle,20,18,0,0,0,0,2
+E06000031,Peterborough,[c],[c],[c],[c],[c],[c],[c]
+E06000026,Plymouth,[c],[c],[c],[c],[c],[c],[c]
+E06000044,Portsmouth,[c],[c],[c],[c],[c],[c],[c]
+E07000123,Preston,[c],[c],[c],[c],[c],[c],[c]
+E06000038,Reading,24,1,21,1,0,1,0
+E09000026,Redbridge,1431,104,484,109,705,9,20
+E06000003,Redcar and Cleveland,[x],[x],[x],[x],[x],[x],[x]
+E07000236,Redditch,[c],[c],[c],[c],[c],[c],[c]
+E07000211,Reigate and Banstead,28,3,25,0,0,0,0
+E07000124,Ribble Valley,[x],[x],[x],[x],[x],[x],[x]
+E09000027,Richmond upon Thames,510,9,455,0,41,1,4
+E08000005,Rochdale,25,0,2,19,1,0,3
+E07000075,Rochford,5,4,1,0,0,0,0
+E07000125,Rossendale,6,6,0,0,0,0,0
+E07000064,Rother,81,12,67,0,0,0,2
+E08000018,Rotherham,[c],[c],[c],[c],[c],[c],[c]
+E07000220,Rugby,15,1,8,1,5,0,0
+E07000212,Runnymede,[c],[c],[c],[c],[c],[c],[c]
+E07000176,Rushcliffe,[c],[c],[c],[c],[c],[c],[c]
+E07000092,Rushmoor,[c],[c],[c],[c],[c],[c],[c]
+E06000017,Rutland,17,4,9,1,1,2,0
+E08000006,Salford,349,11,336,0,2,0,0
+E08000028,Sandwell,65,45,0,0,16,1,3
+E08000014,Sefton,9,1,8,0,0,0,0
+E07000111,Sevenoaks,57,0,57,0,0,0,0
+E08000039,Sheffield,[c],[c],[c],[c],[c],[c],[c]
+E06000051,Shropshire,9,6,2,1,0,0,0
+E06000039,Slough,[x],[x],[x],[x],[x],[x],[x]
+E08000029,Solihull,19,1,16,0,2,0,0
+E06000066,Somerset,8,7,1,0,0,0,0
+E07000012,South Cambridgeshire,7,6,0,0,1,0,0
+E07000039,South Derbyshire,[c],[c],[c],[c],[c],[c],[c]
+E06000025,South Gloucestershire,146,50,96,0,0,0,0
+E07000044,South Hams,19,2,16,0,0,1,0
+E07000140,South Holland,[c],[c],[c],[c],[c],[c],[c]
+E07000141,South Kesteven,[c],[c],[c],[c],[c],[c],[c]
+E07000149,South Norfolk,56,4,23,2,0,26,1
+E07000179,South Oxfordshire,13,8,0,0,0,5,0
+E07000126,South Ribble,10,0,0,2,2,6,0
+E07000196,South Staffordshire,[c],[c],[c],[c],[c],[c],[c]
+E08000023,South Tyneside,9,4,1,0,0,2,2
+E06000045,Southampton,6,1,1,3,1,0,0
+E06000033,Southend-on-Sea,9,2,7,0,0,0,0
+E09000028,Southwark,1987,17,1263,0,700,7,0
+E07000213,Spelthorne,18,0,18,0,0,0,0
+E07000240,St Albans,11,0,11,0,0,0,0
+E08000013,St. Helens,9,6,0,2,0,0,1
+E07000197,Stafford,[c],[c],[c],[c],[c],[c],[c]
+E07000198,Staffordshire Moorlands,[c],[c],[c],[c],[c],[c],[c]
+E07000243,Stevenage,6,2,4,0,0,0,0
+E08000007,Stockport,56,37,19,0,0,0,0
+E06000004,Stockton-on-Tees,[c],[c],[c],[c],[c],[c],[c]
+E06000021,Stoke-on-Trent,[c],[c],[c],[c],[c],[c],[c]
+E07000221,Stratford-on-Avon,[c],[c],[c],[c],[c],[c],[c]
+E07000082,Stroud,29,17,10,0,0,1,1
+E08000024,Sunderland,6,3,0,2,0,1,0
+E07000214,Surrey Heath,5,4,1,0,0,0,0
+E09000029,Sutton,397,22,372,0,1,2,0
+E07000113,Swale,74,6,68,0,0,0,0
+E06000030,Swindon,[c],[c],[c],[c],[c],[c],[c]
+E08000008,Tameside,62,35,25,1,1,0,0
+E07000199,Tamworth,[c],[c],[c],[c],[c],[c],[c]
+E07000215,Tandridge,15,14,1,0,0,0,0
+E07000045,Teignbridge,19,17,1,0,0,1,0
+E06000020,Telford and Wrekin,[c],[c],[c],[c],[c],[c],[c]
+E07000076,Tendring,[c],[c],[c],[c],[c],[c],[c]
+E07000093,Test Valley,27,12,13,1,0,1,0
+E07000083,Tewkesbury,[x],[x],[x],[x],[x],[x],[x]
+E07000114,Thanet,46,13,33,0,0,0,0
+E07000102,Three Rivers,[c],[c],[c],[c],[c],[c],[c]
+E06000034,Thurrock,71,1,70,0,0,0,0
+E07000115,Tonbridge and Malling,62,0,57,0,5,0,0
+E06000027,Torbay,5,3,0,2,0,0,0
+E07000046,Torridge,[c],[c],[c],[c],[c],[c],[c]
+E09000030,Tower Hamlets,1329,60,933,0,306,25,5
+E08000009,Trafford,26,18,0,2,0,0,6
+E07000116,Tunbridge Wells,[c],[c],[c],[c],[c],[c],[c]
+E07000077,Uttlesford,13,6,7,0,0,0,0
+E07000180,Vale of White Horse,14,8,0,0,0,6,0
+E08000036,Wakefield,[c],[c],[c],[c],[c],[c],[c]
+E08000030,Walsall,[c],[c],[c],[c],[c],[c],[c]
+E09000031,Waltham Forest,790,100,419,1,265,5,0
+E09000032,Wandsworth,1921,39,1772,0,76,32,2
+E06000007,Warrington,[c],[c],[c],[c],[c],[c],[c]
+E07000222,Warwick,[c],[c],[c],[c],[c],[c],[c]
+E07000103,Watford,82,9,73,0,0,0,0
+E07000216,Waverley,5,3,2,0,0,0,0
+E07000065,Wealden,[c],[c],[c],[c],[c],[c],[c]
+E07000241,Welwyn Hatfield,16,6,10,0,0,0,0
+E06000037,West Berkshire,[c],[c],[c],[c],[c],[c],[c]
+E07000047,West Devon,[c],[c],[c],[c],[c],[c],[c]
+E07000127,West Lancashire,[c],[c],[c],[c],[c],[c],[c]
+E07000142,West Lindsey,[c],[c],[c],[c],[c],[c],[c]
+E06000062,West Northamptonshire,[c],[c],[c],[c],[c],[c],[c]
+E07000181,West Oxfordshire,43,19,21,0,0,3,0
+E07000245,West Suffolk,[c],[c],[c],[c],[c],[c],[c]
+E09000033,Westminster,3250,461,1902,4,695,142,46
+E06000064,Westmorland and Furness,[c],[c],[c],[c],[c],[c],[c]
+E08000010,Wigan,[c],[c],[c],[c],[c],[c],[c]
+E06000054,Wiltshire,5,0,0,5,0,0,0
+E07000094,Winchester,6,4,0,0,0,0,2
+E06000040,Windsor and Maidenhead,127,18,98,0,5,0,6
+E08000015,Wirral,40,39,1,0,0,0,0
+E07000217,Woking,[c],[c],[c],[c],[c],[c],[c]
+E06000041,Wokingham,8,0,7,0,0,1,0
+E08000031,Wolverhampton,7,0,2,0,0,5,0
+E07000237,Worcester,[c],[c],[c],[c],[c],[c],[c]
+E07000229,Worthing,191,50,40,0,99,2,0
+E07000238,Wychavon,19,14,4,0,1,0,0
+E07000128,Wyre,[x],[x],[x],[x],[x],[x],[x]
+E07000239,Wyre Forest,[c],[c],[c],[c],[c],[c],[c]
+E06000014,York,[c],[c],[c],[c],[c],[c],[c]
