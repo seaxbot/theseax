@@ -1,11 +1,11 @@
 {
  "publishAt": "2026-11-29T06:30:00Z",
- "note": "Owner's Sunday lead (29 Nov 2026, 01:28): to go live and lead from 06:30 unless something bigger knocks it off the top. Do not change the wording: any change needs the triple check again.",
+ "note": "Owner's Sunday lead (29 Nov 2026, 01:28; headline, exclusive label and Seax Investigates set by the owner at 01:52): to go live and lead from 06:30 unless something bigger knocks it off the top. Do not change the wording: any change needs the triple check again.",
  "items": [
   {
    "section": "stories",
    "id": "essex-children-temporary-accommodation-june-2026",
-   "original": "data",
+   "original": "report",
    "tag": "Housing",
    "icon": "property",
    "areas": [
@@ -14,12 +14,12 @@
    "place": "Essex",
    "noWhere": true,
    "weight": 6,
-   "headline": "4,290 Essex children live in temporary accommodation, with two councils missing",
-   "summary": "Harlow, Thurrock and Chelmsford have some of England's highest rates of homeless households outside London, a Seax analysis of new government figures shows.",
+   "headline": "Almost 4,300 Essex children are homeless, but the figure could be 1,000 higher",
+   "summary": "Basildon and Epping Forest have no published figures. Harlow, Thurrock and Chelmsford have some of England's highest rates of homeless households outside London.",
    "points": [
     "Chelmsford has 125 more children in temporary accommodation than a year ago",
     "1,088 are under five and 130 are babies under one",
-    "Basildon has no published figures for two quarters running",
+    "Half of 378 Thurrock households in nightly paid homes have waited 17 months or more",
     "Southend had eight families in B&Bs past the six-week limit"
    ],
    "body": [
@@ -27,6 +27,7 @@
     "Temporary accommodation is where a council puts a household it has a legal duty to help while a permanent home is found. It can be a flat paid for by the night, a hostel, a room in a bed and breakfast, or a council or housing association home let on a short-term basis.",
     "The figures come from tables published by the Ministry of Housing, Communities and Local Government on 26 November. The Seax has gone through them for every Essex council and ranked each one against the rest of England.",
     "The real Essex total is higher. Two of the county's 14 councils, Basildon and Epping Forest, have no figures in the tables. The government marks both as \"data missing due to non-submission or data quality issues\" and gives no other reason.",
+    "When they last reported, the two councils had 1,134 children in temporary accommodation between them: 944 in Basildon on 30 June 2025 and 190 in Epping Forest on 31 March 2026. If those numbers have not changed, the Essex total would be about 5,400. They may have risen or fallen since.",
     "In the 12 areas that do have figures, 3,078 households were in temporary accommodation on 30 June, up from 2,976 a year earlier. Of those, 2,085 were families with children.",
     "The number of children rose by 227, or 5.6%. Across England it rose by 3.7%, to 178,690.",
     "Thurrock has the most, with 1,047 children in 600 households. Chelmsford has 837 children, up from 712. That rise of 125 is the biggest in the county. Southend has 657 children, up 69, and Colchester 539, up 39.",
@@ -44,9 +45,9 @@
     "The missing councils matter because one of them had among the highest numbers in Essex. On 30 June 2025, Basildon reported 741 households and 944 children in temporary accommodation. Only Thurrock had more children. Basildon's rate, 9.4 households in every 1,000, was second in Essex to Harlow's.",
     "Basildon has no figures in the tables for April to June 2026, or in the revised tables for January to March 2026. The gap covers the households it assessed as homeless as well as those in temporary accommodation.",
     "Epping Forest's gap is shorter. It reported 138 households and 190 children in temporary accommodation on 31 March 2026, up from 107 households and 162 children on 30 June 2025. Its temporary accommodation figures for 30 June 2026 are missing, although its homelessness assessments for the same three months are published.",
-    "Eleven of England's 296 councils have no temporary accommodation figures for 30 June. The government uses estimates for them in its regional and national totals, but the tables give no figure for any of the 11 on its own. The Seax has not estimated a figure for Basildon or Epping Forest.",
+    "Eleven of England's 296 councils have no temporary accommodation figures for 30 June. The government uses estimates for them in its regional and national totals, but the tables give no figure for any of the 11 on its own.",
     "There are limits to what these figures show. They are a count on one day, and 30 June is the most recent date available. A rise can mean more families are losing their homes. It can also mean a council is accepting more of the people who ask it for help. The tables do not say which.",
-    "How we did this: The Seax downloaded the government's detailed local authority tables for April to June 2026, and the revised tables for January to March 2026 and April to June 2025. We took the figures for each of Essex's 14 councils from tables TA1, TA7 and TA8 and added up the 12 with figures. Rankings compare each council's rate with the 252 councils outside London that have figures. The age table counts 4,201 under 18s, slightly fewer than the 4,290 children in the main table. Lengths of stay are medians, the point where half of households have stayed longer, for households still in temporary accommodation on 30 June.",
+    "How we did this: The Seax downloaded the government's detailed local authority tables for April to June 2026, and the revised tables for January to March 2026 and April to June 2025. We took the figures for each of Essex's 14 councils from tables TA1, TA7 and TA8 and added up the 12 with figures. The figure of about 5,400 adds the last numbers reported by Basildon and Epping Forest to the total for the other 12. It is a sum, not a count. Rankings compare each council's rate with the 252 councils outside London that have figures. The age table counts 4,201 under 18s, slightly fewer than the 4,290 children in the main table. Lengths of stay are medians, the point where half of households have stayed longer, for households still in temporary accommodation on 30 June.",
     "If you are homeless or worried about losing your home, your council has a legal duty to assess your case. Shelter's free helpline is 0808 800 4444, open Monday to Friday from 8am to 5pm."
    ],
    "charts": [
@@ -54,7 +55,7 @@
      "src": "/img/charts/essex-temporary-accommodation-children-2025-2026.png",
      "w": 1600,
      "h": 1060,
-     "after": 7,
+     "after": 8,
      "alt": "Children in temporary accommodation on 30 June 2025 and 30 June 2026: Thurrock 1,001 and 1,047; Chelmsford 712 and 837; Southend 588 and 657; Colchester 500 and 539; Harlow 458 and 474; Castle Point 211 and 226; Tendring 283 and 217; Rochford 85 and 89; Braintree 89 and 79; Uttlesford 34 and 53; Maldon 62 and 48; Brentwood 40 and 24. Basildon and Epping Forest have no figures for 2026.",
      "caption": "Children in temporary accommodation in each council area on 30 June 2025 and 30 June 2026. Basildon and Epping Forest have no published figures for 2026. Source: The Seax analysis of Ministry of Housing, Communities and Local Government homelessness tables for 30 June 2026, published 26 November 2026."
     },
@@ -62,7 +63,7 @@
      "src": "/img/charts/essex-temporary-accommodation-ages-2026-06.png",
      "w": 1600,
      "h": 1060,
-     "after": 8,
+     "after": 9,
      "alt": "Under 18s in temporary accommodation in 12 Essex council areas by age: under one 130, age one 213, two 218, three 267, four 260, five 236, six 237, seven 236, eight 249, nine 257, ten 271, eleven 245, twelve 265, thirteen 244, fourteen 241, fifteen 238, sixteen 193, seventeen 201.",
      "caption": "Under 18s in temporary accommodation in 12 Essex council areas by age on 30 June 2026. Of 4,201, 1,088 were under five. Source: The Seax analysis of Ministry of Housing, Communities and Local Government homelessness tables for 30 June 2026, published 26 November 2026."
     },
@@ -70,7 +71,7 @@
      "src": "/img/charts/essex-temporary-accommodation-rates-england-2026-06.png",
      "w": 1600,
      "h": 1060,
-     "after": 10,
+     "after": 11,
      "alt": "Households in temporary accommodation for every 1,000 households: London 21.2, Harlow 9.4, Thurrock 8.7, Chelmsford 7.6, Colchester 6.1, Southend 5.7, England 5.5, South East 4.3, East of England 3.4, England outside London 2.9, North East 0.9.",
      "caption": "Households in temporary accommodation for every 1,000 households on 30 June 2026: five Essex council areas compared with England and its regions. Source: The Seax analysis of Ministry of Housing, Communities and Local Government homelessness tables for 30 June 2026, published 26 November 2026."
     },
@@ -78,7 +79,7 @@
      "src": "/img/charts/essex-temporary-accommodation-map-2026-06.png",
      "w": 1600,
      "h": 1300,
-     "after": 12,
+     "after": 13,
      "alt": "Map of Essex council areas shaded by households in temporary accommodation for every 1,000 households: Harlow 9.4, Thurrock 8.7, Chelmsford 7.6, Colchester 6.1, Southend 5.7, Castle Point 4.6, Tendring 2.1, Rochford 1.2, Uttlesford 1.2, Maldon 1.0, Brentwood 0.9, Braintree 0.8. Basildon and Epping Forest have no figures published. England 5.5.",
      "caption": "Households in temporary accommodation for every 1,000 households in each Essex council area on 30 June 2026. Basildon and Epping Forest have no published figures. Source: The Seax analysis of Ministry of Housing, Communities and Local Government homelessness tables for 30 June 2026, published 26 November 2026."
     }
@@ -93,12 +94,13 @@
    ],
    "researched": true,
    "desk": "owner",
-   "researchNote": "Seax Analysis (owner's choice of Sunday lead, 29 Nov 2026). MHCLG detailed local authority tables for April to June 2026, January to March 2026 (revised) and April to June 2025 (revised), raw sheets in data/sources/homelessness-2026-11/, recount in tools/datadesk/ta_recount_2026_11.py, charts in tools/datadesk/ta_charts_2026_11.py. Owner asked for the Basildon and Epping Forest lines to be checked five times: see verified notes."
+   "researchNote": "Seax Analysis (owner's choice of Sunday lead, 29 Nov 2026). MHCLG detailed local authority tables for April to June 2026, January to March 2026 (revised) and April to June 2025 (revised), raw sheets in data/sources/homelessness-2026-11/, recount in tools/datadesk/ta_recount_2026_11.py, charts in tools/datadesk/ta_charts_2026_11.py. Owner asked for the Basildon and Epping Forest lines to be checked five times: see verified notes.",
+   "exclusive": true
   }
  ],
  "verifyNotes": {
-  "figures": "Every figure recomputed with tools/datadesk/ta_recount_2026_11.py from the raw MHCLG sheets (TA1, TA7, TA8, A1 for Apr-Jun 2026; TA1 and A1 for Jan-Mar 2026 revised; TA1 for Apr-Jun 2025 revised): 12 councils 4,063 to 4,290 children (+227, 5.6%), 2,976 to 3,078 households, 2,085 families; England 172,370 to 178,690 (3.7%); each council's children, households, changes and rate; Chelmsford +125 is the largest rise; TA8 4,201 under 18s, 1,088 under five, 130 under one, Chelmsford 44; rates England 5.5, London 21.2, rest of England 2.9, East 3.4; 30 of 252 councils outside London above the England rate; ranks outside London Harlow 10, Thurrock 14, Chelmsford 17, top three Slough, Brighton and Hove, Hastings; medians Thurrock nightly paid 378 households 516 days, Chelmsford 329 households 284 days, Southend LA/HA stock 196 households 727 days; B&B Southend 17 and 8, Castle Point 3 and 2, England 1,750 and 920; 11 of 296 councils missing.",
+  "figures": "Every figure recomputed with tools/datadesk/ta_recount_2026_11.py from the raw MHCLG sheets (TA1, TA7, TA8, A1 for Apr-Jun 2026; TA1 and A1 for Jan-Mar 2026 revised; TA1 for Apr-Jun 2025 revised): 12 councils 4,063 to 4,290 children (+227, 5.6%), 2,976 to 3,078 households, 2,085 families; England 172,370 to 178,690 (3.7%); each council's children, households, changes and rate; Chelmsford +125 is the largest rise; TA8 4,201 under 18s, 1,088 under five, 130 under one, Chelmsford 44; rates England 5.5, London 21.2, rest of England 2.9, East 3.4; 30 of 252 councils outside London above the England rate; ranks outside London Harlow 10, Thurrock 14, Chelmsford 17, top three Slough, Brighton and Hove, Hastings; medians Thurrock nightly paid 378 households 516 days, Chelmsford 329 households 284 days, Southend LA/HA stock 196 households 727 days; B&B Southend 17 and 8, Castle Point 3 and 2, England 1,750 and 920; 11 of 296 councils missing. Headline: 4,290 is 'almost 4,300'; Basildon 944 (30 June 2025) plus Epping Forest 190 (31 March 2026) is 1,134, which supports 'could be 1,000 higher'; 4,290 plus 1,134 is 5,424, written as 'about 5,400'.",
   "independent": "Second method: an earlier separate script and a hand addition of the 12 councils gave the same totals (4,063, 4,290, 2,976, 3,078). Official pages: the GOV.UK release for April to June 2026 states 1,750 households with children in B&B on 30 June 2026, matching TA1; Shelter's 26 Nov release gives a rise of 6,320 children in a year, matching 178,690 minus 172,370. The six-week B&B rule and its 2004 start are quoted from the tables' own note 35. Basildon and Epping Forest checked five ways: (1) TA1 Apr-Jun 2026 shows [x] for both; (2) TA2, TA3 and TA8 Apr-Jun 2026 also [x] for both; (3) the Notes sheet defines [x] as 'Data missing due to non-submission or data quality issues', quoted exactly; (4) the Jan-Mar 2026 revised tables show Basildon [x] in TA1 and A1, and Epping Forest 138 households and 190 children in TA1; A1 for Apr-Jun 2026 shows Basildon [x] and Epping Forest 139 assessments; (5) the Apr-Jun 2025 revised TA1 shows Basildon 741 households, 944 children, rate 9.38 (Harlow 10.49, Thurrock 9.27; Thurrock 1,001 children) and Epping Forest 107 households, 162 children. Council names as the tables write them. Shelter helpline number and hours checked on Shelter's own page on 29 Nov 2026.",
-  "readback": "Read as a reader: headline says 4,290 children and two councils missing, which the first and fourth paragraphs state with the 12-council scope. No estimate is made for the missing councils and no reason is given beyond the government's wording. The B&B paragraph reports numbers and the legal limit and does not say any council broke the law. Falls in Tendring, Maldon, Braintree, Brentwood and Thurrock households are reported. Dates carry no weekday. 'Median' is explained as half of households. The picture is labelled as an illustrative image."
+  "readback": "Read as a reader: the headline gives the counted figure as almost 4,300 and says it could be 1,000 higher; the first paragraph gives 4,290 for 12 areas, the fourth names the two missing councils with the government's exact wording, and the fifth shows the sum from their last reported figures with both dates, says 'if those numbers have not changed' and that they may have risen or fallen. 'How we did this' says the 5,400 is a sum, not a count. No reason is given for the gap beyond the government's wording. The B&B paragraph reports numbers and the legal limit and does not say any council broke the law. Falls in Tendring, Maldon, Braintree, Brentwood and Thurrock households are reported. Dates carry no weekday. 'Median' is explained as half of households. The picture is labelled as an illustrative image. Exclusive: the county breakdown, ranking and missing-council findings are The Seax's own analysis (owner's instruction, 29 Nov 2026 01:52)."
  }
 }
