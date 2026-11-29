@@ -2472,5 +2472,21 @@
   "source": "",
   "plainCaption": "Depeche Mode at the Basildon town sign",
   "addedBy": "owner, 29 Nov 2026 13:46: \"Use this for history stories about Depeche Mode from Basildon\" (photo reposted in the Basildon Yesterday Facebook group; photographer unknown, credit to add when the owner confirms it; not deaths, court or police stories)"
+ },
+ {
+  "ids": [
+   "chelmsford-nelson-grove-assault-appeal"
+  ],
+  "match": "^(?!.*\\b([Ii]dentified|[Aa]rrested|[Cc]harged|[Tt]raced)\\b).*\\bChelmsford assault\\b.*\\bwoman\\b",
+  "name": "Police want to speak to this woman",
+  "label": "Picture",
+  "wide": "/img/people/chelmsford-nelson-grove-assault-appeal-wide.jpg",
+  "og": "/img/people/chelmsford-nelson-grove-assault-appeal-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.facebook.com/EPChelmsford",
+  "addedBy": "owner, 29 Nov 2026 14:28 (Essex Police Chelmsford District Facebook appeal, crime ref 42/184716/26; owner supplied screenshots; remove once police say she is identified, arrested or charged)"
  }
 ]
