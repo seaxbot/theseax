@@ -702,6 +702,17 @@
   "none": "no road named",
   "sig": "[[], \"West Mersea\", null]"
  },
+ "o-west-mersea-victoria-esplanade-assault-witness-appeal": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-11-29T12:41:02Z",
+  "road": "Victoria Esplanade",
+  "sig": "[[\"Victoria Esplanade\"], \"West Mersea\", null]",
+  "src": "/img/maps/o-west-mersea-victoria-esplanade-assault-witness-appeal.svg",
+  "town": "West Mersea",
+  "w": 1200
+ },
  "old-harlow-wilson-davies-solicitors-joins-hrj-foreman-laws": {
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
