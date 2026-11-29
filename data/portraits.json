@@ -2457,5 +2457,20 @@
   "licenseUrl": "",
   "source": "",
   "addedBy": "owner, 29 Nov 2026 12:39: 'this is the pic for the brightlingsea promenade story' (screenshot of the brightlingsea.info article of 26 Nov; this story only) Credit changed to Tendring District Council at the owner's request, 29 Nov 2026 13:00."
+ },
+ {
+  "match": "\\bDepeche Mode\\b",
+  "notMatch": "\\b(died|dies|death|dead|killed|fatal\\w*|inquest|funeral|court|jailed|sentenced|charged|arrest\\w*|police|crash\\w*)\\b",
+  "name": "Depeche Mode at the Basildon town sign",
+  "label": "Picture",
+  "wide": "/img/people/depeche-mode-basildon-sign-wide.jpg",
+  "og": "/img/people/depeche-mode-basildon-sign-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "Depeche Mode at the Basildon town sign",
+  "addedBy": "owner, 29 Nov 2026 13:46: \"Use this for history stories about Depeche Mode from Basildon\" (photo reposted in the Basildon Yesterday Facebook group; photographer unknown, credit to add when the owner confirms it; not deaths, court or police stories)"
  }
 ]
