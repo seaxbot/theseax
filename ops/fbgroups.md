@@ -1,3 +1,6 @@
+# GROUPS DESK TURNED OFF (owner, Sun 29 Nov 2026, 10:50)
+The owner: "Turn off all Facebook pushes apart from posting to our own account - it's not working in groups very well. I'll do it myself." No desk or task posts to Facebook groups, joins groups or runs a groups push. The owner posts to groups by hand. Posting to The Seax's own Facebook Page (fb-digest and fb-page workflows) carries on. Everything below is kept for the record and applies only if the owner turns group posting back on.
+
 # Facebook groups desk
 
 The Seax Page is a member of about 150 Essex Facebook groups. Meta has no API for posting into groups, so the desk posts through the owner's Chrome (Claude in Chrome), logged in to Facebook and acting as The Seax Page. It runs as a scheduled task five times a day, weighted towards the evening (see "Automated runs" and "Timing"). The one-tap queue at theseax.com/groups/ (groups/index.html) shows the same matching for anyone posting by hand.
