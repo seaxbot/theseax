@@ -104,6 +104,10 @@
   "town": "Brightlingsea",
   "w": 1200
  },
+ "brightlingsea-promenade-first-phase-open-before-christmas": {
+  "none": "no road named",
+  "sig": "[[], \"Brightlingsea\", null]"
+ },
  "brightlingsea-promenade-splash-point-first-phase-christmas": {
   "none": "no road named",
   "sig": "[[], \"Brightlingsea\", null]"
@@ -898,6 +902,10 @@
   "src": "/img/maps/stanway-dyers-heath-road-closures-fiveways-roundabout-december.svg",
   "town": "Colchester",
   "w": 1200
+ },
+ "tendring-55-recycling-banks-removed-december-january": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton-on-Sea\", null]"
  },
  "tendring-55-recycling-banks-removed-kerbside-glass": {
   "none": "no road named",
