@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## Key points
 
-- Tamping machine works nights between Upminster and Benfleet
+- Night work on the track between Upminster and Benfleet
 - Buses replace Leigh-on-Sea to Shoeburyness trains on 5 and 6 December
 - Upminster to Pitsea via Laindon shut on 13 December
 
@@ -16,7 +16,7 @@ GBR Anglia, which now runs c2c alongside Greater Anglia and Network Rail's Angli
 
 Network Rail said the driest summer in 50 years dried out and shrank the clay under the tracks. That forced temporary speed limits on parts of the route. Signalling and power failures, a major fire at Stratford in August and a freight train derailment at Barking in October added to the trouble.
 
-A Thameside Recovery Programme team has already laid more than 8,000 tonnes of ballast. In December a tamping machine, which packs the stones beneath the rails, will work through the night between Upminster and Benfleet. The aim is to lift the last speed limits before the new timetable starts on Sunday 13 December. Engineers are also strengthening the power supply so faults are found and fixed faster.
+A Thameside Recovery Programme team has already laid more than 8,000 tonnes of ballast. In December a tamping machine, which packs the stones beneath the rails, will work through the night. Track treatment trains will also run for longer overnight between Upminster and Benfleet. The aim is to lift the last speed limits before the new timetable starts on Sunday 13 December. Engineers are also strengthening the power supply so faults are found and fixed faster.
 
 ## What it means for passengers
 
