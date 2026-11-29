@@ -26,6 +26,12 @@ When the lead story (edition.json "lead.id") is county-wide ("areas" includes "a
 - Make every post local: lead with that group's own council area figure when the story or its look-up file gives one, otherwise the county figure and an invitation to see their area. Only figures the story contains. Never identical wording in two groups.
 - Still applies: post as The Seax Page only; groups "on" or "caution" only; the 20-hour gap per group; never the same story twice in a group; perWeek; "days"; read rules before a first post; skip events and crime groups (unless the lead is about crime); skip a group showing "Pending admin approval" for an earlier Seax post; the picture check; log every post at once and push.
 
+### TODAY ONLY, SUN 29 NOV 2026: 50 GROUPS FOR THE HOMELESS CHILDREN EXCLUSIVE (owner, 10:40: "we need to reach 50 of the most followed groups today with this exclusive story - please start now")
+- Story: "essex-children-temporary-accommodation-june-2026" (the lead, Seax exclusive). Target: 50 groups today, the 50 most-followed eligible groups first (by members), approval-held groups early so approval lands today.
+- Lifted for this story today: the daily 20, each run's post limit, perWeek, and the 8-a-day cap on never-posted groups (still vet the rules first). Up to 20 posts per run, at least 4 minutes apart. Every run today (the one started by hand now, then 12:41, 17:41, 19:41, 20:41) carries on down the list until 50 posts (live or pending) are logged for this story; declined or removed posts do not count, and each gets one replacement from further down the list.
+- Other stories: once this story has its 50, normal rules resume for the rest of the day. Before then, a run posts other stories only into groups that already have this one.
+- Everything under "Still applies" above still applies, including the 20-hour gap: a group posted to in the last 20 hours waits until its gap ends later today. Any Facebook warning, block, security check or login screen stops the push at once and pauses the desk.
+
 ## Picking the groups (owner, 23 Nov 2026: "pick best groups by size and relevance to story")
 For each story, rank every group that may take it (status on or caution, rules allow it, within perWeek and the 20-hour gap, not already given this story) and post to the top of the list:
 1. Relevance first: a group for the exact town or area the story happened in beats a wider area group, which beats a county-wide group. The story's place or headline must match the group's "match" words (county groups excepted).
