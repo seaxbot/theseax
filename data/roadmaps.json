@@ -557,6 +557,17 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-lister-medical-centre-cqc-good-warning-notice-lifted": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-11-29T09:40:50Z",
+  "road": "Abercrombie Way",
+  "sig": "[[\"Abercrombie Way\"], \"Harlow\", null]",
+  "src": "/img/maps/harlow-lister-medical-centre-cqc-good-warning-notice-lifted.svg",
+  "town": "Harlow",
+  "w": 1200
+ },
  "harlow-market-square-first-phase-rebuild-finished": {
   "after": 0,
   "h": 750,
