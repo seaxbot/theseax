@@ -25,6 +25,7 @@ The report calls for better teaching about how to behave around dogs, leads in b
 ## Sources
 
 - [Anglia Ruskin University](https://www.aru.ac.uk/news/most-dog-attacks-are-preventable)
+- [BBC News](https://www.bbc.co.uk/news/articles/c3zxve9v9e1vo)
 
 ---
 Story page: https://theseax.com/story/anglia-ruskin-study-most-dog-attacks-preventable-battersea/
