@@ -1,6 +1,6 @@
 {
  "publishAt": "2026-11-30T06:00:00Z",
- "note": "Owner's request, 29 Nov 2026 18:30: publish the Shire Hall Heritage Fund grant story at 06:00 on Mon 30 Nov after his review (\"Yes for 0600 tomorrow\"). Triple checked; do not change the words. Picture: data/portraits.json, pinned by id (Commons, Richard Kelly, CC BY-SA 4.0).",
+ "note": "Owner's request, 29 Nov 2026 18:30: publish the Shire Hall Heritage Fund grant story at 06:00 on Mon 30 Nov after his review (\"Yes for 0600 tomorrow\"). Triple checked; do not change the words. Picture: data/portraits.json, pinned by id (Commons, Richard Kelly, CC BY-SA 4.0). 18:46: owner asked for a fuller, triple-checked historical account; added before publish.",
  "items": [
   {
    "section": "stories",
@@ -19,9 +19,14 @@
     "The study will pay for specialist advice, research and public consultation. It will work out what the restoration would cost, how it could be funded and how the building could pay its way in the long term. It will also review the plans the trust has already put in for planning permission.",
     "Those plans were lodged with Chelmsford City Council in May. They set out an £8.7m scheme to restore every floor for restaurants, offices, heritage spaces and filming. No decision has been reported.",
     "Essex County Council owns Shire Hall. It has agreed in principle to give the trust a long lease once planning consent is in place.",
-    "The hall was completed in 1791 and served as the county's courthouse for more than 200 years. It closed in 2012 after the courts moved out. An earlier plan by developer Aquila to turn it into shops and offices was refused by Chelmsford City Council in 2022, over the harm it would do to the historic interior.",
     "Trust chairman Howard Rolfe said: \"There is still much to be done but we are underway and look forward to working with all stakeholders.\"",
     "Russell Quirk, deputy leader of Essex County Council, said the funding was \"a welcome step forward in understanding how we can secure a bright future for the building\".",
+    "Shire Hall has been one of Chelmsford's best-known landmarks for more than two centuries. In October 1788 the county's magistrates condemned the old Tudor court houses at the top of the High Street as unfit for public business. County Surveyor John Johnson was asked to design a replacement, and an Act of Parliament in 1789 cleared the way.",
+    "The new hall opened in 1791, with a Portland stone front facing what is now Tindal Square. Three panels by the sculptor John Bacon, showing Justice, Wisdom and Mercy, sit between its Ionic columns. Johnson finished the job under his original estimate.",
+    "Inside, the ground floor held the courts and a corn market. Upstairs, the County Room hosted balls, concerts and county gatherings, and it is still described as the largest ballroom in Essex.",
+    "The building has seen tragedy too. In February 1856 a staircase gave way as crowds pushed in for the trial of five poachers accused of murder. A youth was killed and four other people were seriously injured.",
+    "Shire Hall was listed Grade II* in 1949. It served as the county's court for more than 220 years, until the last courts moved to New Street in 2012.",
+    "It has stood largely empty since. A BBC investigation in 2023 found that looking after the empty building had cost taxpayers almost £1m. Developer Aquila's plan to turn it into shops and offices was refused by Chelmsford City Council in 2022, over the harm it would do to the historic interior.",
     "The trust says it will ask local people and organisations for their ideas as its plans take shape. Updates are on its website, essexshirehall.co.uk."
    ],
    "points": [
@@ -50,10 +55,26 @@
     {
      "name": "The Georgian Group (2022 refusal)",
      "url": "https://georgiangroup.org.uk/2025/01/08/the-georgian-groups-2024-top-10-heritage-at-risk-list-revealed/"
+    },
+    {
+     "name": "Chelmsford City Council: Shire Hall history",
+     "url": "https://www.chelmsford.gov.uk/leisure-theatres-and-museums/blue-plaques-information-boards-and-public-art/historical-information-boards-in-chelmsford/shire-hall"
+    },
+    {
+     "name": "Historic England list entry",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1141328"
+    },
+    {
+     "name": "Essex Record Office: Shire Hall past, present and future",
+     "url": "https://www.essexrecordofficeblog.co.uk/?p=985"
+    },
+    {
+     "name": "Yellow Advertiser (2023 cost)",
+     "url": "https://yellowad.co.uk/shire-hall-may-be-handed-over-to-charitable-trust/"
     }
    ],
    "researched": true,
-   "researchNote": "Owner-approved, triple checked 29 Nov 2026: grant figures and quotes from the trust's news page; Quirk's role confirmed (Reform deputy leader since May 2026); planning application 7 May 2026 (BBC/LDRS) and £8.7m (Essex Chronicle); ECC ownership and lease offer (ECC Dec 2024, trust site); 2022 refusal (Georgian Group). Grant date not published: on or after 28 Sept 2026. Planning portal could not be read.",
+   "researchNote": "Owner-approved, triple checked 29 Nov 2026: grant figures and quotes from the trust's news page; Quirk's role confirmed (Reform deputy leader since May 2026); planning application 7 May 2026 (BBC/LDRS) and £8.7m (Essex Chronicle); ECC ownership and lease offer (ECC Dec 2024, trust site); 2022 refusal (Georgian Group). Grant date not published: on or after 28 Sept 2026. Planning portal could not be read. History (owner asked 18:46 for a full historical account, triple checked): 1788 condemnation and Johnson commission (Essex Record Office, Chelmsford City Council); 1789 Act (Wikipedia, Johnson plaque record); 1791 opening, Portland stone, Bacon's Justice/Wisdom/Mercy (Historic England, Chelmsford City Council, Essex Record Office); under estimate (Chelmsford City Council, Britain from Above); courts and corn market (Wikipedia, Chelmsford City Council, Essex Record Office); County Room largest ballroom in Essex (Chelmsford City Council, Britain from Above); 1856 staircase collapse (Wikipedia/Essex Standard, Chelmsford City Council, Britain from Above); Grade II* 1949 (Historic England, Wikipedia); 220+ years and New Street 2012 (Chelmsford City Council, Georgian Group, Wikipedia); almost £1m cost (BBC via Yellow Advertiser, BBC/LDRS May 2026, Wikipedia). Left out single-source details (the £14,000 cost, the 1887 clock, 1889 council meetings).",
    "desk": "owner",
    "time": "2026-11-30T06:00:00Z"
   }
