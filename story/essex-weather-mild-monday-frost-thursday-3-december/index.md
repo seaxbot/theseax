@@ -16,7 +16,7 @@ Essex turns much milder from Monday 30 November. The Met Office forecasts daytim
 
 ## Sunday
 
-Sunday looks calmer than Saturday. Chelmsford has a 40% chance of a shower around dawn, then sunshine and a high of 10C, with gusts of only about 16mph.
+Sunday was calmer than Saturday in Chelmsford, with sunshine, a high of 10C and gusts of only about 16mph. The Met Office expects a low of about 5C there overnight before the milder air arrives.
 
 ## Mild, then cold
 
@@ -24,7 +24,7 @@ Monday and Tuesday are mild but changeable. Light rain is forecast on Tuesday, w
 
 Thursday is forecast to be sunny but cold, with a high of 9C and a low of 1C in Chelmsford. Friday 4 December looks colder still. The Met Office now expects a low of 0C in Chelmsford, cold enough for frost in places, and a high of only 6C. The weekend after stays cold and cloudy.
 
-No Met Office weather warnings were shown for Chelmsford when the forecast was checked early on Sunday morning.
+No Met Office weather warnings were shown for Chelmsford when the forecast was checked on Sunday evening.
 
 ## Sources
 

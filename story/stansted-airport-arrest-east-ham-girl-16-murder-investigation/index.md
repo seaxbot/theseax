@@ -37,6 +37,8 @@ Police are asking anyone with footage or information to come forward, saying eve
 - [The Standard](https://www.standard.co.uk/news/uk/stansted-airport-metropolitan-police-police-east-ham-london-b1306819.html)
 - [Daily Mail](https://www.dailymail.com/news/article-16328851/Girl-dead-London-man-arrested-murder-Stansted-airport.html)
 - [Greatest Hits Radio Essex](https://hellorayo.co.uk/greatest-hits/essex/news/murder-investigation-launched-newham-death-of-teenage-girl)
+- [The Telegraph (via Yahoo News)](https://www.yahoo.com/news/us/articles/man-arrested-stansted-airport-charged-141152018.html)
+- [LBC](https://www.lbc.co.uk/article/man-charged-murder-east-london-5Hjdnh9_2/)
 
 ---
 Story page: https://theseax.com/story/stansted-airport-arrest-east-ham-girl-16-murder-investigation/

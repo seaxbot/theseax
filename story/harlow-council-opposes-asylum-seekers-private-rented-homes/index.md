@@ -39,6 +39,7 @@ Mr Vince replied on Thursday evening in a statement published by Your Harlow. He
 - [Harlow Council: Redstone House, October 2025](https://www.harlow.gov.uk/news/leader-residents-back-me-fight-government-over-redstone-house)
 - [Harlow Council: leader's statement, October 2025](https://www.harlow.gov.uk/news/council-leader-declares-fight-government-everything-we-have-government-propose-use-redstone)
 - [Your Harlow: Endeavour House plan stopped, October 2025](https://www.yourharlow.com/2025/10/08/council-leader-dan-swords-defiant-the-facts-are-absolutely-clear-the-government-is-seeking-to-place-204-asylum-seekers-in-harlow-and-the-action-we-have-taken-has-stopped-that-plan/)
+- [Your Harlow (Reform UK Harlow statement)](https://www.yourharlow.com/2026/11/29/reform-uk-harlow-no-surprise-the-home-office-seeks-to-house-asylum-seekers-here/)
 
 ---
 Story page: https://theseax.com/story/harlow-council-opposes-asylum-seekers-private-rented-homes/
