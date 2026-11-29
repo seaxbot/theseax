@@ -56,6 +56,43 @@ def main():
             "prev7": block(end - timedelta(days=13), end - timedelta(days=7)),
             "last28": block(end - timedelta(days=27), end),
             "prev28": block(end - timedelta(days=55), end - timedelta(days=28))}
+    s28, e28 = end - timedelta(days=27), end
+    for name, dims, lim in (("pageQueries", ("page", "query"), 400), ("deviceQueries", ("device", "query"), 300),
+                            ("devicePages", ("device", "page"), 200)):
+        try:
+            data[name] = query(s28, e28, dims, lim)
+        except Exception as e:
+            data[name + "Error"] = str(e)[:300]
+    # Is Google indexing the pages? Ask it about the front page, standing pages and the newest and most-shown stories.
+    try:
+        urls = ["https://theseax.com/", "https://theseax.com/news/", "https://theseax.com/investigates/",
+                "https://theseax.com/about/", "https://theseax.com/chelmsford/"]
+        urls += [r["page"] for r in (data["last28"].get("pages") or [])[:5] if r.get("page") not in urls]
+        try:
+            ed = json.load(open("edition.json"))
+            newest = sorted(ed.get("stories", []), key=lambda x: x.get("time", ""), reverse=True)
+            urls += ["https://theseax.com/story/%s/" % x["id"] for x in newest[:6]]
+            older = [x for x in newest if x.get("time", "") < (today - timedelta(days=3)).isoformat()]
+            urls += ["https://theseax.com/story/%s/" % x["id"] for x in older[:6]]
+        except Exception as e:
+            data["inspectListError"] = str(e)[:200]
+        out = []
+        for u in urls[:24]:
+            try:
+                req = urllib.request.Request("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+                                             data=json.dumps({"inspectionUrl": u, "siteUrl": SITE}).encode(),
+                                             headers={"Authorization": "Bearer " + TOKEN, "Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    i = json.load(r).get("inspectionResult", {}).get("indexStatusResult", {})
+                out.append({"url": u, "verdict": i.get("verdict"), "coverage": i.get("coverageState"),
+                            "lastCrawl": i.get("lastCrawlTime"), "fetch": i.get("pageFetchState"),
+                            "robots": i.get("robotsTxtState"), "googleCanonical": i.get("googleCanonical"),
+                            "userCanonical": i.get("userCanonical"), "crawledAs": i.get("crawledAs")})
+            except Exception as e:
+                out.append({"url": u, "error": str(e)[:200]})
+        data["inspected"] = out
+    except Exception as e:
+        data["inspectError"] = str(e)[:300]
     try:
         data["sitemaps"] = [{"path": s.get("path"), "lastDownloaded": s.get("lastDownloaded"), "errors": s.get("errors"),
                              "warnings": s.get("warnings"), "isPending": s.get("isPending"),
