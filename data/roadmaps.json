@@ -258,6 +258,10 @@
   "none": "no road named",
   "sig": "[[], \"Clacton-on-Sea\", null]"
  },
+ "colchester-500-homes-forecast-2026-27-housing-target": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
  "colchester-b-and-m-st-johns-walk-former-wilko-opening": {
   "none": "St John's Walk not found in the map data",
   "sig": "[[\"St John's Walk\"], \"Colchester\", null]"
@@ -296,6 +300,17 @@
  "colchester-edward-mortimer-atlantic-row-oardinary-crew": {
   "none": "no road called Toughest Row near Colchester",
   "sig": "[[\"Toughest Row\"], \"Colchester\", null]"
+ },
+ "colchester-institute-4m-construction-workshop-plans": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-11-29T18:45:58Z",
+  "road": "Sheepen Road",
+  "sig": "[[\"Sheepen Road\"], \"Colchester\", null]",
+  "src": "/img/maps/colchester-institute-4m-construction-workshop-plans.svg",
+  "town": "Colchester",
+  "w": 1200
  },
  "colchester-leisure-world-rebuild-ruled-out-cabinet-2-december": {
   "after": 0,
