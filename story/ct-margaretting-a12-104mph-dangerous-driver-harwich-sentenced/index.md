@@ -2,12 +2,11 @@
 
 **A Harwich man caught at 104mph on the A12 has been banned from driving for a year. He must also do 140 hours of unpaid work.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Margaretting, Essex, England. Published: Saturday 28 November 2026, 13:45 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Margaretting, Essex, England. Published: Saturday 28 November 2026, 13:45 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
 - Speed: 104mph on the A12 southbound at Margaretting
-- Sentence: 140 hours of unpaid work and a 12-month ban
 - Must pass an extended driving test
 
 ## The story
