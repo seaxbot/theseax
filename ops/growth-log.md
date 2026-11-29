@@ -42,6 +42,6 @@ Newest entries at the bottom of each section. Rules for this file are in ops/gro
 - **Held or failed:** Bathing water ratings could not go in the news diary because the diary needs a date and none is published.
 - **Next:** see ops/growth-backlog.md items 1 to 3.
 - **Scheduled:** the desk now runs Monday, Wednesday and Friday at 10:43 UK time (created 29 Nov 00:27; first run Mon 30 Nov). It runs in the cloud, so it cannot use the browser on the owner's computer: speed is judged with tools/pagecheck.py unless a browser is reachable.
-- **Needs you:** Search Console access; ADMIRALTY key; sender address for outreach.
+- **Needs you:** ADMIRALTY key; sender address for outreach. (Search Console access set up 29 Nov 2026: Google Cloud project seax-search-stats under theseaxessex@gmail.com, service account gsc-reader with no project roles, trusted only from seaxbot/theseax main, Restricted user in Search Console. To switch it off: remove gsc-reader under Search Console, Settings, Users and permissions.)
 - finished
 
