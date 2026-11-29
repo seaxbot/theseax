@@ -1,10 +1,10 @@
 [
  {
-  "uid": "urn:uuid:aa955aa7-0853-5009-82ee-e2e1ca5ca3a1",
-  "updateDate": "2026-11-29T17:02:39Z",
-  "titleText": "The Seax evening update, Sunday 29 November",
+  "uid": "urn:uuid:64a64f5b-760d-5169-9016-2db2893495c3",
+  "updateDate": "2026-11-29T23:05:50Z",
+  "titleText": "The Seax overnight bulletin",
   "mainText": "",
-  "streamUrl": "https://theseax.com/audio/bulletin-2026-11-29-pm.mp3",
+  "streamUrl": "https://theseax.com/audio/bulletin-2026-11-29-night.mp3",
   "redirectionUrl": "https://theseax.com/"
  }
 ]
