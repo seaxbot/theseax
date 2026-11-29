@@ -3676,7 +3676,7 @@ def patch_index(latest_briefing, ed=None):
         L = (ed or {}).get("lead") or {}
         lit = next((x for x in ((ed or {}).get("stories") or []) if isinstance(x, dict) and x.get("id") == L.get("id")), None) if L.get("id") else None
         pp = portrait_of(lit) if lit else None
-        if lit and pp and pp.get("wide") and not pp.get("whole") and slug_ok(lit.get("id")):
+        if lit and slug_ok(lit.get("id")):   # 29 Nov 2026: every desk-set lead gets its text; the picture only when it has its own wide photo
             ts = max([d for d in (parse_t(lit.get("time")), parse_t(lit.get("updated"))) if d] or [NOW - timedelta(days=9)])
             ou = parse_t(L.get("ownerUntil"))
             if NOW - ts < timedelta(hours=30) or (ou and NOW < ou):
@@ -3689,9 +3689,11 @@ def patch_index(latest_briefing, ed=None):
                              f'<h2><a href="{href}">{E(lit["headline"])}</a></h2><p class="lp-stand">{E(lit.get("summary") or "")}</p>'
                              + (('<ul class="lp-pts">' + "".join(f"<li>{E(x)}</li>" for x in pts) + "</ul>") if pts else "")
                              + f'<div class="lp-meta"><a class="lp-read" href="{href}">Read the story</a></div></div>'
-                             f'<a class="lp-map" data-static="{E(lit["id"])}" href="{href}" style="--c:{E(col)}" aria-label="Photo: {E(lit["headline"])}">'
-                             f'<svg class="emap wxart townphoto" width="100%" height="100%" role="img" aria-label="{E(pp.get("label") or "File photo")} of {E(pp.get("name") or "")}" style="background:#222">'
-                             f'<image href="{E(pp["wide"])}?v=1" x="0" y="0" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"/></svg></a>')
+                             + (f'<a class="lp-map" data-static="{E(lit["id"])}" href="{href}" style="--c:{E(col)}" aria-label="Photo: {E(lit["headline"])}">'
+                                f'<svg class="emap wxart townphoto" width="100%" height="100%" role="img" aria-label="{E(pp.get("label") or "File photo")} of {E(pp.get("name") or "")}" style="background:#222">'
+                                f'<image href="{E(pp["wide"])}?v=1" x="0" y="0" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"/></svg></a>'
+                                if pp and pp.get("wide") and not pp.get("whole") else
+                                f'<a class="lp-map" href="{href}" style="--c:{E(col)}" aria-label="{E(lit["headline"])}"></a>'))
     except Exception:
         lead_html = ""
     try:
