@@ -33,6 +33,7 @@ The council's Place Overview and Scrutiny Committee will look at the findings on
 
 - [Southend-on-Sea City Council](https://www.southend.gov.uk/news/article/3637/more-than-2-600-residents-engage-in-southchurch-library-review-as-four-options-remain-under-consideration)
 - [Southend-on-Sea City Council (cabinet agrees next steps)](https://www.southend.gov.uk/news/article/3547/council-confirms-commitment-to-library-services-as-cabinet-agrees-next-steps-for-southchurch-library)
+- [BBC News (Local Democracy Reporting Service, via Yahoo)](https://www.yahoo.com/news/us/articles/hundreds-people-oppose-library-move-121147790.html)
 
 ---
 Story page: https://theseax.com/story/southend-southchurch-library-review-2600-responses-four-options/

@@ -2,7 +2,7 @@
 
 **A heritage lottery grant will fund a study into how the landmark can reopen. It has stood empty since 2012.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Tindal Square, Essex, England. Published: Monday 30 November 2026, 06:00 (UK time). Section: Courts. Topic: History.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Tindal Square, Essex, England. Published: Monday 30 November 2026, 06:00 (UK time). Section: News. Topic: History.
 
 ## Key points
 

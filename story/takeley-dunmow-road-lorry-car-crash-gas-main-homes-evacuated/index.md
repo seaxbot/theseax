@@ -2,7 +2,7 @@
 
 **The B1256 Dunmow Road is open again after a lorry and car collided and damaged a gas main. Two people went to hospital.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Takeley, Dunmow Road, Essex, England. Published: Monday 30 November 2026, 11:49 (UK time). Section: Courts. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Takeley, Dunmow Road, Essex, England. Published: Monday 30 November 2026, 11:49 (UK time). Section: News. Topic: Transport.
 
 ## Key points
 

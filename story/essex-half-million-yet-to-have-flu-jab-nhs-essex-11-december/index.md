@@ -2,7 +2,7 @@
 
 **NHS Essex wants eligible people vaccinated by 11 December, as national figures show flu admissions up almost 80% in a week.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Monday 30 November 2026, 17:25 (UK time). Section: Courts. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Monday 30 November 2026, 17:25 (UK time). Section: News. Topic: Health.
 
 ## Key points
 
