@@ -2589,5 +2589,24 @@
   "source": "https://www.tendringdc.gov.uk/",
   "plainCaption": "The new mural on Clacton seafront. Picture: Tendring District Council",
   "addedBy": "owner, 30 Nov 2026 10:37 (TDC's own pictures from its release)"
+ },
+ {
+  "ids": [
+   "harlow-latton-priory-1340-homes-appeal-inquiry-opens"
+  ],
+  "match": "\\bLatton Priory\\b",
+  "notMatch": "\\b(missing|died|death|dead|crash\\w*|police|arrest\\w*|court)\\b",
+  "whole": true,
+  "name": "The masterplan for the Latton Priory development south of Harlow",
+  "label": "Masterplan",
+  "wide": "/img/people/latton-priory-masterplan-wide.jpg",
+  "og": "/img/people/latton-priory-masterplan-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "The masterplan for the Latton Priory site, from the planning application",
+  "addedBy": "owner, 30 Nov 2026 10:44 (\"Use this pic for Latton Priory story\"; also future Latton Priory development stories)"
  }
 ]
