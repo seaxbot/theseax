@@ -2664,5 +2664,21 @@
   "provider": "Himly",
   "plainCaption": "The land at Solby Wood Farm, Daws Heath. Picture: Himly, from the planning documents",
   "addedBy": "owner, 30 Nov 2026 17:48 (picture from the developer's EIA screening document on the planning file)"
+ },
+ {
+  "ids": [
+   "broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis"
+  ],
+  "name": "The entrance to Broomfield Hospital, Chelmsford",
+  "label": "Picture",
+  "wide": "/img/people/broomfield-hospital-entrance-wide.jpg",
+  "og": "/img/people/broomfield-hospital-entrance-og.jpg",
+  "creator": "Peter Stack",
+  "provider": "Geograph / Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.geograph.org.uk/photo/2240850",
+  "plainCaption": "Broomfield Hospital, Chelmsford. Picture: Peter Stack, CC BY-SA 2.0",
+  "addedBy": "owner, 30 Nov 2026 17:55 (Wikipedia infobox photo of Broomfield Hospital for the CQC prosecution story)"
  }
 ]
