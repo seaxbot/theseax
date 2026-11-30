@@ -2,7 +2,7 @@
 
 **A heritage lottery grant will fund a study into how the landmark can reopen. It has stood empty since 2012.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Tindal Square, Essex, England. Published: Monday 30 November 2026, 06:00 (UK time). Section: News. Topic: History.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Tindal Square, Essex, England. Published: Monday 30 November 2026, 06:00 (UK time). Section: Courts. Topic: History.
 
 ## Key points
 
@@ -13,13 +13,19 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 The Essex Shire Hall Trust is the charity working to bring the Grade II* listed building in Tindal Square back into public use. It has been awarded £150,800 by the National Lottery Heritage Fund. The money covers most of a £170,800 study into the building's future.
 
-The study will pay for specialist advice, research and public consultation. It will work out what the restoration would cost, how it could be funded and how the building could pay its way in the long term. It will also review the plans the trust has already put in for planning permission.
+The trust told The Seax it learned of the award in September. It finished the formal process of accepting the grant last week.
 
-Those plans were lodged with Chelmsford City Council in May. They set out an £8.7m scheme to restore every floor for restaurants, offices, heritage spaces and filming. No decision has been reported.
+The study will pay for specialist advice, research and public consultation. It will work out what the restoration would cost, how it could be funded and how the building could pay its way in the long term. The trust expects it to be finished by autumn 2027.
+
+Those plans were lodged with Chelmsford City Council in May. They set out an £8.7m scheme to restore every floor for restaurants, offices, heritage spaces and filming. The applications, references 26/00598/FUL and 26/00599/LBC for listed building consent, are still being considered, and the trust says a decision is expected soon.
+
+The trust said it could not yet say whether the study would change the scheme or its cost, but any recommendations would be taken into account.
 
 Essex County Council owns Shire Hall. It has agreed in principle to give the trust a long lease once planning consent is in place.
 
 Trust chairman Howard Rolfe said: "There is still much to be done but we are underway and look forward to working with all stakeholders."
+
+Mr Rolfe joined the trust's board in April and was elected chairman in September, following the death earlier this year of the former chairman, Malcolm Noble.
 
 Russell Quirk, deputy leader of Essex County Council, said the funding was "a welcome step forward in understanding how we can secure a bright future for the building".
 
@@ -35,7 +41,7 @@ Shire Hall was listed Grade II* in 1949. It served as the county's court for mor
 
 It has stood largely empty since. A BBC investigation in 2023 found that looking after the empty building had cost taxpayers almost £1m. Developer Aquila's plan to turn it into shops and offices was refused by Chelmsford City Council in 2022, over the harm it would do to the historic interior.
 
-The trust says it will ask local people and organisations for their ideas as its plans take shape. Updates are on its website, essexshirehall.co.uk.
+Public consultation is expected in the first half of 2027. The trust says it will include surveys, workshops and talks with residents, community groups and businesses. Details will appear on its website, essexshirehall.co.uk, and its social media, and people can sign up there for updates.
 
 ## Sources
 
