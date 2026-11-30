@@ -2,7 +2,7 @@
 """Owner, 30 Nov 2026 18:22: change the Broomfield lead headline at 22:00 for overnight. Keeps it as the lead."""
 import json, subprocess, datetime, os, sys
 ID = "broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis"
-NEW = "Broomfield Hospital trust in court this week over sepsis deaths of two girls"
+NEW = "Broomfield trust in court this week over care of two girls who died of sepsis"
 subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True)
 subprocess.run(["git", "reset", "-q", "--hard", "origin/main"], check=True)
 base = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
