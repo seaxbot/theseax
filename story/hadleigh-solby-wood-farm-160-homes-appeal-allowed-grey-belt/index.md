@@ -1,8 +1,8 @@
-# Castle Point council 'very disappointed' as 160 homes approved at Hadleigh farm
+# Castle Point council 'very disappointed' as 160 homes approved at Daws Heath farm
 
 **The council blames a 'seismic shift' in national policy after an inspector allowed homes on green belt land at Solby Wood Farm.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Hadleigh, Daws Heath, Essex, England. Published: Monday 30 November 2026, 14:55 (UK time). Section: Courts. Topic: Property.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Daws Heath, Solby Wood Farm, Essex, England. Published: Monday 30 November 2026, 14:55 (UK time). Section: Courts. Topic: Property.
 
 ## Key points
 
@@ -13,7 +13,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Had
 
 ## The story
 
-Castle Point Borough Council says it is "very disappointed" after a government planning inspector approved up to 160 homes on green belt farmland at Solby Wood Farm, off Daws Heath Road in Hadleigh.
+Castle Point Borough Council says it is "very disappointed" after a government planning inspector approved up to 160 homes on green belt farmland at Solby Wood Farm, off Daws Heath Road, Daws Heath.
 
 Responding on Monday 30 November, deputy leader Councillor Warren Gibson blamed what he called a "seismic shift" in national planning policy. He said reclassifying protected green belt as "grey belt" was frustrating the council's efforts to protect it from speculative housing.
 
