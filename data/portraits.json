@@ -2573,5 +2573,21 @@
   "plainCaption": "George Dennis. Picture: Essex Police",
   "addedBy": "owner, 30 Nov 2026 10:26 (family photo released by Essex Police)",
   "whole": true
+ },
+ {
+  "ids": [
+   "clacton-seafront-mural-flipping-zombies-marine-parade-micro-venue"
+  ],
+  "name": "The new mural on the hoarding at Clacton seafront",
+  "label": "Picture",
+  "wide": "/img/people/clacton-seafront-mural-tdc-wide.jpg",
+  "og": "/img/people/clacton-seafront-mural-tdc-og.jpg",
+  "creator": "Tendring District Council",
+  "provider": "Tendring District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.tendringdc.gov.uk/",
+  "plainCaption": "The new mural on Clacton seafront. Picture: Tendring District Council",
+  "addedBy": "owner, 30 Nov 2026 10:37 (TDC's own pictures from its release)"
  }
 ]
