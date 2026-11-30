@@ -235,6 +235,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "chelmsford-shire-hall-150800-heritage-lottery-grant-study": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-11-30T06:00:32Z",
+  "road": "Tindal Square",
+  "sig": "[[\"Tindal Square\"], \"Chelmsford\", null]",
+  "src": "/img/maps/chelmsford-shire-hall-150800-heritage-lottery-grant-study.svg",
+  "town": "Chelmsford",
+  "w": 1200
+ },
  "christmas-in-essex-guide-seax-festive-events": {
   "none": "no road named",
   "sig": "[[], null, null]"
