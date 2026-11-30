@@ -7,6 +7,21 @@ env = dict(os.environ, SEAX_NO_BRIEFING="1")
 def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True, env=env, timeout=600)
     print(r.stdout[-1500:]); print(r.stderr[-800:], file=sys.stderr); return r
+# Picture swap at publish time (owner: "pic of Marie Goldman" from 07:00): put her portrait entry first so it wins
+# over the older Basildon Hospital entry pinned to this story id.
+P = json.load(open("data/portraits.json"))
+gi = next((i for i, e in enumerate(P) if "marie-goldman-mp-wide" in e.get("wide", "")), None)
+if gi is None: sys.exit("ALERT: Marie Goldman picture entry missing")
+if gi != 0:
+    P.insert(0, P.pop(gi))
+    for e in P[1:]:
+        if ID in (e.get("ids") or []): e["ids"] = [x for x in e["ids"] if x != ID]
+    json.dump(P, open("data/portraits.json", "w"), ensure_ascii=False, indent=1)
+    subprocess.run(["git", "add", "data/portraits.json"])
+    subprocess.run(["git", "-c", "user.name=The Seax", "-c", "user.email=theseaxessex@gmail.com", "commit", "-q", "-m", "Marie Goldman picture for the gas and air story (owner, scheduled 07:00)"])
+    for _ in range(3):
+        if subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"]).returncode == 0 and subprocess.run(["git", "push", "-q", "origin", "HEAD:main"]).returncode == 0: break
+    else: sys.exit("STOP: picture push failed")
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 ed = json.load(open("edition.json"))
 live = next((x for k in ("stories", "courts", "official") for x in ed.get(k, []) if x.get("id") == ID), None)
