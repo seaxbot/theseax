@@ -20,11 +20,5 @@ live = next((x for x in ed["stories"] if x["id"] == ID), None)
 if not live: sys.exit("STOP: story not in edition after publish")
 if len(live.get("body") or []) != len(s["items"][0]["body"]):
     print("ALERT: the published story was shortened (%d of %d paragraphs). Tell the owner." % (len(live.get("body") or []), len(s["items"][0]["body"])))
-# Not the lead (owner, 30 Nov 2026 08:50: "don't lead with it but put it near top"): first slot under the lead.
-if (ed.get("lead") or {}).get("id") == ID:
-    sys.exit("ALERT: the feature is the lead; the owner asked for it not to lead")
-if (ed.get("front") or [None])[0] == ID: sys.exit("FRONT SET (already)")
-ed["front"] = [ID] + [x for x in ed.get("front", []) if x != ID]
-json.dump(ed, open("/tmp/lumina-ed.json", "w"), ensure_ascii=False, indent=1)
-r = run(["python3", "tools/publish.py", "--edition", "/tmp/lumina-ed.json", "--base", base])
-print("FRONT SET" if "PUSHED" in r.stdout else "STOP: front slot not set")
+# Owner 30 Nov 2026 11:56 ("should be it's own box"): it shows in the Competition box (data/competition.json), not a front slot.
+print("PUBLISHED")
