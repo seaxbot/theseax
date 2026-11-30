@@ -1099,6 +1099,10 @@
   "none": "no road named",
   "sig": "[[], \"Broomfield\", null]"
  },
+ "witham-speed-checks-61-offences-one-day-viola-road-hatfield-road": {
+  "none": "3 different roads called Gershwin Boulevard near Witham: not sure which",
+  "sig": "[[\"Viola Road\", \"Newlands Road\", \"Gershwin Boulevard\", \"Hatfield Road\"], \"Witham\", null]"
+ },
  "wivenhoe-cadent-gas-pipe-drop-in-26-november": {
   "after": 0,
   "h": 750,
