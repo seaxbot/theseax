@@ -2120,7 +2120,9 @@ def own_banner(it):
     """Banner for The Seax's own journalism (owner, 20 Nov 2026): "Seax Analysis" on our data stories, "Seax Investigates"
     on other original reporting, with a small moving icon to mark it out (bars growing; a magnifying glass searching),
     still for readers who ask for reduced motion. Styled inline so it needs no change to the shared stylesheet."""
-    if not it.get("original"):
+    if not it.get("original") or it.get("original") == "weekly":
+        # weekly pieces (week ahead, week in Essex, weekend travel, things to do) are our own writing but not
+        # investigations: no banner (owner, 30 Nov 2026: "Week ahead stories are not Seax Investigates")
         return ""
     inv = it.get("original") != "data"
     return ('<style>' + OWN_CSS + '</style><div class="ownban" style="display:inline-flex;margin:0 0 12px;font-family:inherit;line-height:1;border-radius:3px;overflow:hidden">'
