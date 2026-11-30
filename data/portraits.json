@@ -2563,14 +2563,15 @@
   ],
   "name": "George Dennis, 11, in his Tottenham Hotspur kit",
   "label": "Picture",
-  "wide": "/img/people/george-dennis-ongar-wide.jpg",
-  "og": "/img/people/george-dennis-ongar-og.jpg",
+  "wide": "/img/people/george-dennis-ongar-whole-wide.jpg",
+  "og": "/img/people/george-dennis-ongar-whole-og.jpg",
   "creator": "Essex Police",
   "provider": "Essex Police",
   "license": "",
   "licenseUrl": "",
   "source": "",
   "plainCaption": "George Dennis. Picture: Essex Police",
-  "addedBy": "owner, 30 Nov 2026 10:26 (family photo released by Essex Police)"
+  "addedBy": "owner, 30 Nov 2026 10:26 (family photo released by Essex Police)",
+  "whole": true
  }
 ]
