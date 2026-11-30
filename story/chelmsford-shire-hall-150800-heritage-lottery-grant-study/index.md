@@ -1,4 +1,4 @@
-# Chelmsford's Shire Hall gets £150,800 lottery boost towards reopening
+# Chelmsford's Shire Hall gets £150,000 lottery boost towards reopening
 
 **A heritage lottery grant will fund a study into how the landmark can reopen. It has stood empty since 2012.**
 
