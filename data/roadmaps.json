@@ -265,6 +265,10 @@
   "town": "Clacton-on-Sea",
   "w": 1200
  },
+ "clacton-replacement-christmas-tree-town-square-2026": {
+  "none": "no road called Town Square near Clacton-on-Sea",
+  "sig": "[[\"Town Square\"], \"Clacton-on-Sea\", null]"
+ },
  "clacton-seafront-mural-flipping-zombies-marine-parade-micro-venue": {
   "none": "no road called Marine Parade near Clacton",
   "sig": "[[\"Marine Parade\"], \"Clacton\", null]"
@@ -1004,6 +1008,10 @@
   "src": "/img/maps/stanway-dyers-heath-road-closures-fiveways-roundabout-december.svg",
   "town": "Colchester",
   "w": 1200
+ },
+ "takeley-dunmow-road-lorry-car-crash-gas-main-homes-evacuated": {
+  "none": "roads called Dunmow Road far apart near Dunmow: not sure which",
+  "sig": "[[\"Dunmow Road\"], \"Dunmow\", null]"
  },
  "tendring-55-recycling-banks-removed-december-january": {
   "none": "no road named",
