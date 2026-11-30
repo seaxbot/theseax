@@ -1,17 +1,19 @@
-# Takeley homes evacuated after lorry crash ruptures gas main
+# Takeley road reopens after lorry crash ruptured gas main
 
-**Homes near the Four Ashes junction were cleared after a car and a lorry collided on Dunmow Road. Two people went to hospital.**
+**The B1256 Dunmow Road is open again after a lorry and car collided and damaged a gas main. Two people went to hospital.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Takeley, Dunmow Road, Essex, England. Published: Monday 30 November 2026, 11:49 (UK time). Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Takeley, Dunmow Road, Essex, England. Published: Monday 30 November 2026, 11:49 (UK time). Section: Courts. Topic: Transport.
 
 ## Key points
 
-- Air ambulance and a hazardous area team attended
-- Drivers told to avoid the area and check before travelling
+- Road cleared by mid-afternoon, Essex Highways said
+- Homes near Four Ashes were evacuated during the incident
 
 ## The story
 
-A lorry ended up in the front garden of a family home in Brewers End, Takeley, after colliding with a car on Dunmow Road. Essex Police said the crash was reported at about 8.40am on Monday 30 November. It ruptured a gas main, and firefighters evacuated nearby homes inside a 100m cordon.
+The B1256 Dunmow Road at Takeley has reopened after Monday morning's crash. Essex County Council's Essex Travel News account posted at 2.34pm that the road was clear. It had been closed in both directions between the M11 junction 8 roundabout and Takeley Four Ashes.
+
+The crash left a lorry in the front garden of a family home in Brewers End, Takeley, after colliding with a car on Dunmow Road. Essex Police said the crash was reported at about 8.40am on Monday 30 November. It ruptured a gas main, and firefighters evacuated nearby homes inside a 100m cordon.
 
 East of England Ambulance Service said two patients were taken to Princess Alexandra Hospital. Police reported no serious injuries, and the road stayed closed while Cadent and UK Power Networks worked at the scene, the Bishop's Stortford Independent reported.
 
