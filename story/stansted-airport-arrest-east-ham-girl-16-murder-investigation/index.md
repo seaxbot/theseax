@@ -1,18 +1,18 @@
-# Stansted arrest: man accused of murdering East Ham girl due in court
+# Stansted arrest: man accused of East Ham girl's murder remanded in custody
 
-**Milon Matubber, 48, of Newham, is charged with the murder of Wania Islam, 16. She died at a home in East Ham.**
+**Milon Matubber, 48, of Newham, is charged with murdering Wania Islam, 16, in East Ham. He appeared before magistrates on 30 November.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 28 November 2026, 14:05 (UK time). Updated: Sunday 29 November 2026, 13:52. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 28 November 2026, 14:05 (UK time). Updated: Monday 30 November 2026, 11:45. Section: News. Topic: Police.
 
 ## Key points
 
-- Arrested at Stansted Airport on Friday evening
-- Met Homicide Command is leading the inquiry
+- Charged by the Metropolitan Police on Sunday 29 November
+- Old Bailey plea hearing set for 4 January
 - Appeal line: 101, quoting CAD 4208/27NOV
 
 ## The story
 
-Milon Matubber, 48, of Grosvenor Gardens, Newham, was charged on Sunday 29 November with the murder of 16-year-old Wania Islam, the Metropolitan Police said. He is due to appear at Ealing Magistrates' Court on Monday 30 November.
+Milon Matubber, 48, of Grosvenor Gardens, Newham, appeared at Ealing Magistrates' Court on Monday 30 November charged with the murder of 16-year-old Wania Islam, the Evening Standard reported. He spoke only to confirm his name, date of birth and address, and was not asked to enter a plea. He was remanded in custody, and the case was sent to the Old Bailey for a hearing on Wednesday 2 December, with a plea hearing set for 4 January.
 
 He was arrested at Stansted Airport on the evening of Friday 27 November. Earlier that day, at about 3.40pm, officers and the London Ambulance Service were called to a home in Grosvenor Gardens, East Ham, after reports of concern for the welfare of a teenage girl. Wania was pronounced dead at the scene.
 
@@ -25,6 +25,7 @@ Police are asking anyone with footage or information to come forward, saying eve
 ## Sources
 
 - [Metropolitan Police](https://news.met.police.uk/news/man-due-in-court-following-newham-murder-515555)
+- [The Standard (via AOL)](https://www.aol.co.uk/articles/man-charged-murder-girl-16-114549000.html)
 - [Metropolitan Police (arrest)](https://news.met.police.uk/news/murder-investigation-launched-following-death-of-teenage-girl-in-newham-515549)
 - [ITV News](https://www.itv.com/news/2026-11-29/man-charged-with-murder-of-16-year-old-girl-in-newham)
 - [GB News](https://gbnews.com/news/stansted-man-charged-murdering-teenage-girl-london-news)
