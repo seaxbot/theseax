@@ -782,8 +782,10 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .cp-tag svg{width:16px;height:16px;animation:cpwob 2.4s ease-in-out infinite}
 @keyframes cpwob{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
 .cp-text h3{margin:0 0 10px;font-family:var(--serif);font-weight:800;font-size:clamp(24px,2.6vw,34px);line-height:1.08;letter-spacing:-.02em;color:#fff;text-wrap:balance}
-.cp-text p{margin:0 0 14px;font-size:16.5px;line-height:1.5;color:#efe6ff}
+.cp-text{font-family:var(--sans)}
+.cp-text p{margin:0 0 14px;font-weight:400;font-size:16.5px;line-height:1.5;color:#efe6ff}
 .cp-meta{font-size:13.5px;font-weight:700;color:#ffd666;margin:0 0 16px}
+.cp-collab{display:block;margin:14px 0 0;font-size:13.5px;font-weight:500;color:#e4d7ff}.cp-collab a{color:#ffd666;font-weight:700}
 .cp-go{display:inline-block;background:#ffd666;color:#2b1055;font-weight:800;padding:11px 18px;border-radius:999px}
 @media(max-width:760px){.cp-grid{grid-template-columns:1fr}.cp-band{padding:16px}}
 @media (prefers-reduced-motion:reduce){.cp-tag svg{animation:none}}
@@ -5297,7 +5299,7 @@ function renderComp(){
     <div class="cp-text"><span class="cp-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#c8102e" d="M3 10h18v4H3z"/><path fill="#e33a5a" d="M4 14h16v7H4z"/><path fill="#ffd666" d="M11 10h2v11h-2z"/><path fill="none" stroke="#c8102e" stroke-width="2" d="M12 10c-3-5-7-3-5 0m5 0c3-5 7-3 5 0"/></svg>${esc(c.tag || "Competition")}</span>
       <h3>${esc(c.headline || (s && s.headline) || "")}</h3>${c.dek ? `<p>${esc(c.dek)}</p>` : ""}
       ${c.closes ? `<div class="cp-meta">${esc(c.closes)}</div>` : ""}<span class="cp-go">${esc(c.cta || "Enter now")} →</span></div>
-  </a></div></div>`;
+  </a>${c.collab ? `<p class="cp-collab">${esc(c.collab)} <a href="mailto:${esc(c.collabEmail)}">${esc(c.collabEmail)}</a></p>` : ""}</div></div>`;
 }
 fetch("/data/competition.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(c => { CP = c; renderComp(); }).catch(() => {});
 setInterval(() => { try{ renderComp(); }catch(_){} }, 60000);
