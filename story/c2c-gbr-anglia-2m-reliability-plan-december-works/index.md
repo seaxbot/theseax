@@ -30,6 +30,7 @@ Martin Beable, chief operating officer at GBR Anglia, said: "We know saying 'sor
 
 - [Network Rail](https://www.networkrailmediacentre.co.uk/news/gbr-anglia-invests-gbp-2m-to-improve-reliability-on-c2c-route)
 - [c2c: Plan to boost reliability on Essex Thameside line in December](https://www.c2c-online.co.uk/media-centre/latest-news/plan-to-boost-reliability-on-essex-thameside-line-in-december/)
+- [The Standard](https://www.standard.co.uk/news/transport/essex-c2c-passengers-service-changes-gbr-anglia-christmas-b1307109.html)
 
 ---
 Story page: https://theseax.com/story/c2c-gbr-anglia-2m-reliability-plan-december-works/
