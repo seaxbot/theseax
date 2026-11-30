@@ -40,7 +40,10 @@ def repeats(it):
         w = words(p)
         if len(w) >= 2 and sum(x in top for x in w) / len(w) >= 0.75:
             probs.append(f'point {i + 1} only repeats the headline or summary: "{p}"')
-    return probs + headline_problems(h) + headline_parts(h, s, pts) + body_problems(it)
+    hp = headline_problems(h)
+    if it.get("ownerHeadline"):  # owner's exact wording (owner, 30 Nov 2026): his headline may run past the length limit
+        hp = [x for x in hp if not x.startswith("headline is ")]
+    return probs + hp + headline_parts(h, s, pts) + body_problems(it)
 
 # Headlines (owner's rule, 18 Nov 2026; ops/newsroom.md 3a vii): short, front-loaded, plain.
 HEADLINE_MAX = 80

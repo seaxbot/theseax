@@ -10,7 +10,7 @@
    "place": "Chelmsford and Basildon",
    "weight": 8,
    "icon": "health",
-   "headline": "Could Basildon gas and air issue put pressure on Broomfield? MP seeks answers",
+   "headline": "How will maternity services be impacted at Broomfield after gas and air issue at Basildon, MP asks",
    "summary": "Marie Goldman will ask NHS bosses whether more women will give birth at Broomfield, after Basildon stopped offering Entonox to protect staff.",
    "body": [
     "Chelmsford's MP, Marie Goldman, says she will seek assurances about what Basildon Hospital's decision to stop using gas and air means for maternity services at Broomfield Hospital.",
@@ -95,7 +95,8 @@
    "time": "2026-11-23T14:59:00Z",
    "desk": "owner",
    "researchNote": "24 Nov 2026 ~17:00: owner asked to update completely and make lead on the RCM's 24 Nov statement (read via search result text; quote from Robbie Turner kept short). Thursday 26 Nov start date and 'permanent solution' line from the trust's letter to staff as reported by the Daily Gazette (search result text). 17:20: owner asked for stronger copy on the new angle; rebuilt the top from more of the RCM statement (search result text: recent testing shows levels still unsafe, reps raised ventilation and leaking equipment, disappointed trust cut choice rather than invest, urges long-term solution with staff and reps, urgent investment) and the trust letter via Newsquest (specialist equipment, possible building works); October admission per RCM/Thompsons 13 Oct. 17:25 legal check (owner asked): every RCM line now matches the statement's wording and is attributed ('wasting years', 'still at risk' and 'admitted exposing staff' removed as stronger than the source; October payout stated as fact instead); trust letter wording matched ('advice', 'significant programme of building works'); trust's position kept (safe for families, October readings not over the limit); 16-month line attributed to BBC. No crime, court or named-individual allegations. 30 Nov 2026 19:07: owner asked to rework and top on Marie Goldman MP's Facebook post (screenshot supplied by owner, quoted verbatim) for 07:00 on 1 Dec; all earlier detail kept.",
-   "section": "stories"
+   "section": "stories",
+   "ownerHeadline": true
   }
  ]
 }
