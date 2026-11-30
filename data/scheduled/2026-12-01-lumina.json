@@ -1,0 +1,70 @@
+{
+ "publishAt": "2026-12-01T06:00:00Z",
+ "note": "Owner approved 30 Nov 2026 11:50 (\"Go\"): Lumina story and competition as one piece, live 06:00 Tue 1 Dec (owner 11:51: \"Publish tomorrow - 1st Dec at 0600\") in the first slot under the lead. Do not change the words.",
+ "items": [
+  {
+   "section": "stories",
+   "id": "south-woodham-ferrers-marsh-farm-lumina-light-trail-competition-family-ticket",
+   "tag": "Community",
+   "icon": "news",
+   "areas": [
+    "chelmsford"
+   ],
+   "place": "South Woodham Ferrers, Marsh Farm",
+   "weight": 5,
+   "headline": "COMPETITION: Win a family ticket to Marsh Farm's Lumina light trail",
+   "summary": "A mile-long lantern trail has lit up a South Woodham Ferrers farm park. One reader can win a family ticket.",
+   "body": [
+    "Marsh Farm Animal Adventure Park in South Woodham Ferrers has switched on Lumina, a new winter light trail that winds for a mile through the farm and its neighbouring Tipi Village. The Seax has a family ticket to give away.",
+    "The trail is split into five themed worlds: Dazzling Nature, Whimsical Wonderland, Dinosaur World, Ice Adventure and Fantasy World. Each is filled with giant glowing sculptures and traditional Chinese-style lanterns.",
+    "A specialist team from China spent more than a month hand-making, painting and building the lantern sculptures on site before the trail opened on 21 November.",
+    "Visitors can warm up by fire pits with hot food and drinks, call in at The Wonky Wheelbarrow pub, or let younger children loose in the indoor soft play restaurant. There are also rides, at an extra cost.",
+    "\"My children were mesmerised as soon as we pulled into the car park,\" said Luke Read, one of the first visitors.",
+    "Lumina is open from 4.30pm on selected evenings until late February. Tickets start at £13.95 online or £21.95 on the door, from marshfarm.co.uk.",
+    "## How to win",
+    "The prize is a family ticket for two adults and two children.",
+    "To enter, answer this question: **How many themed worlds can you explore on the Lumina trail?** A) Three, B) Five or C) Seven.",
+    "Email your answer, your name and a phone number to **comp@theseax.com** by **11.59pm on Sunday 13 December**. The winner will be drawn at random from all correct entries on Monday 14 December and contacted by email, in time to go before Christmas.",
+    "*The small print:* UK residents aged 18 or over. One entry per person. The prize is two adult and two child open tickets to Lumina at Marsh Farm. Rides and food are not included. There is no cash alternative, and the prize cannot be transferred or sold. Tickets are provided by Marsh Farm, and visits depend on the trail's opening dates. We'll use entrants' details only to run this draw and will delete them afterwards. The editor's decision is final."
+   ],
+   "points": [
+    "Closing date: 11.59pm, Sunday 13 December",
+    "Enter by email: comp@theseax.com"
+   ],
+   "charts": [
+    {
+     "kind": "photo",
+     "src": "/img/people/marsh-farm-lumina-wings.jpg",
+     "w": 1200,
+     "h": 799,
+     "alt": "Giant illuminated wings, stars and hot-air balloon lanterns at Lumina",
+     "caption": "Glowing wings and balloons on the Lumina trail. Picture: Marsh Farm",
+     "after": 1
+    },
+    {
+     "kind": "photo",
+     "src": "/img/people/marsh-farm-lumina-dog.jpg",
+     "w": 1200,
+     "h": 799,
+     "alt": "Visitors walking a lit path lined with fairy-light trees at Lumina",
+     "caption": "Opening night on the trail. Picture: Marsh Farm",
+     "after": 4
+    }
+   ],
+   "source": "Marsh Farm",
+   "url": "https://www.marshfarm.co.uk/events/lumina-light-trail",
+   "desk": "owner",
+   "also": [
+    {
+     "name": "Visit Essex: Lumina",
+     "url": "https://www.visitessex.com/whats-on/lumina-p2650641"
+    },
+    {
+     "name": "Love to Visit: Lumina",
+     "url": "https://www.lovetovisit.com/uk-attractions/marsh-farm/marsh-farm-lumina-light-spectacular"
+    }
+   ],
+   "researched": true
+  }
+ ]
+}
