@@ -1,5 +1,5 @@
-"""Publishes the owner's Robert the Bruce and Writtle Christmas feature at 08:00 on Sat 26 Dec 2026 and makes it
-the lead until 12:00 (owner, 30 Nov 2026 08:37: "You decide when it goes live and where it places ... don't bury it").
+"""Publishes the owner's Robert the Bruce and Writtle Christmas feature at 08:00 on Sat 26 Dec 2026 and puts it in
+the first slot under the lead (owner, 30 Nov 2026: "don't bury it", then 08:50 "don't lead with it but put it near top").
 Run from the checkout root."""
 import json, os, subprocess, sys, datetime
 F = "data/scheduled/2026-12-26-bruce-writtle.json"
@@ -22,12 +22,11 @@ live = next((x for x in ed["stories"] if x["id"] == ID), None)
 if not live: sys.exit("STOP: story not in edition after publish")
 if len(live.get("body") or []) != len(s["items"][0]["body"]):
     print("ALERT: the published story was shortened (%d of %d paragraphs). Tell the owner." % (len(live.get("body") or []), len(s["items"][0]["body"])))
-old = ed.get("lead") or {}
-if old.get("id") == ID: sys.exit("LEAD SET (already)")
-top = [old["id"]] if old.get("id") else []
-ed["front"] = top + [x for x in ed.get("front", []) if x not in top and x != ID]
-ed["lead"] = {"id": ID, "since": now, "headlineAt": now, "ownerUntil": s["leadUntil"],
-              "history": [{"at": now, "id": ID, "headline": live["headline"]}] + (old.get("history") or [])[:30]}
+# Not the lead (owner, 30 Nov 2026 08:50: "don't lead with it but put it near top"): first slot under the lead.
+if (ed.get("lead") or {}).get("id") == ID:
+    sys.exit("ALERT: the feature is the lead; the owner asked for it not to lead")
+if (ed.get("front") or [None])[0] == ID: sys.exit("FRONT SET (already)")
+ed["front"] = [ID] + [x for x in ed.get("front", []) if x != ID]
 json.dump(ed, open("/tmp/bruce-ed.json", "w"), ensure_ascii=False, indent=1)
 r = run(["python3", "tools/publish.py", "--edition", "/tmp/bruce-ed.json", "--base", base])
-print("LEAD SET" if "PUSHED" in r.stdout else "STOP: lead not set")
+print("FRONT SET" if "PUSHED" in r.stdout else "STOP: front slot not set")
