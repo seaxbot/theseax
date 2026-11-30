@@ -2,7 +2,7 @@
 
 **The health watchdog is taking the trust to court over the care of Zadie, three, and Selina, two, who both died from sepsis.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Section: Courts. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Section: News. Topic: Health.
 
 ## Key points
 
