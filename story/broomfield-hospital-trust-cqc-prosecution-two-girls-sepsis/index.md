@@ -1,6 +1,6 @@
-# Broomfield Hospital trust prosecuted over care of two girls who died
+# Broomfield Hospital trust prosecuted over sepsis deaths of two little girls
 
-**The health watchdog is taking Mid and South Essex's hospital trust to court. The case concerns two young girls who died from sepsis.**
+**The health watchdog is taking the trust to court over the care of Zadie, three, and Selina, two, who both died from sepsis.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Section: News. Topic: Health.
 
