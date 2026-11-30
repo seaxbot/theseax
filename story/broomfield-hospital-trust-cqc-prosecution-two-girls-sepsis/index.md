@@ -1,4 +1,4 @@
-# Broomfield Hospital trust prosecuted over sepsis deaths of two little girls
+# Broomfield Hospital trust prosecuted over care of two girls who died from sepsis
 
 **The health watchdog is taking the trust to court over the care of Zadie, three, and Selina, two, who both died from sepsis.**
 
