@@ -2,7 +2,7 @@
 
 **The health watchdog is taking the trust to court over the care of Zadie, three, and Selina, two, who both died from sepsis.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Section: Courts. Topic: Health.
 
 ## Key points
 
@@ -15,6 +15,22 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bro
 Mid and South Essex NHS Foundation Trust, which runs Broomfield Hospital in Chelmsford, is due before Chelmsford Magistrates' Court on Thursday 3 December. The Care Quality Commission (CQC), the independent regulator of health and social care in England, is bringing the prosecution.
 
 The case relates to the care of Zadie Ajetunmobi, aged three, and Selina Samarina, aged two. According to the CQC, both girls died from sepsis after being treated at Broomfield Hospital, Zadie in November 2022 and Selina in April 2023.
+
+## What the inquests found
+
+Both deaths were examined at inquests at Essex Coroner's Court in 2024.
+
+Zadie was taken to Broomfield's A&E on 10 November 2022 with a temperature of 40C, after an out-of-hours GP at the hospital had diagnosed tonsillitis three days earlier. She went into cardiac arrest and died the next day, 11 November.
+
+In September 2024 a coroner ruled her death was likely to have been preventable. The inquest heard that had the hospital's sepsis guidance been applied, she would have triggered the sepsis pathway and been given intravenous antibiotics within an hour. Instead they were not given for more than seven hours after she arrived. The coroner did not find neglect.
+
+A hospital doctor told the inquest it had since become mandatory for every child who comes to A&E to be assessed using the sepsis tool. Zadie's parents, Theo and Rhiannon Ajetunmobi, said afterwards: "This is a tragedy from which we will never recover."
+
+Selina, who had Down's syndrome, was brought in by her parents on Good Friday 2023 with a fever, a rash and irritability. The sepsis procedure was triggered, but a relatively junior doctor diagnosed her and she was sent home. A doctor senior enough to assess her was not available for two and a half hours. She was readmitted and died on 9 April.
+
+The inquest, which ended on 28 May 2024, found she died of natural causes, from sepsis and pneumonia. Assistant coroner Stephen Simblet KC heard that only seven of the usual 12 doctors were working across the emergency and children's departments that day. He issued a prevention of future deaths report to the trust over staffing.
+
+The trust replied in July 2024 that it had combined the emergency and children's department rotas, moved control of shift cover to the emergency department, and brought in daily checks and escalation for unfilled shifts.
 
 ## What the trust is accused of
 
@@ -34,6 +50,9 @@ The trust runs Broomfield, Basildon and Southend hospitals. Thursday's hearing a
 
 - [Care Quality Commission](https://www.cqc.org.uk/press-release/criminal-prosecution-care-quality-commission-v-mid-and-south-essex-nhs-foundation)
 - [Healthcare Management](https://healthcare-management.uk/news/mid-south-essex-prosecuted-cqc-sepsis-deaths/)
+- [Courts and Tribunals Judiciary: Selina Samarina prevention of future deaths report](https://www.judiciary.uk/prevention-of-future-death-reports/selina-samarina-prevention-of-future-deaths-report/)
+- [Kingsley Napley: Zadie Ajetunmobi inquest](https://www.kingsleynapley.co.uk/our-news/press-releases/parents-of-3-year-old-zadie-ajetunmobi-respond-to-inquest-findings-today)
+- [Hits Radio: coroner on Zadie Ajetunmobi](https://www.hellorayo.co.uk/hits-radio/uk/news/coroner-healthy-three-year-old-death-preventable)
 
 ---
 Story page: https://theseax.com/story/broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis/
