@@ -1,30 +1,32 @@
-# Essex turns mild on Monday before frost returns late in the week
+# Essex stays mild into Tuesday, then turns cold and foggy
 
-**Temperatures across Essex climb to the low teens at the start of the week. A sharp drop follows, with frost possible by Friday morning.**
+**Temperatures across Essex stay in the low teens for the next 2 days. Colder air then brings fog and lows near freezing.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 28 November 2026, 09:44 (UK time). Updated: Sunday 29 November 2026, 00:40. Section: News. Topic: Environment.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 28 November 2026, 09:44 (UK time). Updated: Monday 30 November 2026, 00:40. Section: News. Topic: Environment.
 
 ## Key points
 
 - No Met Office weather warnings for Essex
-- Gusts of up to 31mph in Chelmsford on Tuesday
-- Chelmsford high of only 6C on Friday 4 December
+- Gusts of up to 31mph on Tuesday
+- Saturday 5 December high of only 6C
 
 ## The story
 
-Essex turns much milder from Monday 30 November. The Met Office forecasts daytime highs of 12C to 13C in Chelmsford on Monday and Tuesday. Night-time lows rise from 5C on Sunday night to about 10C on Monday, a jump of five degrees.
+Essex starts the week on the mild side. The Met Office forecast for Chelmsford gives highs of 12C on Monday 30 November and 13C the next day, and nights stay above 10C.
 
-## Sunday
+## Rain, then a cold turn
 
-Sunday was calmer than Saturday in Chelmsford, with sunshine, a high of 10C and gusts of only about 16mph. The Met Office expects a low of about 5C there overnight before the milder air arrives.
+Monday is cloudy, and rain is most likely in the evening, when the chance climbs to 80%. Tuesday stays grey, with gusts of up to 31mph possible. Light rain on Wednesday brings colder air in behind it, and the low that night falls to about 1C.
 
-## Mild, then cold
+## Foggy end to the week
 
-Monday and Tuesday are mild but changeable. Light rain is forecast on Tuesday, when gusts of up to 31mph are possible. Wednesday is wetter, with a 60% chance of rain in Chelmsford, and colder air follows behind it. Wednesday night's low falls to about 2C.
+Fog is now forecast for Thursday and Friday, a change from the sunny spell expected a day earlier. Highs reach only 9C on Thursday and 8C on Friday, with lows of about 1C. The weekend stays cold and grey, and Saturday peaks at just 6C.
 
-Thursday is forecast to be sunny but cold, with a high of 9C and a low of 1C in Chelmsford. Friday 4 December looks colder still. The Met Office now expects a low of 0C in Chelmsford, cold enough for frost in places, and a high of only 6C. The weekend after stays cold and cloudy.
+No Met Office weather warnings were shown for Essex when the forecast was checked early on Monday. Fog can make morning journeys slow, so drivers heading out on the A12, A127 and other main roads later in the week may want to allow extra time.
 
-No Met Office weather warnings were shown for Chelmsford when the forecast was checked on Sunday evening.
+## Looking further ahead
+
+The Met Office outlook keeps things cold and cloudy into the following week, with highs of 6C to 8C and only small chances of rain.
 
 ## Sources
 

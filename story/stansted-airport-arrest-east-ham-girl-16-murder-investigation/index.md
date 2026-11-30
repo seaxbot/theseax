@@ -1,6 +1,6 @@
-# Man arrested at Stansted charged with murder of East Ham girl, 16
+# Stansted arrest: man accused of murdering East Ham girl due in court
 
-**Milon Matubber, 48, is due at Ealing Magistrates' Court on Monday. Police have named the girl as Wania Islam.**
+**Milon Matubber, 48, of Newham, is charged with the murder of Wania Islam, 16. She died at a home in East Ham.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 28 November 2026, 14:05 (UK time). Updated: Sunday 29 November 2026, 13:52. Section: News. Topic: Police.
 
