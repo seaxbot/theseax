@@ -2624,5 +2624,20 @@
   "source": "",
   "plainCaption": "The entrance to Lumina at Marsh Farm. Picture: Marsh Farm",
   "addedBy": "owner, 30 Nov 2026 11:50 (Marsh Farm's own press pictures, from Maddie Rustman's email)"
+ },
+ {
+  "ids": [
+   "essex-half-million-yet-to-have-flu-jab-nhs-essex-11-december"
+  ],
+  "name": "A nurse giving a flu vaccination",
+  "label": "Picture",
+  "wide": "/img/people/essex-flu-jab-nhs-essex-wide.jpg",
+  "og": "/img/people/essex-flu-jab-nhs-essex-og.jpg",
+  "creator": "NHS Essex",
+  "provider": "NHS Essex",
+  "source": "https://www.essex.icb.nhs.uk/",
+  "plainCaption": "A flu vaccination being given. Picture: NHS Essex",
+  "whole": true,
+  "addedBy": "owner, 30 Nov 2026 17:19 (NHS Essex picture supplied with its flu jab press release)"
  }
 ]
