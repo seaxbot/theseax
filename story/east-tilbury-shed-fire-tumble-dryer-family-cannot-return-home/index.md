@@ -13,7 +13,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Eas
 
 A family with children cannot return to their East Tilbury home after a fire that firefighters believe was started by a tumble dryer spread from a garden shed towards four houses.
 
-Firefighters were called to the garden fire on Tuesday morning.
+Crews were called on Tuesday morning and found the shed fire had spread through the garden towards the houses. The back of one home was badly burnt, with its windows blown out.
 
 Watch Manager Geoff Wheal, from Corringham Fire Station, said: "Our thoughts are with the family who are unable to return to their home, especially the children in the run up to Christmas."
 
