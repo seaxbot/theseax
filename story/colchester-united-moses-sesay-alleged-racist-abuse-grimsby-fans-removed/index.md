@@ -34,6 +34,8 @@ Speaking to BBC Essex after the game, Cowley said: "We come to football as profe
 
 Cowley told BBC Essex he had been told that the alleged racist abuse of Sesay came from an eight-year-old boy, who was removed from the ground along with his family.
 
+[Listen to the full interview with Cowley on BBC Sounds](https://www.bbc.co.uk/sounds/play/p0pqy58f).
+
 Cowley said the problems continued after the game, when his players had gone back to the away changing room, according to the Gazette.
 
 Cowley also told BBC Essex that two Colchester players were hit by flying glass after the game. The Gazette reported the glass came from the away changing-room window, which was smashed after the final whistle.
