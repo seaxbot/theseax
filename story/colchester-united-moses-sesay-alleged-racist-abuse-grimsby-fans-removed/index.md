@@ -1,4 +1,4 @@
-# Police called in after Grimsby v Colchester racism row
+# Police called in after night of trouble at Grimsby v Colchester
 
 **Grimsby ejected a fan after Colchester's Moses Sesay reported racist abuse, and the club is working with police over a separate incident after the game.**
 
