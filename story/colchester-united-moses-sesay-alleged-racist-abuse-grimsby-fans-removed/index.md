@@ -20,7 +20,7 @@ Shortly afterwards Grimsby announced over the stadium speakers that it had "no c
 
 ## How the night unfolded
 
-Cowley and his brother and assistant, Nicky Cowley, are former Lincoln City managers, and the Colchester Gazette reported they were getting plenty of stick from fans behind the dugouts early in the game.
+Cowley and his brother and assistant, Nicky Cowley, are former Lincoln City managers, and the Colchester Gazette reported they were getting plenty of stick from fans behind the dugouts early in the game. Colchester had won on all of their last four visits to Blundell Park, according to Grimsby Live.
 
 After the alleged abuse of Sesay, the referee spoke to stewards before allowing play to continue. Angry words were exchanged between the Cowleys and Grimsby manager David Artell in the technical areas, according to the Gazette.
 
@@ -28,7 +28,9 @@ Eight minutes were added at the end of the first half.
 
 ## After the final whistle
 
-After the game Cowley said: "I've managed for 20 years and never have I seen scenes like this."
+After the game Cowley called the scenes "just unacceptable". He said: "I've managed for 20 years and never have I seen scenes like this."
+
+Cowley said the problems continued after the game, when his players had gone back to the away changing room, according to the Gazette.
 
 The Gazette also reported that two Colchester players were allegedly cut by glass after the away changing-room window was smashed following the final whistle. The Seax has not been able to confirm this independently.
 
@@ -61,6 +63,7 @@ Neither club, the EFL nor Humberside Police had commented by late on Tuesday nig
 - [Colchester Gazette: live coverage](https://www.gazette-news.co.uk/sport/colchesterunited/26780236.colchester-united-lost-grimsby-town-league-two/)
 - [Grimsby Town: match information](https://gtfc.co.uk/match-information-colchester-united-h/)
 - [Grimsby Town: match preview (Sesay profile)](https://gtfc.co.uk/match-preview-colchester-united-h/)
+- [Grimsby Live: Mariners ahead of Colchester visit](https://grimsbytelegraph.co.uk/sport/mariners-balance-rotation-momentum-ahead-11261037)
 
 ---
 Story page: https://theseax.com/story/colchester-united-moses-sesay-alleged-racist-abuse-grimsby-fans-removed/
