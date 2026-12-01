@@ -14,23 +14,21 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Har
 
 Harlow councillors will meet next week to vote on opposing government plans to rent private homes in the town for asylum seekers.
 
-The Chair of the council, Cllr Andrew Johnson, has agreed a request from council leader Dan Swords for a special Full Council meeting. It will be held at 7pm on Wednesday 9 December in the Civic Centre.
+Council chair Andrew Johnson has agreed a request from council leader Dan Swords for a special Full Council meeting. It will be held at 7pm on Wednesday 9 December in the Civic Centre.
 
 ## Six homes in a week
 
-The council says a Home Office contractor told it about plans to rent six private homes in Harlow in a single week. It expects more notices and has objected to every one so far.
-
-The contractor has not been named.
+A Home Office contractor, which has not been named, told the council about plans to rent six private homes in Harlow in a single week. More notices are expected, and the council has objected to every one so far.
 
 ## What the motion says
 
-The motion is proposed by Cllr Swords and seconded by Cllr David Carter. It says "Harlow Homes are first and foremost for Harlow People".
+Cllr Swords is proposing the motion, seconded by Cllr David Carter. It says "Harlow Homes are first and foremost for Harlow People".
 
 It notes that 358 Harlow households are living in temporary accommodation provided by the council.
 
-The motion says the Government is using public money to outbid residents and the council for the same homes, at above-market rents. It says this will push up the cost of temporary accommodation and make homelessness harder to prevent.
+According to the motion, the Government is using public money to outbid residents and the council for the same homes, at above-market rents. It says this will push up the cost of temporary accommodation and make homelessness harder to prevent.
 
-It also says the council has been told about homes one at a time, with no chance to judge the scale of the wider programme. It warns this risks "significant community tensions".
+It also says homes have been notified one at a time, with no chance to judge the scale of the wider programme. It warns this risks "significant community tensions".
 
 ## What councillors will vote on
 
@@ -44,7 +42,7 @@ It calls on Harlow MP Chris Vince to back the motion and raise residents' concer
 
 Cllr Swords first went public with the plans last week, telling the Government to "drop these plans now". Last year the council opposed plans to house asylum seekers at Redstone House in the town centre.
 
-The meeting will be webcast on the council's website.
+Residents can watch the meeting live on the council's website.
 
 ## Sources
 
