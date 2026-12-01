@@ -420,6 +420,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "east-tilbury-shed-fire-tumble-dryer-family-cannot-return-home": {
+  "none": "no road named",
+  "sig": "[[], \"East Tilbury\", null]"
+ },
  "elsenham-new-farm-airport-parking-told-to-close-february": {
   "after": 0,
   "h": 750,
