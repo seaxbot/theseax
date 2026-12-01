@@ -50,6 +50,17 @@
   "none": "no road named",
   "sig": "[[], \"Billericay\", null]"
  },
+ "billericay-greens-farm-lane-310-homes-inquiry-opens": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-01T06:04:36Z",
+  "road": "Greens Farm Lane",
+  "sig": "[[\"Greens Farm Lane\", \"St Martin's Square\"], \"Billericay\", null]",
+  "src": "/img/maps/billericay-greens-farm-lane-310-homes-inquiry-opens.svg",
+  "town": "Billericay",
+  "w": 1200
+ },
  "boxted-bridge-closure-three-years-calls-for-action": {
   "none": "roads called Wick Road far apart near Colchester: not sure which",
   "sig": "[[\"Wick Road\"], \"Colchester\", null]"
