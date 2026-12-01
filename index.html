@@ -5286,6 +5286,8 @@ fetch("/data/pinned.json", { cache: "no-store" }).then(r => r.ok ? r.json() : nu
 /* Competition box (owner, 30 Nov 2026: "should be it's own box"): a reader competition shown just below The Weekend,
    from data/competition.json between its from and until times (UTC). Hidden at all other times. */
 let CP = null;
+/* the story in the Competition box is kept out of the News list while the box shows (owner, 1 Dec 2026: no repeats) */
+function compSkipId(){ const c = CP; return (c && c.id && Date.now() >= +new Date(c.from) && Date.now() < +new Date(c.until)) ? c.id : null; }
 function renderComp(){
   const el = document.getElementById("comp"); if(!el) return;
   const now = Date.now(), c = CP;
@@ -5305,7 +5307,7 @@ function renderComp(){
       ${closes ? `<div class="cp-meta${last ? " cp-last" : ""}">${esc(closes)}</div>` : ""}<span class="cp-go">${esc(c.cta || "Enter now")} →</span></div>
   </a>${c.collab ? `<p class="cp-collab">${esc(c.collab)} <a href="mailto:${esc(c.collabEmail)}">${esc(c.collabEmail)}</a></p>` : ""}</div></div>`;
 }
-fetch("/data/competition.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(c => { CP = c; renderComp(); }).catch(() => {});
+fetch("/data/competition.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(c => { CP = c; renderComp(); if(compSkipId()){ try{ (typeof seaxRenderSoon === "function") ? seaxRenderSoon() : (typeof render === "function" && render()); }catch(_){} } }).catch(() => {});
 setInterval(() => { try{ renderComp(); }catch(_){} }, 60000);
 /* The Weekend (owner's section, 21 Nov 2026): a big weekend feature just below the lead, from data/weekend.json between its
    from and until times (UTC). Its story is not repeated in the lead slots or News grid while the section is up. */
@@ -5545,7 +5547,7 @@ function rankStories(list, now){ return list.slice().sort((a,b) => frontScore(b,
 function frontPicks(){
   const now = Date.now();
   const pid = pinnedId();
-  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId());
+  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId() && s.id !== compSkipId());
   const ranked = rankStories(list, now);
   let lead = null;
   const L = ED.lead || {};
@@ -5837,7 +5839,7 @@ function renderToday(){
 /* ---------- news: tiered ---------- */
 function renderNews(){
   const pid = pinnedId();
-  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId()).slice().sort(byTime);
+  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && s.id !== compSkipId()).slice().sort(byTime);
   const used = new Set(heroList.map(s => s && s.id));
   const ranked = rankStories(all.filter(s => !used.has(s.id)), Date.now());
   const topIds = new Set(ranked.slice(0, 5).map(s => s.id));
