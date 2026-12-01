@@ -1271,7 +1271,7 @@ footer .flinks a{text-decoration:underline}
 if(/^(snowfall|fairy-lights|christmas-eve|new-year)$/.test(q||'')){f=q}else{/* 28 Nov 2026: plain UTC here, which IS UK time for every date this script acts on (1 Dec to 3 Jan, no summer time). The Intl date formatter it used before held up the first paint of the whole page on phones. */var n=new Date(),m=n.getUTCMonth()+1,d=n.getUTCDate(),h=n.getUTCHours();
 if(m===12){f=d<=20?'fairy-lights':d<=26?'christmas-eve':d<=30?'snowfall':'new-year'}else if(m===1&&d===1){f='new-year'}else if(m===1&&(d===2||(d===3&&h<23))){f='snowfall'}}
 if(!f)return;var L={'snowfall':'The Essex skyline in the snow','fairy-lights':'The Essex skyline strung with Christmas fairy lights','christmas-eve':'The Essex skyline on Christmas Eve: moonlight, a bright star over Chelmsford Cathedral and Santa\'s sleigh','new-year':'The Essex skyline with New Year fireworks'};
-var el=document.querySelector('.masthead .skyline');el.style.backgroundImage='url(/img/festive/skyline-'+f+'.svg?v=2)';el.setAttribute('aria-label',L[f]+': the QEII Bridge, Chelmsford Cathedral, Southend Pier, a Thames sailing barge, Colchester Castle, the Naze Tower and beach huts')}catch(e){}})();</script>
+var el=document.querySelector('.masthead .skyline');el.style.backgroundImage='url(/img/festive/skyline-'+f+'.svg?v=3)';el.setAttribute('aria-label',L[f]+': the QEII Bridge, Chelmsford Cathedral, Southend Pier, a Thames sailing barge, Colchester Castle, the Naze Tower and beach huts')}catch(e){}})();</script>
 </header>
 
 <nav class="main" aria-label="Sections">
