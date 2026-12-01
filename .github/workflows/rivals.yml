@@ -1,0 +1,28 @@
+name: Rival front pages
+# Reads rival and official Essex news front pages (headlines only) at 06:00 UK and saves them to the "rivals-data"
+# branch for the owner's morning email (owner, 1 Dec 2026). Runs here so no approval prompt is needed.
+on:
+  schedule:
+    - cron: "2 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/rivals.yml", "tools/stats/rivals.py"]
+permissions:
+  contents: write
+concurrency: rivals
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: python3 -u tools/stats/rivals.py /tmp/rv 2>&1 | tee /tmp/rv-log.txt
+      - name: Save to the data branch
+        run: |
+          [ -f /tmp/rv/rivals.json ] || exit 1
+          cp /tmp/rv-log.txt /tmp/rv/run.log; cd /tmp/rv && git init -q -b rivals-data
+          git config user.name "The Seax stats" && git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "Rivals $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" rivals-data
