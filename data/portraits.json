@@ -5,12 +5,13 @@
   ],
   "name": "The fire-damaged back of a house in East Tilbury",
   "label": "Picture",
-  "wide": "/img/people/east-tilbury-tumble-dryer-fire-ecfrs-wide.jpg",
-  "og": "/img/people/east-tilbury-tumble-dryer-fire-ecfrs-og.jpg",
+  "wide": "/img/people/east-tilbury-fire-ecfrs-v2-wide.jpg",
+  "og": "/img/people/east-tilbury-fire-ecfrs-v2-og.jpg",
   "creator": "Essex County Fire and Rescue Service",
   "provider": "Essex County Fire and Rescue Service",
   "plainCaption": "The fire damaged the back of a house in East Tilbury. Picture: Essex County Fire and Rescue Service",
-  "addedBy": "owner, 1 Dec 2026 (Essex Fire's own picture of the East Tilbury fire)"
+  "addedBy": "owner, 1 Dec 2026 (Essex Fire's own picture of the East Tilbury fire)",
+  "whole": true
  },
  {
   "ids": [
