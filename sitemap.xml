@@ -8,6 +8,8 @@
 <url><loc>https://theseax.com/corrections/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://theseax.com/briefing/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://theseax.com/story/the-seax-launches/</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://theseax.com/story/cw-maldon-latchingdon-homes-one-vote-seven-abstained/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://theseax.com/story/cw-basildon-bowers-gifford-30-homes-decide-again/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/story/south-woodham-ferrers-marsh-farm-lumina-light-trail-competition-family-ticket/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/story/billericay-greens-farm-lane-310-homes-inquiry-opens/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/story/essex-half-million-yet-to-have-flu-jab-nhs-essex-11-december/</loc><lastmod>2026-11-30</lastmod></url>
@@ -987,7 +989,7 @@
 <url><loc>https://theseax.com/news/basildon-thurrock/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/brentwood/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/braintree-witham/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/maldon/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/maldon/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/clacton-tendring/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/saffron-walden-uttlesford/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/harlow-epping/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
@@ -998,7 +1000,7 @@
 <url><loc>https://theseax.com/news/education/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/weather/</loc><lastmod>2026-11-28</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/sport/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/basildon/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/basildon/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/billericay/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/wickford/</loc><lastmod>2026-11-27</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/grays/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
@@ -1045,10 +1047,10 @@
 <url><loc>https://theseax.com/council-watch/thurrock/</loc><lastmod>2026-11-09</lastmod></url>
 <url><loc>https://theseax.com/council-watch/southend/</loc><lastmod>2026-11-10</lastmod></url>
 <url><loc>https://theseax.com/council-watch/epping/</loc><lastmod>2026-11-09</lastmod></url>
-<url><loc>https://theseax.com/council-watch/maldon/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://theseax.com/council-watch/maldon/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/council-watch/tendring/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://theseax.com/council-watch/harlow/</loc></url>
-<url><loc>https://theseax.com/council-watch/basildon/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://theseax.com/council-watch/basildon/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/council-watch/brentwood/</loc></url>
 <url><loc>https://theseax.com/council-watch/uttlesford/</loc></url>
 <url><loc>https://theseax.com/council-watch/essex/</loc></url>
