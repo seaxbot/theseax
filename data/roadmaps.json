@@ -447,6 +447,17 @@
   "none": "no road named",
   "sig": "[[], \"North Weald\", null]"
  },
+ "epping-station-road-pedestrian-hospital-car-collision": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-01T09:41:54Z",
+  "road": "Station Road",
+  "sig": "[[\"Station Road\"], \"Epping\", null]",
+  "src": "/img/maps/epping-station-road-pedestrian-hospital-car-collision.svg",
+  "town": "Epping",
+  "w": 1200
+ },
  "essex-air-ambulance-road-deaths-research-safer-essex-roads": {
   "none": "no road named",
   "sig": "[[], null, null]"
