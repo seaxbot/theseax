@@ -3075,6 +3075,33 @@ XMAS_STYLE = """<style>
 </style>"""
 
 
+def xmas_featured():
+    """Sponsored features on the Christmas in Essex page (owner, 1 Dec 2026: Katie Vacani's One More Christmas was sold
+    with "a prominent spot in our Christmas in Essex section through December"). From data/xmas-featured.json, each
+    shown between its from and until times, clearly labelled as sponsored. The page is rebuilt every newsroom run."""
+    try:
+        items = json.load(open(os.path.join(ROOT, "data", "xmas-featured.json"), encoding="utf-8")).get("items") or []
+    except Exception:
+        return ""
+    out = []
+    for f in items:
+        st, en = parse_t(f.get("from")), parse_t(f.get("until"))
+        if not (f.get("id") and st and en and st <= NOW < en):
+            continue
+        img = str(f.get("image") or "")
+        out.append(f'<a class="xf-card" href="/story/{E(f["id"])}/" style="display:grid;gap:16px;align-items:center;'
+                   f'background:#2a1d14;color:#fff;border-radius:12px;padding:14px;margin:0 0 22px;text-decoration:none">'
+                   + (f'<img src="{E(img)}" alt="{E(f.get("alt") or "")}" width="1200" height="655" style="width:100%;height:auto;border-radius:8px;aspect-ratio:1200/655;object-fit:cover">' if img else "")
+                   + f'<span><span style="display:inline-block;background:#e9d3b0;color:#2a1a10;font:900 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin:0 0 8px">Sponsored</span>'
+                   f'<b style="display:block;font-family:var(--serif);font-weight:800;font-size:21px;line-height:1.15;letter-spacing:-.01em;color:#fff;margin:0 0 6px">{E(f.get("headline") or "")}</b>'
+                   f'<span style="display:block;font:400 15px/1.45 var(--sans);color:#f1e6d8">{E(f.get("dek") or "")}</span>'
+                   f'<span style="display:block;margin-top:8px;font:700 14px var(--sans);color:#e9d3b0">{E(f.get("cta") or "Read more")} →</span></span></a>')
+    if not out:
+        return ""
+    return ('<style>.xf-card{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}@media(max-width:640px){.xf-card{grid-template-columns:1fr}}</style>'
+            '<section class="xs-sec xs-feat"><h2 id="featured">Featured</h2>') + "".join(out) + '</section>'
+
+
 def christmas_page(ed):
     """/whats-on/christmas/ (22 Nov 2026): the Christmas listings already in What's On and Culture, grouped the way people
     search for them (lights switch-ons, light trails, markets, Santa, ice rinks, pantos, carols). Built from 1 November
@@ -3169,6 +3196,7 @@ def christmas_page(ed):
 </div>
 </header>
 <p class="standfirst">{E(kinds[0].upper() + kinds[1:])}, soonest first in each section. Each listing links to the organiser or venue, so check there before you travel. To list an event, email {mlink("events", "Christmas event listing")}.</p>
+{xmas_featured()}
 {xmas_search_box()}
 <p class="area-links xs-jump" id="xsJump">{jump}</p>
 <div id="xsNone" class="xs-none" hidden>Nothing matches that yet. Try a nearby town, or a word like market, panto or Santa.</div>
