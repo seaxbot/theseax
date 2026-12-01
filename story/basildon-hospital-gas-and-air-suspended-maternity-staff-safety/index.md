@@ -2,7 +2,7 @@
 
 **Marie Goldman will ask NHS bosses whether more women will give birth at Broomfield, after Basildon stopped offering Entonox to protect staff.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford and Basildon, Essex, England. Published: Tuesday 1 December 2026, 07:00 (UK time). Section: Courts. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford and Basildon, Essex, England. Published: Tuesday 1 December 2026, 07:00 (UK time). Section: News. Topic: Health.
 
 ## Key points
 
