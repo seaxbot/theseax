@@ -1,6 +1,19 @@
 [
  {
   "ids": [
+   "colchester-united-moses-sesay-alleged-racist-abuse-grimsby-fans-removed"
+  ],
+  "name": "Breaking news",
+  "label": "",
+  "noCaption": true,
+  "wide": "/img/people/breaking-colchester-grimsby-wide.jpg",
+  "og": "/img/people/breaking-colchester-grimsby-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "addedBy": "owner, 1 Dec 2026 (Breaking News holding picture for the Grimsby v Colchester lead)"
+ },
+ {
+  "ids": [
    "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027"
   ],
   "match": "\\bWethersfield\\b",
