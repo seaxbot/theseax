@@ -1,6 +1,19 @@
 [
  {
   "ids": [
+   "harlow-katie-vacani-one-more-christmas-cooks-spinney-sponsored"
+  ],
+  "name": "Katie Vacani's One More Christmas video",
+  "label": "Picture",
+  "wide": "/img/people/katie-vacani-one-more-christmas-wide.jpg",
+  "og": "/img/people/katie-vacani-one-more-christmas-og.jpg",
+  "creator": "Katie Vacani",
+  "provider": "Katie Vacani",
+  "plainCaption": "A still from the One More Christmas video. Picture: Katie Vacani",
+  "addedBy": "owner, 1 Dec 2026 (sponsored feature, artist's own video still)"
+ },
+ {
+  "ids": [
    "basildon-hospital-gas-and-air-suspended-maternity-staff-safety"
   ],
   "name": "Marie Goldman, MP for Chelmsford",

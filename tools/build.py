@@ -2127,6 +2127,11 @@ def own_banner(it):
     """Banner for The Seax's own journalism (owner, 20 Nov 2026): "Seax Analysis" on our data stories, "Seax Investigates"
     on other original reporting, with a small moving icon to mark it out (bars growing; a magnifying glass searching),
     still for readers who ask for reduced motion. Styled inline so it needs no change to the shared stylesheet."""
+    if it.get("sponsored"):
+        # paid-for features (owner, 1 Dec 2026, first: Katie Vacani's One More Christmas): always clearly labelled as paid
+        return ('<div class="sponban" style="display:inline-block;margin:0 0 12px;background:#3d2a63;color:#fff;font-size:12px;font-weight:800;'
+                'letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:3px">Sponsored feature</div>'
+                '<p style="margin:0 0 14px;font-size:14px;color:#666">This is a paid-for feature, written by The Seax for ' + E(str(it.get("sponsor") or "the advertiser")) + '.</p>')
     if not it.get("original") or it.get("original") == "weekly":
         # weekly pieces (week ahead, week in Essex, weekend travel, things to do) are our own writing but not
         # investigations: no banner (owner, 30 Nov 2026: "Week ahead stories are not Seax Investigates")
