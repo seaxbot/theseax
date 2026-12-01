@@ -1,6 +1,20 @@
 [
  {
   "ids": [
+   "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027"
+  ],
+  "match": "\\bWethersfield\\b",
+  "name": "Wethersfield airfield main gate",
+  "label": "Picture",
+  "wide": "/img/people/wethersfield-gate-sam-everett-wide.jpg",
+  "og": "/img/people/wethersfield-gate-sam-everett-og.jpg",
+  "creator": "Sam Everett/Google",
+  "provider": "Google",
+  "plainCaption": "The main entrance to the Wethersfield site. Picture: Sam Everett/Google",
+  "addedBy": "owner, 1 Dec 2026 (owner's picture for all Wethersfield stories)"
+ },
+ {
+  "ids": [
    "essex-county-council-potholes-highways-repairs-in-house-april-2027"
   ],
   "name": "Essex County Council leader Peter Harris",
