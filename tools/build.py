@@ -1967,6 +1967,13 @@ def roadmap_figure(rm):
             f'<figcaption><b>{E(rm.get("kicker") or "On the map")}</b>: {E(rm.get("road"))}, {E(rm.get("town"))}. Map data © '
             '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</figcaption></figure>')
 
+def emph(h):
+    """**bold** and *italic* in story paragraphs (owner, 1 Dec 2026: the competition's question, address and closing
+    date showed their asterisks). Runs on escaped text, after links."""
+    h = re.sub(r"\*\*(?=\S)(.+?)(?<=\S)\*\*", r"<strong>\1</strong>", h)
+    return re.sub(r"(?<![\w*])\*(?=\S)([^*]+?)(?<=\S)\*(?![\w*])", r"<em>\1</em>", h)
+
+
 def body_with_charts(it, body, opening=""):
     """Story paragraphs, with any charts the story carries placed after the paragraph named by "after" (0 = after the
     first). A chart is {"src", "alt", "caption", "after", "w", "h"}: our own data graphics (owner's request, 20 Nov 2026:
@@ -2007,7 +2014,7 @@ def body_with_charts(it, body, opening=""):
         out.insert(0, f'<p class="cwarn" role="note" style="background:#fdf1f1;border-left:5px solid #c8102e;padding:12px 14px;border-radius:6px;font-size:.95em;margin:0 0 1.2em"><b>Warning:</b> {E(str(it["warning"]).strip())}</p>')
     for i, p in enumerate(paras):
         # a paragraph starting "## " is a subheading, for long stories (owner, 20 Nov 2026: Brentwood School review)
-        out.append(f'<h2 class="bsub" style="font-size:1.25em;line-height:1.25;margin:1.6em 0 .4em">{E(p[3:].strip())}</h2>' if p.startswith("## ") else f"<p>{xlinks(ilinks(E(p)), allowed)}</p>")
+        out.append(f'<h2 class="bsub" style="font-size:1.25em;line-height:1.25;margin:1.6em 0 .4em">{E(p[3:].strip())}</h2>' if p.startswith("## ") else f"<p>{emph(xlinks(ilinks(E(p)), allowed))}</p>")
         for c in charts:
             if int(c.get("after", len(paras) - 1)) == i or (i == len(paras) - 1 and int(c.get("after", 0)) >= len(paras)):
                 out.append(f'<figure class="stock chart"><img src="{E(c["src"])}?v=1" width="{E(c.get("w") or 1200)}" '
