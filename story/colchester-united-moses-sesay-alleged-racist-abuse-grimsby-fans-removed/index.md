@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 - Match stopped late in the first half
 - Grimsby removed fans for 'discriminatory behaviour'
-- Players and fans in confrontation after the game
+- Colchester lost 2-1 after a late red card
 
 ## The story
 
