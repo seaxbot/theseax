@@ -9,7 +9,7 @@ briefings, the front page), turns them into theseax.com URLs and posts them to a
 Bing feeds ChatGPT search, so this is how new stories reach AI search quickly.
 The key file (<key>.txt) sits in the site root so the engines can check we own the site.
 """
-import json, os, subprocess, sys, urllib.request
+import json, os, subprocess, sys, urllib.request, urllib.error, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://theseax.com"
@@ -60,7 +60,6 @@ def main():
     # stories are fetched in minutes instead of waiting for the next crawl (29 Nov 2026: Search Console showed
     # stories from the last two days still unknown to Google). No key needed. Never fails the run.
     try:
-        import urllib.parse
         feeds = [f"{SITE}/feed.xml", f"{SITE}/news-sitemap.xml"]
         data = urllib.parse.urlencode([("hub.mode", "publish")] + [("hub.url", f) for f in feeds]).encode()
         with urllib.request.urlopen(urllib.request.Request("https://pubsubhubbub.appspot.com/", data=data), timeout=30) as r:
