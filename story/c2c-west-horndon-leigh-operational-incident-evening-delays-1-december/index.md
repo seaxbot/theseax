@@ -6,8 +6,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wes
 
 ## Key points
 
-- Tickets accepted on Greater Anglia to Southend Victoria
 - Four evening trains cancelled
+- Check JourneyCheck before travelling
 
 ## The story
 
@@ -19,9 +19,7 @@ c2c has not said what the incident was.
 
 Trains cancelled included the 4.33pm Southend Central to Fenchurch Street, the 4.36pm Fenchurch Street to Leigh-on-Sea, the 5.40pm Fenchurch Street to Grays and the 5.53pm Leigh-on-Sea to Fenchurch Street.
 
-## Tickets accepted on Greater Anglia
-
-c2c tickets are being accepted on Greater Anglia trains between Liverpool Street and Southend Victoria at no extra cost. Passengers who travel from a different station because of the disruption can use their ticket to return to that station.
+## Delay Repay
 
 Anyone whose journey is significantly delayed may be able to claim compensation through c2c's Delay Repay scheme.
 
