@@ -1,6 +1,6 @@
-# Chelmsford to host its first men's Test match as Ireland face Bangladesh
+# Chelmsford makes cricket history as it lands its first men's Test match
 
-**The four-day game in May 2027 will make the county ground the 10th venue in the UK to stage Test cricket.**
+**Ireland face Bangladesh at the county ground in May 2027, making it the 10th venue in the UK to stage Test cricket.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Ambassador Cruise Line Ground, Essex, England. Published: Tuesday 1 December 2026, 10:20 (UK time). Section: News. Topic: Cricket.
 
