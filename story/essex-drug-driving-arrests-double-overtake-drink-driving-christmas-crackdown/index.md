@@ -1,26 +1,26 @@
-# Drug-driving arrests in Essex nearly double and overtake drink-driving
+# Essex Police Christmas crackdown targets drivers on ketamine and laughing gas
 
-**Police made 1,874 drug-driving arrests last year. A Christmas crackdown on impaired drivers starts now.**
+**Officers will test for drink and drugs and can stop suspects driving while results come back.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 1 December 2026, 10:05 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 1 December 2026, 10:05 (UK time). Section: Courts. Topic: Police.
 
 ## Key points
 
-- 971 drug-driving arrests in 2024
-- Roadside tests for ketamine and nitrous oxide
+- Operation Limit runs through December
+- 1,274 drug-driving arrests in the first half of 2026
 - Call 999 if an impaired driver is about to set off
 
 ## The story
 
-Drug-driving arrests in Essex nearly doubled in a year and now outnumber drink-driving arrests, police say, as the force launches its Christmas crackdown on impaired drivers.
+Essex Police have started their Christmas crackdown on drink and drug drivers, with officers checking for drivers impaired by substances such as ketamine and nitrous oxide, also known as laughing gas.
 
-Essex Police made 1,874 drug-driving arrests last year, up from 971 in 2024. Drug-driving arrests have overtaken drink-driving arrests over the last two years.
+Operation Limit runs through December. Officers will carry out daily, intelligence-led patrols, focusing on areas with busy nightlife and roads where crashes often happen.
 
-The figures came as the force began Operation Limit, its December campaign against drink and drug driving. Officers will run daily, intelligence-led patrols, focusing on areas with busy nightlife and roads where crashes often happen.
+Drug driving is the force's biggest concern. Arrests rose from 971 in 2024 to 1,874 in 2025, and Essex Police told the police and crime commissioner's annual conference this year that it had made 1,274 drug-driving arrests in the first six months of 2026.
 
 ## Tested for both
 
-Where appropriate, drivers will be tested for both alcohol and drugs. Officers will also carry out roadside Field Impairment Tests where prescription medicines, or legal substances that are abused such as ketamine or nitrous oxide, may be affecting someone's driving.
+Where appropriate, drivers will be tested for both alcohol and drugs. Officers will also carry out roadside Field Impairment Tests where prescription medicines, or substances such as ketamine or nitrous oxide, may be affecting someone's driving.
 
 Suspects can be given bail conditions that stop them driving while officers wait for toxicology results or investigate more serious offences such as crashes. The force says it will push cases through the courts quickly this month.
 
@@ -41,6 +41,8 @@ Police are asking people to stop friends or family driving if they are impaired,
 ## Sources
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/swift-justice-means-safer-roads/)
+- [Essex PFCC: conference warning on drug driving](https://essex.pfcc.police.uk/news/pfcc-conference-2026-warning-of-drug-driving-as-growing-risk-in-county)
+- [Hits Radio: December 2025 Operation Limit results](https://www.hellorayo.co.uk/greatest-hits/essex/news/drink-and-drug-driving-offences-essex-operation-limit)
 
 ---
 Story page: https://theseax.com/story/essex-drug-driving-arrests-double-overtake-drink-driving-christmas-crackdown/
