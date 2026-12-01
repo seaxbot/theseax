@@ -2020,6 +2020,8 @@ def body_with_charts(it, body, opening=""):
         for c in charts:
             if int(c.get("after", len(paras) - 1)) == i or (i == len(paras) - 1 and int(c.get("after", 0)) >= len(paras)):
                 if c.get("kind") == "video":  # our own short clip (owner, 1 Dec 2026: Grimsby v Colchester)
+                    if c.get("warning"):  # red warning box above the clip (owner, 1 Dec 2026)
+                        out.append(f'<p class="cwarn" role="note" style="background:#fdf1f1;border-left:5px solid #c8102e;padding:12px 14px;border-radius:6px;font-size:.95em;margin:1.2em 0 .4em"><b>Warning:</b> {E(str(c["warning"]))}</p>')
                     out.append(f'<figure class="stock chart"><video src="{E(c["src"])}" poster="{E(c.get("poster") or "")}" controls playsinline preload="metadata" '
                                f'style="display:block;width:100%;max-height:80vh;background:#000"></video><figcaption>{E(c.get("caption") or "")}</figcaption></figure>')
                     continue
