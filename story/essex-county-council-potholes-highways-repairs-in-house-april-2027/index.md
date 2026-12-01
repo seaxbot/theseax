@@ -1,4 +1,4 @@
-# Essex County Council to run pothole repairs itself from April 2027
+# Essex County Council to run pothole repairs itself when contract ends
 
 **Road repairs have been run through a partnership with contractor Ringway Jacobs since 2012. That contract ends in March 2027.**
 
