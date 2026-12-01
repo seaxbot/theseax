@@ -30,7 +30,7 @@ PC James Nickless said officers also saw lots of people get out of their cars on
 
 He said police always try to get traffic moving again after a crash. First, though, anyone hurt must be cared for, any investigation finished and the road made safe to drive on.
 
-Essex Police has not said whether anyone was hurt in the crash itself.
+No details of injuries from the collision have been given.
 
 ## Sources
 
