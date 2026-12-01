@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wet
 
 - Application deemed 'Nationally Important and Urgent'
 - Council will object
-- Current permission ends in April 2027
+- Current permission runs out next spring
 
 ## The story
 
