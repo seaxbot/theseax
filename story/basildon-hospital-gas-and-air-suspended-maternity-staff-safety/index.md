@@ -1,25 +1,33 @@
-# Basildon Hospital gas and air halt 'completely unacceptable', says midwife union
+# How will maternity services be impacted at Broomfield after gas & air issue at Basildon, MP asks
 
-**The RCM says Basildon Hospital has had years to make gas and air safe for staff. Women in labour are offered alternative pain relief.**
+**Marie Goldman will ask NHS bosses whether more women will give birth at Broomfield, after Basildon stopped offering Entonox to protect staff.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Monday 23 November 2026, 14:59 (UK time). Updated: Tuesday 24 November 2026, 17:19. Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford and Basildon, Essex, England. Published: Tuesday 1 December 2026, 07:00 (UK time). Section: News. Topic: Health.
 
 ## Key points
 
-- RCM says gas levels on the unit are still unsafe
-- RCM reps raised concerns about ventilation and leaks
-- 121 staff shared a £735,000 payout in October
+- Marie Goldman to raise it with the Integrated Care Board
 - No date set for gas and air to return
+- Midwives' union calls the halt 'completely unacceptable'
+- 121 staff shared a £735,000 payout in October
 
 ## The story
+
+Chelmsford's MP, Marie Goldman, says she will seek assurances about what Basildon Hospital's decision to stop using gas and air means for maternity services at Broomfield Hospital.
+
+In a Facebook post on Monday 30 November, the Liberal Democrat MP said she was meeting the Integrated Care Board, the NHS body that plans health services across the area, in the coming weeks. She said she would ask whether the change could lead to more births at Broomfield, and how any extra demand would be managed.
+
+"It is vital that everyone accessing maternity services continues to receive safe, high-quality care, while ensuring the safety of staff is equally protected," she said.
+
+Both hospitals are run by Mid and South Essex NHS Foundation Trust. Basildon's maternity unit stopped offering gas and air, also called Entonox, on Thursday 26 November because of concerns for staff breathing in the gas. Women in labour there are offered other pain relief, and no date has been set for it to return.
+
+## What the midwives' union says
 
 The Royal College of Midwives (RCM) says Basildon Hospital's managers have had years to make the maternity unit safe, and have not done it. The union says recent tests show nitrous oxide levels on the unit remain unsafe. It comes six weeks after the trust paid out to 121 staff who had been exposed to the gas.
 
 Robbie Turner, the RCM's chief membership officer and deputy general secretary, said the safety problems with Entonox had left staff at risk. Now, he said, they were leaving women without safe and effective pain relief once more. "This is completely unacceptable," he said.
 
 He said the union's health and safety reps at the hospital had been raising staff concerns about poor ventilation and leaking equipment. The RCM says it is disappointed that, rather than investing in better facilities and working with staff, the trust's decision simply reduces choice and the level of service for women.
-
-## What the union wants
 
 The RCM is urging the trust to find a long-term fix and to build it with staff and union reps. It says investment is needed urgently so the gas stays at safe levels across the whole maternity unit.
 
