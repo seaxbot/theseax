@@ -26,9 +26,7 @@ All 35 will now get a notice of intended prosecution. This is the formal warning
 
 ## 'Please stay in your vehicles'
 
-PC James Nickless said officers also saw lots of people get out of their cars on the closed carriageway. He said people on foot get in the way of emergency vehicles trying to reach the scene.
-
-"Please stay in your vehicles," he said.
+PC James Nickless said officers also saw lots of people get out of their cars on the closed carriageway. "Please stay in your vehicles," he said, because people on foot get in the way of emergency vehicles trying to reach the scene.
 
 He said police always try to get traffic moving again after a crash. First, though, anyone hurt must be cared for, any investigation finished and the road made safe to drive on.
 
