@@ -18,9 +18,15 @@ The League Two game at Blundell Park was halted for several minutes late in the 
 
 Shortly afterwards Grimsby announced over the stadium speakers that it had "no choice but to remove fans from the stadium due to discriminatory behaviour".
 
-## Touchline row
+## How the night unfolded
 
-The incident led to a heated exchange between Cowley, his brother and assistant Nicky Cowley, and Grimsby manager David Artell in the technical areas, according to the Colchester Gazette.
+Cowley and his brother and assistant, Nicky Cowley, are former Lincoln City managers, and the Colchester Gazette reported they were getting plenty of stick from fans behind the dugouts early in the game.
+
+After the alleged abuse of Sesay, the referee spoke to stewards before allowing play to continue. Angry words were exchanged between the Cowleys and Grimsby manager David Artell in the technical areas, according to the Gazette.
+
+Eight minutes were added at the end of the first half.
+
+## After the final whistle
 
 After the game Cowley said: "I've managed for 20 years and never have I seen scenes like this."
 
@@ -30,9 +36,19 @@ Video shared on social media shows a confrontation between Colchester players an
 
 ## The match
 
-Ellis Iandolo gave Colchester a 12th-minute lead. Ben Perry was sent off on 74 minutes, and Josh Andrews and Charles Vernam scored late to give Grimsby a 2-1 win.
+Ellis Iandolo gave Colchester a 12th-minute lead. Oscar Thorn went off injured in the first half.
 
-Sesay is on a season-long loan from Southampton and has played for England at under-18 level.
+Ben Perry was sent off on 74 minutes. Josh Andrews equalised eight minutes from time, and Charles Vernam scored a 90th-minute winner.
+
+Grimsby went into the game fourth in League Two, with Colchester 20th.
+
+## Who is Moses Sesay?
+
+Sesay is on a season-long loan from Southampton, having started out in Chelsea's academy. He has played for England at under-18 level and has scored three goals for Colchester this season.
+
+## What happens next
+
+Grimsby's matchday information for the game set out a zero-tolerance policy on discrimination and abuse at Blundell Park.
 
 Neither club, the EFL nor Humberside Police had commented by late on Tuesday night. The Seax will update this story.
 
@@ -42,6 +58,9 @@ Neither club, the EFL nor Humberside Police had commented by late on Tuesday nig
 - [Colchester Gazette: Cowley condemns incidents at Grimsby](https://www.gazette-news.co.uk/sport/colchesterunited/26780526.colchester-boss-danny-cowley-condemns-incidents-grimsby/)
 - [Colchester Gazette: match report](https://www.gazette-news.co.uk/sport/colchesterunited/26780431.colchester-united-lost-grimsby-town-league-two/)
 - [PA match report](https://www.barkinganddagenhampost.co.uk/sport/national/26780511.charles-vernam-completes-late-turnaround-ben-perry-sees-colchester/)
+- [Colchester Gazette: live coverage](https://www.gazette-news.co.uk/sport/colchesterunited/26780236.colchester-united-lost-grimsby-town-league-two/)
+- [Grimsby Town: match information](https://gtfc.co.uk/match-information-colchester-united-h/)
+- [Grimsby Town: match preview (Sesay profile)](https://gtfc.co.uk/match-preview-colchester-united-h/)
 
 ---
 Story page: https://theseax.com/story/colchester-united-moses-sesay-alleged-racist-abuse-grimsby-fans-removed/
