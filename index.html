@@ -773,6 +773,17 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .pin-card:hover .pin-go{background:#f4c35a}
 .pin-card:hover h2{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 @media (max-width:860px){.pin-card{grid-template-columns:1fr}.pin-img{aspect-ratio:1200/655;min-height:0}.pin-text{padding:20px 18px 22px}}
+/* ---------- Sponsored box (data/sponsored.json, owner 1 Dec 2026): a paid feature in its own clearly labelled box ---------- */
+.sp-band{background:linear-gradient(135deg,#1f1712 0%,#3a2a1e 60%,#5a3f28 100%);border-radius:var(--r);padding:22px;color:#fff;position:relative;overflow:hidden;box-shadow:0 14px 34px -20px rgba(31,23,18,.7)}
+.sp-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:center;color:#fff;text-decoration:none}
+.sp-img img{display:block;width:100%;height:auto;aspect-ratio:1200/655;border-radius:10px;object-fit:cover}
+.sp-tag{display:inline-block;background:#e9d3b0;color:#2a1a10;font-family:var(--sans);font-weight:900;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:6px 11px;border-radius:999px;margin:0 0 12px}
+.sp-text{font-family:var(--sans)}
+.sp-text h3{margin:0 0 10px;font-family:var(--serif);font-weight:800;font-size:clamp(23px,2.5vw,32px);line-height:1.1;letter-spacing:-.02em;color:#fff;text-wrap:balance}
+.sp-text p{margin:0 0 14px;font-size:16.5px;line-height:1.5;color:#f1e6d8;font-weight:400}
+.sp-go{display:inline-block;background:#e9d3b0;color:#2a1a10;font-weight:800;padding:11px 18px;border-radius:999px}
+.sp-note{margin:12px 0 0;font-size:12.5px;color:#cbb79c}
+@media(max-width:760px){.sp-grid{grid-template-columns:1fr}.sp-band{padding:16px}}
 /* ---------- Competition box (data/competition.json, owner's request 30 Nov 2026: "should be it's own box") ---------- */
 .cp-band{background:linear-gradient(135deg,#2b1055 0%,#4b1d7a 55%,#7a2b8f 100%);border-radius:var(--r);padding:22px;color:#fff;position:relative;overflow:hidden;box-shadow:0 14px 34px -20px rgba(43,16,85,.7)}
 .cp-band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(255,214,102,.35),transparent 40%),radial-gradient(circle at 10% 90%,rgba(255,92,170,.25),transparent 40%);pointer-events:none}
@@ -1348,6 +1359,7 @@ var el=document.querySelector('.masthead .skyline');el.style.backgroundImage='ur
 
 <!-- Competition box (owner, 30 Nov 2026): data/competition.json, shown only between its from and until times -->
 <section class="block" id="comp" hidden aria-label="Competition"></section>
+<section class="block" id="spon" hidden aria-label="Sponsored"></section>
 
 <section class="block" id="news">
   <div class="wrap">
@@ -5283,6 +5295,26 @@ function syncNewsExtras(){
 function renderPinnedNews(){ syncNewsExtras(); }
 function renderFixturesNews(){ syncNewsExtras(); }
 fetch("/data/pinned.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(p => { PIN = p; renderPinned(); renderPinnedNews(); if(pinnedId() && typeof ED !== "undefined" && ED && (ED.stories||[]).some(x => x && x.id === PIN.id)) renderAll(); }).catch(() => {});
+/* Sponsored box (owner, 1 Dec 2026): a paid feature in its own labelled box under the Competition box, from
+   data/sponsored.json between its from and until times; its story stays out of the News list while it shows. */
+let SP = null;
+function sponOn(){ const c = SP; return !!(c && c.id && Date.now() >= +new Date(c.from) && Date.now() < +new Date(c.until)); }
+function sponSkipId(){ return sponOn() ? SP.id : null; }
+function renderSpon(){
+  const el = document.getElementById("spon"); if(!el) return;
+  if(!sponOn()){ if(!el.hidden){ el.hidden = true; el.innerHTML = ""; } return; }
+  const c = SP, s = (typeof ED !== "undefined" && ED && (ED.stories||[]).find(x => x && x.id === c.id)) || null;
+  const href = s ? storyHref(s) : "/story/" + encodeURIComponent(c.id) + "/";
+  const key = c.id + "|" + (c.headline||"") + "|" + (s ? 1 : 0);
+  if(!el.hidden && el.dataset.k === key) return;
+  el.dataset.k = key; el.hidden = false;
+  el.innerHTML = `<div class="wrap"><div class="sp-band"><a class="sp-grid" href="${esc(href)}">
+    ${c.image ? `<div class="sp-img"><img src="${esc(c.image)}" alt="${esc(c.alt||"")}" width="1200" height="655"></div>` : ""}
+    <div class="sp-text"><span class="sp-tag">Sponsored</span><h3>${esc(c.headline || (s && s.headline) || "")}</h3>${c.dek ? `<p>${esc(c.dek)}</p>` : ""}<span class="sp-go">${esc(c.cta || "Read more")} →</span>
+    <div class="sp-note">Paid-for feature</div></div></a></div></div>`;
+}
+fetch("/data/sponsored.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(c => { SP = c; renderSpon(); if(sponOn()){ try{ seaxRenderSoon(); }catch(_){} } }).catch(() => {});
+setInterval(() => { try{ renderSpon(); }catch(_){} }, 60000);
 /* Competition box (owner, 30 Nov 2026: "should be it's own box"): a reader competition shown just below The Weekend,
    from data/competition.json between its from and until times (UTC). Hidden at all other times. */
 let CP = null;
@@ -5547,7 +5579,7 @@ function rankStories(list, now){ return list.slice().sort((a,b) => frontScore(b,
 function frontPicks(){
   const now = Date.now();
   const pid = pinnedId();
-  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId() && s.id !== compSkipId());
+  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId() && s.id !== compSkipId() && s.id !== sponSkipId());
   const ranked = rankStories(list, now);
   let lead = null;
   const L = ED.lead || {};
@@ -5839,7 +5871,7 @@ function renderToday(){
 /* ---------- news: tiered ---------- */
 function renderNews(){
   const pid = pinnedId();
-  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && s.id !== compSkipId()).slice().sort(byTime);
+  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && s.id !== compSkipId() && s.id !== sponSkipId()).slice().sort(byTime);
   const used = new Set(heroList.map(s => s && s.id));
   const ranked = rankStories(all.filter(s => !used.has(s.id)), Date.now());
   const topIds = new Set(ranked.slice(0, 5).map(s => s.id));
