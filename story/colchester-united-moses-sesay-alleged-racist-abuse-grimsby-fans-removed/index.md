@@ -32,7 +32,7 @@ After the game Cowley called the scenes "just unacceptable". He said: "I've mana
 
 Speaking to BBC Essex after the game, Cowley said: "We come to football as professional people and we're not safe, and that's a really sad indictment of society unfortunately."
 
-Cowley told BBC Essex he had been told that the alleged racist abuse of Sesay came from an eight-year-old boy, who was removed from the ground along with his family.
+Cowley said he understood the alleged racist abuse of Sesay came from an eight-year-old boy, who was removed from the ground along with his family.
 
 [Listen to the full interview with Cowley on BBC Sounds](https://www.bbc.co.uk/sounds/play/p0pqy58f).
 
