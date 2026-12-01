@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "basildon-hospital-gas-and-air-suspended-maternity-staff-safety"
+  ],
+  "name": "Marie Goldman, MP for Chelmsford",
+  "label": "Picture",
+  "wide": "/img/people/marie-goldman-mp-wide.jpg",
+  "og": "/img/people/marie-goldman-mp-og.jpg",
+  "whole": true,
+  "creator": "UK Parliament",
+  "provider": "UK Parliament",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://members.parliament.uk/",
+  "plainCaption": "Marie Goldman, MP for Chelmsford. Picture: UK Parliament",
+  "addedBy": "owner, 30 Nov 2026 19:07 (official Parliament portrait for the Basildon gas and air story, reworked to lead on her Broomfield concerns from 1 Dec 07:00)"
+ },
+ {
+  "ids": [
    "anglia-ruskin-chancellor-sue-black-installed-chelmsford"
   ],
   "match": "\\b(?:Lady |Dame )?Sue Black\\b.*\\b(?:ARU|Anglia Ruskin|[Cc]hancellor)\\b|\\b(?:ARU|Anglia Ruskin).*\\bSue Black\\b",
@@ -140,9 +157,7 @@
   "addedBy": "owner, 25 Nov 2026 00:58 (picture of Peter Shilton supplied by the owner, for all Peter Shilton stories; no credit given yet, so no caption)"
  },
  {
-  "ids": [
-   "basildon-hospital-gas-and-air-suspended-maternity-staff-safety"
-  ],
+  "ids": [],
   "match": "\\bBasildon (University )?Hospital\\b",
   "name": "Basildon University Hospital",
   "label": "Picture",
@@ -2694,22 +2709,5 @@
   "source": "https://www.geograph.org.uk/photo/2240850",
   "plainCaption": "Broomfield Hospital, Chelmsford. Picture: Peter Stack, CC BY-SA 2.0",
   "addedBy": "owner, 30 Nov 2026 17:55 (Wikipedia infobox photo of Broomfield Hospital for the CQC prosecution story)"
- },
- {
-  "ids": [
-   "basildon-hospital-gas-and-air-suspended-maternity-staff-safety"
-  ],
-  "name": "Marie Goldman, MP for Chelmsford",
-  "label": "Picture",
-  "wide": "/img/people/marie-goldman-mp-wide.jpg",
-  "og": "/img/people/marie-goldman-mp-og.jpg",
-  "whole": true,
-  "creator": "UK Parliament",
-  "provider": "UK Parliament",
-  "license": "CC BY 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "source": "https://members.parliament.uk/",
-  "plainCaption": "Marie Goldman, MP for Chelmsford. Picture: UK Parliament",
-  "addedBy": "owner, 30 Nov 2026 19:07 (official Parliament portrait for the Basildon gas and air story, reworked to lead on her Broomfield concerns from 1 Dec 07:00)"
  }
 ]
