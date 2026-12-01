@@ -24,7 +24,7 @@ Officers turned each of those drivers round and sent them back to rejoin the A13
 
 All 35 will now get a notice of intended prosecution. This is the formal warning police send when they plan to take a driver to court for a motoring offence.
 
-## 'Please stay in your vehicles'
+## Advice for drivers held up by a crash
 
 PC James Nickless said officers also saw lots of people get out of their cars on the closed carriageway. "Please stay in your vehicles," he said, because people on foot get in the way of emergency vehicles trying to reach the scene.
 
