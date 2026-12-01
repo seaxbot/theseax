@@ -2,7 +2,7 @@
 
 **A man in his 30s was hurt on Station Road on Monday afternoon. Police want dashcam footage.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Station Road, Essex, England. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Station Road, Essex, England. Published: Tuesday 1 December 2026, 09:40 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
