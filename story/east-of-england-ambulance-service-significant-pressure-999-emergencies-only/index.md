@@ -1,4 +1,4 @@
-# Keep 999 for emergencies, says ambulance service under 'significant pressure'
+# Ambulance service under 'significant pressure' across Essex
 
 **The East of England Ambulance Service says people with non-urgent problems should use NHS 111, a GP or a pharmacy.**
 
