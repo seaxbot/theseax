@@ -2,7 +2,7 @@
 
 **Officers will test for drink and drugs and can stop suspects driving while results come back.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 1 December 2026, 10:05 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 1 December 2026, 10:05 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
@@ -16,7 +16,7 @@ Essex Police have started their Christmas crackdown on drink and drug drivers, w
 
 Operation Limit runs through December. Officers will carry out daily, intelligence-led patrols, focusing on areas with busy nightlife and roads where crashes often happen.
 
-Drug driving is the force's biggest concern. Arrests rose from 971 in 2024 to 1,874 in 2025, and Essex Police told the police and crime commissioner's annual conference this year that it had made 1,274 drug-driving arrests in the first six months of 2026.
+Drug driving is the force's biggest concern. Arrests rose from 971 in 2024 to 1,874 in 2025. Essex Police told the police and crime commissioner's annual conference this year that it had made 1,274 drug-driving arrests in the first six months of 2026.
 
 ## Tested for both
 
