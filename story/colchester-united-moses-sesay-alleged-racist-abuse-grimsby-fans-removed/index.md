@@ -32,9 +32,11 @@ After the game Cowley called the scenes "just unacceptable". He said: "I've mana
 
 Speaking to BBC Essex after the game, Cowley said: "We come to football as professional people and we're not safe, and that's a really sad indictment of society unfortunately."
 
+Cowley told BBC Essex he had been told that the alleged racist abuse of Sesay came from an eight-year-old boy, who was removed from the ground along with his family.
+
 Cowley said the problems continued after the game, when his players had gone back to the away changing room, according to the Gazette.
 
-The Gazette also reported that two Colchester players were allegedly cut by glass after the away changing-room window was smashed following the final whistle. The Seax has not been able to confirm this independently.
+Cowley also told BBC Essex that two Colchester players were hit by flying glass after the game. The Gazette reported the glass came from the away changing-room window, which was smashed after the final whistle.
 
 Video shared on social media shows a confrontation between Colchester players and Grimsby supporters by a stand exit after the final whistle. Stewards and staff can be seen moving in to separate them. There is no suggestion that anyone shown in the video or picture was involved in the alleged abuse.
 
