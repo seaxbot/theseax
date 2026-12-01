@@ -1,6 +1,6 @@
-# "Never seen scenes like this": Cowley after racism row at Grimsby
+# Colchester players in confrontation with Grimsby fans after racism row
 
-**The game was halted after Colchester's Moses Sesay reported abuse from home fans. Grimsby removed supporters from the ground.**
+**The game was halted after Colchester's Moses Sesay reported abuse from home fans, and Grimsby removed supporters from the ground.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Section: News. Topic: Sport.
 
