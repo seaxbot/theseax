@@ -30,6 +30,8 @@ Eight minutes were added at the end of the first half.
 
 After the game Cowley called the scenes "just unacceptable". He said: "I've managed for 20 years and never have I seen scenes like this."
 
+Speaking to BBC Essex after the game, Cowley said: "We come to football as professional people and we're not safe, and that's a really sad indictment of society unfortunately."
+
 Cowley said the problems continued after the game, when his players had gone back to the away changing room, according to the Gazette.
 
 The Gazette also reported that two Colchester players were allegedly cut by glass after the away changing-room window was smashed following the final whistle. The Seax has not been able to confirm this independently.
@@ -64,6 +66,7 @@ Neither club, the EFL nor Humberside Police had commented by late on Tuesday nig
 - [Grimsby Town: match information](https://gtfc.co.uk/match-information-colchester-united-h/)
 - [Grimsby Town: match preview (Sesay profile)](https://gtfc.co.uk/match-preview-colchester-united-h/)
 - [Grimsby Live: Mariners ahead of Colchester visit](https://grimsbytelegraph.co.uk/sport/mariners-balance-rotation-momentum-ahead-11261037)
+- [BBC Essex: Danny Cowley speaks after the game (BBC Sounds)](https://www.bbc.co.uk/sounds/play/p0pqy58f)
 
 ---
 Story page: https://theseax.com/story/colchester-united-moses-sesay-alleged-racist-abuse-grimsby-fans-removed/
