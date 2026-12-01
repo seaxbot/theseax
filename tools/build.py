@@ -1980,7 +1980,7 @@ def body_with_charts(it, body, opening=""):
     "This story needs visualisations to make it clear")."""
     paras = [str(p) for p in body if str(p).strip()]
     allowed = {str(u) for u in [it.get("url")] + [a.get("url") for a in (it.get("also") or []) if isinstance(a, dict)] if u}
-    charts = [c for c in (it.get("charts") or []) if isinstance(c, dict) and str(c.get("src") or "").startswith("/img/")]
+    charts = [c for c in (it.get("charts") or []) if isinstance(c, dict) and str(c.get("src") or "").startswith(("/img/", "/video/"))]
     rmap = roadmap_of(it)
     # interactive look-ups (owner, 20 Nov 2026: "a selector [so] people could select any one of their 56 neighbourhoods")
     # house price look-up (owner, 24 Nov 2026: "a dropdown to select your area"), same shape, type "price-lookup"
@@ -2017,6 +2017,10 @@ def body_with_charts(it, body, opening=""):
         out.append(f'<h2 class="bsub" style="font-size:1.25em;line-height:1.25;margin:1.6em 0 .4em">{E(p[3:].strip())}</h2>' if p.startswith("## ") else f"<p>{emph(xlinks(ilinks(E(p)), allowed))}</p>")
         for c in charts:
             if int(c.get("after", len(paras) - 1)) == i or (i == len(paras) - 1 and int(c.get("after", 0)) >= len(paras)):
+                if c.get("kind") == "video":  # our own short clip (owner, 1 Dec 2026: Grimsby v Colchester)
+                    out.append(f'<figure class="stock chart"><video src="{E(c["src"])}" poster="{E(c.get("poster") or "")}" controls playsinline preload="metadata" '
+                               f'style="display:block;width:100%;max-height:80vh;background:#000"></video><figcaption>{E(c.get("caption") or "")}</figcaption></figure>')
+                    continue
                 out.append(f'<figure class="stock chart"><img src="{E(c["src"])}?v=1" width="{E(c.get("w") or 1200)}" '
                            f'height="{E(c.get("h") or 700)}" alt="{E(c.get("alt") or "")}" loading="lazy">'
                            + (f'<figcaption>{E(c.get("caption") or "")}</figcaption></figure>' if c.get("kind") == "photo" else f'<figcaption><b>Chart</b>. {E(c.get("caption") or "")}</figcaption></figure>'))
