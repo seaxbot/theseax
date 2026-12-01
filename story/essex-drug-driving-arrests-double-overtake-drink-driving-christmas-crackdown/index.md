@@ -1,16 +1,22 @@
-# Essex Police Christmas crackdown targets drivers on ketamine and laughing gas
+# Driver clocked at 92mph is first arrest in Essex Police Christmas crackdown
 
-**Officers will test for drink and drugs and can stop suspects driving while results come back.**
+**Police say a roadside drug wipe was positive for cocaine. Officers will target drink and drug drivers all December.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 1 December 2026, 10:05 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 1 December 2026, 10:05 (UK time). Updated: Tuesday 1 December 2026, 16:20. Section: News. Topic: Police.
 
 ## Key points
 
-- Operation Limit runs through December
-- 1,274 drug-driving arrests in the first half of 2026
+- Arrest came 67 seconds into Operation Limit, police say
+- Roadside tests for ketamine and laughing gas
 - Call 999 if an impaired driver is about to set off
 
 ## The story
+
+Essex Police made the first arrest of their Christmas drink and drug driving crackdown just 67 seconds after it began, the force says.
+
+A driver was stopped after being detected travelling at 92mph. He was tested for both alcohol and drugs, and police say a roadside drug wipe indicated he was positive for cocaine.
+
+Police say they can use bail conditions before charge to stop offenders getting back behind the wheel, and that drivers could be banned within 24 hours of being charged.
 
 Essex Police have started their Christmas crackdown on drink and drug drivers, with officers checking for drivers impaired by substances such as ketamine and nitrous oxide, also known as laughing gas.
 
