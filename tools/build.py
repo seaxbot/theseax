@@ -736,6 +736,8 @@ def is_christmas(it, sec):
 # with weight 9 or 10; every specific photo rule above it, and a stock photo, still win. Same rule as the page's
 # isBreakingArtStory.
 def is_major_breaking(it, sec):
+    if it.get("breakingArt") is True:  # owner forced the Breaking News picture (1 Dec 2026)
+        return True
     if sec != "news":
         return False
     try:
