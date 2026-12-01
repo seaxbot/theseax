@@ -43,11 +43,13 @@ minutes in all, at most 30 searches or fetches. A thin section is said to be thi
 - Desk health: any desk whose last entry in its log, or last commit, is more than a day old. One line each.
 
 ## 2. What the competition is leading with (about 8 minutes)
-Look at the front pages or latest-news pages of: Essex Live, the Echo (Basildon, Southend), the Gazette (Colchester),
-Chelmsford and Braintree Weekly News titles, BBC News Essex, ITV Anglia, Your Thurrock and Your Harlow, Yellow
-Advertiser, Clacton and Harwich papers, Saffron Walden Reporter, Maldon Standard, and Essex County Council, Essex
-Police and Essex Fire newsrooms. If a page will not load, use WebSearch (mode "extended") for the title plus "Essex"
-and today's date instead of skipping it. For each: its top story in your own words (never copy a headline at length),
+Start from the file the "Rival front pages" workflow saves at 06:02 UK each day (owner, 1 Dec 2026: web page reading
+was being blocked by unanswered approval prompts): `git fetch origin rivals-data && git show FETCH_HEAD:rivals.json`.
+It holds up to 12 headlines, links and short summaries for each of 19 rival and official pages, read on GitHub's
+servers. Check "fetched" is from this morning; if it is older, say so. Do NOT try to open those pages yourself. For any
+site in the file with no items, name it in one line with its "error" and use one WebSearch for it instead (no
+site-only searches: those are blocked too). Yellow Advertiser, Essex Police and ITV Anglia usually come back empty.
+For each: its top story in your own words (never copy a headline at length),
 and whether The Seax has it (search edition.json and data/archive.json). Then a short list, "They have it, we do
 not", most important first, each with the original source to check (police, council, court, company), not just the
 rival's report.
