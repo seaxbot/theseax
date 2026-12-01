@@ -1,13 +1,13 @@
-# Colchester players in confrontation with Grimsby fans after racism row
+# Police called in after Grimsby v Colchester racism row and post-match incident
 
-**The game was halted after Colchester's Moses Sesay reported abuse from home fans, and Grimsby removed supporters from the ground.**
+**Grimsby ejected a fan after Colchester's Moses Sesay reported racist abuse, and the club is working with police over a separate incident after the game.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Section: News. Topic: Sport.
 
 ## Key points
 
-- Match stopped late in the first half
-- Grimsby removed fans for 'discriminatory behaviour'
+- Colchester boss says an eight-year-old boy was removed
+- Two Colchester players hit by flying glass, Cowley says
 - Colchester lost 2-1 after a late red card
 
 ## The story
