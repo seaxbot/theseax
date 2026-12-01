@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 - Match stopped late in the first half
 - Grimsby removed fans for 'discriminatory behaviour'
-- Colchester lost 2-1 after a late red card
+- Players and fans in confrontation after the game
 
 ## The story
 
@@ -25,6 +25,8 @@ The incident led to a heated exchange between Cowley, his brother and assistant 
 After the game Cowley said: "I've managed for 20 years and never have I seen scenes like this."
 
 The Gazette also reported that two Colchester players were allegedly cut by glass after the away changing-room window was smashed following the final whistle. The Seax has not been able to confirm this independently.
+
+Video shared on social media shows a confrontation between Colchester players and Grimsby supporters by a stand exit after the final whistle. Stewards and staff can be seen moving in to separate them.
 
 ## The match
 
