@@ -14,17 +14,15 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Epp
 
 Traffic held on the M11 southbound near Epping after a crash involving several vehicles on Wednesday evening has now been released.
 
-National Highways said traffic was stopped between junction 7, at Harlow, and junction 6, where the M11 meets the M25 near Epping.
+National Highways said traffic was held between junction 7, at Harlow, and junction 6, where the M11 meets the M25 near Epping.
 
-All emergency services are at the scene, it said.
+All emergency services went to the scene, it said.
 
 ## Delays
 
 National Highways said traffic was first held at about 8.10pm, with delays of around 50 minutes and three miles of queues. By its next update, delays had grown to 60 minutes and five miles, as emergency services worked to clear the vehicles and reopen all lanes.
 
 In its final update, at about 8.40pm, National Highways said traffic had been released. Delays of about 60 minutes and five miles of queues remained on the approach, and it wished drivers a safe onward journey.
-
-There are no details yet about injuries or how many vehicles were involved.
 
 ## Weather
 
