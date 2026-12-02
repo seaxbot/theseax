@@ -218,6 +218,30 @@ def keep_inquests(out, live):
         out[sec] = newest_first(out.get(sec) or [])
     return back
 
+FRONT_N = 6
+FRONT_MIN_WEIGHT = 6
+FRONT_HOURS = 24
+
+def refresh_front(out):
+    """Owner, 2 Dec 2026: keep the front slots fresh. Fill them with the newest stories of weight 6 or more from the
+    last 24 hours (newest headline first, the lead excluded). Older slot holders only fill any gaps that remain."""
+    stories = [s for s in out.get("stories") or [] if isinstance(s, dict) and s.get("id")]
+    lead = (out.get("lead") or {}).get("id")
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=FRONT_HOURS)
+    def t(s):
+        ts = [x for x in (parse_t(s.get("headlineAt")), story_t(s)) if x]
+        return max(ts) if ts else None
+    fresh = [s for s in stories if s["id"] != lead and (s.get("weight") or 0) >= FRONT_MIN_WEIGHT and (t(s) or cutoff) > cutoff]
+    fresh.sort(key=lambda s: t(s), reverse=True)
+    front = [s["id"] for s in fresh][:FRONT_N]
+    have = {s["id"] for s in stories}
+    for i in out.get("front") or []:
+        if len(front) >= FRONT_N:
+            break
+        if i in have and i not in front and i != lead:
+            front.append(i)
+    out["front"] = front
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--edition", help="full edition file from the newsroom")
@@ -485,6 +509,7 @@ def main():
                 out["sport"]["stories"] = [it for it in out["sport"]["stories"] if it.get("id") not in tkn]
             if isinstance(out.get("front"), list):
                 out["front"] = [i for i in out["front"] if i not in tkn]
+        refresh_front(out)
         dump(out, os.path.join(ROOT, "edition.json"))
         built = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build.py")], capture_output=True, text=True)
         if built.returncode:
