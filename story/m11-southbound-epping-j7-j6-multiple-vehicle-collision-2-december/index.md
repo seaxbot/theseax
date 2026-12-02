@@ -1,18 +1,18 @@
-# M11 traffic held near Epping after crash involving several vehicles
+# M11 traffic released near Epping after crash, but long delays remain
 
-**Traffic is being held on the M11 southbound between junction 7 at Harlow and junction 6 at Epping. All emergency services are at the scene.**
+**Traffic held on the M11 southbound between junctions 7 and 6 after a crash involving several vehicles has now been released. Delays of about an hour remain.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Essex, England. Published: Wednesday 2 December 2026, 20:25 (UK time). Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Essex, England. Published: Wednesday 2 December 2026, 20:25 (UK time). Updated: Wednesday 2 December 2026, 20:51. Section: News. Topic: Travel.
 
 ## Key points
 
-- Delays of about 50 minutes
-- Three miles of queues on the approach
-- National Highways says plan ahead
+- Traffic released at about 8.40pm
+- Delays of 60 minutes and 5 miles of queues
+- Emergency services worked to clear the vehicles
 
 ## The story
 
-Traffic is being held on the M11 southbound near Epping after a crash involving several vehicles on Wednesday evening.
+Traffic held on the M11 southbound near Epping after a crash involving several vehicles on Wednesday evening has now been released.
 
 National Highways said traffic was stopped between junction 7, at Harlow, and junction 6, where the M11 meets the M25 near Epping.
 
@@ -20,9 +20,9 @@ All emergency services are at the scene, it said.
 
 ## Delays
 
-At about 8.10pm there were delays of around 50 minutes, with three miles of queues on the approach. National Highways is asking drivers to plan ahead.
+National Highways said traffic was first held at about 8.10pm, with delays of around 50 minutes and three miles of queues. By its next update, delays had grown to 60 minutes and five miles, as emergency services worked to clear the vehicles and reopen all lanes.
 
-Drivers heading south towards the M25 and London may want to avoid the area if they can, or allow plenty of extra time.
+In its final update, at about 8.40pm, National Highways said traffic had been released. Delays of about 60 minutes and five miles of queues remained on the approach, and it wished drivers a safe onward journey.
 
 There are no details yet about injuries or how many vehicles were involved.
 
@@ -38,7 +38,7 @@ National Highways posts live updates on its traffic website and on its East regi
 
 This stretch of the M11 between Harlow and the M25 has been closed several times this year after crashes.
 
-We will update this story as we hear more.
+There is no information yet about injuries. We will update this story if Essex Police release details.
 
 ## Sources
 
