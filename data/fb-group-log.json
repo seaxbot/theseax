@@ -896,6 +896,14 @@
    "h": "Vanguard security patrols to continue for 6 more months",
    "result": "removed",
    "note": "Trial 2 Dec. First Seax post by the desk here; vetted (no rules, no Group by). Removed within seconds: my_posted_content shows Removed, 2 posts."
+  },
+  {
+   "g": "galleywood-community-hub-3495",
+   "s": "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+   "t": 1796205197261,
+   "h": "Vanguard security patrols to continue for 6 more months",
+   "result": "declined",
+   "note": "Trial 2 Dec. First Seax post here; vetted (rules allow events and local businesses). Automatically declined: criteria 'New profile, account 1 month or less'."
   }
  ],
  "joins": [

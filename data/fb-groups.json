@@ -115,7 +115,8 @@
     "sandon"
    ],
    "status": "on",
-   "perWeek": 3
+   "perWeek": 3,
+   "note": "2 Dec 2026: skipped, group shows Pending admin approval (2 Seax posts). "
   },
   {
    "id": "859993927516358",
@@ -2475,10 +2476,11 @@
     "galleywood",
     "chelmsford"
    ],
-   "status": "on",
+   "status": "hold",
    "perWeek": 1,
    "joined": "2026-11-21",
-   "note": "Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+   "note": "HOLD until 10 Dec 2026: auto-declines posts from profiles a month old or less (2 Dec trial, Vanguard post). Vetted 2 Dec: no Group by; rules no hate, no selling, be kind, no @everyone. Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages.",
+   "approval": "auto-declined"
   },
   {
    "id": "stanwaycommunitygroup",
@@ -3501,10 +3503,10 @@
     "hythe",
     "colchester"
    ],
-   "status": "on",
+   "status": "caution",
    "perWeek": 1,
    "joined": "2026-11-22",
-   "note": "Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+   "note": "Vetted 2 Dec 2026: rules: apolitical (no party posts), no advertising, no self-promotion or irrelevant links, posts must apply to the Hythe. Only Hythe-specific non-political stories. Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
   },
   {
    "id": "210990489476033",
