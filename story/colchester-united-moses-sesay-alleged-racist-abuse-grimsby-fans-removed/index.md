@@ -1,20 +1,34 @@
-# Police forces to investigate alleged racism and trouble at Grimsby v Colchester
+# 10 year old boy removed from Grimsby game over alleged racist abuse, police say
 
-**Colchester's Moses Sesay reported racist abuse from home fans. Both clubs say an incident inside the stadium after the game will also be investigated.**
+**Humberside Police say the boy was taken out of Blundell Park with an appropriate adult after Colchester's Moses Sesay reported racist abuse. Enquiries are ongoing.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Updated: Wednesday 2 December 2026, 15:35. Section: News. Topic: Sport.
 
 ## Key points
 
-- Police say a 10 year old boy was removed from the ground
-- Window smashed near changing rooms, police confirm
-- Colchester lost 2-1 after a late red card
+- Police say the boy will be dealt with appropriately
+- Grimsby urges people not to speculate
+- FA to check Grimsby took appropriate action
 
 ## The story
 
-Colchester United manager Danny Cowley says he has never seen scenes like those at Grimsby Town on Tuesday night, after a match marred by alleged racist abuse of one of his players.
+A 10 year old boy was removed from Grimsby Town's ground after a Colchester United player reported racist abuse during Tuesday night's match, police have confirmed.
 
-The League Two game at Blundell Park was halted for several minutes late in the first half. Colchester's Moses Sesay, 19, reported discriminatory language from home supporters as he prepared to take a corner.
+Humberside Police said it received a report at about 8.15pm of racial abuse towards a Colchester player at Blundell Park. The boy was taken out of the stadium with an appropriate adult. The force said enquiries were ongoing to establish the circumstances, and that he would be "dealt with appropriately".
+
+Colchester's Moses Sesay, 19, reported the abuse as he prepared to take a corner late in the first half, and the game was halted for several minutes.
+
+Under the law in England and Wales, a child of 10 can be held criminally responsible. The boy has not been named, and The Seax will not identify him.
+
+## Latest statements
+
+Grimsby Town said it was working closely with the police and was aware of footage and differing accounts of what happened. "It is important that the police are given the opportunity to establish the full facts," the club said. It asked anyone with information, photos or video to contact the police, and asked people to avoid speculation.
+
+The Football Association said it would work with Grimsby and the relevant authorities to make sure the club has taken appropriate action over the incidents.
+
+Colchester manager Danny Cowley said he had never seen scenes like those in 20 years of management.
+
+## How it began
 
 Shortly afterwards Grimsby announced over the stadium speakers that it had "no choice but to remove fans from the stadium due to discriminatory behaviour".
 
@@ -24,11 +38,7 @@ Colchester United said in its own statement that members of the crowd were eject
 
 "Both clubs condemn discrimination in its entirety," the statement said. It added that all parties were aware of an incident post-match inside the stadium, which will be investigated further.
 
-## What the police say
-
-[Humberside Police said on Wednesday](https://www.humberside.police.uk/news/humberside/news/news/2026/december/update-following-grimsby-town-football-game/) it received a report at about 8.15pm of racial abuse towards a Colchester player. It said a 10-year-old boy was removed from the stadium with an appropriate adult.
-
-The force said enquiries were ongoing to establish the circumstances, and that the boy would be "dealt with appropriately".
+## The trouble after the game
 
 Police said they received a second report that a window had been smashed near the changing rooms. That reportedly led to an altercation between fans and players between 10pm and 10.30pm.
 
@@ -79,6 +89,8 @@ Anyone with information is asked to call Humberside Police on 101, quoting log 7
 ## Sources
 
 - [PA](https://www.barkinganddagenhampost.co.uk/sport/national/26780511.charles-vernam-completes-late-turnaround-ben-perry-sees-colchester/)
+- [Sky Sports: police confirm boy removed](https://www.skysports.com/football/news/13619119/police-confirm-10-year-old-boy-removed-from-ground-during-grimsby-vs-colchester-after-allegation-of-racist-abuse-towards-visiting-player)
+- [ITV Calendar: boy removed from Grimsby match](https://www.itv.com/news/calendar/2026-12-02/10-year-old-kicked-out-of-grimsby-town-match-following-racial-abuse-reports)
 - [Humberside Police: update following Grimsby Town game](https://www.humberside.police.uk/news/humberside/news/news/2026/december/update-following-grimsby-town-football-game/)
 - [Grimsby Town: club statement](https://gtfc.co.uk/club-statement-colchester-united/)
 - [Colchester Gazette: Cowley condemns incidents at Grimsby](https://www.gazette-news.co.uk/sport/colchesterunited/26780526.colchester-boss-danny-cowley-condemns-incidents-grimsby/)
