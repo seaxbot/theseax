@@ -3,6 +3,17 @@
   "ids": [
    "m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december"
   ],
+  "name": "Traffic camera view of the M11 near Epping",
+  "label": "Picture",
+  "wide": "/img/people/m11-epping-crash-traffic-camera-wide.jpg",
+  "og": "/img/people/m11-epping-crash-traffic-camera-og.jpg",
+  "creator": "National Highways",
+  "provider": "National Highways",
+  "plainCaption": "Queues on the M11 near Epping at 8.33pm on Wednesday, seen on a traffic camera. Picture: National Highways",
+  "addedBy": "owner, 2 Dec 2026"
+ },
+ {
+  "ids": [],
   "name": "Traffic map of the M11 near Epping",
   "label": "Map",
   "wide": "/img/people/m11-epping-crash-google-map-wide.jpg",
