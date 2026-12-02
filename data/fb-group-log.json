@@ -1102,8 +1102,8 @@
    "s": "east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
    "t": 1796212829839,
    "h": "Ambulance service covering Essex declares critical incident as 999 calls soar",
-   "result": "pending",
-   "note": "Trial 2 Dec. First Seax post here; vetted (no Group by; rules: be kind, no hate, keep it relevant to Gosfield and nearby towns). Held for admin approval (Pending 1 post)."
+   "result": "live",
+   "note": "Trial 2 Dec. First Seax post here; vetted (no Group by; rules: be kind, no hate, keep it relevant to Gosfield and nearby towns). Held for admin approval (Pending 1 post). LIVE: an admin approved it (notification seen 15:50 UTC, 2 Dec)."
   },
   {
    "g": "wickford-chat-group-9041",
@@ -1342,8 +1342,8 @@
    "s": "southend-former-mayor-david-norman-mbe-dies-tributes",
    "t": 1796221358980,
    "h": "Tributes to former Southend mayor David Norman, a 'giant' of city politics",
-   "result": "pending",
-   "note": "Trial 2 Dec. Southend story (hook: Better Queensway, mayor 2011 to 2012). Held for admin approval (Pending 1 post) with his portrait."
+   "result": "live",
+   "note": "Trial 2 Dec. Southend story (hook: Better Queensway, mayor 2011 to 2012). Held for admin approval (Pending 1 post) with his portrait. LIVE: an admin approved it (notification seen 15:50 UTC, 2 Dec)."
   },
   {
    "g": "essex-uk-community-2437",
@@ -1424,6 +1424,14 @@
    "h": "Tributes to former Southend mayor David Norman, a 'giant' of city politics",
    "result": "live",
    "note": "Trial 2 Dec. Southend political story (Politics tag allowed; hook: council leader's attributed tribute, Victoria ward). Live at once (Published 8). Southend groups left for this story: none eligible (We Love Southend-on-Sea one post a day per business, used today; Your Southend, We Are Southend, Essex, Southend Community pending; Southchurch off; Westcliff not approved; Shoeburyness residents Fridays only), so it stops at 7 live or pending."
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1796226283799,
+   "h": "Home Office seeks urgent powers to keep Wethersfield asylum site beyond 2027",
+   "result": "pending",
+   "note": "Trial 2 Dec. Wethersfield story (neighbouring Halstead/Gosfield group; Braintree Hub already had the owner's hand post). Held for admin approval (toast: submitted to group admins) with the airbase gate picture."
   }
  ],
  "joins": [
