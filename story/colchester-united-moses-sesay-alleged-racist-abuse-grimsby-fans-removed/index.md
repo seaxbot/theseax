@@ -30,7 +30,7 @@ Humberside Police said it received a report at about 8.15pm of racial abuse towa
 
 Under the law in England and Wales, a child of 10 can be held criminally responsible.
 
-## Latest statements
+## Earlier statements
 
 Grimsby Town said it was working closely with the police and was aware of footage and differing accounts of what happened. "It is important that the police are given the opportunity to establish the full facts," the club said. It asked anyone with information, photos or video to contact the police, and asked people to avoid speculation.
 
