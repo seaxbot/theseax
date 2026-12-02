@@ -6,8 +6,9 @@
 <url><loc>https://theseax.com/whats-on/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/standards/</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
 <url><loc>https://theseax.com/corrections/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
-<url><loc>https://theseax.com/briefing/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://theseax.com/briefing/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://theseax.com/story/the-seax-launches/</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://theseax.com/story/operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://theseax.com/story/woodvalley-vineyard-billericay-licence-hearing-28-objections/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://theseax.com/story/colchester-council-cabinet-leisure-world-budget-gap-december/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://theseax.com/story/thurrock-local-plan-cabinet-march-2027-deadline-28880-homes/</loc><lastmod>2026-12-02</lastmod></url>
@@ -977,7 +978,6 @@
 <url><loc>https://theseax.com/story/chelmsford-local-plan-examination-hearings-begin/</loc><lastmod>2026-10-06</lastmod></url>
 <url><loc>https://theseax.com/story/o-chelmsford-local-plan-examination-hearings/</loc><lastmod>2026-10-06</lastmod></url>
 <url><loc>https://theseax.com/story/o-chelmsford-local-plan-hearings-10-november/</loc><lastmod>2026-10-06</lastmod></url>
-<url><loc>https://theseax.com/briefing/2026-12-02/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-12-01/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-11-30/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-11-29/</loc><lastmod>2026-11-29</lastmod></url>
@@ -1010,13 +1010,13 @@
 <url><loc>https://theseax.com/news/southend/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/basildon-thurrock/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/brentwood/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/braintree-witham/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/braintree-witham/</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/maldon/</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/clacton-tendring/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/saffron-walden-uttlesford/</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/harlow-epping/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/traffic-travel/</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/crime/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/crime/</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/health/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/business/</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/education/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
