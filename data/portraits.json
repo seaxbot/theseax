@@ -1,6 +1,35 @@
 [
  {
   "ids": [
+   "essex-police-live-facial-recognition-cameras-christmas-16-dates-grays"
+  ],
+  "match": "[Ff]acial recognition",
+  "name": "Essex Police live facial recognition van",
+  "label": "Picture",
+  "wide": "/img/people/essex-police-live-facial-recognition-wide.jpg",
+  "og": "/img/people/essex-police-live-facial-recognition-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "plainCaption": "An Essex Police live facial recognition van. Picture: Essex Police",
+  "whole": true,
+  "addedBy": "owner, 2 Dec 2026 (for all facial recognition stories)"
+ },
+ {
+  "ids": [
+   "colchester-american-candy-shop-chill-zone-closed-three-months"
+  ],
+  "match": "American Candy Shop|Chill Zone",
+  "name": "Officers serving a closure order on a Colchester sweet shop",
+  "label": "Picture",
+  "wide": "/img/people/colchester-american-candy-shop-closure-order-wide.jpg",
+  "og": "/img/people/colchester-american-candy-shop-closure-order-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "plainCaption": "Officers put up a closure order at the American Candy Shop in St Botolph's Street, Colchester. Picture: Essex Police",
+  "addedBy": "owner, 2 Dec 2026"
+ },
+ {
+  "ids": [
    "essex-highways-winter-ready-55-gritters-21-new-salt-barns-stocked"
   ],
   "match": "[Gg]ritt|[Gg]ritting|[Ss]alt barn",
