@@ -1,4 +1,4 @@
-# 10 year old boy removed from Grimsby game over alleged racist abuse, police say
+# 10 year old boy removed from Grimsby v Colchester over alleged racist abuse
 
 **Humberside Police say the boy was taken out of Blundell Park with an appropriate adult after Colchester's Moses Sesay reported racist abuse. Enquiries are ongoing.**
 
