@@ -18,7 +18,7 @@ The League Two game at Blundell Park was halted for several minutes late in the 
 
 Shortly afterwards Grimsby announced over the stadium speakers that it had "no choice but to remove fans from the stadium due to discriminatory behaviour".
 
-In a statement late on Tuesday, Grimsby Town said an individual had been identified and ejected from the stadium after the allegation of discriminatory language was reported. The club said it was working with the relevant authorities and has a zero-tolerance approach to discrimination.
+[In a statement](https://gtfc.co.uk/club-statement-colchester-united/) late on Tuesday, Grimsby Town said an individual had been identified and ejected from the stadium after the allegation of discriminatory language was reported. The club said it was working with the relevant authorities and has a zero-tolerance approach to discrimination.
 
 ## How the night unfolded
 
@@ -65,7 +65,7 @@ Colchester United, the EFL and Humberside Police had not commented by late on Tu
 ## Sources
 
 - [PA](https://www.barkinganddagenhampost.co.uk/sport/national/26780511.charles-vernam-completes-late-turnaround-ben-perry-sees-colchester/)
-- [Grimsby Town: club statement](https://gtfc.co.uk/club-statement-colchester-united)
+- [Grimsby Town: club statement](https://gtfc.co.uk/club-statement-colchester-united/)
 - [Colchester Gazette: Cowley condemns incidents at Grimsby](https://www.gazette-news.co.uk/sport/colchesterunited/26780526.colchester-boss-danny-cowley-condemns-incidents-grimsby/)
 - [Colchester Gazette: match report](https://www.gazette-news.co.uk/sport/colchesterunited/26780431.colchester-united-lost-grimsby-town-league-two/)
 - [PA match report](https://www.barkinganddagenhampost.co.uk/sport/national/26780511.charles-vernam-completes-late-turnaround-ben-perry-sees-colchester/)
