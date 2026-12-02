@@ -1,4 +1,4 @@
-# Police forces to investigate alleged racism and trouble at Grimsby v Colchester match
+# Police forces to investigate alleged racism and trouble at Grimsby v Colchester
 
 **Colchester's Moses Sesay reported racist abuse from home fans. Both clubs say an incident inside the stadium after the game will also be investigated.**
 
