@@ -595,7 +595,9 @@
     "coggeshall"
    ],
    "status": "on",
-   "perWeek": 2
+   "perWeek": 2,
+   "note": "Vetted 2 Dec 2026: no rules, no Group by banner, about 900 posts a month. First desk post (potholes) went live at once.",
+   "approval": "instant"
   },
   {
    "id": "397895663748825",
