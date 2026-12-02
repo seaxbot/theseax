@@ -2,12 +2,12 @@
 
 **Colchester's Moses Sesay reported racist abuse from home fans. Both clubs say an incident inside the stadium after the game will also be investigated.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Section: Courts. Topic: Sport.
 
 ## Key points
 
-- Colchester boss says he was told 8-yr old & his family were removed
-- Two Colchester players hit by flying glass, Cowley says
+- Police say a 10 year old boy was removed from the ground
+- Window smashed near changing rooms, police confirm
 - Colchester lost 2-1 after a late red card
 
 ## The story
@@ -24,6 +24,16 @@ Colchester United said in its own statement that members of the crowd were eject
 
 "Both clubs condemn discrimination in its entirety," the statement said. It added that all parties were aware of an incident post-match inside the stadium, which will be investigated further.
 
+## What the police say
+
+[Humberside Police said on Wednesday](https://www.humberside.police.uk/news/humberside/news/news/2026/december/update-following-grimsby-town-football-game/) it received a report at about 8.15pm of racial abuse towards a Colchester player. It said a 10-year-old boy was removed from the stadium with an appropriate adult.
+
+The force said enquiries were ongoing to establish the circumstances, and that the boy would be "dealt with appropriately".
+
+Police said they received a second report that a window had been smashed near the changing rooms. That reportedly led to an altercation between fans and players between 10pm and 10.30pm.
+
+No players or members of the public were seriously injured, the force said. It is working with both clubs to identify those involved.
+
 ## How the night unfolded
 
 Cowley and his brother and assistant, Nicky Cowley, are former Lincoln City managers, and the Colchester Gazette reported they were getting plenty of stick from fans behind the dugouts early in the game. Colchester had won on all of their last four visits to Blundell Park, according to Grimsby Live.
@@ -38,13 +48,13 @@ After the game Cowley told the Colchester Gazette the scenes were "just unaccept
 
 Speaking to BBC Essex after the game, Cowley said: "We come to football as professional people and we're not safe, and that's a really sad indictment of society unfortunately."
 
-Cowley said he understood the alleged racist abuse of Sesay came from an eight-year-old boy, who was removed from the ground along with his family.
+Cowley said he understood the alleged abuse came from an eight-year-old boy, who was removed along with his family. Humberside Police later said the boy was 10.
 
 [Listen to the full interview with Cowley on BBC Sounds](https://www.bbc.co.uk/sounds/play/p0pqy58f).
 
 Cowley said the problems continued after the game, when his players had gone back to the away changing room, according to the Gazette.
 
-Cowley also told BBC Essex that two Colchester players were hit by flying glass after the game. The Gazette reported the glass came from the away changing-room window, which was smashed after the final whistle.
+Cowley also told BBC Essex that two Colchester players were hit by flying glass after the game. Police have confirmed a window was smashed near the changing rooms.
 
 Video shared on social media shows a confrontation between Colchester players and Grimsby supporters by a stand exit after the final whistle. Stewards and staff can be seen moving in to separate them. There is no suggestion that anyone shown in the video or picture was involved in the alleged abuse.
 
@@ -64,11 +74,12 @@ Sesay is on a season-long loan from Southampton, having started out in Chelsea's
 
 ## What happens next
 
-The EFL had not commented by early on Wednesday. The Seax will update this story.
+Anyone with information is asked to call Humberside Police on 101, quoting log 7 of 2 December, or Crimestoppers anonymously on 0800 555 111. The EFL had not commented by Wednesday lunchtime.
 
 ## Sources
 
 - [PA](https://www.barkinganddagenhampost.co.uk/sport/national/26780511.charles-vernam-completes-late-turnaround-ben-perry-sees-colchester/)
+- [Humberside Police: update following Grimsby Town game](https://www.humberside.police.uk/news/humberside/news/news/2026/december/update-following-grimsby-town-football-game/)
 - [Grimsby Town: club statement](https://gtfc.co.uk/club-statement-colchester-united/)
 - [Colchester Gazette: Cowley condemns incidents at Grimsby](https://www.gazette-news.co.uk/sport/colchesterunited/26780526.colchester-boss-danny-cowley-condemns-incidents-grimsby/)
 - [Colchester Gazette: match report](https://www.gazette-news.co.uk/sport/colchesterunited/26780431.colchester-united-lost-grimsby-town-league-two/)
