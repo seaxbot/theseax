@@ -1,18 +1,18 @@
-# Henry Nowak's killer loses bid to take sentence appeal to Supreme Court
+# Henry Nowak's killer loses Supreme Court bid on eve of his death anniversary
 
-**Senior judges have refused Vickrum Digwa permission to challenge his 25 year minimum term for murdering the Chafford Hundred student at the UK's highest court.**
+**On the eve of the first anniversary of the Chafford Hundred student's death, judges refused Vickrum Digwa permission to challenge his 25 year minimum term at the UK's highest court.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Chafford Hundred, Essex, England. Published: Wednesday 2 December 2026, 19:45 (UK time). Section: News. Topic: Courts.
 
 ## Key points
 
+- Ruling came on the eve of the anniversary of Henry's death
 - Digwa can still ask the Supreme Court directly
 - Police watchdog looking at a 2022 gunshots report
-- Thursday marks a year since Henry's death
 
 ## The story
 
-The man who murdered Chafford Hundred student Henry Nowak has been refused permission to take an appeal against his sentence to the Supreme Court.
+On the eve of the first anniversary of his death, the man who murdered Chafford Hundred student Henry Nowak has been refused permission to take an appeal against his sentence to the Supreme Court.
 
 Vickrum Digwa, 23, stabbed Henry, 18, in Southampton on 3 December last year. He filmed him as he lay dying and falsely told emergency services that the student had racially abused him.
 
@@ -36,7 +36,7 @@ Also on Wednesday, Hampshire and Isle of Wight Constabulary said it had referred
 
 The force said the matter is part of the Home Office review and it could not comment further.
 
-Thursday, 3 December, marks a year since Henry's death.
+Thursday, 3 December, marks one year since Henry died.
 
 ## Sources
 
