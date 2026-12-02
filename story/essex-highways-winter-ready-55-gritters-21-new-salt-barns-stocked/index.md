@@ -1,4 +1,4 @@
-# Essex ready for winter with 55 gritters and salt barns full
+# Essex gritters ready for winter as 21 new lorries join the fleet
 
 **Twenty-one new gritters have joined the fleet, with 104 drivers ready to treat the main roads when frost is forecast.**
 
