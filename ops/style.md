@@ -131,3 +131,5 @@ newsroom run rewrites at least 8 of them, lead and "front" first, then highest w
 ones properly (sources, context, what next) and rewrite the rest in this style using only facts from sources read.
 Keep each story's id. Record "style: <ids rewritten>" in the log notes. Other desks do the same for their own items
 whenever they touch them.
+
+- Plain English ages in headlines (owner, 2 Dec 2026): write "missing 13 year old Maldon boy", not newspaper shorthand like "Maldon boy, 13". Same for all headlines: say it the way people speak, no tabloid compression.
