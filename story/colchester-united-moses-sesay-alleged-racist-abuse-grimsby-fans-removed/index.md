@@ -30,11 +30,11 @@ Cowley and his brother and assistant, Nicky Cowley, are former Lincoln City mana
 
 After the alleged abuse of Sesay, the referee spoke to stewards before allowing play to continue. Angry words were exchanged between the Cowleys and Grimsby manager David Artell in the technical areas, according to the Gazette.
 
-Eight minutes were added at the end of the first half.
+Eight minutes were added at the end of the first half, the Gazette reported.
 
 ## After the final whistle
 
-After the game Cowley called the scenes "just unacceptable". He said: "I've managed for 20 years and never have I seen scenes like this."
+After the game Cowley told the Colchester Gazette the scenes were "just unacceptable". He said: "I've managed for 20 years and never have I seen scenes like this."
 
 Speaking to BBC Essex after the game, Cowley said: "We come to football as professional people and we're not safe, and that's a really sad indictment of society unfortunately."
 
@@ -48,7 +48,7 @@ Cowley also told BBC Essex that two Colchester players were hit by flying glass 
 
 Video shared on social media shows a confrontation between Colchester players and Grimsby supporters by a stand exit after the final whistle. Stewards and staff can be seen moving in to separate them. There is no suggestion that anyone shown in the video or picture was involved in the alleged abuse.
 
-Grimsby said it was also aware of a separate incident after the match and was working with Humberside Police. It said it would share more when it could.
+Grimsby said it was working with Humberside Police on the incident after the match, and would share more when it could.
 
 ## The match
 
