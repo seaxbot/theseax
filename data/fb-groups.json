@@ -1215,7 +1215,7 @@
    ],
    "status": "caution",
    "perWeek": 1,
-   "note": "Strict rules: no business ads, some profiles declined automatically."
+   "note": "2 Dec 2026 11:48: skipped in the trial, shows Pending admin approval (5 Seax posts) and 'Your review is still pending'. Strict rules: no business ads, some profiles declined automatically."
   },
   {
    "id": "1611232452714761",
@@ -1756,10 +1756,10 @@
     "waltham abbey",
     "nazeing"
    ],
-   "status": "caution",
+   "status": "off",
    "perWeek": 2,
    "joined": "2026-11-20",
-   "note": "Rules: do not spam with irrelevant posts or links; rules on business posts. Vetted 27 Nov 2026: About welcomes news, views and information; only local entertainment, pubs, eateries, gyms and charities may advertise; no irrelevant links. New participants reviewed: first Seax post (GP push) pending."
+   "note": "OFF 2 Dec 2026: the 27 Nov GP post shows as Declined (Your content: Declined 1, none published). Rules: do not spam with irrelevant posts or links; rules on business posts. Vetted 27 Nov 2026: About welcomes news, views and information; only local entertainment, pubs, eateries, gyms and charities may advertise; no irrelevant links. New participants reviewed: first Seax post (GP push) pending."
   },
   {
    "id": "371844019936074",
