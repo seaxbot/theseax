@@ -1,6 +1,20 @@
 [
  {
   "ids": [
+   "m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december"
+  ],
+  "name": "National Highways traffic alert",
+  "label": "Picture",
+  "wide": "/img/people/m11-national-highways-traffic-stopped-wide.jpg",
+  "og": "/img/people/m11-national-highways-traffic-stopped-og.jpg",
+  "creator": "National Highways",
+  "provider": "National Highways",
+  "plainCaption": "Picture: National Highways",
+  "whole": true,
+  "addedBy": "owner, 2 Dec 2026"
+ },
+ {
+  "ids": [
    "henry-nowak-killer-vickrum-digwa-loses-supreme-court-bid"
   ],
   "match": "Henry Nowak",
