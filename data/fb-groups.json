@@ -313,7 +313,7 @@
    ],
    "status": "caution",
    "perWeek": 1,
-   "note": "Despite the name, rules say Southend area only; no promotions or spam."
+   "note": "2 Dec 2026: skipped in the trial, Pending 1 post and 'Your review is still pending'. Despite the name, rules say Southend area only; no promotions or spam."
   },
   {
    "id": "Rochfordcommunity",
@@ -1719,10 +1719,10 @@
     "felsted",
     "little canfield"
    ],
-   "status": "caution",
+   "status": "off",
    "perWeek": 2,
    "joined": "2026-11-20",
-   "note": "Rule: no promotions or spam."
+   "note": "OFF 2 Dec 2026: Your content shows Declined 1 (earlier Seax post), none published; rule 'no self-promotion or irrelevant links'. Rule: no promotions or spam."
   },
   {
    "id": "9051485514921970",
@@ -3387,10 +3387,10 @@
     "holland-on-sea",
     "jaywick"
    ],
-   "status": "on",
+   "status": "off",
    "perWeek": 1,
    "joined": "2026-11-22",
-   "note": "Vetted 27 Nov 2026 (19:41 run): no written rules or description, admins Laura and Andy, not Essex Live. Holds posts for admin approval. perWeek 1 until a post has gone live without complaint.",
+   "note": "OFF 2 Dec 2026: Your content shows Declined 1 (the earlier Seax post), none published. Vetted 27 Nov 2026 (19:41 run): no written rules or description, admins Laura and Andy, not Essex Live. Holds posts for admin approval. perWeek 1 until a post has gone live without complaint.",
    "approval": "admin approval",
    "postsMonth": 49
   },
