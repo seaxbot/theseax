@@ -2157,7 +2157,10 @@
   "addedBy": "owner, 27 Nov 2026 19:08: \"use the current one for stories which dont have pics but were heard / tried / verdict given at chelmsford crown court\" (Essex Police picture; story-specific pictures win, and the jail cell picture stays first for jailed stories)",
   "generic": true,
   "textMatch": "\\bChelmsford Crown Court\\b",
-  "notMatch": "\\b(HMP|[Pp]rison officer|inquest)\\b"
+  "notMatch": "\\b(HMP|[Pp]rison officer|inquest)\\b",
+  "ids": [
+   "waltham-abbey-jack-sullivan-murder-second-man-charged-aaron-morris"
+  ]
  },
  {
   "generic": true,
