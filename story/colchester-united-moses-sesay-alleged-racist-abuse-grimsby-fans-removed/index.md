@@ -1,4 +1,4 @@
-# Police called in after night of trouble at Grimsby v Colchester
+# Police forces to investigate racism and trouble at Grimsby v Colchester match
 
 **Essex Police and Humberside Police will investigate after Colchester's Moses Sesay reported racist abuse and an incident inside the stadium after the game.**
 
