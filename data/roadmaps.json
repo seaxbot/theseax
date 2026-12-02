@@ -841,6 +841,10 @@
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
  },
+ "m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december": {
+  "none": "no road named",
+  "sig": "[[], \"Epping\", null]"
+ },
  "m25-clockwise-traffic-held-collision-junction-29-a127-upminster": {
   "none": "no road called Brook Street near Thurrock",
   "sig": "[[\"Brook Street\"], \"Thurrock\", null]"
