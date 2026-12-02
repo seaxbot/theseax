@@ -1184,8 +1184,9 @@
    "match": [
     "harlow"
    ],
-   "status": "on",
-   "perWeek": 3
+   "status": "off",
+   "perWeek": 3,
+   "note": "OFF 2 Dec 2026 13:00 (trial): Seax posts removed at once; Your content shows Published 0, Removed 5. "
   },
   {
    "id": "1630877540468742",
@@ -3134,7 +3135,7 @@
    "status": "on",
    "perWeek": 1,
    "joined": "2026-11-21",
-   "note": "Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+   "note": "Vetted 2 Dec 2026: no Group by; About: local people discussing Witham crime issues, no selling; quiet (5 posts a month). Witham-only stories; skipped for Vanguard (Braintree town centre). Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
   },
   {
    "id": "SoSCoC",
@@ -3189,10 +3190,10 @@
     "clacton",
     "tendring"
    ],
-   "status": "on",
+   "status": "off",
    "perWeek": 1,
    "joined": "2026-11-21",
-   "note": "Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+   "note": "OFF 2 Dec 2026 (trial vetting): Group by Colchester Gazette; dead group (no posts in the last month). Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
   },
   {
    "id": "Stanford.LE.Hope.Talk",
@@ -3531,7 +3532,7 @@
    "status": "on",
    "perWeek": 1,
    "joined": "2026-11-22",
-   "note": "Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages. Colchester United stories only."
+   "note": "Vetted 2 Dec 2026: Group by Colchester United FC (the club); no written rules; active (18 posts a day). Nothing posted yet: the Grimsby racism story was held on legal grounds. Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages. Colchester United stories only."
   },
   {
    "id": "1682313128600922",

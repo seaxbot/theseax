@@ -998,8 +998,8 @@
    "s": "east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
    "t": 1796209100055,
    "h": "Ambulance service covering Essex declares critical incident as 999 calls soar",
-   "result": "live",
-   "note": "Trial 2 Dec. Rules checked (none, no Group by). Live at once (Published 1); Your content also shows Removed 3 earlier Seax posts, so it may yet be removed."
+   "result": "removed",
+   "note": "Trial 2 Dec. Rules checked (none, no Group by). Live at once (Published 1); Your content also shows Removed 3 earlier Seax posts, so it may yet be removed. Later removed (found 2 Dec 13:00: Published 0, Removed 5)."
   },
   {
    "g": "billericay-local-news-events-ocal",
@@ -1184,6 +1184,14 @@
    "h": "Police facial recognition cameras coming to 8 Essex towns before Christmas",
    "result": "live",
    "note": "Trial 2 Dec. Essex-wide. Wednesday business-post day. Live at once (Published 16) with the LFR van picture."
+  },
+  {
+   "g": "spotted-in-harlow-3360",
+   "s": "essex-police-live-facial-recognition-cameras-christmas-16-dates-grays",
+   "t": 1796216403849,
+   "h": "Police facial recognition cameras coming to 8 Essex towns before Christmas",
+   "result": "removed",
+   "note": "Trial 2 Dec. Essex-wide. Removed at once: Your content shows Published 0, Removed 5 (the ambulance post that showed live at 10:58 is now removed too). Group switched off."
   }
  ],
  "joins": [
