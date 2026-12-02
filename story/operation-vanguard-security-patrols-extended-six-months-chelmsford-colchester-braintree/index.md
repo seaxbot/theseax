@@ -1,4 +1,4 @@
-# 'Vanguard' security patrols to carry on for six more months
+# Vanguard security patrols across Essex to continue for 6 more months
 
 **Essex County Council's leader says the Chelmsford, Colchester and Braintree patrols reassure residents. The extension will cost about £300,000.**
 
