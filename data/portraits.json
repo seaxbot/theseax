@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "brentwood-scott-allaker-champagne-thief-banned-bp-garages-essex"
+  ],
+  "match": "[Cc]hampagne thief",
+  "name": "Stolen champagne found in Scott Allaker's car",
+  "label": "Picture",
+  "wide": "/img/people/brentwood-allaker-champagne-bp-theft-wide.jpg",
+  "og": "/img/people/brentwood-allaker-champagne-bp-theft-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "plainCaption": "The champagne, prosecco and food officers found in the car. Picture: Essex Police",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/champagne-thief-banned-from-essex-bp-garages/",
+  "addedBy": "owner, 2 Dec 2026"
+ },
+ {
+  "ids": [
    "southend-former-mayor-david-norman-mbe-dies-tributes"
   ],
   "match": "David Norman",
