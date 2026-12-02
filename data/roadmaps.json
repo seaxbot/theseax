@@ -312,6 +312,17 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "colchester-american-candy-shop-chill-zone-closed-three-months": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-02T12:31:21Z",
+  "road": "Long Wyre Street",
+  "sig": "[[\"St Botolph's Street\", \"Long Wyre Street\"], \"Colchester\", null]",
+  "src": "/img/maps/colchester-american-candy-shop-chill-zone-closed-three-months.svg",
+  "town": "Colchester",
+  "w": 1200
+ },
  "colchester-b-and-m-st-johns-walk-former-wilko-opening": {
   "none": "St John's Walk not found in the map data",
   "sig": "[[\"St John's Walk\"], \"Colchester\", null]"
@@ -580,6 +591,10 @@
  "essex-police-county-lines-week-17-arrests-zombie-knife": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "essex-police-live-facial-recognition-cameras-christmas-16-dates-grays": {
+  "none": "no road named",
+  "sig": "[[], \"Grays\", null]"
  },
  "essex-police-op-vigilant-128-arrests-16-days-of-activism": {
   "none": "no road named",
