@@ -1,5 +1,28 @@
-# GROUPS DESK TURNED OFF (owner, Sun 29 Nov 2026, 10:50)
-The owner: "Turn off all Facebook pushes apart from posting to our own account - it's not working in groups very well. I'll do it myself." No desk or task posts to Facebook groups, joins groups or runs a groups push. The owner posts to groups by hand. Posting to The Seax's own Facebook Page (fb-digest and fb-page workflows) carries on. Everything below is kept for the record and applies only if the owner turns group posting back on.
+# GROUPS DESK BACK ON: STORY-BY-STORY TRIAL (owner, Wed 2 Dec 2026, 09:11 and 09:13)
+The owner: "once a story is published that affects the area where we are a member of its group, we must publish to that facebook group and then cross-publish to similar groups. Start with the most followed group for that area (that we are a member of) and then work our way down to hit 10 others for each story... ensure there is a brilliant and attractive brief hook and then the story published correctly... for EVERY story we publish that is ranked [6] or higher. You have my permission to do this autonomously. Ensure every one is triple checked before publishing for legality and if any concerns do not publish." Then: "move it up to rating of 6... we can trial it. Obviously if Essex wide, then we should do 20 most followed Essex accounts." He was told the volume risks Facebook restricting the Page and chose to trial it. This section OVERRIDES everything below it (and any run limit in the task prompt) wherever they differ. The 29 Nov "turned off" note no longer applies.
+
+## Which stories
+- Every story in edition.json with "weight" 6 or higher, published or re-headlined (headlineAt) in the last 24 hours, not yet posted under this trial. Newest and highest weight first; the lead first of all.
+- Never: stories the PRE-POST legal check fails (below), sponsored items, weekly round-ups, sport results-only items.
+
+## Which groups, per story
+- LOCAL story (a town or district in "place"/"areas"): the most-followed eligible group for that area first (status "on" or "caution", match words fit, rules allow it), then work down by members through that area's other groups, then neighbouring-area and county groups whose members it plausibly affects, until 11 groups in total (the first plus 10 others). If fewer than 11 fit, stop at what fits: never post a story into a group for an unrelated town.
+- ESSEX-WIDE story ("areas" includes "all" or "place" is "Essex"): the 20 most-followed eligible groups across Essex.
+- Still applies: The Seax Page only (check the composer says "The Seax"); never Essex Live groups; never a group with status "off" or "hold"; never the same story twice in one group; respect each group's own rules and posting days (skip a group whose rules ban links or Pages); skip a group showing "Pending admin approval" for an earlier Seax post; read a group's rules before the first post there.
+- Lifted for this trial: the daily 20/25 caps, per-run caps, perStory 3, perWeek, the 20-hour gap per group and the 8 new groups a day.
+- Pacing: at least 3 minutes between any two posts, so Facebook sees steady activity rather than a burst.
+
+## Every post
+- A brilliant, brief hook, one or two short human sentences written for that group's town (its own figure or street if the story has one), never identical wording in two groups, no clickbait, no em dashes, then the story link tagged ?ref=fbg-<group key>. The link preview must show the right picture; if the story's stock or Commons picture does not show the right place, attach the map instead (22 Nov rule).
+- PRE-POST LEGAL CHECK, three times over, every post: (1) does the hook add or imply anything the story does not say? (2) crime/court: no one named or identifiable before charge unless police named them; charged cases are "active", no comment or speculation, nothing on guilt, no previous convictions, no linking anyone to footage; (3) no child identified, no victim of a sexual offence identified, nothing about an inquest beyond the facts; (4) alleged stays alleged; (5) nothing defamatory about a named person or business beyond what the story attributes. If ANY doubt, do not post that story anywhere and list it in the summary.
+
+## Stop rules (protect the Page)
+- If Facebook shows any warning, block, "you can't post right now", rate limit, or two posts in a row are unconfirmed: STOP all posting at once, set "paused": true with the reason in data/fb-group-log.json, push, and end with "ALERT:". Do not try again until the owner says so.
+- If 3 groups in one run decline or remove a Seax post, stop that run and report.
+
+## Runs
+- The scheduled groups desk runs hourly from 07:41 to 21:41 UK time. Each run: work through the trial queue above, up to about 45 minutes, then stop cleanly; the next run picks up where it left off (the log is the record). Log every post at once ({g, s, t, h, result, note: "Trial 2 Dec"}) and push after each.
+- Summary each run: posts made per story (group, live/pending/unconfirmed), stories held back on legal grounds and why, declines/removals, any Facebook warning, running total today.
 
 # Facebook groups desk
 

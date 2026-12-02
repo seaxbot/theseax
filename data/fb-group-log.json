@@ -1,6 +1,6 @@
 {
  "note": "Every Seax post into a Facebook group, newest last. Written by the groups desk (ops/fbgroups.md). The queue page merges it with the ticks saved in the browser.",
- "paused": true,
+ "paused": false,
  "pauseReason": "29 Nov 2026 10:50: TURNED OFF by the owner in chat ('Turn off all Facebook pushes apart from posting to our own account - it's not working in groups very well. I'll do it myself.'). Both scheduled group tasks are disabled. No desk posts to Facebook groups; the owner posts to groups by hand. Only the owner turns this back on. Earlier: UNPAUSED 29 Nov 2026 01:02 by the owner in chat ('unpause facebook groups and have no limits on declines or removals from now on'). Declines and removals no longer pause the desk: see Stop rules in ops/fbgroups.md. Earlier: 27 Nov 2026 20:55 (20:41 groups desk run): paused. The Anglia Ruskin chancellor post in Chelmsford Community Group | Essex Central UK (Group by Essex Central), a group where a Seax post had gone live on 24 Nov, was removed within seconds with no feedback; its Removed list shows 8 Seax posts and none published. That is the seventh decline or removal today. Posts made at 19:44 (Brentwood locals UK) and 19:52 (Ongar Community Group) were still published when checked at 20:55, so the removals look group by group (admin rules or auto-moderation) rather than a Page-wide block. Only the owner unpause",
  "posts": [
   {
