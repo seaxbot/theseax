@@ -133,3 +133,5 @@ Keep each story's id. Record "style: <ids rewritten>" in the log notes. Other de
 whenever they touch them.
 
 - Plain English ages in headlines (owner, 2 Dec 2026): write "missing 13 year old Maldon boy", not newspaper shorthand like "Maldon boy, 13". Same for all headlines: say it the way people speak, no tabloid compression.
+
+- Pictures (owner, 2 Dec 2026: "you already have a pic of Leisure World from a previous story - always use pics that are relevant"): before publishing any story, search data/portraits.json and earlier stories on the same subject (venue, person, organisation) for a picture we already hold, and reuse it, adding the new story id or a "match" rule. Only fall back to maps or generic art when nothing relevant exists.
