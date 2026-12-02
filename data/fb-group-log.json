@@ -888,6 +888,14 @@
    "h": "Vanguard security patrols to continue for 6 more months",
    "result": "pending",
    "note": "Trial 2 Dec. First Seax post here; vetted (no Group by banner; rules allow community posts and local business advertising). Held for admin approval (my_pending_content shows 1 post)."
+  },
+  {
+   "g": "great-notley-unedited-braint-1031",
+   "s": "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+   "t": 1796204964290,
+   "h": "Vanguard security patrols to continue for 6 more months",
+   "result": "removed",
+   "note": "Trial 2 Dec. First Seax post by the desk here; vetted (no rules, no Group by). Removed within seconds: my_posted_content shows Removed, 2 posts."
   }
  ],
  "joins": [
