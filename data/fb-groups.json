@@ -261,9 +261,9 @@
     "thorpe bay",
     "southend"
    ],
-   "status": "caution",
+   "status": "off",
    "perWeek": 1,
-   "note": "Rule: no promotions or spam."
+   "note": "Rule: no promotions or spam. OFF 2 Dec 2026: Your content shows 2 Seax posts declined and none published."
   },
   {
    "id": "1434816056759026",
@@ -277,7 +277,8 @@
     "southend"
    ],
    "status": "on",
-   "perWeek": 2
+   "perWeek": 2,
+   "note": "2 Dec 2026: skipped in the trial, shows Pending admin approval (1 Seax post). About: for Southend residents to report crimes and community matters."
   },
   {
    "id": "67337231118",
@@ -1237,7 +1238,8 @@
     "chigwell"
    ],
    "status": "on",
-   "perWeek": 2
+   "perWeek": 2,
+   "note": "2 Dec 2026: skipped in the trial, shows Pending admin approval (1 Seax post, children homeless story). About: recommendations for Loughton."
   },
   {
    "id": "1515586085464675",
@@ -3625,7 +3627,8 @@
    "status": "on",
    "perWeek": 1,
    "joined": "2026-11-22",
-   "note": "Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+   "note": "Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages. Vetted 2 Dec 2026: Group by Lucy Lamb; About: local news, what's on, community, businesses. David Norman post held for admin approval.",
+   "approval": "admin approval"
   },
   {
    "id": "2537070649940134",
