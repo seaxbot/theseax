@@ -1,24 +1,34 @@
-# 10 year old boy removed from Grimsby v Colchester over alleged racist abuse
+# 10 year old banned after alleged racist abuse at Grimsby v Colchester
 
-**Humberside Police say the boy was taken out of Blundell Park with an appropriate adult after Colchester's Moses Sesay reported racist abuse. Enquiries are ongoing.**
+**Grimsby Town says the boy is banned from Blundell Park while the investigation goes on. Police plan an education session with Kick It Out for him and his parent.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Updated: Wednesday 2 December 2026, 15:35. Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Updated: Wednesday 2 December 2026, 17:48. Section: News. Topic: Sport.
 
 ## Key points
 
-- Police say the boy will be dealt with appropriately
-- Grimsby urges people not to speculate
-- FA to check Grimsby took appropriate action
+- Ban lasts until the investigation ends
+- Police and Kick It Out to work with the boy and his parent
+- Colchester's Moses Sesay reported the abuse
 
 ## The story
 
-A 10 year old boy was removed from Grimsby Town's ground after a Colchester United player reported racist abuse during Tuesday night's match, police have confirmed.
+A 10 year old boy has been banned from Grimsby Town's ground after a Colchester United player reported racist abuse during Tuesday night's match.
 
-Humberside Police said it received a report at about 8.15pm of racial abuse towards a Colchester player at Blundell Park. The boy was taken out of the stadium with an appropriate adult. The force said enquiries were ongoing to establish the circumstances, and that he would be "dealt with appropriately".
+In a statement on Wednesday evening, Grimsby said the supporter had been ejected from the stadium with an appropriate adult and banned from attending games at Blundell Park until the investigation is over.
+
+The club said that, because of the boy's age, Humberside Police intend to work with the anti-discrimination charity Kick It Out on an educational intervention involving him and his parent.
+
+Grimsby said it had a zero-tolerance approach to discrimination, and that education played an important role in challenging discriminatory attitudes and preventing future incidents. It said it would not comment further while investigations continue.
 
 Colchester's Moses Sesay, 19, reported the abuse as he prepared to take a corner late in the first half, and the game was halted for several minutes.
 
-Under the law in England and Wales, a child of 10 can be held criminally responsible. The boy has not been named, and The Seax will not identify him.
+The boy has not been named, and The Seax will not identify him.
+
+## What the police said
+
+Humberside Police said it received a report at about 8.15pm of racial abuse towards a Colchester player at Blundell Park. The boy was taken out of the stadium with an appropriate adult. The force said enquiries were ongoing to establish the circumstances, and that he would be "dealt with appropriately".
+
+Under the law in England and Wales, a child of 10 can be held criminally responsible.
 
 ## Latest statements
 
@@ -89,6 +99,8 @@ Anyone with information is asked to call Humberside Police on 101, quoting log 7
 ## Sources
 
 - [PA](https://www.barkinganddagenhampost.co.uk/sport/national/26780511.charles-vernam-completes-late-turnaround-ben-perry-sees-colchester/)
+- [Grimsby Town: club news](https://gtfc.co.uk/category/club-news/)
+- [Kick It Out](https://www.kickitout.org/)
 - [Sky Sports: police confirm boy removed](https://www.skysports.com/football/news/13619119/police-confirm-10-year-old-boy-removed-from-ground-during-grimsby-vs-colchester-after-allegation-of-racist-abuse-towards-visiting-player)
 - [ITV Calendar: boy removed from Grimsby match](https://www.itv.com/news/calendar/2026-12-02/10-year-old-kicked-out-of-grimsby-town-match-following-racial-abuse-reports)
 - [Humberside Police: update following Grimsby Town game](https://www.humberside.police.uk/news/humberside/news/news/2026/december/update-following-grimsby-town-football-game/)
