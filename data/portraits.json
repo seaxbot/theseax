@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "southend-former-mayor-david-norman-mbe-dies-tributes"
+  ],
+  "match": "David Norman",
+  "name": "David Norman MBE, former Mayor of Southend",
+  "label": "Picture",
+  "wide": "/img/people/southend-former-mayor-david-norman-wide.jpg",
+  "og": "/img/people/southend-former-mayor-david-norman-og.jpg",
+  "creator": "Leigh-on-Sea News",
+  "provider": "Leigh-on-Sea News",
+  "plainCaption": "David Norman MBE wearing the past mayor's chain. Picture: Leigh-on-Sea News",
+  "whole": true,
+  "addedBy": "owner, 2 Dec 2026"
+ },
+ {
+  "ids": [
    "theydon-bois-woman-stuck-mud-woods-rescued-fire-crews-what3words"
   ],
   "match": "Theydon Bois.*mud|mud rescue",
