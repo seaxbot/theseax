@@ -1438,8 +1438,8 @@
    "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
    "t": 1796226348577,
    "h": "Home Office seeks urgent powers to keep Wethersfield asylum site beyond 2027",
-   "result": "pending",
-   "note": "Trial 2 Dec. Wethersfield story (Rayne, Braintree district; hook: council weighing legal options). Held for admin approval (Pending 1 post) with the airbase gate picture."
+   "result": "live",
+   "note": "Trial 2 Dec. Wethersfield story (Rayne, Braintree district; hook: council weighing legal options). Held for admin approval (Pending 1 post) with the airbase gate picture. LIVE: an admin approved it (notification seen about 20:10 UTC, 2 Dec)."
   },
   {
    "g": "essex-politics-planning-and-news",
@@ -1880,6 +1880,14 @@
    "h": "Brentwood champagne thief banned from every BP garage in Essex",
    "result": "live",
    "note": "Trial 2 Dec. Brentwood story, Hutton group (theft from the Hutton Mount BP). First desk post here; rules vetted (none written). Live at once (Published 2) with the champagne picture and link card."
+  },
+  {
+   "g": "brentwood-community-8458",
+   "s": "brentwood-scott-allaker-champagne-thief-banned-bp-garages-essex",
+   "t": 1796242298248,
+   "h": "Brentwood champagne thief banned from every BP garage in Essex",
+   "result": "live",
+   "note": "Trial 2 Dec. Brentwood story. Live at once (Published 4) with the champagne picture and link card."
   }
  ],
  "joins": [
