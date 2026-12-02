@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "thurrock-local-plan-cabinet-march-2027-deadline-28880-homes"
+  ],
+  "match": "Thurrock [Cc]ouncil|Thurrock.*([Cc]ouncil|Local Plan|[Cc]abinet|[Cc]ouncillor)",
+  "name": "Thurrock Council civic offices",
+  "label": "Picture",
+  "wide": "/img/people/thurrock-civic-offices-wide.jpg",
+  "og": "/img/people/thurrock-civic-offices-og.jpg",
+  "creator": "Richard Kelly",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "plainCaption": "Thurrock Council's civic offices in Grays. Picture: Richard Kelly, CC BY-SA 4.0, via Wikimedia Commons",
+  "addedBy": "owner, 2 Dec 2026 (picture for all Thurrock Council stories)"
+ },
+ {
+  "ids": [
    "colchester-united-moses-sesay-alleged-racist-abuse-grimsby-fans-removed"
   ],
   "name": "Scenes at Blundell Park",
