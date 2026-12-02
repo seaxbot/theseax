@@ -1936,6 +1936,14 @@
    "h": "M11 traffic released near Epping after crash, but long delays remain",
    "result": "live",
    "note": "Trial 2 Dec. Live at once in the group feed; hook updated to 'released, delays remain' after the story update."
+  },
+  {
+   "g": "i-love-stansted-mountfitchet-0423",
+   "s": "m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december",
+   "t": 1796245058580,
+   "h": "M11 traffic released near Epping after crash, but long delays remain",
+   "result": "pending",
+   "note": "Trial 2 Dec. Submitted to group admins for approval."
   }
  ],
  "joins": [
