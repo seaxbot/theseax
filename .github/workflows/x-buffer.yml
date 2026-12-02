@@ -3,6 +3,9 @@ name: X posts via Buffer
 # See tools/xbuffer.py. Needs the repository secret BUFFER_API_KEY (Buffer, Settings, API). Without it, it does nothing.
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [edition.json]
   schedule: [{cron: "17,47 * * * *"}]
 permissions:
   contents: write
