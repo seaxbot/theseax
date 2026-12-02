@@ -1,4 +1,4 @@
-# Police search for missing Maldon boy, 13
+# Police search for missing 13 year old Maldon boy
 
 **James Pennock is around 6ft tall with short fair hair. Officers say they are worried about him.**
 
