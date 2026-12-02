@@ -3,6 +3,17 @@
   "ids": [
    "m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december"
   ],
+  "name": "Traffic map of the M11 near Epping",
+  "label": "Map",
+  "wide": "/img/people/m11-epping-crash-google-map-wide.jpg",
+  "og": "/img/people/m11-epping-crash-google-map-og.jpg",
+  "creator": "Google Maps",
+  "provider": "Google Maps",
+  "plainCaption": "The M11 southbound near Epping on Wednesday evening. Map: Google Maps",
+  "addedBy": "owner, 2 Dec 2026"
+ },
+ {
+  "ids": [],
   "name": "National Highways traffic alert",
   "label": "Picture",
   "wide": "/img/people/m11-national-highways-traffic-stopped-wide.jpg",
