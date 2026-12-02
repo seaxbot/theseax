@@ -13,6 +13,7 @@ The owner: "once a story is published that affects the area where we are a membe
 - Pacing: at least 3 minutes between any two posts, so Facebook sees steady activity rather than a burst.
 
 ## Every post
+- SNAPPY (owner, 2 Dec 09:48: "a bit snappier. Two sentences at most before providing the link"): at most TWO short sentences, ideally under 25 words in total, then the link. No preamble, no hashtags, no emoji strings. Lead with the most striking fact for that town.
 - A brilliant, brief hook, one or two short human sentences written for that group's town (its own figure or street if the story has one), never identical wording in two groups, no clickbait, no em dashes, then the story link tagged ?ref=fbg-<group key>. The link preview must show the right picture; if the story's stock or Commons picture does not show the right place, attach the map instead (22 Nov rule).
 - PRE-POST LEGAL CHECK, three times over, every post: (1) does the hook add or imply anything the story does not say? (2) crime/court: no one named or identifiable before charge unless police named them; charged cases are "active", no comment or speculation, nothing on guilt, no previous convictions, no linking anyone to footage; (3) no child identified, no victim of a sexual offence identified, nothing about an inquest beyond the facts; (4) alleged stays alleged; (5) nothing defamatory about a named person or business beyond what the story attributes. If ANY doubt, do not post that story anywhere and list it in the summary.
 
