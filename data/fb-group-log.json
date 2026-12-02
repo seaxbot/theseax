@@ -1390,8 +1390,8 @@
    "s": "southend-former-mayor-david-norman-mbe-dies-tributes",
    "t": 1796223605055,
    "h": "Tributes to former Southend mayor David Norman, a 'giant' of city politics",
-   "result": "pending",
-   "note": "Trial 2 Dec. Southend story (hook: Leigh-on-Sea Endeavour Trust, Freedom of Southend). About re-read (Group by Lucy Lamb; local news, what's on, community). Held for admin approval (Pending 1 post)."
+   "result": "live",
+   "note": "Trial 2 Dec. Southend story (hook: Leigh-on-Sea Endeavour Trust, Freedom of Southend). About re-read (Group by Lucy Lamb; local news, what's on, community). Held for admin approval (Pending 1 post). LIVE: an admin approved it (notification seen about 16:55 UTC, 2 Dec)."
   },
   {
    "g": "essex-politics-planning-and-news",
@@ -1536,6 +1536,14 @@
    "h": "Essex gritters ready for winter as 21 new lorries join the fleet",
    "result": "live",
    "note": "Trial 2 Dec. Essex-wide gritters story (Essex Highways roads, so ECC-area groups only, not Southend or Thurrock), the most-followed eligible group. No pending. Live at once with the gritter picture."
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "thurrock-local-plan-cabinet-march-2027-deadline-28880-homes",
+   "t": 1796230165623,
+   "h": "Thurrock races national deadline to submit its Local Plan",
+   "result": "live",
+   "note": "Trial 2 Dec. Thurrock story, the area's most-followed eligible group (Corringham group's About is history and events; East Tilbury shows a pending Seax post). No pending. Live at once, but the published link card showed only 'theseax.com' with no picture although the composer preview had the civic offices picture (same issue as earlier today); left up."
   }
  ],
  "joins": [
