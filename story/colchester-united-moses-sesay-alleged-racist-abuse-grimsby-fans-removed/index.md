@@ -1,6 +1,6 @@
 # Police called in after night of trouble at Grimsby v Colchester
 
-**Grimsby ejected fans after Colchester's Moses Sesay reported racist abuse, and the Lincolnshire club is working with police over a separate incident after the game.**
+**Essex Police and Humberside Police will investigate after Colchester's Moses Sesay reported racist abuse and an incident inside the stadium after the game.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Section: News. Topic: Sport.
 
@@ -19,6 +19,10 @@ The League Two game at Blundell Park was halted for several minutes late in the 
 Shortly afterwards Grimsby announced over the stadium speakers that it had "no choice but to remove fans from the stadium due to discriminatory behaviour".
 
 [In a statement](https://gtfc.co.uk/club-statement-colchester-united/) late on Tuesday, Grimsby Town said an individual had been identified and ejected from the stadium after the allegation of discriminatory language was reported. The club said it was working with the relevant authorities and has a zero-tolerance approach to discrimination.
+
+Colchester United said in its own statement that members of the crowd were ejected, "per protocol". It said Essex Police and Humberside Police will now investigate, with the full support of both clubs.
+
+"Both clubs condemn discrimination in its entirety," the statement said. It added that all parties were aware of an incident post-match inside the stadium, which will be investigated further.
 
 ## How the night unfolded
 
@@ -60,7 +64,7 @@ Sesay is on a season-long loan from Southampton, having started out in Chelsea's
 
 ## What happens next
 
-Colchester United, the EFL and Humberside Police had not commented by late on Tuesday night. The Seax will update this story.
+The EFL had not commented by early on Wednesday. The Seax will update this story.
 
 ## Sources
 
