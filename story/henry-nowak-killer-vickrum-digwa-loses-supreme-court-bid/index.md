@@ -1,4 +1,4 @@
-# Henry Nowak's killer loses Supreme Court bid on eve of his death anniversary
+# Henry Nowak's killer loses bid to take sentence appeal to Supreme Court
 
 **On the eve of the first anniversary of the Chafford Hundred student's death, judges refused Vickrum Digwa permission to challenge his 25 year minimum term at the UK's highest court.**
 
