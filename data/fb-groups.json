@@ -1164,9 +1164,10 @@
     "old harlow",
     "church langley"
    ],
-   "status": "on",
+   "status": "off",
    "perWeek": 4,
-   "approval": "instant"
+   "approval": "removes",
+   "note": "OFF 2 Dec 2026 (trial): ambulance post removed within seconds; Your content shows 9 Seax posts removed, none published. "
   },
   {
    "id": "248249947433360",
