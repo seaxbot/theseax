@@ -880,6 +880,14 @@
    "h": "Vanguard security patrols to continue for 6 more months",
    "result": "live",
    "note": "Trial 2 Dec. Live at once (my_posted_content). Wednesday business-post day."
+  },
+  {
+   "g": "spotted-in-colchester-7014",
+   "s": "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+   "t": 1796204758543,
+   "h": "Vanguard security patrols to continue for 6 more months",
+   "result": "pending",
+   "note": "Trial 2 Dec. First Seax post here; vetted (no Group by banner; rules allow community posts and local business advertising). Held for admin approval (my_pending_content shows 1 post)."
   }
  ],
  "joins": [

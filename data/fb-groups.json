@@ -2537,10 +2537,10 @@
    "match": [
     "colchester"
    ],
-   "status": "on",
+   "status": "hold",
    "perWeek": 1,
    "joined": "2026-11-21",
-   "note": "Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+   "note": "HOLD 2 Dec 2026 (trial vetting): no post box for the Page on the Discussion tab. Rules: no promotions, spam or irrelevant links. Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
   },
   {
    "id": "461308061397014",
@@ -2555,7 +2555,8 @@
    "status": "on",
    "perWeek": 1,
    "joined": "2026-11-21",
-   "note": "Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+   "note": "Vetted 2 Dec 2026: no Group by banner; rules: no bullying, privacy, local business advertising allowed, no selling items. First Seax post held for admin approval. Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages.",
+   "approval": "admin approval"
   },
   {
    "id": "821297107882594",
