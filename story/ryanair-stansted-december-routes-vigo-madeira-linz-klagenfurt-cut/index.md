@@ -30,7 +30,7 @@ The changes do not mean fewer Ryanair seats overall. Simple Flying says the airl
 
 Stansted is Ryanair's largest base, and the airline is by far the biggest carrier at the airport.
 
-The Seax has asked Ryanair and Stansted Airport for comment.
+Ryanair and Stansted Airport have not commented publicly on the changes.
 
 ## Sources
 
