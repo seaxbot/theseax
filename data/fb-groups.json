@@ -577,8 +577,9 @@
    "match": [
     "tiptree"
    ],
-   "status": "on",
-   "perWeek": 2
+   "status": "caution",
+   "perWeek": 2,
+   "note": "Vetted 2 Dec 2026: mainly a buy and sell group; About: business posts only on Tuesdays and Saturdays; rule: 1 post a week per subject. Post only Tue or Sat, if at all."
   },
   {
    "id": "456910506274914",
@@ -1796,7 +1797,8 @@
    ],
    "status": "on",
    "perWeek": 2,
-   "joined": "2026-11-20"
+   "joined": "2026-11-20",
+   "note": "Vetted 2 Dec 2026: events and promotion group (charity events, live music, services); skipped for news like Vanguard."
   },
   {
    "id": "colchestersbusinessnetwork",
@@ -2686,10 +2688,10 @@
    "match": [
     "rayleigh"
    ],
-   "status": "on",
+   "status": "off",
    "perWeek": 1,
    "joined": "2026-11-21",
-   "note": "Vetted 23 Nov 2026: no group rules listed; one admin (Stuart); no posts in the last month, so approvals may be slow. First Seax post 23 Nov (Rochford Local Plan) held for admin approval."
+   "note": "OFF 2 Dec 2026: Your content shows Declined 1 (the 23 Nov Seax post), none published. Vetted 23 Nov 2026: no group rules listed; one admin (Stuart); no posts in the last month, so approvals may be slow. First Seax post 23 Nov (Rochford Local Plan) held for admin approval."
   },
   {
    "id": "1733544703556405",
@@ -3067,10 +3069,10 @@
    "match": [
     "wivenhoe"
    ],
-   "status": "on",
+   "status": "hold",
    "perWeek": 1,
    "joined": "2026-11-21",
-   "note": "Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+   "note": "Vetted 2 Dec 2026: About welcomes Wivenhoe news and information, but there is no post box for the Page (no Write something). Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
   },
   {
    "id": "1076452101026614",
