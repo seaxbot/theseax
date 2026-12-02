@@ -1,12 +1,12 @@
 # Police called in after night of trouble at Grimsby v Colchester
 
-**Grimsby ejected a fan after Colchester's Moses Sesay reported racist abuse, and the club is working with police over a separate incident after the game.**
+**Grimsby ejected fans after Colchester's Moses Sesay reported racist abuse, and the Lincolnshire club is working with police over a separate incident after the game.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Section: News. Topic: Sport.
 
 ## Key points
 
-- Colchester boss says an eight-year-old boy was removed
+- Colchester boss says he was told 8-yr old & his family were removed
 - Two Colchester players hit by flying glass, Cowley says
 - Colchester lost 2-1 after a late red card
 
