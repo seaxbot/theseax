@@ -1,42 +1,36 @@
-# M11 traffic released near Epping after crash, but long delays remain
+# M11 southbound reopened near Epping after crash involving several vehicles
 
-**Traffic held on the M11 southbound between junctions 7 and 6 after a crash involving several vehicles has now been released. Delays of about an hour remain.**
+**Traffic was held for about half an hour on the M11 southbound between Harlow and the M25 on Wednesday evening, causing queues of up to five miles.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Essex, England. Published: Wednesday 2 December 2026, 20:25 (UK time). Updated: Wednesday 2 December 2026, 20:51. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Essex, England. Published: Wednesday 2 December 2026, 20:25 (UK time). Updated: Wednesday 2 December 2026, 22:20. Section: News. Topic: Travel.
 
 ## Key points
 
-- Traffic released at about 8.40pm
-- Delays of 60 minutes and 5 miles of queues
-- Emergency services worked to clear the vehicles
+- Queues grew to five miles and an hour's delay
+- All emergency services went to the scene
+- No details of injuries have been released
 
 ## The story
 
-Traffic held on the M11 southbound near Epping after a crash involving several vehicles on Wednesday evening has now been released.
+The M11 southbound near Epping reopened on Wednesday evening after a crash involving several vehicles.
 
-National Highways said traffic was held between junction 7, at Harlow, and junction 6, where the M11 meets the M25 near Epping.
-
-All emergency services went to the scene, it said.
+National Highways said traffic was held between junction 7, at Harlow, and junction 6, where the M11 meets the M25 near Epping. All emergency services went to the scene.
 
 ## Delays
 
-National Highways said traffic was first held at about 8.10pm, with delays of around 50 minutes and three miles of queues. By its next update, delays had grown to 60 minutes and five miles, as emergency services worked to clear the vehicles and reopen all lanes.
+Traffic was first held at about 8.10pm, with delays of around 50 minutes and three miles of queues. Delays later grew to about an hour, with five miles of queues, while emergency services cleared the vehicles.
 
-In its final update, at about 8.40pm, National Highways said traffic had been released. Delays of about 60 minutes and five miles of queues remained on the approach, and it wished drivers a safe onward journey.
+National Highways released the traffic at about 8.40pm. Queues took a while to clear afterwards.
 
 ## Weather
 
-Conditions around Epping were wet, with light rain falling and the temperature at about 8C on Wednesday evening. More rain is forecast overnight, so roads are likely to stay wet. There is no suggestion the weather caused the crash.
+It was wet around Epping at the time, with light rain and a temperature of about 8C. There is no suggestion the weather caused the crash.
 
-Drivers are advised to slow down, leave a bigger gap in the rain and use dipped headlights.
+## Injuries
 
-## Before you set off
-
-National Highways posts live updates on its traffic website and on its East region account on X, @HighwaysEAST. If you are stuck in the queue, stay in your vehicle unless told otherwise, and keep the hard shoulder clear for emergency vehicles.
+No details of injuries or the number of vehicles involved have been released. We will update this story if Essex Police give more information.
 
 This stretch of the M11 between Harlow and the M25 has been closed several times this year after crashes.
-
-There is no information yet about injuries. We will update this story if Essex Police release details.
 
 ## Sources
 
