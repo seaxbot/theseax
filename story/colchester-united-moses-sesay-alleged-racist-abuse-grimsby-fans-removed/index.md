@@ -1,6 +1,6 @@
 # Police forces to investigate racism and trouble at Grimsby v Colchester match
 
-**Essex Police and Humberside Police will investigate after Colchester's Moses Sesay reported racist abuse and an incident inside the stadium after the game.**
+**Colchester's Moses Sesay reported racist abuse from home fans. Both clubs say an incident inside the stadium after the game will also be investigated.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 1 December 2026, 23:10 (UK time). Section: News. Topic: Sport.
 
