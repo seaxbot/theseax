@@ -1067,6 +1067,14 @@
    "at": "2026-12-02T13:06:10Z",
    "update": false,
    "buffer": "6b1017c368fa7a42c51e03dd"
+  },
+  {
+   "id": "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+   "kind": "story",
+   "headline": "Vanguard security patrols to continue for 6 more months",
+   "at": "2026-12-02T15:32:21Z",
+   "update": false,
+   "buffer": "6b103a05e614dbf9f27d0e38"
   }
  ]
 }
