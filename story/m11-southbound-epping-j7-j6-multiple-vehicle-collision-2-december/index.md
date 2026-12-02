@@ -26,6 +26,12 @@ Drivers heading south towards the M25 and London may want to avoid the area if t
 
 There are no details yet about injuries or how many vehicles were involved.
 
+## Weather
+
+Conditions around Epping were wet, with light rain falling and the temperature at about 8C on Wednesday evening. More rain is forecast overnight, so roads are likely to stay wet. There is no suggestion the weather caused the crash.
+
+Drivers are advised to slow down, leave a bigger gap in the rain and use dipped headlights.
+
 ## Before you set off
 
 National Highways posts live updates on its traffic website and on its East region account on X, @HighwaysEAST. If you are stuck in the queue, stay in your vehicle unless told otherwise, and keep the hard shoulder clear for emergency vehicles.
