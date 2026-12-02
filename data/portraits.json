@@ -1,6 +1,20 @@
 [
  {
   "ids": [
+   "woodvalley-vineyard-billericay-licence-hearing-28-objections"
+  ],
+  "match": "Woodvalley",
+  "name": "Woodvalley Vineyards, Billericay",
+  "label": "Picture",
+  "wide": "/img/people/woodvalley-vineyard-wide.jpg",
+  "og": "/img/people/woodvalley-vineyard-og.jpg",
+  "creator": "Woodvalley Vineyards",
+  "provider": "Woodvalley Vineyards",
+  "plainCaption": "Woodvalley Vineyards in Outwood Common Road, Billericay. Picture: Woodvalley Vineyards",
+  "addedBy": "owner, 2 Dec 2026 (from the vineyard's own website)"
+ },
+ {
+  "ids": [
    "thurrock-local-plan-cabinet-march-2027-deadline-28880-homes"
   ],
   "match": "Thurrock [Cc]ouncil|Thurrock.*([Cc]ouncil|Local Plan|[Cc]abinet|[Cc]ouncillor)",
