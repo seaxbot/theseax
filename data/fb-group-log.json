@@ -1960,6 +1960,14 @@
    "h": "Ryanair drops six Stansted routes from its December timetable",
    "result": "live",
    "note": "Trial 2 Dec. Essex-wide story. Live at once in the group feed with the Stansted terminal picture."
+  },
+  {
+   "g": "rayne-essex-ssex",
+   "s": "ryanair-stansted-december-routes-vigo-madeira-linz-klagenfurt-cut",
+   "t": 1796245536199,
+   "h": "Ryanair drops six Stansted routes from its December timetable",
+   "result": "pending",
+   "note": "Trial 2 Dec. Essex-wide story. Submitted to group admins for approval."
   }
  ],
  "joins": [
