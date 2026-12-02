@@ -1590,7 +1590,8 @@
  },
  {
   "ids": [
-   "colchester-leisure-world-rebuild-ruled-out-cabinet-2-december"
+   "colchester-leisure-world-rebuild-ruled-out-cabinet-2-december",
+   "colchester-council-cabinet-leisure-world-budget-gap-december"
   ],
   "name": "The fitness pool at Leisure World Colchester",
   "label": "Picture",
@@ -1601,7 +1602,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "https://www.new.colchester.gov.uk/news/2026/new-investment-plans-leisure-world-colchester-set-consideration",
-  "addedBy": "photo desk 21 Nov 2026 (owner's rule: official bodies' own pictures, credited)"
+  "addedBy": "photo desk 21 Nov 2026 (owner's rule: official bodies' own pictures, credited)",
+  "match": "Leisure World"
  },
  {
   "ids": [
