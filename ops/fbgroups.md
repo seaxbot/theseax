@@ -16,9 +16,9 @@ The owner: "once a story is published that affects the area where we are a membe
 - A brilliant, brief hook, one or two short human sentences written for that group's town (its own figure or street if the story has one), never identical wording in two groups, no clickbait, no em dashes, then the story link tagged ?ref=fbg-<group key>. The link preview must show the right picture; if the story's stock or Commons picture does not show the right place, attach the map instead (22 Nov rule).
 - PRE-POST LEGAL CHECK, three times over, every post: (1) does the hook add or imply anything the story does not say? (2) crime/court: no one named or identifiable before charge unless police named them; charged cases are "active", no comment or speculation, nothing on guilt, no previous convictions, no linking anyone to footage; (3) no child identified, no victim of a sexual offence identified, nothing about an inquest beyond the facts; (4) alleged stays alleged; (5) nothing defamatory about a named person or business beyond what the story attributes. If ANY doubt, do not post that story anywhere and list it in the summary.
 
-## Stop rules (protect the Page)
-- If Facebook shows any warning, block, "you can't post right now", rate limit, or two posts in a row are unconfirmed: STOP all posting at once, set "paused": true with the reason in data/fb-group-log.json, push, and end with "ALERT:". Do not try again until the owner says so.
-- If 3 groups in one run decline or remove a Seax post, stop that run and report.
+## Stop rules (owner, 2 Dec 2026, 09:17: "release the break - only if Facebook suddenly put us into freeze, then let me know but im not worried about the rest")
+- STOP only if Facebook freezes or blocks the Page: a "you can't post right now" / "temporarily blocked" / "restricted" / "account locked" message, or the composer will not post at all. Then set "paused": true with the reason in data/fb-group-log.json, push, and end with "ALERT: Facebook has frozen posting".
+- Everything else is NOT a reason to stop: unconfirmed posts, posts held for admin approval, declines and removals. Log them, skip that group, and carry on with the next group.
 
 ## Runs
 - The scheduled groups desk runs hourly from 07:41 to 21:41 UK time. Each run: work through the trial queue above, up to about 45 minutes, then stop cleanly; the next run picks up where it left off (the log is the record). Log every post at once ({g, s, t, h, result, note: "Trial 2 Dec"}) and push after each.
