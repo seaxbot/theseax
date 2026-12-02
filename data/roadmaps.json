@@ -328,6 +328,17 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "colchester-council-cabinet-leisure-world-budget-gap-december": {
+  "after": 2,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-02T09:08:16Z",
+  "road": "Cowdray Avenue",
+  "sig": "[[\"Cowdray Avenue\"], \"Colchester\", null]",
+  "src": "/img/maps/colchester-council-cabinet-leisure-world-budget-gap-december.svg",
+  "town": "Colchester",
+  "w": 1200
+ },
  "colchester-council-out-of-order-reply-parking-older-people": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
@@ -1242,6 +1253,10 @@
  "wix-eight-homes-refused-road-safety-tendring": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "woodvalley-vineyard-billericay-licence-hearing-28-objections": {
+  "none": "3 different roads called Outwood Common Road near Billericay: not sure which",
+  "sig": "[[\"Outwood Common Road\"], \"Billericay\", null]"
  },
  "writtle-christmas-tractor-run-air-ambulance-5-december-2026": {
   "after": 0,
