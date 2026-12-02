@@ -823,7 +823,8 @@
     "chafford"
    ],
    "status": "on",
-   "perWeek": 3
+   "perWeek": 3,
+   "approval": "instant"
   },
   {
    "id": "1488274811502316",
