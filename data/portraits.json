@@ -235,7 +235,8 @@
  },
  {
   "ids": [
-   "essex-drug-driving-arrests-double-overtake-drink-driving-christmas-crackdown"
+   "essex-drug-driving-arrests-double-overtake-drink-driving-christmas-crackdown",
+   "chelmsford-operation-limit-road-check-four-arrests-drug-driving"
   ],
   "name": "An Essex Police officer carrying out a roadside breath test",
   "label": "Picture",
@@ -3186,5 +3187,21 @@
   "licenseUrl": "",
   "plainCaption": "Picture: Essex Police",
   "addedBy": "owner desk, 3 Dec 2026"
+ },
+ {
+  "ids": [
+   "purleigh-crash-henry-barnes-admits-causing-death-dangerous-driving"
+  ],
+  "name": "Henry Barnes, in a custody photo released by Essex Police after his guilty plea",
+  "label": "Picture",
+  "wide": "/img/people/brentwood-henry-barnes-admits-purleigh-fatal-crash-wide.jpg",
+  "og": "/img/people/brentwood-henry-barnes-admits-purleigh-fatal-crash-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/drug-and-drink-driver-admits-causing-fatal-collision/",
+  "plainCaption": "Picture: Essex Police",
+  "addedBy": "Essex Police news sweep, 3 Dec 2026 (owner's rule: pictures from the Essex Police website)"
  }
 ]
