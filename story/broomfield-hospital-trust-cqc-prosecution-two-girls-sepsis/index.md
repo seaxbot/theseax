@@ -1,20 +1,22 @@
-# Broomfield trust in court this week over care of two girls who died of sepsis
+# Broomfield trust in court today over deaths of two girls from sepsis
 
-**The health watchdog is taking the trust to court over the care of Zadie, three, and Selina, two, who both died from sepsis.**
+**The NHS trust that runs Broomfield Hospital faces three charges over the care of Zadie, three, and Selina, two, and is expected to enter pleas.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Updated: Thursday 3 December 2026, 06:52. Section: News. Topic: Health.
 
 ## Key points
 
-- Hearing at Chelmsford Magistrates' Court on 3 December
-- Zadie died in November 2022, Selina in April 2023
-- The trust has not yet entered pleas
+- First hearing at Chelmsford Magistrates' Court
+- Two charges relate to Zadie and one to Selina
+- The Care Quality Commission is prosecuting
 
 ## The story
 
-Mid and South Essex NHS Foundation Trust, which runs Broomfield Hospital in Chelmsford, is due before Chelmsford Magistrates' Court on Thursday 3 December. The Care Quality Commission (CQC), the independent regulator of health and social care in England, is bringing the prosecution.
+Mid and South Essex NHS Foundation Trust, which runs Broomfield Hospital in Chelmsford, is due before Chelmsford Magistrates' Court today, Thursday 3 December. The Care Quality Commission (CQC), the independent regulator of health and social care in England, is bringing the prosecution.
 
 The case relates to the care of Zadie Ajetunmobi, aged three, and Selina Samarina, aged two. According to the CQC, both girls died from sepsis after being treated at Broomfield Hospital, Zadie in November 2022 and Selina in April 2023.
+
+The trust faces three charges. Two relate to Zadie's care and one to Selina's. Today is a first appearance, at which the trust is expected to enter pleas.
 
 ## What the inquests found
 
@@ -44,7 +46,7 @@ Healthcare Management reported in October that the trust's group chief executive
 
 ## What happens next
 
-The trust runs Broomfield, Basildon and Southend hospitals. Thursday's hearing at Chelmsford Magistrates' Court is the first step in the case. The trust has not yet entered pleas.
+The trust runs Broomfield, Basildon and Southend hospitals. Today's hearing at Chelmsford Magistrates' Court is the first step in the case. If the trust denies the charges, a trial date is likely to be set. We will report the outcome.
 
 ## Sources
 
@@ -53,6 +55,8 @@ The trust runs Broomfield, Basildon and Southend hospitals. Thursday's hearing a
 - [Courts and Tribunals Judiciary: Selina Samarina prevention of future deaths report](https://www.judiciary.uk/prevention-of-future-death-reports/selina-samarina-prevention-of-future-deaths-report/)
 - [Kingsley Napley: Zadie Ajetunmobi inquest](https://www.kingsleynapley.co.uk/our-news/press-releases/parents-of-3-year-old-zadie-ajetunmobi-respond-to-inquest-findings-today)
 - [Hits Radio: coroner on Zadie Ajetunmobi](https://www.hellorayo.co.uk/hits-radio/uk/news/coroner-healthy-three-year-old-death-preventable)
+- [Yellow Advertiser: trust prosecuted after deaths of two girls](https://www.yellowad.co.uk/hospital-trust-prosecuted-after-deaths-of-two-little-girls-at-broomfield/)
+- [BBC: NHS trust prosecuted over children's sepsis deaths](https://www.yahoo.com/news/world/articles/nhs-trust-prosecuted-over-childrens-052818584.html)
 
 ---
 Story page: https://theseax.com/story/broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis/
