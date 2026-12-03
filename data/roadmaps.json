@@ -155,6 +155,10 @@
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
  },
+ "c2c-vange-wharf-level-crossing-barriers-hit-pitsea-stanford-3-december": {
+  "none": "no road named",
+  "sig": "[[], \"Pitsea\", null]"
+ },
  "c2c-west-horndon-leigh-operational-incident-evening-delays-1-december": {
   "none": "no road named",
   "sig": "[[], \"Leigh-on-Sea\", null]"
@@ -400,6 +404,10 @@
   "w": 1200
  },
  "colchester-local-plan-committee-23-november-preview": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
+ "colchester-operation-rifle-e-bikes-e-scooter-seized-greenstead": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
