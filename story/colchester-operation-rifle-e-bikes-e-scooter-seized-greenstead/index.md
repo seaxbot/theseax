@@ -2,7 +2,7 @@
 
 **Three e-bikes and an e-scooter were seized, and a stolen moped recovered, on the first Operation Rifle patrols in Greenstead and Colchester city centre.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Wednesday 2 December 2026, 14:56 (UK time). Section: Courts. Topic: Crime.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Wednesday 2 December 2026, 14:56 (UK time). Section: News. Topic: Crime.
 
 ## Key points
 

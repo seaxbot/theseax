@@ -2,7 +2,7 @@
 
 **c2c trains between Pitsea and Stanford-le-Hope were disrupted on Thursday morning after a vehicle hit the barriers at Vange Wharf level crossing. The lines have reopened.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Pitsea, Essex, England. Published: Thursday 3 December 2026, 07:50 (UK time). Section: Courts. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Pitsea, Essex, England. Published: Thursday 3 December 2026, 07:50 (UK time). Section: News. Topic: Travel.
 
 ## Key points
 
@@ -20,11 +20,14 @@ The crossing is on the c2c line through the marshes south of Basildon. Trains on
 
 National Rail said the lines had reopened by 7.34am, but disruption between Pitsea and Grays was expected to last until about 8.30am.
 
+Seax Investigates looked at the line's problems last month. c2c topped Britain's punctuality table last spring, but this autumn just over half its stops have been on time. Read the full report: [From best in Britain to below standard: what's going wrong at c2c](https://theseax.com/story/c2c-best-in-britain-to-not-good-enough-investigation/).
+
 It comes in a difficult week for passengers on the line.
 
 ## Sources
 
 - [National Rail](https://www.nationalrail.co.uk/status-and-disruptions/)
+- [Seax Investigates: c2c from best in Britain to not good enough](https://theseax.com/story/c2c-best-in-britain-to-not-good-enough-investigation/)
 
 ---
 Story page: https://theseax.com/story/c2c-vange-wharf-level-crossing-barriers-hit-pitsea-stanford-3-december/
