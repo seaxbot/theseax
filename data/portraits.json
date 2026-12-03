@@ -3035,5 +3035,21 @@
   "license": "",
   "licenseUrl": "",
   "addedBy": "Essex Police news sweep, 2 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "london-gateway-felixstowe-race-uk-busiest-container-port"
+  ],
+  "name": "DP World London Gateway logistics park",
+  "wide": "/img/people/london-gateway-felixstowe-container-race-wide.jpg",
+  "og": "/img/people/london-gateway-felixstowe-container-race-og.jpg",
+  "source": "https://www.dpworld.com/en/news/london-gateway-container-volumes-up-more-than-50-to-set-new-annual-record",
+  "label": "Picture",
+  "creator": "Miru Visuals for DP World",
+  "provider": "DP World",
+  "license": "",
+  "licenseUrl": "",
+  "plainCaption": "DP World London Gateway. Picture: DP World / Miru Visuals",
+  "addedBy": "owner desk, 3 Dec 2026 (official press picture)"
  }
 ]
