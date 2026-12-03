@@ -1,4 +1,4 @@
-# Up to 300 homes approved for Rochford green belt after council failed to decide
+# Up to 300 homes approved on Rochford green belt after council missed deadline
 
 **A planning inspector has given Bellway outline permission for up to 300 homes north of Brays Lane, overruling objections from residents and campaigners.**
 
