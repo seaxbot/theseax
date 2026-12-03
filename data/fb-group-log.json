@@ -2023,8 +2023,8 @@
    "s": "new-forest-a35-crash-baby-two-adults-die-colchester-manningtree-men-arrested",
    "t": 1796247946071,
    "h": "Colchester and Manningtree men arrested after baby and two adults die in crash",
-   "result": "live",
-   "note": "Trial 2 Dec. Lead, Colchester story. No pending. Live at once (my_posted_content, Published 14) with the police library preview."
+   "result": "pending",
+   "note": "Trial 2 Dec. Lead, Colchester story. No pending. Live at once (my_posted_content, Published 14) with the police library preview. 3 Dec 15:55: found in the group's Pending list (Pending admin approval, 1 post), not live."
   },
   {
    "g": "colchester-community-group-1832",
@@ -2793,6 +2793,14 @@
    "h": "Layer Marney Tower owner Nick Charrington is the King's new man in Essex",
    "result": "live",
    "note": "Trial 2 Dec. Lord-Lieutenant story (w6, Essex-wide), Coggeshall. No pending. Live at once (Published 9) with the Essex Lieutenancy portrait. This completes the story's 20 Essex-wide groups."
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "c2c-vange-wharf-level-crossing-barriers-hit-pitsea-stanford-3-december",
+   "t": 1796312695888,
+   "h": "More woe for c2c as vehicle hits Vange Wharf level crossing barriers",
+   "result": "live",
+   "note": "Trial 2 Dec. c2c Vange Wharf story (w6, Pitsea/Grays loop), 3rd group: hook on tonight's 10.20pm Grays to Pitsea closure (story fact). No pending. Live at once (Published 12) with the c2c train picture in the composer; published card shows a plain theseax.com label, left up. Langdon Hills and East Tilbury skipped (earlier Seax posts pending)."
   }
  ],
  "joins": [
