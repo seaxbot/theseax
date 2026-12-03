@@ -1861,7 +1861,7 @@
    "id": "1290568898406467",
    "key": "ingatestone-discussion-group-6467",
    "name": "Ingatestone Discussion Group",
-   "privacy": "",
+   "privacy": "Public",
    "kind": "town",
    "match": [
     "ingatestone",
@@ -1870,10 +1870,12 @@
     "margaretting",
     "brentwood"
    ],
-   "status": "on",
+   "status": "hold",
    "perWeek": 2,
    "joined": "2026-11-21",
-   "note": "Owner joined 21 Nov 2026. Town discussion group; check the rules on first post."
+   "note": "HOLD 3 Dec 2026 (groups desk): vetted (admins Yingzi and Warren, no Group by; rules: answer questions to get access, no spam, one business plug a week, be kind). First post (Purleigh crash) went to Participation review, which asks 'Where do you live?' and similar questions the Page cannot honestly answer; left unanswered. Post pending. Only the owner should answer. Owner joined 21 Nov 2026. Town discussion group; check the rules on first post.",
+   "members": 11300,
+   "postsMonth": 1313
   },
   {
    "id": "288908664597242",
