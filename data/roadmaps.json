@@ -980,6 +980,17 @@
   "none": "no road named",
   "sig": "[[], \"Purleigh\", null]"
  },
+ "rayleigh-serious-incident-hockley-road-high-street-closed": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-03T19:27:57Z",
+  "road": "High Street",
+  "sig": "[[\"High Street\", \"South Street\", \"Hockley Road\"], \"Rayleigh\", null]",
+  "src": "/img/maps/rayleigh-serious-incident-hockley-road-high-street-closed.svg",
+  "town": "Rayleigh",
+  "w": 1200
+ },
  "rayleigh-stefan-jaworski-jailed-bp-london-road-thefts": {
   "after": 1,
   "h": 750,
