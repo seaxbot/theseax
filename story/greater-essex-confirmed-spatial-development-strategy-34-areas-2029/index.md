@@ -28,7 +28,7 @@ Draft plans must go out for public comment for at least 12 weeks. The government
 
 ## Who is writing it
 
-Essex County Council, Southend-on-Sea City Council and Thurrock Council said in November that they had started work together on a 25-year strategy for Greater Essex, covering housing, jobs, transport and infrastructure. The government's announcement does not list the councils, and The Seax has asked all three when their timetable will be published.
+Essex County Council, Southend-on-Sea City Council and Thurrock Council said in November that they had started work together on a 25-year strategy for Greater Essex, covering housing, jobs, transport and infrastructure. The government's announcement does not list the councils.
 
 London Construction Magazine says Greater Essex is one of five of the 34 areas that border London. It says the Essex plan will meet Havering, Redbridge and north-east London on housing growth, main roads, employment land and utilities.
 

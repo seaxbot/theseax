@@ -32,8 +32,6 @@ Felixstowe rejected reports that it had lost its top spot, pointing out that the
 
 London Gateway is one of the biggest employers in Thurrock. Its growth also means more lorries on the A13 and the Manorway. In November, a computer systems fault at the port left lorries queuing back to the A13.
 
-The Seax has asked DP World for its latest figures for 2026.
-
 ## Sources
 
 - [DP World](https://www.dpworld.com/en/news/london-gateway-container-volumes-up-more-than-50-to-set-new-annual-record)
