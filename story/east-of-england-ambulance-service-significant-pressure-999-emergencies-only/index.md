@@ -1,16 +1,22 @@
-# Ambulance service covering Essex declares critical incident as 999 calls soar
+# Ambulance service covering Essex ends its critical incident
 
-**Calls reached nearly 5,400 on Sunday. Flu is driving demand and some hospital handovers routinely take over an hour.**
+**The East of England Ambulance Service has stood down the critical incident it declared on Tuesday, though it says demand for urgent care is still high.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 1 December 2026, 11:15 (UK time). Updated: Tuesday 1 December 2026, 16:52. Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 1 December 2026, 11:15 (UK time). Updated: Thursday 3 December 2026, 16:35. Section: News. Topic: Health.
 
 ## Key points
 
-- About 500 more calls a day in the last two weeks
-- Activity up almost 20% last week
-- Use NHS 111, your GP or a pharmacy for non-urgent problems
+- The critical incident was declared on Tuesday 1 December
+- The service says demand for urgent care remains high
+- It handled nearly 5,400 calls on Sunday, a peak
 
 ## The story
+
+The East of England Ambulance Service, which covers Essex, has ended the critical incident it declared on Tuesday.
+
+In a post on X at 3.15pm on Thursday 3 December, the service said that while demand for urgent care was still high, it was now better placed to respond. It thanked its staff, volunteers and the public for their support.
+
+## Why it was declared
 
 The East of England Ambulance Service, which covers Essex, has declared a critical incident because of sustained and exceptionally high demand.
 
@@ -47,6 +53,7 @@ The service first warned it was under significant pressure at 10.25am on Tuesday
 ## Sources
 
 - [East of England Ambulance Service](https://x.com/EastEnglandAmb)
+- [East of England Ambulance Service on X](https://x.com/EastEnglandAmb)
 - [The Seax: Half a million in Essex yet to have flu jab](https://theseax.com/story/essex-half-million-yet-to-have-flu-jab-nhs-essex-11-december/)
 
 ---
