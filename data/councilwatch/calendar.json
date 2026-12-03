@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T05:32:28.231157+00:00",
+ "at": "2026-12-03T17:29:50.868935+00:00",
  "meetings": [
   {
    "council": "basildon",
@@ -10,6 +10,7 @@
    "time": "7.00 p.m.",
    "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=995&MId=9526",
    "items": [
+    "Mutually Agreed Resignation Scheme (MARS)",
     "Interim Review of Member Allowances"
    ]
   },
@@ -28,6 +29,18 @@
    ]
   },
   {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Premises / Personal Licences Sub-Committee",
+   "date": "2026-12-07",
+   "time": "10.30 am",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=329&MId=2951",
+   "items": [
+    "Report of the Corporate Director (Law & Governance) - A.1 - Grant of a Premises Licence, Karvin's Budgens, Front Workshops at Thorrington Works, Woodlands Business Park, Tenpenny Hill, Thorrington, Colchester, CO7 8JD"
+   ]
+  },
+  {
    "council": "basildon",
    "councilName": "Basildon Council",
    "area": "south",
@@ -40,6 +53,19 @@
     "PlanningPolicySheetFrameworkUpdate",
     "Agenda Plan DC Committee 08.12.26",
     "Planning Pre determination and Bias Advice"
+   ]
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Community Leadership Overview and Scrutiny Committee",
+   "date": "2026-12-08",
+   "time": "7.30 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=325&MId=2846",
+   "items": [
+    "Report of Deputy Chief Executive - A.1 - Consideration of the children and young people not in employment education or training within the Tendring District",
+    "Report of the Assistant Director - (Corporate Policy & Support) - A.2 - Review of the Work Programme"
    ]
   },
   {
