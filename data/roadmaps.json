@@ -111,6 +111,10 @@
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
  },
+ "brentwood-doddinghurst-road-speed-checks-pcsos": {
+  "none": "roads called Doddinghurst Road far apart near Brentwood: not sure which",
+  "sig": "[[\"Doddinghurst Road\"], \"Brentwood\", null]"
+ },
  "brentwood-fly-tipping-crackdown-navestock-police-van-checks": {
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
