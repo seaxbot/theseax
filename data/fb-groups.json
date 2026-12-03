@@ -998,9 +998,9 @@
     "ingatestone",
     "warley"
    ],
-   "status": "on",
+   "status": "off",
    "perWeek": 3,
-   "note": "Rule: no unrelated promotions or spam.",
+   "note": "OFF 3 Dec 2026: Declined tab shows 2 Seax posts, none published. Rule: no unrelated promotions or spam.",
    "approval": "admin approval"
   },
   {
