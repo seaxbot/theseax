@@ -926,6 +926,10 @@
   "none": "no road named",
   "sig": "[[], \"Manningtree\", null]"
  },
+ "nick-charrington-new-lord-lieutenant-of-essex": {
+  "none": "no road named",
+  "sig": "[[], \"Brentwood\", null]"
+ },
  "o-west-mersea-victoria-esplanade-assault-witness-appeal": {
   "after": 1,
   "h": 750,
