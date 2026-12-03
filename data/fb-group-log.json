@@ -1944,8 +1944,8 @@
    "s": "m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december",
    "t": 1796245058580,
    "h": "M11 traffic released near Epping after crash, but long delays remain",
-   "result": "pending",
-   "note": "Trial 2 Dec. Submitted to group admins for approval."
+   "result": "live",
+   "note": "Trial 2 Dec. Submitted to group admins for approval. 3 Dec 22:00 check: none pending, 3 Seax posts under Published."
   },
   {
    "g": "stanway-community-group-roup",
@@ -3066,6 +3066,14 @@
    "h": "Extra police in Uttlesford over planned hare coursing event on Friday",
    "result": "live",
    "note": "Trial 2 Dec. Most-followed eligible Uttlesford group (Great Dunmow Community Hub and Saffron Walden Community are off). Legal check: hook keeps police wording ('information suggesting'), first draft said the event 'is planned' outright, cleared and retyped. No pending before posting. Composer showed The Seax, Essex Police rural crime vehicle picture. Live at once (my_posted_content)."
+  },
+  {
+   "g": "i-love-stansted-mountfitchet-0423",
+   "s": "uttlesford-hare-coursing-friday-warning",
+   "t": 1796335288323,
+   "h": "Extra police in Uttlesford over planned hare coursing event on Friday",
+   "result": "pending",
+   "note": "Trial 2 Dec. Uttlesford group. Earlier pending Seax post now published, none pending before posting. Composer showed The Seax, Essex Police rural crime vehicle picture. Submitted to group admins for approval."
   }
  ],
  "joins": [
