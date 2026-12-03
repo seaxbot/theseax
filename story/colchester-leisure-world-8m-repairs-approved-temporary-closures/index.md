@@ -1,4 +1,4 @@
-# Colchester's Leisure World to get £8m repairs, with closures while work is done
+# Colchester's Leisure World to get £8m of repairs
 
 **Colchester City Council's cabinet has approved £8m of repairs to the ageing leisure centre. Parts will have to shut while the work is done, costing about £1m in lost income.**
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 Colchester's Leisure World is to get £8m of repairs to keep it open, but parts of the centre will have to close while the work is carried out.
 
-Colchester City Council's cabinet approved the investment on Wednesday 2 December. A council report says the building, which opened in the mid 1970s, is beyond its economic life after years of under-investment, and its condition is the subject of public complaints about health and safety, facilities and the overall experience.
+Colchester City Council's cabinet approved the investment on Wednesday 2 December. A council report says the building opened in the mid 1970s and is beyond its economic life after years of under-investment. It adds that the centre's condition draws public complaints about health and safety, facilities and the overall experience.
 
 ## What will be done
 
