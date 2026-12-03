@@ -2,7 +2,7 @@
 
 **Police have closed part of Rayleigh town centre this evening because of a serious incident. Rochford District Council has called off tonight's council meeting.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Thursday 3 December 2026, 19:30 (UK time). Updated: Thursday 3 December 2026, 19:50. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Thursday 3 December 2026, 19:30 (UK time). Updated: Thursday 3 December 2026, 19:50. Section: News. Topic: Transport.
 
 ## Key points
 
