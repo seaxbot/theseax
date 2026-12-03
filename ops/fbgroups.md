@@ -1,3 +1,6 @@
+# OWNER PUSH (Thu 3 Dec 2026, 20:03): "Big story for Rochford so put in all groups for there and Essex wide - interesting story"
+Story "rochford-brays-lane-300-homes-approved-appeal-bellway": post it to EVERY eligible group for Rochford district (Rochford, Ashingdon, Hockley, Hawkwell, Rayleigh, Great Wakering, Canewdon and nearby; status on or caution), AND to the 20 most-followed eligible Essex-wide groups, once each. All other rules below still apply (Page only, legal check, 3 minutes apart, group rules, no Essex Live groups). Do this before other stories on the next runs until done. Remove this block when finished.
+
 # STANDING, NOT A TRIAL (owner, Wed 2 Dec 2026, 23:07): "let's continue with the Facebook posting like today until I say stop." Everything in the section below now runs every day with no end date. Only the owner stops it (or a Facebook freeze/block, as before).
 
 # GROUPS DESK BACK ON: STORY-BY-STORY TRIAL (owner, Wed 2 Dec 2026, 09:11 and 09:13)
