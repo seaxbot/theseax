@@ -388,7 +388,8 @@
    "s": "southend-airport-chief-christmas-officer-lapland-competition",
    "t": 1795528693503,
    "h": "Southend Airport hunts first Chief Christmas Officer with Lapland prize",
-   "result": "pending"
+   "result": "live",
+   "note": " Found 3 Dec: approved, no longer pending."
   },
   {
    "g": "debden-broadway-loughton-com-8781",
@@ -950,8 +951,8 @@
    "s": "east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
    "t": 1796206448116,
    "h": "Ambulance service covering Essex declares critical incident as 999 calls soar",
-   "result": "pending",
-   "note": "Trial 2 Dec. Held for admin approval as usual here (Pending 1 post)."
+   "result": "live",
+   "note": "Trial 2 Dec. Held for admin approval as usual here (Pending 1 post). Found 3 Dec: approved, no longer pending."
   },
   {
    "g": "new-beaulieu-residents-group-0734",
@@ -1030,8 +1031,8 @@
    "s": "east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
    "t": 1796209853806,
    "h": "Ambulance service covering Essex declares critical incident as 999 calls soar",
-   "result": "pending",
-   "note": "Trial 2 Dec. First Seax post here; vetted (no Group by; About welcomes need-to-know info; rules: no hate, no buying or selling). Held for admin approval (Pending 1 post)."
+   "result": "declined",
+   "note": "Trial 2 Dec. First Seax post here; vetted (no Group by; About welcomes need-to-know info; rules: no hate, no buying or selling). Held for admin approval (Pending 1 post). Found 3 Dec 07:41 run: listed under Declined in my content."
   },
   {
    "g": "harwich-dovercourt-events-ne-9305",
@@ -1390,8 +1391,8 @@
    "s": "southend-former-mayor-david-norman-mbe-dies-tributes",
    "t": 1796223605055,
    "h": "Tributes to former Southend mayor David Norman, a 'giant' of city politics",
-   "result": "live",
-   "note": "Trial 2 Dec. Southend story (hook: Leigh-on-Sea Endeavour Trust, Freedom of Southend). About re-read (Group by Lucy Lamb; local news, what's on, community). Held for admin approval (Pending 1 post). LIVE: an admin approved it (notification seen about 16:55 UTC, 2 Dec)."
+   "result": "removed",
+   "note": "Trial 2 Dec. Southend story (hook: Leigh-on-Sea Endeavour Trust, Freedom of Southend). About re-read (Group by Lucy Lamb; local news, what's on, community). Held for admin approval (Pending 1 post). LIVE: an admin approved it (notification seen about 16:55 UTC, 2 Dec). Found 3 Dec 07:41 run: listed under Removed in my_removed_content."
   },
   {
    "g": "essex-politics-planning-and-news",
