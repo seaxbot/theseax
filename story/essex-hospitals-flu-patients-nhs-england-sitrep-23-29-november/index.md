@@ -2,7 +2,7 @@
 
 **New NHS figures show Broomfield, Basildon and Southend hospitals had more flu patients than any other trust in the East of England every day last week.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Thursday 3 December 2026, 10:15 (UK time). Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Thursday 3 December 2026, 10:15 (UK time). Updated: Thursday 3 December 2026, 10:30. Section: News. Topic: Health.
 
 ## Key points
 
@@ -12,11 +12,11 @@ Published by The Seax (https://theseax.com/), independent Essex news. Published:
 
 ## The story
 
-Hospitals in Chelmsford, Basildon and Southend are treating more flu patients than any other hospital trust in the East of England, new NHS figures show, as the country faces its worst early flu season on record.
+Hospitals in Chelmsford, Basildon and Southend are treating more flu patients than any other hospital trust in the East of England, new NHS figures show, as flu admissions rise sharply across the country.
 
 The figures come from NHS England's daily situation reports, which every acute hospital trust sends in each morning. The first winter figures, published on Thursday 3 December, cover the week from 23 to 29 November and show how many beds were taken up by patients with flu.
 
-## The national picture
+The UK Health Security Agency says the flu hospital admission rate in England rose to 8.98 per 100,000 people in the week to 22 November, up from 5.03 the week before, a rise of almost 80%. NHS England's figures show the number of flu patients in general and acute beds across England rose from 3,072 on 23 November to 4,297 on 29 November, a rise of 40%.
 
 The UK Health Security Agency says flu hospital admissions in England reached 9.0 per 100,000 people in the week to 22 November, the highest rate since its records began 15 years ago and almost double the same week last year. NHS England's figures show the number of flu patients in general and acute beds across England rose from 3,072 on 23 November to 4,297 on 29 November, a rise of 40%.
 
@@ -32,7 +32,7 @@ Mid and South Essex is one of the biggest hospital trusts in the country, so it 
 
 ## What you can do
 
-NHS Essex wants everyone eligible to have their free flu jab by 11 December, as the vaccine takes up to two weeks to work. It says about half a million eligible people in Essex had not yet had it. People with flu symptoms are asked to rest at home, and to use NHS 111 or a pharmacy rather than A&E unless it is an emergency.
+NHS Essex wants everyone eligible to have their free flu jab by 11 December, as the vaccine takes around two weeks to give its best protection. It says more than 500,000 people in Essex have had it this winter, but around 500,000 who are eligible have not. People with flu symptoms are asked to rest at home, and to use NHS 111 or a pharmacy rather than A&E unless it is an emergency.
 
 ## How we did this
 
@@ -42,7 +42,8 @@ The Seax took the daily count of beds occupied by flu patients for each acute tr
 
 - [NHS England](https://www.england.nhs.uk/statistics/statistical-work-areas/uec-sitrep/urgent-and-emergency-care-daily-situation-reports-2026-27/)
 - [NHS England: UEC daily situation report data](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Web-FIle-Timeseries-UEC-Daily-SitRep-Acute-Web-File-20261203-29hpw.xlsx)
-- [UKHSA flu and COVID-19 surveillance reports](https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season)
+- [UKHSA surveillance report, 26 November 2026 (week 48)](https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-26-november-2026-week-48)
+- [NHS Essex: half a million yet to have flu jab](https://www.essex.icb.nhs.uk/news/flu-vaccine-essex-cases-surge/)
 
 ---
 Story page: https://theseax.com/story/essex-hospitals-flu-patients-nhs-england-sitrep-23-29-november/
