@@ -1,22 +1,28 @@
-# Broomfield trust in court today over deaths of two girls from sepsis
+# Broomfield hospital trust denies unsafe care over Zadie's sepsis death
 
-**The NHS trust that runs Broomfield Hospital faces three charges over the care of Zadie, three, and Selina, two, and is expected to enter pleas.**
+**The NHS trust that runs Broomfield denied two charges over the care of Zadie Ajetunmobi, 3. A trial is likely next June.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Updated: Thursday 3 December 2026, 06:52. Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Monday 30 November 2026, 15:29 (UK time). Updated: Thursday 3 December 2026, 11:35. Section: News. Topic: Health.
 
 ## Key points
 
-- First hearing at Chelmsford Magistrates' Court
-- Two charges relate to Zadie and one to Selina
+- The trust will enter a plea over Selina Samarina's care on 5 February
+- The judge called it a very complicated and sensitive case
 - The Care Quality Commission is prosecuting
 
 ## The story
 
-Mid and South Essex NHS Foundation Trust, which runs Broomfield Hospital in Chelmsford, is due before Chelmsford Magistrates' Court today, Thursday 3 December. The Care Quality Commission (CQC), the independent regulator of health and social care in England, is bringing the prosecution.
+The NHS trust that runs Broomfield Hospital has denied providing unsafe care to a three-year-old girl who died from sepsis.
 
-The case relates to the care of Zadie Ajetunmobi, aged three, and Selina Samarina, aged two. According to the CQC, both girls died from sepsis after being treated at Broomfield Hospital, Zadie in November 2022 and Selina in April 2023.
+Mid and South Essex NHS Foundation Trust denied two offences under the Health and Social Care Act at Chelmsford Magistrates' Court on Thursday 3 December, the BBC reported from court. Both relate to the care of Zadie Ajetunmobi, who died within hours of being taken to Broomfield with a temperature of 40C in November 2022.
 
-The trust faces three charges. Two relate to Zadie's care and one to Selina's. Today is a first appearance, at which the trust is expected to enter pleas.
+The prosecution says the trust exposed her to a significant risk of avoidable harm by failing to provide safe care and treatment. The Care Quality Commission (CQC), the independent regulator of health and social care in England, is bringing the case.
+
+A third charge relates to the care of Selina Samarina, aged two, who died in April 2023. The trust is due to enter a plea to that charge on 5 February.
+
+District Judge Christopher Williams described it as a very complicated and very sensitive case. He said no trial date had been fixed, but it was likely to be in June 2027.
+
+The trust has not commented since the hearing. Its group chief executive, Adam Sewell-Jones, said previously it was working closely with the CQC and that it would be inappropriate to comment further while legal proceedings were under way.
 
 ## What the inquests found
 
@@ -40,17 +46,14 @@ The CQC says the trust is accused of failing to provide safe care and treatment,
 
 Regulation 12 covers safe care and treatment. The CQC can prosecute a provider when it believes a breach of that standard has put patients at significant risk of avoidable harm.
 
-## The trust's response
-
-Healthcare Management reported in October that the trust's group chief executive, Adam Sewell-Jones, said it was working closely with the CQC. He said it would be inappropriate to comment further while legal proceedings were under way.
-
 ## What happens next
 
-The trust runs Broomfield, Basildon and Southend hospitals. Today's hearing at Chelmsford Magistrates' Court is the first step in the case. If the trust denies the charges, a trial date is likely to be set. We will report the outcome.
+The trust runs Broomfield, Basildon and Southend hospitals. It will appear again on 5 February, when it is due to enter a plea over Selina's care. The trial is expected next summer. The Seax will report on the case as it continues.
 
 ## Sources
 
 - [Care Quality Commission](https://www.cqc.org.uk/press-release/criminal-prosecution-care-quality-commission-v-mid-and-south-essex-nhs-foundation)
+- [BBC: NHS trust denies unsafe care over sepsis death](https://www.yahoo.com/news/world/articles/nhs-trust-denies-unsafe-care-110244299.html)
 - [Healthcare Management](https://healthcare-management.uk/news/mid-south-essex-prosecuted-cqc-sepsis-deaths/)
 - [Courts and Tribunals Judiciary: Selina Samarina prevention of future deaths report](https://www.judiciary.uk/prevention-of-future-death-reports/selina-samarina-prevention-of-future-deaths-report/)
 - [Kingsley Napley: Zadie Ajetunmobi inquest](https://www.kingsleynapley.co.uk/our-news/press-releases/parents-of-3-year-old-zadie-ajetunmobi-respond-to-inquest-findings-today)
