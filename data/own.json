@@ -55,6 +55,14 @@
 "t": "2026-11-27T13:20:10Z",
 "x": true
 },
+"essex-hospitals-flu-patients-nhs-england-sitrep-23-29-november": {
+"h": "Mid and South Essex hospitals have the region's most flu patients",
+"kind": "data",
+"place": "Essex",
+"s": "New NHS figures show Broomfield, Basildon and Southend hospitals had more flu patients than any other trust in the East of England every day last week.",
+"t": "2026-12-03T10:15:00Z",
+"x": false
+},
 "essex-house-prices-september-2026-maldon-tendring": {
 "h": "Maldon house prices up 5% in a year as Tendring's fall 2.2%",
 "kind": "data",
