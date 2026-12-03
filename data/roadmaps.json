@@ -1006,6 +1006,17 @@
   "town": "Rayleigh",
   "w": 1200
  },
+ "rochford-brays-lane-300-homes-approved-appeal-bellway": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-03T20:02:05Z",
+  "road": "Brays Lane",
+  "sig": "[[\"Brays Lane\"], \"Rochford\", null]",
+  "src": "/img/maps/rochford-brays-lane-300-homes-approved-appeal-bellway.svg",
+  "town": "Rochford",
+  "w": 1200
+ },
  "rochford-garden-waste-fortnightly-winter-trial-23-november": {
   "none": "no road named",
   "sig": "[[], \"Rochford\", null]"
