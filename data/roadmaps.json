@@ -69,6 +69,17 @@
   "town": "Billericay",
   "w": 1200
  },
+ "bishop-timothy-menezes-installed-brentwood-cathedral": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-03T09:59:11Z",
+  "road": "Ingrave Road",
+  "sig": "[[\"Ingrave Road\"], \"Brentwood\", null]",
+  "src": "/img/maps/bishop-timothy-menezes-installed-brentwood-cathedral.svg",
+  "town": "Brentwood",
+  "w": 1200
+ },
  "boxted-bridge-closure-three-years-calls-for-action": {
   "none": "roads called Wick Road far apart near Colchester: not sure which",
   "sig": "[[\"Wick Road\"], \"Colchester\", null]"
