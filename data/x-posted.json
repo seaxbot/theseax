@@ -1203,6 +1203,14 @@
    "at": "2026-12-03T15:01:48Z",
    "update": false,
    "buffer": "6b11845c0486f6e453004188"
+  },
+  {
+   "id": "east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
+   "kind": "story",
+   "headline": "Ambulance service covering Essex ends its critical incident",
+   "at": "2026-12-03T16:32:37Z",
+   "update": false,
+   "buffer": "6b1199a53492fe7ac0c4dfa7"
   }
  ]
 }
