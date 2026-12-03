@@ -2936,8 +2936,8 @@
    "s": "rochford-brays-lane-300-homes-approved-appeal-bellway",
    "t": 1796330885742,
    "h": "Up to 300 homes approved on Rochford green belt after council missed deadline",
-   "result": "pending",
-   "note": "Trial 2 Dec. Owner push 3 Dec 20:03 (Rochford + Essex-wide). Southend-area group, Essex top-20. No pending before posting. Composer showed The Seax, Bellway picture preview. Submitted to group admins for approval (my_pending_content, 1 post). Your Southend skipped: Pending admin approval for an earlier Seax post (Lumina competition)."
+   "result": "live",
+   "note": "Trial 2 Dec. Owner push 3 Dec 20:03 (Rochford + Essex-wide). Southend-area group, Essex top-20. No pending before posting. Composer showed The Seax, Bellway picture preview. Submitted to group admins for approval (my_pending_content, 1 post). Your Southend skipped: Pending admin approval for an earlier Seax post (Lumina competition). 3 Dec 21:58 check: admin approved, now under Published (my_posted_content)."
   },
   {
    "g": "shoebury-community-group-1895",
@@ -3047,6 +3047,14 @@
    "g": "coggeshall-essex-4914",
    "s": "rochford-brays-lane-300-homes-approved-appeal-bellway",
    "t": 1796334845231,
+   "h": "Up to 300 homes approved on Rochford green belt after council missed deadline",
+   "result": "live",
+   "note": "Trial 2 Dec. Owner push 3 Dec 20:03 (Rochford + Essex-wide). Essex top-20 (owner's Essex-wide instruction). No pending before posting. Composer showed The Seax, Bellway picture preview. Live at once (my_posted_content)."
+  },
+  {
+   "g": "colchester-community-group-1832",
+   "s": "rochford-brays-lane-300-homes-approved-appeal-bellway",
+   "t": 1796335019910,
    "h": "Up to 300 homes approved on Rochford green belt after council missed deadline",
    "result": "live",
    "note": "Trial 2 Dec. Owner push 3 Dec 20:03 (Rochford + Essex-wide). Essex top-20 (owner's Essex-wide instruction). No pending before posting. Composer showed The Seax, Bellway picture preview. Live at once (my_posted_content)."
