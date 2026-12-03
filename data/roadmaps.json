@@ -419,6 +419,10 @@
   "town": "Colchester",
   "w": 1200
  },
+ "colchester-leisure-world-8m-repairs-approved-temporary-closures": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
  "colchester-leisure-world-rebuild-ruled-out-cabinet-2-december": {
   "after": 0,
   "h": 750,
