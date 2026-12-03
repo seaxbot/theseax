@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bre
 ## Key points
 
 - The checks follow concerns raised by residents
-- Officers used a speed gun on the road this week
+- Officers used a speed gun to check passing drivers
 - Police thanked people who reported the problem
 
 ## The story
