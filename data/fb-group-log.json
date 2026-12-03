@@ -2367,8 +2367,8 @@
    "s": "essex-hospitals-flu-patients-nhs-england-sitrep-23-29-november",
    "t": 1796294905263,
    "h": "Mid and South Essex hospitals have the region's most flu patients",
-   "result": "pending",
-   "note": "Trial 2 Dec. Essex-wide flu figures story (w7), Basildon angle; held for admin approval"
+   "result": "live",
+   "note": "Trial 2 Dec. Essex-wide flu figures story (w7), Basildon angle; held for admin approval 3 Dec 16:50: found in the group's Published list, approved, now live."
   },
   {
    "g": "brentwood-locals-uk-5482",
@@ -2801,6 +2801,14 @@
    "h": "More woe for c2c as vehicle hits Vange Wharf level crossing barriers",
    "result": "live",
    "note": "Trial 2 Dec. c2c Vange Wharf story (w6, Pitsea/Grays loop), 3rd group: hook on tonight's 10.20pm Grays to Pitsea closure (story fact). No pending. Live at once (Published 12) with the c2c train picture in the composer; published card shows a plain theseax.com label, left up. Langdon Hills and East Tilbury skipped (earlier Seax posts pending)."
+  },
+  {
+   "g": "langdon-hills-official-group-5388",
+   "s": "c2c-vange-wharf-level-crossing-barriers-hit-pitsea-stanford-3-december",
+   "t": 1796316286445,
+   "h": "More woe for c2c as vehicle hits Vange Wharf level crossing barriers",
+   "result": "pending",
+   "note": "Trial 2 Dec. c2c Vange Wharf story (w6, Pitsea, Basildon borough), 4th group: most-followed Basildon-area group, now clear (earlier flu post approved). Hook: tonight's 10.20pm Pitsea to Grays bus replacement (story fact). Composer showed The Seax and the c2c train picture. Submitted to group admins for approval (my_pending_content)."
   }
  ],
  "joins": [
