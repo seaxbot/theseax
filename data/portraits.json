@@ -3083,5 +3083,25 @@
   "licenseUrl": "",
   "plainCaption": "Picture: Essex Police",
   "addedBy": "owner desk, 3 Dec 2026 (owner sent Colchester police post)"
+ },
+ {
+  "ids": [
+   "nick-charrington-new-lord-lieutenant-of-essex"
+  ],
+  "match": [
+   "Nick Charrington",
+   "Nicholas Charrington"
+  ],
+  "name": "Nick Charrington",
+  "wide": "/img/people/nick-charrington-new-lord-lieutenant-of-essex-wide.jpg",
+  "og": "/img/people/nick-charrington-new-lord-lieutenant-of-essex-og.jpg",
+  "source": "https://essex-lieutenancy.org.uk/the-lord-lieutenant-duties/biography/",
+  "label": "Picture",
+  "creator": "Essex Lieutenancy",
+  "provider": "Essex Lieutenancy",
+  "license": "",
+  "licenseUrl": "",
+  "plainCaption": "Nick Charrington, the new Lord-Lieutenant of Essex. Picture: Essex Lieutenancy",
+  "addedBy": "owner desk, 3 Dec 2026 (official picture)"
  }
 ]
