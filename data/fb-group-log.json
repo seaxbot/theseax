@@ -2111,8 +2111,8 @@
    "s": "broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis",
    "t": 1796284297925,
    "h": "Broomfield trust in court today over deaths of two girls from sepsis",
-   "result": "pending",
-   "note": "Trial 2 Dec. Lead, Broomfield story into a Basildon borough group (the trust runs Basildon Hospital). Earlier EEAST post now published (no pending). Submitted to group admins for approval (my_pending_content); Broomfield Hospital picture."
+   "result": "live",
+   "note": "Trial 2 Dec. Lead, Broomfield story into a Basildon borough group (the trust runs Basildon Hospital). Earlier EEAST post now published (no pending). Submitted to group admins for approval (my_pending_content); Broomfield Hospital picture. LIVE: an admin approved it (notification seen 3 Dec about 08:50 UTC)."
   },
   {
    "g": "we-love-leigh-on-sea-nsea",
@@ -2249,6 +2249,14 @@
    "h": "Greater Essex confirmed as one of 34 areas that must plan growth together",
    "result": "live",
    "note": "Trial 2 Dec. Essex-wide story (Uttlesford). No pending. Live at once (Published 8) with the MHCLG planners picture."
+  },
+  {
+   "g": "little-thurrock-community-fo-2316",
+   "s": "london-gateway-felixstowe-race-uk-busiest-container-port",
+   "t": 1796289550935,
+   "h": "London Gateway closes in on Felixstowe as Britain's top container port",
+   "result": "live",
+   "note": "Trial 2 Dec. London Gateway story, Grays group. No pending. Live at once (Published 10) with the DP World aerial picture."
   }
  ],
  "joins": [
