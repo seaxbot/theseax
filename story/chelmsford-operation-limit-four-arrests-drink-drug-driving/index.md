@@ -36,7 +36,7 @@ If someone you know plans to drive while impaired, police suggest offering a lif
 
 ## Sources
 
-- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/four-arrests-as-operation-limit-targets-dangerous-driving-in-chelmsford/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/four-arrests-chelmsford/)
 
 ---
 Story page: https://theseax.com/story/chelmsford-operation-limit-four-arrests-drink-drug-driving/
