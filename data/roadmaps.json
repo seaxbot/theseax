@@ -281,6 +281,10 @@
   "town": "Chelmsford",
   "w": 1200
  },
+ "chelmsford-operation-limit-four-arrests-drink-drug-driving": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "chelmsford-operation-limit-road-check-four-arrests-drug-driving": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -1327,6 +1331,10 @@
  "university-of-essex-two-professors-highly-cited-researchers-2026": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
+ },
+ "uttlesford-hare-coursing-friday-warning": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "waltham-abbey-home-bargains-highbridge-refit-christmas-eve": {
   "none": "no road named",
