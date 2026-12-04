@@ -41,6 +41,7 @@
       "</div></div>";
   }
   function init(box) {
+    if (box.getAttribute("data-ready")) return; box.setAttribute("data-ready", "1");
     addCss();
     fetch(box.getAttribute("data-src")).then(function (r) { return r.json(); }).then(function (D) {
       var E = D.england.school, S = D.schools;
@@ -68,5 +69,6 @@
     }).catch(function () { box.innerHTML = "<p>Sorry, the school results could not be loaded.</p>"; });
   }
   function start() { document.querySelectorAll(".seax-slookup").forEach(init); }
+  window.SeaxSchoolsLookup = { mountAll: start };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
