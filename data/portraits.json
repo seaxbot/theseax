@@ -3417,5 +3417,37 @@
   "wide": "/img/people/colchester-hospital-entrance-wide.jpg",
   "og": "/img/people/colchester-hospital-entrance-og.jpg",
   "noCaption": true
+ },
+ {
+  "ids": [
+   "clacton-drug-network-car-wash-seven-men-jailed"
+  ],
+  "name": "A stun baton, a Rolex watch and cash found by police during the Wellesley Road search in Clacton",
+  "label": "Picture",
+  "wide": "/img/people/clacton-drug-gang-seven-jailed-wide.jpg",
+  "og": "/img/people/clacton-drug-gang-seven-jailed-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/clacton-drug-gang-dismantled/",
+  "plainCaption": "Picture: Essex Police",
+  "addedBy": "Essex Police news sweep, 4 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "o-waltham-abbey-drone-e-scooter-operation"
+  ],
+  "name": "Drone footage of officers during the Waltham Abbey operation",
+  "label": "Picture",
+  "wide": "/img/people/waltham-abbey-e-scooter-operation-wide.jpg",
+  "og": "/img/people/waltham-abbey-e-scooter-operation-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/waltham-abbey-operation-targeting-e-scooters-and-asb/",
+  "plainCaption": "Picture: Essex Police",
+  "addedBy": "Essex Police news sweep, 4 Dec 2026 (owner's rule: pictures from the Essex Police website)"
  }
 ]
