@@ -1064,6 +1064,8 @@ def portrait_credit(p):
             return ""
         via = f', via <a href="{E(p["source"])}" rel="noopener">{E(p.get("provider") or "source")}</a>' if safe_url(p.get("source")) and (p.get("provider") or "") != p.get("creator") else ""
         return f'<li>{E(p["name"])}: picture by {E(p["creator"])}{via}</li>'
+    if not p.get("creator"):
+        return ""
     return (f'<li>{E(p["name"])} (file photo): photo by {E(p["creator"])}, <a href="{E(p["licenseUrl"])}" rel="license noopener">{E(p["license"])}</a>, '
             f'via <a href="{E(p["source"])}" rel="noopener">{E(p.get("provider") or "source")}</a>; set on a blurred background and shared under the same licence</li>')
 
