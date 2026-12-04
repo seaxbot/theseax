@@ -40,6 +40,14 @@ The forecast for the early hours of Friday warned that visibility could fall to 
 
 On its website the airport says fog, which is reasonably common in the south east, is one of the main causes of flight delays and diversions.
 
+## Why Stansted stayed open
+
+The fog was even thicker at Stansted, about 30 miles away, where visibility was down to 150 metres at 23:50. But planes kept landing there, with around 20 arrivals between 22:20 and midnight and no cancellations.
+
+The difference is the landing equipment. Southend's runway has a Category I instrument landing system, the most basic level, which guides planes down but still needs pilots to see the runway from about 200 feet up. Southend is not equipped for the lower-visibility Category II and III landings.
+
+Stansted and Gatwick are both Category III airports. Suitably equipped aircraft can land there automatically in very thick fog, with pilots seeing the runway only at the last moment or not at all before touchdown. That is why two of Southend's flights were sent to Gatwick.
+
 ## What passengers can expect
 
 When a flight is diverted, airlines usually arrange coaches to take passengers back to the airport they were meant to land at. Under UK rules, airlines must also provide food and drink during long delays.
@@ -57,6 +65,7 @@ Fog could still be around first thing, so anyone flying from Southend on Friday 
 - [FlightAware / London Southend Airport](https://www.flightaware.com/live/airport/EGMC)
 - [FlightAware: Southend Airport](https://www.flightaware.com/live/airport/EGMC)
 - [London Southend Airport: arrivals](https://www.londonsouthendairport.com/flights/arrivals/)
+- [London Southend Airport: pilot brief (Category I ILS)](https://londonsouthendairport.com/wp-content/uploads/2026/07/ESI-ATC-001-GA-Pilot-Brief-002.pdf)
 
 ---
 Story page: https://theseax.com/story/southend-airport-fog-three-easyjet-flights-diverted-gatwick-luton/
