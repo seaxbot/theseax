@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
-Southend's Three Shells Lagoon will be ripped out after a challenge to the £800,000 plan ended without a fight.
+Southend's Three Shells Lagoon will be ripped out after scrutiny councillors let the £800,000 plan stand.
 
 The council's place overview and scrutiny committee met on Thursday evening to consider the call-in of the cabinet's decision. After about 40 minutes of discussion, councillors agreed simply to note the decision rather than send it back to the cabinet to think again.
 
@@ -26,7 +26,7 @@ Councillor Moyies, who chairs the committee, had said before the meeting that th
 
 ## 'A smelly, expensive mess'
 
-Summing up at the end of the item, Councillor Moyies said the lagoon had been a huge waste of taxpayers' money, first in the almost £2m spent building it, with major design flaws, and now in the extra £800,000 to take it out.
+Summing up at the end of the item, Councillor Moyies said the lagoon had been a huge waste of taxpayers' money. Almost £2m was spent building it, it had huge design flaws, and taxpayers were now being asked to find an extra £800,000 to take it out.
 
 "I just think this was a smelly, expensive mess, to tell the truth," he said.
 
@@ -34,11 +34,11 @@ Councillor Robert McMullan agreed with cabinet member Councillor Matt Dent that 
 
 Councillor Madison Faulkner-Hatt welcomed the plan. She said the area would be much better as a natural beach for residents and businesses, and praised the decision to reuse the rocks from the lagoon.
 
-A council officer told the meeting the work would be done out of season, inside a fenced-off area, so disruption should be minimal.
+A council officer told the meeting the work would be done out of season, within a contained area, so disruption should be minimal.
 
 ## What happens next
 
-The council has said work could start in early to mid-spring 2027 and take about eight to 10 weeks. The rock armour, sheet piles and other structures will be removed, within limits set by Natural England because of the protected foreshore.
+The council has said work could start in early to mid-spring 2027 and take about eight to 10 weeks. The rock armour, sheet piles and other structures will be removed. Councillor Dent has said the work is limited by Natural England's rules.
 
 Councillor Dent has said the council needed to get on with it so Southend is not stuck with the lagoon for another peak tourism season in 2027.
 
