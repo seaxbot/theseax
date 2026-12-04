@@ -3796,6 +3796,14 @@
    "h": "Colchester Hospital's trust ends critical incident but warns of pressure",
    "result": "pending",
    "note": "Trial 2 Dec. ESNEFT (w7, Colchester/Braintree/Tendring), 2 of 11. Stanway hook (planned surgery going ahead). Submitted for admin approval."
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "esneft-critical-incident-stepped-down-colchester-ipswich-hospitals",
+   "t": 1796399354685,
+   "h": "Colchester Hospital's trust ends critical incident but warns of pressure",
+   "result": "live",
+   "note": "Trial 2 Dec. ESNEFT (w7, Colchester/Braintree/Tendring), 3 of 11. Business continuity hook. Live at once."
   }
  ],
  "joins": [
