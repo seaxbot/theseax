@@ -37,7 +37,8 @@
    "s": "s-preview-southend-boreham-wood-2026-11-20",
    "t": 1795173360000,
    "h": "Top-of-the-table clash: Southend host unbeaten leaders Boreham Wood tonight",
-   "result": "pending"
+   "result": "declined",
+   "note": " 4 Dec 14:05: found in the group Declined list (old match preview)."
   },
   {
    "g": "essex-connected-7990",
@@ -3675,6 +3676,14 @@
    "h": "Some Essex voters must reapply by 31 January to keep their postal vote",
    "result": "live",
    "note": "Trial 2 Dec. Essex-wide (w6), 15 of 20. Politics group (Council tag allowed). Live at once."
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "essex-postal-voters-renew-31-january-2027-deadline",
+   "t": 1796391956175,
+   "h": "Some Essex voters must reapply by 31 January to keep their postal vote",
+   "result": "live",
+   "note": "Trial 2 Dec. Essex-wide (w6), 16 of 20. Southend hook. Published count rose 21 to 22, live."
   }
  ],
  "joins": [
