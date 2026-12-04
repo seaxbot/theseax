@@ -40,7 +40,7 @@ The Essex schools in the region's top 10 are:
 
 The other two places went to Chesterton Community College in Cambridge, sixth, and Impington Village College, 10th. All eight Essex schools on the list are selective grammar schools.
 
-Grammar schools select pupils by an entrance exam at 11. Essex has one of the largest grammar school systems in England, concentrated in Chelmsford, Colchester and Southend, and those schools regularly top regional tables built on exam results.
+Grammar schools select pupils by an entrance exam at 11, so their results are not directly comparable with comprehensives, which take children of all abilities.
 
 Colchester Royal Grammar School is also ranked 13th in the whole UK, and Colchester County High School for Girls 43rd, the Gazette reports.
 
