@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Cou
 
 ## The story
 
-An Essex county councillor told a full council meeting he would sink asylum seekers from the Wethersfield camp, in the Channel.
+An Essex county councillor told a full council meeting he would sink asylum seekers in the Channel.
 
 Kerry Smith, an independent who represents Westley Heights in Basildon, made the remark at County Hall in Chelmsford on Tuesday 1 December. The meeting was streamed live on the council's own YouTube channel, and the moment can be seen in the recording above.
 
