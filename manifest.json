@@ -1,0 +1,249 @@
+{
+ "at": "2026-12-04T10:12:38Z",
+ "files": {
+  "collision-5yr": {
+   "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-last-5-years.csv",
+   "rows_national": 513801,
+   "rows_kept": 14208,
+   "columns": [
+    "collision_index",
+    "collision_year",
+    "collision_ref_no",
+    "location_easting_osgr",
+    "location_northing_osgr",
+    "longitude",
+    "latitude",
+    "police_force",
+    "collision_severity",
+    "number_of_vehicles",
+    "number_of_casualties",
+    "date",
+    "day_of_week",
+    "time",
+    "local_authority_district",
+    "local_authority_ons_district",
+    "local_authority_highway",
+    "local_authority_highway_current",
+    "first_road_class",
+    "first_road_number",
+    "road_type",
+    "speed_limit",
+    "junction_detail_historic",
+    "junction_detail",
+    "junction_control",
+    "second_road_class",
+    "second_road_number",
+    "pedestrian_crossing_human_control_historic",
+    "pedestrian_crossing_physical_facilities_historic",
+    "pedestrian_crossing",
+    "light_conditions",
+    "weather_conditions",
+    "road_surface_conditions",
+    "special_conditions_at_site",
+    "carriageway_hazards_historic",
+    "carriageway_hazards",
+    "urban_or_rural_area",
+    "did_police_officer_attend_scene_of_accident",
+    "trunk_road_flag",
+    "lsoa_of_accident_location",
+    "enhanced_severity_collision",
+    "collision_injury_based",
+    "collision_adjusted_severity_serious",
+    "collision_adjusted_severity_slight"
+   ]
+  },
+  "casualty-5yr": {
+   "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv",
+   "rows_national": 652821,
+   "rows_kept": 18462,
+   "columns": [
+    "collision_index",
+    "collision_year",
+    "collision_ref_no",
+    "vehicle_reference",
+    "casualty_reference",
+    "casualty_class",
+    "sex_of_casualty",
+    "age_of_casualty",
+    "age_band_of_casualty",
+    "casualty_severity",
+    "pedestrian_location",
+    "pedestrian_movement",
+    "car_passenger",
+    "bus_or_coach_passenger",
+    "pedestrian_road_maintenance_worker",
+    "casualty_type",
+    "casualty_imd_decile",
+    "lsoa_of_casualty",
+    "enhanced_casualty_severity",
+    "casualty_injury_based",
+    "casualty_adjusted_severity_serious",
+    "casualty_adjusted_severity_slight",
+    "casualty_distance_banding",
+    "escooter_flag"
+   ]
+  },
+  "vehicle-5yr": {
+   "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv",
+   "rows_national": 937265,
+   "rows_kept": 26513,
+   "columns": [
+    "collision_index",
+    "collision_year",
+    "collision_ref_no",
+    "vehicle_reference",
+    "vehicle_type",
+    "towing_and_articulation",
+    "vehicle_manoeuvre_historic",
+    "vehicle_manoeuvre",
+    "vehicle_direction_from",
+    "vehicle_direction_to",
+    "vehicle_location_restricted_lane_historic",
+    "vehicle_location_restricted_lane",
+    "junction_location",
+    "skidding_and_overturning",
+    "hit_object_in_carriageway",
+    "vehicle_leaving_carriageway",
+    "hit_object_off_carriageway",
+    "first_point_of_impact",
+    "vehicle_left_hand_drive",
+    "journey_purpose_of_driver_historic",
+    "journey_purpose_of_driver",
+    "sex_of_driver",
+    "age_of_driver",
+    "age_band_of_driver",
+    "engine_capacity_cc",
+    "propulsion_code",
+    "age_of_vehicle",
+    "generic_make_model",
+    "driver_imd_decile",
+    "lsoa_of_driver",
+    "escooter_flag",
+    "driver_distance_banding"
+   ]
+  },
+  "collision-2025": {
+   "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2025.csv",
+   "rows_national": 101525,
+   "rows_kept": 2878,
+   "columns": [
+    "collision_index",
+    "collision_year",
+    "collision_ref_no",
+    "location_easting_osgr",
+    "location_northing_osgr",
+    "longitude",
+    "latitude",
+    "police_force",
+    "collision_severity",
+    "number_of_vehicles",
+    "number_of_casualties",
+    "date",
+    "day_of_week",
+    "time",
+    "local_authority_district",
+    "local_authority_ons_district",
+    "local_authority_highway",
+    "local_authority_highway_current",
+    "first_road_class",
+    "first_road_number",
+    "road_type",
+    "speed_limit",
+    "junction_detail_historic",
+    "junction_detail",
+    "junction_control",
+    "second_road_class",
+    "second_road_number",
+    "pedestrian_crossing_human_control_historic",
+    "pedestrian_crossing_physical_facilities_historic",
+    "pedestrian_crossing",
+    "light_conditions",
+    "weather_conditions",
+    "road_surface_conditions",
+    "special_conditions_at_site",
+    "carriageway_hazards_historic",
+    "carriageway_hazards",
+    "urban_or_rural_area",
+    "did_police_officer_attend_scene_of_accident",
+    "trunk_road_flag",
+    "lsoa_of_accident_location",
+    "enhanced_severity_collision",
+    "collision_injury_based",
+    "collision_adjusted_severity_serious",
+    "collision_adjusted_severity_slight"
+   ]
+  },
+  "casualty-2025": {
+   "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-2025.csv",
+   "rows_national": 127883,
+   "rows_kept": 3641,
+   "columns": [
+    "collision_index",
+    "collision_year",
+    "collision_ref_no",
+    "vehicle_reference",
+    "casualty_reference",
+    "casualty_class",
+    "sex_of_casualty",
+    "age_of_casualty",
+    "age_band_of_casualty",
+    "casualty_severity",
+    "pedestrian_location",
+    "pedestrian_movement",
+    "car_passenger",
+    "bus_or_coach_passenger",
+    "pedestrian_road_maintenance_worker",
+    "casualty_type",
+    "casualty_imd_decile",
+    "lsoa_of_casualty",
+    "enhanced_casualty_severity",
+    "casualty_injury_based",
+    "casualty_adjusted_severity_serious",
+    "casualty_adjusted_severity_slight",
+    "casualty_distance_banding",
+    "escooter_flag"
+   ]
+  },
+  "dft-ras4101.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/632df8ade90e0711da8b2b40/ras4101.ods"
+  },
+  "dft-ras0403_new.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/668cfaa34a94d44125d9cefc/ras0403_new.ods"
+  },
+  "dft-ras0401.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/6a639951243ee000f7127faa/ras0401.ods"
+  },
+  "dft-ras0402.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/6a63995f2dc18ebe4c3b2bcc/ras0402.ods"
+  },
+  "dft-ras0404.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/6a639aa691d54bc7d5127faf/ras0404.ods"
+  },
+  "dft-ras0405.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/6a639c2aabcde513b38b6eaf/ras0405.ods"
+  },
+  "dft-ras4201.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/6ab26042fe72ed1e2b02ee5d/ras4201.ods"
+  },
+  "dft-ras4001.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/6ab260708cb3c0580e500f9a/ras4001.ods"
+  },
+  "dft-ras0403.ods": {
+   "url": "https://assets.publishing.service.gov.uk/media/6b00343af31a4724a4765701/ras0403.ods"
+  },
+  "population-NM_2002_1": {
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=E07000066,E07000067,E07000068,E07000069,E07000070,E07000071,E07000072,E07000073,E07000074,E07000075,E07000076,E07000077,E06000033,E06000034&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value"
+  },
+  "population-NM_31_1": {
+   "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_31_1.data.csv?geography=E07000066,E07000067,E07000068,E07000069,E07000070,E07000071,E07000072,E07000073,E07000074,E07000075,E07000076,E07000077,E06000033,E06000034&date=latest&sex=7&age=0&measures=20100&select=date_name,geography_name,geography_code,obs_value"
+  }
+ },
+ "errors": [
+  "https://data.dft.gov.uk/road-accidents-safety-data/",
+  "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx",
+  "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx",
+  "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx",
+  "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx",
+  "https://www.gov.uk/api/content/government/statistics/reported-road-casualties-great-britain-annual-report-2025"
+ ]
+}

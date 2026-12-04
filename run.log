@@ -1,0 +1,94 @@
+retry 0 https://data.dft.gov.uk/road-accidents-safety-data/ HTTP Error 404: Not Found
+21 resources listed
+   https://data.dft.gov.uk/road-accidents-safety-data/Understanding-historical-road-safety-data.docx
+   https://www.smartsurvey.co.uk/s/road_safety_statistics_user_feedback/
+   https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-severity-adjustment-figure-guidance.docx
+   https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx
+   https://www.gov.uk/government/statistics/road-safety-data
+   https://odata.tfgm.com/opendata/downloads/GMRoadSTATS19DataGuide.xlsx
+   https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/995422/stats19.pdf
+   https://odata.tfgm.com/opendata/downloads/STATS19CasDataJan2010Dec2021forGMServers.csv
+   https://odata.tfgm.com/opendata/downloads/STATS19AccDataJan2010Dec2021forGMServers.csv
+   https://odata.tfgm.com/opendata/downloads/STATS19VehDataJan2010Dec2021forGMServers.csv
+   https://data.dft.gov.uk/road-accidents-safety-data/Understanding-historical-road-safety-data.docx
+   https://www.smartsurvey.co.uk/s/road_safety_statistics_user_feedback/
+   https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-severity-adjustment-figure-guidance.docx
+   https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx
+   https://www.gov.uk/government/statistics/road-safety-data
+   https://data.yorkopendata.org/dataset/c0eec478-ef19-4234-826f-8efb9563eda2/resource/aa8bcb3d-3945-4347-adc9-24d8e1d3e05c/download/accidents.csv
+   https://data.yorkopendata.org/dataset/c0eec478-ef19-4234-826f-8efb9563eda2/resource/ee45379a-d7bb-4ee4-83d0-0f535624f5e1/download/casualties.csv
+   https://data.yorkopendata.org/dataset/c0eec478-ef19-4234-826f-8efb9563eda2/resource/1eaf47df-be35-4f3a-bab6-b4958b5d9dee/download/vehicles.csv
+   https://data.yorkopendata.org/dataset/c0eec478-ef19-4234-826f-8efb9563eda2/resource/2e7cb28d-0297-49df-a266-3b9bce40031f/download/roadsafetykey.csv
+   https://data.cambridgeshireinsight.org.uk/dataset/cambridgeshire-road-traffic-collision-data
+   https://data.cambridgeshireinsight.org.uk/sites/default/files/Cambridgeshire%20Road%20Traffic%20Collision%20Data_31.xlsx
+collision-5yr 513801 national rows, 14208 kept
+casualty-5yr 652821 national rows, 18462 kept
+vehicle-5yr 937265 national rows, 26513 kept
+collision-2025 101525 national rows, 2878 kept
+casualty-2025 127883 national rows, 3641 kept
+retry 0 https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx HTTP Error 404: Not Found
+retry 0 https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx HTTP Error 404: Not Found
+retry 0 https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx HTTP Error 404: Not Found
+retry 0 https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx HTTP Error 404: Not Found
+retry 0 https://www.gov.uk/api/content/government/statistics/reported-road-casualties-great-britain-annual-report-2025 HTTP Error 404: Not Found
+{
+ "collision-5yr": {
+  "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-last-5-years.csv",
+  "rows_national": 513801,
+  "rows_kept": 14208
+ },
+ "casualty-5yr": {
+  "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-last-5-years.csv",
+  "rows_national": 652821,
+  "rows_kept": 18462
+ },
+ "vehicle-5yr": {
+  "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-last-5-years.csv",
+  "rows_national": 937265,
+  "rows_kept": 26513
+ },
+ "collision-2025": {
+  "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2025.csv",
+  "rows_national": 101525,
+  "rows_kept": 2878
+ },
+ "casualty-2025": {
+  "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-2025.csv",
+  "rows_national": 127883,
+  "rows_kept": 3641
+ },
+ "dft-ras4101.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/632df8ade90e0711da8b2b40/ras4101.ods"
+ },
+ "dft-ras0403_new.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/668cfaa34a94d44125d9cefc/ras0403_new.ods"
+ },
+ "dft-ras0401.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/6a639951243ee000f7127faa/ras0401.ods"
+ },
+ "dft-ras0402.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/6a63995f2dc18ebe4c3b2bcc/ras0402.ods"
+ },
+ "dft-ras0404.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/6a639aa691d54bc7d5127faf/ras0404.ods"
+ },
+ "dft-ras0405.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/6a639c2aabcde513b38b6eaf/ras0405.ods"
+ },
+ "dft-ras4201.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/6ab26042fe72ed1e2b02ee5d/ras4201.ods"
+ },
+ "dft-ras4001.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/6ab260708cb3c0580e500f9a/ras4001.ods"
+ },
+ "dft-ras0403.ods": {
+  "url": "https://assets.publishing.service.gov.uk/media/6b00343af31a4724a4765701/ras0403.ods"
+ },
+ "population-NM_2002_1": {
+  "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_2002_1.data.csv?geography=E07000066,E07000067,E07000068,E07000069,E07000070,E07000071,E07000072,E07000073,E07000074,E07000075,E07000076,E07000077,E06000033,E06000034&date=latest&gender=0&c_age=200&measures=20100&select=date_name,geography_name,geography_code,obs_value"
+ },
+ "population-NM_31_1": {
+  "url": "https://www.nomisweb.co.uk/api/v01/dataset/NM_31_1.data.csv?geography=E07000066,E07000067,E07000068,E07000069,E07000070,E07000071,E07000072,E07000073,E07000074,E07000075,E07000076,E07000077,E06000033,E06000034&date=latest&sex=7&age=0&measures=20100&select=date_name,geography_name,geography_code,obs_value"
+ }
+}
+errors ['https://data.dft.gov.uk/road-accidents-safety-data/', 'https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx', 'https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx', 'https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx', 'https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx', 'https://www.gov.uk/api/content/government/statistics/reported-road-casualties-great-britain-annual-report-2025']
