@@ -1,4 +1,4 @@
-# Some Essex postal voters must reapply by 31 January to keep voting by post
+# Some Essex voters must reapply by 31 January to keep their postal vote
 
 **Anyone in Essex who got a postal vote between late January 2024 and late January 2025 has to reapply by 31 January 2027, or go back to voting in person.**
 
