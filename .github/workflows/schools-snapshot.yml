@@ -1,0 +1,30 @@
+name: DfE schools snapshot
+# One-off: DfE 2025/26 school results for Essex, Southend and Thurrock, for the weekend schools analysis (owner, 4 Dec 2026).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/schools-snapshot.yml", "tools/datadesk/schools_snapshot.py"]
+permissions:
+  contents: write
+concurrency: schools-snapshot
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          set -o pipefail
+          python3 -u tools/datadesk/schools_snapshot.py /tmp/schools 2>&1 | tee /tmp/schools-run.log
+      - name: Save to the data branch
+        if: always()
+        run: |
+          mkdir -p /tmp/schools; cp /tmp/schools-run.log /tmp/schools/run.log 2>/dev/null || true
+          cd /tmp/schools && rm -rf .git
+          git init -q -b schools-snapshot
+          git config user.name "The Seax data desk"
+          git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "Schools snapshot $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" schools-snapshot
