@@ -1,6 +1,16 @@
 [
  {
   "ids": [
+   "essex-councillor-kerry-smith-sink-asylum-seekers-channel"
+  ],
+  "name": "Cllr Kerry Smith speaking at County Hall",
+  "label": "",
+  "wide": "/img/people/kerry-smith-county-hall-wide.jpg",
+  "og": "/img/people/kerry-smith-county-hall-og.jpg",
+  "plainCaption": "Cllr Kerry Smith speaking at Tuesday's meeting. Picture: Essex County Council webcast"
+ },
+ {
+  "ids": [
    "m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december"
   ],
   "name": "Traffic camera view of the M11 near Epping",
@@ -3496,15 +3506,5 @@
   "wide": "/img/people/essex-gcse-2026-exam-hall-wide.jpg",
   "og": "/img/people/essex-gcse-2026-exam-hall-og.jpg",
   "noCaption": true
- },
- {
-  "ids": [
-   "essex-councillor-kerry-smith-sink-asylum-seekers-channel"
-  ],
-  "name": "Cllr Kerry Smith speaking at County Hall",
-  "label": "",
-  "wide": "/img/people/kerry-smith-county-hall-wide.jpg",
-  "og": "/img/people/kerry-smith-county-hall-og.jpg",
-  "plainCaption": "Cllr Kerry Smith speaking at Tuesday's meeting. Picture: Essex County Council webcast"
  }
 ]
