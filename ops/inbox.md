@@ -174,3 +174,6 @@ a subscription to confirm). Then: stories published (headlines), What's On listi
 recorded as handled, and anything left for the next run.
 
 - PLAIN ENGLISH (owner's rule, hard, 19 Nov 2026). Every line of copy (headline, summary, body, points, captions) also follows ops/newsroom.md 3a viii (PLAIN ENGLISH): one idea per sentence, short sentences that make sense on one read, everyday words, active voice, no officialese.
+
+
+EMAIL SIGN-OFF (owner, 4 Dec 2026): never put the owner's name (James Harrod) on any email The Seax sends. Sign every email "The Seax", with news@theseax.com and theseax.com underneath.
