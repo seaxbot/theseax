@@ -1,4 +1,4 @@
-# Essex has eight of East Anglia's 10 best state schools
+# Essex has 8 of East Anglia's 10 best state schools
 
 **Chelmsford's King Edward VI Grammar School is the best state secondary in East Anglia, and Essex has eight of the region's top 10, in The Sunday Times Parent Power guide for 2027.**
 
