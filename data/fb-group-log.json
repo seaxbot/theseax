@@ -1610,8 +1610,8 @@
    "s": "essex-highways-winter-ready-55-gritters-21-new-salt-barns-stocked",
    "t": 1796232050656,
    "h": "Essex gritters ready for winter as 21 new lorries join the fleet",
-   "result": "pending",
-   "note": "Trial 2 Dec. Essex-wide gritters story (Braintree district, ECC roads). No earlier pending. Held for admin approval (Pending 1 post) with the gritter picture."
+   "result": "live",
+   "note": "Trial 2 Dec. Essex-wide gritters story (Braintree district, ECC roads). No earlier pending. Held for admin approval (Pending 1 post) with the gritter picture. No longer pending at 17:01 on 4 Dec (Published list), so treated as live."
   },
   {
    "g": "essex-politics-planning-and-news",
@@ -3882,8 +3882,16 @@
    "s": "essex-postal-voters-renew-31-january-2027-deadline",
    "t": 1796403650166,
    "h": "Some Essex voters must reapply by 31 January to keep their postal vote",
+   "result": "live",
+   "note": "Trial 2 Dec. Essex-wide (w6), 20 of 20. Dunmow hook. Submitted for admin approval. Approved within minutes (notification 17:02)."
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "essex-schools-sunday-times-parent-power-2027-east-anglia",
+   "t": 1796403851180,
+   "h": "Essex has 8 of East Anglia's 10 best state schools",
    "result": "pending",
-   "note": "Trial 2 Dec. Essex-wide (w6), 20 of 20. Dunmow hook. Submitted for admin approval."
+   "note": "Trial 2 Dec. Owner push 4 Dec 09:38 (schools). County-wide 8 of top 10 hook. Pending admin approval."
   }
  ],
  "joins": [
