@@ -6,13 +6,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 ## Key points
 
-- A four-day Test, Ireland v Bangladesh, in May 2027
+- Exact dates are still to be confirmed
 - Two of three Ireland v Bangladesh one-day games sold out at Chelmsford in 2023
 - Tickets will be sold through a ballot
 
 ## The story
 
-Test cricket is coming to Chelmsford for the first time.
+International Test cricket has never been played in Essex before.
 
 Essex Cricket has announced that Ireland will play Bangladesh in a four-day men's Test at the Ambassador Cruise Line Ground in May 2027. It will make Chelmsford the tenth ground in the UK to stage Test cricket. Exact dates have not been given yet.
 
