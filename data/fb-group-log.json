@@ -3666,7 +3666,7 @@
    "s": "essex-postal-voters-renew-31-january-2027-deadline",
    "t": 1796389888173,
    "h": "Some Essex voters must reapply by 31 January to keep their postal vote",
-   "result": "pending",
+   "result": "declined",
    "note": "Trial 2 Dec. Essex-wide (w6), 14 of 20. Southend hook. Pending admin approval."
   },
   {
@@ -3690,7 +3690,7 @@
    "s": "essex-postal-voters-renew-31-january-2027-deadline",
    "t": 1796392170700,
    "h": "Some Essex voters must reapply by 31 January to keep their postal vote",
-   "result": "pending",
+   "result": "live",
    "note": "Trial 2 Dec. Essex-wide (w6), 17 of 20. Chelmsford hook. Submitted to group admins for approval."
   },
   {
