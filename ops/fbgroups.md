@@ -1,3 +1,20 @@
+# OWNER PUSH (Fri 4 Dec 2026, 18:05): weekend feature, agreed with the owner today ("Could do number 1 pegged to the times thing but yes across all!"). Story "essex-gcse-results-2026-every-school-analysis" ("Half of Essex's areas lag England for GCSE results"). Post it in the 20 most-followed eligible Essex-wide groups AND each area's own groups, using that area's own figure as the hook (from data/schools/essex-gcse-2026.json, districts[...].home.em5, the share of teenagers living in the district with grade 5+ in English and maths; England 46%), plus a nudge to look up their own school in the story. Once per group. Figures (do not change them):
+- Basildon: 39.7% of teenagers living there got grade 5+ in English and maths
+- Braintree: 44.6% of teenagers living there got grade 5+ in English and maths
+- Brentwood: 56.2% of teenagers living there got grade 5+ in English and maths
+- Castle Point: 38.0% of teenagers living there got grade 5+ in English and maths
+- Chelmsford: 53.7% of teenagers living there got grade 5+ in English and maths
+- Colchester: 48.9% of teenagers living there got grade 5+ in English and maths
+- Epping Forest: 47.2% of teenagers living there got grade 5+ in English and maths
+- Harlow: 36.7% of teenagers living there got grade 5+ in English and maths
+- Maldon: 38.1% of teenagers living there got grade 5+ in English and maths
+- Rochford: 46.9% of teenagers living there got grade 5+ in English and maths
+- Southend-on-Sea: 45.4% of teenagers living there got grade 5+ in English and maths
+- Tendring: 31.4% of teenagers living there got grade 5+ in English and maths
+- Thurrock: 47.9% of teenagers living there got grade 5+ in English and maths
+- Uttlesford: 52.0% of teenagers living there got grade 5+ in English and maths
+All other rules below still apply (Page only, legal check, 3 minutes apart, group rules incl. one-a-day groups, no Essex Live groups, skip groups with a Seax post pending). Remove this block when done.
+
 # OWNER PUSH (Fri 4 Dec 2026, 14:44): "post in Thurrock groups first and then essex wide - very good story". TOP PRIORITY, before the other pushes.
 Story "lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera" ("Norway's oil fund agrees to buy Lakeside in £1bn deal"). First post it in EVERY eligible Thurrock group (Grays, Chafford Hundred, South Ockendon, Stanford-le-Hope, Corringham, Tilbury, Purfleet, Aveley, West Thurrock and Thurrock-wide; status on or caution), then the 20 most-followed eligible Essex-wide groups. Once each. Hook: Lakeside is being bought by Norway's oil fund in a deal valuing it and two other centres at about £1bn, due to complete on Tuesday. Facts only from the story. All other rules below still apply (Page only, legal check, 3 minutes apart, group rules incl. one-a-day groups, no Essex Live groups, skip groups with a Seax post pending). Remove this block when done.
 Progress (groups desk, 4 Dec 15:15): story went live at 14:55. Thurrock: West Thurrock, Our Thurrock, Little Thurrock (all live). East Tilbury still blocked (tumble dryer post Pending); no other Thurrock group is on/caution. Beyond Thurrock: Essex UK Community, Brentwood Neighborhood, The original City of Southend, Shoebury (see log), all live. The 14:41 run kept to the trial's 11 groups for a local story (Thurrock plus neighbouring and county groups); the push's full 20 Essex-wide was flagged to the owner to confirm, as it goes beyond the scheduled task's own scope.
