@@ -1,47 +1,47 @@
 {
  "_note": "The Weekend (owner's section, 21 Nov 2026): a prominent weekend feature shown on the front page just below the lead, between 'from' and 'until' (UTC), then it hides itself. The feature story is not repeated in the lead slots, News grid or the Only on The Seax row while the section is up. 'tiles' must not repeat facts in the headline. 'checker' mounts the neighbourhood crime checker beside the feature. The newsroom never edits this file. 'more' (owner, 27 Nov 2026: 'we need 3 bits'): two further pieces shown beside the feature, each {id or href, kicker, headline, image, alt, dek, cta}.",
- "from": "2026-12-04T17:00:00Z",
+ "from": "2026-12-04T18:00:00Z",
  "until": "2026-12-07T07:00:00Z",
  "title": "The Weekend",
  "feature": {
-  "id": "essex-road-deaths-2025-highest-since-2016-analysis",
+  "id": "essex-gcse-results-2026-every-school-analysis",
   "kicker": "The big read",
-  "headline": "Essex road deaths reach highest level since 2016",
-  "image": "/img/people/essex-road-deaths-2016-2025-wide.jpg",
-  "alt": "Line chart of people killed on roads in Essex, Southend and Thurrock each year, rising from 45 in 2024 to 58 in 2025",
-  "dek": "58 people died on Essex roads in 2025. The Seax went through five years of crash records to find where serious crashes happen, who gets hurt and why winter is riskiest.",
+  "headline": "Half of Essex's areas lag England for GCSE results",
+  "image": "/img/people/essex-gcse-2026-map-wide.jpg",
+  "alt": "Map of Essex shaded by the share of teenagers getting grade 5 or above in English and maths in 2026, from 56% in Brentwood to 31% in Tendring",
+  "dek": "The grammar schools top the national tables, but our analysis of every state secondary's 2026 GCSE results shows a county of two halves. Find your school below.",
   "tiles": [
    {
-    "n": "965",
-    "t": "people killed or seriously injured in 2025",
-    "c": "Up from 800 in 2024",
+    "n": "56%",
+    "t": "of Brentwood teenagers got grade 5+ in English and maths",
+    "c": "The best in Essex",
     "dir": "up"
    },
    {
-    "n": "453",
-    "t": "car and taxi occupants killed or seriously injured",
-    "c": "Up from 333, a ten-year high",
-    "dir": "up"
-   },
-   {
-    "n": "54%",
-    "t": "of serious crashes in midwinter happen in the dark",
-    "c": "12% from May to July",
+    "n": "31%",
+    "t": "in Tendring",
+    "c": "The lowest, against 46% in England",
     "dir": "flat"
+   },
+   {
+    "n": "40 of 97",
+    "t": "non-selective schools beat the England average",
+    "c": "Brentwood Ursuline did best",
+    "dir": "up"
    }
   ],
   "cta": "Read the full analysis",
-  "checker": "/data/roads/essex-2025.json",
-  "checkerType": "roads"
+  "checker": "/data/schools/essex-gcse-2026.json",
+  "checkerType": "schools"
  },
  "more": [
   {
-   "id": "essex-food-hygiene-ratings-takeaways-november-2026",
+   "id": "essex-road-deaths-2025-highest-since-2016-analysis",
    "kicker": "Check your area",
-   "headline": "Check food hygiene ratings where you eat out",
-   "image": "/img/people/essex-food-hygiene-kitchen-wide.jpg",
-   "alt": "A chef in gloves cutting raw chicken in a commercial kitchen",
-   "dek": "Before the Christmas meals out, see how restaurants, takeaways and pubs in your area are rated.",
+   "headline": "Check road safety where you live",
+   "image": "/img/people/essex-road-deaths-crash-scene-wide.jpg",
+   "alt": "Police and paramedics at the scene of a crash on a wet main road",
+   "dek": "Our analysis of five years of crash records shows where serious crashes happen in your area.",
    "cta": "Look up your area"
   },
   {
