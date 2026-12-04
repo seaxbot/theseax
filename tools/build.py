@@ -2138,8 +2138,8 @@ def own_banner(it):
     if it.get("sponsored"):
         # paid-for features (owner, 1 Dec 2026, first: Katie Vacani's One More Christmas): always clearly labelled as paid
         return ('<div class="sponban" style="display:inline-block;margin:0 0 12px;background:#3d2a63;color:#fff;font-size:12px;font-weight:800;'
-                'letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:3px">Sponsored feature</div>'
-                '<p style="margin:0 0 14px;font-size:14px;color:#666">This is a paid-for feature, written by The Seax for ' + E(str(it.get("sponsor") or "the advertiser")) + '.</p>')
+                'letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:3px">Sponsored feature</div><br>')
+        # owner, 4 Dec 2026: drop the "This is a paid-for feature, written by The Seax for ..." line; the banner stays
     if not it.get("original") or it.get("original") == "weekly":
         # weekly pieces (week ahead, week in Essex, weekend travel, things to do) are our own writing but not
         # investigations: no banner (owner, 30 Nov 2026: "Week ahead stories are not Seax Investigates")
