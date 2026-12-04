@@ -1298,8 +1298,8 @@
    "s": "essex-police-live-facial-recognition-cameras-christmas-16-dates-grays",
    "t": 1796220176799,
    "h": "Police facial recognition cameras coming to 8 Essex towns before Christmas",
-   "result": "live",
-   "note": "Trial 2 Dec. Essex-wide (hook: Southend and Basildon dates). First Seax post here (vetted this run). Live at once (Published 1) with the LFR van picture."
+   "result": "removed",
+   "note": "Trial 2 Dec. Essex-wide (hook: Southend and Basildon dates). First Seax post here (vetted this run). Live at once (Published 1) with the LFR van picture. 4 Dec 17:55: now in the Removed list."
   },
   {
    "g": "west-thurrock-4522",
@@ -3892,6 +3892,14 @@
    "h": "Essex has 8 of East Anglia's 10 best state schools",
    "result": "pending",
    "note": "Trial 2 Dec. Owner push 4 Dec 09:38 (schools). County-wide 8 of top 10 hook. Pending admin approval."
+  },
+  {
+   "g": "canvey-crime-watch-2-0140",
+   "s": "essex-police-responsible-retailer-knife-scheme-test-purchases",
+   "t": 1796406323931,
+   "h": "Police cadets test Essex shops on knife sales to young people",
+   "result": "removed",
+   "note": "Trial 2 Dec. Essex-wide (w6), 1 of 20. Removed at once (in the group's Removed list within a minute, no reason given)."
   }
  ],
  "joins": [
