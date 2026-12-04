@@ -3890,8 +3890,8 @@
    "s": "essex-schools-sunday-times-parent-power-2027-east-anglia",
    "t": 1796403851180,
    "h": "Essex has 8 of East Anglia's 10 best state schools",
-   "result": "pending",
-   "note": "Trial 2 Dec. Owner push 4 Dec 09:38 (schools). County-wide 8 of top 10 hook. Pending admin approval."
+   "result": "live",
+   "note": "Trial 2 Dec. Owner push 4 Dec 09:38 (schools). County-wide 8 of top 10 hook. Pending admin approval. Approved (notification seen 20:45 4 Dec)."
   },
   {
    "g": "canvey-crime-watch-2-0140",
@@ -4114,8 +4114,8 @@
    "s": "essex-illuminated-christmas-tractor-run-writtle-5-december",
    "t": 1796413832166,
    "h": "Lit-up tractors roll out from Writtle for Christmas charity run tomorrow",
-   "result": "pending",
-   "note": "Trial 2 Dec. Writtle tractor run (w6, Chelmsford), 3 of 11. Most-followed eligible Chelmsford group (3332 takes business posts Wednesdays only; Events In Chelmsford has 2 earlier Seax posts Pending). Submitted for admin approval (in Pending)."
+   "result": "live",
+   "note": "Trial 2 Dec. Writtle tractor run (w6, Chelmsford), 3 of 11. Most-followed eligible Chelmsford group (3332 takes business posts Wednesdays only; Events In Chelmsford has 2 earlier Seax posts Pending). Submitted for admin approval (in Pending). Approved (notification seen 20:45 4 Dec)."
   },
   {
    "g": "essex-fetes-fairs-and-festiv-0178",
@@ -4124,6 +4124,14 @@
    "h": "Lit-up tractors roll out from Writtle for Christmas charity run tomorrow",
    "result": "live",
    "note": "Trial 2 Dec. Writtle tractor run (w6, Chelmsford), 4 of 11. Events group (no written rules). Live at once (in Published)."
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "essex-gcse-results-2026-every-school-analysis",
+   "t": 1796417031614,
+   "h": "Half of Essex's areas lag England for GCSE results",
+   "result": "pending",
+   "note": "Trial 2 Dec. Owner push 4 Dec 18:05 (GCSE). Essex-wide (w6), 14 of 20. Southend 45.4% hook. Submitted for admin approval (in Pending)."
   }
  ],
  "joins": [
