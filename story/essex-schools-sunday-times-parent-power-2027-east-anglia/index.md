@@ -42,7 +42,9 @@ The other two places went to Chesterton Community College in Cambridge, sixth, a
 
 Grammar schools select pupils by an entrance exam at 11, so their results are not directly comparable with comprehensives, which take children of all abilities.
 
-Across the UK's state schools, King Edward VI Grammar School is ranked 10th, Colchester Royal Grammar School 13th, Chelmsford County High School for Girls 20th and Colchester County High School for Girls 43rd, the Gazette reports.
+Against every secondary school in England, Wales and Northern Ireland, state and private, King Edward VI Grammar School is ranked 62nd. Colchester Royal Grammar School is joint 77th, Chelmsford County High School for Girls 103rd and Colchester County High School for Girls 154th.
+
+The four Southend-on-Sea grammars are close together: Westcliff High School for Girls is joint 201st, Southend High School for Boys joint 206th, Southend High School for Girls 209th and Westcliff High School for Boys 214th. Among state schools alone, King Edward VI Grammar School is 10th in the UK, the Gazette reports.
 
 ## Comprehensives
 
