@@ -1,45 +1,6 @@
 {
- "at": "2026-12-03T17:29:50.868935+00:00",
+ "at": "2026-12-04T06:18:20.794769+00:00",
  "meetings": [
-  {
-   "council": "basildon",
-   "councilName": "Basildon Council",
-   "area": "south",
-   "committee": "General Purposes",
-   "date": "2026-12-03",
-   "time": "7.00 p.m.",
-   "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=995&MId=9526",
-   "items": [
-    "Mutually Agreed Resignation Scheme (MARS)",
-    "Interim Review of Member Allowances"
-   ]
-  },
-  {
-   "council": "maldon",
-   "councilName": "Maldon District Council",
-   "area": "maldon",
-   "committee": "Overview and Scrutiny Committee",
-   "date": "2026-12-03",
-   "time": "7.30 pm",
-   "url": "https://democracy.maldon.gov.uk/ieListDocuments.aspx?CId=134&MId=4955",
-   "items": [
-    "Working Group Update",
-    "Construction Environmental Management Plans Guidance",
-    "Any other items of business that the Chairperson of the Committee decides are urgent"
-   ]
-  },
-  {
-   "council": "tendring",
-   "councilName": "Tendring District Council",
-   "area": "tendring",
-   "committee": "Premises / Personal Licences Sub-Committee",
-   "date": "2026-12-07",
-   "time": "10.30 am",
-   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=329&MId=2951",
-   "items": [
-    "Report of the Corporate Director (Law & Governance) - A.1 - Grant of a Premises Licence, Karvin's Budgens, Front Workshops at Thorrington Works, Woodlands Business Park, Tenpenny Hill, Thorrington, Colchester, CO7 8JD"
-   ]
-  },
   {
    "council": "basildon",
    "councilName": "Basildon Council",
@@ -109,16 +70,6 @@
    ]
   },
   {
-   "council": "tendring",
-   "councilName": "Tendring District Council",
-   "area": "tendring",
-   "committee": "Planning Committee",
-   "date": "2026-12-15",
-   "time": "5.00 pm",
-   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=162&MId=2864",
-   "items": []
-  },
-  {
    "council": "basildon",
    "councilName": "Basildon Council",
    "area": "south",
@@ -156,26 +107,6 @@
    "date": "2026-12-17",
    "time": "7.00 p.m.",
    "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=297&MId=9506",
-   "items": []
-  },
-  {
-   "council": "tendring",
-   "councilName": "Tendring District Council",
-   "area": "tendring",
-   "committee": "Cabinet",
-   "date": "2026-12-21",
-   "time": "10.30 am",
-   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=134&MId=2953",
-   "items": []
-  },
-  {
-   "council": "tendring",
-   "councilName": "Tendring District Council",
-   "area": "tendring",
-   "committee": "Premises / Personal Licences Sub-Committee",
-   "date": "2026-12-21",
-   "time": "2.00 pm",
-   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=329&MId=2952",
    "items": []
   }
  ]
