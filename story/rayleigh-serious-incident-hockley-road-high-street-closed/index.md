@@ -1,6 +1,6 @@
-# Police close top of Rayleigh High Street after serious incident
+# Police closed top of Rayleigh High Street after serious incident
 
-**Police have closed part of Rayleigh town centre this evening because of a serious incident. Rochford District Council has called off tonight's council meeting.**
+**Police closed part of Rayleigh town centre last night because of a serious incident. Rochford District Council called off its council meeting.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Thursday 3 December 2026, 19:30 (UK time). Updated: Thursday 3 December 2026, 19:50. Section: News. Topic: Transport.
 
@@ -12,13 +12,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ray
 
 ## The story
 
-Police have closed part of Rayleigh town centre this evening, Thursday 3 December, because of a serious incident.
+Police closed part of Rayleigh town centre last night, Thursday 3 December, because of a serious incident.
 
-Rochford District Council said Essex Police had needed to close the area at the top of the High Street. The council said it meant tonight's extraordinary council meeting would not go ahead. The council offices are on South Street, near the top of the High Street.
+Rochford District Council said Essex Police had needed to close the area at the top of the High Street. The council said it meant Thursday evening's extraordinary council meeting would not go ahead. The council offices are on South Street, near the top of the High Street.
 
 Rochford councillor Danielle Belton said on social media that Hockley Road had been closed from the FitzWimarc School to the High Street, the Echo reported.
 
-Essex Police has not yet said what the incident is. Drivers are advised to avoid the area.
+Essex Police has not yet said what the incident was, or whether the roads have reopened.
 
 The Seax will update this story when police release more information.
 
