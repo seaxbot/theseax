@@ -800,8 +800,8 @@
    "s": "essex-gp-missed-appointments-september-2026",
    "t": 1795798855541,
    "h": "Essex patients missed almost 37,000 GP surgery appointments in September",
-   "result": "pending",
-   "note": "GP push 27 Nov. Held for admin approval (Your content > Pending); the earlier Rochford Local Plan post was approved."
+   "result": "live",
+   "note": "GP push 27 Nov. Held for admin approval (Your content > Pending); the earlier Rochford Local Plan post was approved. 4 Dec 09:0x check: shown under Your content > Published."
   },
   {
    "g": "little-thurrock-community-fo-2316",
@@ -1472,8 +1472,8 @@
    "s": "essex-county-council-potholes-highways-repairs-in-house-april-2027",
    "t": 1796227255957,
    "h": "Essex County Council to run pothole repairs itself when contract ends",
-   "result": "pending",
-   "note": "Trial 2 Dec. Essex-wide potholes story (Rochford district, ECC roads). No earlier post pending. Held for admin approval (Pending 1 post); composer preview had the council chamber picture."
+   "result": "live",
+   "note": "Trial 2 Dec. Essex-wide potholes story (Rochford district, ECC roads). No earlier post pending. Held for admin approval (Pending 1 post); composer preview had the council chamber picture. 4 Dec 09:0x check: shown under Your content > Published."
   },
   {
    "g": "brentwood-locals-uk-5482",
@@ -2900,6 +2900,14 @@
    "note": "Trial 2 Dec. Lead, Rayleigh serious incident (w7), county group (lead may go to county groups). Crimewatch Essex skipped (earlier Seax post pending); The Voice of Rayleigh and Rochford District Neighbourhood Watch set off (declines found). No pending here. Composer showed The Seax and the police library picture. Live at once (my_posted_content, Published 30)."
   },
   {
+   "g": "rayleigh-life-2466",
+   "s": "rayleigh-serious-incident-hockley-road-high-street-closed",
+   "t": 1796327400000,
+   "h": "Police closed top of Rayleigh High Street after serious incident",
+   "result": "declined",
+   "note": "Trial 2 Dec. Not logged at the time (time approximate, evening of 3 Dec; text 'Major incident closes road in Rayleigh tonight - latest:'). Found under Your content > Declined on 4 Dec 09:0x, no reason shown. Group set off."
+  },
+  {
    "g": "benfleet-watch-7827",
    "s": "rayleigh-serious-incident-hockley-road-high-street-closed",
    "t": 1796327518834,
@@ -2912,8 +2920,8 @@
    "s": "rayleigh-serious-incident-hockley-road-high-street-closed",
    "t": 1796327715593,
    "h": "Police close top of Rayleigh High Street after serious incident",
-   "result": "pending",
-   "note": "Trial 2 Dec. Lead, Rayleigh serious incident (w7), neighbouring Wickford group (people heading into Rayleigh). No pending before posting. Composer showed The Seax and the police library picture. Submitted to group admins for approval (my_pending_content, 1 post)."
+   "result": "live",
+   "note": "Trial 2 Dec. Lead, Rayleigh serious incident (w7), neighbouring Wickford group (people heading into Rayleigh). No pending before posting. Composer showed The Seax and the police library picture. Submitted to group admins for approval (my_pending_content, 1 post). 4 Dec 09:0x check: approved, shown under Published."
   },
   {
    "g": "eastwood-and-st-laurence-ess-1118",
