@@ -16,7 +16,7 @@ Essex schools have dominated the East Anglia rankings in The Sunday Times Parent
 
 King Edward VI Grammar School in Chelmsford is ranked the best state secondary in the region, with 91% of A-levels graded A*, A or B and 87.7% of GCSEs graded 9 to 7.
 
-The guide, published on Friday, ranks schools on their exam results from summer 2026, with A-level grades counting double.
+The guide, now in its 34th edition, was published online on Friday, with a print supplement in The Sunday Times this weekend. It ranks more than 2,000 UK schools on their exam results from summer 2026, counting the share of A-levels graded A*, A or B twice and the share of GCSEs graded 9 to 7 once.
 
 ## Top state secondaries in East Anglia
 
@@ -39,6 +39,8 @@ The Essex schools in the region's top 10 are:
 - 9. Westcliff High School for Boys
 
 The other two places went to Chesterton Community College in Cambridge, sixth, and Impington Village College, 10th. All eight Essex schools on the list are selective grammar schools.
+
+Grammar schools select pupils by an entrance exam at 11. Essex has one of the largest grammar school systems in England, concentrated in Chelmsford, Colchester and Southend, and those schools regularly top regional tables built on exam results.
 
 Colchester Royal Grammar School is also ranked 13th in the whole UK, and Colchester County High School for Girls 43rd, the Gazette reports.
 
