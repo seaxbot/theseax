@@ -1,0 +1,31 @@
+name: Road casualty snapshot
+# One-off: DfT road casualty open data (STATS19) for the 14 Essex council areas, for the weekend analysis
+# (weekend feature desk, 4 Dec 2026). Saves to the branch "roads-snapshot". Runs by hand or when the script changes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/roads-snapshot.yml", "tools/datadesk/roads_snapshot.py"]
+permissions:
+  contents: write
+concurrency: roads-snapshot
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          set -o pipefail
+          python3 -u tools/datadesk/roads_snapshot.py /tmp/roads 2>&1 | tee /tmp/roads-run.log
+      - name: Save to the data branch
+        if: always()
+        run: |
+          mkdir -p /tmp/roads; cp /tmp/roads-run.log /tmp/roads/run.log 2>/dev/null || true
+          cd /tmp/roads && rm -rf .git
+          git init -q -b roads-snapshot
+          git config user.name "The Seax data desk"
+          git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "Road casualty snapshot $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" roads-snapshot
