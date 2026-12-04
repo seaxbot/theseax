@@ -1577,14 +1577,18 @@ def video_figure(it, fig):
     vid = video_id(it)
     t = str(it.get("videoTitle") or "Watch the video")
     by = str(it.get("videoBy") or "")
-    yt = f"https://www.youtube.com/watch?v={vid}"
+    try:
+        start = max(0, int(it.get("videoStart") or 0))  # optional start point in seconds (owner, 4 Dec 2026)
+    except (TypeError, ValueError):
+        start = 0
+    yt = f"https://www.youtube.com/watch?v={vid}" + (f"&t={start}s" if start else "")
     m = re.search(r'<img src="([^"]+)"[^>]*alt="([^"]*)"', fig or "")
     poster = (f'<img src="{m.group(1)}" width="1200" height="655" alt="{m.group(2)}" loading="eager" '
               'style="width:100%;aspect-ratio:16/9;height:auto;max-height:none;object-fit:cover;display:block;border-radius:10px">'
               if m else f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" width="1200" height="675" alt="{E(t)}" loading="eager" '
               'style="width:100%;aspect-ratio:16/9;height:auto;max-height:none;object-fit:cover;display:block;border-radius:10px">')
     cap = f'<b>Video</b>: {E(t)}{". " + E(by) if by else ""}. <a href="{yt}" target="_blank" rel="noopener">Watch on YouTube ↗</a>'
-    return (f'<figure class="stock video"><a class="vplay" href="{yt}" target="_blank" rel="noopener" data-vid="{vid}" '
+    return (f'<figure class="stock video"><a class="vplay" href="{yt}" target="_blank" rel="noopener" data-vid="{vid}" data-start="{start}" '
             f'aria-label="Play video: {E(t)}" style="position:relative;display:block;border-radius:10px;overflow:hidden">{poster}'
             '<span aria-hidden="true" style="position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;'
             'background:rgba(204,0,0,.92);border-radius:14px;box-shadow:0 2px 12px rgba(0,0,0,.4)">'
@@ -1593,7 +1597,7 @@ def video_figure(it, fig):
             f'<figcaption>{cap}</figcaption></figure>'
             '<script>(function(){var a=document.querySelector(".vplay");if(!a)return;a.addEventListener("click",function(e){'
             'e.preventDefault();var f=document.createElement("iframe");'
-            'f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.vid+"?autoplay=1&rel=0&playsinline=1";'
+            'f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.vid+"?autoplay=1&rel=0&playsinline=1"+(+a.dataset.start?"&start="+a.dataset.start:"");'
             'f.title=a.getAttribute("aria-label");f.allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share";'
             'f.referrerPolicy="strict-origin-when-cross-origin";f.allowFullscreen=true;'
             'f.style.cssText="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:10px";'
