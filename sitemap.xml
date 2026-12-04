@@ -8,6 +8,7 @@
 <url><loc>https://theseax.com/corrections/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://theseax.com/briefing/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://theseax.com/story/the-seax-launches/</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://theseax.com/story/essex-schools-sunday-times-parent-power-2027-east-anglia/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://theseax.com/story/russell-brand-lodges-appeal-conviction-sentence-grays/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://theseax.com/story/holland-on-sea-boat-landing-three-more-men-charged-nca/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://theseax.com/story/essex-postal-voters-renew-31-january-2027-deadline/</loc><lastmod>2026-12-04</lastmod></url>
@@ -1031,7 +1032,6 @@
 <url><loc>https://theseax.com/briefing/2026-11-20/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-11-19/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-11-18/</loc><lastmod>2026-11-18</lastmod></url>
-<url><loc>https://theseax.com/briefing/2026-12-04/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-11-17/</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-11-16/</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-11-15/</loc><lastmod>2026-11-15</lastmod></url>
@@ -1045,8 +1045,8 @@
 <url><loc>https://theseax.com/briefing/2026-11-07/</loc><lastmod>2026-11-07</lastmod></url>
 <url><loc>https://theseax.com/briefing/2026-11-06/</loc><lastmod>2026-11-06</lastmod></url>
 <url><loc>https://theseax.com/news/</loc><lastmod>2026-12-04</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/chelmsford/</loc><lastmod>2026-12-03</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/colchester/</loc><lastmod>2026-12-03</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/chelmsford/</loc><lastmod>2026-12-04</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/colchester/</loc><lastmod>2026-12-04</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/southend/</loc><lastmod>2026-12-04</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/basildon-thurrock/</loc><lastmod>2026-12-03</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/brentwood/</loc><lastmod>2026-12-03</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
