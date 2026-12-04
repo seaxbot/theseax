@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wes
 
 - The fund is taking a 97% stake, with property firm Pradera owning the rest and running the centres
 - The deal is due to complete on Tuesday 8 December
-- Lakeside has been held by SGS, the former intu lending vehicle, since intu collapsed in 2020
+- SGS has owned Lakeside since its former parent company, intu, went into administration in 2020
 
 ## The story
 
@@ -26,7 +26,7 @@ The fund is buying the centres with Pradera, a property investment and managemen
 
 "This investment builds on our existing retail holdings across Europe and continues our long-term approach to the sector," said Jayesh Patel, co-head of European real estate at Norges Bank Investment Management. He said the joint venture with Pradera would focus on the UK and Ireland.
 
-The seller is SGS. It took over Lakeside, Watford, Nottingham's Victoria Centre and Braehead in Scotland when the shopping centre owner intu went into administration in 2020.
+The seller is SGS, which has owned Lakeside, the Watford and Nottingham centres and Braehead near Glasgow since their former parent company, intu, went into administration in 2020.
 
 Together the three centres being sold have about 3.5 million square feet of shops.
 
@@ -44,6 +44,7 @@ Shoppers should notice no change straight away. Lakeside is busy with new arriva
 - [Norges Bank Investment Management: Fund makes new retail investment in the UK](https://www.nbim.no/en/news-and-insights/the-press/press-releases/2026/fund-makes-new-retail-investment-in-the-uk/)
 - [Thurrock Council: Lakeside and West Thurrock growth](https://www.thurrock.gov.uk/lakeside-and-west-thurrock-growth/lakeside)
 - [Landsec: sale of Lakeside Retail Park](https://www.landsec.com/en/media-insights/press-releases/landsec-sells-lakeside-retail-park-thurrock)
+- [Estates Gazette: SGS completes £445m shopping centre recapitalisation](https://estatesgazette.co.uk/?p=1237440)
 
 ---
 Story page: https://theseax.com/story/lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera/
