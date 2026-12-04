@@ -1,6 +1,3 @@
-{"at":"2026-11-18T09:27:32Z","stage":"done","handled":6,"stories":[],"events":0,"flags":2,"left":0}
-{"at":"2026-11-18T13:23:20Z","stage":"started"}
-{"at":"2026-11-18T13:23:44Z","stage":"inbox","unhandled":0}
 {"at":"2026-11-18T13:23:44Z","stage":"done","handled":0,"stories":[],"events":0,"flags":0,"left":0}
 {"at":"2026-11-18T17:20:49Z","stage":"started"}
 {"at":"2026-11-18T17:21:20Z","stage":"inbox","unhandled":0}
@@ -200,3 +197,4 @@
 {"at":"2026-12-04T13:27:26Z","stage":"done","handled":4,"stories":[],"events":0,"flags":0,"left":17}
 {"at":"2026-12-04T17:20:53Z","stage":"started"}
 {"at":"2026-12-04T17:21:19Z","stage":"inbox","unhandled":35}
+{"at":"2026-12-04T17:23:58Z","stage":"done","handled":17,"stories":["braintree-council-1m-masons-recycling-plant-glass-blue-lidded-bins"],"events":1,"flags":3,"left":18}
