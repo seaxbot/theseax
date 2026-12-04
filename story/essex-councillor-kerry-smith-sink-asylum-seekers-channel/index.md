@@ -1,4 +1,4 @@
-# Essex councillor says he would sink Wethersfield asylum seekers in the Channel
+# Essex councillor says he would sink asylum seekers in the Channel
 
 **Independent councillor Kerry Smith made the remark at Essex County Council on Tuesday. The council leader distanced himself from it.**
 
