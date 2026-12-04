@@ -42,7 +42,7 @@ The other two places went to Chesterton Community College in Cambridge, sixth, a
 
 Grammar schools select pupils by an entrance exam at 11, so their results are not directly comparable with comprehensives, which take children of all abilities.
 
-Colchester Royal Grammar School is also ranked 13th in the whole UK, and Colchester County High School for Girls 43rd, the Gazette reports.
+Across the UK's state schools, King Edward VI Grammar School is ranked 10th, Colchester Royal Grammar School 13th, Chelmsford County High School for Girls 20th and Colchester County High School for Girls 43rd, the Gazette reports.
 
 ## Comprehensives
 
