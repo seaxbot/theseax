@@ -419,7 +419,9 @@
   "addedBy": "owner, 25 Nov 2026 00:58 (picture of Peter Shilton supplied by the owner, for all Peter Shilton stories; no credit given yet, so no caption)"
  },
  {
-  "ids": [],
+  "ids": [
+   "basildon-hospital-leaflet-warns-patients-corridor-care"
+  ],
   "match": "\\bBasildon (University )?Hospital\\b",
   "name": "Basildon University Hospital",
   "label": "Picture",
