@@ -14,6 +14,17 @@
  ],
  "items": [
   {
+   "id": "https://theseax.com/story/clacton-drug-network-car-wash-seven-men-jailed/",
+   "url": "https://theseax.com/story/clacton-drug-network-car-wash-seven-men-jailed/",
+   "title": "Clacton drug network: seven men jailed for more than 50 years",
+   "summary": "A drug network run from a Clacton car wash has been broken up. Its own CCTV helped police build the case.",
+   "content_text": "A drug network run from a Clacton car wash has been broken up. Its own CCTV helped police build the case.",
+   "date_published": "2026-12-04T16:25:00Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
    "id": "https://theseax.com/story/esneft-critical-incident-stepped-down-colchester-ipswich-hospitals/",
    "url": "https://theseax.com/story/esneft-critical-incident-stepped-down-colchester-ipswich-hospitals/",
    "title": "Colchester Hospital's trust ends critical incident but warns of pressure",
@@ -110,6 +121,17 @@
    "date_published": "2026-12-04T08:35:00Z",
    "tags": [
     "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/o-waltham-abbey-drone-e-scooter-operation/",
+   "url": "https://theseax.com/story/o-waltham-abbey-drone-e-scooter-operation/",
+   "title": "Waltham Abbey police use drone to catch e-scooter rider",
+   "summary": "Police targeted illegal e-scooters and off-road bikes in Waltham Abbey. A drone helped officers find a rider who rode off.",
+   "content_text": "Police targeted illegal e-scooters and off-road bikes in Waltham Abbey. A drone helped officers find a rider who rode off.",
+   "date_published": "2026-12-04T08:12:00Z",
+   "tags": [
+    "Public Services"
    ]
   },
   {
@@ -649,28 +671,6 @@
    "date_published": "2026-12-01T16:15:00Z",
    "tags": [
     "News"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/east-tilbury-shed-fire-tumble-dryer-family-cannot-return-home/",
-   "url": "https://theseax.com/story/east-tilbury-shed-fire-tumble-dryer-family-cannot-return-home/",
-   "title": "Family can't return home after tumble dryer fire in East Tilbury",
-   "summary": "Firefighters say a shed fire spread towards four houses. It was the second tumble dryer fire in Essex on Tuesday.",
-   "content_text": "Firefighters say a shed fire spread towards four houses. It was the second tumble dryer fire in Essex on Tuesday.",
-   "date_published": "2026-12-01T16:15:00Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/ct-harlow-sydney-weise-jailed-crack-heroin-dealing/",
-   "url": "https://theseax.com/story/ct-harlow-sydney-weise-jailed-crack-heroin-dealing/",
-   "title": "Harlow drug dealer Sydney Weise jailed for 5 years 7 months",
-   "summary": "A 22-year-old from east London used a mobile phone to sell crack and heroin in Harlow. He has been jailed after a police investigation.",
-   "content_text": "A 22-year-old from east London used a mobile phone to sell crack and heroin in Harlow. He has been jailed after a police investigation.",
-   "date_published": "2026-12-01T11:57:00Z",
-   "tags": [
-    "Courts"
    ]
   }
  ]

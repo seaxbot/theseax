@@ -29,9 +29,7 @@ ESNEFT's managing director Mike Meers said: "We have now stepped down the critic
 
 "I would like to thank our staff, who have worked tirelessly throughout a very challenging week to continue providing safe, compassionate care for our patients. I would also like to thank patients, families and the wider public for their support and understanding."
 
-He asked people not to visit patients if they have cold or flu symptoms, have tested positive for Covid-19 in the last 10 days, or feel unwell in any way.
-
-"If you've had diarrhoea or vomiting, please wait until you have been symptom-free for two days before visiting," he said.
+"We can all play a part in helping the NHS during this busy winter period. If you're planning to visit someone in one of our hospitals, please do not visit if you have cold or flu symptoms, or are feeling unwell in any way. If you've had diarrhoea or vomiting, please wait until you have been symptom-free for two days before visiting.
 
 "If you need health advice, please consider using NHS 111 or speaking to your local pharmacist, and if you are eligible for a flu vaccination, we encourage you to get protected this winter. Thank you for helping us keep our patients, visitors, and staff safe."
 
