@@ -1,4 +1,4 @@
-# Colchester and Ipswich hospitals end critical incident after flu surge
+# Colchester Hospital's trust ends critical incident but warns of pressure
 
 **East Suffolk and North Essex NHS Foundation Trust has stepped down the critical incident it declared on Wednesday, but says it is still under significant pressure from flu and Covid.**
 
@@ -6,7 +6,6 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 ## Key points
 
-- Critical incident declared on Wednesday 2 December, stepped down today
 - It covered the whole trust, including Colchester and Ipswich hospitals
 - The trust stays in a business continuity incident
 - Planned care, including surgery, is going ahead
