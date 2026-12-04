@@ -1,10 +1,10 @@
 [
  {
-  "uid": "urn:uuid:1ec82321-925c-5e44-b81e-2a15364098e2",
-  "updateDate": "2026-12-04T07:02:09Z",
-  "titleText": "The Seax morning update, Friday 4 December",
+  "uid": "urn:uuid:5ee9f9dd-ceb1-554a-8bed-07e228485ee9",
+  "updateDate": "2026-12-04T17:02:11Z",
+  "titleText": "The Seax evening update, Friday 4 December",
   "mainText": "",
-  "streamUrl": "https://theseax.com/audio/bulletin-2026-12-04-am.mp3",
+  "streamUrl": "https://theseax.com/audio/bulletin-2026-12-04-pm.mp3",
   "redirectionUrl": "https://theseax.com/"
  }
 ]
