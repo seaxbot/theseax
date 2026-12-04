@@ -3377,9 +3377,7 @@
   "addedBy": "owner, 4 Dec 2026 10:41 (owner-supplied picture; no credit or caption)"
  },
  {
-  "ids": [
-   "essex-gcse-results-2026-every-school-analysis"
-  ],
+  "ids": [],
   "name": "Essex GCSE results map",
   "label": "",
   "wide": "/img/people/essex-gcse-2026-map-wide.jpg",
@@ -3488,5 +3486,15 @@
   "creator": "Essex Police",
   "provider": "Essex Police",
   "source": "https://www.essex.police.uk/"
+ },
+ {
+  "ids": [
+   "essex-gcse-results-2026-every-school-analysis"
+  ],
+  "name": "Exam hall",
+  "label": "",
+  "wide": "/img/people/essex-gcse-2026-exam-hall-wide.jpg",
+  "og": "/img/people/essex-gcse-2026-exam-hall-og.jpg",
+  "noCaption": true
  }
 ]
