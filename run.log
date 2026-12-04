@@ -1,0 +1,47 @@
+food ok
+contracts ok
+petitions ok
+prices ok
+crime ok
+insolvency FAILED JSONDecodeError Expecting value: line 1 column 1 (char 0)
+elections: count 17 first item keys ['by_election_reason', 'cancellation_reason', 'cancelled', 'children', 'created', 'current', 'division', 'elected_role', 'election_id', 'election_subtype', 'election_title', 'election_type', 'group', 'identifier_type', 'metadata', 'modified', 'organisation', 'poll_open_date', 'replaced_by', 'replaces', 'requires_voter_id', 'seats_contested', 'tags', 'timetable', 'voting_system']
+elections: sample {"election_id": "local.east-ayrshire.cumnock-and-new-cumnock.by.2026-12-10", "election_title": "East Ayrshire local election Cumnock and New Cumnock by-election", "poll_open_date": "2026-12-10", "timetable": {"notice_of_election_deadline": "2026-10-30", "close_of_nominations": "2026-11-06", "sopn_publish_deadline": "2026-11-09", "registration_deadline": "2026-11-23", "postal_vote_application_deadline": "2026-11-24", "proxy_vote_application_deadline": "2026-12-02", "vac_application_deadline": null, "replacement_pack_start_date": "2026-12-04"}, "election_type": {"name": "Local elections", "election_type": "local"}, "election_subtype": null, "organisation": {"official_identifier": "EAY", "organ
+elections: detail keys ['by_election_reason', 'cancellation_reason', 'cancelled', 'children', 'created', 'current', 'division', 'elected_role', 'election_id', 'election_subtype', 'election_title', 'election_type', 'group', 'identifier_type', 'metadata', 'modified', 'organisation', 'poll_open_date', 'replaced_by', 'replaces', 'requires_voter_id', 'seats_contested', 'tags', 'timetable', 'voting_system']
+elections ok
+THE SEAX DATA DESK  |  collected Friday 04 December 2026, 05:32 UTC
+Official open data, worked out for Essex. Leads for the newsroom: read ops/newsroom.md (DATA DESK) before writing.
+
+== FOOD HYGIENE (Food Standards Agency) ==
+  Ratings of 0 or 1 first seen by the desk in the last 40 hours (inspected in the last 45 days): 4
+  - RATING 0 | Shoebury Cafe | Restaurant/Cafe/Canteen | 89 Ness Road, Shoeburyness, Southend-On-Sea, Essex SS3 9DA | Southend-On-Sea | inspected 27 October 2026 | https://ratings.food.gov.uk/business/512988
+  - RATING 1 | Galatea Brasserie Ltd | Restaurant/Cafe/Canteen | 8 High Street, Dunmow CM6 1AG | Uttlesford | inspected 27 October 2026 | https://ratings.food.gov.uk/business/1135591
+  - RATING 1 | Dillon's Budgens | Retailers - other | 75 Newington Avenue, Southend-On-Sea, Essex SS2 4RD | Southend-On-Sea | inspected 28 October 2026 | https://ratings.food.gov.uk/business/512830
+  - RATING 1 | Le spice | Caring Premises | Le Spice, 1 Arlingham Mews, Waltham Abbey, Essex EN9 1ED | Epping Forest | inspected 5 November 2026 | https://ratings.food.gov.uk/business/716526
+  Share of rated premises with a rating of 0, 1 or 2, by council (highest first):
+  - Rochford: 4.6% (was 4.4% on 20 November 2026) | zero-rated 4, one-rated 15, two-rated 7 of 565 rated | rated 5: 83.4%
+  - Tendring: 3.9% (was 4.2% on 20 November 2026) | zero-rated 4, one-rated 20, two-rated 23 of 1194 rated | rated 5: 66.7%
+  - Southend-On-Sea: 3.1% (was 3.2% on 20 November 2026) | zero-rated 2, one-rated 10, two-rated 31 of 1368 rated | rated 5: 71.1%
+  - Basildon: 2.8% | zero-rated 2, one-rated 18, two-rated 14 of 1210 rated | rated 5: 81.2%
+  - Thurrock: 2.4% | zero-rated 0, one-rated 14, two-rated 14 of 1189 rated | rated 5: 73.1%
+  - Epping Forest: 2.2% (was 2.1% on 20 November 2026) | zero-rated 0, one-rated 14, two-rated 6 of 930 rated | rated 5: 85.1%
+  - Braintree: 1.4% | zero-rated 0, one-rated 8, two-rated 9 of 1183 rated | rated 5: 85.2%
+  - Brentwood: 1.2% | zero-rated 0, one-rated 7, two-rated 1 of 694 rated | rated 5: 82.6%
+  - Maldon: 1.2% (was 1.0% on 20 November 2026) | zero-rated 2, one-rated 3, two-rated 2 of 598 rated | rated 5: 89.0%
+  - Uttlesford: 1.2% (was 1.1% on 20 November 2026) | zero-rated 0, one-rated 5, two-rated 3 of 654 rated | rated 5: 89.3%
+  - Chelmsford: 1.0% | zero-rated 0, one-rated 8, two-rated 6 of 1459 rated | rated 5: 92.0%
+  - Harlow: 1.0% (was 0.6% on 20 November 2026) | zero-rated 0, one-rated 4, two-rated 2 of 624 rated | rated 5: 82.7%
+  - Castle Point: 0.8% | zero-rated 0, one-rated 3, two-rated 1 of 499 rated | rated 5: 93.0%
+  - Colchester: 0.8% (was 0.9% on 20 November 2026) | zero-rated 3, one-rated 6, two-rated 3 of 1414 rated | rated 5: 90.8%
+
+== CONTRACT AWARDS (Find a Tender and Contracts Finder, last 8 days) ==
+  New awards by Essex public bodies or for work in Essex: 18 (from 1305 UK award notices scanned)
+  - £3,750,000 | Southend-on-sea Borough Council | **Awarded Contract** Tender for the provisioning of a Main Contractor for the construction of affordable housing (Phase 3b) | to Marfleet and Bradshaw Ltd | awarded 23 June 2026 | runs 2026-06-25 to 2027-07-23 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/e8b08110-c585-4db0-b833-9479e198dd4b-922993
+  - £507,764 | CASTLE POINT BOROUGH COUNCIL | MS Licences | to Phoenix Software Limited | awarded 28 October 2026 | runs 2026-10-28 to 2029-10-27 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/bef80e33-364e-4c29-825f-9e35112592fd-922909
+  - £238,260 | Suffolk County Council Passenger Transport | 2026-08-07 09:00 - QOC678 Felixstowe to Doucecroft School, Colchester, Essex - AWARD | to True Cab Services Ltd | awarded 19 August 2026 | runs 2026-09-03 to 2031-07-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/4e92bd33-bb8c-4aec-945e-a9056a7b16cb-923410
+  - £211,850 | Suffolk County Council Passenger Transport | 2026-08-05 09:00 - QOC912 Clare to Compass Community School - Pembroke Park, Colchester, Essex - AWARD | to True Cab Services Ltd | awarded 7 August 2026 | runs 2026-09-02 to 2031-07-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/a890d4b5-f662-4e44-bdd1-2ed4e75aaa4c-923176
+  - £209,000 | The Princess Alexandra Hospital NHS Trust | PAHT - Rhapsody Integration Platform | to Softcat Plc | awarded 29 May 2026 | runs 2026-05-31 to 2029-05-30 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/d03c551a-d2fe-460d-9d6b-60108e09da43-923175
+  - £194,560 | Suffolk County Council Passenger Transport | 2026-08-05 09:00 - QOC910 Melton & Woodbridge to Compass Community School - Pembroke Park, Colchester, Essex - AWARD | to Fast Cabs Ipswich LTD | awarded 2 December 2026 | runs 2026-09-02 to 2031-07-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/178784db-1cd3-424e-9b22-f8d9acf0f64d-923172
+  - £180,000 | UNIVERSITY OF ESSEX | T1182 WHH Linen and Launder | to The Swiss Laundry Ltd | awarded 3 December 2026 | runs 2026-10-23 to 2029-10-22 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/49c25356-51b3-476f-8db2-2e1ca23c78eb-923342
+  - £135,502 | CASTLE POINT BOROUGH COUNCIL | Case Management System | to Idox Software Ltd | awarded 28 October 2026 | runs 2026-10-31 to 2029-10-30 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/3fbe4e71-43b7-4e1b-8827-8bbb2afaee72-922921
+  - £124,812 | Colchester City Council | GB-Colchester: 0498-PA - Payment System Solution | to Access Paysuite Ltd | awarded 26 November 2026 | runs 2027-04-01 to 2032-03-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/19aa5255-a2b7-4b85-a14e-e6d19391a096-923192
+  - £102,600 | Suffolk County Council Passenger Transport | 2026-0806 09:00 - QOC917 IP2 area of Ipswich to Doucecroft School, Colchester, Essex - AWARD | to M&V Cabs Ltd | awarded 7 August 2026 | runs 2026-09-03 to 2030-07-31 | Contracts Finder | https://www.contractsfinder.
