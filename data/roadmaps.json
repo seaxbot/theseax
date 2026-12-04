@@ -643,6 +643,17 @@
   "none": "no road named",
   "sig": "[[], \"Maldon\", null]"
  },
+ "essex-illuminated-christmas-tractor-run-writtle-5-december": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-04T19:01:13Z",
+  "road": "Fox Burrows Lane",
+  "sig": "[[\"Fox Burrows Lane\"], \"Writtle\", null]",
+  "src": "/img/maps/essex-illuminated-christmas-tractor-run-writtle-5-december.svg",
+  "town": "Writtle",
+  "w": 1200
+ },
  "essex-keith-flint-prodigy-fossil-snail-archaeospirostoma-flinti": {
   "none": "no road named",
   "sig": "[[], null, null]"
