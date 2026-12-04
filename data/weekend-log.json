@@ -16,5 +16,14 @@
   "data": "Food Standards Agency, 27 Nov 2026",
   "from": "2026-11-27T13:35:00Z",
   "until": "2026-11-30T07:00:00Z"
+ },
+ {
+  "weekend": "2026-12-05",
+  "id": "essex-road-deaths-2025-highest-since-2016-analysis",
+  "headline": "Essex road deaths reach highest level since 2016",
+  "topic": "road deaths and serious injuries by council area, road user, road and time of year",
+  "data": "Department for Transport STATS19 2021 to 2025 and RAS0403; ONS mid-2025 population",
+  "from": "2026-12-04T17:00:00Z",
+  "until": "2026-12-07T07:00:00Z"
  }
 ]
