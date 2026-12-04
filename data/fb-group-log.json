@@ -3804,6 +3804,14 @@
    "h": "Colchester Hospital's trust ends critical incident but warns of pressure",
    "result": "live",
    "note": "Trial 2 Dec. ESNEFT (w7, Colchester/Braintree/Tendring), 3 of 11. Business continuity hook. Live at once."
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "esneft-critical-incident-stepped-down-colchester-ipswich-hospitals",
+   "t": 1796399511081,
+   "h": "Colchester Hospital's trust ends critical incident but warns of pressure",
+   "result": "live",
+   "note": "Trial 2 Dec. ESNEFT (w7, Colchester/Braintree/Tendring), 4 of 11. Visiting hook. Live at once."
   }
  ],
  "joins": [
