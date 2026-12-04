@@ -1,38 +1,56 @@
-# Councillors challenge £800,000 plan to rip out Southend's Three Shells Lagoon
+# Southend's Three Shells Lagoon will be removed after challenge fails
 
-**Four Reform councillors have called in the cabinet's decision to remove the troubled seafront lagoon, so it cannot go ahead until scrutiny councillors have looked at it.**
+**Scrutiny councillors have let the £800,000 plan to rip out the seafront lagoon stand, so work to return the site to a natural beach can go ahead next spring.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Thursday 3 December 2026, 22:10 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 4 December 2026, 01:15 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
-- The lagoon cost nearly £2m to build and opened in 2016
-- Removing it and restoring the beach would cost £800,000
-- The scrutiny committee took the call-in on Thursday evening
+- The place overview and scrutiny committee agreed to note the cabinet's decision
+- The lagoon cost nearly £2m to build in 2016
+- Removal is expected to start in spring 2027 and take eight to 10 weeks
 
 ## The story
 
-Southend City Council's plan to spend £800,000 removing Three Shells Lagoon has been put on hold while councillors take a closer look.
+Southend's Three Shells Lagoon will be ripped out after a challenge to the £800,000 plan ended without a fight.
 
-The council's cabinet agreed on 16 November to remove the seafront attraction next to Southend Pier and return the site to a natural beach. But four Reform UK councillors, Alex Moyies, Frankie Bird, John Corrigan and Steve Harvey, used the council's rules to call the decision in, so it cannot take effect yet.
+The council's place overview and scrutiny committee met on Thursday evening to consider the call-in of the cabinet's decision. After about 40 minutes of discussion, councillors agreed simply to note the decision rather than send it back to the cabinet to think again.
 
-They argue the cabinet pressed ahead before a review by the place overview and scrutiny committee, which had already put the lagoon on its work programme in October.
+That means the cabinet's decision of 16 November now stands, and the council can press ahead with removing the lagoon and returning the site next to Southend Pier to a natural beach.
 
-## 'Not about saving or scrapping the lagoon'
+## Who challenged it
 
-Councillor Moyies, who chairs the committee, told the Local Democracy Reporting Service: "This isn't about saving or scrapping the lagoon. Removal may well be the right answer." He said nearly £2m of public money went into building it, and taxpayers were now being asked to find £800,000 more to take it out.
+The decision was called in by four Reform UK councillors, Alex Moyies, Frankie Bird, John Corrigan and Steve Harvey. They said the cabinet had acted before the scrutiny committee, which had already put the lagoon on its work programme, had a chance to look at the options, the cost and the evidence for demolition.
 
-Councillor Matt Dent, the cabinet member for business, culture, music and tourism, accepted the £800,000 cost was significant, but said attempts to fix the lagoon had failed.
+Councillor Moyies, who chairs the committee, had said before the meeting that the challenge was not about saving or scrapping the lagoon, and that removal may well be the right answer.
+
+## 'A smelly, expensive mess'
+
+Summing up at the end of the item, Councillor Moyies said the lagoon had been a huge waste of taxpayers' money, first in the almost £2m spent building it, with major design flaws, and now in the extra £800,000 to take it out.
+
+"I just think this was a smelly, expensive mess, to tell the truth," he said.
+
+Councillor Robert McMullan agreed with cabinet member Councillor Matt Dent that the lagoon was a cautionary tale. He said he hoped lessons would be learned before the council entered other partnerships, and that others involved in the project would "do the right thing and help with the deconstruction costs".
+
+Councillor Madison Faulkner-Hatt welcomed the plan. She said the area would be much better as a natural beach for residents and businesses, and praised the decision to reuse the rocks from the lagoon.
+
+A council officer told the meeting the work would be done out of season, inside a fenced-off area, so disruption should be minimal.
+
+## What happens next
+
+The council has said work could start in early to mid-spring 2027 and take about eight to 10 weeks. The rock armour, sheet piles and other structures will be removed, within limits set by Natural England because of the protected foreshore.
+
+Councillor Dent has said the council needed to get on with it so Southend is not stuck with the lagoon for another peak tourism season in 2027.
 
 ## A troubled attraction
 
-Three Shells Lagoon opened in 2016 to create a sheltered bathing area at all states of the tide. It has been dogged by problems with water quality, unpleasant smells and safety, and has been fenced off since a safety incident earlier this year.
-
-The scrutiny committee was due to consider the call-in at 6.30pm on Thursday 3 December. It can let the cabinet's decision stand or send it back to cabinet to think again. The Seax will report the outcome.
+Three Shells Lagoon opened west of the pier in 2016 at a cost of about £1.95m, to create a sheltered area of water at all states of the tide. It has been dogged by a build-up of silt that caused a rotten-egg smell, along with water quality and safety problems, and it was closed earlier this year.
 
 ## Sources
 
-- [Local Democracy Reporting Service, via BBC News](https://www.yahoo.com/news/world/articles/plan-spend-800k-removing-lagoon-143341034.html)
+- [Southend-on-Sea City Council webcast](https://southend.public-i.tv/core/portal/webcast_interactive/1146528)
+- [Southend council webcast: place scrutiny committee, 3 December (item 8 at 0:29)](https://southend.public-i.tv/core/portal/webcast_interactive/1146528)
+- [BBC News (LDRS): call-in](https://www.yahoo.com/news/world/articles/plan-spend-800k-removing-lagoon-143341034.html)
 - [Your Southend: £800,000 to demolish the lagoon](https://www.yoursouthend.co.uk/800000-to-demolish-southends-failed-and-stinky-three-shells-lagoon/)
 - [Yellow Advertiser: cabinet backs removal](https://www.yellowad.co.uk/council-admits-defeat-on-southend-lagoon-project/)
 - [Southend Today: call-in](https://southendtoday.co.uk/news/)
