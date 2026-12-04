@@ -1460,9 +1460,9 @@
    "privacy": "Public",
    "kind": "events",
    "match": [],
-   "status": "on",
+   "status": "off",
    "perWeek": 2,
-   "note": "Rule: no repeated content more than twice.",
+   "note": "Rule: no repeated content more than twice. OFF 4 Dec 2026 (groups desk): group rule 3 says self-promotion, spam and irrelevant links are not allowed, so no Seax links. Group by Ricknroll Entertainment Mascots Characters.",
    "onlyTags": [
     "What's On"
    ]
@@ -1495,7 +1495,8 @@
    "perWeek": 2,
    "onlyTags": [
     "What's On"
-   ]
+   ],
+   "note": " 4 Dec 2026: shows an earlier Seax post (Page launch post) Pending admin approval; skip until it clears."
   },
   {
    "id": "338085867050125",
@@ -3616,7 +3617,7 @@
    "status": "on",
    "perWeek": 1,
    "joined": "2026-11-22",
-   "note": "Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages. Events and what's on stories only."
+   "note": "Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages. Events and what's on stories only. Vetted 4 Dec 2026: About says public events in Chelmsford welcome, no selling; Group by none. Shows 2 earlier Seax posts Pending admin approval (one is the Great Waltham concert), not in the log; skip until they clear."
   },
   {
    "id": "1281584913816101",
