@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 ## The story
 
-International Test cricket has never been played in Essex before.
+Chelmsford has never staged a men's Test match before.
 
 Essex Cricket has announced that Ireland will play Bangladesh in a four-day men's Test at the Ambassador Cruise Line Ground in May 2027. It will make Chelmsford the tenth ground in the UK to stage Test cricket. Exact dates have not been given yet.
 
