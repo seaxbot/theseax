@@ -1023,9 +1023,9 @@
   "after": 1,
   "h": 750,
   "kicker": "Where it happened",
-  "made": "2026-12-03T19:28:23Z",
-  "road": "High Street",
-  "sig": "[[\"High Street\", \"South Street\", \"Hockley Road\"], \"Rayleigh\", null]",
+  "made": "2026-12-04T11:33:23Z",
+  "road": "Hockley Road",
+  "sig": "[[\"Hockley Road\", \"High Street\"], \"Rayleigh\", null]",
   "src": "/img/maps/rayleigh-serious-incident-hockley-road-high-street-closed.svg",
   "town": "Rayleigh",
   "w": 1200
