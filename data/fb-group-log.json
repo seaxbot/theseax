@@ -4154,8 +4154,16 @@
    "s": "essex-gcse-results-2026-every-school-analysis",
    "t": 1796417459332,
    "h": "Half of Essex's areas lag England for GCSE results",
-   "result": "pending",
-   "note": "Trial 2 Dec. Owner push 4 Dec 18:05 (GCSE). Essex-wide (w6), 17 of 20. Uttlesford 52% hook. Submitted for admin approval (in Pending)."
+   "result": "live",
+   "note": "Trial 2 Dec. Owner push 4 Dec 18:05 (GCSE). Essex-wide (w6), 17 of 20. Uttlesford 52% hook. Submitted for admin approval (in Pending). Approved (notification seen 20:52)."
+  },
+  {
+   "g": "shoebury-community-group-1895",
+   "s": "essex-police-responsible-retailer-knife-scheme-test-purchases",
+   "t": 1796417644715,
+   "h": "Police cadets test Essex shops on knife sales to young people",
+   "result": "live",
+   "note": "Trial 2 Dec. Essex-wide (w6), 11 of 20. Cadet test-purchase hook. Live (in Published)."
   }
  ],
  "joins": [
