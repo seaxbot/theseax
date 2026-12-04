@@ -41,14 +41,16 @@ def fetch(url, dest=None, tries=3):
 
 # 1. Resource list from data.gov.uk (so we know the exact current file names)
 urls = []
-ck = fetch("https://ckan.publishing.service.gov.uk/api/action/package_show?id=road-safety-data")
-if ck:
-    open(os.path.join(OUT, "ckan.json"), "wb").write(ck)
-    try:
-        for r in json.loads(ck)["result"]["resources"]:
-            urls.append(r.get("url") or "")
-    except Exception as e:
-        man["errors"].append("ckan parse " + str(e))
+for q in ("package_show?id=road-accidents-safety-data", "package_search?q=road+safety+data+stats19&rows=5"):
+    ck = fetch("https://ckan.publishing.service.gov.uk/api/action/" + q)
+    if not ck:
+        continue
+    open(os.path.join(OUT, "ckan-%s.json" % q.split("?")[0]), "wb").write(ck)
+    urls += re.findall(r'"url":\s*"(https?://[^"]+)"', ck.decode("utf-8", "replace"))
+idx_page = fetch(BASE)
+if idx_page:
+    open(os.path.join(OUT, "dft-bucket-index.txt"), "wb").write(idx_page[:400000])
+    urls += [BASE + k for k in re.findall(r"<Key>([^<]+)</Key>", idx_page.decode("utf-8", "replace"))]
 print(len(urls), "resources listed")
 for u in urls:
     print("  ", u)
@@ -93,13 +95,13 @@ def filter_file(url, name, keep_idx=None):
 col5 = pick(r"collision-last-5-years\.csv$", BASE + "dft-road-casualty-statistics-collision-last-5-years.csv")
 cas5 = pick(r"casualty-last-5-years\.csv$", BASE + "dft-road-casualty-statistics-casualty-last-5-years.csv")
 veh5 = pick(r"vehicle-last-5-years\.csv$", BASE + "dft-road-casualty-statistics-vehicle-last-5-years.csv")
-idx = filter_file(col5, "collision-5yr")
+idx = None if os.environ.get("SKIP_BIG") else filter_file(col5, "collision-5yr")
 if idx:
     filter_file(cas5, "casualty-5yr", idx)
     filter_file(veh5, "vehicle-5yr", idx)
 
 # 3. The newest single-year files, as a second source for the latest year
-for yr in ("2025", "2024"):
+for yr in (() if os.environ.get("SKIP_BIG") else ("2025", "2024")):
     c1 = pick(r"collision-%s\.csv$" % yr, BASE + "dft-road-casualty-statistics-collision-%s.csv" % yr)
     i1 = filter_file(c1, "collision-%s" % yr)
     if i1:
@@ -108,7 +110,7 @@ for yr in ("2025", "2024"):
         break
 
 # 4. Data guide (code meanings)
-for u in [x for x in urls if re.search(r"guide.*\.xlsx$", x, re.I)][:2] + [
+for u in [x for x in urls if re.search(r"guide.*\.(xlsx|csv)$", x, re.I) and "dft" in x.lower()][-3:] + [
         BASE + "dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx",
         BASE + "dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2024.xlsx"]:
     d = fetch(u, os.path.join(OUT, "data-guide.xlsx"))
@@ -117,9 +119,9 @@ for u in [x for x in urls if re.search(r"guide.*\.xlsx$", x, re.I)][:2] + [
         break
 
 # 5. DfT published tables by local authority (RAS40), via the GOV.UK content API
-for path in ["/government/statistical-data-sets/reported-road-accidents-vehicles-and-casualties-tables-for-great-britain",
-             "/government/statistical-data-sets/ras40-reported-accidents-vehicles-and-casualties",
-             "/government/collections/road-accidents-and-safety-statistics"]:
+for path in ["/government/statistical-data-sets/road-safety-statistics-data-tables",
+             "/government/collections/road-safety-statistics",
+             "/government/statistics/reported-road-casualties-great-britain-annual-report-2025"]:
     j = fetch("https://www.gov.uk/api/content" + path)
     if not j:
         continue
@@ -127,7 +129,7 @@ for path in ["/government/statistical-data-sets/reported-road-accidents-vehicles
     open(os.path.join(OUT, nm), "wb").write(j)
     for u in sorted(set(re.findall(r'https://assets\.publishing\.service\.gov\.uk/[^"\s]+?\.(?:ods|xlsx|csv)', j.decode("utf-8", "replace")))):
         low = u.lower()
-        if "ras4001" in low or "ras4002" in low or "ras0403" in low or "ras4" in low.split("/")[-1][:5]:
+        if "ras4001" in low or "ras4002" in low or "ras0403" in low or "ras4" in low.split("/")[-1][:5] or "ras04" in low.split("/")[-1][:5]:
             fn = "dft-" + u.split("/")[-1]
             if fetch(u, os.path.join(OUT, fn)):
                 man["files"][fn] = {"url": u}
