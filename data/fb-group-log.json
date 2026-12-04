@@ -427,7 +427,8 @@
    "s": "o-takeley-springer-spaniel-head-stuck-wall-rescue",
    "t": 1795546533920,
    "h": "Takeley firefighter chisels trapped spaniel's head free from wall",
-   "result": "pending"
+   "result": "live",
+   "note": " Admin approved (seen live 4 Dec 13:00)."
   },
   {
    "g": "bishops-stortford-sawbridgew-8575",
@@ -3592,8 +3593,8 @@
    "s": "essex-schools-sunday-times-parent-power-2027-east-anglia",
    "t": 1796388250680,
    "h": "Essex has 8 of East Anglia's 10 best state schools",
-   "result": "pending",
-   "note": "Trial 2 Dec. Owner push 4 Dec 09:38 (schools). CRGS and CCHS hook. Submitted for admin approval."
+   "result": "live",
+   "note": "Trial 2 Dec. Owner push 4 Dec 09:38 (schools). CRGS and CCHS hook. Submitted for admin approval. Admin approved 4 Dec 12:46."
   },
   {
    "g": "ongar-community-group-essex-roup",
@@ -3616,8 +3617,8 @@
    "s": "essex-postal-voters-renew-31-january-2027-deadline",
    "t": 1796388723163,
    "h": "Some Essex voters must reapply by 31 January to keep their postal vote",
-   "result": "pending",
-   "note": "Trial 2 Dec. Essex-wide (w6), 10 of 20. Hockley and Hawkwell hook. Submitted for admin approval."
+   "result": "live",
+   "note": "Trial 2 Dec. Essex-wide (w6), 10 of 20. Hockley and Hawkwell hook. Submitted for admin approval. Admin approved 4 Dec 12:57."
   },
   {
    "g": "bishops-stortford-sawbridgew-8575",
@@ -3634,6 +3635,14 @@
    "h": "Some Essex voters must reapply by 31 January to keep their postal vote",
    "result": "live",
    "note": "Trial 2 Dec. Essex-wide (w6), 11 of 20. Colchester hook. Live at once."
+  },
+  {
+   "g": "lovegreatdunmow-0134",
+   "s": "essex-schools-sunday-times-parent-power-2027-east-anglia",
+   "t": 1796389310199,
+   "h": "Essex has 8 of East Anglia's 10 best state schools",
+   "result": "pending",
+   "note": "Trial 2 Dec. Owner push 4 Dec 09:38 (schools). Upbeat county hook plus SWCHS (group wants positive posts). Pending admin approval. Earlier Takeley spaniel post found live, so the group is no longer blocked."
   }
  ],
  "joins": [
