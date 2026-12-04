@@ -1,0 +1,113 @@
+[0s] thurrock (mg)
+[2s] southend (mg)
+[5s] epping (mg)
+[7s] maldon (mg)
+  12 meetings in window
+[25s] tendring (mg)
+  13 meetings in window
+[58s] harlow (mg)
+[62s] basildon (mg)
+  14 meetings in window
+[92s] brentwood (mg)
+[95s] uttlesford (mg)
+[97s] essex (cmis)
+[98s] colchester (cmis)
+[99s] rochford (cmis)
+[159s] chelmsford (chelmsford)
+  4 meetings in window
+[164s] braintree (none)
+[164s] castlepoint (none)
+  pdf tendring d adjacent to Old Ipswich Road North of Crown Quarry Access Ardleigh CO7 7QR.pdf
+{
+"thurrock": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"southend": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"epping": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"maldon": [
+"ok",
+12,
+0,
+""
+],
+"tendring": [
+"ok",
+13,
+1,
+""
+],
+"harlow": [
+"unreachable",
+0,
+0,
+"calendar 0 URLError(gaierror(-2, 'Name or service not known'))"
+],
+"basildon": [
+"ok",
+14,
+0,
+""
+],
+"brentwood": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"uttlesford": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"essex": [
+"refused",
+0,
+0,
+"robots.txt disallows"
+],
+"colchester": [
+"refused",
+0,
+0,
+"robots.txt disallows"
+],
+"rochford": [
+"unreachable",
+0,
+0,
+"committees 0 URLError(TimeoutError('timed out'))"
+],
+"chelmsford": [
+"ok",
+4,
+2,
+""
+],
+"braintree": [
+"manual",
+0,
+0,
+"no machine-readable meetings system found; the desk checks it by search"
+],
+"castlepoint": [
+"manual",
+0,
+0,
+"no machine-readable meetings system found; the desk checks it by search"
+]
+}
+inbox 11 meetings, calendar 13, pdf excerpts 1
