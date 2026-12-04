@@ -1,4 +1,4 @@
-# Southend's Three Shells Lagoon will be removed after challenge fails
+# Southend's Three Shells Lagoon WILL be removed after challenge fails
 
 **Scrutiny councillors have let the £800,000 plan to rip out the seafront lagoon stand, so work to return the site to a natural beach can go ahead next spring.**
 
