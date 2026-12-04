@@ -3347,5 +3347,19 @@
   "licenseUrl": "",
   "source": "",
   "addedBy": "owner, 4 Dec 2026 09:25 (owner-supplied picture; no caption)"
+ },
+ {
+  "ids": [
+   "essex-road-deaths-2025-highest-since-2016-analysis"
+  ],
+  "name": "Chart: people killed on roads in Essex, Southend and Thurrock each year, 2016 to 2025",
+  "label": "Chart",
+  "wide": "/img/people/essex-road-deaths-2016-2025-wide.jpg",
+  "og": "/img/people/essex-road-deaths-2016-2025-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "source": "",
+  "plainCaption": "People killed on roads in Essex, Southend and Thurrock each year, 2016 to 2025. Chart: The Seax. Source: Department for Transport.",
+  "addedBy": "4 Dec 2026: weekend feature desk, road casualties Seax Analysis; the feature's own chart as the main picture (ops/weekend.md 4)"
  }
 ]
