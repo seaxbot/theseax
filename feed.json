@@ -14,6 +14,17 @@
  ],
  "items": [
   {
+   "id": "https://theseax.com/story/southend-airport-fog-three-easyjet-flights-diverted-gatwick-luton/",
+   "url": "https://theseax.com/story/southend-airport-fog-three-easyjet-flights-diverted-gatwick-luton/",
+   "title": "Fog diverts three easyJet flights from Southend Airport",
+   "summary": "Thick fog stopped three easyJet flights landing at London Southend Airport late on Thursday. Passengers from Barcelona, Edinburgh and Antalya landed at Gatwick and Luton instead.",
+   "content_text": "Thick fog stopped three easyJet flights landing at London Southend Airport late on Thursday. Passengers from Barcelona, Edinburgh and Antalya landed at Gatwick and Luton instead.",
+   "date_published": "2026-12-04T00:16:00Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
    "id": "https://theseax.com/story/colchester-leisure-world-8m-repairs-approved-temporary-closures/",
    "url": "https://theseax.com/story/colchester-leisure-world-8m-repairs-approved-temporary-closures/",
    "title": "Colchester's Leisure World to get £8m of repairs",
@@ -660,17 +671,6 @@
    "date_published": "2026-11-30T16:54:00Z",
    "tags": [
     "Public Services"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/epping-forest-community-fund-google-17-groups/",
-   "url": "https://theseax.com/story/epping-forest-community-fund-google-17-groups/",
-   "title": "Epping Forest fund paid for by Google backs 17 local groups",
-   "summary": "Scouts, a youth mentoring charity and a schools theatre project are among the winners.",
-   "content_text": "Scouts, a youth mentoring charity and a schools theatre project are among the winners.",
-   "date_published": "2026-11-30T16:10:00Z",
-   "tags": [
-    "News"
    ]
   }
  ]
