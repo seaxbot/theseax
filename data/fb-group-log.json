@@ -3162,8 +3162,8 @@
    "s": "southend-three-shells-lagoon-800k-removal-scrutiny-call-in",
    "t": 1796371893236,
    "h": "Southend's Three Shells Lagoon WILL be removed after challenge fails",
-   "result": "pending",
-   "note": "Trial 2 Dec. Owner push 4 Dec 01:12 (lagoon update). Earlier library post approved, none pending before posting. Lagoon picture preview. Submitted to group admins for approval (my_pending_content)."
+   "result": "live",
+   "note": "Trial 2 Dec. Owner push 4 Dec 01:12 (lagoon update). Earlier library post approved, none pending before posting. Lagoon picture preview. Submitted to group admins for approval (my_pending_content). Approved (notification 4 Dec, seen 16:43; Published list)."
   },
   {
    "g": "essex-uk-community-2437",
@@ -3844,6 +3844,14 @@
    "h": "Norway's oil fund agrees to buy Lakeside in £1bn deal",
    "result": "pending",
    "note": "Trial 2 Dec. Lakeside (w8, West Thurrock), 8 of 11 (south Essex). Owner push 4 Dec 14:44. Submitted for admin approval."
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera",
+   "t": 1796402886274,
+   "h": "Norway's oil fund agrees to buy Lakeside in £1bn deal",
+   "result": "pending",
+   "note": "Trial 2 Dec. Lakeside (w8, West Thurrock), 9 of 11 (Essex-wide per owner push). Owner push 4 Dec 14:44. Submitted for admin approval."
   }
  ],
  "joins": [
