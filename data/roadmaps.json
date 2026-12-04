@@ -772,6 +772,17 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-drug-driver-jake-thomson-banned-four-years-operation-limit": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-04T09:24:21Z",
+  "road": "Southern Way",
+  "sig": "[[\"Southern Way\", \"Parringdon Road\"], \"Harlow\", null]",
+  "src": "/img/maps/harlow-drug-driver-jake-thomson-banned-four-years-operation-limit.svg",
+  "town": "Harlow",
+  "w": 1200
+ },
  "harlow-g4s-cash-depot-workers-strike-vote-christmas": {
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
