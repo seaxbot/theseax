@@ -5256,7 +5256,10 @@ function fixturesNewsStory(){
   const ukHour = Number(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",hour:"2-digit",hourCycle:"h23"}).format(now));
   if(typeof ED === "undefined" || !ED || !ED.sport) return null;
   const st = ED.sport.stories || [];
-  const fx = ukHour < 15 ? st.find(x => x && x.id === id && x.headline) : null;
+  /* no doubling up (owner, 5 Dec 2026): if today's club preview is already a News story, the round-up card stays out */
+  const inNewsNow = new Set((ED.stories || []).map(x => x && x.id));
+  const previewInNews = [...inNewsNow].some(i => /^s-preview-/.test(i||"") && (i||"").endsWith(ukDayKey(now)));
+  const fx = ukHour < 15 && !previewInNews ? st.find(x => x && x.id === id && x.headline) : null;
   if(fx) return fx;
   /* match-day previews for Southend United and Colchester United (owner's rule, 20 Nov 2026): the preview takes the same
      second card in News from the morning until kick-off; ids are "s-preview-...-<UK date>" with "kickoff" as ISO time */
