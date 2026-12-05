@@ -4458,8 +4458,8 @@
    "s": "essex-gcse-results-2026-every-school-analysis",
    "t": 1796458221157,
    "h": "Half of Essex's areas lag England for GCSE results",
-   "result": "pending",
-   "note": "Owner push 5 Dec weekend GCSE (Braintree 44.6%), submitted for admin approval"
+   "result": "live",
+   "note": "Owner push 5 Dec weekend GCSE (Braintree 44.6%), submitted for admin approval 5 Dec 10:58: approved (notification), live."
   },
   {
    "g": "braintree-hub-2264",
@@ -4684,6 +4684,14 @@
    "h": "Essex councillor says he would sink asylum seekers in the Channel",
    "result": "live",
    "note": "Trial 2 Dec. Owner push 5 Dec 09:57 (Kerry Smith, lead). Quote and leader's reply only. Live at once."
+  },
+  {
+   "g": "maldon-essex-local-4675",
+   "s": "essex-councillor-kerry-smith-sink-asylum-seekers-channel",
+   "t": 1796468408521,
+   "h": "Essex councillor says he would sink asylum seekers in the Channel",
+   "result": "pending",
+   "note": "Trial 2 Dec. Owner push 5 Dec 09:57 (Kerry Smith, biggest groups). Maldon's earlier Broomfield maternity post was approved this morning, clearing the group. Quote and chairman's reminder only. Held for admin approval."
   }
  ],
  "joins": [
