@@ -1,0 +1,54 @@
+{
+ "publishAt": "2026-12-06T17:00:00Z",
+ "note": "Owner's request, Sat 5 Dec 2026 23:38: write up the council video leads for publication across Sunday and early Monday, triple checked.",
+ "items": [
+  {
+   "section": "stories",
+   "desk": "owner",
+   "official": true,
+   "researched": true,
+   "tag": "Education",
+   "icon": "school",
+   "areas": [
+    "all"
+   ],
+   "place": "Essex",
+   "weight": 6,
+   "source": "Essex County Council",
+   "url": "https://www.youtube.com/watch?v=aqfhKmOkhxs",
+   "video": "aqfhKmOkhxs",
+   "videoTitle": "Essex County Council Full Council, 1 December 2026",
+   "videoBy": "ECC Democracy",
+   "id": "essex-will-never-forget-fund-battlefield-visits-schools-veterans-village",
+   "headline": "Essex schoolchildren to get help visiting First World War battlefields",
+   "summary": "The county council has set aside £50,000 for school trips to the battlefields. Its leader also wants a veterans' village in Essex.",
+   "points": [
+    "The Essex Will Never Forget fund is worth £50,000",
+    "Other organisations are invited to add to it",
+    "The leader visited a Kent veterans' village last week"
+   ],
+   "videoStart": 3828,
+   "body": [
+    "Essex County Council is setting aside £50,000 to help schoolchildren visit the First World War battlefields of France and Belgium.",
+    "The council leader, Cllr Peter Harris, announced the Essex Will Never Forget fund at full council on Tuesday 1 December.",
+    "He said visiting the battlefields had been one of the most moving things he had done. \"When you stand there and read the ages of those headstones, you realise how young so many of these men were,\" he said.",
+    "He said he wanted pupils to understand what sacrifice meant. Council officers will firm up the details in the coming weeks, and other organisations are invited to add money so more children can go.",
+    "## A veterans' village for Essex",
+    "Cllr Harris also told councillors that the council's veterans and armed forces champion and three officers had visited a veterans' village in Kent the week before.",
+    "The village at Aylesford is run by the charity Royal British Veterans Enterprise, known until last year as Royal British Legion Industries. Its 75-acre site is home to more than 300 veterans and their families. A factory on site, where many of the staff are veterans, makes road and rail signs.",
+    "Cllr Harris said the site had every element of the veterans' village \"that we wish to include in our plan\". He showed councillors a sign made for him by a veteran.",
+    "The council has not yet published where an Essex village might go, how big it would be or how it would be paid for."
+   ],
+   "also": [
+    {
+     "source": "Royal British Veterans Enterprise (formerly RBLI)",
+     "url": "https://rbli.co.uk/?p=10"
+    }
+   ],
+   "researchNote": "Fund name, amount and quotes checked against the Full Council video (1:03:48 to 1:05:14, 34:31 to 35:33). Charity name change (Nov 2025), 75 acres and 300+ veterans from RBLI/RBVE pages and Wikipedia; leader's '800 veterans' figure not used as it conflicts with the charity's own figure."
+  }
+ ],
+ "verifyNotes": {
+  "checks": "Fund name, amount and quotes checked against the Full Council video (1:03:48 to 1:05:14, 34:31 to 35:33). Charity name change (Nov 2025), 75 acres and 300+ veterans from RBLI/RBVE pages and Wikipedia; leader's '800 veterans' figure not used as it conflicts with the charity's own figure."
+ }
+}

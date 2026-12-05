@@ -1,0 +1,59 @@
+{
+ "publishAt": "2026-12-07T06:30:00Z",
+ "note": "Owner's request, Sat 5 Dec 2026 23:38: write up the council video leads for publication across Sunday and early Monday, triple checked.",
+ "items": [
+  {
+   "section": "stories",
+   "desk": "owner",
+   "official": true,
+   "researched": true,
+   "tag": "Education",
+   "icon": "school",
+   "areas": [
+    "all"
+   ],
+   "place": "County Hall, Chelmsford",
+   "weight": 6,
+   "source": "Essex County Council",
+   "url": "https://www.youtube.com/watch?v=aqfhKmOkhxs",
+   "video": "aqfhKmOkhxs",
+   "videoTitle": "Essex County Council Full Council, 1 December 2026",
+   "videoBy": "ECC Democracy",
+   "id": "essex-county-council-send-motions-10-per-cent-target-review-removed",
+   "headline": "Essex County Council drops 10% monthly SEND target and independent review",
+   "summary": "Reform UK amended two SEND motions at full council. The council says it is now issuing far more plans.",
+   "points": [
+    "A Lib Dem call for 10% better each month was removed",
+    "A call for an independent review was also removed",
+    "2,224 plans were issued from May to October"
+   ],
+   "videoStart": 12043,
+   "body": [
+    "Essex County Council has removed a target to improve special educational needs assessments by 10 per cent a month, and a call for an independent review of its SEND service.",
+    "The changes were made by Reform UK amendments to two opposition motions at full council on Tuesday 1 December. Both motions were then passed in their amended form.",
+    "## What was asked for",
+    "The Liberal Democrat and Independent group's motion said just 17 per cent of education, health and care plans were issued on time in the 2025/26 school year. It said only 5.6 per cent of annual reviews were done on time in October.",
+    "It called for a 10 per cent or better improvement every month in assessments completed on time, and an independent, root-and-branch review of SEND performance in Essex.",
+    "## Why they were removed",
+    "Cllr Isi Rocha, the new cabinet member for education, SEND and skills, said one fixed monthly rate would not show whether the council was keeping up with rising demand. The motion now calls for continued improvement instead.",
+    "She said Ofsted and the Care Quality Commission had already reviewed the service in January. Another review would take officers away from families, she said.",
+    "Cllr Rocha said 2,224 plans were issued between May and October, up from 1,377 in the same months last year, a 61.5 per cent increase. She said 97 per cent of cases in Operation Backlog, the drive to clear the oldest applications, were at the proposed or final stage by 20 November.",
+    "Liberal Democrat Cllr Richard Lee said the amended motion had \"no real measurable targets\".",
+    "## Operation Backlog",
+    "A Conservative motion, moved by Cllr Lee Scott, backed the council's Operation Backlog targets. All 640 outstanding historic applications should get an outcome by 31 December 2026. By July 2027, 80 to 90 per cent of applications should be completed within the 20-week legal deadline.",
+    "Reform's amendment to it moved the first progress report to scrutiny councillors from January to February 2027. It also commits the council to lobby the Education Secretary for more educational psychologist training places and a review of Essex's high needs funding.",
+    "Cllr Rocha took over the role from Cllr Sam Journet, who told councillors that stepping down had been one of the most difficult things he had done."
+   ],
+   "also": [
+    {
+     "source": "Essex County Council: Motions and Order Paper, Full Council 1 December 2026",
+     "url": "https://cmis.essex.gov.uk/essexcmis5/CalendarofMeetings/tabid/73/ctl/ViewMeetingPublic/mid/410/Meeting/6927/Committee/50/SelectedTab/Documents/Default.aspx"
+    }
+   ],
+   "researchNote": "Motion figures (17%, 5.6%, 640, 80-90%, July 2027) from the published Motions paper; amendment changes from the Order Paper (OP9) and Cllr Rocha's speech (video 3:35:52 to 3:40:12); 2,224/1,377 = 61.5% recomputed; cabinet member name from essex.gov.uk cabinet page."
+  }
+ ],
+ "verifyNotes": {
+  "checks": "Motion figures (17%, 5.6%, 640, 80-90%, July 2027) from the published Motions paper; amendment changes from the Order Paper (OP9) and Cllr Rocha's speech (video 3:35:52 to 3:40:12); 2,224/1,377 = 61.5% recomputed; cabinet member name from essex.gov.uk cabinet page."
+ }
+}
