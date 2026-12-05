@@ -1,4 +1,4 @@
-# Suspected bomb on Shoeburyness beach turns out to be a gas canister
+# Feared WW2 bomb on Shoeburyness beach turns out to be a gas canister
 
 **Coastguard officers were called to Gunners Park on Saturday afternoon after a walker spotted a metal cylinder that looked like old ordnance.**
 
