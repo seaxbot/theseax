@@ -1,0 +1,1079 @@
+{
+ "at": "2026-12-05T03:42:45Z",
+ "day": {
+  "start": "2026-12-04T04:00:00Z",
+  "end": "2026-12-05T04:00:00Z",
+  "total": {
+   "total": 764,
+   "total_events": 0,
+   "total_utc": 764,
+   "stats": [
+    {
+     "day": "2026-12-04",
+     "hourly": [
+      0,
+      0,
+      0,
+      0,
+      6,
+      8,
+      24,
+      32,
+      56,
+      58,
+      45,
+      44,
+      44,
+      28,
+      33,
+      62,
+      43,
+      30,
+      41,
+      62,
+      43,
+      32,
+      21,
+      25
+     ],
+     "daily": 737,
+     "weekly": 764,
+     "monthly": 764
+    },
+    {
+     "day": "2026-12-05",
+     "hourly": [
+      8,
+      7,
+      4,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "daily": 27
+    }
+   ]
+  },
+  "pages": [
+   {
+    "path": "/story/essex-schools-sunday-times-parent-power-2027-east-anglia",
+    "title": "Essex has 8 of East Anglia's 10 best state schools · The Seax",
+    "count": 117
+   },
+   {
+    "path": "/story/rayleigh-serious-incident-hockley-road-high-street-closed",
+    "title": "Police closed top of Rayleigh High Street after serious incident",
+    "count": 109
+   },
+   {
+    "path": "/story/essex-gcse-results-2026-every-school-analysis",
+    "title": "Half of Essex's areas lag England for GCSE results · The Seax",
+    "count": 77
+   },
+   {
+    "path": "/story/lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera",
+    "title": "Norway's oil fund agrees to buy Lakeside in £1bn deal · The Seax",
+    "count": 51
+   },
+   {
+    "path": "/story/southend-three-shells-lagoon-800k-removal-scrutiny-call-in",
+    "title": "Southend's Three Shells Lagoon WILL be removed after challenge fails",
+    "count": 36
+   },
+   {
+    "path": "/story/essex-hospitals-flu-patients-nhs-england-sitrep-23-29-november",
+    "title": "Mid and South Essex hospitals have the region's most flu patients",
+    "count": 35
+   },
+   {
+    "path": "/",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 31
+   },
+   {
+    "path": "/story/esneft-critical-incident-stepped-down-colchester-ipswich-hospitals",
+    "title": "Colchester Hospital's trust ends critical incident but warns of pressure",
+    "count": 25
+   },
+   {
+    "path": "/story/rochford-brays-lane-300-homes-approved-appeal-bellway",
+    "title": "Up to 300 homes approved on Rochford green belt after council missed deadline",
+    "count": 22
+   },
+   {
+    "path": "/story/essex-postal-voters-renew-31-january-2027-deadline",
+    "title": "Some Essex voters must reapply by 31 January to keep their postal vote",
+    "count": 21
+   },
+   {
+    "path": "/story/nick-charrington-new-lord-lieutenant-of-essex",
+    "title": "Layer Marney Tower owner Nick Charrington is the King's new man in Essex",
+    "count": 19
+   },
+   {
+    "path": "/story/essex-illuminated-christmas-tractor-run-writtle-5-december",
+    "title": "Lit-up tractors roll out from Writtle for Christmas charity run tomorrow · The Seax",
+    "count": 13
+   },
+   {
+    "path": "/story/essex-police-responsible-retailer-knife-scheme-test-purchases",
+    "title": "Police cadets test Essex shops on knife sales to young people",
+    "count": 11
+   },
+   {
+    "path": "/story/greater-essex-confirmed-spatial-development-strategy-34-areas-2029",
+    "title": "Greater Essex confirmed as one of 34 areas that must plan growth together",
+    "count": 11
+   },
+   {
+    "path": "/story/essex-road-deaths-2025-highest-since-2016-analysis",
+    "title": "Essex road deaths reach highest level since 2016 · The Seax",
+    "count": 9
+   },
+   {
+    "path": "/story/purleigh-crash-henry-barnes-admits-causing-death-dangerous-driving",
+    "title": "Purleigh crash: Brentwood driver admits causing passenger's death",
+    "count": 9
+   },
+   {
+    "path": "/story/broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis",
+    "title": "Broomfield trust in court this week over care of two girls who died of sepsis",
+    "count": 9
+   },
+   {
+    "path": "/whats-on/christmas",
+    "title": "Christmas in Essex 2026: lights switch-ons, markets, light trails and pantos · The Seax",
+    "count": 9
+   },
+   {
+    "path": "/story/colchester-leisure-world-8m-repairs-approved-temporary-closures",
+    "title": "Colchester's Leisure World to get £8m of repairs · The Seax",
+    "count": 8
+   },
+   {
+    "path": "/story/southend-southchurch-library-new-build-existing-site-scrutiny",
+    "title": "Councillors back new library for Southchurch on existing site · The Seax",
+    "count": 8
+   },
+   {
+    "path": "/story/m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december",
+    "title": "M11 traffic released near Epping after crash, but long delays remain",
+    "count": 8
+   },
+   {
+    "path": "/story/east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
+    "title": "Ambulance service covering Essex declares critical incident as 999 calls soar",
+    "count": 7
+   },
+   {
+    "path": "/story/ct-harlow-terrence-hill-harassment-charges",
+    "title": "Harlow man, 47, charged with two counts of harassment · The Seax",
+    "count": 6
+   },
+   {
+    "path": "/story/clacton-drug-gang-car-wash-cctv-seven-jailed-50-years",
+    "title": "Clacton drug gang caught on its own car wash CCTV · The Seax",
+    "count": 5
+   },
+   {
+    "path": "/story/harlow-katie-vacani-one-more-christmas-cooks-spinney-sponsored",
+    "title": "Harlow-born singer Katie Vacani puts her old school in a knitted Christmas video",
+    "count": 5
+   },
+   {
+    "path": "/story/bishop-timothy-menezes-installed-brentwood-cathedral",
+    "title": "Brentwood Cathedral welcomes Timothy Menezes as eighth Catholic bishop · The Seax",
+    "count": 5
+   },
+   {
+    "path": "/story/essex-councillor-kerry-smith-sink-asylum-seekers-channel",
+    "title": "Essex councillor says he would sink Wethersfield asylum seekers in the Channel",
+    "count": 4
+   },
+   {
+    "path": "/story/essex-police-live-facial-recognition-cameras-christmas-16-dates-grays",
+    "title": "Police facial recognition cameras coming to 8 Essex towns before Christmas",
+    "count": 4
+   },
+   {
+    "path": "/story/c-chafford-gorges-nature-centre-cafe-reopens",
+    "title": "Cafe at Chafford Gorges Nature Discovery Centre reopens after refurbishment · The Seax",
+    "count": 3
+   },
+   {
+    "path": "/story/chelmsford-operation-limit-four-arrests-drink-drug-driving",
+    "title": "Four arrested as police target drink and drug drivers in Chelmsford",
+    "count": 3
+   },
+   {
+    "path": "/story/a12-marks-tey-easthorpe-passat-tree-crash-driver-seriously-injured",
+    "title": "Driver seriously hurt after car hits tree on A12 near Marks Tey",
+    "count": 3
+   },
+   {
+    "path": "/story/east-tilbury-shed-fire-tumble-dryer-family-cannot-return-home",
+    "title": "Family can't return home after tumble dryer fire in East Tilbury · The Seax",
+    "count": 3
+   },
+   {
+    "path": "/story/chelmsford-high-street-tunde-lighthouse-family-big-sing-flash-mob",
+    "title": "Chelmsford gets Lifted as Lighthouse Family's Tunde hits the High Street · The Seax",
+    "count": 3
+   },
+   {
+    "path": "/whats-on",
+    "title": "What's on in Essex this weekend and beyond · The Seax",
+    "count": 3
+   },
+   {
+    "path": "/contact",
+    "title": "Contact The Seax · The Seax",
+    "count": 3
+   },
+   {
+    "path": "/about",
+    "title": "About The Seax · The Seax",
+    "count": 3
+   },
+   {
+    "path": "/story/harlow-drug-driver-jake-thomson-banned-four-years-operation-limit",
+    "title": "Harlow drug driver banned from the roads for four years",
+    "count": 2
+   },
+   {
+    "path": "/story/chelmsford-mark-may-admits-attempted-murder-regina-road-angle-grinder",
+    "title": "Chelmsford man admits trying to murder ex with angle grinder · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/clacton-drug-network-car-wash-seven-men-jailed",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 2
+   },
+   {
+    "path": "/story/southend-airport-fog-three-easyjet-flights-diverted-gatwick-luton",
+    "title": "Fog diverts three easyJet flights from Southend Airport · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/uttlesford-hare-coursing-friday-warning",
+    "title": "Extra police in Uttlesford over planned hare coursing event on Friday",
+    "count": 2
+   },
+   {
+    "path": "/story/brentwood-doddinghurst-road-speed-checks-pcsos",
+    "title": "Police run speed checks on Brentwood's Doddinghurst Road after complaints · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/new-forest-a35-crash-baby-two-adults-die-colchester-manningtree-men-arrested",
+    "title": "Colchester and Manningtree men arrested after baby and two adults die in crash · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/brentwood-scott-allaker-champagne-thief-banned-bp-garages-essex",
+    "title": "Brentwood champagne thief banned from every BP garage in Essex",
+    "count": 2
+   },
+   {
+    "path": "/story/operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+    "title": "Vanguard security patrols to carry on for six more months · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+    "title": "Home Office seeks urgent powers to keep Wethersfield asylum site beyond 2027 · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/billericay-greens-farm-lane-310-homes-inquiry-opens",
+    "title": "Billericay green belt inquiry into 310 Greens Farm Lane homes opens today",
+    "count": 2
+   },
+   {
+    "path": "/news",
+    "title": "Essex News Today: latest news from across Essex · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/essex-food-hygiene-ratings-takeaways-november-2026",
+    "title": "One in three Essex takeaways misses top food hygiene rating · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/dartford-crossing-east-tunnel-shut-expansion-joint-23-november",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 2
+   }
+  ],
+  "referrers": [
+   {
+    "name": "fbg-brentwood-locals-uk-5482",
+    "count": 89
+   },
+   {
+    "name": "fbg-eastwood-and-st-laurence-ess-1118",
+    "count": 85
+   },
+   {
+    "name": "fbg-essex-uk-community-2437",
+    "count": 52
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 45
+   },
+   {
+    "name": "fbg-little-thurrock-community-fo-2316",
+    "count": 37
+   },
+   {
+    "name": "fbg-caring-about-hockley-9741",
+    "count": 31
+   },
+   {
+    "name": "fbg-new-beaulieu-residents-group-0734",
+    "count": 28
+   },
+   {
+    "name": "fbg-tiptree-network-6614",
+    "count": 28
+   },
+   {
+    "name": "facebook.com",
+    "count": 24
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 23
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 22
+   },
+   {
+    "name": "fbg-saffron-walden-residents-1720",
+    "count": 20
+   },
+   {
+    "name": "fbg-shoebury-community-group-1895",
+    "count": 19
+   },
+   {
+    "name": "fbg-the-original-city-of-southen-9185",
+    "count": 14
+   },
+   {
+    "name": "fbg-coggeshall-essex-4914",
+    "count": 14
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 13
+   },
+   {
+    "name": "fbg-chelmsford-community-uk-3645",
+    "count": 12
+   },
+   {
+    "name": "fbg-west-thurrock-4522",
+    "count": 12
+   },
+   {
+    "name": "fbg-braintree-hub-2264",
+    "count": 12
+   },
+   {
+    "name": "fbg-i-love-stansted-mountfitchet-0423",
+    "count": 11
+   },
+   {
+    "name": "x",
+    "count": 10
+   },
+   {
+    "name": "fbg-stanway-community-group-roup",
+    "count": 10
+   },
+   {
+    "name": "Google",
+    "count": 8
+   },
+   {
+    "name": "fbg-our-thurrock-community-1282",
+    "count": 7
+   },
+   {
+    "name": "fbg-ongar-community-group-essex-roup",
+    "count": 7
+   },
+   {
+    "name": "fbg-langdon-hills-official-group-5388",
+    "count": 6
+   },
+   {
+    "name": "fbg-wickford-chat-group-9041",
+    "count": 6
+   },
+   {
+    "name": "fbg-brentwood-community-8458",
+    "count": 5
+   },
+   {
+    "name": "fbg-kelvedon-hatch-and-the-brent-6209",
+    "count": 5
+   },
+   {
+    "name": "fbg-what-s-going-on-in-and-aroun-3633",
+    "count": 5
+   }
+  ]
+ },
+ "week": {
+  "start": "2026-11-28T04:00:00Z",
+  "end": "2026-12-05T04:00:00Z",
+  "total": {
+   "total": 4028,
+   "total_events": 9,
+   "total_utc": 4028,
+   "stats": [
+    {
+     "day": "2026-11-28",
+     "hourly": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      4,
+      12,
+      26,
+      14,
+      14,
+      7,
+      8,
+      9,
+      9,
+      4,
+      6,
+      8,
+      3,
+      8,
+      32,
+      15,
+      7
+     ],
+     "daily": 189,
+     "weekly": 4001,
+     "monthly": 1001
+    },
+    {
+     "day": "2026-11-29",
+     "hourly": [
+      16,
+      4,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      4,
+      8,
+      3,
+      13,
+      11,
+      16,
+      12,
+      31,
+      16,
+      10,
+      5,
+      9,
+      17,
+      6,
+      9
+     ],
+     "daily": 193
+    },
+    {
+     "day": "2026-11-30",
+     "hourly": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      7,
+      11,
+      7,
+      28,
+      21,
+      40,
+      93,
+      53,
+      44,
+      23,
+      31,
+      49,
+      48,
+      57,
+      55,
+      27,
+      18
+     ],
+     "daily": 619
+    },
+    {
+     "day": "2026-12-01",
+     "hourly": [
+      9,
+      5,
+      2,
+      3,
+      1,
+      2,
+      14,
+      27,
+      16,
+      19,
+      34,
+      31,
+      18,
+      12,
+      12,
+      7,
+      25,
+      25,
+      17,
+      21,
+      16,
+      13,
+      5,
+      13
+     ],
+     "daily": 347,
+     "monthly": 3027
+    },
+    {
+     "day": "2026-12-02",
+     "hourly": [
+      20,
+      4,
+      1,
+      3,
+      10,
+      1,
+      6,
+      13,
+      22,
+      22,
+      22,
+      30,
+      32,
+      46,
+      38,
+      49,
+      54,
+      45,
+      38,
+      48,
+      92,
+      98,
+      33,
+      30
+     ],
+     "daily": 757
+    },
+    {
+     "day": "2026-12-03",
+     "hourly": [
+      14,
+      3,
+      3,
+      4,
+      1,
+      7,
+      13,
+      22,
+      28,
+      28,
+      40,
+      46,
+      27,
+      48,
+      26,
+      27,
+      58,
+      44,
+      62,
+      101,
+      201,
+      154,
+      108,
+      46
+     ],
+     "daily": 1111
+    },
+    {
+     "day": "2026-12-04",
+     "hourly": [
+      22,
+      10,
+      11,
+      5,
+      6,
+      8,
+      24,
+      32,
+      56,
+      58,
+      45,
+      44,
+      44,
+      28,
+      33,
+      62,
+      43,
+      30,
+      41,
+      62,
+      43,
+      32,
+      21,
+      25
+     ],
+     "daily": 785
+    },
+    {
+     "day": "2026-12-05",
+     "hourly": [
+      8,
+      7,
+      4,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "daily": 27,
+     "weekly": 27
+    }
+   ]
+  },
+  "pages": [
+   {
+    "path": "/story/rayleigh-serious-incident-hockley-road-high-street-closed",
+    "title": "Police closed top of Rayleigh High Street after serious incident",
+    "count": 529
+   },
+   {
+    "path": "/story/broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis",
+    "title": "Broomfield trust in court this week over care of two girls who died of sepsis",
+    "count": 307
+   },
+   {
+    "path": "/story/witham-speed-checks-61-offences-one-day-viola-road-hatfield-road",
+    "title": "Witham police speed checks catch 61 offences in a single day",
+    "count": 302
+   },
+   {
+    "path": "/story/east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
+    "title": "Ambulance service covering Essex declares critical incident as 999 calls soar",
+    "count": 245
+   },
+   {
+    "path": "/",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 199
+   },
+   {
+    "path": "/story/essex-hospitals-flu-patients-nhs-england-sitrep-23-29-november",
+    "title": "Mid and South Essex hospitals have the region's most flu patients",
+    "count": 197
+   },
+   {
+    "path": "/story/m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december",
+    "title": "M11 traffic released near Epping after crash, but long delays remain",
+    "count": 125
+   },
+   {
+    "path": "/story/essex-schools-sunday-times-parent-power-2027-east-anglia",
+    "title": "Essex has 8 of East Anglia's 10 best state schools · The Seax",
+    "count": 117
+   },
+   {
+    "path": "/story/greater-essex-confirmed-spatial-development-strategy-34-areas-2029",
+    "title": "Greater Essex confirmed as one of 34 areas that must plan growth together",
+    "count": 102
+   },
+   {
+    "path": "/story/chelmsford-shire-hall-150800-heritage-lottery-grant-study",
+    "title": "Chelmsford's Shire Hall gets £150,000 lottery boost towards reopening",
+    "count": 99
+   },
+   {
+    "path": "/story/chelmsford-nelson-grove-assault-appeal",
+    "title": "Chelmsford assault: police release picture of woman they want to trace",
+    "count": 79
+   },
+   {
+    "path": "/story/chelmsford-high-street-tunde-lighthouse-family-big-sing-flash-mob",
+    "title": "Chelmsford gets Lifted as Lighthouse Family's Tunde hits the High Street · The Seax",
+    "count": 79
+   },
+   {
+    "path": "/story/essex-gcse-results-2026-every-school-analysis",
+    "title": "Half of Essex's areas lag England for GCSE results · The Seax",
+    "count": 77
+   },
+   {
+    "path": "/whats-on/christmas",
+    "title": "Christmas in Essex 2026: lights switch-ons, markets, light trails and pantos · The Seax",
+    "count": 68
+   },
+   {
+    "path": "/story/rochford-brays-lane-300-homes-approved-appeal-bellway",
+    "title": "Up to 300 homes approved on Rochford green belt after council missed deadline",
+    "count": 65
+   },
+   {
+    "path": "/story/nick-charrington-new-lord-lieutenant-of-essex",
+    "title": "Layer Marney Tower owner Nick Charrington is the King's new man in Essex",
+    "count": 65
+   },
+   {
+    "path": "/story/operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+    "title": "Vanguard security patrols to carry on for six more months · The Seax",
+    "count": 59
+   },
+   {
+    "path": "/story/essex-police-live-facial-recognition-cameras-christmas-16-dates-grays",
+    "title": "Police facial recognition cameras coming to 8 Essex towns before Christmas",
+    "count": 57
+   },
+   {
+    "path": "/story/lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera",
+    "title": "Norway's oil fund agrees to buy Lakeside in £1bn deal · The Seax",
+    "count": 51
+   },
+   {
+    "path": "/story/southend-three-shells-lagoon-800k-removal-scrutiny-call-in",
+    "title": "Southend's Three Shells Lagoon WILL be removed after challenge fails",
+    "count": 38
+   },
+   {
+    "path": "/story/epping-station-road-pedestrian-hospital-car-collision",
+    "title": "Pedestrian taken to hospital after being hit by car in Epping",
+    "count": 38
+   },
+   {
+    "path": "/story/brentwood-scott-allaker-champagne-thief-banned-bp-garages-essex",
+    "title": "Brentwood champagne thief banned from every BP garage in Essex",
+    "count": 30
+   },
+   {
+    "path": "/story/colchester-united-moses-sesay-alleged-racist-abuse-grimsby-fans-removed",
+    "title": "Colchester players in confrontation with Grimsby fans after racism row",
+    "count": 30
+   },
+   {
+    "path": "/story/billericay-greens-farm-lane-310-homes-inquiry-opens",
+    "title": "Billericay green belt inquiry into 310 Greens Farm Lane homes opens today",
+    "count": 30
+   },
+   {
+    "path": "/story/purleigh-crash-henry-barnes-admits-causing-death-dangerous-driving",
+    "title": "Purleigh crash: Brentwood driver admits causing passenger's death",
+    "count": 28
+   },
+   {
+    "path": "/story/c2c-best-in-britain-to-not-good-enough-investigation",
+    "title": "From best in Britain to below standard: what's going wrong at c2c · The Seax",
+    "count": 28
+   },
+   {
+    "path": "/story/new-forest-a35-crash-baby-two-adults-die-colchester-manningtree-men-arrested",
+    "title": "Colchester and Manningtree men arrested after baby and two adults die in crash · The Seax",
+    "count": 26
+   },
+   {
+    "path": "/story/essex-highways-winter-ready-55-gritters-21-new-salt-barns-stocked",
+    "title": "Essex gritters ready for winter as 21 new lorries join the fleet",
+    "count": 26
+   },
+   {
+    "path": "/story/essex-county-council-potholes-highways-repairs-in-house-april-2027",
+    "title": "Essex County Council to run pothole repairs itself when contract ends",
+    "count": 26
+   },
+   {
+    "path": "/story/harlow-latton-priory-1340-homes-appeal-inquiry-opens",
+    "title": "Latton Priory inquiry to decide fate of 1,340 homes near Harlow · The Seax",
+    "count": 26
+   },
+   {
+    "path": "/story/esneft-critical-incident-stepped-down-colchester-ipswich-hospitals",
+    "title": "Colchester Hospital's trust ends critical incident but warns of pressure",
+    "count": 25
+   },
+   {
+    "path": "/story/southend-former-mayor-david-norman-mbe-dies-tributes",
+    "title": "Tributes to former Southend mayor David Norman, a 'giant' of city politics · The Seax",
+    "count": 25
+   },
+   {
+    "path": "/story/east-tilbury-shed-fire-tumble-dryer-family-cannot-return-home",
+    "title": "Family can't return home after tumble dryer fire in East Tilbury · The Seax",
+    "count": 25
+   },
+   {
+    "path": "/story/wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+    "title": "Home Office seeks urgent powers to keep Wethersfield asylum site beyond 2027 · The Seax",
+    "count": 24
+   },
+   {
+    "path": "/story/basildon-hospital-gas-and-air-suspended-maternity-staff-safety",
+    "title": "Basildon Hospital suspends gas and air on its maternity unit · The Seax",
+    "count": 22
+   },
+   {
+    "path": "/story/essex-postal-voters-renew-31-january-2027-deadline",
+    "title": "Some Essex voters must reapply by 31 January to keep their postal vote",
+    "count": 21
+   },
+   {
+    "path": "/story/brentwood-doddinghurst-road-speed-checks-pcsos",
+    "title": "Police run speed checks on Brentwood's Doddinghurst Road after complaints · The Seax",
+    "count": 21
+   },
+   {
+    "path": "/story/ryanair-stansted-december-routes-vigo-madeira-linz-klagenfurt-cut",
+    "title": "Ryanair drops six Stansted routes from its December timetable · The Seax",
+    "count": 20
+   },
+   {
+    "path": "/story/chelmsford-baddow-road-texaco-sign-diesel-389-9p",
+    "title": "'Blimey': Chelmsford forecourt sign puts diesel at 389.9p a litre · The Seax",
+    "count": 20
+   },
+   {
+    "path": "/story/bishop-timothy-menezes-installed-brentwood-cathedral",
+    "title": "Brentwood Cathedral welcomes Timothy Menezes as eighth Catholic bishop · The Seax",
+    "count": 19
+   },
+   {
+    "path": "/story/a12-marks-tey-easthorpe-passat-tree-crash-driver-seriously-injured",
+    "title": "Driver seriously hurt after car hits tree on A12 near Marks Tey",
+    "count": 18
+   },
+   {
+    "path": "/whats-on",
+    "title": "What's on in Essex this weekend and beyond · The Seax",
+    "count": 16
+   },
+   {
+    "path": "/story/clacton-seafront-mural-flipping-zombies-marine-parade-micro-venue",
+    "title": "Clacton seafront gets giant seagull mural as new arts venue takes shape",
+    "count": 15
+   },
+   {
+    "path": "/story/shenfield-priests-lane-97-homes-appeal-costs-brentwood-council",
+    "title": "Brentwood Council must pay Cala's costs after losing Priests Lane appeal · The Seax",
+    "count": 15
+   },
+   {
+    "path": "/story/essex-illuminated-christmas-tractor-run-writtle-5-december",
+    "title": "Lit-up tractors roll out from Writtle for Christmas charity run tomorrow · The Seax",
+    "count": 13
+   },
+   {
+    "path": "/story/southend-southchurch-library-new-build-existing-site-scrutiny",
+    "title": "Councillors back new library for Southchurch on existing site · The Seax",
+    "count": 13
+   },
+   {
+    "path": "/story/harlow-council-special-meeting-vote-asylum-private-rented-homes",
+    "title": "Harlow councillors to vote on fighting asylum homes plan at special meeting · The Seax",
+    "count": 12
+   },
+   {
+    "path": "/story/south-woodham-ferrers-marsh-farm-lumina-light-trail-competition-family-ticket",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 12
+   },
+   {
+    "path": "/story/essex-police-responsible-retailer-knife-scheme-test-purchases",
+    "title": "Police cadets test Essex shops on knife sales to young people",
+    "count": 11
+   },
+   {
+    "path": "/story/colchester-council-cabinet-leisure-world-budget-gap-december",
+    "title": "Colchester cabinet weighs Leisure World plans as budget gap grows · The Seax",
+    "count": 11
+   }
+  ],
+  "referrers": [
+   {
+    "name": "facebook.com",
+    "count": 654
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 408
+   },
+   {
+    "name": "(direct or unknown)",
+    "count": 396
+   },
+   {
+    "name": "fbg-eastwood-and-st-laurence-ess-1118",
+    "count": 271
+   },
+   {
+    "name": "fbg-essex-uk-community-2437",
+    "count": 201
+   },
+   {
+    "name": "fbg-caring-about-hockley-9741",
+    "count": 190
+   },
+   {
+    "name": "fbg-brentwood-locals-uk-5482",
+    "count": 172
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 169
+   },
+   {
+    "name": "fbg-langdon-hills-official-group-5388",
+    "count": 162
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 113
+   },
+   {
+    "name": "x",
+    "count": 72
+   },
+   {
+    "name": "fbg-saffron-walden-residents-1720",
+    "count": 71
+   },
+   {
+    "name": "Google",
+    "count": 65
+   },
+   {
+    "name": "fbg-little-thurrock-community-fo-2316",
+    "count": 55
+   },
+   {
+    "name": "fbg-rayne-essex-ssex",
+    "count": 49
+   },
+   {
+    "name": "fbg-tiptree-network-6614",
+    "count": 49
+   },
+   {
+    "name": "fbg-shoebury-community-group-1895",
+    "count": 45
+   },
+   {
+    "name": "fbg-ongar-community-group-essex-roup",
+    "count": 43
+   },
+   {
+    "name": "fbg-new-beaulieu-residents-group-0734",
+    "count": 43
+   },
+   {
+    "name": "fbg-stanway-community-group-roup",
+    "count": 40
+   },
+   {
+    "name": "fbg-we-love-leigh-on-sea-nsea",
+    "count": 32
+   },
+   {
+    "name": "fbg-coggeshall-essex-4914",
+    "count": 26
+   },
+   {
+    "name": "fbg-the-original-city-of-southen-9185",
+    "count": 24
+   },
+   {
+    "name": "fbg-i-love-stansted-mountfitchet-0423",
+    "count": 24
+   },
+   {
+    "name": "t.co",
+    "count": 22
+   },
+   {
+    "name": "fbg-benfleet-watch-7827",
+    "count": 22
+   },
+   {
+    "name": "fbg-our-thurrock-community-1282",
+    "count": 21
+   },
+   {
+    "name": "fbg-west-thurrock-4522",
+    "count": 21
+   },
+   {
+    "name": "fbg-wickford-chat-group-9041",
+    "count": 21
+   },
+   {
+    "name": "fbg-kelvedon-hatch-and-the-brent-6209",
+    "count": 20
+   }
+  ]
+ }
+}
