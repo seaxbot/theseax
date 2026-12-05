@@ -1,200 +1,632 @@
 [
-{
-"kind": "links",
-"name": "Police, Fire and Crime Commissioner for Essex",
-"url": "https://www.essex.pfcc.police.uk/news/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Mid and South Essex NHS Foundation Trust",
-"url": "https://www.mse.nhs.uk/latest-news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Essex & Suffolk Water",
-"url": "https://www.eswater.co.uk/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Cadent gas works",
-"url": "https://cadentgas.com/news-media/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Eastlight Community Homes",
-"url": "https://www.eastlighthomes.co.uk/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Estuary Housing Association",
-"url": "https://www.estuary.co.uk/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "EEAST newsroom",
-"url": "https://www.eastamb.nhs.uk/newsroom",
-"raw": true
-},
-{
-"kind": "links",
-"name": "EEAST news",
-"url": "https://www.eastamb.nhs.uk/about-us/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Your Say Southend",
-"url": "https://yoursay.southend.gov.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Solicitors Disciplinary Tribunal",
-"url": "https://www.solicitorstribunal.org.uk/judgments/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "DP World London Gateway",
-"url": "https://www.dpworld.com/london-gateway/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Essex Highways",
-"url": "https://www.essexhighways.org/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "c2c",
-"url": "https://www.c2c-online.co.uk/media-centre/latest-news/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "ORR",
-"url": "https://www.orr.gov.uk/search-news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "ONR",
-"url": "https://www.onr.org.uk/news/all-news/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "ARU",
-"url": "https://www.aru.ac.uk/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Harlow College",
-"url": "https://www.harlow-college.ac.uk/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Uttlesford",
-"url": "https://www.uttlesford.gov.uk/article/4812/News",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Basildon",
-"url": "https://www.basildon.gov.uk/article/1/News",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Southend SEH",
-"url": "https://www.southessexhomes.co.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "CHP",
-"url": "https://www.chp.org.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "NELFT",
-"url": "https://www.nelft.nhs.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Lampard",
-"url": "https://lampardinquiry.org.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Healthwatch Essex",
-"url": "https://healthwatchessex.org.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "St Helena",
-"url": "https://www.sthelena.org.uk/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Essex Chambers",
-"url": "https://www.essexchambers.co.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Chelmsford College",
-"url": "https://www.chelmsford.ac.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Braintree Town",
-"url": "https://www.braintreetownfc.org.uk/news",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Essex Senior League",
-"url": "https://www.essexseniorleague.co.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Loughton TC",
-"url": "https://www.loughton-tc.gov.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Canvey TC",
-"url": "https://www.canveyisland-tc.gov.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "West Mersea TC",
-"url": "https://www.westmersea-tc.gov.uk/",
-"raw": true
-},
-{
-"kind": "links",
-"name": "Diocese of Chelmsford",
-"url": "https://www.chelmsford.anglican.org/news",
-"raw": true
-}
+ {
+  "kind": "site",
+  "name": "Farleigh Hospice",
+  "url": "https://www.farleighhospice.org"
+ },
+ {
+  "kind": "site",
+  "name": "St Clare Hospice",
+  "url": "https://stclarehospice.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Saint Francis Hospice",
+  "url": "https://www.sfh.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "St Helena Hospice",
+  "url": "https://www.sthelena.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Age UK Essex",
+  "url": "https://www.ageuk.org.uk/essex/"
+ },
+ {
+  "kind": "site",
+  "name": "Healthwatch Essex",
+  "url": "https://healthwatchessex.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Healthwatch Thurrock",
+  "url": "https://www.healthwatchthurrock.org"
+ },
+ {
+  "kind": "site",
+  "name": "Citizens Advice Essex",
+  "url": "https://www.citizensadviceessex.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex FA",
+  "url": "https://www.essexfa.com"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Rugby",
+  "url": "https://www.essexrfu.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Braintree Town FC",
+  "url": "https://www.braintreetownfc.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Maldon & Tiptree FC",
+  "url": "https://www.maldontiptreefc.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Aveley FC",
+  "url": "https://www.aveleyfc.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Bowers & Pitsea FC",
+  "url": "https://www.bowersandpitseafc.com"
+ },
+ {
+  "kind": "site",
+  "name": "Canvey Island FC",
+  "url": "https://www.canveyislandfc.com"
+ },
+ {
+  "kind": "site",
+  "name": "Heybridge Swifts",
+  "url": "https://www.heybridgeswifts.com"
+ },
+ {
+  "kind": "site",
+  "name": "Chelmsford Chieftains",
+  "url": "https://www.chelmsfordchieftains.com"
+ },
+ {
+  "kind": "site",
+  "name": "Colchester Rugby",
+  "url": "https://www.colchesterrfc.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Chelmsford Rugby",
+  "url": "https://www.chelmsfordrfc.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Mercury Theatre Colchester",
+  "url": "https://www.mercurytheatre.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Southend Theatres",
+  "url": "https://www.trafalgartickets.com/southend-theatres"
+ },
+ {
+  "kind": "site",
+  "name": "Chelmsford Theatre",
+  "url": "https://www.chelmsfordtheatre.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Thameside Theatre",
+  "url": "https://www.thameside-theatre.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Focal Point Gallery",
+  "url": "https://www.fpg.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Book Festival",
+  "url": "https://essexbookfestival.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Colchester Arts Centre",
+  "url": "https://www.colchesterartscentre.com"
+ },
+ {
+  "kind": "site",
+  "name": "Diocese of Chelmsford",
+  "url": "https://www.chelmsford.anglican.org"
+ },
+ {
+  "kind": "site",
+  "name": "Diocese of Brentwood",
+  "url": "https://www.dioceseofbrentwood.net"
+ },
+ {
+  "kind": "site",
+  "name": "Chelmsford Cathedral",
+  "url": "https://www.chelmsfordcathedral.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Chambers of Commerce",
+  "url": "https://www.essexchambers.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "FSB East of England",
+  "url": "https://www.fsb.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Port of Tilbury (Forth Ports)",
+  "url": "https://www.forthports.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "DP World UK",
+  "url": "https://www.dpworld.com/united-kingdom"
+ },
+ {
+  "kind": "site",
+  "name": "Greater Anglia newsroom",
+  "url": "https://www.greateranglia.co.uk/about-us/news-desk"
+ },
+ {
+  "kind": "site",
+  "name": "National Highways press",
+  "url": "https://nationalhighways.co.uk/press/"
+ },
+ {
+  "kind": "site",
+  "name": "Lower Thames Crossing",
+  "url": "https://nationalhighways.co.uk/our-roads/lower-thames-crossing/"
+ },
+ {
+  "kind": "site",
+  "name": "National Grid Norwich to Tilbury",
+  "url": "https://www.nationalgrid.com/electricity-transmission/network-and-infrastructure/infrastructure-projects/norwich-to-tilbury"
+ },
+ {
+  "kind": "site",
+  "name": "UK Power Networks news",
+  "url": "https://www.ukpowernetworks.co.uk/news"
+ },
+ {
+  "kind": "site",
+  "name": "Anglian Water newsroom",
+  "url": "https://www.anglianwater.co.uk/news/"
+ },
+ {
+  "kind": "site",
+  "name": "Affinity Water news",
+  "url": "https://www.affinitywater.co.uk/news"
+ },
+ {
+  "kind": "site",
+  "name": "Essex PFCC",
+  "url": "https://www.essex.pfcc.police.uk"
+ },
+ {
+  "kind": "site",
+  "name": "East of England Ambulance",
+  "url": "https://www.eastamb.nhs.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Mid and South Essex NHS FT",
+  "url": "https://www.mse.nhs.uk"
+ },
+ {
+  "kind": "site",
+  "name": "NELFT",
+  "url": "https://www.nelft.nhs.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Hertfordshire and West Essex ICB",
+  "url": "https://www.hertsandwestessex.ics.nhs.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Suffolk and North East Essex ICB",
+  "url": "https://suffolkandnortheastessex.icb.nhs.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Climate Action Commission",
+  "url": "https://www.essexclimate.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "CPRE Essex",
+  "url": "https://www.cpreessex.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "NFU East",
+  "url": "https://www.nfuonline.com/regions/east/"
+ },
+ {
+  "kind": "site",
+  "name": "RSPB",
+  "url": "https://www.rspb.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "RHS Hyde Hall",
+  "url": "https://www.rhs.org.uk/gardens/hyde-hall"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Police Museum",
+  "url": "https://www.essexpolicemuseum.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Unite East",
+  "url": "https://www.unitetheunion.org"
+ },
+ {
+  "kind": "site",
+  "name": "GMB London",
+  "url": "https://www.gmblondon.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "NEU",
+  "url": "https://neu.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Chelmer Housing Partnership",
+  "url": "https://www.chp.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Eastlight Community Homes",
+  "url": "https://www.eastlighthomes.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Estuary Housing",
+  "url": "https://www.estuary.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Peabody",
+  "url": "https://www.peabody.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "USP College",
+  "url": "https://www.uspcollege.ac.uk"
+ },
+ {
+  "kind": "site",
+  "name": "New City College",
+  "url": "https://www.ncclondon.ac.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Writtle (ARU Writtle)",
+  "url": "https://www.writtle.ac.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Advertising Standards Authority rulings",
+  "url": "https://www.asa.org.uk/codes-and-rulings/rulings.html"
+ },
+ {
+  "kind": "site",
+  "name": "ICO enforcement",
+  "url": "https://ico.org.uk/action-weve-taken/enforcement/"
+ },
+ {
+  "kind": "site",
+  "name": "Gambling Commission",
+  "url": "https://www.gamblingcommission.gov.uk/news"
+ },
+ {
+  "kind": "site",
+  "name": "Ofcom",
+  "url": "https://www.ofcom.org.uk/news-and-updates"
+ },
+ {
+  "kind": "site",
+  "name": "Ofwat",
+  "url": "https://www.ofwat.gov.uk"
+ },
+ {
+  "kind": "site",
+  "name": "MPTS doctors tribunals",
+  "url": "https://www.mpts-uk.org"
+ },
+ {
+  "kind": "site",
+  "name": "HCPC hearings",
+  "url": "https://www.hcpts-uk.org"
+ },
+ {
+  "kind": "site",
+  "name": "Social Work England",
+  "url": "https://www.socialworkengland.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "General Dental Council hearings",
+  "url": "https://www.dentalhearings.org"
+ },
+ {
+  "kind": "site",
+  "name": "General Pharmaceutical Council",
+  "url": "https://www.pharmacyregulation.org"
+ },
+ {
+  "kind": "site",
+  "name": "Bar Tribunals",
+  "url": "https://www.tbtas.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Parliament committees news",
+  "url": "https://committees.parliament.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Electoral Commission",
+  "url": "https://www.electoralcommission.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Local Government Boundary Commission",
+  "url": "https://www.lgbce.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Planning Inspectorate NSIP",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Historic England news",
+  "url": "https://historicengland.org.uk/whats-new/news/"
+ },
+ {
+  "kind": "site",
+  "name": "National Trust East",
+  "url": "https://www.nationaltrust.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Arts Council England",
+  "url": "https://www.artscouncil.org.uk/news"
+ },
+ {
+  "kind": "site",
+  "name": "National Lottery Community Fund",
+  "url": "https://www.tnlcommunityfund.org.uk/news"
+ },
+ {
+  "kind": "site",
+  "name": "Canal & River Trust",
+  "url": "https://canalrivertrust.org.uk/news-and-views"
+ },
+ {
+  "kind": "site",
+  "name": "Port of London Authority",
+  "url": "https://pla.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "RNLI news",
+  "url": "https://rnli.org/news-and-media"
+ },
+ {
+  "kind": "site",
+  "name": "Trinity House",
+  "url": "https://www.trinityhouse.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Search and Rescue",
+  "url": "https://www.essexsearchandrescue.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Tiptree (Wilkin & Sons)",
+  "url": "https://www.tiptree.com"
+ },
+ {
+  "kind": "site",
+  "name": "Ford UK media",
+  "url": "https://media.ford.com/content/fordmedia/feu/gb/en.html"
+ },
+ {
+  "kind": "site",
+  "name": "Leonardo UK",
+  "url": "https://uk.leonardo.com"
+ },
+ {
+  "kind": "site",
+  "name": "Teledyne e2v",
+  "url": "https://www.teledyne-e2v.com"
+ },
+ {
+  "kind": "site",
+  "name": "Amazon UK news",
+  "url": "https://www.aboutamazon.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Pride",
+  "url": "https://www.essexpride.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Visit Essex",
+  "url": "https://www.visitessex.com"
+ },
+ {
+  "kind": "site",
+  "name": "Jaywick Sands Happy Club",
+  "url": "https://www.jaywicksandshappyclub.co.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Chelmsford City Racecourse",
+  "url": "https://www.chelmsfordcityracecourse.com"
+ },
+ {
+  "kind": "site",
+  "name": "Colchester Garrison (Army)",
+  "url": "https://www.army.mod.uk/news/"
+ },
+ {
+  "kind": "site",
+  "name": "TfL press",
+  "url": "https://tfl.gov.uk/info-for/media/press-releases"
+ },
+ {
+  "kind": "site",
+  "name": "Thames Estuary Growth Board",
+  "url": "https://thamesestuary.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Developers Group",
+  "url": "https://www.housingessex.org"
+ },
+ {
+  "kind": "site",
+  "name": "Transport for the South East",
+  "url": "https://transportforthesoutheast.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Braintree Village",
+  "url": "https://www.braintree-village.com"
+ },
+ {
+  "kind": "site",
+  "name": "Lakeside",
+  "url": "https://lakeside-shopping.com"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Fire Brigades Union",
+  "url": "https://www.fbu.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Reform UK Essex",
+  "url": "https://www.reformparty.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Liberal Democrats",
+  "url": "https://www.essexlibdems.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Green Party",
+  "url": "https://essex.greenparty.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Southend Labour",
+  "url": "https://www.southendlabour.org.uk"
+ },
+ {
+  "kind": "site",
+  "name": "Essex Conservatives",
+  "url": "https://www.essexconservatives.com"
+ },
+ {
+  "kind": "feed",
+  "name": "London Gazette: notices mentioning Essex",
+  "url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Essex&results-page-size=50"
+ },
+ {
+  "kind": "feed",
+  "name": "London Gazette: insolvency notices Essex",
+  "url": "https://www.thegazette.co.uk/insolvency/notice/data.feed?text=Essex&results-page-size=50"
+ },
+ {
+  "kind": "feed",
+  "name": "London Gazette: Chelmsford",
+  "url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Chelmsford&results-page-size=30"
+ },
+ {
+  "kind": "feed",
+  "name": "London Gazette: Southend",
+  "url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Southend&results-page-size=30"
+ },
+ {
+  "kind": "feed",
+  "name": "London Gazette: Colchester",
+  "url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Colchester&results-page-size=30"
+ },
+ {
+  "kind": "feed",
+  "name": "National Highways East unplanned events",
+  "url": "https://m.highwaysengland.co.uk/feeds/rss/UnplannedEvents/East.xml"
+ },
+ {
+  "kind": "feed",
+  "name": "Food Standards Agency alerts",
+  "url": "https://www.food.gov.uk/rss-feed/alerts"
+ },
+ {
+  "kind": "feed",
+  "name": "Charity Commission inquiries",
+  "url": "https://www.gov.uk/government/organisations/charity-commission.atom"
+ },
+ {
+  "kind": "feed",
+  "name": "Ofsted",
+  "url": "https://www.gov.uk/government/organisations/ofsted.atom"
+ },
+ {
+  "kind": "feed",
+  "name": "Planning Inspectorate",
+  "url": "https://www.gov.uk/government/organisations/planning-inspectorate.atom"
+ },
+ {
+  "kind": "feed",
+  "name": "Insolvency Service",
+  "url": "https://www.gov.uk/government/organisations/insolvency-service.atom"
+ },
+ {
+  "kind": "feed",
+  "name": "Serious Fraud Office",
+  "url": "https://www.gov.uk/government/organisations/serious-fraud-office.atom"
+ },
+ {
+  "kind": "feed",
+  "name": "HM Revenue & Customs",
+  "url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom"
+ },
+ {
+  "kind": "feed",
+  "name": "Environment Agency",
+  "url": "https://www.gov.uk/government/organisations/environment-agency.atom"
+ },
+ {
+  "kind": "feed",
+  "name": "Driver and Vehicle Standards Agency",
+  "url": "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency.atom"
+ },
+ {
+  "kind": "feed",
+  "name": "Trading Standards (National)",
+  "url": "https://www.nationaltradingstandards.uk/feed/"
+ },
+ {
+  "kind": "feed",
+  "name": "UK Parliament petitions",
+  "url": "https://petition.parliament.uk/petitions.atom?state=open"
+ },
+ {
+  "kind": "feed",
+  "name": "Reddit Essex",
+  "url": "https://old.reddit.com/r/essex/new/.rss"
+ }
 ]
