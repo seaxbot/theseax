@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Council meeting video desk collector (owner's request, 5 Dec 2026).
 
+YouTube recordings are only LISTED here (queue.json): YouTube refuses downloads from GitHub's servers, so the desk
+reads their captions in the owner's browser. Public-i webcasts (Southend, Thurrock, Epping Forest) are transcribed here.
+
 Finds new recordings of Essex council meetings (YouTube channels and Public-i webcast portals, list in
 tools/councilvideo/sources.json), turns each into a timestamped transcript and saves it to the branch
 "councilvideo-data" for the council video desk (ops/councilvideo.md), which reads them and emails the owner the
@@ -79,7 +82,8 @@ def publici_list(src):
         for m in re.finditer(r'href="([^"]*?/core/portal/webcast_interactive/(\d+))"[^>]*>(.*?)</a>', x, re.S):
             title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(3))).strip()
             if title and not any(o["id"] == "pi" + m.group(2) for o in out):
-                href = m.group(1) if m.group(1).startswith("http") else base + m.group(1)
+                href = m.group(1)
+                href = "https:" + href if href.startswith("//") else href if href.startswith("http") else base + href
                 out.append({"id": "pi" + m.group(2), "title": html.unescape(title)[:160], "published": "", "url": href, "publici": True})
         if out:
             break
@@ -188,7 +192,7 @@ def main():
     state = json.load(open(OUT + "/state.json")) if os.path.exists(OUT + "/state.json") else {"done": {}, "tries": {}}
     index = json.load(open(OUT + "/index.json")) if os.path.exists(OUT + "/index.json") else []
     sources = json.load(open(HERE + "/sources.json"))
-    status, cands = {"at": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "sources": []}, []
+    status, cands, queue = {"at": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "sources": []}, [], []
     for i, src in enumerate(sources):
         vids = youtube_list(src) if src["type"] == "youtube" else publici_list(src)
         keep = []
@@ -205,7 +209,10 @@ def main():
             keep.append(v)
         status["sources"].append({"name": src["name"], "type": src["type"], "found": len(vids), "new": len(keep)})
         log(f"{src['name']} ({src['type']}): {len(vids)} listed, {len(keep)} new meeting recordings")
-        cands += keep[:3]
+        if src["type"] == "youtube":   # YouTube refuses GitHub's servers (tested 5 Dec 2026): the desk reads these in the owner's browser
+            queue += [{k: v[k] for k in ("id", "title", "url", "published", "council", "councilName")} for v in keep]
+        else:
+            cands += keep[:3]
     cands.sort(key=lambda v: (v["published"] or "9", -v["order"]), reverse=True)
     made, notes = 0, []
     for v in cands:
@@ -239,6 +246,8 @@ def main():
             pass
     index = index[:80]
     status.update(made=made, notes=notes[:30], seconds=int(time.time() - T0))
+    queue.sort(key=lambda v: v["published"], reverse=True)
+    json.dump(queue, open(OUT + "/queue.json", "w"), indent=1)
     json.dump(index, open(OUT + "/index.json", "w"), indent=1)
     json.dump(state, open(OUT + "/state.json", "w"))
     json.dump(status, open(OUT + "/status.json", "w"), indent=1)
