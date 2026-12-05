@@ -69,14 +69,23 @@ PERSON_CASE_RX = re.compile(r"\b(arrest\w*|charged with|has been charged|was cha
                             r"sentenc\w+|convict\w+|guilty|murder\w*|manslaughter|stabb\w+|rape[sd]?|raping|sexual\w*|inquest|coroner|misconduct|indecent|grooming)\b", re.I)
 
 
+# OWNER HOLD (5 Dec 2026): never publish anything about these people automatically. The owner decides each one himself
+# and publishes with --legal-ok <id>. Terrence Hill, Harlow: complaint from a member of the public, story taken down.
+OWNER_HOLD_RX = re.compile(r"\bTerrence\s+Hill\b|\bTerry\s+Hill\b", re.I)
+
+
 def in_scope(it, sec):
     """A story about a person's alleged or proven offence, a court case or an inquest (not every police or council item)."""
+    if OWNER_HOLD_RX.search(text_of(it) + " " + str(it.get("headline") or "") + " " + str(it.get("summary") or "")):
+        return True
     head = str(it.get("headline") or "") + " " + str(it.get("summary") or "")
     return bool(PERSON_CASE_RX.search(head)) or (sec == "courts" and bool(PERSON_CASE_RX.search(text_of(it))))
 
 
 def problems(it, sec):
     t = text_of(it); out = []
+    if OWNER_HOLD_RX.search(t + " " + str(it.get("headline") or "") + " " + str(it.get("summary") or "")):
+        out.append("OWNER HOLD: this person is on the owner's do-not-auto-publish list (5 Dec 2026). Send the story to James as a summary; only he can approve it")
     official = is_official(it)
     has_body = any(str(p).strip() for p in (it.get("body") or []))
     if not official and not has_body:

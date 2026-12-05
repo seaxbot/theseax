@@ -177,3 +177,4 @@ recorded as handled, and anything left for the next run.
 
 
 EMAIL SIGN-OFF (owner, 4 Dec 2026): never put the owner's name (James Harrod) on any email The Seax sends. Sign every email "The Seax", with news@theseax.com and theseax.com underneath.
+- OWNER HOLD (5 Dec 2026): Terrence Hill, Harlow. Do not publish or reply about him without James. See ops/newsroom.md.
