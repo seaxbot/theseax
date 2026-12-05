@@ -1,24 +1,22 @@
-# Extra police in Uttlesford over planned hare coursing event today
+# Extra police sent to Uttlesford over planned hare coursing event
 
-**Essex Police says it has information that an organised hare coursing event is planned in Uttlesford today, Friday 4 December, and is putting extra officers out.**
+**Essex Police said it had information that an organised hare coursing event was planned in Uttlesford on Friday 4 December. It put extra officers out.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Uttlesford, Essex, England. Published: Thursday 3 December 2026, 15:40 (UK time). Section: News. Topic: Crime.
 
 ## Key points
 
-- Uniformed and plain-clothes officers will patrol the area
+- Uniformed and plain-clothes officers patrolled the district
 - Farmers and landowners are asked to report anything suspicious
 - Call 999 if hare coursing is happening
 
 ## The story
 
-Police say they are aware of information suggesting an organised hare coursing event is planned in Uttlesford today, Friday 4 December.
+Police put extra officers into Uttlesford on Friday 4 December after receiving information that an organised hare coursing event was planned there.
 
-Essex Police's Uttlesford team said an appropriate policing plan was in place, with extra uniformed and plain-clothes officers across the area, supported by other specialist police teams.
+Essex Police's Uttlesford team said an appropriate policing plan was in place, with extra uniformed and plain-clothes officers across the district, supported by other specialist police teams.
 
 The force warned anyone thinking of taking part that officers would be actively looking for hare coursing and related offending, and would take action where offences were found.
-
-Hare coursing, where dogs are used to chase and kill hares, has been illegal since 2005. It often involves trespass and damage to farmland.
 
 ## Sources
 
