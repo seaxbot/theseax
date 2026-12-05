@@ -162,3 +162,20 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .interested ol.mostread{list-style:none;margin:0;padding:0;counter-reset:mr}
 .interested ol.mostread li{display:flex;gap:12px;align-items:baseline;counter-increment:mr}
 .interested ol.mostread li::before{content:counter(mr);font:800 22px/1 var(--head);color:var(--red);min-width:18px}
+
+/* Reading polish (owner, 5 Dec 2026: "new touches to improve the visuals ... while maintaining the integrity and design") */
+h1,h2.bsub,.interested li b{text-wrap:balance}
+article p{text-wrap:pretty}
+::selection{background:#f1d489;color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:3px}
+article .points{list-style:none;padding:16px 18px 9px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px}
+article .points li{position:relative;padding-left:20px}
+article .points li::before{content:"";position:absolute;left:0;top:.66em;width:7px;height:7px;border-radius:50%;background:var(--red)}
+article h2.bsub::before{content:"";display:block;width:44px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:10px}
+article .stock img{box-shadow:0 1px 0 var(--line),0 10px 24px -18px rgba(14,27,48,.45)}
+@supports (animation-timeline:scroll()){
+  body::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:linear-gradient(90deg,var(--red),var(--gold));transform-origin:0 50%;transform:scaleX(0);animation:readbar linear both;animation-timeline:scroll(root)}
+  @keyframes readbar{to{transform:scaleX(1)}}
+}
+@media (prefers-reduced-motion:reduce){body::before{display:none}}
+@media print{.mast,nav,.share,.interested,.foot,.nl,aside,.readfull .go,body::before{display:none!important}body{background:#fff;font-size:12pt}.wrap{max-width:none;padding:0}a{text-decoration:none}}
