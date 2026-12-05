@@ -2,7 +2,7 @@
 
 **The U's face a side from the division above in the second round. Danny Cowley will be without a suspended defender.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Saturday 5 December 2026, 07:11 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Saturday 5 December 2026, 07:11 (UK time). Section: News. Topic: Football.
 
 ## Key points
 
