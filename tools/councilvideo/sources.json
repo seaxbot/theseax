@@ -1,0 +1,21 @@
+[
+ {"council": "essex", "name": "Essex County Council", "type": "youtube", "channel": "UCOOP9vKq82ogpyG1gtCnyHQ", "all": true},
+ {"council": "southend", "name": "Southend-on-Sea City Council", "type": "publici", "portal": "https://southend.public-i.tv"},
+ {"council": "southend", "name": "Southend-on-Sea City Council", "type": "youtube", "channel": "UCCmBt9YXqYl98TLsWS_Vd7A"},
+ {"council": "chelmsford", "name": "Chelmsford City Council", "type": "youtube", "channel": "UCMOOXKTRSUlqGW5n6t8_T2Q"},
+ {"council": "thurrock", "name": "Thurrock Council", "type": "youtube", "channel": "UC22YNA_SNXJkf8mSzOhmckg"},
+ {"council": "thurrock", "name": "Thurrock Council", "type": "publici", "portal": "https://thurrock.public-i.tv"},
+ {"council": "basildon", "name": "Basildon Council", "type": "youtube", "channel": "UC7xKT3KWidJiiaxT60fMHsg"},
+ {"council": "brentwood", "name": "Brentwood Borough Council", "type": "youtube", "channel": "UCK6nXVaYbWqI1Vry1cKdXNw"},
+ {"council": "braintree", "name": "Braintree District Council", "type": "youtube", "channel": "UCwX0X9mAHKp42SA1QOB6qjQ", "all": true},
+ {"council": "colchester", "name": "Colchester City Council", "type": "youtube", "channel": "UCs_aYI3zV0sjYWcjCFYZ46g"},
+ {"council": "harlow", "name": "Harlow Council", "type": "youtube", "channel": "UCrVT7iWru7Oe9EfABW4f7yQ"},
+ {"council": "harlow", "name": "Harlow Council", "type": "youtube", "channel": "UCevZgwvuc8bHO2EAB_8Kalw"},
+ {"council": "maldon", "name": "Maldon District Council", "type": "youtube", "channel": "UCWKn8R24ZTbD3eaEJtq6bYw"},
+ {"council": "rochford", "name": "Rochford District Council", "type": "youtube", "channel": "UCkj-MWRVKGV5Dm7b3gI60Eg"},
+ {"council": "tendring", "name": "Tendring District Council", "type": "youtube", "channel": "UC8d4Nph4wRieUrls0AWDnpQ"},
+ {"council": "uttlesford", "name": "Uttlesford District Council", "type": "youtube", "channel": "UCDYlgTS2t-ro9zctui-BoiA"},
+ {"council": "pfcc", "name": "Essex Police, Fire and Crime Commissioner", "type": "youtube", "channel": "UCbhuFJ606fdChXOHgbm4OGA"},
+ {"council": "epping", "name": "Epping Forest District Council", "type": "publici", "portal": "https://eppingforestdc.public-i.tv"},
+ {"council": "castlepoint", "name": "Castle Point Borough Council", "type": "publici", "portal": "https://castlepoint.public-i.tv"}
+]
