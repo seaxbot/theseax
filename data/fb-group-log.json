@@ -5066,8 +5066,8 @@
    "s": "colchester-operation-vanguard-rival-protests-peaceful",
    "t": 1796498001180,
    "h": "Peaceful protests split Colchester over Operation Vanguard",
-   "result": "pending",
-   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Colchester), 10 of 11. Cleared when its 2 Dec ambulance post was approved at about 18:54; top feed posts not ours. Submitted to group admins for approval (my_pending_content 1)."
+   "result": "live",
+   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Colchester), 10 of 11. Cleared when its 2 Dec ambulance post was approved at about 18:54; top feed posts not ours. Submitted to group admins for approval (my_pending_content 1). Approved (notification seen 19:43)."
   },
   {
    "g": "essex-uk-community-2437",
@@ -5076,6 +5076,14 @@
    "h": "Peaceful protests split Colchester over Operation Vanguard",
    "result": "live",
    "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests), county group, 11 of 11. Live at once (my_posted_content Published 45)."
+  },
+  {
+   "g": "maldon-essex-local-4675",
+   "s": "colchester-operation-vanguard-rival-protests-peaceful",
+   "t": 1796499953162,
+   "h": "Peaceful protests split Colchester over Operation Vanguard",
+   "result": "pending",
+   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests), wider Essex step: biggest Essex group by members that was clear (no Seax post pending at 19:44). Held for admin approval."
   }
  ],
  "joins": [
