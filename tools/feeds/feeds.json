@@ -4074,5 +4074,135 @@
   "kind": "O",
   "filter": "essex",
   "id": 451
+ },
+ {
+  "name": "Charity Commission (inquiries and regulatory action)",
+  "url": "https://www.gov.uk/government/organisations/charity-commission.atom",
+  "group": "official",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 452,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Ofsted (reports, inspections and guidance naming Essex)",
+  "url": "https://www.gov.uk/government/organisations/ofsted.atom",
+  "group": "official",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 453,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Planning Inspectorate (appeals and Section 62A applications)",
+  "url": "https://www.gov.uk/government/organisations/planning-inspectorate.atom",
+  "group": "planning",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 454,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Insolvency Service (director bans and prosecutions)",
+  "url": "https://www.gov.uk/government/organisations/insolvency-service.atom",
+  "group": "official",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 455,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Serious Fraud Office",
+  "url": "https://www.gov.uk/government/organisations/serious-fraud-office.atom",
+  "group": "courts",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 456,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "HM Revenue & Customs (prosecutions and seizures)",
+  "url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+  "group": "official",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 457,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Environment Agency (prosecutions, permits and incidents)",
+  "url": "https://www.gov.uk/government/organisations/environment-agency.atom",
+  "group": "environment",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 458,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Driver and Vehicle Standards Agency",
+  "url": "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency.atom",
+  "group": "transport",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 459,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "London Gazette: official notices mentioning Essex (insolvency, road orders, planning, wills)",
+  "url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Essex&results-page-size=50&sort-by=latest-date",
+  "group": "data",
+  "area": "all",
+  "kind": "O",
+  "filter": "none",
+  "id": 460,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Norfolk and Suffolk ICB (north east Essex health)",
+  "url": "https://www.norfolkandsuffolk.icb.nhs.uk/feed/",
+  "group": "health",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 461,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Essex Developers Group (housing)",
+  "url": "https://www.housingessex.org/feed/",
+  "group": "planning",
+  "area": "all",
+  "kind": "O",
+  "filter": "none",
+  "id": 462,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Lakeside shopping centre",
+  "url": "https://lakeside-shopping.com/feed/",
+  "group": "business",
+  "area": "thurrock",
+  "kind": "O",
+  "filter": "none",
+  "id": 463,
+  "added": "2026-12-05"
+ },
+ {
+  "name": "Amazon UK news (Tilbury, Dartford and Essex sites)",
+  "url": "https://www.aboutamazon.co.uk/rss/feed.rss",
+  "group": "business",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 464,
+  "added": "2026-12-05"
  }
 ]
