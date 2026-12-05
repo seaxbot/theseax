@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T14:40:35.061499+00:00",
+ "at": "2026-12-05T22:28:13.481540+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -44,7 +44,7 @@
    "meetings": 12,
    "changed": 0,
    "state": "ok",
-   "note": "per-council time cap reached"
+   "note": ""
   },
   "harlow": {
    "name": "Harlow Council",
@@ -142,7 +142,7 @@
   "southend": 3,
   "epping": 3,
   "maldon": 15,
-  "tendring": 6,
+  "tendring": 15,
   "harlow": 3,
   "basildon": 17,
   "brentwood": 3,

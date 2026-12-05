@@ -1,6 +1,18 @@
 {
- "at": "2026-12-05T14:40:35.061499+00:00",
+ "at": "2026-12-05T22:28:13.481540+00:00",
  "meetings": [
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Premises / Personal Licences Sub-Committee",
+   "date": "2026-12-07",
+   "time": "10.30 am",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=329&MId=2951",
+   "items": [
+    "Report of the Corporate Director (Law & Governance) - A.1 - Grant of a Premises Licence, Karvin's Budgens, Front Workshops at Thorrington Works, Woodlands Business Park, Tenpenny Hill, Thorrington, Colchester, CO7 8JD"
+   ]
+  },
   {
    "council": "basildon",
    "councilName": "Basildon Council",
@@ -14,6 +26,19 @@
     "PlanningPolicySheetFrameworkUpdate",
     "Agenda Plan DC Committee 08.12.26",
     "Planning Pre determination and Bias Advice"
+   ]
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Community Leadership Overview and Scrutiny Committee",
+   "date": "2026-12-08",
+   "time": "7.30 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=325&MId=2846",
+   "items": [
+    "Report of Deputy Chief Executive - A.1 - Consideration of the children and young people not in employment education or training within the Tendring District",
+    "Report of the Assistant Director - (Corporate Policy & Support) - A.2 - Review of the Work Programme"
    ]
   },
   {
@@ -54,6 +79,19 @@
     "Council Tax Base",
     "Adoption of Housing Enforcement Policy and Civil Penalty Policy",
     "Cabinet Structure"
+   ]
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Planning Committee",
+   "date": "2026-12-15",
+   "time": "5.00 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=162&MId=2864",
+   "items": [
+    "Report of the Corporate Director (Planning & Community) - A.1 - 25-01445-FUL - Land adjacent to Old Ipswich Road, North of Crown Quarry Access, Ardleigh, CO7 7QR",
+    "Report of the Corporate Director (Planning & Community) - A.2 - 26-01241-FUL - Jaywick Enterprise Centre, Lotus Way, Jaywick, Clacton-on-Sea, CO15 2LU"
    ]
   },
   {
@@ -104,6 +142,16 @@
    "date": "2026-12-21",
    "time": "10.30 am",
    "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=134&MId=2953",
+   "items": []
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Premises / Personal Licences Sub-Committee",
+   "date": "2026-12-21",
+   "time": "2.00 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=329&MId=2952",
    "items": []
   }
  ]
