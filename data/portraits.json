@@ -1,14 +1,25 @@
 [
  {
   "ids": [
+   "essex-police-adam-pipe-lifetime-award"
+  ],
+  "match": "Adam Pipe",
+  "textMatch": "Adam Pipe",
+  "name": "Adam Pipe with his award",
+  "label": "Picture",
+  "wide": "/img/people/essex-police-adam-pipe-lifetime-award-wide.jpg",
+  "og": "/img/people/essex-police-adam-pipe-lifetime-award-og.jpg",
+  "plainCaption": "Adam Pipe receives his Lifetime Achievement Award from Chief Constable Rachel Nolan at Essex Police Headquarters. Picture: Essex Police",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "source": "https://www.essex.police.uk/"
+ },
+ {
+  "ids": [
    "ct-chelmsford-central-park-murder-trial-boy-denies-turf-war"
   ],
-  "match": [
-   "Radwan Shakur"
-  ],
-  "textMatch": [
-   "Radwan Shakur"
-  ],
+  "match": "Radwan Shakur",
+  "textMatch": "Radwan Shakur",
   "name": "Radwan Shakur",
   "label": "",
   "wide": "/img/people/radwan-shakur-wide.jpg",
@@ -3127,10 +3138,7 @@
   "ids": [
    "nick-charrington-new-lord-lieutenant-of-essex"
   ],
-  "match": [
-   "Nick Charrington",
-   "Nicholas Charrington"
-  ],
+  "match": "Nick Charrington|Nicholas Charrington",
   "name": "Nick Charrington",
   "wide": "/img/people/nick-charrington-new-lord-lieutenant-of-essex-wide.jpg",
   "og": "/img/people/nick-charrington-new-lord-lieutenant-of-essex-og.jpg",
@@ -3147,9 +3155,7 @@
   "ids": [
    "bishop-timothy-menezes-installed-brentwood-cathedral"
   ],
-  "match": [
-   "Timothy Menezes"
-  ],
+  "match": "Timothy Menezes",
   "name": "Bishop Timothy Menezes",
   "wide": "/img/people/bishop-timothy-menezes-installed-brentwood-cathedral-wide.jpg",
   "og": "/img/people/bishop-timothy-menezes-installed-brentwood-cathedral-og.jpg",
