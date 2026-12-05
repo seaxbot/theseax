@@ -11,6 +11,8 @@ A machine transcript mishears names, places, figures and votes ("Chsford", "coun
 every transcript as a tip-off. In the email, give the timestamp for each lead so it can be checked against the video,
 and say what still needs checking against the council's papers.
 
+RUN TIMES (owner, 5 Dec 2026, 22:50): 23:30 on weekdays and 03:00 the next morning, in case evening meetings run over. The 03:00 run picks up anything the 23:30 run found still live or without captions.
+
 ## 1. What is waiting
 In the checkout: `git fetch origin main && git reset --hard origin/main`, then
 `rm -rf /tmp/cv && git clone -q --depth 1 -b councilvideo-data https://github.com/seaxbot/theseax /tmp/cv`.
