@@ -197,4 +197,4 @@
 {"at": "2026-12-05T17:26:56Z", "stage": "done", "handled": 5, "stories": [], "events": 0, "flags": 2, "left": 10}
 {"at":"2026-12-05T20:20:51Z","stage":"started"}
 {"at":"2026-12-05T20:21:24Z","stage":"inbox","unhandled":10}
-{"at": "2026-12-05T20:27:14Z", "stage": "done", "handled": 5, "stories": [], "events": 0, "flags": 1, "left": 5}
+{"at": "2026-12-05T20:27:14Z", "stage": "done", "handled": 6, "stories": [], "events": 1, "flags": 1, "left": 4}
