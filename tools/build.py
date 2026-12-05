@@ -1609,7 +1609,7 @@ def link_query(it):
     return q if re.fullmatch(r"\?[A-Za-z0-9=&_-]{1,40}", q) else ""
 
 STORY_CTX = {"archive": {}, "diary": {}, "takedown": set()}
-PAGE_CSS_V = "20261123a"
+PAGE_CSS_V = "20261205a"
 
 
 def story_extras(it, sec):
@@ -1813,6 +1813,49 @@ def related_stories(sid, rec, archive, limit=5):
                 break
     return out
 
+_MOST_READ = None
+
+
+def most_read_ids():
+    """Story ids in order of page views over the last 7 days, from GoatCounter (the "stats-data" branch, refreshed by
+    .github/workflows/goatcounter.yml). Owner, 5 Dec 2026: give readers who arrive on one story more to read. Fetched
+    once per build; if the branch cannot be read the block is simply left out."""
+    global _MOST_READ
+    if _MOST_READ is not None:
+        return _MOST_READ
+    _MOST_READ = []
+    try:
+        import subprocess
+        subprocess.run(["git", "-C", ROOT, "fetch", "-q", "--depth=1", "origin", "stats-data:refs/remotes/origin/stats-data"],
+                       timeout=20, capture_output=True)
+        raw = subprocess.run(["git", "-C", ROOT, "show", "origin/stats-data:goatcounter.json"], timeout=10,
+                             capture_output=True, text=True).stdout
+        for pg in (json.loads(raw).get("week") or {}).get("pages") or []:
+            m = re.fullmatch(r"/story/([a-z0-9-]+)/?", str(pg.get("path") or ""))
+            if m and m.group(1) not in _MOST_READ:
+                _MOST_READ.append(m.group(1))
+    except Exception as e:
+        print("most read skipped:", type(e).__name__, str(e)[:120])
+    return _MOST_READ
+
+
+def most_read_html(sid, archive, skip=(), limit=5):
+    takedown = STORY_CTX.get("takedown") or set()
+    rows, n = "", 0
+    for cid in most_read_ids():
+        if cid == sid or cid in skip or cid in takedown:
+            continue
+        r = archive.get(cid) or {}
+        if not r.get("h") or r.get("thin") or not os.path.exists(os.path.join(ROOT, "story", cid, "index.html")):
+            continue
+        n += 1
+        rows += f'<li><a href="/story/{E(cid)}/"><b>{E(r.get("h"))}</b></a></li>'
+        if n >= limit:
+            break
+    if n < 3:
+        return ""
+    return f'<h2 style="margin-top:1.4em">Most read in Essex this week</h2><ol class="mostread">{rows}</ol>'
+
 
 def interested_html(sid, rec, archive):
     """The block itself, wrapped in markers so pages built earlier can be refreshed in place."""
@@ -1834,6 +1877,10 @@ def interested_html(sid, rec, archive):
             more.append(f'<a href="/news/{E(sl)}/">More {E(nm.lower() if nm != "Crime & courts" else "crime and court")} news →</a>')
     if not rel and not more:
         return "<!-- interested --><!-- /interested -->"
+    try:
+        _mr = "" if _rel_feat(sid, rec)["sad"] else most_read_html(sid, archive, skip={c for _s, c, _r in rel})  # no list under deaths, tributes or missing people
+    except Exception as e:
+        print("most read block skipped for", sid, type(e).__name__, e); _mr = ""
     rows = ""
     for _sc, cid, r in rel:
         t0 = parse_t(r.get("t") or r.get("first"))
@@ -1842,6 +1889,7 @@ def interested_html(sid, rec, archive):
     return ('<!-- interested --><section class="interested"><h2>You may be interested in</h2>'
             + (f'<ul>{rows}</ul>' if rows else "")
             + (f'<p class="more-links">{" ".join(more)}</p>' if more else "")
+            + _mr
             + "</section><!-- /interested -->")
 
 

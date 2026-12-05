@@ -159,3 +159,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .interested .more-links{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px}
 .interested .more-links a{font-weight:700;color:var(--red);text-decoration:none}
 .interested .more-links a:hover{text-decoration:underline}
+.interested ol.mostread{list-style:none;margin:0;padding:0;counter-reset:mr}
+.interested ol.mostread li{display:flex;gap:12px;align-items:baseline;counter-increment:mr}
+.interested ol.mostread li::before{content:counter(mr);font:800 22px/1 var(--head);color:var(--red);min-width:18px}
