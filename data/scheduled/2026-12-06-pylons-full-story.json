@@ -1,0 +1,99 @@
+{
+ "publishAt": "2026-12-06T07:00:00Z",
+ "note": "Owner's THE FULL STORY feature (5 Dec 2026, 16:09: 'get ready for publication on sunday morning - instead of seax investigates go for THE FULL STORY'). Publish 07:00 UK Sun 6 Dec and make it the lead until 11:00. Main picture: owner's AI pylons image (portraits.json by id, no caption). Body picture: Pylons East Anglia banner. Do not change the wording; re-stamp verify with verifyNotes.",
+ "items": [
+  {
+   "section": "stories",
+   "id": "norwich-tilbury-pylons-essex-full-story-decision-february",
+   "original": "full",
+   "tag": "Environment",
+   "icon": "environment",
+   "areas": [
+    "colchester",
+    "tendring",
+    "braintree",
+    "chelmsford",
+    "brentwood",
+    "basildon",
+    "thurrock",
+    "all"
+   ],
+   "place": "Essex",
+   "weight": 7,
+   "headline": "Norwich to Tilbury pylons: what they would mean for Essex",
+   "summary": "A Government decision on the new power line through Essex is due by February. Here is who is affected, and what comes next.",
+   "body": [
+    "## What is being proposed",
+    "National Grid wants to build a new 400,000-volt power line of about 180km from Norwich Main substation, through Bramford in Suffolk, to Tilbury. About 159km of it would hang from roughly 509 steel lattice pylons, most of them around 50 metres tall, with some lower ones of about 40 metres.",
+    "In Essex the route passes through Tendring, Colchester, Braintree, Chelmsford, Brentwood, Basildon and Thurrock. The county would also get two new substations: the East Anglia Connection Node, east of Ardleigh and north-west of Little Bromley, and Tilbury North, south of Orsett Golf Course.",
+    "Only short stretches would go underground. The longest runs through the Dedham Vale National Landscape and the Little Horkesley area. Another short section is planned near Fairstead, where the new line would cross the existing Braintree to Rayleigh line.",
+    "## Why National Grid says it is needed",
+    "National Grid says East Anglia's 400,000-volt network was built in the 1960s to serve homes and businesses around Norwich and Ipswich. It says it cannot carry all the power now planned from offshore wind, nuclear and links to other countries.",
+    "The company says demand for electricity is expected to double by 2050, and that the line would carry enough power for up to six million homes and businesses. Two wind farms planned off the Essex coast, North Falls and Five Estuaries, would connect through the new substation near Ardleigh.",
+    "At public hearings in February, project manager Simon Pepper called it a \"critical national priority project\".",
+    "## Who opposes it",
+    "Essex County Council has objected from the start. When the examination closed in August, it urged the inspectors to give real weight to offshore cables and more undergrounding. Cllr Jeff Bray, its cabinet member for planning, called the scheme \"a truly huge piece of infrastructure\" that could do lasting harm to villages, communities and farms if it is not handled sensitively.",
+    "District councils along the route have objected too, among them Chelmsford, Colchester and Tendring. Tendring councillors voted unanimously for a motion warning of a \"potentially devastating effect\" on the district.",
+    "Near Basildon and Brentwood, the county council has told the inspectors the line could hurt the planned Dunton Hills Garden Village, which is meant to bring about 4,000 homes. It says pylons so close could knock housing and land values, and put affordable homes and new community facilities at risk.",
+    "Sir Bernard Jenkin, MP for Harwich and North Essex, chairs a group of MPs pushing for undersea cables instead, running down the coasts of Norfolk, Suffolk and Essex and up the Thames estuary.",
+    "Farmers say the effect would be permanent. A surveyor for a family farm at Little Bromley told the hearings the substation and its connections would take about 100 acres of the best grade of farmland. In Ardleigh, parish councillor and farmer Jayne Marshall told ITV News Anglia she would lose 80% of her land to pylons and underground cabling.",
+    "## The row over cost",
+    "The dispute turns on what the alternatives would cost. A 2024 study by the national electricity system operator, now called NESO, priced the options at between £2.3 billion and £6.3 billion, with a mostly offshore route the dearest.",
+    "National Grid says that study shows its overhead line, plus a new link from Friston, is the best value, and would stay so even if it was delayed to 2033. It also says buying the cables for an underground direct-current route is difficult, and that delay itself would cost about £2.7 billion.",
+    "Opponents read the same study differently. The Dedham Vale Society told the inspectors it showed a fully underground direct-current cable along the whole route would cost about the same as the pylons. In some scenarios, the society said, it would be cheaper, when both are judged on the same delivery date.",
+    "## What people near the line would get",
+    "If the line is built, households within 500 metres of new or significantly upgraded power lines will get £250 a year off their electricity bills for ten years, under a government scheme. In Ardleigh, Ms Marshall called it \"an insult, an absolute insult\", saying it works out at just over 64p a day.",
+    "National Grid has also promised a community fund of more than £30 million along the whole route, paid only if the scheme is approved and building starts. It could go on community buildings, green spaces, skills and jobs, and health and wellbeing projects. The consultation on how to spend it closes on Tuesday 8 December. Thomas Rowe, a Colchester City councillor who opposes the pylons, has told residents that answering it does not mean backing the scheme.",
+    "## What happens next",
+    "The Planning Inspectorate sent its report and recommendation to the Government on 10 November. It has not been published. The decision rests with Energy Secretary Miatta Fahnbulleh, who took over from Ed Miliband in July, and is expected by 10 February.",
+    "The campaign group Pylons East Anglia says its lawyers are ready to consider a judicial review once the decision is made, and that it needs to raise more than £100,000.",
+    "In the meantime, Cllr Rowe says National Grid's environmental surveys are running around Great Horkesley and towards Ardleigh until 18 December. He also expects a separate planning application for construction compounds and a concrete batching plant at Boxted Road and Broad Lane."
+   ],
+   "points": [
+    "Most pylons would be about 50 metres tall",
+    "Two new substations planned in Essex",
+    "Homes within 500m would get £250 a year off bills"
+   ],
+   "charts": [
+    {
+     "src": "/img/charts/pylons-east-anglia-banner.jpg",
+     "alt": "Pylons East Anglia campaign banner reading 180km of giant pylons, say no",
+     "caption": "A campaign banner from the Pylons East Anglia group. Picture: Pylons East Anglia",
+     "after": 12,
+     "w": 1200,
+     "h": 487
+    }
+   ],
+   "source": "National Grid and the Planning Inspectorate",
+   "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020027",
+   "also": [
+    {
+     "name": "National Grid",
+     "url": "https://www.nationalgrid.com/electricity-transmission/network-and-infrastructure/infrastructure-projects/norwich-to-tilbury"
+    },
+    {
+     "name": "Your Thurrock",
+     "url": "https://www.yourthurrock.com/2026/09/10/essex-county-council-reaffirms-its-in-principle-objection-to-national-grids-norwich-and-tilbury-proposal/"
+    },
+    {
+     "name": "ITV News Anglia",
+     "url": "https://www.itv.com/news/anglia/2026-08-12/people-affected-by-new-pylon-line-brand-compensation-offer-an-insult"
+    },
+    {
+     "name": "GOV.UK",
+     "url": "https://www.gov.uk/government/publications/electricity-bill-discount-scheme-for-transmission-network-infrastructure-expected-eligible-projects"
+    },
+    {
+     "name": "Pylons East Anglia",
+     "url": "https://pylonseastanglia.co.uk/"
+    }
+   ],
+   "time": ""
+  }
+ ],
+ "verifyNotes": {
+  "figures": "Each figure matched to its source on 5 Dec: ~180km, ~159km overhead, ~509 pylons, 50m/40m (National Grid Statement of Reasons rev B and Brentwood LIR); two Essex substations and locations (Tendring DC report, NG traffic plan); Dedham Vale/Little Horkesley undergrounding (Colchester CC LIR); Fairstead section (NG Statement of Reasons); demand doubling by 2050 and six million homes (NG); ~4,000 homes Dunton Hills (ECC 2025 response); ~100 acres (Farmers Weekly); 80% and 64p (ITV); £2.3bn-£6.3bn (NESO appendices); £2.7bn delay cost (NG comments on LIRs); £250 for 10 years within 500m (GOV.UK); £30m fund and 8 Dec close (National Grid); 10 Nov recommendation (Planning Inspectorate); £100,000 (Pylons East Anglia); 4-18 Dec surveys (Cllr Rowe, attributed).",
+  "independent": "Key facts confirmed a second way: route length and pylon count also in Chelmsford CC Policy Board report and LSTC; 10 Nov recommendation also on National Grid's project page and Planning Inspectorate project page; Energy Secretary change confirmed by BusinessGreen and drillordrop (20 Jul 2026); bill discount confirmed by GOV.UK press release and consultation; ECC objection confirmed by essex.gov.uk news and Your Thurrock; campaign site's Elmstead Market substation claim rejected in favour of National Grid's own location. Boxted Road application and surveys attributed to Cllr Rowe as unverifiable until submitted.",
+  "readback": "Read as a reader: headline is a neutral explainer; no claim about which way the inspectors recommended; cost dispute given both sides in their own terms; 509 pylons described as whole-route not Essex-only; district council objections limited to those confirmed (Chelmsford, Colchester, Tendring); quotes under 15 words; no fact repeats across headline, summary and points; plain English, no em dashes."
+ }
+}

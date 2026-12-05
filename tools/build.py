@@ -2158,6 +2158,11 @@ def own_banner(it):
         # weekly pieces (week ahead, week in Essex, weekend travel, things to do) are our own writing but not
         # investigations: no banner (owner, 30 Nov 2026: "Week ahead stories are not Seax Investigates")
         return ""
+    if it.get("original") == "full":
+        # explainer features (owner, 5 Dec 2026, first: Norwich to Tilbury pylons): "THE FULL STORY" instead of Seax Investigates
+        return ('<style>' + OWN_CSS + '</style><div class="ownban" style="display:inline-flex;margin:0 0 12px;font-family:inherit;line-height:1;border-radius:3px;overflow:hidden">'
+                '<b style="background:linear-gradient(180deg,#f7cf5a 0%,#e9b33c 55%,#d79f2b 100%);color:#1c1400;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;'
+                'padding:7px 12px;border-left:5px solid #a8781a">' + OWN_ICON_INV + 'The Full Story</b></div>')
     inv = it.get("original") != "data"
     return ('<style>' + OWN_CSS + '</style><div class="ownban" style="display:inline-flex;margin:0 0 12px;font-family:inherit;line-height:1;border-radius:3px;overflow:hidden">'
             '<b style="background:linear-gradient(180deg,#f7cf5a 0%,#e9b33c 55%,#d79f2b 100%);color:#1c1400;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;'
@@ -2257,7 +2262,7 @@ def story_page(sec, it, more):
         meta.append(f'<time datetime="{iso(t)}">{E(uk_long(t))}</time>')
     if it.get("hideSource") is True:
         pass  # owner, 22 Nov 2026: no "Reported by"/"First reported by" line on stories like reader-sent appeals
-    elif src and sec != "councilwatch" and it.get("original") in ("report", "data"):
+    elif src and sec != "councilwatch" and it.get("original") in ("report", "data", "full"):
         # owner, 29 Nov 2026: our own investigations and analysis are credited to The Seax, with the source of the
         # documents or data named after it ("First reported by <ministry>" undersold our own work)
         # "credit": "analysis" on an investigation built on figures gives it the analysis wording; a source already
@@ -2278,7 +2283,7 @@ def story_page(sec, it, more):
         org = f'<div class="org">{E(SECTION_LABEL[sec])} · {E(it["org"])}</div>'
     readfull = ""
     if surl:
-        readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else ("See the figures for yourself" if (it.get("original") == "data" or it.get("credit") == "analysis") else "See the source for yourself") if it.get("original") in ("report", "data") else "Read the original report" if it.get("researched") is True else "Read the full story"}</div><div class="src">{E(src or host(surl))}</div></div>
+        readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else ("See the figures for yourself" if (it.get("original") == "data" or it.get("credit") == "analysis") else "See the source for yourself") if it.get("original") in ("report", "data", "full") else "Read the original report" if it.get("researched") is True else "Read the full story"}</div><div class="src">{E(src or host(surl))}</div></div>
 <a class="go" href="{E(surl)}" target="_blank" rel="noopener">Open at {E(host(surl) or src)} ↗</a></div>"""
     if it.get("hideSource") is True and surl and any(f"]({surl})" in str(x) for x in (it.get("body") or [])):
         readfull = ""  # owner, 22 Nov 2026: the appeal link is already in the story text, so don't repeat it in a box
