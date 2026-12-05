@@ -5002,8 +5002,16 @@
    "s": "colchester-operation-vanguard-rival-protests-peaceful",
    "t": 1796496470224,
    "h": "Peaceful protests split Colchester over Operation Vanguard",
-   "result": "pending",
-   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Colchester area), 2 of 11. No earlier Seax post pending; newest feed post not ours. Submitted to group admins for approval (my_pending_content 1)."
+   "result": "live",
+   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Colchester area), 2 of 11. No earlier Seax post pending; newest feed post not ours. Submitted to group admins for approval (my_pending_content 1). Approved by an admin within minutes (notification 18:49)."
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "colchester-operation-vanguard-rival-protests-peaceful",
+   "t": 1796496662987,
+   "h": "Peaceful protests split Colchester over Operation Vanguard",
+   "result": "live",
+   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Colchester borough), 3 of 11. Live at once (my_posted_content Published 21)."
   }
  ],
  "joins": [
