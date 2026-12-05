@@ -14,6 +14,28 @@
  ],
  "items": [
   {
+   "id": "https://theseax.com/story/s-isthmian-north-roundup-2026-12-05/",
+   "url": "https://theseax.com/story/s-isthmian-north-roundup-2026-12-05/",
+   "title": "Canvey Island thrash Mulbarton Wanderers 4-0 in Isthmian North",
+   "summary": "Eight of Essex's ten clubs in the division won. Little Oakley and Takeley won away at top-three sides.",
+   "content_text": "Eight of Essex's ten clubs in the division won. Little Oakley and Takeley won away at top-three sides.",
+   "date_published": "2026-12-05T18:20:00Z",
+   "tags": [
+    "Sport"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/s-walton-hersham-billericay-2026-12-05/",
+   "url": "https://theseax.com/story/s-walton-hersham-billericay-2026-12-05/",
+   "title": "Billericay Town win 4-1 at Walton & Hersham in National League South",
+   "summary": "Billericay pulled clear after the break against the bottom club. Braintree Town also won on the road.",
+   "content_text": "Billericay pulled clear after the break against the bottom club. Braintree Town also won on the road.",
+   "date_published": "2026-12-05T18:20:00Z",
+   "tags": [
+    "Sport"
+   ]
+  },
+  {
    "id": "https://theseax.com/story/s-chelmsford-slough-2026-12-05/",
    "url": "https://theseax.com/story/s-chelmsford-slough-2026-12-05/",
    "title": "Chelmsford City thrash Slough Town 4-1 at home",
@@ -649,28 +671,6 @@
    "date_published": "2026-12-02T16:55:00Z",
    "tags": [
     "News"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/colchester-operation-rifle-e-bikes-e-scooter-seized-greenstead/",
-   "url": "https://theseax.com/story/colchester-operation-rifle-e-bikes-e-scooter-seized-greenstead/",
-   "title": "Police seize e-bikes and e-scooter in Colchester crackdown",
-   "summary": "Three e-bikes and an e-scooter were seized, and a stolen moped recovered, on the first Operation Rifle patrols in Greenstead and Colchester city centre.",
-   "content_text": "Three e-bikes and an e-scooter were seized, and a stolen moped recovered, on the first Operation Rifle patrols in Greenstead and Colchester city centre.",
-   "date_published": "2026-12-02T14:56:00Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/o-colchester-operation-rifle-e-bikes-e-scooter-seized/",
-   "url": "https://theseax.com/story/o-colchester-operation-rifle-e-bikes-e-scooter-seized/",
-   "title": "Police seize three e-bikes and an e-scooter in Colchester crackdown",
-   "summary": "Police have started patrols against illegal e-bikes and e-scooters in Colchester. The first patrols seized four and found a stolen moped.",
-   "content_text": "Police have started patrols against illegal e-bikes and e-scooters in Colchester. The first patrols seized four and found a stolen moped.",
-   "date_published": "2026-12-02T14:56:00Z",
-   "tags": [
-    "Courts"
    ]
   }
  ]
