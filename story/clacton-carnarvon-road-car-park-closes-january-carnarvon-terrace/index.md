@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Cla
 
 ## Key points
 
-- Car park closes Monday 18 January, likely until autumn 2028
+- The closure is likely to last until autumn 2028
 - Wellesley Road car park, with 200-plus spaces, is the nearest alternative
 - Drop-in at Clacton Town Hall on Thursday 7 January, 4pm to 8pm
 
