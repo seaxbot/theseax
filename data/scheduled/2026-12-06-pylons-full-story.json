@@ -30,6 +30,8 @@
     "## Why National Grid says it is needed",
     "National Grid says East Anglia's 400,000-volt network was built in the 1960s to serve homes and businesses around Norwich and Ipswich. It says it cannot carry all the power now planned from offshore wind, nuclear and links to other countries.",
     "The company says demand for electricity is expected to double by 2050, and that the line would carry enough power for up to six million homes and businesses. Two wind farms planned off the Essex coast, North Falls and Five Estuaries, would connect through the new substation near Ardleigh.",
+    "In its application, National Grid says the region has about 6,550 megawatts of generation installed, and has signed agreements to connect almost 27,000 megawatts more. Most is offshore wind, but the list also includes gas-fired plants, energy storage and the Sizewell C nuclear power station.",
+    "The national electricity system operator estimated in 2024 that the existing lines can carry about 4.2 gigawatts (4,200 megawatts) of power out of the region.",
     "At public hearings in February, project manager Simon Pepper called it a \"critical national priority project\".",
     "## Who opposes it",
     "Essex County Council has objected from the start. When the examination closed in August, it urged the inspectors to give real weight to offshore cables and more undergrounding. Cllr Jeff Bray, its cabinet member for planning, called the scheme \"a truly huge piece of infrastructure\" that could do lasting harm to villages, communities and farms if it is not handled sensitively.",
@@ -46,6 +48,7 @@
     "National Grid has also promised a community fund of more than £30 million along the whole route, paid only if the scheme is approved and building starts. It could go on community buildings, green spaces, skills and jobs, and health and wellbeing projects. The consultation on how to spend it closes on Tuesday 8 December. Thomas Rowe, a Colchester City councillor who opposes the pylons, has told residents that answering it does not mean backing the scheme.",
     "## What happens next",
     "The Planning Inspectorate sent its report and recommendation to the Government on 10 November. It has not been published. The decision rests with Energy Secretary Miatta Fahnbulleh, who took over from Ed Miliband in July, and is expected by 10 February.",
+    "If the scheme is approved, National Grid plans to start building in 2027 and finish in 2031, about four years of work. It says at least 10% of the construction workforce could come from the local labour market.",
     "The campaign group Pylons East Anglia says its lawyers are ready to consider a judicial review once the decision is made, and that it needs to raise more than £100,000.",
     "In the meantime, Cllr Rowe says National Grid's environmental surveys are running around Great Horkesley and towards Ardleigh until 18 December. He also expects a separate planning application for construction compounds and a concrete batching plant at Boxted Road and Broad Lane."
    ],
@@ -56,12 +59,44 @@
    ],
    "charts": [
     {
+     "src": "/img/charts/norwich-tilbury-pylons-route-split.png",
+     "alt": "Bar showing about 159km of the line overhead on pylons and about 21km underground",
+     "caption": "About 159km of the line would be on pylons and about 21km underground. Sources: National Grid; Colchester City Council",
+     "after": 3,
+     "w": 1600,
+     "h": 600
+    },
+    {
+     "src": "/img/charts/norwich-tilbury-pylons-generation.png",
+     "alt": "Bar chart: 6.6 gigawatts installed in East Anglia now against 33.5 gigawatts if all signed connection agreements go ahead, with existing export capability of about 4.2 gigawatts marked",
+     "caption": "Power waiting to connect in East Anglia. Sources: National Grid; NESO",
+     "after": 8,
+     "w": 1600,
+     "h": 900
+    },
+    {
      "src": "/img/charts/pylons-east-anglia-banner.jpg",
      "alt": "Pylons East Anglia campaign banner reading 180km of giant pylons, say no",
      "caption": "A campaign banner from the Pylons East Anglia group. Picture: Pylons East Anglia",
-     "after": 12,
+     "after": 14,
      "w": 1200,
      "h": 487
+    },
+    {
+     "src": "/img/charts/norwich-tilbury-pylons-option-costs.png",
+     "alt": "Bar chart: cheapest option assessed £2.3bn, mostly offshore option £6.4bn",
+     "caption": "Capital cost of the cheapest and dearest options in the 2024 NESO study",
+     "after": 17,
+     "w": 1600,
+     "h": 700
+    },
+    {
+     "src": "/img/charts/norwich-tilbury-pylons-timeline.png",
+     "alt": "Timeline from the first consultation in 2022 to a Government decision due by 10 February 2027 and building from 2027 to 2031",
+     "caption": "The pylons timeline. Sources: National Grid; Planning Inspectorate; councils",
+     "after": 25,
+     "w": 1600,
+     "h": 1050
     }
    ],
    "source": "National Grid and the Planning Inspectorate",
@@ -92,8 +127,8 @@
   }
  ],
  "verifyNotes": {
-  "figures": "Each figure matched to its source on 5 Dec: ~180km, ~159km overhead, ~509 pylons, 50m/40m (National Grid Statement of Reasons rev B and Brentwood LIR); two Essex substations and locations (Tendring DC report, NG traffic plan); Dedham Vale/Little Horkesley undergrounding (Colchester CC LIR); Fairstead section (NG Statement of Reasons); demand doubling by 2050 and six million homes (NG); ~4,000 homes Dunton Hills (ECC 2025 response); ~100 acres (Farmers Weekly); 80% and 64p (ITV); £2.3bn-£6.3bn (NESO appendices); £2.7bn delay cost (NG comments on LIRs); £250 for 10 years within 500m (GOV.UK); £30m fund and 8 Dec close (National Grid); 10 Nov recommendation (Planning Inspectorate); £100,000 (Pylons East Anglia); 4-18 Dec surveys (Cllr Rowe, attributed).",
-  "independent": "Key facts confirmed a second way: route length and pylon count also in Chelmsford CC Policy Board report and LSTC; 10 Nov recommendation also on National Grid's project page and Planning Inspectorate project page; Energy Secretary change confirmed by BusinessGreen and drillordrop (20 Jul 2026); bill discount confirmed by GOV.UK press release and consultation; ECC objection confirmed by essex.gov.uk news and Your Thurrock; campaign site's Elmstead Market substation claim rejected in favour of National Grid's own location. Boxted Road application and surveys attributed to Cllr Rowe as unverifiable until submitted.",
-  "readback": "Read as a reader: headline is a neutral explainer; no claim about which way the inspectors recommended; cost dispute given both sides in their own terms; 509 pylons described as whole-route not Essex-only; district council objections limited to those confirmed (Chelmsford, Colchester, Tendring); quotes under 15 words; no fact repeats across headline, summary and points; plain English, no em dashes."
+  "figures": "Each figure matched to its source on 5 Dec: ~180km, ~159km overhead, ~509 pylons, 50m/40m (National Grid Statement of Reasons rev B; Brentwood LIR); ~21km underground (Colchester CC LIR; LSTC); two Essex substations and locations (Tendring DC report; NG traffic plan); Dedham Vale/Little Horkesley undergrounding (Colchester CC LIR); Fairstead section (NG Statement of Reasons); demand doubling by 2050 and six million homes (NG); 6,552.4MW installed and 26,919.9MW signed (total 33,472.3MW) (NG Statement of Reasons rev B/C); 4.2GW export (ESO East Anglia Network Study, Mar 2024); ~4,000 homes Dunton Hills (ECC 2025 response); ~100 acres (Farmers Weekly); 80% and 64p (ITV); £2.3bn-£6.36bn (NESO appendices); £2.7bn delay cost (NG comments on LIRs); £250 for 10 years within 500m (GOV.UK); £30m fund and 8 Dec close (National Grid); 10 Nov recommendation (Planning Inspectorate); construction 2027-2031 and at least 10% local workforce (NG Outline Employment and Skills Plan rev B); £100,000 (Pylons East Anglia); 4-18 Dec surveys (Cllr Rowe, attributed). Charts built from the same figures by tools/datadesk/pylons_charts_2026_12.py: 33.5/6.6 = 5.1 ('five times'); 159/180 = 88% ('almost nine-tenths'); £6,360m shown as £6.4bn.",
+  "independent": "Second confirmation: route length and pylon count also in Chelmsford CC Policy Board report and LSTC; 10 Nov recommendation on both National Grid's and the Planning Inspectorate's project pages; Energy Secretary change confirmed by BusinessGreen and drillordrop (20 Jul 2026); bill discount by GOV.UK press release and consultation; ECC objection by essex.gov.uk and Your Thurrock; construction 2027-2031 also in Tendring DC 2023 report and NG's Aug 2025 press release; 33,472.3 recomputed as 6,552.4 + 26,919.9; timeline dates matched to a second source (Suffolk CC 10 Feb 2026 hearing; Pylons East Anglia 26 July close). Campaign site's Elmstead Market substation claim rejected for National Grid's own location. Boxted Road application and surveys attributed to Cllr Rowe.",
+  "readback": "Read as a reader: neutral explainer headline; no claim about which way the inspectors recommended; cost dispute given both sides; 509 pylons described as whole-route; council objections limited to those confirmed; chart titles match the copy; quotes under 15 words; no fact repeats across headline, summary and points; plain English, no em dashes."
  }
 }
