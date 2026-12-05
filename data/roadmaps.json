@@ -320,6 +320,10 @@
   "town": "Chelmsford",
   "w": 1200
  },
+ "chelmsford-walk-away-campaign-nights-out": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "christmas-in-essex-guide-seax-festive-events": {
   "none": "no road named",
   "sig": "[[], null, null]"
@@ -677,6 +681,10 @@
  "essex-pfcc-1-1m-stalking-intervention-victim-support-2029": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "essex-police-adam-pipe-lifetime-award": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
  },
  "essex-police-county-lines-week-17-arrests-zombie-knife": {
   "none": "no road named",
