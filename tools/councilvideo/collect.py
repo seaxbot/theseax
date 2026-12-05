@@ -123,7 +123,10 @@ def whisper(wav):
     if _model is None:
         log("  loading speech model from Hugging Face:", MODEL)
         _model = WhisperModel(MODEL, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
-    segs, info = _model.transcribe(wav, language="en", vad_filter=True, beam_size=1, condition_on_previous_text=False)
+    import wave, numpy as np   # read the 16 kHz mono WAV ourselves: avoids the audio decoder library, which broke on GitHub (5 Dec 2026)
+    with wave.open(wav, "rb") as w:
+        audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+    segs, info = _model.transcribe(audio, language="en", vad_filter=True, beam_size=1, condition_on_previous_text=False)
     lines, last = [], -99
     for s in segs:
         if s.start - last >= 30:
@@ -155,10 +158,11 @@ def transcribe(v):
             stream = "https://vod-edge-01.public-i.tv/" + m.group(1) + "/playlist.m3u8" if m else ""
         if not stream:
             hints = sorted(set(re.findall(r"[\w./:-]*(?:mp4|m3u8|stream|vod)[\w./:-]*", page)))[:12]
-            return None, "no stream found; hints " + " ".join(hints)[:300], 0
+            log("  no recording on the page yet (an upcoming or unpublished webcast); hints:", " ".join(hints)[:200])
+            return None, "not finished", 0
         dt = re.search(r"(\d{1,2}(?:st|nd|rd|th)? \w+ \d{4})", page)
         v["dateText"] = dt.group(1) if dt else ""
-        rc, o = run(["ffmpeg", "-y", "-loglevel", "error", "-i", stream, "-vn", "-ac", "1", "-ar", "16000", wav], 3000)
+        rc, o = run(["ffmpeg", "-y", "-loglevel", "error", "-i", stream, "-vn", "-ac", "1", "-ar", "16000", "-c:a", "pcm_s16le", wav], 3000)
         if rc or not os.path.exists(wav):
             return None, "ffmpeg " + o[-200:], 0
     else:
