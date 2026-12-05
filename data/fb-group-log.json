@@ -4530,8 +4530,8 @@
    "s": "essex-county-council-lead-member-christian-heritage-andrew-harding",
    "t": 1796461052679,
    "h": "Essex County Council appoints a lead member for Christian heritage",
-   "result": "pending",
-   "note": "Trial 2 Dec; owner push 5 Dec (Christian heritage), Essex-wide 11 of 20, submitted for admin approval"
+   "result": "live",
+   "note": "Trial 2 Dec; owner push 5 Dec (Christian heritage), Essex-wide 11 of 20, submitted for admin approval Approved (live, checked 5 Dec 09:45)."
   },
   {
    "g": "tiptree-network-6614",
@@ -4556,6 +4556,14 @@
    "h": "Busier than ever: Stansted adds 800,000 passengers on last year",
    "result": "live",
    "note": "Trial 2 Dec; Essex-wide 1 of 20 (Uttlesford first)"
+  },
+  {
+   "g": "i-love-stansted-mountfitchet-0423",
+   "s": "stansted-fastest-growing-mag-airport-800000-more-passengers-half-year",
+   "t": 1796464004857,
+   "h": "Busier than ever: Stansted adds 800,000 passengers on last year",
+   "result": "pending",
+   "note": "Trial 2 Dec; Essex-wide 2 of 20, submitted for admin approval"
   }
  ],
  "joins": [
