@@ -1,0 +1,75 @@
+{
+ "at": "2026-12-05T11:13:58Z",
+ "newsnow": {
+  "lastOk": "2026-12-05T11:13:58Z",
+  "ok": true,
+  "error": "",
+  "items": 102,
+  "new": 4
+ },
+ "feeds": {
+  "total": 418,
+  "read": 406,
+  "unchanged": 406,
+  "failed": [
+   {
+    "name": "Hertfordshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Cambridgeshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Norfolk Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Bedfordshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Thames Valley Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "City of London Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Suffolk Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "British Transport Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Kent Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Hampshire and Isle of Wight Constabulary (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Sussex Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Surrey Police (Essex mentions only)",
+    "error": "HTTP 403"
+   }
+  ],
+  "new4h": {
+   "O": 1,
+   "M": 5,
+   "L": 4
+  },
+  "new24h": {
+   "O": 62,
+   "M": 70,
+   "L": 82
+  }
+ }
+}

@@ -1,0 +1,13 @@
+newsnow ok 102 items; feeds 406/418 read (406 unchanged), 12 failed; new in 4h {'O': 1, 'M': 5, 'L': 4}; in 24h {'O': 62, 'M': 70, 'L': 82}
+  failed: Hertfordshire Police (Essex mentions only) | HTTP 403
+  failed: Cambridgeshire Police (Essex mentions only) | HTTP 403
+  failed: Norfolk Police (Essex mentions only) | HTTP 403
+  failed: Bedfordshire Police (Essex mentions only) | HTTP 403
+  failed: Thames Valley Police (Essex mentions only) | HTTP 403
+  failed: City of London Police (Essex mentions only) | HTTP 403
+  failed: Suffolk Police (Essex mentions only) | HTTP 403
+  failed: British Transport Police (Essex mentions only) | HTTP 403
+  failed: Kent Police (Essex mentions only) | HTTP 403
+  failed: Hampshire and Isle of Wight Constabulary (Essex mentions only) | HTTP 403
+  failed: Sussex Police (Essex mentions only) | HTTP 403
+  failed: Surrey Police (Essex mentions only) | HTTP 403
