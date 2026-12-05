@@ -473,6 +473,10 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "colchester-operation-vanguard-rival-protests-peaceful": {
+  "none": "roads called High Street far apart near Colchester: not sure which",
+  "sig": "[[\"High Street\"], \"Colchester\", null]"
+ },
  "colchester-prettygate-bridleway-gas-pipes-cadent-december": {
   "after": 0,
   "h": 750,
