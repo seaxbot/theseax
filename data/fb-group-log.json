@@ -1082,8 +1082,8 @@
    "s": "east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
    "t": 1796212266402,
    "h": "Ambulance service covering Essex declares critical incident as 999 calls soar",
-   "result": "pending",
-   "note": "Trial 2 Dec. No earlier post pending (Vanguard approved). Held for admin approval (Pending 1 post) with the ambulance picture."
+   "result": "live",
+   "note": "Trial 2 Dec. No earlier post pending (Vanguard approved). Held for admin approval (Pending 1 post) with the ambulance picture. Approved by an admin on 5 Dec at about 18:54 (notification)."
   },
   {
    "g": "shoebury-community-group-1895",
@@ -5018,8 +5018,16 @@
    "s": "colchester-operation-vanguard-rival-protests-peaceful",
    "t": 1796496843457,
    "h": "Peaceful protests split Colchester over Operation Vanguard",
-   "result": "pending",
-   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Chelmsford area), 4 of 11. No earlier Seax post pending. Submitted to group admins for approval (my_pending_content 1). Chelmsford 8655 still Pending-blocked (2); Chelmsford 3332 left (business posts Wednesdays only)."
+   "result": "live",
+   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Chelmsford area), 4 of 11. No earlier Seax post pending. Submitted to group admins for approval (my_pending_content 1). Chelmsford 8655 still Pending-blocked (2); Chelmsford 3332 left (business posts Wednesdays only). Approved by an admin within a minute (notification 18:55)."
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "colchester-operation-vanguard-rival-protests-peaceful",
+   "t": 1796497029628,
+   "h": "Peaceful protests split Colchester over Operation Vanguard",
+   "result": "live",
+   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Chelmsford area), 5 of 11. Live at once (my_posted_content Published 18)."
   }
  ],
  "joins": [
