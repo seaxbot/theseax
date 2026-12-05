@@ -13,6 +13,10 @@ and say what still needs checking against the council's papers.
 
 RUN TIMES (owner, 5 Dec 2026, 22:50): 23:30 on weekdays and 03:00 the next morning, in case evening meetings run over. The 03:00 run picks up anything the 23:30 run found still live or without captions.
 
+OWNER'S RULES (5 Dec 2026, 22:53): "send me email with the nuggets so i can read when i wake up. if it really is using too much tokens/usage then let me know. don't repeat viewings."
+- NEVER read a recording twice. Before opening anything, check data/councilvideo-seen.json. Write each id to that file and push it AS SOON AS you finish that recording (not at the end of the run), so a later run or a run that stops early cannot read it again. A recording read only in part is recorded as seen with a note ("keyword pass" or "first 2 hours"); do not go back to it unless the owner asks.
+- USAGE: end every email with a line "Usage this run: <n> recordings, about <n> characters of transcript read". If a run reads more than 400,000 characters, or two runs in a row hit the limit with recordings still waiting, start the email's subject with "HEAVY USAGE:" and say in the first line how many are waiting and what you suggest (fewer councils, keyword pass only, or one run a night).
+
 ## 1. What is waiting
 In the checkout: `git fetch origin main && git reset --hard origin/main`, then
 `rm -rf /tmp/cv && git clone -q --depth 1 -b councilvideo-data https://github.com/seaxbot/theseax /tmp/cv`.
