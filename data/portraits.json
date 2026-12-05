@@ -1,6 +1,19 @@
 [
  {
   "ids": [
+   "chelmsford-walk-away-campaign-nights-out"
+  ],
+  "name": "Walk Away campaign banner",
+  "label": "Picture",
+  "wide": "/img/people/chelmsford-walk-away-campaign-nights-out-wide.jpg",
+  "og": "/img/people/chelmsford-walk-away-campaign-nights-out-og.jpg",
+  "plainCaption": "Walk Away banners, posters and screens are going up across Chelmsford city centre. Picture: Essex Police",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "source": "https://www.essex.police.uk/"
+ },
+ {
+  "ids": [
    "essex-police-adam-pipe-lifetime-award"
   ],
   "match": "Adam Pipe",
