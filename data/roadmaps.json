@@ -328,6 +328,17 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "clacton-carnarvon-road-car-park-closes-january-carnarvon-terrace": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-05T13:23:03Z",
+  "road": "Carnarvon Road",
+  "sig": "[[\"Carnarvon Road\", \"Carnarvon Terrace\"], \"Clacton\", null]",
+  "src": "/img/maps/clacton-carnarvon-road-car-park-closes-january-carnarvon-terrace.svg",
+  "town": "Clacton",
+  "w": 1200
+ },
  "clacton-drug-gang-car-wash-cctv-seven-jailed-50-years": {
   "none": "no road named",
   "sig": "[[], \"Clacton\", null]"
