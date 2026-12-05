@@ -1,0 +1,1192 @@
+{
+"at": "2026-12-05T22:17:54Z",
+"results": [
+{
+"kind": "site",
+"name": "Farleigh Hospice",
+"url": "https://www.farleighhospice.org",
+"status": 200,
+"final": "https://farleighhospice.org/",
+"title": "Farleigh Hospice",
+"feed": {
+"url": "https://farleighhospice.org/feed/",
+"items": 0,
+"newest": "",
+"sample": [],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "St Clare Hospice",
+"url": "https://stclarehospice.org.uk",
+"status": 200,
+"final": "https://stclarehospice.org.uk",
+"title": "St Clare Hospice - West Essex and East Hertfordshire Border",
+"feed": {
+"url": "https://stclarehospice.org.uk/feed/",
+"items": 5,
+"newest": "2022-02-12T10:31:35Z",
+"sample": [
+"Are you having trouble getting through?",
+"Alice’s story",
+"Sarah’s story"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Saint Francis Hospice",
+"url": "https://www.sfh.org.uk",
+"status": 200,
+"final": "https://www.sfh.org.uk",
+"title": "Saint Francis Hospice - Home"
+},
+{
+"kind": "site",
+"name": "St Helena Hospice",
+"url": "https://www.sthelena.org.uk",
+"status": 200,
+"final": "https://www.sthelena.org.uk",
+"title": "St Helena Hospice"
+},
+{
+"kind": "site",
+"name": "Age UK Essex",
+"url": "https://www.ageuk.org.uk/essex/",
+"status": 200,
+"final": "https://www.ageuk.org.uk/essex/",
+"title": "Age UK Essex"
+},
+{
+"kind": "site",
+"name": "Healthwatch Essex",
+"url": "https://healthwatchessex.org.uk",
+"status": "HTTP 503"
+},
+{
+"kind": "site",
+"name": "Healthwatch Thurrock",
+"url": "https://www.healthwatchthurrock.org",
+"status": "RemoteDisconnected: Remote end closed connection without response"
+},
+{
+"kind": "site",
+"name": "Citizens Advice Essex",
+"url": "https://www.citizensadviceessex.org.uk",
+"status": 200,
+"final": "https://www.citizensadviceessex.org.uk",
+"title": "Citizens Advice Essex | Citizens Advice Essex"
+},
+{
+"kind": "site",
+"name": "Essex FA",
+"url": "https://www.essexfa.com",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Essex Rugby",
+"url": "https://www.essexrfu.co.uk",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "site",
+"name": "Braintree Town FC",
+"url": "https://www.braintreetownfc.org.uk",
+"status": 200,
+"final": "https://www.braintreetownfc.org.uk",
+"title": "The Braintree Town FC website"
+},
+{
+"kind": "site",
+"name": "Maldon & Tiptree FC",
+"url": "https://www.maldontiptreefc.co.uk",
+"status": 200,
+"final": "https://www.maldontiptreefc.co.uk",
+"title": ""
+},
+{
+"kind": "site",
+"name": "Aveley FC",
+"url": "https://www.aveleyfc.co.uk",
+"status": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+},
+{
+"kind": "site",
+"name": "Bowers & Pitsea FC",
+"url": "https://www.bowersandpitseafc.com",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "site",
+"name": "Canvey Island FC",
+"url": "https://www.canveyislandfc.com",
+"status": 200,
+"final": "https://www.canveyislandfc.com",
+"title": "Canvey Island FC"
+},
+{
+"kind": "site",
+"name": "Heybridge Swifts",
+"url": "https://www.heybridgeswifts.com",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "site",
+"name": "Chelmsford Chieftains",
+"url": "https://www.chelmsfordchieftains.com",
+"status": 200,
+"final": "https://www.chelmsfordchieftains.com",
+"title": "Home Page - Chelmsford Chieftains"
+},
+{
+"kind": "site",
+"name": "Colchester Rugby",
+"url": "https://www.colchesterrfc.co.uk",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "site",
+"name": "Chelmsford Rugby",
+"url": "https://www.chelmsfordrfc.co.uk",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "site",
+"name": "Mercury Theatre Colchester",
+"url": "https://www.mercurytheatre.co.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Southend Theatres",
+"url": "https://www.trafalgartickets.com/southend-theatres",
+"status": 200,
+"final": "https://trafalgartickets.com/southend-theatres/en-GB",
+"title": "Southend Theatres | Official Site | Book Tickets | Southend Theatres"
+},
+{
+"kind": "site",
+"name": "Chelmsford Theatre",
+"url": "https://www.chelmsfordtheatre.co.uk",
+"status": 200,
+"final": "https://www.chelmsfordtheatre.co.uk",
+"title": "Chelmsford Theatre | Performing Arts Venue in Essex"
+},
+{
+"kind": "site",
+"name": "Thameside Theatre",
+"url": "https://www.thameside-theatre.co.uk",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "site",
+"name": "Focal Point Gallery",
+"url": "https://www.fpg.org.uk",
+"status": 200,
+"final": "https://www.fpg.org.uk",
+"title": "Home Page - Focal Point Gallery",
+"feed": {
+"url": "https://www.fpg.org.uk/feed/",
+"items": 1,
+"newest": "2018-05-29T14:17:54Z",
+"sample": [
+"Hello world!"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Essex Book Festival",
+"url": "https://essexbookfestival.org.uk",
+"status": 200,
+"final": "https://essexbookfestival.org.uk",
+"title": "Essex Book Festival | Reaching the parts other festivals do not reach",
+"feed": {
+"url": "https://essexbookfestival.org.uk/news/feed/",
+"items": 0,
+"newest": "",
+"sample": [],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Colchester Arts Centre",
+"url": "https://www.colchesterartscentre.com",
+"status": 200,
+"final": "https://colchesterartscentre.com/",
+"title": "Colchester Arts Centre"
+},
+{
+"kind": "site",
+"name": "Diocese of Chelmsford",
+"url": "https://www.chelmsford.anglican.org",
+"status": 200,
+"final": "https://www.chelmsford.anglican.org",
+"title": "The Diocese of Chelmsford in Essex and East London"
+},
+{
+"kind": "site",
+"name": "Diocese of Brentwood",
+"url": "https://www.dioceseofbrentwood.net",
+"status": 200,
+"final": "https://www.dioceseofbrentwood.net",
+"title": "Brentwood Catholic Diocese - Covering Essex and East London, UK",
+"feed": {
+"url": "https://www.dioceseofbrentwood.net/feed/",
+"items": 0,
+"newest": "",
+"sample": [],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Chelmsford Cathedral",
+"url": "https://www.chelmsfordcathedral.org.uk",
+"status": 200,
+"final": "https://www.chelmsfordcathedral.org.uk",
+"title": "Chelmsford Cathedral - A unique place of hospitality, welcome, stillness and prayer"
+},
+{
+"kind": "site",
+"name": "Essex Chambers of Commerce",
+"url": "https://www.essexchambers.co.uk",
+"status": 200,
+"final": "https://www.essexchambers.co.uk",
+"title": "Welcome to Essex Chambers of Commerce"
+},
+{
+"kind": "site",
+"name": "FSB East of England",
+"url": "https://www.fsb.org.uk",
+"status": 200,
+"final": "https://maintenance.fsb.org.uk/",
+"title": "Scheduled maintenance | FSB"
+},
+{
+"kind": "site",
+"name": "Port of Tilbury (Forth Ports)",
+"url": "https://www.forthports.co.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "DP World UK",
+"url": "https://www.dpworld.com/united-kingdom",
+"status": 200,
+"final": "https://www.dpworld.com/en/about-us/our-locations/united-kingdom",
+"title": "Our Locations In The United Kingdom | DP World"
+},
+{
+"kind": "site",
+"name": "Greater Anglia newsroom",
+"url": "https://www.greateranglia.co.uk/about-us/news-desk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "National Highways press",
+"url": "https://nationalhighways.co.uk/press/",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Lower Thames Crossing",
+"url": "https://nationalhighways.co.uk/our-roads/lower-thames-crossing/",
+"status": 200,
+"final": "https://nationalhighways.co.uk/roads-and-travel/road-projects/lower-thames-crossing/",
+"title": "Lower Thames Crossing - National Highways"
+},
+{
+"kind": "site",
+"name": "National Grid Norwich to Tilbury",
+"url": "https://www.nationalgrid.com/electricity-transmission/network-and-infrastructure/infrastructure-projects/norwich-to-tilbury",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "UK Power Networks news",
+"url": "https://www.ukpowernetworks.co.uk/news",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Anglian Water newsroom",
+"url": "https://www.anglianwater.co.uk/news/",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Affinity Water news",
+"url": "https://www.affinitywater.co.uk/news",
+"status": 200,
+"final": "https://www.affinitywater.co.uk/news",
+"title": "Affinity Water"
+},
+{
+"kind": "site",
+"name": "Essex PFCC",
+"url": "https://www.essex.pfcc.police.uk",
+"status": 200,
+"final": "https://www.essex.pfcc.police.uk",
+"title": "Essex PFCC - Home"
+},
+{
+"kind": "site",
+"name": "East of England Ambulance",
+"url": "https://www.eastamb.nhs.uk",
+"status": 200,
+"final": "https://www.eastamb.nhs.uk",
+"title": "East of England Ambulance Service Homepage"
+},
+{
+"kind": "site",
+"name": "Mid and South Essex NHS FT",
+"url": "https://www.mse.nhs.uk",
+"status": 200,
+"final": "https://www.mse.nhs.uk",
+"title": "Welcome to the website of Mid and South Essex NHS Foundation Trust | Mid and South Essex NHS Foundation Trust"
+},
+{
+"kind": "site",
+"name": "NELFT",
+"url": "https://www.nelft.nhs.uk",
+"status": 200,
+"final": "https://www.nelft.nhs.uk",
+"title": "Home | NELFT NHS Foundation Trust"
+},
+{
+"kind": "site",
+"name": "Hertfordshire and West Essex ICB",
+"url": "https://www.hertsandwestessex.ics.nhs.uk",
+"status": 200,
+"final": "https://www.centraleast.icb.nhs.uk/",
+"title": "Central East ICB",
+"feed": {
+"url": "https://www.centraleast.icb.nhs.uk/feed/",
+"items": 10,
+"newest": "2026-12-04T09:08:44Z",
+"sample": [
+"Early flu surge sees high hospitalisation in East of England as NHS urges people to get va",
+"Events highlight hidden dangers of high blood pressure",
+"High street pharmacies are best place for children to get winter flu vaccines as cases ris"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Suffolk and North East Essex ICB",
+"url": "https://suffolkandnortheastessex.icb.nhs.uk",
+"status": 200,
+"final": "https://www.norfolkandsuffolk.icb.nhs.uk/",
+"title": "Norfolk & Suffolk ICB",
+"feed": {
+"url": "https://www.norfolkandsuffolk.icb.nhs.uk/feed/",
+"items": 10,
+"newest": "2026-11-20T08:23:15Z",
+"sample": [
+"Get your flu vaccine now to help protect yourself and your loved ones this Christmas",
+"Football helps kick-start conversations about men’s mental health at Portman Road",
+"Antibiotics aren’t always the answer: NHS urges responsible use this winter"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Essex Climate Action Commission",
+"url": "https://www.essexclimate.org.uk",
+"status": 200,
+"final": "https://www.essexclimate.org.uk",
+"title": "Essex Climate Commission |",
+"feed": {
+"url": "https://www.essexclimate.org.uk/rss.xml",
+"items": 10,
+"newest": "2026-08-03T10:12:59Z",
+"sample": [
+"Contact Us",
+"ClimACTivist",
+"Community Solar Project Powers Ahead in Ingatestone and Fryerning"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "CPRE Essex",
+"url": "https://www.cpreessex.org.uk",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "site",
+"name": "NFU East",
+"url": "https://www.nfuonline.com/regions/east/",
+"status": 200,
+"final": "https://www.nfuonline.com/regions/nfu-east/",
+"title": "NFU East – NFUonline"
+},
+{
+"kind": "site",
+"name": "RSPB",
+"url": "https://www.rspb.org.uk",
+"status": 200,
+"final": "https://www.rspb.org.uk",
+"title": "RSPB - A Conservation Charity for Birds and Wildlife"
+},
+{
+"kind": "site",
+"name": "RHS Hyde Hall",
+"url": "https://www.rhs.org.uk/gardens/hyde-hall",
+"status": 200,
+"final": "https://www.rhs.org.uk/gardens/hyde-hall",
+"title": "Discover RHS Garden Hyde Hall – A Hidden Gem in Essex"
+},
+{
+"kind": "site",
+"name": "Essex Police Museum",
+"url": "https://www.essexpolicemuseum.org.uk",
+"status": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate ("
+},
+{
+"kind": "site",
+"name": "Unite East",
+"url": "https://www.unitetheunion.org",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "GMB London",
+"url": "https://www.gmblondon.org.uk",
+"status": 200,
+"final": "https://www.gmblondon.org.uk",
+"title": "GMB London Region - Make Work Better | GMB London"
+},
+{
+"kind": "site",
+"name": "NEU",
+"url": "https://neu.org.uk",
+"status": 200,
+"final": "https://neu.org.uk",
+"title": "National Education Union | Home"
+},
+{
+"kind": "site",
+"name": "Chelmer Housing Partnership",
+"url": "https://www.chp.org.uk",
+"status": 200,
+"final": "https://www.chp.org.uk",
+"title": "Welcome to CHP, a housing association based in Essex | Customer | CHP Website"
+},
+{
+"kind": "site",
+"name": "Eastlight Community Homes",
+"url": "https://www.eastlighthomes.co.uk",
+"status": 200,
+"final": "https://www.eastlighthomes.co.uk",
+"title": "Welcome to Eastlight | Eastlight Community Homes"
+},
+{
+"kind": "site",
+"name": "Estuary Housing",
+"url": "https://www.estuary.co.uk",
+"status": 200,
+"final": "https://estuary.co.uk/",
+"title": "Home | Estuary"
+},
+{
+"kind": "site",
+"name": "Peabody",
+"url": "https://www.peabody.org.uk",
+"status": 200,
+"final": "https://www.peabody.org.uk",
+"title": "Peabody housing association - Peabody"
+},
+{
+"kind": "site",
+"name": "USP College",
+"url": "https://www.uspcollege.ac.uk",
+"status": 200,
+"final": "https://www.uspcollege.ac.uk",
+"title": "A-Levels, T-Levels, Vocational Courses and Higher Education in..."
+},
+{
+"kind": "site",
+"name": "New City College",
+"url": "https://www.ncclondon.ac.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Writtle (ARU Writtle)",
+"url": "https://www.writtle.ac.uk",
+"status": "HTTP 301"
+},
+{
+"kind": "site",
+"name": "Advertising Standards Authority rulings",
+"url": "https://www.asa.org.uk/codes-and-rulings/rulings.html",
+"status": 200,
+"final": "https://www.asa.org.uk/codes-and-rulings/rulings.html",
+"title": "Rulings - ASA | CAP"
+},
+{
+"kind": "site",
+"name": "ICO enforcement",
+"url": "https://ico.org.uk/action-weve-taken/enforcement/",
+"status": 200,
+"final": "https://ico.org.uk/action-weve-taken/enforcement/",
+"title": "Enforcement action | ICO"
+},
+{
+"kind": "site",
+"name": "Gambling Commission",
+"url": "https://www.gamblingcommission.gov.uk/news",
+"status": 200,
+"final": "https://www.gamblingcommission.gov.uk/news",
+"title": "News"
+},
+{
+"kind": "site",
+"name": "Ofcom",
+"url": "https://www.ofcom.org.uk/news-and-updates",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Ofwat",
+"url": "https://www.ofwat.gov.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "MPTS doctors tribunals",
+"url": "https://www.mpts-uk.org",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "HCPC hearings",
+"url": "https://www.hcpts-uk.org",
+"status": 200,
+"final": "https://www.hcpts-uk.org",
+"title": "HCPTS | Health and Care Professions Tribunal Service"
+},
+{
+"kind": "site",
+"name": "Social Work England",
+"url": "https://www.socialworkengland.org.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "General Dental Council hearings",
+"url": "https://www.dentalhearings.org",
+"status": 200,
+"final": "https://www.dentalhearings.org",
+"title": "Home"
+},
+{
+"kind": "site",
+"name": "General Pharmaceutical Council",
+"url": "https://www.pharmacyregulation.org",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Bar Tribunals",
+"url": "https://www.tbtas.org.uk",
+"status": 200,
+"final": "https://www.tbtas.org.uk",
+"title": "Home - The Bar Tribunal and Adjudication Services",
+"feed": {
+"url": "https://www.tbtas.org.uk/feed/",
+"items": 1,
+"newest": "2014-03-13T09:35:15Z",
+"sample": [
+"Title"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Parliament committees news",
+"url": "https://committees.parliament.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Electoral Commission",
+"url": "https://www.electoralcommission.org.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Local Government Boundary Commission",
+"url": "https://www.lgbce.org.uk",
+"status": 200,
+"final": "https://www.lgbce.org.uk",
+"title": "The Local Government Boundary Commission for England | LGBCE",
+"feed": {
+"url": "https://www.lgbce.org.uk/rss.xml",
+"items": 8,
+"newest": "2023-02-06T09:25:35Z",
+"sample": [
+"Contact us",
+"News",
+"Library"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Planning Inspectorate NSIP",
+"url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk",
+"status": 200,
+"final": "https://national-infrastructure-consenting.planninginspectorate.gov.uk",
+"title": "Welcome to Find a National Infrastructure Project"
+},
+{
+"kind": "site",
+"name": "Historic England news",
+"url": "https://historicengland.org.uk/whats-new/news/",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "National Trust East",
+"url": "https://www.nationaltrust.org.uk",
+"status": 200,
+"final": "https://www.nationaltrust.org.uk",
+"title": "Home | National Trust"
+},
+{
+"kind": "site",
+"name": "Arts Council England",
+"url": "https://www.artscouncil.org.uk/news",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "National Lottery Community Fund",
+"url": "https://www.tnlcommunityfund.org.uk/news",
+"status": 200,
+"final": "https://www.tnlcommunityfund.org.uk/news",
+"title": "News | The National Lottery Community Fund"
+},
+{
+"kind": "site",
+"name": "Canal & River Trust",
+"url": "https://canalrivertrust.org.uk/news-and-views",
+"status": 200,
+"final": "https://canalrivertrust.org.uk/news-and-views",
+"title": "News and views | Canal & River Trust"
+},
+{
+"kind": "site",
+"name": "Port of London Authority",
+"url": "https://pla.co.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "RNLI news",
+"url": "https://rnli.org/news-and-media",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Trinity House",
+"url": "https://www.trinityhouse.co.uk",
+"status": 200,
+"final": "https://www.trinityhouse.co.uk",
+"title": "Home | Trinity House"
+},
+{
+"kind": "site",
+"name": "Essex Search and Rescue",
+"url": "https://www.essexsearchandrescue.org.uk",
+"status": 200,
+"final": "https://essexsearchandrescue.org.uk/",
+"title": "Essex Search and Rescue – Assisting the Police searching for vulnerable missing people",
+"feed": {
+"url": "https://essexsearchandrescue.org.uk/feed/",
+"items": 0,
+"newest": "",
+"sample": [],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Tiptree (Wilkin & Sons)",
+"url": "https://www.tiptree.com",
+"status": 200,
+"final": "https://www.tiptree.com",
+"title": "Tiptree Jam & Preserves | Wilkin & Sons Since 1885"
+},
+{
+"kind": "site",
+"name": "Ford UK media",
+"url": "https://media.ford.com/content/fordmedia/feu/gb/en.html",
+"status": 200,
+"final": "https://www.fromtheroad.ford.com/eur/en/home",
+"title": "Ford Official Site | Vehicles, History & Community"
+},
+{
+"kind": "site",
+"name": "Leonardo UK",
+"url": "https://uk.leonardo.com",
+"status": 200,
+"final": "https://uk.leonardo.com/en/",
+"title": "Leonardo UK | Leonardo in the UK"
+},
+{
+"kind": "site",
+"name": "Teledyne e2v",
+"url": "https://www.teledyne-e2v.com",
+"status": 200,
+"final": "https://www.teledyne-e2v.com/en-us",
+"title": "Teledyne e2v - Everywhereyoulook!"
+},
+{
+"kind": "site",
+"name": "Amazon UK news",
+"url": "https://www.aboutamazon.co.uk",
+"status": 200,
+"final": "https://www.aboutamazon.co.uk",
+"title": "About Amazon",
+"feed": {
+"url": "https://www.aboutamazon.co.uk/rss/feed.rss",
+"items": 10,
+"newest": "2026-12-03T08:30:09Z",
+"sample": [
+"An update on Amazon leadership in the UK",
+"Prime members get new fuel savings at Shell stations across Great Britain",
+"2026 UK Delivered: See your year in music and what the UK streamed most"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Essex Pride",
+"url": "https://www.essexpride.org.uk",
+"status": "URLError: <urlopen error timed out>"
+},
+{
+"kind": "site",
+"name": "Visit Essex",
+"url": "https://www.visitessex.com",
+"status": 200,
+"final": "https://www.visitessex.com",
+"title": "Visit Essex | Official Tourist Guide"
+},
+{
+"kind": "site",
+"name": "Jaywick Sands Happy Club",
+"url": "https://www.jaywicksandshappyclub.co.uk",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "site",
+"name": "Chelmsford City Racecourse",
+"url": "https://www.chelmsfordcityracecourse.com",
+"status": 200,
+"final": "https://www.chelmsford-racecourse.co.uk/",
+"title": "Chelmsford City Racecourse"
+},
+{
+"kind": "site",
+"name": "Colchester Garrison (Army)",
+"url": "https://www.army.mod.uk/news/",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "TfL press",
+"url": "https://tfl.gov.uk/info-for/media/press-releases",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Thames Estuary Growth Board",
+"url": "https://thamesestuary.org.uk",
+"status": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+},
+{
+"kind": "site",
+"name": "Essex Developers Group",
+"url": "https://www.housingessex.org",
+"status": 200,
+"final": "https://www.housingessex.org",
+"title": "Housing Essex - A voice for Housing Partnerships in Essex",
+"feed": {
+"url": "https://www.housingessex.org/feed/",
+"items": 10,
+"newest": "2026-11-09T23:05:06Z",
+"sample": [
+"Stronger together: Essex Housing Awards 2026 celebrates building a better Essex",
+"Deliberations are complete: The 2026 Essex Housing Awards shortlist is now LIVE",
+"Navigating BNG training event for developers"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Transport for the South East",
+"url": "https://transportforthesoutheast.org.uk",
+"status": 200,
+"final": "https://transportforthesoutheast.org.uk",
+"title": "Transport for the South East",
+"feed": {
+"url": "https://transportforthesoutheast.org.uk/feed/",
+"items": 10,
+"newest": "2026-12-04T12:58:42Z",
+"sample": [
+"New train investment welcomed as boost for passengers and growth in the South East",
+"Laying the Foundations for Transport at the Sussex and Brighton Strategic Authority",
+"New Government Rail Freight Targets"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Braintree Village",
+"url": "https://www.braintree-village.com",
+"status": 200,
+"final": "https://www.braintree-village.com/en",
+"title": "Outlet shopping in Essex | Braintree Village"
+},
+{
+"kind": "site",
+"name": "Lakeside",
+"url": "https://lakeside-shopping.com",
+"status": 200,
+"final": "https://lakeside-shopping.com",
+"title": "Lakeside Shopping Centre",
+"feed": {
+"url": "https://lakeside-shopping.com/feed/",
+"items": 10,
+"newest": "2026-12-04T13:53:39Z",
+"sample": [
+"Footasylum Christmas Campaign",
+"H Beauty Cafe",
+"Christmas – Naughty or Nice"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Essex Fire Brigades Union",
+"url": "https://www.fbu.org.uk",
+"status": 200,
+"final": "https://www.fbu.org.uk",
+"title": "Fire Brigades Union | The Voice Of Firefighters",
+"feed": {
+"url": "https://www.fbu.org.uk/rss.xml",
+"items": 10,
+"newest": "2024-09-17T11:58:27Z",
+"sample": [
+"Firefighter magazine",
+"Rebels and resistance",
+"Spokesperson training"
+],
+"type": "rss"
+}
+},
+{
+"kind": "site",
+"name": "Reform UK Essex",
+"url": "https://www.reformparty.uk",
+"status": "HTTP 403"
+},
+{
+"kind": "site",
+"name": "Essex Liberal Democrats",
+"url": "https://www.essexlibdems.org.uk",
+"status": 200,
+"final": "https://www.eastlibdems.org.uk/essex/",
+"title": "Essex - East of England Liberal Democrats"
+},
+{
+"kind": "site",
+"name": "Essex Green Party",
+"url": "https://essex.greenparty.org.uk",
+"status": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+},
+{
+"kind": "site",
+"name": "Southend Labour",
+"url": "https://www.southendlabour.org.uk",
+"status": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+},
+{
+"kind": "site",
+"name": "Essex Conservatives",
+"url": "https://www.essexconservatives.com",
+"status": "URLError: <urlopen error [Errno -2] Name or service not known>"
+},
+{
+"kind": "feed",
+"name": "London Gazette: notices mentioning Essex",
+"url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Essex&results-page-size=50",
+"status": 200,
+"feed": {
+"url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Essex&results-page-size=50",
+"items": 50,
+"newest": "2026-10-13T13:07:59Z",
+"sample": [
+"The London Gazette, Supplement 822956, Page 1501",
+"The London Gazette, Supplement 822598, Page 597",
+"The London Gazette, Supplement 826022, Page 2143"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "London Gazette: insolvency notices Essex",
+"url": "https://www.thegazette.co.uk/insolvency/notice/data.feed?text=Essex&results-page-size=50",
+"status": 200,
+"feed": {
+"url": "https://www.thegazette.co.uk/insolvency/notice/data.feed?text=Essex&results-page-size=50",
+"items": 50,
+"newest": "2014-06-02T08:35:37Z",
+"sample": [
+"Amendment of Title of Proceedings",
+"Amendment of Title of Proceedings",
+"Amendment of Title of Proceedings"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "London Gazette: Chelmsford",
+"url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Chelmsford&results-page-size=30",
+"status": 200,
+"feed": {
+"url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Chelmsford&results-page-size=30",
+"items": 30,
+"newest": "2024-08-27T08:15:24Z",
+"sample": [
+"The London Gazette, Issue 32965, Page 6160",
+"The London Gazette, Issue 33433, Page 6884",
+"The London Gazette, Issue 50675, Page 12821"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "London Gazette: Southend",
+"url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Southend&results-page-size=30",
+"status": 200,
+"feed": {
+"url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Southend&results-page-size=30",
+"items": 30,
+"newest": "2024-08-20T08:55:41Z",
+"sample": [
+"The London Gazette, Supplement 826176, Page 1685",
+"The London Gazette, Supplement 822697, Page 1397",
+"The London Gazette, Supplement 822376, Page 1436"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "London Gazette: Colchester",
+"url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Colchester&results-page-size=30",
+"status": 200,
+"feed": {
+"url": "https://www.thegazette.co.uk/all-notices/notice/data.feed?text=Colchester&results-page-size=30",
+"items": 30,
+"newest": "2026-08-05T09:59:43Z",
+"sample": [
+"Town and Country Planning",
+"The London Gazette, Issue 28513, Page 5263",
+"The London Gazette, Issue 28513, Page 5252"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "National Highways East unplanned events",
+"url": "https://m.highwaysengland.co.uk/feeds/rss/UnplannedEvents/East.xml",
+"status": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired ("
+},
+{
+"kind": "feed",
+"name": "Food Standards Agency alerts",
+"url": "https://www.food.gov.uk/rss-feed/alerts",
+"status": "HTTP 404"
+},
+{
+"kind": "feed",
+"name": "Charity Commission inquiries",
+"url": "https://www.gov.uk/government/organisations/charity-commission.atom",
+"status": 200,
+"feed": {
+"url": "https://www.gov.uk/government/organisations/charity-commission.atom",
+"items": 20,
+"newest": "2026-12-03T10:53:46Z",
+"sample": [
+"Investigation launched as dispute risks bringing disability charity to a halt",
+"Transparency data: Register of merged charities",
+"Regulators encourage giving safely this Giving Tuesday"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "Ofsted",
+"url": "https://www.gov.uk/government/organisations/ofsted.atom",
+"status": 200,
+"feed": {
+"url": "https://www.gov.uk/government/organisations/ofsted.atom",
+"items": 20,
+"newest": "2026-12-04T09:30:01Z",
+"sample": [
+"Guidance: Framework for the regulation of providers on the General Childcare Register",
+"Guidance: Inspecting and regulating registered childcare providers: information for parent",
+"Guidance: Early years and childcare: Ofsted's enforcement policy"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "Planning Inspectorate",
+"url": "https://www.gov.uk/government/organisations/planning-inspectorate.atom",
+"status": 200,
+"feed": {
+"url": "https://www.gov.uk/government/organisations/planning-inspectorate.atom",
+"items": 20,
+"newest": "2026-12-03T14:31:51Z",
+"sample": [
+"Section 62A Planning Application: S62A/2026/0166/ Land North of Old Quarry House, Fenway, ",
+"Guidance: Local plans: monitoring progress (legacy system)",
+"Common land notices and decisions published in 2023, 2024, 2025 and 2026"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "Insolvency Service",
+"url": "https://www.gov.uk/government/organisations/insolvency-service.atom",
+"status": 200,
+"feed": {
+"url": "https://www.gov.uk/government/organisations/insolvency-service.atom",
+"items": 20,
+"newest": "2026-12-04T15:24:37Z",
+"sample": [
+"Transparency data: Publication of data on Advanced Notification of Redundancy Scheme",
+"Company director sentenced after liquidators unable to verify more than £1 million",
+"Former Subway franchise director banned after exploiting Eat Out to Help Out"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "Serious Fraud Office",
+"url": "https://www.gov.uk/government/organisations/serious-fraud-office.atom",
+"status": 200,
+"feed": {
+"url": "https://www.gov.uk/government/organisations/serious-fraud-office.atom",
+"items": 20,
+"newest": "2026-12-02T09:25:44Z",
+"sample": [
+"Guidance: SFO Deferred Prosecution Agreement with Güralp Systems Limited",
+"FOI release: FOI Log - November 2026",
+"Transparency data: Workforce management information"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "HM Revenue & Customs",
+"url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+"status": 200,
+"feed": {
+"url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+"items": 20,
+"newest": "2026-12-04T19:11:34Z",
+"sample": [
+"Corporate Intangibles Research and Development Manual",
+"Guidance: Import Control System 2: service availability and issues",
+"International Manual"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "Environment Agency",
+"url": "https://www.gov.uk/government/organisations/environment-agency.atom",
+"status": 200,
+"feed": {
+"url": "https://www.gov.uk/government/organisations/environment-agency.atom",
+"items": 20,
+"newest": "2026-12-05T10:32:13Z",
+"sample": [
+"River Thames: current river conditions",
+"Waste incinerator plant: apply for R1 status",
+"Notice: NE48 4AL, R S Conley: environmental permit application advertisement - 231/GW/0005"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "Driver and Vehicle Standards Agency",
+"url": "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency.atom",
+"status": 200,
+"feed": {
+"url": "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency.atom",
+"items": 20,
+"newest": "2026-12-03T13:00:02Z",
+"sample": [
+"DVSA opening hours: Christmas and New Year",
+"Appendix 6: Tester training and demonstration tests",
+"MOT testing guide for test stations"
+],
+"type": "atom"
+}
+},
+{
+"kind": "feed",
+"name": "Trading Standards (National)",
+"url": "https://www.nationaltradingstandards.uk/feed/",
+"status": "HTTP 404"
+},
+{
+"kind": "feed",
+"name": "UK Parliament petitions",
+"url": "https://petition.parliament.uk/petitions.atom?state=open",
+"status": "HTTP 406"
+},
+{
+"kind": "feed",
+"name": "Reddit Essex",
+"url": "https://old.reddit.com/r/essex/new/.rss",
+"status": "robots.txt does not allow"
+}
+]
+}
