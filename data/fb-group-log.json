@@ -4930,8 +4930,8 @@
    "s": "anglia-ruskin-sashas-workplace-harassment-tool-ukri-funding",
    "t": 1796478740510,
    "h": "Anglia Ruskin wins £250,000 to ready its harassment early-warning tool",
-   "result": "pending",
-   "note": "Trial 2 Dec; Chelmsford local, 2 of 11 (after NEW Beaulieu). Submitted for admin approval."
+   "result": "live",
+   "note": "Trial 2 Dec; Chelmsford local, 2 of 11 (after NEW Beaulieu). Submitted for admin approval. Approved by 16:45 5 Dec (notification; no longer Pending)."
   },
   {
    "g": "tiptree-network-6614",
@@ -4972,6 +4972,14 @@
    "h": "Busier than ever: Stansted adds 800,000 passengers on last year",
    "result": "live",
    "note": "Trial 2 Dec; Essex-wide 17 of 20. Live at once (top of feed, Just now)."
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "waltham-abbey-sewardstone-road-fatal-crash-two-vans-appeal",
+   "t": 1796489027440,
+   "h": "Man dies after two vans crash on Sewardstone Road in Waltham Abbey",
+   "result": "live",
+   "note": "Trial 2 Dec; the lead (w8, Epping Forest + all), 1 of 11. Hook: van driver in his 60s died, police want dashcam or doorbell footage. Live at once (top of feed). Waltham Abbey Support, Epping, Loughton and CrimeWatch Essex still Pending-blocked at 16:45."
   }
  ],
  "joins": [
