@@ -4562,8 +4562,8 @@
    "s": "stansted-fastest-growing-mag-airport-800000-more-passengers-half-year",
    "t": 1796464004857,
    "h": "Busier than ever: Stansted adds 800,000 passengers on last year",
-   "result": "pending",
-   "note": "Trial 2 Dec; Essex-wide 2 of 20, submitted for admin approval"
+   "result": "live",
+   "note": "Trial 2 Dec; Essex-wide 2 of 20, submitted for admin approval Approved (notification seen 5 Dec 13:4x)."
   },
   {
    "g": "lovegreatdunmow-0134",
@@ -4690,8 +4690,8 @@
    "s": "essex-councillor-kerry-smith-sink-asylum-seekers-channel",
    "t": 1796468408521,
    "h": "Essex councillor says he would sink asylum seekers in the Channel",
-   "result": "pending",
-   "note": "Trial 2 Dec. Owner push 5 Dec 09:57 (Kerry Smith, biggest groups). Maldon's earlier Broomfield maternity post was approved this morning, clearing the group. Quote and chairman's reminder only. Held for admin approval."
+   "result": "live",
+   "note": "Trial 2 Dec. Owner push 5 Dec 09:57 (Kerry Smith, biggest groups). Maldon's earlier Broomfield maternity post was approved this morning, clearing the group. Quote and chairman's reminder only. Held for admin approval. Approved (notification seen 5 Dec 13:4x)."
   },
   {
    "g": "what-s-going-on-in-and-aroun-3633",
@@ -4714,8 +4714,8 @@
    "s": "south-woodham-ferrers-marsh-farm-lumina-light-trail-competition-family-ticket",
    "t": 1796471112749,
    "h": "COMPETITION: Win a family ticket to Marsh Farm's Lumina light trail",
-   "result": "pending",
-   "note": "Owner push confirmed 5 Dec 11:39: every eligible group."
+   "result": "live",
+   "note": "Owner push confirmed 5 Dec 11:39: every eligible group. Approved (notification seen 5 Dec 13:4x)."
   },
   {
    "g": "events-in-essex-6969",
@@ -4826,16 +4826,16 @@
    "s": "south-woodham-ferrers-marsh-farm-lumina-light-trail-competition-family-ticket",
    "t": 1796475097535,
    "h": "COMPETITION: Win a family ticket to Marsh Farm's Lumina light trail",
-   "result": "pending",
-   "note": "Owner push confirmed 5 Dec 11:39: every eligible group."
+   "result": "live",
+   "note": "Owner push confirmed 5 Dec 11:39: every eligible group. Approved (notification seen 5 Dec 13:4x)."
   },
   {
    "g": "i-love-stansted-mountfitchet-0423",
    "s": "south-woodham-ferrers-marsh-farm-lumina-light-trail-competition-family-ticket",
    "t": 1796475383382,
    "h": "COMPETITION: Win a family ticket to Marsh Farm's Lumina light trail",
-   "result": "pending",
-   "note": "Owner push confirmed 5 Dec 11:39: every eligible group."
+   "result": "live",
+   "note": "Owner push confirmed 5 Dec 11:39: every eligible group. Approved (notification seen 5 Dec 13:4x)."
   },
   {
    "g": "little-thurrock-community-fo-2316",
@@ -4900,6 +4900,14 @@
    "h": "COMPETITION: Win a family ticket to Marsh Farm's Lumina light trail",
    "result": "live",
    "note": "Owner push confirmed 5 Dec 11:39: every eligible group."
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "essex-councillor-kerry-smith-sink-asylum-seekers-channel",
+   "t": 1796478389991,
+   "h": "Essex councillor says he would sink asylum seekers in the Channel",
+   "result": "live",
+   "note": "Trial 2 Dec; owner push 5 Dec 09:57. Hook: At County Hall on Tuesday, county councillor Kerry Smith said he would sink asylum seekers in the Channel. Council leader Peter Harris distanced himself from it."
   }
  ],
  "joins": [
