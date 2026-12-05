@@ -1491,6 +1491,17 @@
   "none": "no road named",
   "sig": "[[], \"Waltham Abbey\", null]"
  },
+ "waltham-abbey-sewardstone-road-fatal-crash-two-vans-appeal": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-05T15:48:41Z",
+  "road": "Sewardstone Road",
+  "sig": "[[\"Sewardstone Road\"], \"Waltham Abbey\", null]",
+  "src": "/img/maps/waltham-abbey-sewardstone-road-fatal-crash-two-vans-appeal.svg",
+  "town": "Waltham Abbey",
+  "w": 1200
+ },
  "warley-burst-water-main-floodwater-five-houses": {
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
