@@ -18,9 +18,9 @@ Officers were called to Sewardstone Road at around 4.30pm on Friday 4 December, 
 
 One of the drivers, a man in his 60s, was taken to hospital but died later that evening. His family have been told.
 
-Sewardstone Road is the A112, the main road running south from Waltham Abbey towards Chingford. It is busy with commuter and delivery traffic, and the crash happened as the Friday evening rush hour was building.
+Sewardstone Road is the A112, the main road running south from Waltham Abbey towards Chingford.
 
-Police have not said how the crash happened or whether anyone else was hurt.
+Police have not named the man, and have not said how the crash happened or whether anyone else was hurt. Their investigation is continuing.
 
 Officers want to hear from anyone who saw the collision, or the vans beforehand, and from drivers or residents with dashcam, doorbell or other footage from the area at the time.
 
