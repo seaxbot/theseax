@@ -2,7 +2,7 @@
 
 **Colchester City Council's cabinet has approved £8m of repairs to the ageing leisure centre. Parts will have to shut while the work is done, costing about £1m in lost income.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 3 December 2026, 23:58 (UK time). Updated: Saturday 5 December 2026, 22:36. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 3 December 2026, 23:58 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
