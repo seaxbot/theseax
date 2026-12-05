@@ -2,7 +2,7 @@
 
 **The Essex Illuminated Christmas Charity Tractor Run lit up Ongar on Saturday evening, raising money for Essex & Herts Air Ambulance.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Saturday 5 December 2026, 19:44 (UK time). Section: News. Topic: Community.
 
 ## Key points
 
