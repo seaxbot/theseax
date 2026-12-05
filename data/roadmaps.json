@@ -1495,6 +1495,17 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "video-essex-illuminated-tractor-run-ongar-high-street": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-05T19:44:59Z",
+  "road": "High Street",
+  "sig": "[[\"High Street\"], \"Ongar\", null]",
+  "src": "/img/maps/video-essex-illuminated-tractor-run-ongar-high-street.svg",
+  "town": "Ongar",
+  "w": 1200
+ },
  "waltham-abbey-home-bargains-highbridge-refit-christmas-eve": {
   "none": "no road named",
   "sig": "[[], \"Waltham Abbey\", null]"
