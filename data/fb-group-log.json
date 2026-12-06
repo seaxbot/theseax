@@ -5604,6 +5604,14 @@
    "h": "Essex 20mph requests have 'no route' as local highways panels wind down",
    "result": "live",
    "note": "Trial 2 Dec; Essex-wide lead highways panels (w6); Colchester panel angle"
+  },
+  {
+   "g": "wickford-chat-group-9041",
+   "s": "essex-local-highways-panels-disband-april-2027-20mph-no-route",
+   "t": 1796591581933,
+   "h": "Essex 20mph requests have 'no route' as local highways panels wind down",
+   "result": "pending",
+   "note": "Trial 2 Dec; Essex-wide lead highways panels (w6); Basildon panel angle; held for admin approval"
   }
  ],
  "joins": [
