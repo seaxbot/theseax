@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:28:13.481540+00:00",
+ "at": "2026-12-06T14:39:53.921180+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -41,10 +41,10 @@
    "name": "Tendring District Council",
    "system": "mg",
    "base": "https://tdcdemocracy.tendringdc.gov.uk",
-   "meetings": 12,
+   "meetings": 0,
    "changed": 0,
-   "state": "ok",
-   "note": ""
+   "state": "unreachable",
+   "note": "calendar 502 HTTP Error 502: Bad Gateway"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -142,7 +142,7 @@
   "southend": 3,
   "epping": 3,
   "maldon": 15,
-  "tendring": 15,
+  "tendring": 3,
   "harlow": 3,
   "basildon": 17,
   "brentwood": 3,
