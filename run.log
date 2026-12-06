@@ -1,0 +1,58 @@
+food ok
+contracts ok
+petitions ok
+prices ok
+crime ok
+insolvency: total 126 first entry keys ['author', 'category', 'content', 'f:familyName', 'f:name', 'f:notice-code', 'f:status', 'id', 'link', 'published', 'title', 'updated']
+{"id": "https://www.thegazette.co.uk/id/notice/5266831", "f:status": "published", "f:notice-code": "2509", "f:name": "Jemma", "f:familyName": "Raymond", "title": "Samantha Jane DAW", "link": [{"@href": "https://www.thegazette.co.uk/id/notice/5266831", "@rel": "self"}, {"@href": "https://www.thegazette.co.uk/notice/5266831"}, {"@href": "https://www.thegazette.co.uk/notice/5266831/data.ttl", "@rel": "alternate", "@title": "TURTLE", "@type": "text/turtle"}, {"@href": "https://www.thegazette.co.uk/notice/5266831/data.jsonld", "@rel": "alternate", "@title": "JSON-LD", "@type": "application/json"}, {"@href": "https://www.thegazette.co.uk/notice/5266831/data.rdf", "@rel": "alternate", "@title": "RDF/XML", "@type": "application/rdf+xml"}, {"@href": "https://www.thegazette.co.uk/notice/5266831/data.ttl?view=linked-data", "@rel": "alternate", "@title": "TURTLE", "@type": "text/turtle"}, {"@href": "https://www.thegazette.co.uk/notice/5266831/data.json?view=linked-data", "@rel": "alternate", "@title": "JSON-SIMPLE", "@type": "application/json"}, {"@href": "https://www.thegazette.co.uk/notice/5266831/data.rdfjson?view=linked-data", "@rel": "alternate", "@title": "JSON-RDF", "@type": "application/rdf+json"}, {"@href": "https://www.thegazette.co.uk/notice/5266831/data.rdf?view=linked-data", "@rel": "alternate", "@title": "RDF/XML", "@type": "application/rdf+xml"}, {"@href": "https://www.thegazette.co.uk/notice/5266831/data.xml?view=linked-data", "@rel": "alternate", "@title": "XML", "@type"
+insolvency ok
+elections: count 17 first item keys ['by_election_reason', 'cancellation_reason', 'cancelled', 'children', 'created', 'current', 'division', 'elected_role', 'election_id', 'election_subtype', 'election_title', 'election_type', 'group', 'identifier_type', 'metadata', 'modified', 'organisation', 'poll_open_date', 'replaced_by', 'replaces', 'requires_voter_id', 'seats_contested', 'tags', 'timetable', 'voting_system']
+elections: sample {"election_id": "local.east-ayrshire.cumnock-and-new-cumnock.by.2026-12-10", "election_title": "East Ayrshire local election Cumnock and New Cumnock by-election", "poll_open_date": "2026-12-10", "timetable": {"notice_of_election_deadline": "2026-10-30", "close_of_nominations": "2026-11-06", "sopn_publish_deadline": "2026-11-09", "registration_deadline": "2026-11-23", "postal_vote_application_deadline": "2026-11-24", "proxy_vote_application_deadline": "2026-12-02", "vac_application_deadline": null, "replacement_pack_start_date": "2026-12-04"}, "election_type": {"name": "Local elections", "election_type": "local"}, "election_subtype": null, "organisation": {"official_identifier": "EAY", "organ
+elections: detail keys ['by_election_reason', 'cancellation_reason', 'cancelled', 'children', 'created', 'current', 'division', 'elected_role', 'election_id', 'election_subtype', 'election_title', 'election_type', 'group', 'identifier_type', 'metadata', 'modified', 'organisation', 'poll_open_date', 'replaced_by', 'replaces', 'requires_voter_id', 'seats_contested', 'tags', 'timetable', 'voting_system']
+elections ok
+THE SEAX DATA DESK  |  collected Sunday 06 December 2026, 13:55 UTC
+Official open data, worked out for Essex. Leads for the newsroom: read ops/newsroom.md (DATA DESK) before writing.
+
+== FOOD HYGIENE (Food Standards Agency) ==
+  Ratings of 0 or 1 first seen by the desk in the last 40 hours (inspected in the last 45 days): 2
+  - RATING 0 | Royal Burnham Yacht Club | Other catering premises | The Quay, Burnham On Crouch, Essex CM0 8AU | Maldon | inspected 30 October 2026 | https://ratings.food.gov.uk/business/13997
+  - RATING 1 | Tudor Tea And Coffee | Retailers - other | Units 31 To 35, Thurrock Commercial Centre, Juliet Way, Purfleet-on-Thames RM15 4YD | Thurrock | inspected 30 October 2026 | https://ratings.food.gov.uk/business/390223
+  Share of rated premises with a rating of 0, 1 or 2, by council (highest first):
+  - Rochford: 4.6% (was 4.4% on 20 November 2026) | zero-rated 4, one-rated 15, two-rated 7 of 565 rated | rated 5: 83.4%
+  - Tendring: 3.9% (was 4.2% on 20 November 2026) | zero-rated 4, one-rated 20, two-rated 23 of 1194 rated | rated 5: 66.7%
+  - Southend-On-Sea: 3.1% (was 3.2% on 20 November 2026) | zero-rated 2, one-rated 10, two-rated 31 of 1368 rated | rated 5: 71.1%
+  - Basildon: 2.8% | zero-rated 2, one-rated 18, two-rated 14 of 1210 rated | rated 5: 81.2%
+  - Thurrock: 2.5% (was 2.4% on 20 November 2026) | zero-rated 0, one-rated 15, two-rated 15 of 1191 rated | rated 5: 73.0%
+  - Epping Forest: 2.2% (was 2.1% on 20 November 2026) | zero-rated 0, one-rated 14, two-rated 6 of 930 rated | rated 5: 84.9%
+  - Braintree: 1.4% | zero-rated 0, one-rated 8, two-rated 8 of 1184 rated | rated 5: 85.6%
+  - Uttlesford: 1.4% (was 1.1% on 20 November 2026) | zero-rated 0, one-rated 5, two-rated 4 of 655 rated | rated 5: 89.2%
+  - Maldon: 1.3% (was 1.0% on 20 November 2026) | zero-rated 3, one-rated 3, two-rated 2 of 598 rated | rated 5: 89.0%
+  - Brentwood: 1.2% | zero-rated 0, one-rated 7, two-rated 1 of 694 rated | rated 5: 82.6%
+  - Chelmsford: 1.0% | zero-rated 0, one-rated 8, two-rated 6 of 1459 rated | rated 5: 92.0%
+  - Harlow: 1.0% (was 0.6% on 20 November 2026) | zero-rated 0, one-rated 4, two-rated 2 of 626 rated | rated 5: 81.9%
+  - Castle Point: 0.8% | zero-rated 0, one-rated 3, two-rated 1 of 501 rated | rated 5: 92.8%
+  - Colchester: 0.7% (was 0.9% on 20 November 2026) | zero-rated 2, one-rated 5, two-rated 3 of 1460 rated | rated 5: 91.2%
+
+== CONTRACT AWARDS (Find a Tender and Contracts Finder, last 8 days) ==
+  New awards by Essex public bodies or for work in Essex: 4 (from 1006 UK award notices scanned)
+  - £13,000,000 | ESSEX COUNTY COUNCIL | Microsoft Volume Licensing Agreements | to Phoenix Software Limited | awarded 11 November 2026 | runs 2027-01-01 to 2029-12-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/aa545751-f49d-4a18-a994-335820d21144-923096
+  - £363,300 | Yorkshire Purchasing Organisation | Further Comp Insurance DPS 1198 - Braintree District Council | to Protector Insurance | awarded 7 September 2026 | runs 2026-10-01 to 2030-03-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/3476758e-982a-4c55-88e9-24512c36cf67-923518
+  - £281,529 | Yorkshire Purchasing Organisation | Further Comp Insurance DPS 1198 - Braintree District Council | to Travelers Insurance | awarded 7 September 2026 | runs 2026-10-01 to 2030-03-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/3476758e-982a-4c55-88e9-24512c36cf67-923518
+  - £4,914 | Yorkshire Purchasing Organisation | Further Comp Insurance DPS 1198 - Braintree District Council | to Zurich Insurance Company Ltd | awarded 7 September 2026 | runs 2026-10-01 to 2030-03-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/3476758e-982a-4c55-88e9-24512c36cf67-923518
+
+== PARLIAMENT PETITIONS (the 25 biggest open petitions) ==
+  Essex signs these far MORE than the typical UK constituency (ratio = median Essex seat / median UK seat):
+  - x3.49 | Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations | Essex 4,132 of 65,647 signatures | top: Clacton 539 (UK rank 8 of 650) | https://petition.parliament.uk/petitions/781048
+  - x2.3 | Permanent driving ban on intoxicated drivers guilty of causing death | Essex 2,243 of 84,630 signatures | top: Chelmsford 295 (UK rank 76 of 650) | https://petition.parliament.uk/petitions/771401
+  - x1.77 | Launch a public inquiry into the regulation of animal experimentation | Essex 2,564 of 56,658 signatures | top: Clacton 231 (UK rank 5 of 650) | https://petition.parliament.uk/petitions/778680
+  - x1.5 | Make catapult attacks against animals a standalone criminal offence | Essex 3,374 of 88,996 signatures | top: Rayleigh and Wickford 266 (UK rank 24 of 650) | https://petition.parliament.uk/petitions/777710
+  - x1.42 | Stop using public money to fund animal experiments | Essex 1,302 of 34,885 signatures | top: Maldon 95 (UK rank 10 of 650) | https://petition.parliament.uk/petitions/783326
+  - x1.35 | Require asylum seekers & foreign criminals to be detained on remote UK islands | Essex 1,477 of 36,343 signatures | top: Braintree 167 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/778453
+  - x1.31 | Launch a public inquiry into illegal migration in the UK | Essex 3,679 of 97,586 signatures | top: Clacton 291 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/773633
+  Essex signs these far LESS:
+  Most new Essex signatures since the last run:
+  - +404 | Do not extend the BBC licence fee to streaming services | https://petition.parliament.uk/petitions/769762
+  - +46 | End the religious slaughter exemption and require irreversible stunning | https://petition.parliament.uk/petitions/783423
+  - +37 | Permanent driving ban on intoxicated drivers guilty of causing death | https://petition.parliament.uk/petitions/771401
+  - +25 | Hold a UK-wide public consultation before further expansion of AI data centres | https://petition.parliament.uk/petitions/783905
+  - +
