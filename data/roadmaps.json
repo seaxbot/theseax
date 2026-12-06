@@ -811,6 +811,17 @@
   "town": "Grays",
   "w": 1200
  },
+ "grays-derby-road-bridge-robbery-teenage-boys-phones-appeal": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-06T15:30:58Z",
+  "road": "Derby Road",
+  "sig": "[[\"Derby Road\"], \"Grays\", null]",
+  "src": "/img/maps/grays-derby-road-bridge-robbery-teenage-boys-phones-appeal.svg",
+  "town": "Grays",
+  "w": 1200
+ },
  "grays-essex-fire-museum-best-museum-essex-mums-awards-2026": {
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
@@ -1610,7 +1621,7 @@
   "after": 1,
   "h": 750,
   "kicker": "Where it happened",
-  "made": "2026-12-06T15:30:23Z",
+  "made": "2026-12-06T15:31:03Z",
   "road": "Spa Road",
   "sig": "[[\"Spa Road\"], \"Witham\", null]",
   "src": "/img/maps/witham-spa-road-play-area-fire-appeal.svg",
