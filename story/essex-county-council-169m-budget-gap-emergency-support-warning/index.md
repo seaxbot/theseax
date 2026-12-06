@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Cou
 
 ## Key points
 
-- Next year's gap is £169m, up from £108m in February
+- The budget gap is up from £108m in February
 - It could reach £476m by 2030/31 without action
 - Non-essential spending has been paused since October
 
