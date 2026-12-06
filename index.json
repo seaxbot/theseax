@@ -1,0 +1,41 @@
+[
+ {
+  "id": "pi1143922",
+  "council": "southend",
+  "councilName": "Southend-on-Sea City Council",
+  "title": "The Council",
+  "url": "https://southend.public-i.tv/core/portal/webcast_interactive/1143922",
+  "published": "26 November 2026",
+  "seconds": 4125,
+  "method": "Whisper speech model (distil-small.en) via Hugging Face",
+  "file": "transcripts/southend-pi1143922.txt",
+  "words": 9551,
+  "added": "2026-12-06T10:48:23Z"
+ },
+ {
+  "id": "pi1143923",
+  "council": "southend",
+  "councilName": "Southend-on-Sea City Council",
+  "title": "The Council",
+  "url": "https://southend.public-i.tv/core/portal/webcast_interactive/1143923",
+  "published": "26 November 2026",
+  "seconds": 9847,
+  "method": "Whisper speech model (distil-small.en) via Hugging Face",
+  "file": "transcripts/southend-pi1143923.txt",
+  "words": 23589,
+  "added": "2026-12-05T22:51:33Z"
+ },
+ {
+  "id": "pi1146528",
+  "council": "southend",
+  "councilName": "Southend-on-Sea City Council",
+  "title": "Place Overview & Scrutiny Committee",
+  "url": "https://southend.public-i.tv/core/portal/webcast_interactive/1146528",
+  "published": "3 December 2026",
+  "seconds": 10437,
+  "method": "Whisper speech model (distil-small.en) via Hugging Face",
+  "file": "transcripts/southend-pi1146528.txt",
+  "words": 26833,
+  "added": "2026-12-05T22:21:50Z"
+ }
+]
