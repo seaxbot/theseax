@@ -1,5 +1,5 @@
 {
- "publishAt": "2026-12-08T06:30:00Z",
+ "publishAt": "2026-12-08T13:00:00Z",
  "note": "Owner's request, Sun 6 Dec 2026 07:47: preview of Wednesday's Westminster Hall debate on Basildon University Hospital, triple checked, lots of detail.",
  "items": [
   {
@@ -8,7 +8,11 @@
    "researched": true,
    "tag": "Health",
    "icon": "health",
-   "areas": ["south", "southend", "brentwood"],
+   "areas": [
+    "south",
+    "southend",
+    "brentwood"
+   ],
    "place": "Basildon",
    "weight": 6,
    "source": "UK Parliament",
@@ -45,17 +49,35 @@
     "## What else to watch for",
     "Mr Francois has raised Basildon Hospital in Parliament many times. In January 2025 he told MPs the hospital was \"bursting at the seams\". He said it had been running at 98 to 99 per cent of its bed capacity, as he questioned plans for thousands of new homes in Basildon.",
     "Other Essex MPs are likely to take part. Jen Craft, the Labour MP for Thurrock, and Cllr Mark Hooper of Thurrock Council called in January for the NHS to step in and take over the running of the trust.",
-    "There has been some investment. The trust announced £6 million to improve Basildon's emergency department, and plans to upgrade its helipad for heart patients arriving by air ambulance were approved in July.",
-    "The House of Commons Library has published a briefing for the debate. The Seax will report on what is said on Wednesday afternoon."
+    "There has been some investment. The trust announced £6 million to improve Basildon's emergency department, and plans to upgrade its helipad for heart patients arriving by air ambulance were approved in July."
    ],
    "also": [
-    {"source": "TheyWorkForYou: Westminster Hall, 9 December 2026", "url": "https://www.theyworkforyou.com/calendar/?d=2026-12-09"},
-    {"source": "Care Quality Commission: Basildon University Hospital", "url": "https://www.cqc.org.uk/location/RAJ12"},
-    {"source": "Care Quality Commission: Mid and South Essex NHS Foundation Trust", "url": "https://www.cqc.org.uk/provider/RAJ/inspection-summary"},
-    {"source": "Thurrock Nub News: Government to intervene at Basildon Hospital", "url": "https://thurrock.nub.news/news/local-news/government-to-intervene-at-basildon-hospital-in-bid-to-improve-services-291451"},
-    {"source": "Chelmsford City News: new chief executive announced", "url": "https://www.chelmsfordcitynews.co.uk/news/25982146.mid-south-essex-nhs-trust-new-chief-exec-announced/"},
-    {"source": "Hits Radio: gas and air suspended", "url": "https://www.hellorayo.co.uk/hits-radio/essex/news/basildon-hospital-gas-and-air-suspension"}
-   ]
+    {
+     "source": "TheyWorkForYou: Westminster Hall, 9 December 2026",
+     "url": "https://www.theyworkforyou.com/calendar/?d=2026-12-09"
+    },
+    {
+     "source": "Care Quality Commission: Basildon University Hospital",
+     "url": "https://www.cqc.org.uk/location/RAJ12"
+    },
+    {
+     "source": "Care Quality Commission: Mid and South Essex NHS Foundation Trust",
+     "url": "https://www.cqc.org.uk/provider/RAJ/inspection-summary"
+    },
+    {
+     "source": "Thurrock Nub News: Government to intervene at Basildon Hospital",
+     "url": "https://thurrock.nub.news/news/local-news/government-to-intervene-at-basildon-hospital-in-bid-to-improve-services-291451"
+    },
+    {
+     "source": "Chelmsford City News: new chief executive announced",
+     "url": "https://www.chelmsfordcitynews.co.uk/news/25982146.mid-south-essex-nhs-trust-new-chief-exec-announced/"
+    },
+    {
+     "source": "Hits Radio: gas and air suspended",
+     "url": "https://www.hellorayo.co.uk/hits-radio/essex/news/basildon-hospital-gas-and-air-suspension"
+    }
+   ],
+   "picture": "basildon-hospital"
   }
  ],
  "verifyNotes": {
