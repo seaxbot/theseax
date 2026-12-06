@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Mal
 
 - Aveley travel to Lewes on 12 December
 - Brentwood Town host Carshalton Athletic next
-- Stanway Rovers welcome St Albans City on 12 December
+- Stanway Rovers welcome St Albans City next
 
 ## The story
 
