@@ -1,0 +1,286 @@
+{
+ "at": "2026-12-06T14:39:53.921180+00:00",
+ "window": [
+  "2026-11-15",
+  "2027-01-03"
+ ],
+ "meetings": [
+  {
+   "key": "chelmsford:full-council-december-2026",
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "Full council",
+   "date": "2026-07-15",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/full-council-december-2026/",
+   "cancelled": false,
+   "stage": "held",
+   "packs": [
+    {
+     "title": "the agenda pack of this meeting",
+     "url": "https://www.chelmsford.gov.uk/media/ol2dwlm4/full-council-91226-agenda-pack.pdf"
+    },
+    {
+     "title": "Minutes of meeting on 15 July 2026.",
+     "url": "https://www.chelmsford.gov.uk/media/4vlh312k/15726.pdf"
+    }
+   ],
+   "items": [
+    {
+     "num": "8",
+     "title": "Notice of Motion",
+     "text": " In accordance with notice duly given, Councillor Thorpe-Apps to move:\n This Council notes that:\n 1. On 31 October 2026, the Town and Country Planning (Discharge of Local Planning Authority Functions) (England) Regulations 2026 (SI 2026/854) came into force, made under powers introduced by section 54 of the Planning and Infrastructure Act 2025.\n 2. These regulations introduce a mandatory National Scheme of Delegation across England, removing existing arrangements under which ward councillors could require certain planning applications to be referred to the Planning Committee. This includes householder applications, minor commercial development and minor residential development of between one and nine dwellings on sites smaller than 0.5 hectares, alongside various other categories of planning applications and consents.\n 3. For applications falling within Schedule 2 of the regulations, there is a presumption that decisions will be delegated to planning officers unless at least one of the statutory Gateway Test criteria is satisfied and both the nominated officer and nominated member of the Planning Committee agree that the application should be referred to committee. The criteria concern significant economic, social or environmental issues affecting the local area, or significant planning matters having regard to the development plan and other material considerations.\n",
+     "docs": [],
+     "decided": false,
+     "score": 13
+    },
+    {
+     "num": "4",
+     "title": "The regulations require a formal review of their operation within two years of coming into force, by 31 October 2028.",
+     "text": " 5. During the House of Commons debate on the National Scheme of Delegation on 28 October 2026, the Parliamentary Under-Secretary of State indicated that she would ask the Minister for Housing and Planning to consider an earlier interim or informal assessment of how the new arrangements are operating in practice.\n 6. The Government's statutory guidance also expects local planning authorities to maintain records of cases considered for referral to committee, the outcomes and reasons for decisions, with regular reporting to the Planning Committee and publication on the authority's website.\n This Council believes that:\n 1. Local democracy relies on elected ward councillors being able to represent their residents when planning proposals raise significant local concerns relating to the character of an area, highways, infrastructure, environmental impacts or residential amenity.\n",
+     "docs": [],
+     "decided": false,
+     "score": 13
+    },
+    {
+     "num": "4",
+     "title": "Residents should be able to understand how decisions are made, why applications are or are not referred to committee, and how their elected representatives' concerns have been considered.",
+     "text": " 5. Providing concrete local evidence to the Government's forthcoming statutory review, and pressing for an earlier interim assessment, is essential to demonstrate the practical impact of these changes on communities across Chelmsford.\n This Council therefore resolves to:\n 1. Request that the Leader of the Council writes to the Secretary of State for Housing, Communities and Local Government and Chelmsford's Members of Parliament, expressing concern about the removal of ward councillor call-in arrangements and urging the Government to restore meaningful local democratic oversight. The letter should also request an interim assessment of the new arrangements ahead of the statutory review in October 2028, with the findings made publicly available.\n 2. Note the officer assessment already undertaken regarding planning applications considered by the Planning Committee during 2025/26 which would have been affected by the National Scheme of Delegation, and request that a summary report setting out this assessment is presented to the Planning Committee and made publicly available. The report should include:\n a. The number and categories of applications which would now fall within Schedule 1 and therefore generally be subject to mandatory officer delegation.\n b. The number and categories of applications which would now fall within Schedule 2 and officers' assessment of whether the statutory Gateway Test criteria would likely have been satisfied.\n c. Any key observations regarding the impact of the new arrangements on democratic oversight and committee decision-making.\n 3. Welcome the Council's arrangements for recording and publishing decisions arising from the Schedule 2 Gateway process and request that, after the first twelve months of operation of the National Scheme of Delegation, the Planning Committee receives a review of:\n a. The number of Schedule 2 referral requests received.\n b. The number of applications referred to committee following Gateway assessment.\n c. The information being published regarding Gateway decisions and the reasons for them.\n d. Whether any additional transparency measures should be recommended to Cabinet or Governance Committee to improve public understanding and confidence in the operation of the scheme.\n Venue\n Council Chamber, Civic Centre\n Date\n 09 December 2026 \n Time\n7pm \n About this committee\n",
+     "docs": [],
+     "decided": false,
+     "score": 13
+    },
+    {
+     "num": "7.1",
+     "title": "Business Rate Discretionary Relief Policy Amendment",
+     "text": "To consider the attached report from the Cabinet on 13th October 2026\n",
+     "docs": [
+      {
+       "title": "7.1 Business Rate Discretionary Relief Policy Amendment",
+       "url": "https://www.chelmsford.gov.uk/media/oh0ldq0g/71-amendment-to-discretionary-business-rate-relief-policy-2026_27.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 11
+    },
+    {
+     "num": "7.2",
+     "title": "Local Council Tax Support Scheme 2027/28",
+     "text": "To consider the attached report from the Cabinet on 13th October 2026\n",
+     "docs": [
+      {
+       "title": "7.2 Local Council Tax Support Scheme 2027/28",
+       "url": "https://www.chelmsford.gov.uk/media/arvlpvgs/72-local-council-tax-support-lcts-scheme-2027_28.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 11
+    },
+    {
+     "num": "7.3",
+     "title": "Treasury Management Mid-Year Review 2026/27",
+     "text": " To consider the attached report from the Treasury Management and Investment Sub Committee on 12th October 2026 and Cabinet on 10th November 2026\n",
+     "docs": [
+      {
+       "title": "7.3 Treasury Management Mid-Year Review 2026/27",
+       "url": "https://www.chelmsford.gov.uk/media/4mulxrdw/73-treasury-management-mid-year-review-2026-27.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 11
+    },
+    {
+     "num": "7",
+     "title": "Reports from the Cabinet",
+     "text": "",
+     "docs": [
+      {
+       "title": "7. Reports from the Cabinet",
+       "url": "https://www.chelmsford.gov.uk/media/bmoh12dv/item-7-cabinet-covering-report.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 9
+    },
+    {
+     "num": "2",
+     "title": "Planning committees provide an important opportunity for public scrutiny, democratic accountability and the application of local knowledge to individual planning proposals.",
+     "text": " 3. While Chelmsford City Council must comply with statutory regulations to protect its planning decisions from legal challenge, the removal of existing ward member call-in arrangements risks diminishing local democratic oversight and public confidence in the planning system.\n",
+     "docs": [],
+     "decided": false,
+     "score": 7
+    },
+    {
+     "num": "6",
+     "title": "Cabinet Question Time",
+     "text": "The Leader and Members of the Cabinet to answer questions submitted by Members of the Council in accordance with Council Rules 10.18 to 10.22.\n",
+     "docs": [],
+     "decided": false,
+     "score": 4
+    }
+   ],
+   "new": true,
+   "changed": true
+  },
+  {
+   "key": "chelmsford:south-essex-parking-partnership-joint-committee-december-2026",
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "South essex parking partnership joint committee",
+   "date": "2026-09-17",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/south-essex-parking-partnership-joint-committee-december-2026/",
+   "cancelled": false,
+   "stage": "held",
+   "packs": [
+    {
+     "title": "agenda pack for this meeting",
+     "url": "https://www.chelmsford.gov.uk/media/pzjh35ys/sepp-agenda-pack-10122026.pdf"
+    },
+    {
+     "title": "3. Minutes of the Joint Committee meeting held on 17 September 2026",
+     "url": "https://www.chelmsford.gov.uk/media/yopek2ky/agenda-item-3-minutes-of-the-last-meeting.pdf"
+    }
+   ],
+   "items": [
+    {
+     "num": "7",
+     "title": "Annual Business Plan 2027/28 (Nick Binder)",
+     "text": "",
+     "docs": [
+      {
+       "title": "7. Annual Business Plan 2027/28 (Nick Binder)",
+       "url": "https://www.chelmsford.gov.uk/media/qerbofvy/agenda-item-7-business-plan-2027-28-combined.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 7
+    },
+    {
+     "num": "6",
+     "title": "Financial Report (Michael Packham)",
+     "text": "",
+     "docs": [
+      {
+       "title": "6. Financial Report (Michael Packham)",
+       "url": "https://www.chelmsford.gov.uk/media/4aijiig0/agenda-item-6-financial-report.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 5
+    },
+    {
+     "num": "8",
+     "title": "One-year extension to the Joint Committee Agreement (Nick Binder)",
+     "text": "",
+     "docs": [
+      {
+       "title": "8. One-year extension to the Joint Committee Agreement (Nick Binder)",
+       "url": "https://www.chelmsford.gov.uk/media/pbsg1vh5/agenda-item-8-one-year-extension-to-jc-agreement.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 5
+    },
+    {
+     "num": "9",
+     "title": "Review of the TRO policy (Nick Binder)",
+     "text": "",
+     "docs": [
+      {
+       "title": "9. Review of the TRO policy (Nick Binder)",
+       "url": "https://www.chelmsford.gov.uk/media/2nsadg5z/agenda-item-9-review-of-tro-policy-2026-combined.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 5
+    },
+    {
+     "num": "5",
+     "title": "Operational and Performance Report (Verbal Update - Russell Panter)",
+     "text": "",
+     "docs": [],
+     "decided": false,
+     "score": 4
+    }
+   ],
+   "new": true,
+   "changed": true
+  },
+  {
+   "key": "basildon:9526",
+   "council": "basildon",
+   "councilName": "Basildon Council",
+   "area": "south",
+   "committee": "General Purposes",
+   "date": "2026-12-03",
+   "time": "7.00 p.m.",
+   "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=995&MId=9526",
+   "cancelled": false,
+   "stage": "held",
+   "packs": [
+    {
+     "title": "Agenda frontsheet",
+     "url": "https://www.basildonmeetings.info/documents/g9558/Agenda frontsheet 03rd-Dec-2026 19.00 General Purposes.pdf?T=0"
+    }
+   ],
+   "items": [
+    {
+     "num": "5a",
+     "title": "Mutually Agreed Resignation Scheme (MARS)",
+     "text": "",
+     "docs": [
+      {
+       "title": "Mutually Agreed Resignation Scheme (MARS)",
+       "url": "https://www.basildonmeetings.info/documents/s160840/General Purposes - MARS scheme.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 6
+    },
+    {
+     "num": "4",
+     "title": "Interim Review of Member Allowances",
+     "text": "15.12.2026 Council paper Interim Review of Members' Allowances Scheme - Report of Independent Remuneration Panel V2 , item 4.\nPDF 193 KB",
+     "docs": [
+      {
+       "title": "Interim Review of Member Allowances",
+       "url": "https://www.basildonmeetings.info/documents/s160650/Interim Review of Member Allowances.pdf"
+      },
+      {
+       "title": "15.12.2026 Council paper Interim Review of Members' Allowances Scheme - Report of Independent Remuneration Panel V2 , item 4.",
+       "url": "https://www.basildonmeetings.info/documents/s160782/15.12.2026 Council paper Interim Review of Members Allowances Scheme - Report of Independent Remune.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 5
+    },
+    {
+     "num": "5",
+     "title": "Appointment of Independent Persons (Standards)",
+     "text": "",
+     "docs": [
+      {
+       "title": "Appointment of Independent Persons (Standards)",
+       "url": "https://www.basildonmeetings.info/documents/s160649/Appointment of Independent Persons Standards.pdf"
+      }
+     ],
+     "decided": false,
+     "score": 3
+    },
+    {
+     "num": "7",
+     "title": "Council Award nomination",
+     "text": "Restricted enclosure 9 View the reasons why document 7./2 is restricted\n<div class=\"",
+     "docs": [],
+     "decided": false,
+     "score": 2
+    }
+   ],
+   "new": false,
+   "changed": false
+  }
+ ]
+}
