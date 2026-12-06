@@ -24,9 +24,13 @@ Officers believe a black Ford Kuga may have been involved in the most recent inc
 
 Essex Police said it was taking the incidents seriously and working to identify those responsible.
 
+Officers want to hear from anyone who was in the Calcutta Road area that night and saw anything suspicious. They are also asking for CCTV, dashcam or doorbell footage.
+
+Anyone who can help can contact police online at esxpol.uk/cfLvX or call 101, quoting crime reference 42/192228/26.
+
 ## Sources
 
-- [Essex Police](https://esxpol.uk/cfLvX)
+- [Essex Police - Thurrock District](https://www.essex.police.uk/news/essex/)
 
 ---
 Story page: https://theseax.com/story/tilbury-greggs-outlet-calcutta-road-damaged-three-times-appeal/
