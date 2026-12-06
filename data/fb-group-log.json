@@ -5612,6 +5612,14 @@
    "h": "Essex 20mph requests have 'no route' as local highways panels wind down",
    "result": "pending",
    "note": "Trial 2 Dec; Essex-wide lead highways panels (w6); Basildon panel angle; held for admin approval"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "essex-local-highways-panels-disband-april-2027-20mph-no-route",
+   "t": 1796593529701,
+   "h": "Essex 20mph requests have 'no route' as local highways panels wind down",
+   "result": "live",
+   "note": "Trial 2 Dec; Essex-wide lead highways panels (w6); Brentwood angle; live at once (21:46 run)"
   }
  ],
  "joins": [
