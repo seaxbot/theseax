@@ -1,23 +1,16 @@
-# Police appeal to find missing Basildon man Shay Joyner, 29
+# Missing Basildon man Shay Joyner has been found
 
-**Officers are concerned for his welfare. Anyone who sees him is asked to call 999.**
+**Police had been concerned for his welfare.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Sunday 6 December 2026, 15:22 (UK time). Section: News. Topic: Police.
-
-## Key points
-
-- Last seen in a grey tracksuit and black raincoat
-- Quote incident 566 of 6 December
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Sunday 6 December 2026, 15:22 (UK time). Updated: Sunday 6 December 2026, 22:01. Section: News. Topic: Police.
 
 ## The story
 
-Police are asking for help to find Shay Joyner, a 29-year-old man who is missing from Basildon.
+Shay Joyner, 29, who went missing from Basildon, has been found, Essex Police said.
 
-Essex Police said officers are concerned for his welfare and want to find him to make sure he is safe and well.
+Officers had asked the public for help on Sunday afternoon.
 
-Shay has blonde hair. He was last seen wearing a grey tracksuit with a white stripe down the side and a black raincoat.
-
-Anyone who has seen him, or has information about where he might be, should call 999, quoting incident 566 of 6 December.
+Thank you to everyone who shared the appeal.
 
 ## Sources
 
