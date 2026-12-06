@@ -1,5 +1,12 @@
 [
  {
+  "file": "/audio/bulletin-2026-12-06-pm.mp3",
+  "title": "Evening update: Sunday 6 December 2026",
+  "madeAt": "2026-12-06T17:02:14Z",
+  "duration": 140,
+  "bytes": 4483910
+ },
+ {
   "file": "/audio/bulletin-2026-12-06-am.mp3",
   "title": "Morning update: Sunday 6 December 2026",
   "madeAt": "2026-12-06T07:02:30Z",
@@ -47,12 +54,5 @@
   "madeAt": "2026-12-03T07:03:08Z",
   "duration": 136,
   "bytes": 4346819
- },
- {
-  "file": "/audio/bulletin-2026-12-02-pm.mp3",
-  "title": "Evening update: Wednesday 2 December 2026",
-  "madeAt": "2026-12-02T17:03:01Z",
-  "duration": 142,
-  "bytes": 4539916
  }
 ]
