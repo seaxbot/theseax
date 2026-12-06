@@ -2,7 +2,7 @@
 
 **James and Ted Warne rode from their home near Plymouth to Fair Havens. They raised more than £4,000 for the hospice that cared for Paul Wellsteed.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Westcliff-on-Sea, Southend-on-Sea, Essex, England. Published: Friday 27 November 2026, 11:13 (UK time). Updated: Saturday 5 December 2026, 21:00. Section: News. Topic: Charity.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Westcliff-on-Sea, Southend-on-Sea, Essex, England. Published: Friday 27 November 2026, 11:13 (UK time). Updated: Saturday 5 December 2026, 17:00. Section: News. Topic: Charity.
 
 ## Key points
 
