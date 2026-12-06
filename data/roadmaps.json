@@ -1606,6 +1606,17 @@
   "none": "no road named",
   "sig": "[[], \"Broomfield\", null]"
  },
+ "witham-spa-road-play-area-fire-appeal": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-06T15:30:23Z",
+  "road": "Spa Road",
+  "sig": "[[\"Spa Road\"], \"Witham\", null]",
+  "src": "/img/maps/witham-spa-road-play-area-fire-appeal.svg",
+  "town": "Witham",
+  "w": 1200
+ },
  "witham-speed-checks-61-offences-one-day-viola-road-hatfield-road": {
   "none": "3 different roads called Gershwin Boulevard near Witham: not sure which",
   "sig": "[[\"Viola Road\", \"Newlands Road\", \"Gershwin Boulevard\", \"Hatfield Road\"], \"Witham\", null]"
