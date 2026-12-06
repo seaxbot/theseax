@@ -14,17 +14,6 @@
  ],
  "items": [
   {
-   "id": "https://theseax.com/story/c-southend-havens-hospices-father-son-cycle-plymouth-fair-havens/",
-   "url": "https://theseax.com/story/c-southend-havens-hospices-father-son-cycle-plymouth-fair-havens/",
-   "title": "Father and son cycle 500km from Devon to Southend hospice in grandad's memory",
-   "summary": "James and Ted Warne rode from their home near Plymouth to Fair Havens. They raised more than £4,000 for the hospice that cared for Paul Wellsteed.",
-   "content_text": "James and Ted Warne rode from their home near Plymouth to Fair Havens. They raised more than £4,000 for the hospice that cared for Paul Wellsteed.",
-   "date_published": "2026-12-06T00:51:53Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
    "id": "https://theseax.com/story/s-stanway-dartford-2026-12-05/",
    "url": "https://theseax.com/story/s-stanway-dartford-2026-12-05/",
    "title": "Stanway Rovers end Dartford's unbeaten run with a 1-0 win",
@@ -669,6 +658,17 @@
    "summary": "A man in his 40s, a woman in her 30s and a baby died when a BMW, a scaffolding lorry and a car crashed on the A35 in the New Forest. Two Essex men from the lorry have been arrested.",
    "content_text": "A man in his 40s, a woman in her 30s and a baby died when a BMW, a scaffolding lorry and a car crashed on the A35 in the New Forest. Two Essex men from the lorry have been arrested.",
    "date_published": "2026-12-02T21:00:00Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december/",
+   "url": "https://theseax.com/story/m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december/",
+   "title": "M11 southbound reopened near Epping after crash involving several vehicles",
+   "summary": "Traffic was held for about half an hour on the M11 southbound between Harlow and the M25 on Wednesday evening, causing queues of up to five miles.",
+   "content_text": "Traffic was held for about half an hour on the M11 southbound between Harlow and the M25 on Wednesday evening, causing queues of up to five miles.",
+   "date_published": "2026-12-02T20:25:00Z",
    "tags": [
     "News"
    ]
