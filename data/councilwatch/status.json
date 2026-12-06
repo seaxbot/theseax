@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T14:39:53.921180+00:00",
+ "at": "2026-12-06T22:28:23.758381+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -44,7 +44,7 @@
    "meetings": 0,
    "changed": 0,
    "state": "unreachable",
-   "note": "calendar 502 HTTP Error 502: Bad Gateway"
+   "note": "calendar 0 TimeoutError('The read operation timed out')"
   },
   "harlow": {
    "name": "Harlow Council",
