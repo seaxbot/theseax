@@ -1499,6 +1499,17 @@
   "town": "Thurrock",
   "w": 1200
  },
+ "tilbury-greggs-outlet-calcutta-road-damaged-three-times-appeal": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-06T13:17:35Z",
+  "road": "Calcutta Road",
+  "sig": "[[\"Calcutta Road\"], \"Tilbury\", null]",
+  "src": "/img/maps/tilbury-greggs-outlet-calcutta-road-damaged-three-times-appeal.svg",
+  "town": "Tilbury",
+  "w": 1200
+ },
  "tolleshunt-darcy-village-hall-70000-grants-january-refit": {
   "none": "no road named",
   "sig": "[[], \"Tolleshunt D'Arcy\", null]"
