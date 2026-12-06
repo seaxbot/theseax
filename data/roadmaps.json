@@ -7,6 +7,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "actual-radio-trailer-a12-crash-colchester-christmas-market": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
  "anglia-ruskin-chancellor-sue-black-installed-chelmsford": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
