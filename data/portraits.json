@@ -1570,7 +1570,8 @@
  {
   "ids": [
    "grays-patrick-francisco-83-missing-appeal",
-   "basildon-valeriy-hurynchuk-49-missing-appeal"
+   "basildon-valeriy-hurynchuk-49-missing-appeal",
+   "basildon-shay-joyner-29-missing-appeal"
   ],
   "name": "Essex Police officer with body-worn camera",
   "label": "Picture",
@@ -1581,7 +1582,7 @@
   "license": "",
   "licenseUrl": "",
   "source": "https://www.facebook.com/EssexPoliceUK",
-  "addedBy": "owner, 16 Nov 2026 (Patrick Francisco found; police said 'good news' but not 'safe', so matched by id rather than a 'found safe' headline); also Valeriy Hurynchuk found, 21 Nov 2026 (police said 'located', not 'safe')"
+  "addedBy": "owner, 16 Nov 2026 (Patrick Francisco found; police said 'good news' but not 'safe', so matched by id rather than a 'found safe' headline); also Valeriy Hurynchuk found, 21 Nov 2026 (police said 'located', not 'safe'); Shay Joyner found, 6 Dec 2026"
  },
  {
   "match": "^(?!.*\\b(?:[Dd]ead|[Bb]ody|[Dd]ied|[Dd]eath|[Kk]illed|[Rr]emains|[Ff]atal\\w*)\\b).*\\b(?:[Ff]ound|[Ll]ocated|[Tt]raced)\\b.*\\b(?:[Ss]afe|[Ss]afely|[Uu]nharmed)\\b",
@@ -3697,21 +3698,6 @@
   "license": "",
   "licenseUrl": "",
   "source": "https://www.facebook.com/",
-  "addedBy": "owner 06 Dec 2026"
- },
- {
-  "ids": [
-   "basildon-shay-joyner-29-missing-appeal"
-  ],
-  "name": "Shay Joyner",
-  "label": "Picture",
-  "wide": "/img/people/basildon-shay-joyner-29-missing-appeal-wide.jpg",
-  "og": "/img/people/basildon-shay-joyner-29-missing-appeal-og.jpg",
-  "creator": "Essex Police",
-  "provider": "Essex Police",
-  "license": "",
-  "licenseUrl": "",
-  "source": "https://www.facebook.com/EssexPoliceUK",
   "addedBy": "owner 06 Dec 2026"
  },
  {
