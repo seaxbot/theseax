@@ -5122,8 +5122,8 @@
    "s": "essex-county-council-169m-budget-gap-emergency-support-warning",
    "t": 1796543246588,
    "h": "Essex County Council could need emergency government help, finance report warns",
-   "result": "pending",
-   "note": "Trial 2 Dec; the lead (w8, Essex-wide, county council budget), 2 of 20; Chelmsford (County Hall's city). In my_pending_content at 07:48."
+   "result": "live",
+   "note": "Trial 2 Dec; the lead (w8, Essex-wide, county council budget), 2 of 20; Chelmsford (County Hall's city). In my_pending_content at 07:48.; approved (no longer pending at 19:06 6 Dec)"
   },
   {
    "g": "boxted-great-horkesley-littl-9172",
@@ -5452,6 +5452,14 @@
    "h": "Tilbury Greggs damaged for third time in weeks as police seek Ford Kuga",
    "result": "live",
    "note": "Trial 2 Dec; Tilbury police appeal (w6), Thurrock group; live"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "essex-county-council-libraries-100-years-motion-keep-open",
+   "t": 1796584090000,
+   "h": "Essex County Council backs plan to keep all libraries open as service turns 100",
+   "result": "pending",
+   "note": "Trial 2 Dec; Essex-wide ECC libraries motion (w6); held for admin approval"
   }
  ],
  "joins": [
