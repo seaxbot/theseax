@@ -1,4 +1,4 @@
-# Canvey Island man arrested after reported sexual assault
+# Man arrested after reported sexual assault in Canvey
 
 **A man in his 30s is in custody. Police were called to Furtherwick Road just after midnight on Saturday.**
 
