@@ -1,0 +1,79 @@
+{
+ "at": "2026-12-06T15:32:02Z",
+ "newsnow": {
+  "lastOk": "2026-12-06T15:32:02Z",
+  "ok": true,
+  "error": "",
+  "items": 115,
+  "new": 21
+ },
+ "feeds": {
+  "total": 433,
+  "read": 420,
+  "unchanged": 420,
+  "failed": [
+   {
+    "name": "Lakeside shopping centre",
+    "error": "robots.txt does not allow this feed"
+   },
+   {
+    "name": "Hertfordshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Cambridgeshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Norfolk Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "British Transport Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Kent Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Hampshire and Isle of Wight Constabulary (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Bedfordshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Sussex Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Suffolk Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Thames Valley Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Surrey Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "City of London Police (Essex mentions only)",
+    "error": "HTTP 403"
+   }
+  ],
+  "new4h": {
+   "O": 1,
+   "M": 14,
+   "L": 24
+  },
+  "new24h": {
+   "O": 9,
+   "M": 56,
+   "L": 71
+  }
+ }
+}
