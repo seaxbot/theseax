@@ -1,6 +1,3 @@
-{"at":"2026-11-19T20:21:35Z","stage":"done","handled":1,"stories":[],"events":1,"flags":0,"left":0}
-{"at":"2026-11-20T09:20:28Z","stage":"started"}
-{"at":"2026-11-20T09:20:48Z","stage":"inbox","unhandled":6}
 {"at":"2026-11-20T09:26:40Z","stage":"done","handled":6,"stories":[],"events":8,"flags":1,"left":0}
 {"at":"2026-11-20T13:23:20Z","stage":"started"}
 {"at":"2026-11-20T13:23:40Z","stage":"inbox","unhandled":1}
@@ -199,3 +196,5 @@
 {"at":"2026-12-06T09:21:57Z","stage":"inbox","unhandled":16}
 {"at": "2026-12-06T09:27:37Z", "stage": "done", "handled": 21, "stories": [], "events": 0, "flags": 2, "left": 6}
 {"at":"2026-12-06T13:21:14Z","stage":"started"}
+{"at":"2026-12-06T13:21:41Z","stage":"inbox","unhandled":9}
+{"at": "2026-12-06T13:27:32Z", "stage": "done", "handled": 4, "stories": [], "events": 0, "flags": 2, "left": 5}
