@@ -1,0 +1,66 @@
+{
+ "publishAt": "2026-12-08T06:30:00Z",
+ "note": "Owner's request, Sun 6 Dec 2026 07:47: preview of Wednesday's Westminster Hall debate on Basildon University Hospital, triple checked, lots of detail.",
+ "items": [
+  {
+   "section": "stories",
+   "desk": "owner",
+   "researched": true,
+   "tag": "Health",
+   "icon": "health",
+   "areas": ["south", "southend", "brentwood"],
+   "place": "Basildon",
+   "weight": 6,
+   "source": "UK Parliament",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12390/",
+   "id": "basildon-hospital-westminster-hall-debate-mark-francois-9-december",
+   "headline": "MPs to debate how Basildon Hospital is run",
+   "summary": "Rayleigh and Wickford MP Mark Francois has secured a 90-minute Commons debate on Basildon University Hospital. It comes as the hospital's trust works through a government rescue plan.",
+   "points": [
+    "The debate is in Westminster Hall at 2.30pm on Wednesday",
+    "Inspectors rated the hospital inadequate in October 2025",
+    "Its trust is one of five in England on an intensive recovery plan"
+   ],
+   "body": [
+    "The way Basildon University Hospital is run will be debated by MPs this week.",
+    "Mark Francois, the Conservative MP for Rayleigh and Wickford, will lead a 90-minute debate on the management of the hospital in Westminster Hall on Wednesday 9 December, from 2.30pm to 4pm.",
+    "Westminster Hall debates are held in a second chamber of the House of Commons. They give MPs a chance to raise local concerns. A health minister will reply for the government at the end, but there is no vote.",
+    "The hospital in Nethermayne serves about 450,000 people in south west Essex, according to the Care Quality Commission (CQC). It is home to the Essex Cardiothoracic Centre, the county's specialist heart and lung unit. Many of Mr Francois's constituents in and around Wickford use it.",
+    "## An 'inadequate' hospital",
+    "The CQC, the health watchdog, rated Basildon University Hospital inadequate overall in October 2025. Its rating had dropped from requires improvement.",
+    "Inspectors who visited between December 2024 and March 2025 rated urgent and emergency care inadequate. They found serious overcrowding in the emergency department, which they said was putting patients at risk. They also reported dirty floors and bowls of bodily fluids left out for hours.",
+    "The CQC found just 21 per cent of patients at Basildon's emergency department were treated within an hour, against 32 per cent across the trust. It also said the department had not made improvements asked for after earlier inspections.",
+    "Children's and young people's services at the hospital were rated inadequate in September 2025, the first time they had been inspected. Inspectors said waits for treatment were too long.",
+    "In November 2025 the CQC rated the whole trust inadequate for how well it is led.",
+    "## A government rescue plan",
+    "Basildon is one of three main hospitals run by Mid and South Essex NHS Foundation Trust, alongside Broomfield in Chelmsford and Southend University Hospital. The trust serves about 1.2 million people and employs more than 17,000 staff.",
+    "In March, the government put the trust on a new intensive recovery programme. It is one of five trusts in England chosen for the programme, which brings in extra help and outside leadership for hospitals that have struggled for years.",
+    "The trust's new chief executive, Adam Sewell-Jones, joined at the end of June. He knows Basildon well. He was finance director and then deputy chief executive of the old Basildon and Thurrock trust, and helped take it out of special measures in 2014.",
+    "The recovery work began in September. In November, Mr Sewell-Jones said patients were already seeing benefits, with better discharge from hospital and falling waiting lists.",
+    "Not everyone agrees. In a debate in October, Chelmsford MP Marie Goldman said the programme was not improving things quickly enough. She said only 50.4 per cent of the trust's patients were waiting less than 18 weeks for treatment, against a national median of 65.2 per cent.",
+    "## Gas and air stopped",
+    "The debate comes less than two weeks after Basildon's maternity unit stopped offering gas and air to women in labour.",
+    "The trust suspended it from Thursday 26 November because of concerns about staff breathing in nitrous oxide. Women are being offered other pain relief, and no date has been given for gas and air to return.",
+    "In October the trust paid £735,000 to 121 maternity staff, 85 of them midwives, who had been exposed to the gas between 2021 and 2023. An internal report found some breathed in up to 30 times the legal limit.",
+    "## What else to watch for",
+    "Mr Francois has raised Basildon Hospital in Parliament many times. In January 2025 he told MPs the hospital was \"bursting at the seams\". He said it had been running at 98 to 99 per cent of its bed capacity, as he questioned plans for thousands of new homes in Basildon.",
+    "Other Essex MPs are likely to take part. Jen Craft, the Labour MP for Thurrock, and Cllr Mark Hooper of Thurrock Council called in January for the NHS to step in and take over the running of the trust.",
+    "There has been some investment. The trust announced £6 million to improve Basildon's emergency department, and plans to upgrade its helipad for heart patients arriving by air ambulance were approved in July.",
+    "The House of Commons Library has published a briefing for the debate. The Seax will report on what is said on Wednesday afternoon."
+   ],
+   "also": [
+    {"source": "TheyWorkForYou: Westminster Hall, 9 December 2026", "url": "https://www.theyworkforyou.com/calendar/?d=2026-12-09"},
+    {"source": "Care Quality Commission: Basildon University Hospital", "url": "https://www.cqc.org.uk/location/RAJ12"},
+    {"source": "Care Quality Commission: Mid and South Essex NHS Foundation Trust", "url": "https://www.cqc.org.uk/provider/RAJ/inspection-summary"},
+    {"source": "Thurrock Nub News: Government to intervene at Basildon Hospital", "url": "https://thurrock.nub.news/news/local-news/government-to-intervene-at-basildon-hospital-in-bid-to-improve-services-291451"},
+    {"source": "Chelmsford City News: new chief executive announced", "url": "https://www.chelmsfordcitynews.co.uk/news/25982146.mid-south-essex-nhs-trust-new-chief-exec-announced/"},
+    {"source": "Hits Radio: gas and air suspended", "url": "https://www.hellorayo.co.uk/hits-radio/essex/news/basildon-hospital-gas-and-air-suspension"}
+   ]
+  }
+ ],
+ "verifyNotes": {
+  "figures": "Checked 6 Dec: debate Wed 9 Dec 2.30-4pm, Mark Francois (Commons Library CBP-12390; TheyWorkForYou); 450,000 population (CQC RAJ12); Essex Cardiothoracic Centre at Basildon (CQC RAJ provider page); Wickford constituents use Basildon (markfrancois.com); hospital inadequate overall, updated 15 Oct 2025, dropped from requires improvement (CQC RAJ12; Healthcare Management); UEC inspection Dec 2024-Mar 2025, overcrowding, fluids (Healthcare Management quoting CQC); 21% vs 32% within 60 minutes (CQC UEC effective); improvements not implemented (CQC UEC well-led); CYP inadequate, first inspection, long waits (CQC press release 17 Sep 2025); trust well-led inadequate 5 Nov 2025 (CQC RAJ); 1.2m people, 17,000 staff (MSE trust, chair appointment release); intensive recovery programme 25 Mar 2026, five trusts (Nub News; British Eye list of five); Sewell-Jones end of June, Basildon FD 2007 and deputy CEO 2012, out of special measures June 2014 (GOV.UK Monitor release; HSJ; British Eye); work began September, his comments (BBC via Yahoo; British Eye); Goldman 50.4% v 65.2% (British Eye, attributed); gas and air suspended 26 Nov (Hits Radio; Gazette); £735,000, 121 staff, 85 midwives, 2021-2023, 30x (our 1 Dec story; News-Medical; BBC); Francois 'bursting at the seams', 98-99% (Nub News LDRS 24 Jan 2025); Craft and Hooper call (Nub News 15 Jan 2026); £6m ED (MSE); helipad approved (Hits Radio 11 Jul 2026).",
+  "independent": "Debate confirmed by two Parliament-linked sources (Commons Library briefing page, TheyWorkForYou calendar). Inadequate rating confirmed on CQC site and Healthcare Management. Sewell-Jones confirmed by ENHT release and Chelmsford City News. Recovery programme confirmed by Nub News and British Eye. Gas and air suspension confirmed by Hits Radio and Gazette. Payout figures match our own published 1 Dec story and News-Medical. Goldman figures are single-source and attributed to her. No claim made about what Mr Francois will say; no current Health Secretary named.",
+  "readback": "Read as a reader: neutral preview headline; does not predict the debate's content; trust's own improvement claims given alongside criticism; dates and ratings in plain English; points do not repeat the headline; no em dashes; no quotes over 15 words."
+ }
+}
