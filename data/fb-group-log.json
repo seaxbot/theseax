@@ -5354,8 +5354,8 @@
    "s": "norwich-tilbury-pylons-essex-full-story-decision-february",
    "t": 1796580138052,
    "h": "Norwich to Tilbury pylons: what they would mean for Essex",
-   "result": "pending",
-   "note": "Trial 2 Dec; Essex-wide pylons explainer (w7), 8 of 20; route runs through Braintree district; pylon picture fits; submitted for admin approval"
+   "result": "live",
+   "note": "Trial 2 Dec; Essex-wide pylons explainer (w7), 8 of 20; route runs through Braintree district; pylon picture fits; submitted for admin approval; approved 19:10 6 Dec (notification)"
   },
   {
    "g": "new-beaulieu-residents-group-0734",
@@ -5468,6 +5468,14 @@
    "h": "Essex County Council backs plan to keep all libraries open as service turns 100",
    "result": "live",
    "note": "Trial 2 Dec; Essex-wide ECC libraries motion (w6); live"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "essex-county-council-covid-inquiry-care-rights-motion-vaccination-amendment",
+   "t": 1796584464000,
+   "h": "Essex County Council votes to protect care home visits in any future pandemic",
+   "result": "live",
+   "note": "Trial 2 Dec; Essex-wide ECC Covid inquiry care rights motion (w6); live"
   }
  ],
  "joins": [
