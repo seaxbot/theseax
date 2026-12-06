@@ -1,6 +1,51 @@
 [
  {
   "ids": [
+   "essex-local-highways-panels-disband-april-2027-20mph-no-route"
+  ],
+  "name": "Residents gather under a 20mph zone sign",
+  "wide": "/img/people/ecc-20mph-dec-2026-wide.jpg",
+  "og": "/img/people/ecc-20mph-dec-2026-og.jpg",
+  "source": "owner supplied (AI-generated)",
+  "label": "Picture",
+  "creator": "",
+  "provider": "",
+  "noCaption": true,
+  "plainCaption": "",
+  "addedBy": "owner, 6 Dec 2026 00:12"
+ },
+ {
+  "ids": [
+   "essex-will-never-forget-fund-battlefield-visits-schools-veterans-village"
+  ],
+  "name": "Schoolchildren with a poppy wreath at a First World War cemetery",
+  "wide": "/img/people/ecc-poppies-dec-2026-wide.jpg",
+  "og": "/img/people/ecc-poppies-dec-2026-og.jpg",
+  "source": "owner supplied (AI-generated)",
+  "label": "Picture",
+  "creator": "",
+  "provider": "",
+  "noCaption": true,
+  "plainCaption": "",
+  "addedBy": "owner, 6 Dec 2026 00:12"
+ },
+ {
+  "ids": [
+   "essex-county-council-covid-inquiry-care-rights-motion-vaccination-amendment"
+  ],
+  "name": "A woman waves through a care home window to an elderly resident",
+  "wide": "/img/people/ecc-covid-dec-2026-wide.jpg",
+  "og": "/img/people/ecc-covid-dec-2026-og.jpg",
+  "source": "owner supplied (AI-generated)",
+  "label": "Picture",
+  "creator": "",
+  "provider": "",
+  "noCaption": true,
+  "plainCaption": "",
+  "addedBy": "owner, 6 Dec 2026 00:12"
+ },
+ {
+  "ids": [
    "shoeburyness-gunners-park-suspected-ordnance-gas-canister-coastguard"
   ],
   "name": "The object found near the Quick Fire Battery in Gunners Park",
@@ -2267,7 +2312,8 @@
  },
  {
   "ids": [
-   "southend-southchurch-library-review-2600-responses-four-options"
+   "southend-southchurch-library-review-2600-responses-four-options",
+   "essex-county-council-libraries-100-years-motion-keep-open"
   ],
   "match": "\\bSouthchurch [Ll]ibrary\\b",
   "notMatch": "\\b(fire|blaze|died|death|dead|killed|court|arrest\\w*|charged|jailed|assault\\w*|stabb\\w*)\\b",
