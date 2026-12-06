@@ -190,6 +190,17 @@
   "none": "no road named",
   "sig": "[[], \"Leigh-on-Sea\", null]"
  },
+ "canvey-furtherwick-road-sexual-assault-man-arrested": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-06T13:33:25Z",
+  "road": "Furtherwick Road",
+  "sig": "[[\"Furtherwick Road\"], \"Canvey Island\", null]",
+  "src": "/img/maps/canvey-furtherwick-road-sexual-assault-man-arrested.svg",
+  "town": "Canvey Island",
+  "w": 1200
+ },
  "castle-point-green-belt-commons-debate-preview": {
   "none": "no road named",
   "sig": "[[], \"Canvey Island\", null]"
