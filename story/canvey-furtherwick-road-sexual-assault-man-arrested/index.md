@@ -1,6 +1,6 @@
 # Canvey Island man arrested after reported sexual assault
 
-**A man in his 30s is in custody after police were called to Furtherwick Road just after midnight on Saturday.**
+**A man in his 30s is in custody. Police were called to Furtherwick Road just after midnight on Saturday.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Furtherwick Road, Canvey Island, Essex, England. Published: Sunday 6 December 2026, 13:32 (UK time). Section: News. Topic: Crime.
 
