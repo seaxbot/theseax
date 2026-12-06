@@ -1,4 +1,4 @@
-# Actual Radio's trailer crashes on the A12 on its way to Colchester Christmas Market
+# A12 crash for Actual Radio trailer on way to Colchester Christmas Market
 
 **The station's team were shaken but not hurt. They still went to the market, just without the trailer.**
 
@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: A12
 ## Key points
 
 - Station says nobody with the trailer was hurt
-- Team still attending the market, without the trailer
+- Exact location and time not yet confirmed
 
 ## The story
 
