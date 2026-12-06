@@ -247,7 +247,10 @@ def crop(im, size, anchor):
         box = ((W - nw) // 2, 0, (W - nw) // 2 + nw, H)
     else:  # too tall: trim top and bottom
         nh = round(W / want)
-        top = round(H * 0.035) if anchor == "top" else (H - nh) // 2
+        if isinstance(anchor, (int, float)):   # a fraction 0..1: where the crop sits down the picture (0 top, 1 bottom)
+            top = round((H - nh) * float(anchor))
+        else:
+            top = round(H * 0.035) if anchor == "top" else (H - nh) // 2
         top = max(0, min(top, H - nh))
         box = (0, top, W, top + nh)
     return im.crop(box).resize(size, Image.LANCZOS)
