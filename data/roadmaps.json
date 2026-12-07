@@ -1665,6 +1665,10 @@
   "town": "Wickford",
   "w": 1200
  },
+ "wickford-garage-fire-spreads-neighbouring-home-electrical-fault-smoke-alarm": {
+  "none": "no road named",
+  "sig": "[[], \"Wickford\", null]"
+ },
  "witham-broomfield-hospital-digigo-bus-trial-30-november": {
   "none": "no road named",
   "sig": "[[], \"Broomfield\", null]"
