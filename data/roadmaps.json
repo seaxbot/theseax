@@ -194,6 +194,10 @@
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
  },
+ "c2c-signalling-fault-pitsea-benfleet-rush-hour-delays": {
+  "none": "no road named",
+  "sig": "[[], \"Pitsea\", null]"
+ },
  "c2c-vange-wharf-level-crossing-barriers-hit-pitsea-stanford-3-december": {
   "none": "no road named",
   "sig": "[[], \"Pitsea\", null]"
