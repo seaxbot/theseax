@@ -2,7 +2,7 @@
 
 **Clearsprings houses asylum seekers for the Home Office. It paid the dividend in the year to January as its profits fell to £53.9m.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Monday 7 December 2026, 15:38 (UK time). Updated: Monday 7 December 2026, 15:46. Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Monday 7 December 2026, 15:38 (UK time). Updated: Monday 7 December 2026, 15:56. Section: News. Topic: Business.
 
 ## Key points
 
