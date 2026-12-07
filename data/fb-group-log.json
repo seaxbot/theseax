@@ -5828,6 +5828,14 @@
    "h": "c2c buses replace trains via Grays after signal fault near Benfleet",
    "result": "live",
    "note": "Trial 2 Dec; re-headlined 12:12 (buses via Grays)"
+  },
+  {
+   "g": "little-thurrock-community-fo-2316",
+   "s": "c2c-signalling-fault-pitsea-benfleet-rush-hour-delays",
+   "t": 1796647620000,
+   "h": "c2c buses replace trains via Grays after signal fault near Benfleet",
+   "result": "live",
+   "note": "Trial 2 Dec; re-headlined 12:12 (buses via Grays)"
   }
  ],
  "joins": [
