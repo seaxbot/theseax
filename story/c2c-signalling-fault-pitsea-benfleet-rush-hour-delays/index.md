@@ -1,23 +1,23 @@
-# Signal fault near Benfleet hits c2c trains in rush hour
+# c2c trains still disrupted by signal fault near Benfleet
 
-**The fault is between Pitsea and Benfleet. Greater Anglia is accepting c2c tickets via Southend Victoria.**
+**Fewer trains can run and some are cancelled. Tickets are being accepted on Greater Anglia and the District line.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Pitsea, Essex, England. Published: Monday 7 December 2026, 07:52 (UK time). Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Pitsea, Essex, England. Published: Monday 7 December 2026, 07:52 (UK time). Updated: Monday 7 December 2026, 10:50. Section: News. Topic: Travel.
 
 ## Key points
 
-- Trains across the line are delayed or altered
+- Fault between Pitsea and Benfleet began before 7.15am
 - Delays of 15 minutes or more may mean compensation
 
 ## The story
 
-Commuters on the c2c line between Southend and London face delays this morning after a signalling fault between Pitsea and Benfleet.
+Trains on the c2c line between Southend and London are still disrupted late this morning, hours after a signalling fault between Pitsea and Benfleet hit the rush hour.
 
-c2c said shortly after 7am that services were being affected across the network. Its latest update says trains are still delayed or altered.
+In its latest update, shortly before 10am, c2c said fewer trains are able to run because of the fault. Services may be delayed or cancelled.
 
 Benfleet and Pitsea sit on the main line between Southend and London. A fault there affects trains from Shoeburyness, Southend Central, Westcliff, Chalkwell and Leigh-on-Sea, as well as services further towards Basildon and Upminster.
 
-Tickets are being accepted on Greater Anglia trains between Southend Victoria and Liverpool Street, giving passengers in south Essex another way into London.
+Tickets are being accepted on Greater Anglia trains between Southend Victoria and Liverpool Street. They are also valid on the District and Hammersmith and City lines, and on TfL buses 287 and EL2 from Barking to Dagenham Dock and Rainham.
 
 It is a difficult start to the week for passengers on the route. On Sunday, rail replacement buses ran between Leigh-on-Sea and Shoeburyness because of planned engineering works, and shuttle trains ran between Upminster and Grays via Ockendon.
 
