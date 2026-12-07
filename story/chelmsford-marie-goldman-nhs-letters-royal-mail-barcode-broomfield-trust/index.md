@@ -1,4 +1,4 @@
-# Chelmsford patients missing hospital appointments over late post, MP says
+# Chelmsford patients missed medical appointments over late post, MP says
 
 **Marie Goldman has asked the trust that runs Broomfield Hospital whether it uses Royal Mail's priority barcode for NHS letters.**
 
@@ -15,7 +15,7 @@ Chelmsford MP Marie Goldman says a number of constituents have missed medical ap
 
 Her letter asks whether the trust uses Royal Mail's NHS barcode. Royal Mail brought it in for NHS letters in July 2025. Letters carrying it are put first when the postal network is disrupted, at no extra cost to the NHS. Mrs Goldman asked the trust to check its arrangements, including any outside firm that sends its post, and to confirm whether the barcode goes on eligible letters.
 
-She shared the letter on Facebook ahead of a visit to the Chelmsford Delivery Office later this week. "I'll keep pressing for practical steps to make sure NHS letters reach Chelmsford residents on time," she said. Royal Mail warned of late post in six Chelmsford postcodes last month. The Seax has asked the trust for a response.
+She shared the letter on Facebook ahead of a visit to the Chelmsford Delivery Office later this week. "I'll keep pressing for practical steps to make sure NHS letters reach Chelmsford residents on time," she said. Royal Mail warned of late post in six Chelmsford postcodes last month.
 
 ## Sources
 
