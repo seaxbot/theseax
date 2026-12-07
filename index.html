@@ -922,6 +922,12 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .latest li a:hover{color:var(--red)}
 .latest-more{margin-top:10px;width:100%;background:none;border:1px solid var(--ink);border-radius:99px;padding:8px;font-weight:700;font-size:13px;cursor:pointer;color:var(--ink)}
 .latest-more:hover{background:var(--ink);color:#fff}
+/* owner, 7 Dec 2026: Latest column beside the lead (third front-page stack) */
+@media (min-width:981px){ .fp-grid{grid-template-columns:minmax(0,1fr) 330px} .fp-grid .lp-text h2{font-size:38px} }
+.latest li>div{min-width:0}
+.latest li a{overflow-wrap:anywhere}
+.latest .lupd{color:var(--red);font-weight:800}
+a.latest-more{display:block;text-align:center;text-decoration:none;box-sizing:border-box}
 
 .seconds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;row-gap:0;margin-top:24px;border-top:1px solid var(--ink)}
 /* ---------- On this day in Essex: a fixed calendar in data/onthisday.json, no newsroom tokens ---------- */
@@ -1352,6 +1358,7 @@ var el=document.querySelector('.masthead .skyline');el.style.backgroundImage='ur
     <div class="pinned" id="pinned" hidden></div>
     <div class="fp-grid">
       <article class="lead-pkg" id="leadPkg"><!--seax-s:leadPkg--><div class="lp-text" style="--c:#8a6414"><span class="lp-kick">Business<em>Rayleigh</em></span><h2><a href="/story/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend/">Taxpayer-funded Rayleigh asylum firm pays owner Graham King £26.8m</a></h2><p class="lp-stand">Clearsprings houses asylum seekers for the Home Office. It paid the dividend in the year to January as its profits fell to £53.9m.</p><ul class="lp-pts"><li>Turnover fell 13.9% to £1.2bn as demand for asylum hotels dropped</li><li>Most of its money comes from Home Office contracts paid for by taxpayers</li></ul><div class="lp-meta"><a class="lp-read" href="/story/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend/">Read the story</a></div></div><a class="lp-map" data-static="rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend" href="/story/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend/" style="--c:#8a6414" aria-label="Photo: Taxpayer-funded Rayleigh asylum firm pays owner Graham King £26.8m"><svg class="emap wxart townphoto" width="100%" height="100%" role="img" aria-label="Picture of Clearsprings Group logo" style="background:#222"><image href="/img/people/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend-wide.jpg?v=1" x="0" y="0" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"/></svg></a><!--/seax-s:leadPkg--></article>
+      <aside class="latest" aria-label="Latest news"><div class="lh"><h3><span class="ld" aria-hidden="true"></span>Latest</h3></div><ol id="latestList"></ol><a class="latest-more" href="/news/">All the latest news</a></aside>
     </div>
     <div class="seconds" id="seconds"></div>
   </div>
@@ -5684,7 +5691,7 @@ function renderTopList(){
   /* the "Latest" rail: newest items from every section (rail removed from the front page; kept harmless) */
   if(!document.getElementById("latestList")) return;
   const pool = [];
-  const add = (s, lab) => { if(s && s.headline && s.time && isFinite(new Date(s.time))) pool.push({s, lab, t: new Date(s.time).getTime()}); };
+  const add = (s, lab) => { if(!(s && s.headline && s.time && isFinite(new Date(s.time)))) return; const t0 = new Date(s.time).getTime(), tu = s.updated && isFinite(new Date(s.updated)) ? new Date(s.updated).getTime() : 0; pool.push({s, lab, t: Math.max(t0, tu), up: tu > t0 + 6e5}); };
   ED.stories.filter(inArea).forEach(s => add(s, s.tag || "News"));
   ED.sport.stories.filter(inArea).forEach(s => add(s, s.tag || "Sport"));
   deskItems().filter(inArea).forEach(s => add(s, s.org || "Public Services"));
@@ -5692,7 +5699,7 @@ function renderTopList(){
   const now = Date.now();
   const seen = new Set();
   const items = pool.filter(i => i.t <= now + 36e5).sort((a,b) => b.t - a.t).filter(i => { if(seen.has(i.s.id)) return false; seen.add(i.s.id); return true; }).slice(0, 9);
-  $("#latestList").innerHTML = items.map(i => `<li style="--c:${pillar(i.s)}"><time class="${now - i.t < 2*36e5 ? "new" : ""}">${esc(shortWhen(i.s.time))}</time><div><span class="lab">${esc(i.lab)}</span><a href="${storyHref(i.s)}">${esc(i.s.headline)}</a></div></li>`).join("") || `<li><div>No updates for this area yet.</div></li>`;
+  $("#latestList").innerHTML = items.map(i => `<li style="--c:${pillar(i.s)}"><time class="${now - i.t < 2*36e5 ? "new" : ""}">${esc(shortWhen(new Date(i.t).toISOString()))}</time><div><span class="lab">${i.up ? '<b class="lupd">Updated</b> ' : ""}${esc(i.lab)}</span><a href="${storyHref(i.s)}">${esc(i.s.headline)}</a></div></li>`).join("") || `<li><div>No updates for this area yet.</div></li>`;
   fitLatest();
 }
 /* trim the Latest rail so it ends exactly where the lead story ends */
