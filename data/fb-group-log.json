@@ -5626,8 +5626,8 @@
    "s": "essex-local-highways-panels-disband-april-2027-20mph-no-route",
    "t": 1796629495960,
    "h": "Essex 20mph requests have 'no route' as local highways panels wind down",
-   "result": "pending",
-   "note": "Trial 2 Dec; Essex-wide lead highways panels (w6); Chelmsford panel angle; held for admin approval (07:41 run)"
+   "result": "live",
+   "note": "Trial 2 Dec; Essex-wide lead highways panels (w6); Chelmsford panel angle; held for admin approval (07:41 run); approved (notification 7 Dec about 15:08, Pending list empty at 15:47)"
   },
   {
    "g": "brentwood-neighborhood-1219",
@@ -5860,6 +5860,14 @@
    "h": "Rayleigh asylum housing firm owned by Graham King pays £26.8m dividend",
    "result": "live",
    "note": "Trial 2 Dec; NEW LEAD (w7, Rayleigh, owner's lead, local south): county group takes the lead; Clearsprings logo preview; live at once 15:45; hook from the accounts facts only, names no one"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "prisoner-compensation-three-payouts-almost-11m-chelmsford",
+   "t": 1796658455917,
+   "h": "Prison compensation bill tops £97m as Chelmsford stabbing case back in focus",
+   "result": "pending",
+   "note": "Trial 2 Dec; prisoner compensation (w7, Chelmsford), 2 of 11; highways post approved so group clear, newest post not ours; hook names no one, Sun credited; HMP Chelmsford gate preview; submitted to group admins for approval 15:47"
   }
  ],
  "joins": [
