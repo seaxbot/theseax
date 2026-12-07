@@ -5650,8 +5650,8 @@
    "s": "essex-will-never-forget-fund-battlefield-visits-schools-veterans-village",
    "t": 1796630096887,
    "h": "Essex schoolchildren to get financial help to visit First World War battlefields",
-   "result": "pending",
-   "note": "Trial 2 Dec; Essex-wide battlefields fund (w6); Halstead schools angle; held for admin approval (07:41 run)"
+   "result": "live",
+   "note": "Trial 2 Dec; Essex-wide battlefields fund (w6); Halstead schools angle; held for admin approval (07:41 run); approved by 08:21 7 Dec"
   },
   {
    "g": "essex-politics-planning-and-news",
@@ -5724,6 +5724,14 @@
    "h": "Essex 20mph requests have 'no route' as local highways panels wind down",
    "result": "live",
    "note": "Trial 2 Dec; Essex-wide lead highways panels (w6); crossing and speed limit angle; live at once (07:41 run)"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "c2c-signalling-fault-pitsea-benfleet-rush-hour-delays",
+   "t": 1796633388818,
+   "h": "Signal fault near Benfleet hits c2c trains in rush hour",
+   "result": "live",
+   "note": "Trial 2 Dec; c2c signal fault Pitsea-Benfleet (w7, south); Southend Victoria angle; live at once 08:49"
   }
  ],
  "joins": [
