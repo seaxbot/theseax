@@ -1609,7 +1609,7 @@ def link_query(it):
     return q if re.fullmatch(r"\?[A-Za-z0-9=&_-]{1,40}", q) else ""
 
 STORY_CTX = {"archive": {}, "diary": {}, "takedown": set()}
-PAGE_CSS_V = "20261205b"
+PAGE_CSS_V = "20261207a"
 
 
 def story_extras(it, sec):
