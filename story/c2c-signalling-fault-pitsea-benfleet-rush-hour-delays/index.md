@@ -1,35 +1,52 @@
-# c2c buses replace trains via Grays after signal fault near Benfleet
+# c2c disruption to last all day after signal fault near Benfleet
 
-**Rail replacement buses are running between Upminster and Pitsea. Passengers should check before they travel.**
+**Fewer trains can run on every c2c line through Pitsea. Passengers face delays of up to 45 minutes until the end of the day.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Pitsea, Essex, England. Published: Monday 7 December 2026, 07:52 (UK time). Updated: Monday 7 December 2026, 12:12. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Pitsea, Essex, England. Published: Monday 7 December 2026, 07:52 (UK time). Updated: Monday 7 December 2026, 12:59. Section: News. Topic: Travel.
 
 ## Key points
 
-- Buses call at Ockendon, Chafford Hundred, Grays, Tilbury Town, East Tilbury and Stanford-le-Hope
-- Delays of more than 15 minutes may mean compensation
+- Southend, Leigh and Benfleet trains cancelled into the afternoon
+- Greater Anglia and District line accept c2c tickets
+- Delayed 15 minutes or more? You can claim Delay Repay
 
 ## The story
 
-Buses are replacing c2c trains on the line through Grays as the railway recovers from this morning's signalling fault near Benfleet.
+Train passengers in south Essex face a day of disruption after a signalling fault near Benfleet wrecked the Monday morning commute on c2c.
 
-c2c said shortly after 11am that rail replacement buses were running in both directions between Upminster and Pitsea. They call at Ockendon, Chafford Hundred, Grays, Tilbury Town, East Tilbury and Stanford-le-Hope.
+The fault, between Pitsea and Benfleet, began before 7.15am. c2c said fewer trains can run on every line through Pitsea, and that trains across its whole network may be cancelled, delayed by up to 45 minutes or changed at short notice.
 
-c2c tickets are also being accepted on trains between Upminster and Romford.
+Its live service page now says the disruption is expected to last until the end of the day.
 
-The fault, between Pitsea and Benfleet, began before 7.15am on Monday and meant fewer trains could run through the rush hour. Some services were cancelled and others delayed. It has since been fixed.
+## Trains cancelled into the afternoon
 
-Passengers are advised to check their train before they travel on c2c's live service page or the National Rail website.
+At about 1pm, c2c was listing cancellations on the main line between Southend and London. They included the 12.05pm Southend Central to Fenchurch Street, the 12.19pm Fenchurch Street to Shoeburyness, the 12.52pm Shoeburyness to Fenchurch Street, the 1.41pm Fenchurch Street to Southend Central and the 2.19pm Fenchurch Street to Shoeburyness.
 
-Benfleet and Pitsea sit on the main line between Southend and London. The fault affected trains from Shoeburyness, Southend Central, Westcliff, Chalkwell and Leigh-on-Sea, as well as services further towards Basildon and Upminster.
+Shortly after 11am, c2c said rail replacement buses were running in both directions between Upminster and Pitsea via Ockendon, Chafford Hundred, Grays, Tilbury Town, East Tilbury and Stanford-le-Hope. c2c tickets were also being accepted on trains between Upminster and Romford.
 
-Earlier, tickets were accepted on Greater Anglia trains between Southend Victoria and Liverpool Street, on the District and Hammersmith and City lines, and on TfL buses 287 and EL2.
+Benfleet and Pitsea sit on the main line between Southend and London, so the fault hits trains from Shoeburyness, Southend Central, Westcliff, Chalkwell and Leigh-on-Sea, as well as services towards Basildon, Laindon and Upminster.
 
-It has been a difficult start to the week for passengers on the route. On Sunday, rail replacement buses ran between Leigh-on-Sea and Shoeburyness because of planned engineering works.
+## Other ways to travel
 
-c2c has apologised. Passengers whose journey was disrupted by more than 15 minutes may be able to claim compensation through its Delay Repay scheme.
+c2c tickets are being accepted at no extra cost on Greater Anglia trains between Southend Victoria and Liverpool Street, on the District and Hammersmith and City lines, and on TfL buses 287 and EL2 between Barking, Dagenham Dock and Rainham.
 
-It is not the first signalling problem on the line this autumn. In October, a fault between Limehouse and West Ham caused delays and cancellations on c2c that lasted into the afternoon.
+Passengers are advised to check before they travel on c2c's live service page or National Rail, and to allow extra time. c2c said anyone whose journey is badly delayed may want to travel later, when services are running more normally.
+
+## 'Another great morning'
+
+Commuters vented their frustration online. Paul Barrett, stuck at Leigh-on-Sea, thanked c2c on X for "another great morning of delays and cancellations", describing a packed train left waiting while a nearly empty one left from another platform.
+
+c2c apologised in its posts and replied to passengers with advice on compensation. Anyone whose journey was disrupted by more than 15 minutes may be able to claim through its Delay Repay scheme, and c2c told one passenger to give the time of the cancelled train to get a full refund.
+
+## A bad start to the week
+
+It has been a miserable few days on the line. Over the weekend, buses replaced trains between Leigh-on-Sea and Shoeburyness for planned engineering work. Last Wednesday, a vehicle hit the level crossing barriers at Vange Wharf, and on Tuesday evening an incident near Leigh-on-Sea delayed and cancelled trains.
+
+Engineering work this week also means some last trains from London leave earlier than usual until Friday. On Sunday 13 December, the line between Upminster and Pitsea via Laindon closes for engineering, with buses between Pitsea and Shoeburyness.
+
+[The Seax looked last month at how c2c fell from Britain's most punctual railway to one of its least reliable](https://theseax.com/story/c2c-best-in-britain-to-not-good-enough-investigation/). In the four weeks to 15 November, 53.5% of its trains reached each stop on time, down from 79.4% in May. Dried-out clay under the track, a freight derailment and repeated signalling failures were all to blame, and c2c warned of a higher risk of cancellations until February 2027.
+
+Days later, GBR Anglia, which now runs c2c, [announced an extra £2m to make the line more reliable](https://theseax.com/story/c2c-gbr-anglia-2m-reliability-plan-december-works/). Its chief operating officer, Martin Beable, said: "We know saying 'sorry' isn't enough."
 
 ## Sources
 
@@ -37,6 +54,9 @@ It is not the first signalling problem on the line this autumn. In October, a fa
 - [c2c](https://www.c2c-online.co.uk/)
 - [National Rail](https://www.nationalrail.co.uk/status-and-disruptions/)
 - [BBC News](https://www.bbc.co.uk/news/articles/crz9d0jy2y37o)
+- [c2c JourneyCheck](https://www.journeycheck.com/c2c/)
+- [c2c on X](https://x.com/c2c_Rail/status/2129876720262041743)
+- [Paul Barrett on X](https://x.com/PCB586/status/2129859810728329405)
 
 ---
 Story page: https://theseax.com/story/c2c-signalling-fault-pitsea-benfleet-rush-hour-delays/
