@@ -744,6 +744,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-norovirus-winter-vomiting-bug-nhs-essex-advice": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "essex-oyster-farmers-eu-trade-uk-eu-deal-class-b": {
   "none": "no road named",
   "sig": "[[], \"West Mersea\", null]"
@@ -1211,6 +1215,10 @@
  "rochford-garden-waste-fortnightly-winter-trial-23-november": {
   "none": "no road named",
   "sig": "[[], \"Rochford\", null]"
+ },
+ "rochford-local-plan-final-consultation-opens-25-january": {
+  "none": "no road named",
+  "sig": "[[], \"Rayleigh\", null]"
  },
  "rochford-local-plan-ministers-order-consultation-7-december": {
   "none": "no road named",
