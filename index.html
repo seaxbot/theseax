@@ -957,6 +957,8 @@ a.latest-more{display:block;text-align:center;text-decoration:none;box-sizing:bo
    the other two because only the middle card had padding on both sides); the dividers sit in the gap instead */
 .sec{display:block;position:relative;padding:16px 0 18px;text-decoration:none;color:inherit;min-width:0}
 .sec:not(:last-child)::after{content:"";position:absolute;top:0;bottom:0;right:-20px;border-right:1px solid var(--hair)}
+.sec:nth-child(3n)::after{display:none}
+.sec:nth-child(n+4){border-top:1px solid var(--hair)} /* second row of three (owner, 7 Dec 2026) */
 .sec-map{aspect-ratio:2/1;overflow:hidden;border:1px solid var(--hair);background:#dfe9ee;margin-bottom:12px;position:relative}
 .sec-map svg{width:100%;height:100%;display:block}
 .kick2{display:flex;gap:8px;align-items:center;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
@@ -1052,6 +1054,7 @@ ol.mn .mm{font-size:12px;color:var(--muted)}
   .seconds{grid-template-columns:1fr}
   .sec{padding:16px 0;border-right:0;border-bottom:1px solid var(--hair)}
   .sec::after{display:none}
+  .sec:nth-child(n+4){border-top:0}
   ol.mn{columns:1}
   .around-grid{grid-template-columns:1fr 1fr}
   .bh h2{font-size:28px}
@@ -5604,14 +5607,15 @@ function frontPicks(){
   if(L.id){ const c = list.find(s => s.id === L.id); if(c && (now - newsTime(c) < 36*36e5 || now < (Date.parse(L.ownerUntil || "") || 0))) lead = c; }
   if(!lead) lead = ranked[0] || ED.stories[0];
   const rest = ranked.filter(s => s !== lead);
+  const SEC_N = 6; /* owner, 7 Dec 2026: six stories under the lead (was three) */
   const seconds = [];
-  if(Array.isArray(ED.front)) ED.front.forEach(id => { const c = rest.find(s => s.id === id); if(c && seconds.length < 3 && !seconds.includes(c)) seconds.push(c); });
+  if(Array.isArray(ED.front)) ED.front.forEach(id => { const c = rest.find(s => s.id === id); if(c && seconds.length < SEC_N && !seconds.includes(c)) seconds.push(c); });
   /* fill any gaps with the strongest stories from other districts and other subjects */
   const seenArea = new Set([...((lead && lead.areas) || []), ...seconds.flatMap(s => s.areas || [])]);
   const seenTag = new Set([lead && lead.tag, ...seconds.map(s => s.tag)]);
-  for(const s of rest){ if(seconds.length >= 3) break; const a = (s.areas||[])[0]; if(!seconds.includes(s) && !seenArea.has(a) && !seenTag.has(s.tag)){ seconds.push(s); seenArea.add(a); seenTag.add(s.tag); } }
-  for(const s of rest){ if(seconds.length >= 3) break; const a = (s.areas||[])[0]; if(!seconds.includes(s) && !seenArea.has(a)){ seconds.push(s); seenArea.add(a); } }
-  for(const s of rest){ if(seconds.length >= 3) break; if(!seconds.includes(s)) seconds.push(s); }
+  for(const s of rest){ if(seconds.length >= SEC_N) break; const a = (s.areas||[])[0]; if(!seconds.includes(s) && !seenArea.has(a) && !seenTag.has(s.tag)){ seconds.push(s); seenArea.add(a); seenTag.add(s.tag); } }
+  for(const s of rest){ if(seconds.length >= SEC_N) break; const a = (s.areas||[])[0]; if(!seconds.includes(s) && !seenArea.has(a)){ seconds.push(s); seenArea.add(a); } }
+  for(const s of rest){ if(seconds.length >= SEC_N) break; if(!seconds.includes(s)) seconds.push(s); }
   return {lead, seconds};
 }
 /* owner's timed BREAKING badge on a story picture: story field "flashUntil" (ISO); shown until then (owner, 16 Nov 2026) */
