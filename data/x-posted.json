@@ -1628,6 +1628,14 @@
    "at": "2026-12-07T07:11:12Z",
    "update": false,
    "buffer": "6b165c10171fd13e2f758fda"
+  },
+  {
+   "id": "c2c-signalling-fault-pitsea-benfleet-rush-hour-delays",
+   "kind": "story",
+   "headline": "Signal fault near Benfleet hits c2c trains in rush hour",
+   "at": "2026-12-07T07:53:35Z",
+   "update": false,
+   "buffer": "6b1665ffa5bed0ae3e4deb37"
   }
  ]
 }
