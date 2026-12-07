@@ -922,12 +922,7 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .latest li a:hover{color:var(--red)}
 .latest-more{margin-top:10px;width:100%;background:none;border:1px solid var(--ink);border-radius:99px;padding:8px;font-weight:700;font-size:13px;cursor:pointer;color:var(--ink)}
 .latest-more:hover{background:var(--ink);color:#fff}
-/* owner, 7 Dec 2026: Latest column beside the lead (third front-page stack) */
-@media (min-width:981px){ .fp-grid{grid-template-columns:minmax(0,1fr) 360px} .fp-grid .lp-text h2{font-size:38px} }
-.latest li{grid-template-columns:40px 1fr;gap:8px;padding:8px 0}
-.latest li::before{left:44px;top:11px}
-.latest li a{font-size:14px;line-height:1.28}
-.latest .lab{font-size:10px;margin-bottom:1px}
+/* owner, 7 Dec 2026: the Latest column beside the lead was tried and removed the same evening */
 .latest li>div{min-width:0}
 .latest li a{overflow-wrap:anywhere}
 .latest .lupd{color:var(--red);font-weight:800}
@@ -1064,7 +1059,13 @@ ol.mn .mm{font-size:12px;color:var(--muted)}
 @media (max-width:560px){ .around-grid{grid-template-columns:1fr} .rt-row{grid-template-columns:1fr 64px 1fr;font-size:13.5px} .rt-row .st{display:none} .lp-read{margin-left:0} }
 
 @media (max-width:860px){
-  .sec-map{display:none}
+  /* owner, 7 Dec 2026: small picture beside each story under the lead (was hidden on phones) */
+  .sec{display:grid;grid-template-columns:minmax(0,1fr) 116px;column-gap:14px;align-items:start}
+  .sec-map{display:block;grid-column:2;grid-row:1;aspect-ratio:4/3;width:116px;margin:4px 0 0;border-radius:6px}
+  .sec-body{grid-column:1;grid-row:1;min-width:0}
+  .sec h3{font-size:19px}
+  .sec p{-webkit-line-clamp:2}
+  .sec-map .flash,.sec-map [class*="badge"]{transform:scale(.8);transform-origin:top left}
   .ar li:nth-child(n+3){display:none}
   .score-strip{margin-left:-4px}
 }
@@ -1362,7 +1363,6 @@ var el=document.querySelector('.masthead .skyline');el.style.backgroundImage='ur
     <div class="pinned" id="pinned" hidden></div>
     <div class="fp-grid">
       <article class="lead-pkg" id="leadPkg"><!--seax-s:leadPkg--><div class="lp-text" style="--c:#8a6414"><span class="lp-kick">Business<em>Rayleigh</em></span><h2><a href="/story/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend/">Taxpayer-funded Rayleigh asylum firm pays owner Graham King £26.8m</a></h2><p class="lp-stand">Clearsprings houses asylum seekers for the Home Office. It paid the dividend in the year to January as its profits fell to £53.9m.</p><ul class="lp-pts"><li>Turnover fell 13.9% to £1.2bn as demand for asylum hotels dropped</li><li>Most of its money comes from Home Office contracts paid for by taxpayers</li></ul><div class="lp-meta"><a class="lp-read" href="/story/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend/">Read the story</a></div></div><a class="lp-map" data-static="rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend" href="/story/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend/" style="--c:#8a6414" aria-label="Photo: Taxpayer-funded Rayleigh asylum firm pays owner Graham King £26.8m"><svg class="emap wxart townphoto" width="100%" height="100%" role="img" aria-label="Picture of Clearsprings Group logo" style="background:#222"><image href="/img/people/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend-wide.jpg?v=1" x="0" y="0" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"/></svg></a><!--/seax-s:leadPkg--></article>
-      <aside class="latest" aria-label="Latest news"><div class="lh"><h3><span class="ld" aria-hidden="true"></span>Latest</h3></div><ol id="latestList"></ol><a class="latest-more" href="/news/">All the latest news</a></aside>
     </div>
     <div class="seconds" id="seconds"></div>
   </div>
