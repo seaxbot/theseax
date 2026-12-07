@@ -242,6 +242,20 @@ def refresh_front(out):
             front.append(i)
     out["front"] = front
 
+def refresh_weather(out):
+    """Owner, 7 Dec 2026: edition.weather had gone stale (last set 30 Nov) and the audio bulletin dropped the weather.
+    The feed collector saves a fresh Chelmsford forecast hourly to feed-data:weather.json; use it when it is newer.
+    Keeps any warnings the newsroom wrote."""
+    try:
+        git("fetch", "-q", "--depth", "1", "origin", "feed-data", check=False)
+        w = json.loads(git("show", "FETCH_HEAD:weather.json"))
+        cur = out.get("weather") if isinstance(out.get("weather"), dict) else {}
+        if w.get("days") and str(w.get("updatedAt", "")) > str(cur.get("updatedAt", "")):
+            w["warnings"] = cur.get("warnings") or []
+            out["weather"] = w
+    except Exception as e:
+        print("weather refresh skipped:", str(e)[:120])
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--edition", help="full edition file from the newsroom")
@@ -509,6 +523,7 @@ def main():
                 out["sport"]["stories"] = [it for it in out["sport"]["stories"] if it.get("id") not in tkn]
             if isinstance(out.get("front"), list):
                 out["front"] = [i for i in out["front"] if i not in tkn]
+        refresh_weather(out)
         refresh_front(out)
         dump(out, os.path.join(ROOT, "edition.json"))
         built = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build.py")], capture_output=True, text=True)

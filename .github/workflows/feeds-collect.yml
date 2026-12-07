@@ -12,7 +12,7 @@ on:
     branches: [main]
     # edition.json is here because GitHub skipped most of the scheduled starts on the first night (15 to 16 Nov): every
     # edition any desk publishes now also starts a collection, so the next newsroom run always has a fresh list.
-    paths: [".github/workflows/feeds-collect.yml", "tools/feeds/collect.py", "tools/feeds/feeds.json", "edition.json"]
+    paths: [".github/workflows/feeds-collect.yml", "tools/feeds/collect.py", "tools/feeds/weather.py", "tools/feeds/feeds.json", "edition.json"]
 permissions:
   contents: write
 concurrency: feeds
@@ -31,6 +31,9 @@ jobs:
         run: |
           set -o pipefail
           python3 -u tools/feeds/collect.py /tmp/feeds 2>&1 | tee /tmp/feeds/run.log
+      - name: Chelmsford weather (Open-Meteo), for edition.weather and the audio bulletin
+        continue-on-error: true
+        run: python3 tools/feeds/weather.py /tmp/feeds/weather.json
       - name: Save to the data branch
         if: always()
         run: |
