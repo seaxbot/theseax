@@ -2,7 +2,7 @@
 
 **Clearsprings houses asylum seekers for the Home Office. It paid the dividend in the year to January as its profits fell to £53.9m.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Monday 7 December 2026, 15:38 (UK time). Updated: Monday 7 December 2026, 15:43. Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Monday 7 December 2026, 15:38 (UK time). Updated: Monday 7 December 2026, 15:46. Section: News. Topic: Business.
 
 ## Key points
 
@@ -15,7 +15,7 @@ The Rayleigh company behind one of the Home Office's three main asylum housing c
 
 Clearsprings (Management) Limited, the parent of the Clearsprings group, made the payment in the year to 31 January 2026. It paid no dividend the year before.
 
-The company is controlled by Graham King, 59, who founded the business in 1999. He is its sole shareholder, City AM has reported. The Times first reported the payment.
+Graham King, 59, who founded the business in 1999, owns every share in the company, Companies House records show. The Times first reported the payment.
 
 Its biggest business, Clearsprings Ready Homes, provides housing and transport for asylum seekers in Wales and the south of England. It does this under two Home Office contracts that run until September 2029.
 
