@@ -17,7 +17,7 @@ Three people alone have been paid almost £11 million between them over incident
 
 In September 2024, convicted burglar Steven Wilson was awarded just under £5.5 million at the High Court. He had been stabbed 16 times with a nine-inch knife by another prisoner while both men worked in the kitchen at HMP Chelmsford in July 2018.
 
-Ministers admitted liability for that attack but disputed how much he should receive. According to The Sun, the Ministry of Justice has refused to say whether his award is one of the three in the latest figures.
+Liability for that attack was admitted by the Ministry of Justice, which disputed how much he should receive. According to The Sun, the department has refused to say whether his award is one of the three in the latest figures.
 
 ## The new figures
 
