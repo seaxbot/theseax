@@ -1,8 +1,8 @@
-# Sheep kept in place by phone app instead of fences, Essex study finds
+# Shepherds should watch their flocks by app, Essex researchers find
 
 **Farmers could swap fences for GPS collars and an app. A University of Essex study found sheep quickly learned to stay inside the invisible line.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: University of Essex, Colchester, Essex, England. Published: Monday 7 December 2026, 12:41 (UK time). Updated: Monday 7 December 2026, 12:45. Section: News. Topic: Education.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: University of Essex, Colchester, Essex, England. Published: Monday 7 December 2026, 12:41 (UK time). Updated: Monday 7 December 2026, 12:47. Section: News. Topic: Education.
 
 ## Key points
 
