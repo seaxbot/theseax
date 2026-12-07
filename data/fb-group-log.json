@@ -5970,8 +5970,8 @@
    "s": "essex-police-57-arrests-two-day-wanted-suspects-operation",
    "t": 1796672815207,
    "h": "Essex Police arrest 57 wanted suspects in two-day crackdown",
-   "result": "pending",
-   "note": "Trial 2 Dec; Essex Police 57 arrests (w6, Essex-wide), 2 of 20; every-district angle; posted 19:46, held for admin approval"
+   "result": "live",
+   "note": "Trial 2 Dec; Essex Police 57 arrests (w6, Essex-wide), 2 of 20; every-district angle; posted 19:46, held for admin approval; approved (notification 20:42 run)"
   },
   {
    "g": "our-thurrock-community-1282",
@@ -5986,8 +5986,8 @@
    "s": "chelmsford-marie-goldman-nhs-letters-royal-mail-barcode-broomfield-trust",
    "t": 1796673216851,
    "h": "Chelmsford patients missed medical appointments over late post, MP says",
-   "result": "pending",
-   "note": "Trial 2 Dec; NHS letters (w6, Chelmsford), 1 of 11; most-followed clear Chelmsford group (3332 Wednesdays only, 8655 pending-blocked); hook attributed to the MP; letter picture fits; posted 19:53, held for admin approval"
+   "result": "live",
+   "note": "Trial 2 Dec; NHS letters (w6, Chelmsford), 1 of 11; most-followed clear Chelmsford group (3332 Wednesdays only, 8655 pending-blocked); hook attributed to the MP; letter picture fits; posted 19:53, held for admin approval; approved (notification 20:42 run)"
   },
   {
    "g": "new-beaulieu-residents-group-0734",
@@ -6052,6 +6052,14 @@
    "h": "Essex Police arrest 57 wanted suspects in two-day crackdown",
    "result": "live",
    "note": "Trial 2 Dec; Essex Police 57 arrests (w6, Essex-wide), 10 of 20; Colchester day-one angle; posted 20:20, in Published list"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "essex-police-57-arrests-two-day-wanted-suspects-operation",
+   "t": 1796676245999,
+   "h": "Essex Police arrest 57 wanted suspects in two-day crackdown",
+   "result": "live",
+   "note": "Trial 2 Dec; Essex Police 57 arrests (w6, Essex-wide), 11 of 20; every-district and missed-court angle; posted 20:44, in Published list"
   }
  ],
  "joins": [
