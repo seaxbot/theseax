@@ -33,7 +33,7 @@ But by the end of the year he missed walking up the hill to see his sheep, and s
 
 The researchers say that matters. Technology that saves farmers time may also take them away from the land they care for.
 
-The study is published in the journal People and Nature. The collars were supplied by the Norwegian company Nofence, which was not directly involved in the research.
+The study is published in the journal People and Nature. The collars were supplied by the virtual fencing company Nofence, which was not directly involved in the research.
 
 ## Sources
 
