@@ -62,3 +62,11 @@ still send the email, saying so in one line. Sign it "The Seax Essex-angle desk"
 
 ## 5. Finish
 Reply with a one-line summary: how many leads were sent and the top one, or the error if the email failed.
+
+## Email links (owner's rule, 7 Dec 2026)
+
+Every email The Seax sends, from any desk, must be sent with htmlBody (formatted), never a plain-text body alone.
+The Gmail connector rewrites links into google.com/url redirects when it sends, and in a plain-text email the
+reader sees that long Google address instead of ours. In htmlBody, write each link as an anchor with clean
+visible text (the story headline, or "theseax.com"), so the reader never sees a Google address. Sign as The Seax
+only, never the owner's name (owner, 4 Dec 2026).

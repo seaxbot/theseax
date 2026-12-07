@@ -93,3 +93,11 @@ Append one line to ops/morning-log.md (create it if missing) and push (git pull 
 visits day and week, Google News impressions last7, stories yesterday, group posts yesterday, and the working
 headlines of the five leads, so tomorrow's run can show change and avoid repeats. Keep the last 30 lines.
 Finish with a one-line summary, starting "ALERT:" if the email did not send or a desk has stopped.
+
+## Email links (owner's rule, 7 Dec 2026)
+
+Every email The Seax sends, from any desk, must be sent with htmlBody (formatted), never a plain-text body alone.
+The Gmail connector rewrites links into google.com/url redirects when it sends, and in a plain-text email the
+reader sees that long Google address instead of ours. In htmlBody, write each link as an anchor with clean
+visible text (the story headline, or "theseax.com"), so the reader never sees a Google address. Sign as The Seax
+only, never the owner's name (owner, 4 Dec 2026).

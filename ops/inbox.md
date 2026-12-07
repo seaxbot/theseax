@@ -178,3 +178,11 @@ recorded as handled, and anything left for the next run.
 
 EMAIL SIGN-OFF (owner, 4 Dec 2026): never put the owner's name (James Harrod) on any email The Seax sends. Sign every email "The Seax", with news@theseax.com and theseax.com underneath.
 - OWNER HOLD (5 Dec 2026): Terrence Hill, Harlow. Do not publish or reply about him without James. See ops/newsroom.md.
+
+## Email links (owner's rule, 7 Dec 2026)
+
+Every email The Seax sends, from any desk, must be sent with htmlBody (formatted), never a plain-text body alone.
+The Gmail connector rewrites links into google.com/url redirects when it sends, and in a plain-text email the
+reader sees that long Google address instead of ours. In htmlBody, write each link as an anchor with clean
+visible text (the story headline, or "theseax.com"), so the reader never sees a Google address. Sign as The Seax
+only, never the owner's name (owner, 4 Dec 2026).

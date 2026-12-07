@@ -31,3 +31,11 @@ NEXT WAVE (not yet emailed as far as the Sent folder shows; check first):
   Labour, Liberal Democrats and Greens; council group leaders at ECC, Southend and Thurrock.
 - Developers and big schemes: National Grid (Norwich to Tilbury), Lower Thames Crossing, Bradwell B, Five Estuaries,
   North Falls, the garden communities' delivery bodies.
+
+## Email links (owner's rule, 7 Dec 2026)
+
+Every email The Seax sends, from any desk, must be sent with htmlBody (formatted), never a plain-text body alone.
+The Gmail connector rewrites links into google.com/url redirects when it sends, and in a plain-text email the
+reader sees that long Google address instead of ours. In htmlBody, write each link as an anchor with clean
+visible text (the story headline, or "theseax.com"), so the reader never sees a Google address. Sign as The Seax
+only, never the owner's name (owner, 4 Dec 2026).
