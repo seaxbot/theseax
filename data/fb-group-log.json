@@ -5740,6 +5740,14 @@
    "h": "Signal fault near Benfleet hits c2c trains in rush hour",
    "result": "live",
    "note": "Trial 2 Dec; c2c signal fault (w7, south); Leigh commuters, Delay Repay angle; live at once 08:52; group's one Seax post today"
+  },
+  {
+   "g": "we-love-southendonsea-nsea",
+   "s": "c2c-signalling-fault-pitsea-benfleet-rush-hour-delays",
+   "t": 1796633791358,
+   "h": "Signal fault near Benfleet hits c2c trains in rush hour",
+   "result": "live",
+   "note": "Trial 2 Dec; c2c signal fault (w7, south); Southend Central angle; live at once 08:56; group's one Seax post today"
   }
  ],
  "joins": [
