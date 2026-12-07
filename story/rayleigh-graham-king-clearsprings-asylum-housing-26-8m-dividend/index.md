@@ -17,15 +17,15 @@ Clearsprings (Management) Limited, the parent of the Clearsprings group, made th
 
 The company is controlled by Graham King, 59, who founded the business in 1999. He is its sole shareholder, City AM has reported. The Times first reported the payment.
 
-The group's biggest business, Clearsprings Ready Homes, provides housing and transport for asylum seekers in Wales and the south of England. It does this under two Home Office contracts that run until September 2029.
+Its biggest business, Clearsprings Ready Homes, provides housing and transport for asylum seekers in Wales and the south of England. It does this under two Home Office contracts that run until September 2029.
 
-The accounts, filed at Companies House on 5 November, show the group's turnover fell 13.9% to £1.2bn. Profit before tax fell by the same share, to £53.9m from £62.6m.
+Accounts filed at Companies House on 5 November show the group's turnover fell 13.9% to £1.2bn. Profit before tax fell by the same share, to £53.9m from £62.6m.
 
-The directors said the need for asylum housing, including hotels, had fallen during the year. They said the group had taken on more of its own staff to rely less on outside firms.
+Demand for asylum housing, including hotels, fell during the year, the directors said. They said the group had taken on more of its own staff to rely less on outside firms.
 
 Pay for the group's key managers, its directors, almost doubled to £3.9m from just under £2m.
 
-The accounts also show the company bought an investment in a firm called HPS DEV CO 3 Limited from Mr King for £7m.
+Mr King also sold the company an investment in a firm called HPS DEV CO 3 Limited for £7m, the accounts show.
 
 Mr King grew up on Canvey Island, where his family ran a caravan park. He first appeared on the Sunday Times Rich List in 2024.
 
