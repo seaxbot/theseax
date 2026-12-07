@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Pit
 
 Train passengers in south Essex face a day of disruption after a signalling fault near Benfleet wrecked the Monday morning commute on c2c.
 
-The fault, between Pitsea and Benfleet, began before 7.15am. c2c said fewer trains can run on every line through Pitsea, and that trains across its whole network may be cancelled, delayed by up to 45 minutes or changed at short notice.
+The fault, between Pitsea and Benfleet, began before 7.15am. The operator said fewer trains can run on every line through Pitsea. Trains across its whole network may be cancelled, delayed by up to 45 minutes or changed at short notice.
 
 Its live service page now says the disruption is expected to last until the end of the day.
 
@@ -22,21 +22,21 @@ Its live service page now says the disruption is expected to last until the end 
 
 At about 1pm, c2c was listing cancellations on the main line between Southend and London. They included the 12.05pm Southend Central to Fenchurch Street, the 12.19pm Fenchurch Street to Shoeburyness, the 12.52pm Shoeburyness to Fenchurch Street, the 1.41pm Fenchurch Street to Southend Central and the 2.19pm Fenchurch Street to Shoeburyness.
 
-Shortly after 11am, c2c said rail replacement buses were running in both directions between Upminster and Pitsea via Ockendon, Chafford Hundred, Grays, Tilbury Town, East Tilbury and Stanford-le-Hope. c2c tickets were also being accepted on trains between Upminster and Romford.
+Shortly after 11am, c2c said rail replacement buses were running in both directions between Upminster and Pitsea. They call at Ockendon, Chafford Hundred, Grays, Tilbury Town, East Tilbury and Stanford-le-Hope. Tickets were also being accepted on trains between Upminster and Romford.
 
 Benfleet and Pitsea sit on the main line between Southend and London, so the fault hits trains from Shoeburyness, Southend Central, Westcliff, Chalkwell and Leigh-on-Sea, as well as services towards Basildon, Laindon and Upminster.
 
 ## Other ways to travel
 
-c2c tickets are being accepted at no extra cost on Greater Anglia trains between Southend Victoria and Liverpool Street, on the District and Hammersmith and City lines, and on TfL buses 287 and EL2 between Barking, Dagenham Dock and Rainham.
+c2c tickets are being accepted at no extra cost on Greater Anglia trains between Southend Victoria and Liverpool Street. They can also be used on the District and Hammersmith and City lines, and on TfL buses 287 and EL2 between Barking, Dagenham Dock and Rainham.
 
-Passengers are advised to check before they travel on c2c's live service page or National Rail, and to allow extra time. c2c said anyone whose journey is badly delayed may want to travel later, when services are running more normally.
+Passengers are advised to check c2c's live service page or National Rail before they travel, and to allow extra time. The operator said anyone badly delayed may want to travel later, when services are running more normally.
 
 ## 'Another great morning'
 
 Commuters vented their frustration online. Paul Barrett, stuck at Leigh-on-Sea, thanked c2c on X for "another great morning of delays and cancellations", describing a packed train left waiting while a nearly empty one left from another platform.
 
-c2c apologised in its posts and replied to passengers with advice on compensation. Anyone whose journey was disrupted by more than 15 minutes may be able to claim through its Delay Repay scheme, and c2c told one passenger to give the time of the cancelled train to get a full refund.
+c2c apologised in its posts and replied to passengers with advice on compensation. Anyone whose journey was disrupted by more than 15 minutes may be able to claim through its Delay Repay scheme. The operator told one passenger to give the time of the cancelled train to get a full refund.
 
 ## A bad start to the week
 
