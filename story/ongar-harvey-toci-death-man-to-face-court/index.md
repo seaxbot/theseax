@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ong
 
 ## Key points
 
-- Harvey Toci, 16, died near Ongar in June 2025
+- Car left Blake Hall Road at about 12.20am
 - James Crawford, 20, faces a careless driving charge
 - First hearing at Chelmsford Magistrates' Court on Wednesday
 
