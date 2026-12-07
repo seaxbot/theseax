@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "chelmsford-marie-goldman-nhs-letters-royal-mail-barcode-broomfield-trust"
+  ],
+  "name": "Marie Goldman's letter of 7 December 2026 to Adam Sewell-Jones, chief executive of Mid and South Essex NHS Foundation Trust",
+  "label": "Letter",
+  "creator": "Marie Goldman MP, shared on Facebook",
+  "provider": "Marie Goldman MP",
+  "source": "https://www.facebook.com/MarieGoldmanLD/",
+  "wide": "/img/people/chelmsford-marie-goldman-nhs-letters-royal-mail-barcode-broomfield-trust-letter.jpg",
+  "og": "/img/people/chelmsford-marie-goldman-nhs-letters-royal-mail-barcode-broomfield-trust-og.jpg",
+  "tall": true,
+  "whole": true,
+  "w": 1284,
+  "h": 1592,
+  "addedBy": "owner, 7 Dec 2026 19:15: put live including letter"
+ },
+ {
+  "ids": [
    "ct-chelmsford-bmw-driver-114mph-banned"
   ],
   "name": "Speed camera image of the BMW recorded at 114mph",
