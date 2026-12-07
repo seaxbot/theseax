@@ -923,7 +923,11 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .latest-more{margin-top:10px;width:100%;background:none;border:1px solid var(--ink);border-radius:99px;padding:8px;font-weight:700;font-size:13px;cursor:pointer;color:var(--ink)}
 .latest-more:hover{background:var(--ink);color:#fff}
 /* owner, 7 Dec 2026: Latest column beside the lead (third front-page stack) */
-@media (min-width:981px){ .fp-grid{grid-template-columns:minmax(0,1fr) 330px} .fp-grid .lp-text h2{font-size:38px} }
+@media (min-width:981px){ .fp-grid{grid-template-columns:minmax(0,1fr) 360px} .fp-grid .lp-text h2{font-size:38px} }
+.latest li{grid-template-columns:40px 1fr;gap:8px;padding:8px 0}
+.latest li::before{left:44px;top:11px}
+.latest li a{font-size:14px;line-height:1.28}
+.latest .lab{font-size:10px;margin-bottom:1px}
 .latest li>div{min-width:0}
 .latest li a{overflow-wrap:anywhere}
 .latest .lupd{color:var(--red);font-weight:800}
