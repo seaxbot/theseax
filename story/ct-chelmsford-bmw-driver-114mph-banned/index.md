@@ -2,7 +2,7 @@
 
 **A young driver from Rawreth was clocked at almost three times the limit on Beaulieu Parkway. He has lost his licence for six months.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Monday 7 December 2026, 16:55 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Monday 7 December 2026, 16:55 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
