@@ -1,4 +1,9 @@
-# Essex Police news sweep (17:00 daily)
+# Essex Police news sweep (12:00, 17:00 and 20:00 daily)
+
+THREE RUNS A DAY AND A LOUD FAILURE ALERT (owner, Mon 7 Dec 2026, 19:12). On 7 Dec the 17:00 run published nothing although Essex Police had posted "Fifty-seven arrests in two-day blitz targeting wanted suspects" at 16:00, and nobody was told. So:
+- The desk now runs at 12:00, 17:00 and 20:00 UK time. Wherever this file says 17:00, 17:20 or 17:30, read it as the start of this run, 20 minutes after the start and 30 minutes after the start. Push within 30 minutes of starting (git pull --rebase if the push is refused: the inbox desk pushes around :20 past the hour).
+- FAILURE ALERT EMAIL. If the run could not read the live News search page in a browser (no browser reachable, the page would not load or was blocked, or the newest item on it is more than 24 hours old, which means a stale copy), send ONE email with mcp__Gmail__send_message (load with ToolSearch "select:mcp__Gmail__send_message,mcp__Gmail__update_message_labels") to news@theseax.com only, subject "ALERT: Essex Police sweep could not read the police site (<run time>)", plain text saying what failed and what was done instead (step 6), then call mcp__Gmail__update_message_labels on the sent message's id with addLabelIds ["INBOX", "UNREAD", "IMPORTANT"] so the owner sees it. Sign it "The Seax". Never email anyone else. Also start the summary with "ALERT:" as step 7 says.
+- Always state in the summary the time of the newest item seen on the police page, so a silent miss can be spotted.
 
 HOUSE STYLE (owner, 23 Nov 2026): read ops/style.md at the start of every run and write every word readers see to it. It wins over older rules in this file on how to write, never over the legal, copyright or accuracy rules.
 
