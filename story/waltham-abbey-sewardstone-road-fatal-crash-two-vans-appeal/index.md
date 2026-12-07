@@ -28,7 +28,7 @@ Anyone with information can contact Essex Police online or by calling 101, quoti
 
 ## Sources
 
-- [Essex Police](https://www.essex.police.uk/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/waltham-abbey-fatal-collision/)
 
 ---
 Story page: https://theseax.com/story/waltham-abbey-sewardstone-road-fatal-crash-two-vans-appeal/
