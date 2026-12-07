@@ -3,6 +3,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "a12-widening-chelmsford-marks-tey-consent-revocation-consultation": {
+  "none": "no road named",
+  "sig": "[[], \"Kelvedon\", null]"
+ },
  "a130-rettendon-turnpike-drivers-wrong-way-slip-road-prosecuted": {
   "none": "no road named",
   "sig": "[[], null, null]"
@@ -224,6 +228,10 @@
  "castle-point-mayors-awards-2027-nominations-open": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "castle-point-plan-minister-blocks-withdrawal-letter": {
+  "none": "no road named",
+  "sig": "[[], \"Benfleet\", null]"
  },
  "chelmsford-army-and-navy-inquiry-opens-preview": {
   "after": 0,
