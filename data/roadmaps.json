@@ -1063,6 +1063,10 @@
   "none": "no road called Keep The Broadway near Leigh-on-Sea",
   "sig": "[[\"Leigh Broadway\", \"Sea's Broadway\", \"Keep The Broadway\"], \"Leigh-on-Sea\", null]"
  },
+ "linford-tip-booking-system-thurrock-january-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Thurrock\", null]"
+ },
  "london-gateway-felixstowe-race-uk-busiest-container-port": {
   "none": "no road named",
   "sig": "[[], \"Stanford-le-Hope\", null]"
@@ -1242,6 +1246,10 @@
   "src": "/img/maps/rochford-brays-lane-300-homes-approved-appeal-bellway.svg",
   "town": "Rochford",
   "w": 1200
+ },
+ "rochford-energy-saving-grants-businesses-community-groups-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Rochford\", null]"
  },
  "rochford-garden-waste-fortnightly-winter-trial-23-november": {
   "none": "no road named",
@@ -1622,6 +1630,10 @@
  "thurrock-thameside-theatre-rapunzel-panto-90-per-cent-sold": {
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
+ },
+ "tilbury-eviction-notices-thurrock-council-leader-support": {
+  "none": "no road named",
+  "sig": "[[], \"Tilbury\", null]"
  },
  "tilbury-greggs-outlet-calcutta-road-damaged-three-times-appeal": {
   "after": 0,
