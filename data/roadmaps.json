@@ -1354,6 +1354,17 @@
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
+ "southend-popworld-warrior-square-serious-assault-cctv-appeal": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-07T16:16:16Z",
+  "road": "Warrior Square",
+  "sig": "[[\"Warrior Square\"], \"Southend\", null]",
+  "src": "/img/maps/southend-popworld-warrior-square-serious-assault-cctv-appeal.svg",
+  "town": "Southend",
+  "w": 1200
+ },
  "southend-queensway-new-road-layout-open-summer-2027": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
