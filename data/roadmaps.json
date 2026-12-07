@@ -1476,6 +1476,10 @@
   "none": "no road named",
   "sig": "[[], \"Stansted\", null]"
  },
+ "stansted-skylink-walkway-steel-terminal-extension-groundworks": {
+  "none": "no road named",
+  "sig": "[[], \"Stansted\", null]"
+ },
  "stanway-dyers-heath-road-closures-fiveways-roundabout-december": {
   "after": 5,
   "h": 750,
@@ -1576,6 +1580,10 @@
   "src": "/img/maps/thurrock-teenager-charged-hoax-calls-armed-police.svg",
   "town": "Thurrock",
   "w": 1200
+ },
+ "thurrock-thameside-theatre-rapunzel-panto-90-per-cent-sold": {
+  "none": "no road named",
+  "sig": "[[], \"Grays\", null]"
  },
  "tilbury-greggs-outlet-calcutta-road-damaged-three-times-appeal": {
   "after": 0,
