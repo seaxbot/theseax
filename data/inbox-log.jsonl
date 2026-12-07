@@ -1,6 +1,3 @@
-{"at":"2026-11-20T20:26:34Z","stage":"done","handled":1,"stories":[],"events":0,"flags":1,"left":0}
-{"at":"2026-11-21T09:20:39Z","stage":"started"}
-{"at":"2026-11-21T09:20:58Z","stage":"inbox","unhandled":5}
 {"at":"2026-11-21T09:26:18Z","stage":"done","handled":5,"stories":[],"events":0,"flags":1,"left":0}
 {"at":"2026-11-21T13:21:24Z","stage":"started"}
 {"at":"2026-11-21T13:21:41Z","stage":"inbox","unhandled":1}
@@ -199,3 +196,5 @@
 {"at": "2026-12-07T09:27:00Z", "stage": "inbox", "unhandled": 16, "error": "WebFetch permission not answered, one source page unread"}
 {"at": "2026-12-07T09:27:00Z", "stage": "done", "handled": 10, "stories": [], "events": 0, "flags": 1, "left": 6}
 {"at":"2026-12-07T13:21:28Z","stage":"started"}
+{"at": "2026-12-07T13:23:03Z", "stage": "inbox", "unhandled": 26, "error": "shell fetch of one event flyer refused, flyer unread"}
+{"at": "2026-12-07T13:23:03Z", "stage": "done", "handled": 19, "stories": ["essex-repeat-prescriptions-christmas-nhs-essex-order-early"], "events": 0, "flags": 1, "left": 7}
