@@ -1,8 +1,8 @@
-# Wickford family escape garage fire after power cut and smoke alarm
+# Smoke alarm warns Wickford family of garage fire
 
-**The fire spread towards a neighbour's home on Sunday night. Firefighters believe an electrical fault was to blame.**
+**The family got out safely on Sunday night as the fire spread towards next door. Firefighters believe an electrical fault was to blame.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wickford, Essex, England. Published: Monday 7 December 2026, 15:36 (UK time). Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wickford, Essex, England. Published: Monday 7 December 2026, 15:36 (UK time). Updated: Monday 7 December 2026, 15:36. Section: News. Topic: Fire.
 
 ## Key points
 
@@ -16,7 +16,7 @@ The resident lost power at home and went to check the garage, where a smoke alar
 
 Firefighters were called at 9.24pm. By the time they arrived the fire had taken hold of the garage and was starting to damage the wall and roof of the house next door.
 
-Crews put the fire out. Essex County Fire and Rescue Service said the garage was badly damaged.
+Crews put the fire out.
 
 Crew Manager Adam Shawyer said the fire is believed to have been caused by an electrical fault. "The resident did exactly the right thing by getting their family to safety and calling 999 straight away," he said.
 
