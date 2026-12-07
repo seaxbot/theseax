@@ -5748,6 +5748,14 @@
    "h": "Signal fault near Benfleet hits c2c trains in rush hour",
    "result": "live",
    "note": "Trial 2 Dec; c2c signal fault (w7, south); Southend Central angle; live at once 08:56; group's one Seax post today"
+  },
+  {
+   "g": "shoebury-community-group-1895",
+   "s": "c2c-signalling-fault-pitsea-benfleet-rush-hour-delays",
+   "t": 1796633997111,
+   "h": "Signal fault near Benfleet hits c2c trains in rush hour",
+   "result": "live",
+   "note": "Trial 2 Dec; c2c signal fault (w7, south); Shoeburyness trains angle; live at once 08:59"
   }
  ],
  "joins": [
