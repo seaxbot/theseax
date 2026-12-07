@@ -1668,6 +1668,14 @@
    "at": "2026-12-07T12:46:22Z",
    "update": false,
    "buffer": "6b16aa9eade6f29473f7551e"
+  },
+  {
+   "id": "c2c-signalling-fault-pitsea-benfleet-rush-hour-delays",
+   "kind": "update",
+   "headline": "c2c disruption to last all day after signal fault near Benfleet",
+   "at": "2026-12-07T13:23:02Z",
+   "update": true,
+   "buffer": "6b16b3367757bacd00b69537"
   }
  ]
 }
