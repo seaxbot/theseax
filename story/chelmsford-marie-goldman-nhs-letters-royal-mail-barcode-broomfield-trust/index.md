@@ -16,7 +16,7 @@ Chelmsford MP Marie Goldman says a number of her constituents have missed medica
 
 Her letter asks whether the trust uses Royal Mail's NHS barcode. Royal Mail's machines can spot letters carrying it and put them first when deliveries are running late, at no extra cost to the NHS. Mrs Goldman asked the trust to check its arrangements, including any outside firm that posts its letters, and to confirm whether the barcode goes on eligible letters. She called it "a straightforward check".
 
-The barcode was agreed between Royal Mail, NHS leaders and patient groups in April 2025, after Healthwatch England estimated that late letters lie behind about two million of the eight million NHS appointments missed each year. Royal Mail said in August 2025 that its sorting machines could now pick out the barcoded letters. Trusts have to choose to use it.
+Royal Mail, NHS leaders and patient groups agreed the barcode in April 2025. Healthwatch England had estimated that late letters lie behind about two million of the eight million NHS appointments missed each year. Royal Mail said in August 2025 that its sorting machines could now pick out the barcoded letters. Trusts have to choose to use it.
 
 Post in Chelmsford has been disrupted for weeks. Royal Mail named the Chelmsford delivery office, covering CM1, CM2, CM3, CM4, CM92 and CM99, among areas with delays on 28 November and again on 1 December. It blamed high levels of sick absence, resourcing and other local factors, and said it was rotating deliveries.
 
