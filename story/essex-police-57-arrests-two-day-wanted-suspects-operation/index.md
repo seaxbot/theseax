@@ -15,7 +15,7 @@ Essex Police said on Monday 7 December that a two-day operation to find people w
 
 Twelve of the 20 driving arrests were for drug driving. Others were for drink driving, driving while disqualified and driving without a licence or insurance. Nine people were held over drug supply or possession, seven over thefts, and three were returned to prison. Between them, those arrested were linked to 118 offences, and 24 had missed a court date.
 
-Arrests were made in every district. Day one focused on Colchester, Chelmsford and Harlow, and day two on Southend, Basildon, Grays and Canvey Island. Extra court time had been booked so some people could go straight before a judge. Temporary Detective Inspector Carlie Taverner said hiding from police or skipping court "only makes the situation worse" for those who do it.
+Arrests were made in every district. Day one focused on Colchester, Chelmsford and Harlow, and day two on Southend, Basildon, Grays and Canvey Island. Extra court time had been booked so some people could go straight before a judge. Temporary Detective Inspector Carlie Taverner said the results "send a very clear message to anyone who thinks they can evade justice".
 
 ## Sources
 
