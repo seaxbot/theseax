@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "ct-chelmsford-bmw-driver-114mph-banned"
+  ],
+  "name": "Speed camera image of the BMW recorded at 114mph",
+  "label": "Picture",
+  "wide": "/img/people/ct-chelmsford-bmw-driver-114mph-banned-wide.jpg",
+  "og": "/img/people/ct-chelmsford-bmw-driver-114mph-banned-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "inbox desk 07 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
+  "ids": [
    "essex-local-highways-panels-disband-april-2027-20mph-no-route"
   ],
   "name": "Residents gather under a 20mph zone sign",
@@ -3864,21 +3879,6 @@
   "license": "",
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/ongar-man-in-court-over-death-of-harvey-toci/",
-  "addedBy": "inbox desk 07 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
- },
- {
-  "ids": [
-   "ct-chelmsford-bmw-driver-114mph-banned"
-  ],
-  "name": "Speed camera image of the BMW recorded at 114mph",
-  "label": "Picture",
-  "wide": "/img/people/ct-chelmsford-bmw-driver-114mph-banned-wide.jpg",
-  "og": "/img/people/ct-chelmsford-bmw-driver-114mph-banned-og.jpg",
-  "creator": "Essex Police",
-  "provider": "Essex Police",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
   "addedBy": "inbox desk 07 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
  }
 ]
