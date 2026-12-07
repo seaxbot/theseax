@@ -129,8 +129,6 @@
   "ids": [
    "essex-police-adam-pipe-lifetime-award"
   ],
-  "match": "Adam Pipe",
-  "textMatch": "Adam Pipe",
   "name": "Adam Pipe with his award",
   "label": "Picture",
   "wide": "/img/people/essex-police-adam-pipe-lifetime-award-wide.jpg",
@@ -138,7 +136,8 @@
   "plainCaption": "Adam Pipe receives his Lifetime Achievement Award from Chief Constable Rachel Nolan at Essex Police Headquarters. Picture: Essex Police",
   "creator": "Essex Police",
   "provider": "Essex Police",
-  "source": "https://www.essex.police.uk/"
+  "source": "https://www.essex.police.uk/",
+  "note": "Owner, 7 Dec 2026: only for the lifetime award story (matched by id), never other stories that quote Adam Pipe."
  },
  {
   "ids": [
