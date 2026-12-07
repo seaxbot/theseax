@@ -182,3 +182,4 @@ article .stock img{box-shadow:0 1px 0 var(--line),0 10px 24px -18px rgba(14,27,4
 
 /* owner, 7 Dec 2026: long web addresses (e.g. Companies House) pushed the phone page wider than the screen */
 .go,.also a,.also span,.src,.story p,.story li{overflow-wrap:anywhere}
+html,body{max-width:100%;overflow-x:clip}

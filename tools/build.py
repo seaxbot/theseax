@@ -873,6 +873,22 @@ def host(u):
     except Exception:
         return ""
 
+SHORT_HOSTS = {"find-and-update.company-information.service.gov.uk": "Companies House"}
+
+
+def dhost(u):
+    """Web address shown to readers. Very long host names are shortened (owner, 7 Dec 2026: the Companies House
+    address made phone pages wider than the screen)."""
+    h = host(u)
+    if h in SHORT_HOSTS:
+        return SHORT_HOSTS[h]
+    parts = h.split(".")
+    while len(h) > 28 and len(parts) > 2:
+        parts = parts[1:]
+        h = ".".join(parts)
+    return h
+
+
 def safe_url(u):
     u = str(u or "")
     return u if re.match(r"^https?://", u, re.I) else ""
@@ -1609,7 +1625,7 @@ def link_query(it):
     return q if re.fullmatch(r"\?[A-Za-z0-9=&_-]{1,40}", q) else ""
 
 STORY_CTX = {"archive": {}, "diary": {}, "takedown": set()}
-PAGE_CSS_V = "20261207a"
+PAGE_CSS_V = "20261207b"
 
 
 def story_extras(it, sec):
@@ -2332,7 +2348,7 @@ def story_page(sec, it, more):
     readfull = ""
     if surl:
         readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else ("See the figures for yourself" if (it.get("original") == "data" or it.get("credit") == "analysis") else "See the source for yourself") if it.get("original") in ("report", "data", "full") else "Read the original report" if it.get("researched") is True else "Read the full story"}</div><div class="src">{E(src or host(surl))}</div></div>
-<a class="go" href="{E(surl)}" target="_blank" rel="noopener">Open at {E(host(surl) or src)} ↗</a></div>"""
+<a class="go" href="{E(surl)}" target="_blank" rel="noopener">Open at {E(dhost(surl) or src)} ↗</a></div>"""
     if it.get("hideSource") is True and surl and any(f"]({surl})" in str(x) for x in (it.get("body") or [])):
         readfull = ""  # owner, 22 Nov 2026: the appeal link is already in the story text, so don't repeat it in a box
     if sec == "councilwatch":
@@ -2340,7 +2356,7 @@ def story_page(sec, it, more):
     also_html = ""
     if also:
         also_html = ('<h2>Our research also drew on</h2>' if it.get("researched") is True else '<h2>Also reported by</h2>') + '<ul class="also">' + "".join(
-            f'<li><a href="{E(a["url"])}" target="_blank" rel="noopener"><b>{E(a.get("name") or host(a["url"]))}</b> <span>{E(host(a["url"]))} ↗</span></a></li>' for a in also) + "</ul>"
+            f'<li><a href="{E(a["url"])}" target="_blank" rel="noopener"><b>{E(a.get("name") or host(a["url"]))}</b> <span>{E(dhost(a["url"]))} ↗</span></a></li>' for a in also) + "</ul>"
     mail = CFG["contactEmail"]
     corr = f'mailto:{MAILS["corrections"]}?subject={quote("Correction: " + title)}&body={quote("Page: " + url)}'
     tipkey = "sport" if sec == "sport" else "community" if sec == "community" else "news"
@@ -2820,9 +2836,9 @@ def cw_record_box(it):
         return ""
     rows = "".join(
         f'<li><a href="{E(d["url"])}" target="_blank" rel="noopener"><b>{E(d.get("title") or "Council document")}</b>'
-        f'<span>{("page " + E(d["page"]) + " · ") if d.get("page") else ""}{E(host(d["url"]))} ↗</span></a></li>' for d in docs)
+        f'<span>{("page " + E(d["page"]) + " · ") if d.get("page") else ""}{E(dhost(d["url"]))} ↗</span></a></li>' for d in docs)
     meet = (f'<li><a href="{E(murl)}" target="_blank" rel="noopener"><b>Meeting page: {E(it.get("meeting") or "agenda and minutes")}</b>'
-            f'<span>{E(host(murl))} ↗</span></a></li>') if murl else ""
+            f'<span>{E(dhost(murl))} ↗</span></a></li>') if murl else ""
     return f'<h2>From the public record</h2><ul class="also cw-docs">{rows}{meet}</ul>'
 
 def cw_note(corr):
