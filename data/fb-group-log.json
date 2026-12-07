@@ -5866,8 +5866,8 @@
    "s": "prisoner-compensation-three-payouts-almost-11m-chelmsford",
    "t": 1796658455917,
    "h": "Prison compensation bill tops £97m as Chelmsford stabbing case back in focus",
-   "result": "pending",
-   "note": "Trial 2 Dec; prisoner compensation (w7, Chelmsford), 2 of 11; highways post approved so group clear, newest post not ours; hook names no one, Sun credited; HMP Chelmsford gate preview; submitted to group admins for approval 15:47"
+   "result": "live",
+   "note": "Trial 2 Dec; prisoner compensation (w7, Chelmsford), 2 of 11; highways post approved so group clear, newest post not ours; hook names no one, Sun credited; HMP Chelmsford gate preview; submitted to group admins for approval 15:47 Approved (notification seen 7 Dec 18:42; no longer Pending at 18:55)."
   },
   {
    "g": "colchester-community-group-1832",
@@ -5940,6 +5940,14 @@
    "h": "Tilbury families get eviction notices from new landlord of ex-council homes",
    "result": "live",
    "note": "Trial 2 Dec; Tilbury eviction notices (w6, Thurrock Council area, neighbouring Grays group); 3 of 11"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "ct-chelmsford-bmw-driver-114mph-banned",
+   "t": 1796669760000,
+   "h": "BMW driver banned for 114mph in 40mph zone on Chelmsford road",
+   "result": "pending",
+   "note": "Trial 2 Dec; Chelmsford BMW 114mph ban (w6, sentenced; hook names no one); 2 of 11"
   }
  ],
  "joins": [
