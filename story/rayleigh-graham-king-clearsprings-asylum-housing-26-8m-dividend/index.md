@@ -1,13 +1,13 @@
-# Rayleigh asylum housing firm owned by Graham King pays £26.8m dividend
+# Taxpayer-funded Rayleigh asylum firm pays owner Graham King £26.8m
 
 **Clearsprings houses asylum seekers for the Home Office. It paid the dividend in the year to January as its profits fell to £53.9m.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Monday 7 December 2026, 15:38 (UK time). Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Monday 7 December 2026, 15:38 (UK time). Updated: Monday 7 December 2026, 15:43. Section: News. Topic: Business.
 
 ## Key points
 
 - Turnover fell 13.9% to £1.2bn as demand for asylum hotels dropped
-- Clearsprings has not answered questions from The Seax
+- Most of its money comes from Home Office contracts paid for by taxpayers
 
 ## The story
 
@@ -18,6 +18,8 @@ Clearsprings (Management) Limited, the parent of the Clearsprings group, made th
 The company is controlled by Graham King, 59, who founded the business in 1999. He is its sole shareholder, City AM has reported. The Times first reported the payment.
 
 Its biggest business, Clearsprings Ready Homes, provides housing and transport for asylum seekers in Wales and the south of England. It does this under two Home Office contracts that run until September 2029.
+
+Those contracts are funded by the taxpayer, and they bring in most of the group's money, Prospect magazine has reported.
 
 Accounts filed at Companies House on 5 November show the group's turnover fell 13.9% to £1.2bn. Profit before tax fell by the same share, to £53.9m from £62.6m.
 
@@ -38,6 +40,7 @@ The Seax sent Clearsprings questions about the dividend and the accounts on Mond
 - [Companies House: Clearsprings (Management) Limited accounts](https://find-and-update.company-information.service.gov.uk/company/03851074/filing-history)
 - [Companies House: Clearsprings Ready Homes Ltd](https://find-and-update.company-information.service.gov.uk/company/07921508)
 - [City AM](https://www.cityam.com/profit-slashed-at-billionaires-asylum-accommodation-empire/)
+- [Prospect](https://www.prospectmagazine.co.uk/politics/policy/immigration/67175/britains-asylum-king-graham-king-clearsprings-home-office-asylum-immigration)
 
 ---
 Story page: https://theseax.com/story/rayleigh-graham-king-clearsprings-asylum-housing-26-8m-dividend/
