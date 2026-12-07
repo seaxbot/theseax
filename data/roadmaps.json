@@ -1136,6 +1136,17 @@
   "none": "no road called Bromley Road near Manningtree",
   "sig": "[[\"Bromley Road\"], \"Manningtree\", null]"
  },
+ "manningtree-mogul-restaurant-135000-illegal-working-fine-essex": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-07T16:18:06Z",
+  "road": "South Street",
+  "sig": "[[\"South Street\"], \"Manningtree\", null]",
+  "src": "/img/maps/manningtree-mogul-restaurant-135000-illegal-working-fine-essex.svg",
+  "town": "Manningtree",
+  "w": 1200
+ },
  "mersea-peter-shilton-auction-5642-gambling-charity": {
   "none": "no road named",
   "sig": "[[], \"West Mersea\", null]"
