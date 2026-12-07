@@ -2,7 +2,7 @@
 
 **Ella Huber-Brown will walk nearly 50km across the desert for Havens Hospices. Its team cared for her dad Leon at home.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Monday 7 December 2026, 11:19 (UK time). Section: News. Topic: Charity.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Monday 7 December 2026, 11:19 (UK time). Updated: Monday 7 December 2026, 12:08. Section: News. Topic: Charity.
 
 ## Key points
 
@@ -35,11 +35,11 @@ Money raised will go to Fair Havens, which supports adults across Southend, Cast
 
 Running the two hospices cost £20.2m in the year to March 2025, the charity's Charity Commission filing shows. It has 407 staff and 1,471 volunteers.
 
-To find out about joining the trek or sponsoring Ella, visit havenshospices.org.uk.
+To sign up or find out more, visit havenshospices.org.uk/saharatrek, email challenges@havenshospices.org.uk or call 01702 220305 by 15 January 2027.
 
 ## Sources
 
-- [Havens Hospices](https://www.havenshospices.org.uk/)
+- [Havens Hospices](https://www.havenshospices.org.uk/saharatrek)
 - [Charity Commission: Havens Hospices](https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/1022119)
 
 ---
