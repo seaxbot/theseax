@@ -1,8 +1,8 @@
-# c2c disruption to last all day after signal fault near Benfleet
+# c2c passengers face disrupted journey home after Benfleet signal fault
 
-**Fewer trains can run on every c2c line through Pitsea. Passengers face delays of up to 45 minutes until the end of the day.**
+**The fault has hit trains all day. c2c says delays of up to 45 minutes and cancellations will last until the end of the day.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Pitsea, Essex, England. Published: Monday 7 December 2026, 07:52 (UK time). Updated: Monday 7 December 2026, 12:59. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Pitsea, Essex, England. Published: Monday 7 December 2026, 07:52 (UK time). Updated: Monday 7 December 2026, 16:35. Section: News. Topic: Travel.
 
 ## Key points
 
@@ -12,11 +12,11 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Pit
 
 ## The story
 
-Train passengers in south Essex face a day of disruption after a signalling fault near Benfleet wrecked the Monday morning commute on c2c.
+Passengers heading home on c2c this evening face more delays and cancellations, after a signalling fault near Benfleet disrupted trains all day.
 
 The fault, between Pitsea and Benfleet, began before 7.15am. The operator said fewer trains can run on every line through Pitsea. Trains across its whole network may be cancelled, delayed by up to 45 minutes or changed at short notice.
 
-Its live service page now says the disruption is expected to last until the end of the day.
+In its latest update this afternoon, c2c said the disruption is still expected to last until the end of the day.
 
 ## Trains cancelled into the afternoon
 
@@ -28,7 +28,7 @@ Benfleet and Pitsea sit on the main line between Southend and London, so the fau
 
 ## Other ways to travel
 
-c2c tickets are being accepted at no extra cost on Greater Anglia trains between Southend Victoria and Liverpool Street. They can also be used on the District and Hammersmith and City lines, and on TfL buses 287 and EL2 between Barking, Dagenham Dock and Rainham.
+c2c tickets are being accepted at no extra cost on Greater Anglia trains between Southend Victoria and Liverpool Street. They can also be used on the District and Hammersmith and City lines, and on TfL buses 287 and EL2 between Barking, Dagenham Dock and Rainham. If the disruption means travelling from a different station, c2c says passengers can use their existing ticket for the return journey to that station.
 
 Passengers are advised to check c2c's live service page or National Rail before they travel, and to allow extra time. The operator said anyone badly delayed may want to travel later, when services are running more normally.
 
