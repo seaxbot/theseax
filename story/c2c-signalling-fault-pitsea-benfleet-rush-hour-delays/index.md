@@ -32,6 +32,7 @@ It is not the first signalling problem on the line this autumn. In October, a fa
 - [c2c Railway](https://x.com/c2c_Rail)
 - [c2c](https://www.c2c-online.co.uk/)
 - [National Rail](https://www.nationalrail.co.uk/status-and-disruptions/)
+- [BBC News](https://www.bbc.co.uk/news/articles/crz9d0jy2y37o)
 
 ---
 Story page: https://theseax.com/story/c2c-signalling-fault-pitsea-benfleet-rush-hour-delays/
