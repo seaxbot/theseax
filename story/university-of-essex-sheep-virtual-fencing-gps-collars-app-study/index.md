@@ -1,35 +1,39 @@
-# Shepherds watch their flocks by app, Essex researchers find
+# Sheep kept in place by phone app instead of fences, Essex study finds
 
-**University of Essex academics helped test GPS collars that fence sheep in with sound. The sheep learned fast, but the farmer missed his hill.**
+**Farmers could swap fences for GPS collars and an app. A University of Essex study found sheep quickly learned to stay inside the invisible line.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: University of Essex, Colchester, Essex, England. Published: Monday 7 December 2026, 12:41 (UK time). Section: News. Topic: Education.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: University of Essex, Colchester, Essex, England. Published: Monday 7 December 2026, 12:41 (UK time). Updated: Monday 7 December 2026, 12:45. Section: News. Topic: Education.
 
 ## Key points
 
-- 120 sheep wore the collars for a whole grazing season in Wales
-- Believed to be the biggest trial of virtual fencing on sheep in the UK
+- 120 sheep wore the collars for a year on a Welsh hill farm
+- The farmer liked it but missed his daily walks to check the flock
 
 ## The story
 
-Shepherds may soon be watching their flocks by app rather than by night, after a study involving the University of Essex tested invisible fences for sheep.
+Farmers could one day keep sheep where they want them without building a single fence, according to research involving the University of Essex.
 
-Researchers from Essex, Cardiff University and the University of Gloucestershire spent a full grazing season with 120 sheep in Bannau Brycheiniog, the national park formerly known as the Brecon Beacons. It is thought to be the largest trial of virtual fencing on sheep in the UK.
+The idea is called virtual fencing. Each sheep wears a collar with GPS, the satellite tracking used in phones and sat navs. The farmer draws a boundary on a map in an app on his phone.
 
-Instead of hedges and wire, each sheep wore a GPS collar linked to an app. The farmer draws a boundary on his phone, and the collars play a tone to steer the animals back when they stray towards it.
+When a sheep wanders close to that line, its collar plays a sound. The sheep learn that the sound means turn back, so they stay inside the area without any wire or walls.
 
-The flock was hefted, meaning the sheep have always grazed one patch of open common and are thought to be set in their ways. They adapted quickly all the same.
+Researchers from Essex, Cardiff University and the University of Gloucestershire tested it for a whole grazing season. They fitted collars to 120 sheep on a hill farm in Bannau Brycheiniog, the Welsh national park once called the Brecon Beacons.
 
-"We found young sheep soon learned their new grazing areas and stayed within them," said Professor Edward Codling, of the University of Essex's School of Mathematics, Statistics and Actuarial Science.
+It is thought to be the biggest test of the system on sheep in the UK.
 
-He said the system could help manage grazing for nature restoration, from keeping invasive plants in check to cutting the risk of wildfires.
+The sheep picked it up quickly, even though they belonged to a flock that had grazed the same patch of hillside for generations.
 
-The farmer, Hywel Morgan, is a tenth-generation sheep farmer near Llandovery. The collars raised alerts when sheep fell into covered ditches, and he said he would not have found some of them without the tracking. He could also check on the flock from his phone while on holiday.
+"We found young sheep soon learned their new grazing areas and stayed within them," said Professor Edward Codling, a mathematician at the University of Essex.
 
-But the technology had a catch. By the end of the year he was missing his trips up the hill to see the sheep, and began going anyway to reconnect with the land. "The hill where the sheep graze is my favourite place," he said.
+He said the collars could help farmers protect wildlife sites, for example by moving sheep on to graze down unwanted plants or cut back growth that could fuel wildfires.
 
-Professor Gareth Enticott, of Cardiff University, said debates about digital farming should ask not only whether the technology works, but how it changes the bond between farmers, animals and the land.
+The farmer, Hywel Morgan, found other benefits too. The app alerted him when sheep fell into hidden ditches, and he could check on the flock from his phone while on holiday.
 
-The study is published in the journal People and Nature. The collars were supplied by the virtual fencing firm Nofence, which was not directly involved in the research.
+But by the end of the year he missed walking up the hill to see his sheep, and started going anyway. "The hill where the sheep graze is my favourite place," he said.
+
+The researchers say that matters. Technology that saves farmers time may also take them away from the land they care for.
+
+The study is published in the journal People and Nature. The collars were supplied by the Norwegian company Nofence, which was not directly involved in the research.
 
 ## Sources
 
