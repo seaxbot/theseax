@@ -46,7 +46,8 @@ def map_ids():
 
 # Official bodies publish to inform the public; summarising their releases in full is fine.
 OFFICIAL_SUFFIXES = (".gov.uk", ".police.uk", ".nhs.uk", ".ac.uk", ".sch.uk", ".mod.uk", ".gov")
-OFFICIAL_HOSTS = {"parliament.uk", "judiciary.uk", "nationalhighways.co.uk", "essexhighways.org",
+OFFICIAL_HOSTS = {"gov.uk", "parliament.uk",  # gov.uk itself added 8 Dec 2026 (bare host missed the .gov.uk suffix)
+                  "judiciary.uk", "nationalhighways.co.uk", "essexhighways.org",
                   "travelessex.co.uk", "greateranglia.co.uk", "c2c-online.co.uk", "firstbus.co.uk",
                   "essexpoliceuk.substack.com", "content.govdelivery.com", "metoffice.gov.uk",
                   "essexprepared.co.uk", "essex-fire.gov.uk",
