@@ -1625,6 +1625,7 @@ def link_query(it):
     return q if re.fullmatch(r"\?[A-Za-z0-9=&_-]{1,40}", q) else ""
 
 STORY_CTX = {"archive": {}, "diary": {}, "takedown": set()}
+OWN_BANNERS = False  # owner, 8 Dec 2026: Seax Investigates / Analysis / Full Story banners off for now
 PAGE_CSS_V = "20261207b"
 
 
@@ -2218,6 +2219,9 @@ def own_banner(it):
         return ('<div class="sponban" style="display:inline-block;margin:0 0 12px;background:#3d2a63;color:#fff;font-size:12px;font-weight:800;'
                 'letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:3px">Sponsored feature</div><br>')
         # owner, 4 Dec 2026: drop the "This is a paid-for feature, written by The Seax for ..." line; the banner stays
+    if not OWN_BANNERS:
+        # owner, 8 Dec 2026: "Get rid of seax investigates tabs for now" (set OWN_BANNERS = True to bring them back)
+        return ""
     if not it.get("original") or it.get("original") == "weekly":
         # weekly pieces (week ahead, week in Essex, weekend travel, things to do) are our own writing but not
         # investigations: no banner (owner, 30 Nov 2026: "Week ahead stories are not Seax Investigates")
