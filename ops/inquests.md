@@ -1,5 +1,8 @@
 # The Seax inquest desk: standing instructions
 
+OWNER RULE, 8 Dec 2026 20:40: "Post no more stories from any Newsquest title." Every Newsquest and former Archant title (the Echo, Daily Gazette, Basildon Standard, Braintree & Witham Times, Halstead Gazette, Maldon & Burnham Standard, Clacton & Frinton Gazette, Harwich & Manningtree Standard, Thurrock Gazette, Epping Forest Guardian, Chelmsford Weekly News, EADT, Ipswich Star, Romford and Ilford Recorders, Saffron Walden Reporter, Dunmow Broadcast and the rest) is now in tools/sources-policy.json "exclude". Never publish a story sourced from them, never use summary-only stories from them, never put them in "source", "url" or "also", and never credit them. A Newsquest article may only tip you off: run the story only if an official body or another readable outlet that is not excluded reports it, and source it entirely from that. Any rule below that says to use Newsquest titles as link-only, summary-only or "also" links is overridden by this one.
+
+
 HOUSE STYLE (owner, 23 Nov 2026): read ops/style.md at the start of every run and write every word readers see to it. It wins over older rules in this file on how to write (length, insight, sources, sentences, attribution, dates, quotes), never over the legal, copyright or accuracy rules.
 
 
