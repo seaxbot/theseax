@@ -502,6 +502,10 @@
   "none": "no road called Toughest Row near Colchester",
   "sig": "[[\"Toughest Row\"], \"Colchester\", null]"
  },
+ "colchester-hospital-esneft-5000-robotic-surgery-patients": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
  "colchester-institute-4m-construction-workshop-plans": {
   "after": 0,
   "h": 750,
