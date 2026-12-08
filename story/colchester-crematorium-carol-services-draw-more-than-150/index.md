@@ -1,6 +1,6 @@
 # Colchester Crematorium carol services draw more than 150 people
 
-**More than 150 people sang carols and lit candles for loved ones at Colchester Crematorium. The two services raised £203.94 for Colchester Blanketeers.**
+**Residents sang carols and lit candles for loved ones in the chapel at Colchester Crematorium. The two services raised £203.94 for Colchester Blanketeers.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 8 December 2026, 13:22 (UK time). Section: News. Topic: Community.
 
