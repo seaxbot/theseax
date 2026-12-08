@@ -223,7 +223,8 @@ def keep_inquests(out, live):
 
 FRONT_N = 6
 FRONT_MIN_WEIGHT = 5   # owner, 8 Dec 2026 18:20: more recency on the front page (was 6, 24h)
-FRONT_HOURS = 12
+FRONT_HOURS = 24
+FRONT_DECAY_H = 4
 
 def refresh_front(out):
     """Owner, 2 Dec 2026: keep the front slots fresh. Fill them with the newest stories of weight 6 or more from the
@@ -235,7 +236,12 @@ def refresh_front(out):
         ts = [x for x in (parse_t(s.get("headlineAt")), story_t(s)) if x]
         return max(ts) if ts else None
     fresh = [s for s in stories if s["id"] != lead and (s.get("weight") or 0) >= FRONT_MIN_WEIGHT and (t(s) or cutoff) > cutoff]
-    fresh.sort(key=lambda s: t(s), reverse=True)
+    # owner, 8 Dec 2026 18:25: "balance recency with news judgment". Score = weight, less one point for every
+    # FRONT_DECAY_H hours since the headline, so a strong story holds a while and a fresh one still gets in.
+    now = datetime.now(timezone.utc)
+    def score(s):
+        return (s.get("weight") or 0) - (now - t(s)).total_seconds() / 3600 / FRONT_DECAY_H
+    fresh.sort(key=score, reverse=True)
     front = [s["id"] for s in fresh][:FRONT_N]
     have = {s["id"] for s in stories}
     for i in out.get("front") or []:
