@@ -1068,7 +1068,9 @@ ol.mn .mm{font-size:12px;color:var(--muted)}
   .sec-body{grid-column:1;grid-row:1;min-width:0}
   .sec h3{font-size:19px}
   .sec p{-webkit-line-clamp:2}
-  .sec-map .flash,.sec-map [class*="badge"]{transform:scale(.8);transform-origin:top left}
+  .seconds .sec-map .flash{display:none} /* owner, 8 Dec 2026: on phones the BREAKING tag sits above the headline, not over the small picture */
+  .seconds .sec-body .flash-in{display:inline-flex;position:static;margin:0 0 6px;transform:none}
+  .sec-map [class*="badge"]{transform:scale(.8);transform-origin:top left}
   .ar li:nth-child(n+3){display:none}
   .score-strip{margin-left:-4px}
 }
@@ -1239,6 +1241,7 @@ footer .flinks a{text-decoration:underline}
 .bl-wave span.on{background:var(--gold)}
 .bl-t{flex:none;font:600 11.5px var(--mono);color:rgba(255,255,255,.78);font-variant-numeric:tabular-nums}
 @media (max-width:640px){ .bl-wave{width:80px} .bulletin{margin-left:0} }
+.sec-body .flash-in{display:none}
 .flash{position:absolute;top:12px;left:12px;z-index:4;display:inline-flex;align-items:center;gap:7px;background:#d0021b;color:#fff;font:800 12px/1 system-ui,-apple-system,'Segoe UI',Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:8px 12px 8px 10px;border-radius:3px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,.35);animation:flashZipIn .55s cubic-bezier(.2,.9,.25,1.25) both}.flash i{width:8px;height:8px;border-radius:50%;background:#fff;animation:flashDot 1.1s ease-in-out infinite}.flash::after{content:'';position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-130%) skewX(-18deg);animation:flashZip 2.6s ease-in-out .7s infinite}@keyframes flashZipIn{from{transform:translateX(-140%);opacity:0}to{transform:none;opacity:1}}@keyframes flashZip{0%{transform:translateX(-130%) skewX(-18deg)}45%,100%{transform:translateX(330%) skewX(-18deg)}}@keyframes flashDot{0%,100%{opacity:1}50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.flash,.flash i,.flash::after{animation:none}}
 /* while today's edition is on its way: keep the lead's space so nothing below it jumps (22 Nov 2026) */
 .seax-wait #leadPkg{min-height:580px}
@@ -5688,7 +5691,7 @@ function buildHero(){
   })();
   $("#seconds").innerHTML = seconds.map(x => `<a class="sec" href="${storyHref(x)}" style="--c:${pillar(x)}">
       <div class="sec-map" style="position:relative">${flashBadge(x)}${storyArt(x,{zoom:340,aspect:.5,label:false,credit:false})}</div>
-      <div class="sec-body">${ownBanner(x, "sm")}<span class="kick2">${x.exclusive ? '<i class="hotdot"></i><b class="exk">Exclusive</b>' : esc(x.tag||"News")}<em>${esc(x.place||"Essex")}</em></span>
+      <div class="sec-body">${ownBanner(x, "sm")}${flashOn(x) ? '<span class="flash flash-in"><i></i>Breaking</span>' : ""}<span class="kick2">${x.exclusive ? '<i class="hotdot"></i><b class="exk">Exclusive</b>' : esc(x.tag||"News")}<em>${esc(x.place||"Essex")}</em></span>
       <h3>${esc(x.headline)}</h3><p>${esc(x.summary)}</p>
       <div class="m"><span data-ago="${esc(shownT(x))}">${ago(shownT(x))}</span></div></div></a>`).join("");
   renderToday();
