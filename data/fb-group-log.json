@@ -5066,8 +5066,8 @@
    "s": "colchester-operation-vanguard-rival-protests-peaceful",
    "t": 1796498001180,
    "h": "Peaceful protests split Colchester over Operation Vanguard",
-   "result": "pending",
-   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Colchester), 10 of 11. Cleared when its 2 Dec ambulance post was approved at about 18:54; top feed posts not ours. Submitted to group admins for approval (my_pending_content 1). Approved (notification seen 19:43). CORRECTED 5 Dec 20:58: still in Pending (my_pending_content), not live; the 19:5x approval notification was for the earlier ambulance post."
+   "result": "live",
+   "note": "Trial 2 Dec; owner push 5 Dec 18:42 (Vanguard protests, Colchester), 10 of 11. Cleared when its 2 Dec ambulance post was approved at about 18:54; top feed posts not ours. Submitted to group admins for approval (my_pending_content 1). Approved (notification seen 19:43). CORRECTED 5 Dec 20:58: still in Pending (my_pending_content), not live; the 19:5x approval notification was for the earlier ambulance post.; approved (notification 8 Dec about 19:55)"
   },
   {
    "g": "essex-uk-community-2437",
@@ -5130,8 +5130,8 @@
    "s": "norwich-tilbury-pylons-essex-full-story-decision-february",
    "t": 1796543442707,
    "h": "Norwich to Tilbury pylons: what they would mean for Essex",
-   "result": "pending",
-   "note": "Trial 2 Dec; new story (w7, Essex-wide pylons explainer), 1 of 20; first Seax post here, rules vetted 6 Dec (village issues only; the story covers Little and Great Horkesley). In my_pending_content at 07:51."
+   "result": "live",
+   "note": "Trial 2 Dec; new story (w7, Essex-wide pylons explainer), 1 of 20; first Seax post here, rules vetted 6 Dec (village issues only; the story covers Little and Great Horkesley). In my_pending_content at 07:51.; approved (notification 8 Dec about 19:53)"
   },
   {
    "g": "essex-politics-planning-and-news",
@@ -6436,6 +6436,14 @@
    "h": "Police appeal to find Brogan Girling, 18, missing from Grays",
    "result": "pending",
    "note": "Trial 2 Dec; Grays missing man Brogan Girling, 3 of 11; neighbouring Thurrock group; still missing on theseax.com at 19:45; held for admin approval"
+  },
+  {
+   "g": "essex-politics-planning-and-news",
+   "s": "epping-forest-planning-committees-cancelled-406-delegated-decisions-everything-epping-forest-exclusive",
+   "t": 1796762664205,
+   "h": "Epping Forest decides 406 planning applications without a committee",
+   "result": "live",
+   "note": "Trial 2 Dec; new story (w6, Epping Forest, Planning, front page 2; council offices picture fits), 1 of 11; hook attributed to Everything Epping Forest, names no one; live in my_posted_content at once"
   }
  ],
  "joins": [
