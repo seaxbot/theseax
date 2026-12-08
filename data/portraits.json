@@ -1,5 +1,20 @@
 [
  {
+  "label": "Picture",
+  "wide": "/img/people/chelmsford-crown-court-antanaitiene-essex-police-wide.jpg",
+  "og": "/img/people/chelmsford-crown-court-antanaitiene-essex-police-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/november/chelmsford-prison-tutor-sentenced-after-secret-relationship-with-inmate/",
+  "ids": [
+   "ct-chelmsford-stephen-bidwell-jailed-16-years-historical-child-sex-abuse"
+  ],
+  "name": "Chelmsford Crown Court",
+  "addedBy": "owner, 8 Dec 2026 17:53: \"Use Chelmsford crown court pic\" (Bidwell story; beats the jail cell picture)"
+ },
+ {
   "ids": [
    "chelmsford-marie-goldman-nhs-letters-royal-mail-barcode-broomfield-trust"
   ],
