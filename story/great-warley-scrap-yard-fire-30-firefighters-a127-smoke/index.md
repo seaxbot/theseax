@@ -27,6 +27,7 @@ The fire service's picture from the scene shows firefighters among burnt-out car
 ## Sources
 
 - [Essex County Fire and Rescue Service](https://www.facebook.com/EssexFireOfficial)
+- [Essex County Fire and Rescue Service incident log](https://www.essex-fire.gov.uk/incidents/scrapyard-fire-2026-12-08-17-09)
 
 ---
 Story page: https://theseax.com/story/great-warley-scrap-yard-fire-30-firefighters-a127-smoke/
