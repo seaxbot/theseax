@@ -1,4 +1,4 @@
-# Epping Forest decides 400+ planning applications without a committee meeting under new rules
+# Epping Forest decides 406 planning applications without a committee
 
 **An exclusive investigation by Everything Epping Forest has found the council has held no planning committee meetings since new national rules started on 31 October.**
 
@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Epp
 
 - No planning committee has met since 23 September
 - Next meetings: 20 January and 3 February
-- New national rules started on 31 October
+- Judicial review risk if committees overstep
 - Councillors on both committees split over the change
 
 ## The story
