@@ -6066,8 +6066,8 @@
    "s": "a12-widening-chelmsford-marks-tey-consent-revocation-consultation",
    "t": 1796679819476,
    "h": "A12 widening between Chelmsford and Marks Tey faces formal scrapping",
-   "result": "pending",
-   "note": "Trial 2 Dec; A12 consent revocation (w6, Chelmsford/Braintree/Colchester), 1 of 11; Boreham to Marks Tey, have your say to 22 Jan; posted 21:43, in Pending list"
+   "result": "live",
+   "note": "Trial 2 Dec; A12 consent revocation (w6, Chelmsford/Braintree/Colchester), 1 of 11; Boreham to Marks Tey, have your say to 22 Jan; posted 21:43, in Pending list LIVE: approved (seen in Published list 08:45 UTC, 8 Dec)."
   },
   {
    "g": "new-beaulieu-residents-group-0734",
@@ -6212,6 +6212,14 @@
    "h": "EVERY Essex beach rated good or excellent for water quality",
    "result": "live",
    "note": "Trial 2 Dec; Bathing waters, 11 of 20; Clacton Martello Tower angle; live at once (08:21)"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "essex-bathing-waters-2026-all-good-or-excellent",
+   "t": 1796719465196,
+   "h": "EVERY Essex beach rated good or excellent for water quality",
+   "result": "pending",
+   "note": "Trial 2 Dec; Bathing waters, 12 of 20; Chelmsford seaside-trip angle; submitted for admin approval (08:44)"
   }
  ],
  "joins": [
