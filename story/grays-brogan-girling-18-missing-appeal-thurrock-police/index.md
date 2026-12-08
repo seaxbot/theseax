@@ -1,26 +1,21 @@
-# Police appeal to find Brogan Girling, 18, missing from Grays
+# Missing Grays 18-year-old Brogan Girling found safe, police say
 
-**Officers say they are worried about him. Anyone who has seen him is asked to call 101.**
+**Essex Police said information from the public after its appeal helped officers find him.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Published: Tuesday 8 December 2026, 18:15 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Published: Tuesday 8 December 2026, 18:15 (UK time). Updated: Tuesday 8 December 2026, 22:50. Section: News. Topic: Police.
 
 ## Key points
 
-- About 6ft 2ins, slim, short hair
-- Jacket with 'Canada' on it, dark tracksuit
-- Call 101, quoting incident 0797 of 8 December
+- Found on the evening of 8 December
+- Information from the public led police to him
 
 ## The story
 
-Police are appealing for help to find Brogan Girling, 18, who is missing from the Grays area.
+Brogan Girling, the 18-year-old who was reported missing from the Grays area, has been found, Essex Police said on the evening of Tuesday 8 December.
 
-Essex Police's Thurrock officers said they were worried about him and needed to find him to check he was okay.
+Police said they found him after receiving information as a direct result of their appeal earlier in the evening.
 
-Brogan is described as white, around 6ft 2ins tall, of slim build with short hair.
-
-He was last seen wearing a jacket with Canada written on it and a dark tracksuit. He may be wearing a beanie-style hat.
-
-Anyone who has seen Brogan or knows where he might be is asked to call Essex Police on 101, quoting incident 0797 of 8 December.
+The force thanked everyone who shared the appeal and supported it, saying it made a real difference.
 
 ## Sources
 
