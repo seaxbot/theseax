@@ -1,15 +1,15 @@
 # Chelmsford man jailed for 16 years for abusing three children over three decades
 
-**Stephen Bidwell, 71, was convicted of 18 offences including four rapes. The detective who led the case praised the victims' courage and said there may be others.**
+**The detective who led the case praised the three victims' courage and said there may be others who have not yet come forward.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Tuesday 8 December 2026, 15:22 (UK time). Section: News. Topic: Courts.
 
 ## Key points
 
-- Jailed for 16 years, with a further eight on licence
-- Convicted of 18 offences including four rapes
+- Eight more years on licence after release
+- 18 offences, including four counts of rape
 - Abuse in Chelmsford between 1969 and 2001, reported in 2022
-- Police believe there may be other victims
+- Victims have lifelong legal anonymity
 - Free support from Synergy Essex on 0300 003 7777
 
 ## The story
