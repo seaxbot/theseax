@@ -33,7 +33,6 @@ The festive closure comes before the weekend cancellations planned on lines into
 - [National Rail](https://www.nationalrail.co.uk/travel-information/bank-holiday-information-greater-anglia/)
 - [Bishop's Stortford Independent](https://www.bishopsstortfordindependent.co.uk/news/plan-ahead-for-greater-anglia-timetable-changes-this-christm-9493244/)
 - [Greater Anglia](https://www.greateranglia.co.uk/about-us/news-desk/news-articles/reminder-greater-anglia-issues-travel-advice-christmas-and-new-1)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26768861.greater-anglia-christmas-train-warning-issued-essex/)
 
 ---
 Story page: https://theseax.com/story/greater-anglia-shenfield-london-line-shut-christmas-new-year-2026/

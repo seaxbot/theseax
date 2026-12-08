@@ -17,7 +17,6 @@ He had been accused of breaching the police standards of professional behaviour 
 ## Sources
 
 - [Your Harlow](https://www.yourharlow.com/2026/11/25/police-sergeant-given-final-written-warning-after-making-derogatory-unprofessional-and-inappropriate-comments-in-harlow-police-station/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26762814.essex-police-sergeant-dismissed-comments-detainee/)
 
 ---
 Story page: https://theseax.com/story/o-harlow-police-sergeant-jamie-dawson-dismissed-gross-misconduct/

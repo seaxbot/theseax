@@ -21,7 +21,6 @@ A 24-year-old man from Rayleigh and a 26-year-old woman from Shoeburyness were a
 ## Sources
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/november/family-tribute-to-beautiful-blake/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26740129.family-pay-tribute-17-month-old-boy-died-shoebury/)
 - [Greatest Hits Radio Essex](https://www.hellorayo.co.uk/greatest-hits/essex/news/shoeburyness-child-death-arrests)
 
 ---

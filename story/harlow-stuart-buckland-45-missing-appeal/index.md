@@ -15,7 +15,6 @@ Police gave no further details. The Seax has removed his photograph and the desc
 ## Sources
 
 - [Essex Police Harlow District](https://www.essex.police.uk/news/essex/news/)
-- [Daily Gazette](https://gazette-news.co.uk/news/26770993.harlow-man-45-missing-essex-police-appeal-help)
 
 ---
 Story page: https://theseax.com/story/harlow-stuart-buckland-45-missing-appeal/

@@ -51,7 +51,6 @@ Passengers are advised to check before they travel.
 
 - [National Rail](https://www.nationalrail.co.uk/status-and-disruptions/)
 - [Seax Investigates: c2c from best in Britain to not good enough](https://theseax.com/story/c2c-best-in-britain-to-not-good-enough-investigation/)
-- [East London Advertiser: this week's engineering works](https://www.eastlondonadvertiser.co.uk/news/26771769.c2c-trains-disrupted-throughout-week-whole-weekend/)
 
 ---
 Story page: https://theseax.com/story/c2c-vange-wharf-level-crossing-barriers-hit-pitsea-stanford-3-december/

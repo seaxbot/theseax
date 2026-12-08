@@ -20,7 +20,6 @@ Police ask anyone who sees him not to go up to him. Instead, call 999 straight a
 ## Sources
 
 - [Essex Police](https://www.facebook.com/EPChelmsford)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26750353.chelmsford-man-37-missing-may-sustained-injury/)
 
 ---
 Story page: https://theseax.com/story/chelmsford-johnny-coyle-37-missing-appeal/

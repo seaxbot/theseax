@@ -33,7 +33,6 @@ The Warner Textile Archive is the largest publicly owned collection from a luxur
 ## Sources
 
 - [University of Essex](https://www.essex.ac.uk/postgraduate/research/opportunities/fabric-of-everyday-life)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26735602.essex-project-uncover-influential-designers-legacy/)
 - [Warner Textile Archive](https://warnertextilearchive.co.uk/news/)
 
 ---

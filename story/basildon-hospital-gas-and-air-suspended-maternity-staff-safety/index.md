@@ -63,7 +63,6 @@ Basildon's maternity unit has stopped using the gas before. Basildon Nub News re
 - [Health and Safety Executive: using nitrous oxide safely](https://www.hse.gov.uk/healthServices/using-nitrous-oxide-safely.htm)
 - [Hits Radio Essex: staff take legal action (May 2026)](https://www.hellorayo.co.uk/hits-radio/essex/news/maternity-staff-legal-action-nitrous-oxide-exposure)
 - [The Telegraph: Harlow suspension (February 2023)](https://www.pressreader.com/uk/the-daily-telegraph/20230227/283777088114664)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26756096.basildon-hospital-suspends-gas-air-health-concerns/)
 - [Chelmsford City News](https://www.chelmsfordcitynews.co.uk/news/26756096.basildon-hospital-suspends-gas-air-health-concerns/)
 - [BBC News: mums react to the suspension](https://www.bbc.co.uk/news/articles/cq62pd8dd2xro)
 

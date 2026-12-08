@@ -31,7 +31,6 @@ He first joined Professor Lawson on the list in 2024, when the university said h
 ## Sources
 
 - [Clarivate](https://www.prnewswire.com/news-releases/clarivate-reveals-highly-cited-researchers-2026-list-302942057.html)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26742421.university-essex-professors-named-highly-cited-list/)
 - [University of Essex: Lawson's 2026 award](https://www.essex.ac.uk/news/2026/08/07/pioneering-plant-scientist-receives-top-award)
 - [University of Essex: Pekrun in 2024](https://www.essex.ac.uk/news/2024/11/20/professor-reinhard-pekrun-named-as-world-leading-researcher)
 

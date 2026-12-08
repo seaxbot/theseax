@@ -22,7 +22,6 @@ Officers want to hear from anyone who saw an altercation earlier on the Saturday
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/november/saffron-walden-market-row-incident/)
 - [Bishop's Stortford Independent](https://www.bishopsstortfordindependent.co.uk/news/witness-appeal-after-man-in-his-30s-suffers-serious-facial-i-9491592/)
-- [Saffron Walden Reporter](https://www.saffronwaldenreporter.co.uk/news/26730640.two-arrested-serious-assault-saffron-walden/)
 
 ---
 Story page: https://theseax.com/story/o-saffron-walden-market-row-assault-two-arrested/

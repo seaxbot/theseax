@@ -20,7 +20,6 @@ The game turned when Ben Perry was shown a straight red card in the 74th minute 
 
 - [Sky Sports](https://www.skysports.com/football/grimsby-town-vs-colchester-united/561260)
 - [ESPN](https://www.espn.co.uk/football/team-stats/_/gameId/401881234/league/eng.4)
-- [Daily Gazette](https://www.gazette-news.co.uk/sport/colchesterunited/26780431.colchester-united-lost-grimsby-town-league-two/)
 
 ---
 Story page: https://theseax.com/story/s-grimsby-colchester-2026-12-01/

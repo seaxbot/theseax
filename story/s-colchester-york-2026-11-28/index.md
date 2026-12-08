@@ -22,7 +22,6 @@ Thorn restored the lead just after the half-hour, finishing from a Moses Sesay p
 
 - [Colchester United](https://www.cu-fc.com/news/2026/november/28/thorn-s-first-goal-seals-u-s-win/)
 - [Yellow Advertiser](https://www.yellowad.co.uk/first-half-goals-earn-us-an-important-win/)
-- [Daily Gazette](https://www.gazette-news.co.uk/sport/colchesterunited/26771683.colchester-united-beat-york-city-sky-bet-league-two/)
 - [Sky Sports](https://www.skysports.com/league-two-table)
 
 ---

@@ -23,7 +23,6 @@ Colchester went into the game 21st in League Two, three points above the relegat
 - [Tranmere Rovers FC](https://www.tranmererovers.co.uk/news/2026/november/21/match-report--tranmere-rovers-2-1-colchester-united)
 - [Yellow Advertiser](https://www.yellowad.co.uk/us-beaten-at-the-death/)
 - [PA Media via Express & Star](https://www.expressandstar.com/uk-sports/late-goal-earns-tranmere-win-over-colchester-9365754)
-- [Daily Gazette](https://www.gazette-news.co.uk/sport/colchesterunited/26750792.colchester-united-lost-tranmere-rovers-league-two/)
 - [Colchester United fixtures](https://tickets.colchesterunited.net/)
 
 ---

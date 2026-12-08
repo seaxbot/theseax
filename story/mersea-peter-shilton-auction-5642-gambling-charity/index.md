@@ -18,7 +18,6 @@ A Royal Crown Derby piece marked for his Nottingham Forest days made £3,000. A 
 ## Sources
 
 - [PA (via The Irish News)](https://www.irishnews.com/life/goalkeeping-legend-peter-shilton-on-selling-home-treasures-instead-of-saving-them-KTDL5JRHDRNNRMUCUUTPOYG4CU/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26758080.peter-shilton-raises-5-642-gambling-charity-via-auction/)
 
 ---
 Story page: https://theseax.com/story/mersea-peter-shilton-auction-5642-gambling-charity/

@@ -34,7 +34,6 @@ A £142,000 grant from NHS Charities Together, in partnership with Omaze, paid f
 
 - [East of England Ambulance Service](https://www.eastamb.nhs.uk/newsroom/eeast-shortlisted-for-national-hsj-award-for-groundbreaking-cardiac-arrest-video-support-service)
 - [Bedford Independent](https://www.bedfordindependent.co.uk/award-winning-ambulance-video-tech-helps-bedfordians-save-lives-after-cardiac-arrest/)
-- [Echo](https://www.echo-news.co.uk/news/26759296.national-award-east-england-ambulance-service-trust/)
 
 ---
 Story page: https://theseax.com/story/essex-ambulance-cardiac-arrest-video-desk-hsj-award/

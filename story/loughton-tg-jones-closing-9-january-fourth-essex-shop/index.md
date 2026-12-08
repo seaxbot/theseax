@@ -21,7 +21,6 @@ TG Jones is owned by Modella Capital, the private equity firm that bought WH Smi
 ## Sources
 
 - [downthetubes](https://downthetubes.net/british-comics-reference/tg-jones-closures-the-winners-the-losers/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26772552.four-tg-jones-stores-essex-set-close-january-2027/)
 - [Chelmsford City News](https://www.chelmsfordcitynews.co.uk/news/26772552.four-tg-jones-stores-essex-set-close-january-2027/)
 
 ---

@@ -38,7 +38,6 @@ Last month his wife, Laura, read out a message from him on their YouTube channel
 
 - [Metropolitan Police / BBC News](https://www.rte.ie/news/world/2026/1203/1601651-brand-appeal/)
 - [BBC News: Russell Brand lodges appeal](https://www.yahoo.com/entertainment/celebrity/articles/russell-brand-lodges-appeal-against-221101869.html)
-- [PA: Russell Brand lodges notice of an appeal](https://www.gazette-news.co.uk/leisure/national/26787967.russell-brand-lodges-notice-appeal-conviction-jail-sentence/)
 
 ---
 Story page: https://theseax.com/story/russell-brand-lodges-appeal-conviction-sentence-grays/

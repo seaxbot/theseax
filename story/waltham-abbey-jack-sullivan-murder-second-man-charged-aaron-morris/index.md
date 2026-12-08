@@ -36,9 +36,7 @@ Anyone with information can contact Essex Police online or on 101, or Crimestopp
 
 - [Essex Police](https://mipp.police.uk/operation/4201020126S02-PO3)
 - [Essex Police: appeal over the murder of Jack Sullivan](https://mipp.police.uk/operation/4201020126S02-PO3)
-- [Daily Gazette: second man charged](https://www.gazette-news.co.uk/news/26782714.second-man-charged-murder-waltham-abbey-man/)
 - [Greatest Hits Radio: victim named as Jack Sullivan](https://www.hellorayo.co.uk/greatest-hits-radio-80s/uk/news/suspected-murder-kidnap-victim-named-as-jack-sullivan)
-- [Daily Gazette: first man charged (September)](https://www.gazette-news.co.uk/news/26501329.man-charged-waltham-abbey-hertfordshire-fatal-attack/)
 
 ---
 Story page: https://theseax.com/story/waltham-abbey-jack-sullivan-murder-second-man-charged-aaron-morris/

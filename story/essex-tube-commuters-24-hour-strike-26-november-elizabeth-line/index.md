@@ -41,7 +41,6 @@ This is the first of eight strikes. The others are planned for 17 and 19 Decembe
 - [Press News Agency](https://pressnewsagency.org/the-three-lines-still-running-on-thursday-as-london-tube-strike-to-go-ahead/)
 - [Time Out: strike guide](https://www.timeout.com/london/news/tube-strikes-november-2026-elizabeth-line-112326)
 - [Londonist](https://londonist.com/london/transport/tube-strikes-london-christmas-2026-november-december-january-2027)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26760157.london-underground-24-hour-tube-strike-begins-tomorrow/)
 
 ---
 Story page: https://theseax.com/story/essex-tube-commuters-24-hour-strike-26-november-elizabeth-line/

@@ -16,7 +16,6 @@ Warm Spaces across Uttlesford offer a free bowl of homemade soup, company and ad
 ## Sources
 
 - [Bishop's Stortford Independent](https://www.bishopsstortfordindependent.co.uk/news/winter-support-on-offer-to-help-keep-uttlesford-residents-wa-9491613/)
-- [Saffron Walden Reporter](https://www.saffronwaldenreporter.co.uk/news/26739597.support-available-help-uttlesford-residents-winter/)
 
 ---
 Story page: https://theseax.com/story/c-uttlesford-warm-spaces-winter-support-2026/

@@ -49,7 +49,6 @@ Sarah Ivory Donnelly, the CQC's deputy director of hospitals in the East of Engl
 
 - [Cambridge Independent](https://www.cambridgeindependent.co.uk/news/major-improvements-found-by-inspectors-who-served-warning-to-9492755/)
 - [Care Quality Commission (2022 rating)](https://cqc.org.uk/press-release/east-england-ambulance-service-rated-requires-improvement-again-cqc)
-- [East Anglian Daily Times](https://www.eadt.co.uk/news/26757121.ambulance-service-covering-suffolk-rated-good-cqc/)
 - [Luton Today](https://www.lutontoday.co.uk/news/east-of-england-ambulance-service-nhs-trust-rated-good-by-cqc-9371667)
 - [BBC News](https://www.yahoo.com/news/us/articles/ambulance-trust-improves-amid-increased-065330722.html)
 - [Suffolk News](https://www.suffolknews.co.uk/bury-st-edmunds/news/the-trust-should-be-happy-major-improvements-noted-for-am-9492738/)

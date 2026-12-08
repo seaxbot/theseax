@@ -46,7 +46,6 @@ Villagers have recently set up a campaign to buy the base and turn it into a Col
 
 - [Braintree District Council](https://www.braintree.gov.uk/wethersfieldairfield)
 - [Braintree District Council: Wethersfield updates](https://www.braintree.gov.uk/wethersfieldairfield)
-- [Colchester Gazette: Wethersfield could stay open until 2037](https://www.gazette-news.co.uk/news/26779705.wethersfield-asylum-centre-stay-open-2037/)
 - [The Telegraph via Yahoo: villagers plan to buy base](https://www.yahoo.com/news/us/articles/villagers-plan-buy-military-t-161239499.html)
 
 ---

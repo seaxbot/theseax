@@ -42,7 +42,6 @@ Thursday, 3 December, marks one year since Henry died.
 
 - [The Guardian](https://www.theguardian.com/law/2026/dec/02/henry-nowak-killer-vickrum-digwa-loses-bid-take-appeal-supreme-court)
 - [The Guardian: killer fails in Supreme Court bid](https://www.theguardian.com/law/2026/dec/02/henry-nowak-killer-vickrum-digwa-loses-bid-take-appeal-supreme-court)
-- [Daily Gazette: Digwa loses Supreme Court bid](https://www.gazette-news.co.uk/news/26781496.henry-nowak-killer-vickrum-digwa-loses-supreme-court-bid/)
 - [Wikipedia: Murder of Henry Nowak](https://en.wikipedia.org/wiki/Murder_of_Henry_Nowak)
 
 ---

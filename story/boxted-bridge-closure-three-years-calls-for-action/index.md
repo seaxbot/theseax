@@ -21,7 +21,6 @@ Bernard Jenkin, MP for Harwich and North Essex, has told the East Anglian Daily 
 ## Sources
 
 - [Essex Highways](https://www.essexhighways.org/highway-schemes-and-developments/highway-schemes/colchester-schemes/boxted-bridge-wick-road-boxted-colchester)
-- [East Anglian Daily Times](https://www.eadt.co.uk/news/26730078.boxted-bridge-closure-sparks-calls-urgent-action/)
 - [Essex Highways: consultation](https://www.essexhighways.org/news//consultation-to-launch-on-reopening-boxted-bridge-to-pedestrians-and-cyclists)
 - [Save Our Bridge petition update](https://www.change.org/p/essex-county-council-save-our-bridge/u/34572890)
 

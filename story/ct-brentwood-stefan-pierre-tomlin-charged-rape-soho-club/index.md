@@ -29,7 +29,6 @@ By law, the woman is entitled to lifelong anonymity.
 
 - [BBC News](https://www.bbc.com/news/articles/cqkg5yxkl384o)
 - [Metropolitan Police: arrest statement, December 2024](https://news.met.police.uk/news/man-arrested-on-suspicion-of-rape-at-soho-venue-491277)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26769201.brentwood-man-charged-rape-two-assault-offences/)
 - [BBC News (via Yahoo)](https://www.yahoo.com/news/world/articles/rape-charge-most-swiped-man-124145672.html)
 - [London Crime News](https://londoncrimenews.co.uk/courts/mr-tinder-denies-rape-charges-at-sohos-groucho-club)
 

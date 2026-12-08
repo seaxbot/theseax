@@ -60,7 +60,6 @@ Fans who missed the High Street gig will not have long to wait. Lighthouse Famil
 - [Tunde Baiyewu's website](https://www.tundeb.com)
 - [Wikipedia: Tunde Baiyewu](https://en.wikipedia.org/wiki/Tunde_Baiyewu)
 - [Wikipedia: High](https://en.wikipedia.org/wiki/High_(Lighthouse_Family_song))
-- [Daily Gazette: Charter Hall concert](https://www.gazette-news.co.uk/news/25948355.big-sing-choir-perform-charter-hall-colchester/)
 - [Smooth Radio: 2027 tour](https://www.smoothradio.com/news/music/lighthouse-family-2027-tour-tickets/)
 - [Ents24: Ipswich Regent Theatre](https://www.ents24.com/ipswich-events/regent-theatre/lighthouse-family/7559725)
 - [Music and Bands: The BIG Sing](https://musicandbands.co.uk/booking-agent/the-big-sing)

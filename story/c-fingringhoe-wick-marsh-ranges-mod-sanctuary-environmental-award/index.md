@@ -18,7 +18,6 @@ The Daily Gazette reported that the ranges were honoured for balancing military 
 ## Sources
 
 - [GOV.UK](https://www.gov.uk/government/news/35th-mod-sanctuary-awards-showcase-sustainability-in-defence)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26753680.army-firing-range-project-wins-mod-environmental-award/)
 
 ---
 Story page: https://theseax.com/story/c-fingringhoe-wick-marsh-ranges-mod-sanctuary-environmental-award/

@@ -29,7 +29,6 @@ The condition of the two people taken to hospital has not been released. This st
 - [East of England Ambulance Service and Essex Police](https://www.facebook.com/EssexPoliceUK)
 - [Brentwood Live: two people taken to hospital after M25 QEII Bridge crash](https://www.brentwoodlive.co.uk/news/26748822.m25-qeii-bridge-crash-sees-two-people-taken-hospital/)
 - [London Now: M25 closures this weekend as Dartford QEII Bridge shuts](https://london-now.co.uk/news/26747438.m25-closures-weekend-dartford-qeii-bridge-shuts)
-- [Echo: M25 QEII Bridge update, fire service rescue two casualties](https://www.echo-news.co.uk/news/26748472.m25-qeii-bridge-update-fire-service-rescue-two-casualties/)
 
 ---
 Story page: https://theseax.com/story/thurrock-a282-four-vehicle-crash-dartford-crossing/

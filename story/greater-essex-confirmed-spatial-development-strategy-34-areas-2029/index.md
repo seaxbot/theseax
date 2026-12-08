@@ -37,7 +37,6 @@ London Construction Magazine says Greater Essex is one of five of the 34 areas t
 - [Ministry of Housing, Communities and Local Government](https://mhclgmedia.blog.gov.uk/2026/12/02/explainer-spatial-development-strategies/)
 - [Planning Geek: 34 areas confirmed](https://www.planninggeek.co.uk/2026/spatial-development-strategies-areas/)
 - [London Construction Magazine](https://www.constructionmagazine.uk/2026/12/london-border-strategic-planning-housing-infrastructure.html)
-- [Dunmow Broadcast: councils start work](https://www.dunmowbroadcast.co.uk/news/26703963.essex-councils-plan-25-year-strategy-housing-growth/)
 
 ---
 Story page: https://theseax.com/story/greater-essex-confirmed-spatial-development-strategy-34-areas-2029/

@@ -34,7 +34,6 @@ Jules Harriman, the NCA's senior investigating officer, said the haul was "a sig
 
 - [London Crime News](https://londoncrimenews.co.uk/courts/four-jailed-for-30m-cocaine-recovery-from-dover-straits)
 - [National Crime Agency release (via 112WWFT)](https://www.112wwft.nl/2026/11/27/crime-group-members-jailed-after-30m-cocaine-recovery-from-sea/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26770439.four-jailed-30m-cocaine-recovery-operation-sea/)
 
 ---
 Story page: https://theseax.com/story/wickford-cameron-weedon-jailed-30m-cocaine-recovery-dover-strait/

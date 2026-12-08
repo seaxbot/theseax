@@ -29,7 +29,6 @@ The trial lasts 12 months. Witham Town Council says the service could carry on a
 ## Sources
 
 - [Witham Town Council](https://www.witham.gov.uk/news-1/direct-bus-to-broomfield-hospital)
-- [Braintree and Witham Times](https://www.braintreeandwithamtimes.co.uk/news/26756414.direct-witham-broomfield-hospital-bus-service-launch/)
 - [Witham Town Council: Broomfield Hospital Bus Link](https://www.witham.gov.uk/broomfield-bus-link)
 - [Witham Town Council newsletter, September 2026 (PDF)](https://www.witham.gov.uk/_files/ugd/ddf4e3_4307756d46d747bd8d28e58129ffea1e.pdf)
 - [Travel Essex: Love Your Bus grant outcomes](https://www.travelessex.co.uk/love-your-bus/ecc-funded-services-and-transport-providers)

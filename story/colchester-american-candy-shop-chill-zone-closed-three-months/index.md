@@ -44,7 +44,6 @@ Police are asking anyone with concerns about shops selling stolen goods, or good
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/november/colchester-candy-shops-closure-orders/)
 - [Essex Police: candy shops closed for three months](https://www.essex.police.uk/news/essex/news/news/2026/november/colchester-candy-shops-closure-orders/)
-- [Daily Gazette: shops to close for three months](https://www.gazette-news.co.uk/news/26725139.american-candy-shop-chill-zone-close-three-months/)
 - [Dispatch: Colchester district update, December 2026](https://content.govdelivery.com/accounts/UKORGESSPO/bulletins/4324c60)
 - [Crimestoppers: report anonymously](https://crimestoppers-uk.org/give-information)
 

@@ -31,7 +31,6 @@ Suffolk News reported a fundraising target of £250,000 when the crew launched t
 ## Sources
 
 - [East Anglia Gazette](https://eastangliagazette-anbkcgatd8d2c8ax.uksouth-01.azurewebsites.net/charity/cssc-backs-ordinary-east-anglian-crew-taking-on-extraordinary-3000-mile-atlantic-row/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26734100.colchester-man-row-atlantic-ocean-three-charities/)
 - [Suffolk News](https://www.suffolknews.co.uk/bury-st-edmunds/news/four-friends-to-push-their-bond-to-the-limit-in-250-000-atl-9457144/)
 
 ---

@@ -19,8 +19,6 @@ Paul Digby, Milton Oni, Jaden Williams and Adrian Akande scored their spot-kicks
 ## Sources
 
 - [TWTD](https://www.twtd.co.uk/ipswich-town-news/53170)
-- [Daily Gazette](https://www.gazette-news.co.uk/sport/colchesterunited/26717930.colchester-drew-ipswich-u21s-jersey-mikes-trophy/)
-- [EADT](https://www.eadt.co.uk/sport/26717911.colchester-united-0-0-ipswich-town-u21s---efl-trophy-match-verdict/)
 
 ---
 Story page: https://theseax.com/story/s-colchester-ipswich-u21-efl-trophy-2026-11-10/

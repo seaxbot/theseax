@@ -23,7 +23,6 @@ As well as the One Stop Shop, he stole groceries from Tesco and Sainsbury's in S
 ## Sources
 
 - [Essex Police](https://www.facebook.com/EPSouthend)
-- [Gazette](https://www.gazette-news.co.uk/news/26763435.southend-shoplifter-jailed-16-counts-shop-theft/)
 
 ---
 Story page: https://theseax.com/story/southend-shoplifter-jailed-48-weeks-one-stop-sutton-road-ban/

@@ -38,7 +38,6 @@ DC Matthew Parker, of the Prison Investigations Team, said people working in pri
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/november/chelmsford-prison-tutor-sentenced-after-secret-relationship-with-inmate/)
 - [BBC News (via Yahoo)](https://www.yahoo.com/news/us/articles/married-prison-tutor-had-x-163322946.html)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26770537.chelmsford-prison-tutor-gets-sentenced-relationship/)
 - [Chelmsford City News: guilty plea, September](https://www.chelmsfordcitynews.co.uk/news/26575643.hmp-chelmsford-tutor-guilty-inmate-relationship/)
 - [Your Thurrock](https://www.yourthurrock.com/2026/11/28/prison-tutor-from-grays-guilty-of-misconduct-in-a-public-office-2/)
 

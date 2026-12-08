@@ -109,13 +109,11 @@ If your journey is delayed by 15 minutes or more, you can claim compensation thr
 - [BBC News](https://www.yahoo.com/news/us/articles/rail-not-good-enough-says-062209613.html)
 - [Echo](https://uk.news.yahoo.com/not-good-enough-c2c-bosses-162417996.html)
 - [Thurrock Nub News](https://thurrock.nub.news/news/local-news/mps-call-for-bosses-response-after-another-day-of-carnage-on-local-rail-services-313626)
-- [Romford Recorder](https://www.romfordrecorder.co.uk/news/26716310.julia-lopez-joins-mps-demanding-improvement-c2c-services/)
 - [RAIL: RAIB to investigate Barking derailment](https://www.railmagazine.com/news/raib-to-investigate-barking-derailment-as-container-backlog-starts-to-clear)
 - [RAIL: speed restrictions London to Southend](https://www.railmagazine.com/news/more-services-affected-by-shrinking-ground-conditions)
 - [Network Rail: soil moisture deficit](https://www.networkrail.co.uk/stories/soil-moisture-deficit-on-the-railway/)
 - [Infrastructure Now](https://www.infrastructure-now.co.uk/article/503285/c2c-and-london-overground-services-resume-following-major-freight-derailment-repairs)
 - [National Rail: 19 November fault](https://www.nationalrail.co.uk/disruptions/barking-20261119/)
-- [Newham Recorder: engineering works](https://www.newhamrecorder.co.uk/news/26752974.c2c-train-routes-disrupted-across-week-weekend/)
 - [Network Rail: Eastern region](https://www.networkrail.co.uk/running-the-railway/our-regions/eastern/)
 
 ---

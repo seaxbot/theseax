@@ -30,7 +30,6 @@ All this falls during the reorganisation of Essex councils. Colchester has said 
 - [Colchester City Council: Leisure Pool improvement programme](https://new.colchester.gov.uk/news/2026/leisure-pool-undergo-major-improvement-programme)
 - [Colchester City Council: draft budget 2026/27](https://new.colchester.gov.uk/news/2026/colchester-councils-draft-budget-202627-will-go-full-council-next-week)
 - [Colchester City Council: reorganisation and spending decisions](https://new.colchester.gov.uk/budget-challenge-series-page/lgr-restrictions-spending-decisions)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26724613.leisure-world-faced-closure-without-8m-investment/)
 
 ---
 Story page: https://theseax.com/story/colchester-leisure-world-rebuild-ruled-out-cabinet-2-december/

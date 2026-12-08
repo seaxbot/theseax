@@ -19,7 +19,6 @@ All three denied two counts of wounding with intent and one of unlawful wounding
 
 - [BBC News](https://www.bbc.co.uk/news/articles/cmn80628ql3qo)
 - [BBC News (Yahoo)](https://www.yahoo.com/news/world/articles/trio-deny-attempted-murder-teens-150628745.html)
-- [Romford Recorder](https://www.romfordrecorder.co.uk/news/26526559.market-place-braintree-shooting---two-men-teen-charged/)
 
 ---
 Story page: https://theseax.com/story/ct-braintree-market-place-shooting-three-deny-attempted-murder/

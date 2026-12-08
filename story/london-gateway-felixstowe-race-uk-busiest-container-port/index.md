@@ -35,7 +35,6 @@ London Gateway is one of the biggest employers in Thurrock. Its growth also mean
 ## Sources
 
 - [DP World](https://www.dpworld.com/en/news/london-gateway-container-volumes-up-more-than-50-to-set-new-annual-record)
-- [East Anglian Daily Times: Felixstowe responds](https://www.eadt.co.uk/news/26534690.felixstowe-rejects-reports-lost-uk-container-top-spot/)
 - [Splash247](https://splash247.com/london-gateway-challenges-felixstowe-for-uk-boxport-supremacy/)
 - [Maritime Executive](https://maritime-executive.com/article/london-gateway-posts-strong-growth-and-is-poised-to-be-uk-s-largest-port)
 - [DP World: Multimodal awards](https://www.dpworld.com/en/news/dp-world-scores-wins-at-uks-multimodal-awards)

@@ -21,9 +21,6 @@ The council has turned former private student flats into temporary homes, a sche
 ## Sources
 
 - [Colchester City Council](https://www.new.colchester.gov.uk/news/2026/100-affordable-homes-delivered-council-reports-progress-residents)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26726190.rise-colchester-families-temporary-accommodation/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26727036.colchester-housing-situation-called-dire-residents/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26742744.council-admits-temporary-housing-costs-underestimated/)
 
 ---
 Story page: https://theseax.com/story/colchester-temporary-accommodation-588-households/

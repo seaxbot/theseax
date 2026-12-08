@@ -17,7 +17,6 @@ Colchester United beat Gillingham 2-0 in League Two at the JobServe Community St
 ## Sources
 
 - [KentOnline](https://www.kentonline.co.uk/medway/sport/report-colchester-united-v-gillingham-347384/)
-- [Daily Gazette](https://www.gazette-news.co.uk/sport/colchesterunited/26729541.colchester-united-beat-gillingham-league-two/)
 
 ---
 Story page: https://theseax.com/story/s-colchester-gillingham-2026-11-14/

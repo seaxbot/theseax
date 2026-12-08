@@ -31,7 +31,6 @@ Martin Beable, chief operating officer of GBR Anglia, said the work was "very im
 ## Sources
 
 - [Network Rail](https://www.networkrailmediacentre.co.uk/news/investment-in-more-reliable-great-eastern-main-line-continues-into-the-new-year)
-- [Romford Recorder](https://www.romfordrecorder.co.uk/news/26740556.greater-anglia-elizabeth-line-trains-cancelled-early-2027/)
 - [Network Rail: Christmas work at Forest Gate](https://www.networkrailmediacentre.co.uk/news/christmas-engineering-work-at-forest-gate-to-improve-reliability-on-the-great-eastern-main-line)
 - [Rail Technology Magazine](https://www.railtechnologymagazine.com/articles/great-eastern-main-line-upgrades-continue-2027-boost-reliability-key-london-route)
 

@@ -44,7 +44,6 @@ Sharing the letter on Facebook, Ms Goldman said: "No family should have to endur
 - [INQUEST](https://inquest.org.uk/news-and-comment/press-releases/paul-spearing-inquest-conclusion/)
 - [1 Crown Office Row](https://www.1cor.com/london/2026/09/16/care-home-choking-death-jim-duffy-represents-family-of-paul-spearing/)
 - [Care Home Professional](https://www.carehomeprofessional.com/jury-finds-failures-in-choke-death/)
-- [Daily Gazette](https://www.gazette-news.co.uk/news/26549279.paul-spearing-inquest-parents-say-son-let-down-care-home/)
 - [BBC News (via Gateway 97.8)](https://www.gateway978.com/bbc-essex/mp-calls-for-dysphagia-training-after-mans-death)
 
 ---

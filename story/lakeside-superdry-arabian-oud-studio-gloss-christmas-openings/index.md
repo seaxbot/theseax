@@ -18,7 +18,6 @@ Author Cressida Cowell visits Waterstones on Sunday at 2.30pm, and a Charlotte T
 ## Sources
 
 - [Essex Magazine](https://www.essexmagazine.co.uk/2026/11/lakeside-welcomes-a-festive-flurry-of-new-openings-ahead-of-christmas/)
-- [Romford Recorder](https://www.romfordrecorder.co.uk/news/26761066.lakeside-unveils-new-shops-christmas-experiences/)
 
 ---
 Story page: https://theseax.com/story/lakeside-superdry-arabian-oud-studio-gloss-christmas-openings/
