@@ -197,4 +197,4 @@
 {"at":"2026-12-08T09:27:07Z","stage":"done","handled":10,"stories":[],"events":0,"flags":2,"left":5}
 {"at":"2026-12-08T13:20:55Z","stage":"started"}
 {"at":"2026-12-08T13:21:45Z","stage":"inbox","unhandled":14}
-{"at":"2026-12-08T13:21:45Z","stage":"done","handled":4,"stories":[],"events":2,"flags":0,"left":10}
+{"at":"2026-12-08T13:21:45Z","stage":"done","handled":5,"stories":["colchester-crematorium-carol-services-draw-more-than-150"],"events":2,"flags":0,"left":9}
