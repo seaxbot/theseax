@@ -5274,8 +5274,8 @@
    "s": "tilbury-greggs-outlet-calcutta-road-damaged-three-times-appeal",
    "t": 1796574691000,
    "h": "Tilbury Greggs damaged for third time in weeks as police seek Ford Kuga",
-   "result": "pending",
-   "note": "Trial 2 Dec; Tilbury police appeal (w6), 2 of 11; group cleared when its tumble dryer post was approved (notification, about 14:30). Held for admin approval."
+   "result": "live",
+   "note": "Trial 2 Dec; Tilbury police appeal (w6), 2 of 11; group cleared when its tumble dryer post was approved (notification, about 14:30). Held for admin approval. Approved (notification seen 8 Dec 15:44)."
   },
   {
    "g": "essex-uk-community-2437",
@@ -6332,6 +6332,14 @@
    "h": "Essex Police arrest 57 wanted suspects in two-day crackdown",
    "result": "removed",
    "note": "Trial 2 Dec; Essex Police 57 arrests, day-two Southend angle; appeared live ('Just now') then showed under Removed in my_removed_content within a minute, no reason given; group set off"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "braintree-town-chairman-lee-harding-resigns-players-unpaid-wages",
+   "t": 1796744631469,
+   "h": "Braintree Town chairman quits after players go public over unpaid wages",
+   "result": "live",
+   "note": "Trial 2 Dec; Braintree Town chairman resigns (w8, Braintree, front page 1; club crest preview); hook attributes wages to players; 1 of 11. Live at once."
   }
  ],
  "joins": [
