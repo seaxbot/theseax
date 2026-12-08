@@ -91,17 +91,6 @@
    ]
   },
   {
-   "id": "https://theseax.com/story/a12-northbound-shenfield-crash-queues-8-december/",
-   "url": "https://theseax.com/story/a12-northbound-shenfield-crash-queues-8-december/",
-   "title": "Evening queues on A12 northbound after crash near Shenfield",
-   "summary": "A crash blocked the road near Shenfield on Tuesday evening.",
-   "content_text": "A crash blocked the road near Shenfield on Tuesday evening.",
-   "date_published": "2026-12-08T17:31:00Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
    "id": "https://theseax.com/story/braintree-pupils-try-green-careers-at-town-hall-workshops/",
    "url": "https://theseax.com/story/braintree-pupils-try-green-careers-at-town-hall-workshops/",
    "title": "Braintree pupils try green careers at Town Hall workshops",
@@ -669,6 +658,17 @@
    "summary": "A council reply says local highways panels will disband in April 2027. Their budgets are already spent.",
    "content_text": "A council reply says local highways panels will disband in April 2027. Their budgets are already spent.",
    "date_published": "2026-12-06T20:01:05Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/actual-radio-trailer-a12-crash-colchester-christmas-market/",
+   "url": "https://theseax.com/story/actual-radio-trailer-a12-crash-colchester-christmas-market/",
+   "title": "A12 crash for Actual Radio trailer on way to Colchester Christmas Market",
+   "summary": "The station's team were shaken but not hurt. They still went to the market, just without the trailer.",
+   "content_text": "The station's team were shaken but not hurt. They still went to the market, just without the trailer.",
+   "date_published": "2026-12-06T17:20:00Z",
    "tags": [
     "News"
    ]
