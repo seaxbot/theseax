@@ -36,7 +36,6 @@ Enforcement has been stepped up. In the first six months of 2026 the Home Office
 - [Home Office (GOV.UK)](https://www.gov.uk/government/publications/illegal-working-penalties-uk-report/illegal-working-civil-penalties-for-uk-employers-1-april-2025-to-30-june-2025)
 - [Companies House: Alom Raza Limited](https://find-and-update.company-information.service.gov.uk/company/04717802)
 - [GOV.UK: Illegal working and enforcement activity to the end of June 2026](https://www.gov.uk/government/publications/returns-from-the-uk-and-illegal-working-activity-since-july-2024/illegal-working-and-enforcement-activity-to-the-end-of-june-2026)
-- [Essex Live](https://www.essexlive.news/)
 
 ---
 Story page: https://theseax.com/story/manningtree-mogul-restaurant-135000-illegal-working-fine-essex/

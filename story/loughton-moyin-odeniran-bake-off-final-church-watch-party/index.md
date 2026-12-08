@@ -44,7 +44,6 @@ He plans to keep the trophy in his kitchen for a couple of months, His dream, he
 - [BBC News](https://www.bbc.co.uk/news/articles/ckp80dm5m69no)
 - [BBC News: winner crowned](https://www.bbc.com/news/articles/cm894exd27j2o)
 - [Gateway 97.8 (BBC Essex)](https://www.gateway978.com/bbc-essex/bake-off-finalist-ready-for-watch-party-in-church)
-- [Daily Mirror](https://www.mirror.co.uk/tv/tv-news/great-british-bake-winner-left-37911482)
 - [The Telegraph (review)](https://www.telegraph.co.uk/tv/2026/11/24/great-british-bake-off-final-channel-4-review/)
 
 ---
