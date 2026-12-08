@@ -2,7 +2,7 @@
 
 **Officers say they are worried about him. Anyone who has seen him is asked to call 101.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Published: Tuesday 8 December 2026, 18:15 (UK time). Section: News. Topic: Police.
 
 ## Key points
 

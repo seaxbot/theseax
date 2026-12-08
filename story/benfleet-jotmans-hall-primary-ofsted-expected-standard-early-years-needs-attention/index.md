@@ -2,7 +2,7 @@
 
 **Jotmans Hall Primary School now meets the expected standard in six areas, but inspectors say Reception still needs attention.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Benfleet, Essex, England. Section: News. Topic: Schools.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Benfleet, Essex, England. Published: Tuesday 8 December 2026, 18:08 (UK time). Section: News. Topic: Schools.
 
 ## Key points
 
