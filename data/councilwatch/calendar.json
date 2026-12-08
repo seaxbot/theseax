@@ -1,6 +1,21 @@
 {
- "at": "2026-12-08T04:37:41.559867+00:00",
+ "at": "2026-12-08T17:07:46.112116+00:00",
  "meetings": [
+  {
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "Planning committee",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/planning-committee-december-2026/",
+   "items": [
+    "Public Question Time",
+    "Planning Appeals",
+    "23-00124-FUL- Zone 3 Chelmsford Garden Community, Beaulieu Parkway, Chelmsford",
+    "23-00124-OUT - Zone 3 Chelmsford Garden Community, Beaulieu Parkway, Chelmsford"
+   ]
+  },
   {
    "council": "basildon",
    "councilName": "Basildon Council",
@@ -70,16 +85,6 @@
     "Mutually Agreed Resignation Scheme (MARS)",
     "Proportionality"
    ]
-  },
-  {
-   "council": "chelmsford",
-   "councilName": "Chelmsford City Council",
-   "area": "chelmsford",
-   "committee": "Audit and risk committee",
-   "date": "2026-12-16",
-   "time": "",
-   "url": "https://www.chelmsford.gov.uk/committee-meetings/audit-and-risk-committee-december-2026/",
-   "items": []
   },
   {
    "council": "maldon",
