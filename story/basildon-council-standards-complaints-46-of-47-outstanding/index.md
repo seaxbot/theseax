@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bas
 ## Key points
 
 - 7 complaints sent for independent investigation
-- Up to 50 complaints from 2025 still need review
+- Councillor-on-councillor complaints dropped unless exceptionally serious
 - Investigations cost about £5,000 to £10,000 each
 
 ## The story

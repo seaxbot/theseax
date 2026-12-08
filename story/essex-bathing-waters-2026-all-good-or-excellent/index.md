@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## Key points
 
-- 13 excellent and 6 good, with none sufficient or poor
+- Ratings are based on samples from four summers, 2023 to 2026
 - Clacton's Martello Tower beach and Shoeburyness moved up to excellent
 - Canvey Island Foreshore rated for the first time
 
