@@ -1,4 +1,4 @@
-# Every Essex beach rated good or excellent for water quality
+# EVERY Essex beach rated good or excellent for water quality
 
 **All 19 of the county's official bathing waters passed in this year's Environment Agency ratings. None was sufficient or poor.**
 
