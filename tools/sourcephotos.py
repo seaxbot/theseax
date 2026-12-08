@@ -357,7 +357,7 @@ def local(argv):
         por = []
     por = [p for p in por if o.id not in (p.get("ids") or [])]
     creator = o.creator.strip()[:60]
-    por.append({"ids": [o.id], "name": o.name.strip()[:160] or creator, "label": "Picture", "wide": wide, "og": og,
+    por.insert(0, {"ids": [o.id], "name": o.name.strip()[:160] or creator, "label": "Picture", "wide": wide, "og": og,
                 "creator": creator, "provider": creator, "license": "", "licenseUrl": "", "source": o.source[:300],
                 "addedBy": f"inbox desk {datetime.now(timezone.utc):%d %b %Y} (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"})
     json.dump(por, open(POR, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
