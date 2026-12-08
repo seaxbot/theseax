@@ -1,5 +1,50 @@
 [
  {
+  "ids": [
+   "benfleet-jotmans-hall-primary-ofsted-expected-standard-early-years-needs-attention"
+  ],
+  "name": "Jotmans Hall Primary School, Benfleet",
+  "label": "Picture",
+  "wide": "/img/people/benfleet-jotmans-hall-primary-ofsted-expected-standard-early-years-needs-attention-wide.jpg",
+  "og": "/img/people/benfleet-jotmans-hall-primary-ofsted-expected-standard-early-years-needs-attention-og.jpg",
+  "creator": "Sure BC Ltd",
+  "provider": "Sure BC Ltd",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.surebc.co.uk/",
+  "addedBy": "inbox desk 08 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
+  "ids": [
+   "grays-brogan-girling-18-missing-appeal-thurrock-police"
+  ],
+  "name": "Brogan Girling, 18, missing from the Grays area",
+  "label": "Picture",
+  "wide": "/img/people/grays-brogan-girling-18-missing-appeal-thurrock-police-wide.jpg",
+  "og": "/img/people/grays-brogan-girling-18-missing-appeal-thurrock-police-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.facebook.com/ThurrockPolice",
+  "addedBy": "inbox desk 08 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
+  "ids": [
+   "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams"
+  ],
+  "name": "Carol the Elf with Francesca, 5, on the children's ward at Basildon Hospital",
+  "label": "Picture",
+  "wide": "/img/people/basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams-wide.jpg",
+  "og": "/img/people/basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams-og.jpg",
+  "creator": "Mid and South Essex NHS Foundation Trust",
+  "provider": "Mid and South Essex NHS Foundation Trust",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "inbox desk 08 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
   "label": "Picture",
   "wide": "/img/people/chelmsford-crown-court-antanaitiene-essex-police-wide.jpg",
   "og": "/img/people/chelmsford-crown-court-antanaitiene-essex-police-og.jpg",
@@ -3999,51 +4044,6 @@
   "og": "/img/people/braintree-town-chairman-lee-harding-resigns-players-unpaid-wages-og.jpg",
   "creator": "Braintree Town FC",
   "provider": "Braintree Town FC",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
-  "addedBy": "inbox desk 08 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
- },
- {
-  "ids": [
-   "benfleet-jotmans-hall-primary-ofsted-expected-standard-early-years-needs-attention"
-  ],
-  "name": "Jotmans Hall Primary School, Benfleet",
-  "label": "Picture",
-  "wide": "/img/people/benfleet-jotmans-hall-primary-ofsted-expected-standard-early-years-needs-attention-wide.jpg",
-  "og": "/img/people/benfleet-jotmans-hall-primary-ofsted-expected-standard-early-years-needs-attention-og.jpg",
-  "creator": "Sure BC Ltd",
-  "provider": "Sure BC Ltd",
-  "license": "",
-  "licenseUrl": "",
-  "source": "https://www.surebc.co.uk/",
-  "addedBy": "inbox desk 08 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
- },
- {
-  "ids": [
-   "grays-brogan-girling-18-missing-appeal-thurrock-police"
-  ],
-  "name": "Brogan Girling, 18, missing from the Grays area",
-  "label": "Picture",
-  "wide": "/img/people/grays-brogan-girling-18-missing-appeal-thurrock-police-wide.jpg",
-  "og": "/img/people/grays-brogan-girling-18-missing-appeal-thurrock-police-og.jpg",
-  "creator": "Essex Police",
-  "provider": "Essex Police",
-  "license": "",
-  "licenseUrl": "",
-  "source": "https://www.facebook.com/ThurrockPolice",
-  "addedBy": "inbox desk 08 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
- },
- {
-  "ids": [
-   "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams"
-  ],
-  "name": "Carol the Elf with Francesca, 5, on the children's ward at Basildon Hospital",
-  "label": "Picture",
-  "wide": "/img/people/basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams-wide.jpg",
-  "og": "/img/people/basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams-og.jpg",
-  "creator": "Mid and South Essex NHS Foundation Trust",
-  "provider": "Mid and South Essex NHS Foundation Trust",
   "license": "",
   "licenseUrl": "",
   "source": "",
