@@ -1,14 +1,14 @@
 # Colchester Hospital trust passes 5,000 robot-assisted operations
 
-**The trust behind Colchester Hospital started using a surgical robot in the pandemic. It now has four, and more than 25 surgeons trained.**
+**The trust behind Colchester Hospital started using a surgical robot in the pandemic. It now has four across Colchester and Ipswich.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 8 December 2026, 11:52 (UK time). Updated: Tuesday 8 December 2026, 15:13. Section: News. Topic: Health.
 
 ## Key points
 
-- Four da Vinci robots across Colchester and Ipswich
-- More than 25 surgeons trained to use them
-- Every colorectal operation at Colchester is robotic
+- First robotic operation was a bowel cancer case in 2020
+- Every colorectal operation at Colchester is now robotic
+- NHS wants robots in 9 in 10 keyhole operations by 2035
 
 ## The story
 
