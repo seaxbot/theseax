@@ -3,6 +3,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "a12-northbound-shenfield-crash-queues-8-december": {
+  "none": "no road named",
+  "sig": "[[], \"Brentwood\", null]"
+ },
  "a12-widening-chelmsford-marks-tey-consent-revocation-consultation": {
   "none": "no road named",
   "sig": "[[], \"Kelvedon\", null]"
@@ -1034,6 +1038,10 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-gilston-central-stort-crossing-a414-contraflow-january": {
+  "none": "no road called Eastwick Hall Lane near Harlow",
+  "sig": "[[\"Eastwick Hall Lane\"], \"Harlow\", null]"
+ },
  "harlow-hector-labradoodle-river-rescue-sled": {
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
@@ -1249,6 +1257,10 @@
  "new-forest-a35-crash-baby-two-adults-die-colchester-manningtree-men-arrested": {
   "none": "no road named",
   "sig": "[[], \"Manningtree\", null]"
+ },
+ "nhs-essex-convenor-model-community-groups-survey": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
  },
  "nick-charrington-new-lord-lieutenant-of-essex": {
   "none": "no road named",
@@ -1763,6 +1775,10 @@
   "src": "/img/maps/video-essex-illuminated-tractor-run-ongar-high-street.svg",
   "town": "Ongar",
   "w": 1200
+ },
+ "visit-essex-co-chairs-steve-mannix-james-burrell-cook": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
  },
  "waltham-abbey-home-bargains-highbridge-refit-christmas-eve": {
   "none": "no road named",
