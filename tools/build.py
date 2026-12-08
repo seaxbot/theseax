@@ -3791,7 +3791,9 @@ def patch_index(latest_briefing, ed=None):
                 seen_src.add(key); pick.append((k, x))
         own = (pick + [o for o in own if o not in pick])[:3]
         only = ""
-        if len(own) >= 3:
+        # owner, 8 Dec 2026 18:00: "Let's remove Only on The Seax section" (set back to True to restore)
+        ONLY_ROW = False
+        if ONLY_ROW and len(own) >= 3:
             oc = "".join(f'<a class="card" href="/story/{E(x["id"])}/{E(link_query(x))}"><div class="body"><div class="meta"><span class="place">{E(k)}</span> '
                          f'<span class="when">{E(x.get("councilName") or x.get("place") or "Essex")}</span></div>'
                          f'<h3>{E(x["headline"])}</h3><p>{E(trunc(str(x.get("summary") or ""), 170))}</p></div></a>' for k, x in own)
