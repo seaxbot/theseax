@@ -197,6 +197,9 @@ def merge_inquests(out, items, desk="inquest"):
         sec = it.get("section") if it.get("section") in okay else "courts"
         it = {k: v for k, v in it.items() if k != "section"}
         it["desk"] = desk
+        if not it.get("time"):   # 8 Dec 2026: items sent without a time dropped out of the front-page picks
+            prev = next((x for o in ("stories", "courts", "official", "community") for x in out.get(o) or [] if x.get("id") == it["id"] and x.get("time")), None)
+            it["time"] = prev["time"] if prev else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         for other in ("stories", "courts", "official", "community"):
             out[other] = [x for x in out.get(other) or [] if x.get("id") != it["id"]]
         out.setdefault(sec, []).insert(0, it)
@@ -219,8 +222,8 @@ def keep_inquests(out, live):
     return back
 
 FRONT_N = 6
-FRONT_MIN_WEIGHT = 6
-FRONT_HOURS = 24
+FRONT_MIN_WEIGHT = 5   # owner, 8 Dec 2026 18:20: more recency on the front page (was 6, 24h)
+FRONT_HOURS = 12
 
 def refresh_front(out):
     """Owner, 2 Dec 2026: keep the front slots fresh. Fill them with the newest stories of weight 6 or more from the
