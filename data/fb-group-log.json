@@ -6218,8 +6218,16 @@
    "s": "essex-bathing-waters-2026-all-good-or-excellent",
    "t": 1796719465196,
    "h": "EVERY Essex beach rated good or excellent for water quality",
+   "result": "live",
+   "note": "Trial 2 Dec; Bathing waters, 12 of 20; Chelmsford seaside-trip angle; submitted for admin approval (08:44); approved about 08:46 (notification)"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "essex-bathing-waters-2026-all-good-or-excellent",
+   "t": 1796719670744,
+   "h": "EVERY Essex beach rated good or excellent for water quality",
    "result": "pending",
-   "note": "Trial 2 Dec; Bathing waters, 12 of 20; Chelmsford seaside-trip angle; submitted for admin approval (08:44)"
+   "note": "Trial 2 Dec; Bathing waters, 13 of 20; Halstead to Tendring coast angle; held for admin approval (08:47)"
   }
  ],
  "joins": [
