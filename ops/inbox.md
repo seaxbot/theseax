@@ -89,6 +89,10 @@ subject alone, without opening it, unless the subject suggests the owner must ac
   given). Public events only. Skip events already listed.
 - APPEALS FROM THE PUBLIC (owner, 22 Nov 2026). A story written from a member of the public's own appeal or fundraiser (charity drives, collections, GoFundMe pages) sets "hideSource": true, so the story page never says "Reported by" or "First reported by" the organiser; the appeal link stays as the "url" (shown as "Find out more").
 - PICTURES (owner's rule, hard, 20 Nov 2026: "When you're getting stories from emails please do use their pics").
+  Owner again, 8 Dec 2026 20:29, after the Broomfield garden room story went out with a stock hospital picture:
+  "Always take pics from emails from official bodies". NHS trusts, councils, police, fire, schools, charities:
+  if the email has a usable picture attached or inline, the story is NOT finished until sourcephotos.py has pinned
+  it. Check data/portraits.json has the story id before you publish; if not, stop and add it.
   Every story you write from an email MUST carry the sender's own picture when the email has one, credited
   "Picture: <body name>". It beats every library, stock, town, map and topic photo. Read the thread with
   FULL_CONTENT to find pictures. Skip only logos, text graphics, posters, banners, social icons, tracking pixels,
