@@ -1,28 +1,28 @@
-# 30 firefighters tackle scrap yard fire in Great Warley as smoke drifts over A127
+# Scrap yard fire in Great Warley that hit 45 cars is put out
 
-**Smoke is drifting across the A127 between the M25 at junction 29 and the B186 at Warley. Drivers are urged to take care.**
+**Firefighters have put out the blaze near the A127, and an investigation will find the cause.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Great Warley, Essex, England. Published: Tuesday 8 December 2026, 18:36 (UK time). Section: News. Topic: Fire.
 
 ## Key points
 
-- Affected stretch: M25 junction 29 to the B186 at Warley
-- Visibility may be poor between Brentwood and the M25
-- Burnt-out cars in the yard, the fire service's picture shows
+- Around 30 firefighters were sent
+- Smoke drifted over the A127 between the M25 and Warley
+- Cause not yet known
 
 ## The story
 
-Around 30 firefighters are dealing with a fire at a scrap yard in Great Warley, near Brentwood.
+Firefighters have put out a fire at a scrap yard in Great Warley, near Brentwood, which affected 45 cars.
 
-Smoke from the fire, which is beside the road, is drifting across the A127 between junction 29 of the M25 and the B186 at Warley.
+Around 30 firefighters were sent to the yard on Tuesday evening, 8 December.
 
-It could reduce visibility for drivers, especially those travelling between Brentwood and the M25.
+Station Manager Matthew Bannon, of Essex County Fire and Rescue Service, said at 7.30pm: "Crews have extinguished the fire in the scrapyard which has affected 45 cars.
 
-Essex County Fire and Rescue Service said on Tuesday evening, 8 December, that smoke was blowing over parts of the A127 and asked drivers in the area to be cautious and drive carefully.
+"A fire investigation will be carried out to determine the cause."
 
-Its picture from the scene shows firefighters among burnt-out cars in the yard.
+While the fire was burning, smoke drifted across the A127 between junction 29 of the M25 and the B186 at Warley. Drivers were warned that visibility could be poor, especially between Brentwood and the M25.
 
-The Seax will update this story as more details come in.
+The fire service's picture from the scene shows firefighters among burnt-out cars in the yard.
 
 ## Sources
 
