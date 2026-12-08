@@ -2,7 +2,7 @@
 
 **Stephen Bidwell, 71, was convicted of 18 offences including four rapes. Police believe there may be other victims.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Tuesday 8 December 2026, 15:22 (UK time). Section: Courts. Topic: Courts.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Tuesday 8 December 2026, 15:22 (UK time). Section: News. Topic: Courts.
 
 ## Key points
 
