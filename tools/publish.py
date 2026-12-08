@@ -242,8 +242,12 @@ def refresh_front(out):
     def score(s):
         return (s.get("weight") or 0) - (now - t(s)).total_seconds() / 3600 / FRONT_DECAY_H
     fresh.sort(key=score, reverse=True)
-    front = [s["id"] for s in fresh][:FRONT_N]
     have = {s["id"] for s in stories}
+    # owner order (owner, 8 Dec 2026 20:18: "put sentencing first, fire second, Epping third"): edition.frontPin is a
+    # list of {"id", "until"}; live pins go first, in that order, until their time passes.
+    pins = [p.get("id") for p in out.get("frontPin") or [] if isinstance(p, dict) and p.get("id") in have and p.get("id") != lead
+            and (parse_t(p.get("until")) or now) > now]
+    front = (pins + [s["id"] for s in fresh if s["id"] not in pins])[:FRONT_N]
     for i in out.get("front") or []:
         if len(front) >= FRONT_N:
             break
