@@ -6,15 +6,15 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Gre
 
 ## Key points
 
-- Around 30 firefighters at the scene
-- Smoke over parts of the A127
-- Drivers urged to take care
+- Burnt-out cars in the yard, the fire service's picture shows
+- Great Warley is just south of Brentwood
+- Updates to follow
 
 ## The story
 
 Around 30 firefighters are dealing with a fire at a scrap yard in Great Warley, near Brentwood.
 
-Essex County Fire and Rescue Service said at about 6.36pm on Tuesday 8 December that smoke was blowing over some parts of the A127 near the fire.
+Essex County Fire and Rescue Service said on Tuesday evening, 8 December, that smoke was blowing over some parts of the A127 near the fire.
 
 The service asked drivers in the area to be cautious and drive carefully.
 
