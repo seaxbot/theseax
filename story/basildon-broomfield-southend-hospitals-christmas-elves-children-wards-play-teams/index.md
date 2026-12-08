@@ -6,9 +6,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bas
 
 ## Key points
 
-- Elves visited children's wards at Basildon Hospital
-- Play teams also at Broomfield and Southend hospitals
-- More visits and a sing-along planned in December
+- Francesca, 5, was in with suspected appendicitis
+- Visits from Mini Madness Mickey and Hollie-Blue to come
+- Christmas sing-along with Buddy the Elf
 
 ## The story
 

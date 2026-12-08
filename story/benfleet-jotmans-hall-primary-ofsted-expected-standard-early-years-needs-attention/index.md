@@ -6,8 +6,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ben
 
 ## Key points
 
-- Expected standard in six of seven areas
-- Reception rated 'needs attention'
+- Achievement, teaching and leadership all at expected standard
+- No clear learning milestones in Reception
 - Rated requires improvement in July 2024
 - Attendance up and persistent absence down
 
