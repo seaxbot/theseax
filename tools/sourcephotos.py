@@ -140,6 +140,60 @@ def find_logo(site):
     return [urllib.parse.urljoin(site, f.strip()) for f in found]
 
 
+# PAGE PICTURES (owner, 8 Dec 2026 22:31: "When taking stories from official sources like unis, councils, clubs etc
+# always use the pic they supply!!! Big rule!"). A request {"page": "<the official article URL>", "creator": ...}
+# with no "url" makes this desk read the page itself and take the picture the source supplies with it: its
+# og:image / twitter:image, else the first large image in the article. The page must be on an official host
+# (OFFICIAL_PAGE_SUFFIXES, ALLOWED, or data/official-picture-hosts.json, which desks extend with clubs, colleges and
+# other official bodies' own sites), and the picture must come from that site or a CDN it uses.
+OFFICIAL_PAGE_SUFFIXES = (".gov.uk", ".nhs.uk", ".ac.uk", ".police.uk", ".sch.uk", ".mod.uk", ".parliament.uk")
+PAGE_CDNS = LOGO_HOSTS + ("assets.publishing.service.gov.uk", "mynewsdesk.com", "twimg.com", "fbcdn.net",
+                          "cdninstagram.com", "ytimg.com", "googleapis.com", "akamaized.net", "rackcdn.com", "imagekit.io",
+                          "contentstack.io", "hubspotusercontent.com", "files.wordpress.com", "cdn.prod.website-files.com")
+BAD_PIC = re.compile(r"(logo|favicon|default[-_]?(share|social|og)|placeholder|sprite|icon|badge|crest[-_]?only|banner[-_]?ad)", re.I)
+
+
+HOMEPICS = {}
+
+
+def page_ok(page):
+    h = site_host(page)
+    try:
+        extra = tuple(json.load(open(os.path.join(ROOT, "data", "official-picture-hosts.json"), encoding="utf-8")).get("hosts") or [])
+    except Exception:
+        extra = ()
+    return bool(h) and (h.endswith(OFFICIAL_PAGE_SUFFIXES) or any(h == a or h.endswith("." + a) for a in ALLOWED + extra))
+
+
+def page_pictures(page):
+    req = urllib.request.Request(page, headers={"User-Agent": UA, "Accept": "text/html"})
+    with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
+        html = r.read(4_000_000).decode("utf-8", "replace")
+        page = r.geturl() or page
+    found = []
+    for pat in (r'<meta[^>]+(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["\'][^>]*>',):
+        for m in re.finditer(pat, html, re.I):
+            c = re.search(r"""content\s*=\s*["']([^"']+)["']""", m.group(0), re.I)
+            if c:
+                found.append(c.group(1))
+    body = re.search(r"<(article|main)\b.*?</\1>", html, re.I | re.S)
+    for m in re.finditer(r"<img\b[^>]*>", body.group(0) if body else html, re.I):
+        src = re.search(r"""\b(?:data-src|data-lazy-src|src)\s*=\s*["']([^"']+)["']""", m.group(0), re.I)
+        if src and not src.group(1).startswith("data:"):
+            found.append(src.group(1))
+    return page, [urllib.parse.urljoin(page, f.replace("&amp;", "&").strip()) for f in found]
+
+
+def pic_host_ok(url, page):
+    try:
+        h = (urllib.parse.urlparse(url).hostname or "").lower()
+    except Exception:
+        return False
+    sh = site_host(page)
+    base = ".".join(sh.split(".")[-3:]) if re.search(r"\.(org|co|ac|gov|nhs|ltd|me|net|police|sch)\.uk$", sh) else ".".join(sh.split(".")[-2:])
+    return urllib.parse.urlparse(url).scheme == "https" and any(h == a or h.endswith("." + a) for a in (sh, base) + PAGE_CDNS)
+
+
 def open_image(data, url):
     from PIL import Image
     if url.lower().split("?")[0].endswith(".svg") or data[:400].lstrip().startswith((b"<svg", b"<?xml")):
@@ -267,6 +321,28 @@ def main():
         por = []
     from PIL import Image
     changed = False
+    # Owner, 8 Dec 2026 ("always use the pic they supply!!! Big rule!"): every live story from the last 3 days whose
+    # own source page ("url") is an official body's site, and which has no pinned picture or request yet, gets a page
+    # request automatically, so a desk that forgets still ends up with the source's own picture.
+    try:
+        ed = json.load(open(os.path.join(ROOT, "edition.json"), encoding="utf-8"))
+        maps = set(json.load(open(os.path.join(ROOT, "data", "map-pictures.json"), encoding="utf-8")) or [])
+    except Exception:
+        ed, maps = {}, set()
+    pinned = {i for p in por for i in (p.get("ids") or []) if not p.get("charity")}
+    cut = datetime.now(timezone.utc).timestamp() - 3 * 86400
+    for sec in ("stories", "official", "community", "courts"):
+        for it in ed.get(sec) or []:
+            sid, u = str(it.get("id") or ""), str(it.get("url") or "")
+            try:
+                t = datetime.fromisoformat(str(it.get("time") or "").replace("Z", "+00:00")).timestamp()
+            except Exception:
+                t = 0
+            if (sid and sid not in reqs and sid not in pinned and sid not in maps and t > cut and u.startswith("https://")
+                    and len(urllib.parse.urlparse(u).path.strip("/").split("/")[-1]) >= 12 and page_ok(u)):   # an article, not a news index
+                reqs[sid] = {"page": u, "creator": str(it.get("source") or it.get("org") or "")[:60], "auto": True,
+                             "name": "Picture supplied by " + (str(it.get("source") or it.get("org") or "the source")[:60])}
+                print("auto page request", sid, u[:80])
     for sid, r in reqs.items():
         if not re.fullmatch(r"[a-z0-9-]{3,120}", sid) or not isinstance(r, dict):
             continue
@@ -302,23 +378,64 @@ def main():
         if mine and all(os.path.exists(ROOT + str(p.get("wide") or "")) for p in mine):
             continue  # already done (an owner-made picture for the same story counts)
         url = str(r.get("url") or "")
-        if not allowed(url, r):
-            print("refused host", sid, url[:80])
-            continue
-        try:
-            im = Image.open(io.BytesIO(fetch(url))).convert("RGB")
-        except Exception as e:
-            print("failed", sid, e)
-            continue
-        if im.size[0] < 500:
-            print("too small", sid, im.size)
-            continue
+        im = None
+        if not url and r.get("page"):
+            page = str(r["page"])
+            if time.time() - MISSES.get(sid, 0) < 6 * 3600:
+                continue
+            if not page_ok(page):
+                print("page not on an official host", sid, page[:80])
+                continue
+            try:
+                page, cands = page_pictures(page)
+            except Exception as e:
+                print("page failed", sid, page[:80], e)
+                MISSES[sid] = int(time.time())
+                continue
+            home = HOMEPICS.get(site_host(page))
+            if home is None:   # a site's default share picture (the same on its home page) is not the story's picture
+                try:
+                    hp = urllib.parse.urlparse(page)
+                    _, hc = page_pictures(f"{hp.scheme}://{hp.netloc}/")
+                    home = set(hc[:2])
+                except Exception:
+                    home = set()
+                HOMEPICS[site_host(page)] = home
+            for c in dict.fromkeys(cands):
+                if c in home or BAD_PIC.search(c.split("?")[0]) or not pic_host_ok(c, page):
+                    continue
+                try:
+                    im = Image.open(io.BytesIO(fetch(c))).convert("RGB")
+                except Exception as e:
+                    print("page picture failed", sid, c[:80], e)
+                    continue
+                if im.size[0] >= 500 and im.size[1] >= 280:
+                    url = c
+                    break
+                im = None
+            if im is None:
+                print("no usable picture on page", sid, page[:80])
+                MISSES[sid] = int(time.time())
+                continue
+            r.setdefault("source", page)
+        else:
+            if not allowed(url, r):
+                print("refused host", sid, url[:80])
+                continue
+            try:
+                im = Image.open(io.BytesIO(fetch(url))).convert("RGB")
+            except Exception as e:
+                print("failed", sid, e)
+                continue
+            if im.size[0] < 500:
+                print("too small", sid, im.size)
+                continue
         anchor = r.get("anchor") or ("top" if "essex.icb.nhs.uk" in url else "centre")
         for k, f in (("wide", wide), ("og", og)):
             crop(im, SIZES[k], anchor).save(ROOT + f, quality=86)
         creator = str(r.get("creator") or "").strip()[:60] or "Source"
         por = [p for p in por if p not in mine]
-        por.append({"ids": [sid], "name": str(r.get("name") or "").strip()[:160] or creator, "label": "Picture",
+        por.insert(0, {"ids": [sid], "name": str(r.get("name") or "").strip()[:160] or creator, "label": "Picture",
                     "wide": wide, "og": og, "creator": creator, "provider": creator, "license": "", "licenseUrl": "",
                     "source": str(r.get("source") or "")[:300],
                     "addedBy": f"photo desk {datetime.now(timezone.utc):%d %b %Y} (owner's rule: official bodies' own pictures, credited)"})

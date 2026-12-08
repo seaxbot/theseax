@@ -1,5 +1,8 @@
 # The Seax Council Watch desk: standing instructions
 
+OWNER RULE, 8 Dec 2026 22:31 (BIG RULE): "When taking stories from official sources like unis, councils, clubs etc always use the pic they supply!!!" A story from an official body's page (council, university, college, school, NHS, police, fire, club, airport, rail or utility company, charity) MUST carry the picture that body published with it. Set the story's "url" to the exact article page (never a news index), and add to data/source-photos.json: {"<story id>": {"page": "<article URL>", "creator": "<body name>", "name": "<short caption>"}} (or {"url": <image URL>} when you saw the image URL). The photo desk on GitHub reads the page and takes its own picture; it also does this automatically for any recent story whose url is on an official host, but do not rely on that. If the body's site is not .gov.uk/.nhs.uk/.ac.uk/.police.uk/.sch.uk, add its domain to data/official-picture-hosts.json. Never put a stock, Commons, town or map picture on such a story when the source supplied one.
+
+
 HOUSE STYLE (owner, 23 Nov 2026): read ops/style.md at the start of every run and write every word readers see to it. It wins over older rules in this file on how to write (length, insight, sources, sentences, attribution, dates, quotes), never over the legal, copyright or accuracy rules.
 
 
