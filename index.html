@@ -5645,7 +5645,7 @@ function leadChecker(s){
   return `<div class="lp-check"><div class="lpc-t"><b>${OB_DATA}Crime checker</b><span>How is your neighbourhood doing? See the September figures for any of Essex's 56 police areas.</span></div><select id="lpCheckSel" aria-label="Check your neighbourhood"><option value="">Loading the 56 areas…</option></select></div>`;
 }
 /* kickerSaysExc: the card's own kicker already says EXCLUSIVE, so the banner does not say it again (owner, 21 Nov 2026) */
-const OWN_BANNERS = false; /* owner, 8 Dec 2026: "Get rid of seax investigates tabs for now"; set true to bring them back */
+const OWN_BANNERS = false; /* owner, 8 Dec 2026: front page only, "there was too many"; story pages keep their banners. Set true to bring them back here */
 function ownBanner(s, cls, kickerSaysExc){ if(!OWN_BANNERS || !s || !s.original) return ""; if(s.original === "full") return `<span class="ownban${cls ? " " + cls : ""}"><b>${OB_INV}The Full Story</b></span>`; /* owner, 6 Dec 2026: explainers are THE FULL STORY, not Seax Investigates */ const inv = s.original !== "data"; return `<span class="ownban${cls ? " " + cls : ""}"><b>${inv ? OB_INV : OB_DATA}${inv ? "Seax Investigates" : "Seax Analysis"}</b>${(t => t ? `<em>${t}</em>` : "")(inv ? "" : "Original data journalism")}</span>`; } /* investigations say just SEAX INVESTIGATES, no "Original reporting" (owner, 21 Nov 2026); no "Exclusive" in the banner either, the kicker underneath says it (owner, 29 Nov 2026) */
 function flashBadge(s){ return flashOn(s) ? '<span class="flash"><i></i>Breaking</span>' : ""; }
 function leadKicker(s){

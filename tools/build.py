@@ -1625,7 +1625,7 @@ def link_query(it):
     return q if re.fullmatch(r"\?[A-Za-z0-9=&_-]{1,40}", q) else ""
 
 STORY_CTX = {"archive": {}, "diary": {}, "takedown": set()}
-OWN_BANNERS = False  # owner, 8 Dec 2026: Seax Investigates / Analysis / Full Story banners off for now
+OWN_BANNERS = True  # owner, 8 Dec 2026: banners stay on story pages; only the front page has them off (index.html OWN_BANNERS)
 PAGE_CSS_V = "20261207b"
 
 
