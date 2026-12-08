@@ -74,6 +74,17 @@
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
  },
+ "benfleet-jotmans-hall-primary-ofsted-expected-standard-early-years-needs-attention": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-08T18:05:39Z",
+  "road": "High Road",
+  "sig": "[[\"High Road\"], \"Benfleet\", null]",
+  "src": "/img/maps/benfleet-jotmans-hall-primary-ofsted-expected-standard-early-years-needs-attention.svg",
+  "town": "Benfleet",
+  "w": 1200
+ },
  "benfleet-student-life-size-dalek-modelmaking-degree": {
   "none": "no road named",
   "sig": "[[], \"Benfleet\", null]"
