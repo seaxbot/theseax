@@ -1123,6 +1123,10 @@
   "none": "no road named",
   "sig": "[[], \"Chafford Hundred\", null]"
  },
+ "holland-on-sea-bin-lorry-fire-batteries-bedford-road": {
+  "none": "no town to search near",
+  "sig": "[[\"Bedford Road\"], null, null]"
+ },
  "holland-on-sea-boat-landing-three-more-men-charged-nca": {
   "none": "no road named",
   "sig": "[[], null, null]"
