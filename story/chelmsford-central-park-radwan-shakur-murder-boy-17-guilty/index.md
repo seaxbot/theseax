@@ -42,7 +42,7 @@ He said the boy had chances to walk away but chose to use the knife, and that "n
 
 ## Knife crime in Chelmsford
 
-Essex Police said serious violence involving knives has fallen by 17% in a year in Chelmsford. Extra night-time patrols paid for jointly by the force and Chelmsford City Council, including in Central Park, have carried out more than 264 hours of foot patrols, with 10 arrests, 50 stop and searches and two knives seized.
+Essex Police said serious violence involving knives has fallen by 17% in a year in Chelmsford. Extra night-time patrols, paid for jointly by the force and Chelmsford City Council, have covered places including Central Park. They have carried out more than 264 hours of foot patrols, with 10 arrests, 50 stop and searches and two knives seized.
 
 ## Sources
 
