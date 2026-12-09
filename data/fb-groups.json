@@ -3814,6 +3814,27 @@
    "perWeek": 2,
    "approval": "instant",
    "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. Rules: be kind, no hate, no self-promotion/spam/irrelevant links but content relevant to Burnham and surrounding areas is welcome, privacy, post at most one every few days when busy, adverts occasional and local. Not Essex Live. First Seax post (Princess of Wales at Hyde Hall) live at once 23:04."
+  },
+  {
+   "id": "BillericayCommunityWatch",
+   "key": "billericay-community-support",
+   "name": "Billericay Community Support",
+   "members": 1713,
+   "postsMonth": 159,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "billericay",
+    "basildon",
+    "great burstead",
+    "little burstead",
+    "ramsden",
+    "stock"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "instant",
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: sharing useful local information for Billericay and nearby villages, neighbourhood-watch style notice board; no naming or shaming; keep chatter down, posts relevant and specific. Useful local news only (council, safety, roads). First Seax post (Basildon Council intervention) live at once 23:08."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
