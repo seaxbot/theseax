@@ -3734,6 +3734,43 @@
    "perWeek": 2,
    "approval": "admin approval",
    "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: a group for Wickfordians. Rules: no promotions, spam or irrelevant links; be kind; no hate or bullying. Keep to stories that matter to Wickford. First Seax post (Princess of Wales at Hyde Hall) held for approval 22:56."
+  },
+  {
+   "id": "BraintreeEssexCommunity",
+   "key": "braintree-essex-community",
+   "name": "Braintree Essex Community & surrounding areas",
+   "members": 11640,
+   "postsMonth": 1377,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "braintree",
+    "bocking",
+    "great notley",
+    "rayne",
+    "black notley",
+    "cressing"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "approval": "admin approval",
+   "owner": "Braintree Essex Community",
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: for residents or anyone with an interest in Braintree and the surrounding area; chat about what is going on; share and discuss local news and views; support local businesses. No written rules seen. First Seax post (Princess of Wales at Hyde Hall) held for approval 22:59."
+  },
+  {
+   "id": "essexcoronavirusactionsupport",
+   "key": "essex-is-united-community",
+   "name": "The Essex Is United Community",
+   "members": 40876,
+   "postsMonth": 179,
+   "privacy": "Private",
+   "kind": "county",
+   "match": [],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "admin approval",
+   "owner": "Essex Is United",
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run); the Essex Is United group the owner asked about on 5 Dec. Already joined (the Page is a member). About: sister group to the Essex Is United page, a professionally moderated safe space; private, do not screenshot or reshare. No written rules seen. At 22:57 on 9 Dec it already showed a Seax post Pending (Southchurch Library), so skip until it clears."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
