@@ -1,62 +1,67 @@
-# Harlow Council votes to fight Home Office over asylum seekers in private homes
+# Harlow councillors vote 20 to 6 to fight Home Office asylum homes plan
 
-**Councillors backed the motion by 20 votes to 6. It calls on the Home Secretary to withdraw the plans.**
+**After a heated debate, the council called on the Home Secretary to stop renting private homes in the town for asylum seekers. Labour councillors called the motion divisive.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Wednesday 9 December 2026, 21:58 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Wednesday 9 December 2026, 23:04 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
-- Six property notices arrived in a single week
-- 358 Harlow households in temporary accommodation
-- Leader to write to the Prime Minister and ministers
+- Six homes with 26 bedspaces were put forward in a single week
+- Labour's bid to rewrite the motion was refused by the chair
+- The council will now look at planning, licensing and legal routes
 
 ## The story
 
-Harlow councillors have voted to oppose government plans to rent private homes in the town for asylum seekers.
+Harlow councillors have voted to oppose government plans to rent private homes in the town for asylum seekers, after a heated special meeting on Wednesday night.
 
-The motion was carried by 20 votes to 6 at a special Full Council meeting on Wednesday evening (9 December).
+The motion was carried by 20 votes to 6 in a recorded vote at the end of the 90-minute debate at the Civic Centre. It calls on the Home Secretary to withdraw the plans immediately and tell the Home Office's contractor to stop looking for homes in Harlow.
 
-It was proposed by council leader Dan Swords and seconded by Cllr David Carter. Council chair Andrew Johnson agreed to hold the meeting at Cllr Swords' request.
+Council chair Andrew Johnson opened the meeting by welcoming a packed public gallery and warning people not to shout or disrupt the debate.
 
-## What the motion asks for
+## 'Harlow homes for Harlow people'
 
-The motion opposes the plans in full and calls on the Home Secretary to withdraw them. It asks for the money to go into helping homeless Harlow households instead.
+Council leader Dan Swords, who proposed the motion, opened with the town's housing crisis. "Tomorrow morning 358 Harlow households will wake up in temporary accommodation," he said.
 
-It asks the leader to demand that the Home Office discloses how many people will be placed and where. It also wants the rents, how far they are above market rates, how long the contracts run and the total cost.
+He said the Government's contractor had put forward six homes in a single week at above-market rents, and the council had objected to every one. "The people seeking asylum did not make that decision. This government did," he said.
 
-It calls on Harlow MP Chris Vince to back the motion and raise residents' concerns with ministers. The leader will also write to the Prime Minister, the Home Secretary and the Housing Secretary.
+Closing the debate, he told councillors: "Do you stand with the government to support their plans, or do you stand with this council to support Harlow residents?"
 
-## Six homes in a week
+Conservative councillor Hannah Ellis said Harlow welcomed people who came "legally and fairly, in manageable numbers", and that "Harlow homes should be for Harlow families". Cllr Nicky Purse said the motion was "not about lacking compassion" for people seeking asylum.
 
-A Home Office contractor told the council about plans to rent six private homes in Harlow in a single week. The contractor has not been named.
+## Labour: 'Humanity or hypocrisy?'
 
-The council has objected to every notice so far and says more are expected.
+Before the debate began, Cllr Johnson refused an amendment circulated by the Labour group. He said it kept only the opening section of the motion and replaced all eight of its resolutions with one line, which would substantially change what it did.
 
-The motion says "Harlow Homes are first and foremost for Harlow People". It notes that 358 Harlow households are living in temporary accommodation provided by the council.
+Labour group leader James Griggs said that if the motion were genuinely about housing it might merit debate, but accused the Conservatives of "whipping up fear and division". He said 49 asylum seekers were currently housed in Harlow, about 0.04% of the population, and called them "a convenient scapegoat".
 
-According to the motion, the Government is using public money to outbid residents and the council for the same homes, at above-market rents. It says this will push up the cost of temporary accommodation.
+He also said the council owned a building with 172 flats at Burnt Mill, none of them let at council rents. He ended by telling the chamber it faced a choice between "humanity or hypocrisy".
 
-It also says homes have been notified one at a time, with no chance to judge the scale of the wider programme. It warns this risks "significant community tensions".
+Labour's Kay Morrison said: "We can try grown-up politics without the divisive bluster," and urged the council to work with the Home Office instead.
 
-## What others have said
+After the vote, Labour's Tony Edwards asked about councillors' safety given the heat on social media. Councillors were reminded that Essex Police has offered them a safety briefing.
 
-Labour group leader Cllr James Griggs said on 26 November that "asylum seekers are not the problem". He accused the council's Conservative administration of "trying to outdo Reform and deflect blame".
+## Six homes, 26 bedspaces
 
-Before the meeting, campaign group Stand Up To Racism said the motion set asylum seekers against homeless people.
+A report to the meeting said the six homes put forward in one week would provide 26 bedspaces, and that more notices are expected. The council does not know how many homes the Home Office wants in total.
 
-Hannah Ellis, the Conservative parliamentary candidate for Harlow, has backed the council in opposing the plans.
+Harlow had 9.4 households in temporary accommodation for every 1,000 in June, almost three times the East of England rate and the highest of the Essex councils that reported. That included 474 children, and 161 households had been in temporary homes for at least two years.
 
-Mr Vince, Harlow's Labour MP, responded on 26 November by defending the Government's record on asylum. The Seax has found no response from him to the vote.
+## What happens next
 
-The Seax has found no public comment from the Home Office on the Harlow homes.
+Cllr Swords will write to the Prime Minister, the Home Secretary and the Housing Secretary, and the motion calls on Harlow MP Chris Vince to back it. The council wants the Home Office to disclose how many people would be placed, the rents and the length of the contracts.
 
-Last year the council opposed plans to house asylum seekers at Redstone House in the town centre.
+The report also says the council will check every property against planning rules, including a town-wide Article 4 direction, and against licensing and fire safety standards. It will take specialist legal advice on challenging the Home Office's decisions.
+
+Mr Vince, Harlow's Labour MP, defended the Government's record on asylum on 26 November. The Seax has found no response from him or the Home Office to the vote.
+
+Before the meeting, campaign group Stand Up To Racism said the motion set asylum seekers against homeless people. The council also opposed plans to house asylum seekers at Redstone House in the town centre last year.
 
 ## Sources
 
 - [Harlow Council](https://harlow.moderngov.co.uk/mgAi.aspx?ID=18532)
+- [Harlow Council: meeting webcast, 9 December](https://harlow.public-i.tv/core/portal/webcast_interactive/1154023)
+- [Harlow Council: report to the meeting](https://harlow.moderngov.co.uk/documents/b7460/Supplementary%20Agenda%201%2009th-Dec-2026%2019.00%20Council.pdf?T=9)
 - [Harlow Council: meeting agenda, 9 December](https://harlow.moderngov.co.uk/ieListDocuments.aspx?CId=123&MId=2953&Ver=4)
-- [Harlow Council: webcast](https://harlow.public-i.tv/core/portal/home)
 - [Your Harlow: extraordinary meeting called](https://www.yourharlow.com/2026/12/01/council-leader-dan-swords-calls-extraordinary-full-council-meeting-on-governments-asylum-accommodation-plans/)
 - [Your Harlow: anti-racists criticise motion](https://www.yourharlow.com/2026/12/09/harlow-anti-racists-say-no-to-witch-hunting-asylum-seekers/)
 - [Your Harlow: council demands plan is dropped](https://www.yourharlow.com/2026/11/26/harlow-council-demands-government-drop-plan-to-place-asylum-seekers-in-several-private-rented-homes-across-harlow/)
