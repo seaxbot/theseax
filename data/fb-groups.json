@@ -3771,6 +3771,28 @@
    "approval": "admin approval",
    "owner": "Essex Is United",
    "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run); the Essex Is United group the owner asked about on 5 Dec. Already joined (the Page is a member). About: sister group to the Essex Is United page, a professionally moderated safe space; private, do not screenshot or reshare. No written rules seen. At 22:57 on 9 Dec it already showed a Seax post Pending (Southchurch Library), so skip until it clears."
+  },
+  {
+   "id": "340561089478907",
+   "key": "grays-discussion-page",
+   "name": "Grays Discussion Page",
+   "members": 6100,
+   "postsMonth": 185,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "grays",
+    "thurrock",
+    "chafford",
+    "little thurrock",
+    "west thurrock",
+    "stifford",
+    "orsett"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "approval": "instant",
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined; its Published list showed 3 earlier Seax posts. About: a page for local people to have their say on matters of interest. Rules: no selling or advertising trades (no competitions or raffles), be kind. Seax news post went live at once 23:02."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
