@@ -22,9 +22,23 @@ Northbound delays are up to 60 minutes, with queues back beyond junction 18 at S
 
 Essex County Council's travel team said at 3.47pm that the B1137 was very slow between Boreham and Hatfield Peverel as drivers looked for another way round.
 
+Drivers heading towards Witham and Colchester should avoid the area if they can.
+
+## A busy stretch of road
+
+The section between Boreham and Hatfield Peverel is one of the busiest on the A12, the main route between Chelmsford, Witham and Colchester. A crash there in the evening rush hour quickly pushes queues back towards Chelmsford and onto village roads.
+
+It is the latest in a run of crashes on the A12 in Essex. On 2 December a driver was seriously hurt when his car hit a tree near Marks Tey.
+
+There is no word yet on injuries or how long the road will stay closed.
+
+The Seax will update this story as we hear more.
+
 ## Sources
 
 - [Essex Travel News (Essex County Council)](https://x.com/Essex_Travel)
+- [National Highways: live traffic updates](https://nationalhighways.co.uk/travel-updates/)
+- [The Seax: Driver seriously hurt after car hits tree on A12 near Marks Tey](https://theseax.com/story/a12-marks-tey-easthorpe-passat-tree-crash-driver-seriously-injured/)
 
 ---
 Story page: https://theseax.com/story/a12-hatfield-peverel-serious-collision-j19-j20b-traffic-held/
