@@ -69,8 +69,8 @@
    ]
   },
   {
-   "id": "https://theseax.com/story/s-southend-boston-2026-12-08/",
-   "url": "https://theseax.com/story/s-southend-boston-2026-12-08/",
+   "id": "https://theseax.com/story/s-preview-southend-boston-2026-12-08/",
+   "url": "https://theseax.com/story/s-preview-southend-boston-2026-12-08/",
    "title": "Oli Coker's stoppage-time winner gives Southend 3-2 win over Boston",
    "summary": "The Shrimpers came from behind at Roots Hall, then won it in the 92nd minute after Boston levelled from the penalty spot.",
    "content_text": "The Shrimpers came from behind at Roots Hall, then won it in the 92nd minute after Boston levelled from the penalty spot.",
@@ -352,17 +352,6 @@
    "date_published": "2026-12-08T07:17:40Z",
    "tags": [
     "News"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/s-preview-southend-boston-2026-12-08/",
-   "url": "https://theseax.com/story/s-preview-southend-boston-2026-12-08/",
-   "title": "Southend United host struggling Boston United at Roots Hall",
-   "summary": "Southend would climb to second in the National League with a home win. Their visitors are fighting relegation.",
-   "content_text": "Southend would climb to second in the National League with a home win. Their visitors are fighting relegation.",
-   "date_published": "2026-12-08T07:10:31Z",
-   "tags": [
-    "Sport"
    ]
   },
   {
@@ -671,6 +660,17 @@
    "date_published": "2026-12-07T12:09:00Z",
    "tags": [
     "Community"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/southend-havens-hospices-ella-huber-brown-sahara-trek-dad/",
+   "url": "https://theseax.com/story/southend-havens-hospices-ella-huber-brown-sahara-trek-dad/",
+   "title": "Southend woman to trek Sahara for hospice that let her marry at dad's bedside",
+   "summary": "Ella Huber-Brown will walk nearly 50km across the desert for Havens Hospices. Its team cared for her dad Leon at home.",
+   "content_text": "Ella Huber-Brown will walk nearly 50km across the desert for Havens Hospices. Its team cared for her dad Leon at home.",
+   "date_published": "2026-12-07T11:19:21Z",
+   "tags": [
+    "News"
    ]
   }
  ]
