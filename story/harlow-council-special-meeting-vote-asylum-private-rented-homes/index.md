@@ -2,7 +2,7 @@
 
 **The motion calls on the Home Secretary to drop plans to rent private homes in the town for asylum seekers.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Wednesday 9 December 2026, 21:56 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Wednesday 9 December 2026, 21:58 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
@@ -18,11 +18,9 @@ The motion was carried by 20 votes to 6 at a special Full Council meeting on Wed
 
 It was proposed by council leader Dan Swords and seconded by Cllr David Carter. Council chair Andrew Johnson agreed to hold the meeting at Cllr Swords' request.
 
-The Seax has not yet confirmed how each political group voted or whether the motion was amended.
-
 ## What the motion asks for
 
-As tabled, the motion opposes the plans in full and calls on the Home Secretary to withdraw them. It asks for the money to go into helping homeless Harlow households instead.
+The motion opposes the plans in full and calls on the Home Secretary to withdraw them. It asks for the money to go into helping homeless Harlow households instead.
 
 It asks the leader to demand that the Home Office discloses how many people will be placed and where. It also wants the rents, how far they are above market rates, how long the contracts run and the total cost.
 
