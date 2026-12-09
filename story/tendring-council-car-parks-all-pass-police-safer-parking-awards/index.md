@@ -6,9 +6,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Dov
 
 ## Key points
 
-- All 32 council car parks assessed this year passed
-- Orwell Place in Dovercourt won three awards
-- West End Lane and Lower Marine Parade passed in their first year
+- Every car park assessed this year met the standard
+- Orwell Place in Dovercourt did best
+- Two more Dovercourt car parks passed in their first year in the scheme
 
 ## The story
 
