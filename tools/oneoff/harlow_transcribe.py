@@ -5,7 +5,9 @@ SRC = "https://vod-edge-01.public-i.tv/fms/council/harlow/harlow09dec26_155377_e
 wav = "/tmp/h.wav"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", SRC, "-vn", "-ac", "1", "-ar", "16000", "-c:a", "pcm_s16le", wav], check=True, timeout=3000)
 m = WhisperModel("distil-small.en", device="cpu", compute_type="int8")
-segs, info = m.transcribe(wav, language="en", vad_filter=True, beam_size=1, condition_on_previous_text=False)
+import wave, numpy as np
+w = wave.open(wav); audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+segs, info = m.transcribe(audio, language="en", vad_filter=True, beam_size=1, condition_on_previous_text=False)
 out = []
 for s in segs:
     t = int(s.start); out.append(f"[{t//3600}:{t%3600//60:02d}:{t%60:02d}] {s.text.strip()}")
