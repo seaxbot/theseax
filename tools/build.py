@@ -2731,6 +2731,7 @@ ISSUE_PAGES = [  # slug, name, headline pattern, phrase for "every story on ..."
     ("southend-airport", "Southend Airport", r"southend airport", "London Southend Airport"),
     ("asylum-accommodation", "Asylum accommodation", r"asylum|wethersfield|bell hotel", "asylum accommodation in Essex"),
     ("university-of-essex", "University of Essex", r"university of essex", "the University of Essex"),
+    ("basildon-council-takeover", "Basildon Council: the takeover", r"basildon (borough )?council.*(commissioner|takeover|taken over|intervention|review|broken|borrowing|£727m|complaints)|(commissioner|takeover|intervention).*basildon", "the government's plan to send commissioners into Basildon Council"),
 ]
 ISSUE_PHRASE = {sl: ph for sl, _n, _r, ph in ISSUE_PAGES}
 ROAD_PAGES = ["A12", "A127", "A13", "A130", "A120", "A414", "A133", "M25", "M11"]
