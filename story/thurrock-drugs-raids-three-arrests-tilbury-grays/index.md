@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Til
 
 ## Key points
 
-- All 3 arrests were made at a single Tilbury property
+- Those held were taken to Grays Police Station
 - Suspected crack cocaine, cannabis and a baton were seized
 - The inquiry targets gang-related drug dealing and violence
 
