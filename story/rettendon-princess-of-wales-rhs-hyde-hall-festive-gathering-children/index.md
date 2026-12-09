@@ -36,9 +36,9 @@ According to the RHS, the gathering also showed the part spending time in nature
 
 ## Carols at Westminster Abbey
 
-It came two days before the princess's sixth Together at Christmas carol service at Westminster Abbey on Friday. The service, which recognises people who show love, kindness and care for others, will be shown on ITV on Christmas Eve.
+Her visit came two days before the princess's sixth Together at Christmas carol service at Westminster Abbey on Friday. The service, which recognises people who show love, kindness and care for others, will be shown on ITV on Christmas Eve.
 
-Gardening and the outdoors have long been causes for the princess, for the sake of children's wellbeing. In 2019 she co-designed the RHS Back to Nature Garden at the Chelsea Flower Show, and in 2023 she joined the first RHS Chelsea Children's Picnic.
+Gardening and the outdoors have long been causes for the princess, who sees them as good for children's wellbeing. In 2019 she co-designed the RHS Back to Nature Garden at the Chelsea Flower Show, and in 2023 she joined the first RHS Chelsea Children's Picnic.
 
 ## About Hyde Hall
 
