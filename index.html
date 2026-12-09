@@ -5950,7 +5950,8 @@ function renderToday(){
 function renderNews(){
   const pid = pinnedId();
   const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && s.id !== compSkipId() && s.id !== sponSkipId()).slice().sort(byTime);
-  const used = new Set(heroList.map(s => s && s.id));
+  /* stories in the special report box are not repeated in the grid or More Essex news (owner, 9 Dec 2026) */
+  const used = new Set([...heroList.map(s => s && s.id), ...pkgIds()]);
   const ranked = rankStories(all.filter(s => !used.has(s.id)), Date.now());
   const topIds = new Set(ranked.slice(0, 5).map(s => s.id));
   const list = [...ranked.slice(0, 5), ...all.filter(s => !used.has(s.id) && !topIds.has(s.id))];
