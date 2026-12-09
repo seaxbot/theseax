@@ -1,30 +1,30 @@
-# Serious crash closes A12 northbound near Hatfield Peverel
+# Woman taken to hospital after A12 crash near Hatfield Peverel
 
-**Several vehicles were involved. Police say one lane is now moving but congestion is still building.**
+**She was freed from her car after a crash involving several vehicles. The northbound A12 was shut for more than three hours and has now reopened.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Wednesday 9 December 2026, 16:34 (UK time). Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Wednesday 9 December 2026, 19:41 (UK time). Section: News. Topic: Travel.
 
 ## Key points
 
-- Northbound closed at junction 20a
-- Police and National Highways clearing debris
-- B1137 very slow between Boreham and Hatfield Peverel
+- The air ambulance was sent to the scene
+- All lanes reopened by about 6.20pm
+- Delays reached two hours at one point
 
 ## The story
 
-A serious crash involving several vehicles has closed the northbound A12 at junction 20a near Hatfield Peverel, Essex Police said.
+A woman was freed from her car and taken to hospital after a crash involving several vehicles closed the A12 near Hatfield Peverel on Wednesday afternoon. There is no word yet on her condition.
 
-In an update at about 4.30pm, the force said one lane of traffic was now flowing but congestion was continuing to build.
+The crash happened at about 3pm on the northbound carriageway at junction 20a, Essex Police said. Emergency services, including the air ambulance, were sent to the scene.
 
-"The incident involves a number of vehicles and emergency services are continuing to work at the scene as quickly as possible," police said.
+## Road reopened
 
-Officers are working with National Highways to clear debris so the road can reopen as soon as possible. Police thanked drivers for their patience and said they would give another update when they could.
+National Highways said just after 6.20pm that all lanes had reopened. Drivers still faced delays of up to 30 minutes northbound and 20 minutes southbound as the queues cleared.
 
-## Delays
+At one point delays on the approach to the junction reached two hours. Contractors were sent to help manage traffic and to clear what National Highways called a "substantial oil spillage" from the road.
 
-Traffic was earlier held in both directions between junction 19 (Boreham) and junction 20b. Northbound delays reached up to 60 minutes, with queues back beyond junction 18 at Sandon. Southbound delays were up to 15 minutes.
+Earlier, traffic was held in both directions between junction 19 (Boreham) and junction 20b. Queues stretched back beyond junction 18 at Sandon, and the B1137 was very slow between Boreham and Hatfield Peverel as drivers looked for another way round.
 
-Essex County Council's travel team said at 3.47pm that the B1137 was very slow between Boreham and Hatfield Peverel as drivers looked for another way round.
+Essex Police thanked drivers for their patience and understanding.
 
 ## A busy stretch of road
 
@@ -32,7 +32,7 @@ The section between Boreham and Hatfield Peverel is one of the busiest on the A1
 
 It is the latest in a run of crashes on the A12 in Essex. On 2 December a driver was seriously hurt when his car hit a tree near Marks Tey.
 
-Police have not said whether anyone was hurt. The Seax will update this story as we hear more.
+Police have not said how the crash happened. Anyone who saw it can contact Essex Police.
 
 ## Sources
 
