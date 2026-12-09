@@ -257,6 +257,19 @@ def push_posts(now, st, posts):
             json.dump(st, open(fbpage.STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             print("POSTED push", key, res.get("post_id") or res.get("id"))
 
+def latest_posts():
+    """The posts record as it is on GitHub right now, so two runs queued behind each other never post the same round-up
+    twice (owner, 9 Dec 2026: the 21:00 top 10 and the 07:15 update were posted twice). Empty if it cannot be read."""
+    import subprocess
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", "main"], cwd=ROOT, check=True, timeout=60)
+        raw = subprocess.run(["git", "show", "FETCH_HEAD:data/fb-posted.json"], cwd=ROOT, check=True, timeout=30,
+                             capture_output=True, text=True).stdout
+        return (json.loads(raw) or {}).get("posts") or []
+    except Exception as e:
+        print("could not read the latest posts record:", str(e)[:200])
+        return []
+
 def main():
     a = sys.argv
     slot = a[a.index("--slot") + 1] if "--slot" in a else "auto"
@@ -290,7 +303,7 @@ def main():
         print(json.dumps({"slot": slot, "message": msg, "link": link, "ids": [x["id"] for x in items], "map": use_map}, ensure_ascii=False)); return
     if "--dry-run" in a:
         print(msg + "\n\n[" + ("map picture, story: " if use_map else "link card: ") + link + "]"); return
-    if posted_today(posts, slot, uk):
+    if posted_today(posts, slot, uk) or posted_today(latest_posts(), slot, uk):
         print(f"{slot} round-up already posted today"); return
     token = os.environ.get("FB_PAGE_TOKEN", "").strip()
     if not token:

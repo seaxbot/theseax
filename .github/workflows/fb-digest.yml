@@ -30,6 +30,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
+      # Read the LATEST record of what was posted, not the copy in the commit that started this run (owner, 9 Dec 2026:
+      # the 21:00 top 10 went out twice when two runs queued behind each other both saw the record from before the first post)
+      - name: Sync to latest main
+        run: git fetch -q --depth=1 origin main && git reset -q --hard FETCH_HEAD
       - run: python3 -u tools/fbdigest.py --slot "${{ github.event.inputs.slot || 'auto' }}"
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
