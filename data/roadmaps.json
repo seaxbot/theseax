@@ -170,6 +170,17 @@
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
  },
+ "brentwood-council-london-level-parking-fines-government-review-vote": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-09T06:01:32Z",
+  "road": "Ingrave Road",
+  "sig": "[[\"Ingrave Road\", \"High Street\", \"Shenfield Station's Mount Avenue\"], \"Brentwood\", null]",
+  "src": "/img/maps/brentwood-council-london-level-parking-fines-government-review-vote.svg",
+  "town": "Brentwood",
+  "w": 1200
+ },
  "brentwood-council-womens-safety-charter-16-days-of-activism": {
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
@@ -1309,7 +1320,7 @@
   "after": 3,
   "h": 750,
   "kicker": "Where it happened",
-  "made": "2026-12-09T06:01:08Z",
+  "made": "2026-12-09T06:00:43Z",
   "road": "Blake Hall Road",
   "sig": "[[\"Blake Hall Road\"], \"Ongar\", null]",
   "src": "/img/maps/ongar-harvey-toci-death-man-to-face-court.svg",
