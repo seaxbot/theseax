@@ -3835,6 +3835,26 @@
    "perWeek": 2,
    "approval": "instant",
    "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: sharing useful local information for Billericay and nearby villages, neighbourhood-watch style notice board; no naming or shaming; keep chatter down, posts relevant and specific. Useful local news only (council, safety, roads). First Seax post (Basildon Council intervention) live at once 23:08."
+  },
+  {
+   "id": "247513236278583",
+   "key": "corringham-and-stanford-le-hope-together",
+   "name": "Corringham and Stanford le hope together",
+   "members": 3111,
+   "postsMonth": 389,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "corringham",
+    "stanford-le-hope",
+    "stanford le hope",
+    "fobbing",
+    "thurrock"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "instant",
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: a help-each-other community group for Corringham and Stanford-le-Hope. Rules: be kind, no hate, privacy, no self-promotion/spam/irrelevant links. Keep to Thurrock stories that matter locally. First Seax post (Thurrock taxi fares) live at once 23:11."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
