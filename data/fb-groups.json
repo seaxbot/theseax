@@ -3714,6 +3714,26 @@
    "perWeek": 2,
    "approval": "admin approval",
    "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. Rules: anything to do with South Woodham; one local business promo post a week; no hate or bullying; most posts approved by admin; no duplicate posts the same day; not a selling page; be kind; admins must be able to see the content. First Seax post (Princess of Wales at Hyde Hall) held for approval 22:53."
+  },
+  {
+   "id": "305229695043863",
+   "key": "wickford-local",
+   "name": "Wickford Local",
+   "members": 6101,
+   "postsMonth": 446,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "wickford",
+    "runwell",
+    "shotgate",
+    "rettendon",
+    "battlesbridge"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "admin approval",
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: a group for Wickfordians. Rules: no promotions, spam or irrelevant links; be kind; no hate or bullying. Keep to stories that matter to Wickford. First Seax post (Princess of Wales at Hyde Hall) held for approval 22:56."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
