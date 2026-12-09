@@ -1,30 +1,64 @@
-# Government plans to send commissioners into 'broken' Basildon Council
+# Government moves to take over 'broken' Basildon Council with £727m of debt
 
-**A review found a council in "paralysis", with a culture of fear and more than 100 complaints about councillors. The council has until 29 December to respond.**
+**Ministers want commissioners to run its money and top jobs for three years. A review found a culture of fear and paralysis.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 9 December 2026, 19:34 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 9 December 2026, 19:34 (UK time). Updated: Wednesday 9 December 2026, 20:30. Section: News. Topic: Politics.
 
 ## Key points
 
-- Commissioners would control finance and senior jobs for three years
-- Council has borrowed £727.1m and faces a £14.5m budget gap
-- Reviewers call councillor conduct among the worst they have seen
+- More than 100 complaints about councillors' conduct
+- £14.5m-a-year budget gap, with bankruptcy warning likely
+- Council has until 29 December to respond
 
 ## The story
 
-The government plans to send commissioners into Basildon Borough Council after a review found it was failing its legal duty to run itself properly.
+The government is moving to take control of Basildon Borough Council's money, deals and top jobs, after a damning review found the council was failing its legal duty to run itself properly.
 
-In a letter published on Wednesday 9 December, the Ministry of Housing, Communities and Local Government said ministers were minded to appoint a team of commissioners and a political adviser. Commissioners would take control of the council's finances, commercial deals, senior appointments and governance for three years.
+In a letter published on Wednesday 9 December, the Ministry of Housing, Communities and Local Government said ministers were minded to send in a team of commissioners and a political adviser. The commissioners would hold key powers for three years.
 
-The review, led by Rob Walsh OBE, described a council in a "de facto state of paralysis". It found governance had become "broken", a culture of fear and toxicity, and more than 100 code of conduct complaints about councillors. The reviewers called the conduct they saw "amongst the worst and most concerning member conduct we have seen in the sector".
+Reviewers described a council in a "de facto state of paralysis", with a culture of fear and toxicity. They found more than 100 code of conduct complaints about councillors, and called the behaviour "amongst the worst and most concerning member conduct we have seen in the sector".
 
-They also found the council had borrowed £727.1m and faces a budget gap of £14.5m a year by 2029/30, without enough reserves to cover it. The reviewers think a section 114 notice, a formal admission that the council cannot balance its books, is likely within the next few years.
+Local government minister Jim McMahon said commissioners were needed because the council could not improve fast enough on its own, trade magazine LGC reported.
 
-The government first stepped in during July, issuing a best value notice over "significant instability in statutory leadership" and audit concerns, Local Government Lawyer reported. Since 2024 the council has had four chief executives and six monitoring officers.
+## What the review found
 
-Acting chief executive Julian Ellerby said: "We recognise the seriousness of the issues raised in the review," adding that the council would respond to the minister, LGC reported. The council has until 29 December to make representations before ministers decide.
+The review was carried out by Rob Walsh OBE, with Margaret Lee OBE and Sharon Bridglalsingh. They spent 18 days at the council between August and October, held more than 90 interviews and surveyed staff.
 
-[Read our explainer: what the government takeover would mean for Basildon](https://theseax.com/story/basildon-council-commissioners-explainer-what-it-means/).
+Staff and councillors described governance as "broken" or "non-existent". Some staff said they did not feel physically or psychologically safe, and some of the conduct could be seen in webcast meetings.
+
+Leadership has kept changing. Since 2024 the council has had four chief executives, six monitoring officers (the officer responsible for keeping the council within the law) and three finance chiefs.
+
+The government first stepped in during July, issuing a best value notice over "significant instability in statutory leadership" and audit concerns, Local Government Lawyer reported.
+
+## The money
+
+The reviewers' biggest worry for residents is money. The council had borrowed £727.1m by the end of September, and pays about £25.4m a year in financing costs. Its general fund budget for this year, which pays for most day-to-day services, is £49.9m, and it is forecast to overspend by £2.8m.
+
+The council's own figures show a gap of £14.5m a year in its budget by 2029/30, and its finance chief says there are not enough reserves to cover it. The reviewers think a section 114 notice is likely within the next few years, if not this year. That is when a council's finance officer formally says it cannot balance its budget, which stops all but essential spending.
+
+The council's housing company, Sempre, lost £13.3m in 2024/25, and the reviewers found it had no chair and no board minutes since October 2025. In April the Regulator of Social Housing gave the council's housing service the lowest possible rating, C4, for serious failings.
+
+## What commissioners would do
+
+A team of commissioners would take control of key powers for three years. They would oversee the council's finances, including the budget, borrowing and savings. They would also control commercial deals, property, investments and procurement, as well as hiring and firing the chief executive and other senior officers. How the council is governed and how big decisions are scrutinised would come under them too.
+
+Ministers also plan to appoint a political adviser to work with councillors. The council would have to write an improvement plan, review every company it owns within a year, and report on progress every six months.
+
+## What it means for residents
+
+Councillors would stay in office and the council would still deliver services such as bins, housing and planning. Commissioners would not run day-to-day services, but they could block or change budget decisions they think put the council's recovery at risk.
+
+Residents could see tougher savings as the council tries to close its budget gap. Commissioners would also have a say in work on reorganising Essex councils, under which Basildon and the other district councils are due to be replaced by larger unitary councils.
+
+Neighbouring Thurrock Council has had commissioners since 2022, after it ran up huge debts from failed investments. [Ministers said last month](https://theseax.com/story/thurrock-council-minister-seventh-commissioners-report-assurance-plan/) it is far stronger but its recovery is not yet secure.
+
+## What the council says
+
+The council is run by a Conservative minority administration led by Andy Barnes, after the May elections left no party in overall control. Acting chief executive Julian Ellerby said: "We recognise the seriousness of the issues raised in the review," adding that the council would consider the recommendations carefully and respond to the minister, LGC reported.
+
+## What happens next
+
+The council has until 29 December to make representations to the government. Ministers will then decide whether to issue the directions and appoint commissioners.
 
 ## Sources
 
@@ -32,6 +66,7 @@ Acting chief executive Julian Ellerby said: "We recognise the seriousness of the
 - [GOV.UK: External assurance review report](https://www.gov.uk/government/publications/basildon-borough-council-external-assurance-review-report)
 - [Local Government Lawyer (July 2026)](https://www.localgovernmentlawyer.co.uk/governance/396-governance-news/101099-government-intervenes-at-basildon-over-monitoring-officer-churn-and-governance-failings)
 - [LGC: Commissioners lined up for 'broken' district](https://www.lgcplus.com/politics/governance-and-structure/commissioners-lined-up-for-broken-district-09-12-2026/)
+- [GOV.UK: Letter to Basildon's chief executive, 9 December 2026](https://assets.publishing.service.gov.uk/media/6b1924b5f24de84a79fc2319/Letter_to_Basildon_Chief_Executive_9_December_2026.pdf)
 
 ---
 Story page: https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/
