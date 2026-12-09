@@ -1,6 +1,6 @@
-# Harlow councillors vote 20 to 6 to oppose asylum homes plan
+# Harlow Council votes to fight Home Office over asylum seekers in private homes
 
-**The motion calls on the Home Secretary to drop plans to rent private homes in the town for asylum seekers.**
+**Councillors backed the motion by 20 votes to 6. It calls on the Home Secretary to withdraw the plans.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Wednesday 9 December 2026, 21:58 (UK time). Section: News. Topic: Council.
 
