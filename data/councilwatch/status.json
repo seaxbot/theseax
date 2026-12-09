@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:07:46.112116+00:00",
+ "at": "2026-12-09T01:27:22.907520+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -41,10 +41,10 @@
    "name": "Tendring District Council",
    "system": "mg",
    "base": "https://tdcdemocracy.tendringdc.gov.uk",
-   "meetings": 0,
-   "changed": 0,
-   "state": "unreachable",
-   "note": "calendar 0 TimeoutError('The read operation timed out')"
+   "meetings": 8,
+   "changed": 2,
+   "state": "ok",
+   "note": "meeting 502"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -59,8 +59,8 @@
    "name": "Basildon Council",
    "system": "mg",
    "base": "https://www.basildonmeetings.info",
-   "meetings": 13,
-   "changed": 2,
+   "meetings": 12,
+   "changed": 0,
    "state": "ok",
    "note": ""
   },
@@ -113,7 +113,7 @@
    "name": "Chelmsford City Council",
    "system": "chelmsford",
    "base": "https://www.chelmsford.gov.uk",
-   "meetings": 4,
+   "meetings": 3,
    "changed": 3,
    "state": "ok",
    "note": ""
@@ -142,12 +142,12 @@
   "southend": 3,
   "epping": 3,
   "maldon": 15,
-  "tendring": 3,
+  "tendring": 12,
   "harlow": 3,
-  "basildon": 17,
+  "basildon": 15,
   "brentwood": 3,
   "uttlesford": 3,
   "rochford": 1,
-  "chelmsford": 5
+  "chelmsford": 4
  }
 }

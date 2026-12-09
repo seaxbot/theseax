@@ -1,36 +1,6 @@
 {
- "at": "2026-12-08T17:07:46.112116+00:00",
+ "at": "2026-12-09T01:27:22.907520+00:00",
  "meetings": [
-  {
-   "council": "chelmsford",
-   "councilName": "Chelmsford City Council",
-   "area": "chelmsford",
-   "committee": "Planning committee",
-   "date": "2026-12-08",
-   "time": "",
-   "url": "https://www.chelmsford.gov.uk/committee-meetings/planning-committee-december-2026/",
-   "items": [
-    "Public Question Time",
-    "Planning Appeals",
-    "23-00124-FUL- Zone 3 Chelmsford Garden Community, Beaulieu Parkway, Chelmsford",
-    "23-00124-OUT - Zone 3 Chelmsford Garden Community, Beaulieu Parkway, Chelmsford"
-   ]
-  },
-  {
-   "council": "basildon",
-   "councilName": "Basildon Council",
-   "area": "south",
-   "committee": "Planning Committee",
-   "date": "2026-12-08",
-   "time": "6.45 p.m.",
-   "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=709&MId=9589",
-   "items": [
-    "PLANNING APPLICATION NO. 24/00294/OUT - OUTLINE PLANNING APPLICATION WITH ALL MATTERS RESERVED EXCEPT ACCESS FOR THE DEMOLITION OF EXISTING STRUCTURES AND HARDSTANDING AND ERECTION OF UP TO 30 DWELLINGS WITH ASSOCIATED LANDSCAPING, PARKING, DRAINAGE AND ASSOCIATED INFRASTRUCTURE AT LAND REAR OF 311 POUND LANE, BOWERS GIFFORD, BASILDON, ESSEX.",
-    "PlanningPolicySheetFrameworkUpdate",
-    "Agenda Plan DC Committee 08.12.26",
-    "Planning Pre determination and Bias Advice"
-   ]
-  },
   {
    "council": "basildon",
    "councilName": "Basildon Council",
@@ -69,6 +39,19 @@
     "Council Tax Base",
     "Adoption of Housing Enforcement Policy and Civil Penalty Policy",
     "Cabinet Structure"
+   ]
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Planning Committee",
+   "date": "2026-12-15",
+   "time": "5.00 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=162&MId=2864",
+   "items": [
+    "Report of the Corporate Director (Planning & Community) - A.1 - 25-01445-FUL - Land adjacent to Old Ipswich Road, North of Crown Quarry Access, Ardleigh, CO7 7QR",
+    "Report of the Corporate Director (Planning & Community) - A.2 - 26-01241-FUL - Jaywick Enterprise Centre, Lotus Way, Jaywick, Clacton-on-Sea, CO15 2LU"
    ]
   },
   {
