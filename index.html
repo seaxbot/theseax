@@ -929,6 +929,25 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 a.latest-more{display:block;text-align:center;text-decoration:none;box-sizing:border-box}
 
 .seconds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;row-gap:0;margin-top:24px;border-top:1px solid var(--ink)}
+/* special report package (owner, 9 Dec 2026: several stories on one subject shown as one box) */
+.pkg{margin-top:26px;background:var(--card);border:1px solid var(--hair);border-top:5px solid var(--red);padding:22px 26px 24px}
+.pkg-hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.pkg-hd .pk{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.pkg-hd h2{font-family:var(--serif);font-size:30px;line-height:1.1;margin:4px 0 0;letter-spacing:-.02em}
+.pkg-hd a.all{font-weight:700;font-size:14px;border-bottom:2px solid var(--red);white-space:nowrap}
+.pkg-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px}
+.pkg-main .pm-art{display:block;aspect-ratio:2/1;overflow:hidden;position:relative}
+.pkg-main h3{font-family:var(--serif);font-size:26px;line-height:1.12;margin:14px 0 8px;letter-spacing:-.02em}
+.pkg-main p{margin:0;color:var(--ink2);font-size:16px}
+.pkg-side{display:flex;flex-direction:column;border-left:1px solid var(--hair);padding-left:26px}
+.pkg-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:start;padding:12px 0;border-top:1px solid var(--hair)}
+.pkg-row:first-child{border-top:0;padding-top:0}
+.pkg-row .pr-art{display:block;aspect-ratio:1200/655;overflow:hidden;position:relative}
+.pkg-row .pr-n{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.pkg-row h4{font-family:var(--serif);font-size:18px;line-height:1.18;margin:3px 0 0;letter-spacing:-.015em}
+.pkg a:hover h3,.pkg a:hover h4{color:var(--red)}
+@media (max-width:860px){ .pkg{padding:18px 16px 18px} .pkg-hd h2{font-size:24px} .pkg-grid{grid-template-columns:1fr;gap:16px} .pkg-side{border-left:0;padding-left:0;border-top:1px solid var(--hair);padding-top:6px} .pkg-row{grid-template-columns:104px minmax(0,1fr)} .pkg-row:first-child{border-top:0;padding-top:12px} .pkg-main h3{font-size:22px} }
+
 /* ---------- On this day in Essex: a fixed calendar in data/onthisday.json, no newsroom tokens ---------- */
 .otd-wrap{padding-top:30px}
 .otd{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;margin-top:0;padding:12px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair)}
@@ -1370,6 +1389,7 @@ var el=document.querySelector('.masthead .skyline');el.style.backgroundImage='ur
     <div class="fp-grid">
       <article class="lead-pkg" id="leadPkg"><!--seax-s:leadPkg--><div class="lp-text" style="--c:#3c3a7a"><span class="lp-kick"><i class="hotdot"></i>Breaking<em>Chelmsford</em></span><h2><a href="/story/chelmsford-central-park-radwan-shakur-murder-boy-17-guilty/">Boy, 17, guilty of murdering Radwan Shakur in Chelmsford&#x27;s Central Park</a></h2><p class="lp-stand">The teenager stabbed the 21-year-old through the heart near the skate park in June. His co-defendant, Blaise Romeo Mfinda, was cleared of murder.</p><ul class="lp-pts"><li>Jury convicts after a three-week trial at Chelmsford Crown Court</li><li>The boy, who cannot be named, will be sentenced on 8 February</li><li>Mfinda jailed for 10 months for dealing cannabis</li></ul><div class="lp-meta"><a class="lp-read" href="/story/chelmsford-central-park-radwan-shakur-murder-boy-17-guilty/">Read the story</a></div></div><a class="lp-map" data-static="chelmsford-central-park-radwan-shakur-murder-boy-17-guilty" href="/story/chelmsford-central-park-radwan-shakur-murder-boy-17-guilty/" style="--c:#3c3a7a" aria-label="Photo: Boy, 17, guilty of murdering Radwan Shakur in Chelmsford&#x27;s Central Park"><svg class="emap wxart townphoto" width="100%" height="100%" role="img" aria-label="File photo of Radwan Shakur" style="background:#222"><image href="/img/people/radwan-shakur-wide.jpg?v=1" x="0" y="0" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"/></svg></a><!--/seax-s:leadPkg--></article>
     </div>
+    <section class="pkg" id="pkgBox" hidden></section>
     <div class="seconds" id="seconds"></div>
   </div>
 </section>
@@ -5608,7 +5628,8 @@ function frontPicks(){
   /* an owner-chosen lead ("ownerUntil" on ED.lead) is shown whatever its age until that time (owner's rule, 11 Nov 2026) */
   if(L.id){ const c = list.find(s => s.id === L.id); if(c && (now - newsTime(c) < 36*36e5 || now < (Date.parse(L.ownerUntil || "") || 0))) lead = c; }
   if(!lead) lead = ranked[0] || ED.stories[0];
-  const rest = ranked.filter(s => s !== lead);
+  const pkIds = new Set(pkgIds());
+  const rest = ranked.filter(s => s !== lead && !pkIds.has(s.id));
   const SEC_N = 6; /* owner, 7 Dec 2026: six stories under the lead (was three) */
   const seconds = [];
   if(Array.isArray(ED.front)) ED.front.forEach(id => { const c = rest.find(s => s.id === id); if(c && seconds.length < SEC_N && !seconds.includes(c)) seconds.push(c); });
@@ -5658,6 +5679,36 @@ function leadKicker(s){
   return esc(s.tag||"Top story");
 }
 
+/* ---------- special report package (owner, 9 Dec 2026) ----------
+   ED.packages: [{"id","kicker","title","link","ids":[main id, then the others], "until": ISO}] . Shown as one box under the
+   lead; its stories are kept out of the six below so they are not repeated. */
+function activePkg(){
+  const P = Array.isArray(ED.packages) ? ED.packages : [];
+  const now = Date.now();
+  for(const p of P){
+    if(!p || !Array.isArray(p.ids) || (p.until && Date.parse(p.until) < now)) continue;
+    const items = p.ids.map(id => ED.stories.find(s => s.id === id)).filter(Boolean);
+    if(items.length >= 2) return {p, items};
+  }
+  return null;
+}
+function pkgIds(){ const a = activePkg(); return a ? a.items.map(s => s.id) : []; }
+function renderPkg(leadId){
+  const box = document.getElementById("pkgBox"); if(!box) return;
+  const a = activePkg();
+  if(!a){ box.hidden = true; box.innerHTML = ""; return; }
+  const items = a.items.filter(s => s.id !== leadId);
+  if(items.length < 2){ box.hidden = true; box.innerHTML = ""; return; }
+  const m = items[0], rest = items.slice(1, 5), p = a.p;
+  box.innerHTML = `<div class="pkg-hd"><div><span class="pk">${esc(p.kicker || "Special report")}</span><h2>${esc(p.title || "")}</h2></div>${p.link ? `<a class="all" href="${esc(p.link)}">All our coverage →</a>` : ""}</div>
+    <div class="pkg-grid">
+      <a class="pkg-main" href="${storyHref(m)}" style="--c:${pillar(m)}"><span class="pm-art">${storyArt(m,{zoom:340,aspect:.5,label:false,credit:false})}</span>
+        <h3>${esc(m.headline)}</h3><p>${esc(m.summary)}</p></a>
+      <div class="pkg-side">${rest.map((x,i) => `<a class="pkg-row" href="${storyHref(x)}" style="--c:${pillar(x)}"><span class="pr-art">${storyArt(x,{zoom:340,aspect:.546,label:false,credit:false})}</span>
+        <div><span class="pr-n">${esc((p.labels && p.labels[x.id]) || "Read more")}</span><h4>${esc(x.headline)}</h4></div></a>`).join("")}</div>
+    </div>`;
+  box.hidden = false;
+}
 /* ---------- front page ---------- */
 function buildHero(){
   const {lead, seconds} = frontPicks();
@@ -5693,6 +5744,7 @@ function buildHero(){
       <div class="sec-body">${ownBanner(x, "sm")}${flashOn(x) ? '<span class="flash flash-in"><i></i>Breaking</span>' : ""}<span class="kick2">${x.exclusive ? '<i class="hotdot"></i><b class="exk">Exclusive</b>' : esc(x.tag||"News")}<em>${esc(x.place||"Essex")}</em></span>
       <h3>${esc(x.headline)}</h3><p>${esc(x.summary)}</p>
       <div class="m"><span data-ago="${esc(shownT(x))}">${ago(shownT(x))}</span></div></div></a>`).join("");
+  renderPkg(lead && lead.id);
   renderToday();
 }
 function showSlide(){ /* carousel retired */ }
