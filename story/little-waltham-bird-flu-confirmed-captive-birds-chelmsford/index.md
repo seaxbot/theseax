@@ -1,28 +1,46 @@
-# Bird flu confirmed in captive birds near Little Waltham
+# Bird flu control zone set up around Little Waltham after case confirmed
 
-**Highly pathogenic H5N1 bird flu was found in captive birds near the village north of Chelmsford.**
+**H5N1 bird flu has been found in captive birds near the village. A 3km zone now covers Little Waltham, Chatham Green, Blasford Hill and parts of Broomfield and north Springfield.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Little Waltham, Chelmsford, Essex, England. Published: Wednesday 9 December 2026, 17:56 (UK time). Section: News. Topic: Environment.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Little Waltham, Chelmsford, Essex, England. Published: Wednesday 9 December 2026, 19:29 (UK time). Section: News. Topic: Environment.
 
 ## Key points
 
-- Case reference AIV2026/42
-- Confirmed on 9 December 2026
-- Found in birds that are not commercial poultry
+- Confirmed by the government on Wednesday 9 December
+- Birds on the affected premises will be culled
+- Keepers in the zone may need a licence to move birds or eggs
 
 ## The story
 
-Highly pathogenic avian influenza H5N1 has been confirmed in captive birds near Little Waltham, north of Chelmsford, the government said on Wednesday 9 December.
+A bird flu control zone has been set up around Little Waltham, north of Chelmsford, after highly pathogenic H5N1 bird flu was confirmed in captive birds there.
 
-The case, listed by GOV.UK as AIV2026/42, involves "other captive birds" rather than a commercial poultry flock. Control zones are normally put in place around confirmed cases, and the government page sets out any restrictions that apply.
+The government confirmed the case on Wednesday 9 December. It involves "other captive birds", meaning birds that are not a commercial poultry flock, such as a backyard or hobby collection. The government says all poultry on the premises will be humanely culled.
 
-Bird keepers in the area are advised to check the GOV.UK case page and report any suspicion of disease to the Animal and Plant Health Agency. Members of the public should not touch sick or dead wild birds.
+## Who is in the zone
 
-Little Waltham sits in farmland between Chelmsford and Great Leighs, where many smallholders and hobby keepers have chickens, ducks and geese. Keepers of any size should follow strict hygiene, keep birds away from wild birds where possible and watch for signs such as sudden deaths, breathing problems or a drop in egg laying. The UK Health Security Agency says the risk to the public from bird flu is very low, and the Food Standards Agency says properly cooked poultry and eggs are safe to eat.
+A 3km captive bird (monitoring) controlled zone has been declared around the premises. A map published by the government shows it covers Little Waltham, Chatham Green and Blasford Hill. It also takes in the northern edge of Broomfield, the Belsteads and Channels area of north Springfield, Russell Green and the farmland east of the A131 towards Lyons Hall.
+
+Anyone who keeps birds in that area, including pet chickens, ducks, geese, pigeons or birds of prey, must follow the rules for the zone. The government's disease zone map shows the exact boundary.
+
+## What keepers need to do
+
+Keepers should check the zone map and the declaration on GOV.UK. They may need a licence to move poultry, eggs, poultry by-products, bird litter or other material in or out of the zone.
+
+Anyone who suspects bird flu in their birds must report it straight away to the Animal and Plant Health Agency on 03000 200 301, even if the signs are mild. Signs include sudden deaths, breathing problems, swollen heads and a drop in egg laying.
+
+Members of the public should not touch sick or dead wild birds. Dead wild swans, geese, ducks or gulls, or groups of other dead wild birds, should be reported to Defra's helpline on 03459 33 55 77.
+
+## Risk to the public
+
+The UK Health Security Agency says the risk to the public from bird flu is very low. The Food Standards Agency says properly cooked poultry and eggs are safe to eat.
+
+Little Waltham sits in farmland between Chelmsford and Great Leighs, where many smallholders and hobby keepers have chickens, ducks and geese. All bird keepers in Great Britain must be registered with the Animal and Plant Health Agency, including people with only a few pet birds.
 
 ## Sources
 
 - [GOV.UK (Defra and APHA)](https://www.gov.uk/animal-disease-cases-england/bird-flu-near-little-waltham-chelmsford-essex-aiv2026-slash-42)
+- [GOV.UK: Bird flu rules for racing pigeons, birds of prey and other captive birds](https://www.gov.uk/guidance/bird-flu-rules-if-you-keep-racing-pigeons-birds-of-prey-and-other-captive-birds)
+- [GOV.UK: Bird flu (avian influenza): latest situation](https://www.gov.uk/guidance/avian-influenza-bird-flu)
 
 ---
 Story page: https://theseax.com/story/little-waltham-bird-flu-confirmed-captive-birds-chelmsford/
