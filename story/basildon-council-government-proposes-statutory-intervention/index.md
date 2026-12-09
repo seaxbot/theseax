@@ -60,7 +60,7 @@ The council is run by a Conservative minority administration led by Andy Barnes,
 
 The council has until 29 December to make representations to the government. Ministers will then decide whether to issue the directions and appoint commissioners.
 
-More on the Basildon takeover: [how Basildon compares with other councils](https://theseax.com/story/basildon-council-commissioners-how-it-compares-other-councils/); [where the money went](https://theseax.com/story/basildon-council-money-727m-borrowing-sempre-section-114-warning/); [what it means for you](https://theseax.com/story/basildon-council-commissioners-what-it-means-for-residents-what-next/).
+More on Basildon Council's crisis: [how Basildon compares with other councils](https://theseax.com/story/basildon-council-commissioners-how-it-compares-other-councils/); [where the money went](https://theseax.com/story/basildon-council-money-727m-borrowing-sempre-section-114-warning/); [what it means for you](https://theseax.com/story/basildon-council-commissioners-what-it-means-for-residents-what-next/).
 
 ## Sources
 
