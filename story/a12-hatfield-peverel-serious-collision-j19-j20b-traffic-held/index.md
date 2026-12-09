@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Hat
 ## Key points
 
 - Northbound closed at junction 20a
-- One lane flowing, queues still growing
+- Police and National Highways clearing debris
 - B1137 very slow between Boreham and Hatfield Peverel
 
 ## The story
