@@ -1,32 +1,37 @@
-# Government moves to take powers over Basildon Council after review
+# Government plans to send commissioners into 'broken' Basildon Council
 
-**Ministers have sent Basildon's chief executive a proposed intervention package. The council can now make representations.**
+**A review found a council in "paralysis", with a culture of fear and more than 100 complaints about councillors. The council has until 29 December to respond.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 9 December 2026, 15:17 (UK time). Updated: Wednesday 9 December 2026, 18:37. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 9 December 2026, 19:34 (UK time). Section: News. Topic: Politics.
 
 ## Key points
 
-- Letter to the chief executive published on GOV.UK on 9 December
-- External assurance review report published the same day
-- Follows a best value notice issued in July
+- Commissioners would control finance and senior jobs for three years
+- Council has borrowed £727.1m and faces a £14.5m budget gap
+- Reviewers call councillor conduct among the worst they have seen
 
 ## The story
 
-The government has set out plans for a statutory intervention at Basildon Borough Council, publishing a letter to the council's chief executive on Wednesday 9 December. The letter sets out "the proposed statutory intervention package" and seeks representations from the council before a final decision is made.
+The government plans to send commissioners into Basildon Borough Council after a review found it was failing its legal duty to run itself properly.
 
-Alongside it, ministers published the report of an external assurance review of the council, which it commissioned earlier this year, as part of a GOV.UK collection on what it calls a non-statutory review at Basildon.
+In a letter published on Wednesday 9 December, the Ministry of Housing, Communities and Local Government said ministers were minded to appoint a team of commissioners and a political adviser. Commissioners would take control of the council's finances, commercial deals, senior appointments and governance for three years.
 
-In July the government issued Basildon with a best value notice, Local Government Lawyer reported. It cited "significant instability in statutory leadership, including seven Monitoring Officers within the last 18 months".
+The review, led by Rob Walsh OBE, described a council in a "de facto state of paralysis". It found governance had become "broken", a culture of fear and toxicity, and more than 100 code of conduct complaints about councillors. The reviewers called the conduct they saw "amongst the worst and most concerning member conduct we have seen in the sector".
 
-It also raised "significant audit and assurance concerns", including a backlog of accounts and weaknesses in value for money arrangements. It asked the council to take part in a short external assurance review of its governance, culture and financial management.
+They also found the council had borrowed £727.1m and faces a budget gap of £14.5m a year by 2029/30, without enough reserves to cover it. The reviewers think a section 114 notice, a formal admission that the council cannot balance its books, is likely within the next few years.
 
-A statutory intervention can see ministers send in commissioners or direct a council to act, but the details proposed for Basildon have not yet been set out in public beyond the letter. The council's chief executive, Gary Jones, said in July that he welcomed the earlier intervention. The Seax will report the package and the council's response as they become available.
+The government first stepped in during July, issuing a best value notice over "significant instability in statutory leadership" and audit concerns, Local Government Lawyer reported. Since 2024 the council has had four chief executives and six monitoring officers.
+
+Acting chief executive Julian Ellerby said: "We recognise the seriousness of the issues raised in the review," adding that the council would respond to the minister, LGC reported. The council has until 29 December to make representations before ministers decide.
+
+[Read our explainer: what the government takeover would mean for Basildon](https://theseax.com/story/basildon-council-commissioners-explainer-what-it-means/).
 
 ## Sources
 
 - [GOV.UK (Ministry of Housing, Communities and Local Government)](https://www.gov.uk/government/publications/basildon-borough-council-letter-to-the-chief-executive-9-december-2026)
 - [GOV.UK: External assurance review report](https://www.gov.uk/government/publications/basildon-borough-council-external-assurance-review-report)
 - [Local Government Lawyer (July 2026)](https://www.localgovernmentlawyer.co.uk/governance/396-governance-news/101099-government-intervenes-at-basildon-over-monitoring-officer-churn-and-governance-failings)
+- [LGC: Commissioners lined up for 'broken' district](https://www.lgcplus.com/politics/governance-and-structure/commissioners-lined-up-for-broken-district-09-12-2026/)
 
 ---
 Story page: https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/
