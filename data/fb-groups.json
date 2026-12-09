@@ -3674,6 +3674,26 @@
    "perWeek": 1,
    "joined": "2026-11-22",
    "note": "HOLD 2 Dec 2026 (groups desk): no post box for the Page (no Write something). About: residents of Tolleshunt Knights and Tiptree, local news and views; admin asks members not to spam adverts. Joined 22 Nov 2026 (owner's overnight request). Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages."
+  },
+  {
+   "id": "swfcommunitychat",
+   "key": "south-woodham-ferrers-community-chat",
+   "name": "South Woodham Ferrers Community Chat",
+   "members": 485,
+   "postsMonth": 69,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "south woodham",
+    "woodham ferrers",
+    "swf",
+    "rettendon",
+    "battlesbridge"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "approval": "instant",
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. Rules: no hate or bullying, privacy, be kind, no spam/self-promotion/irrelevant links (business posts may go if irrelevant to SWF), keep to local SWF issues. Instant-post group; first Seax post (Princess of Wales at Hyde Hall, Rettendon) live 22:50."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
