@@ -1,31 +1,6 @@
 {
- "at": "2026-12-09T01:27:22.907520+00:00",
+ "at": "2026-12-09T19:23:08.455699+00:00",
  "meetings": [
-  {
-   "council": "basildon",
-   "councilName": "Basildon Council",
-   "area": "south",
-   "committee": "Standards and Privileges Committee",
-   "date": "2026-12-09",
-   "time": "7.00 p.m.",
-   "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=1000&MId=9524",
-   "items": [
-    "UPDATE ON STANDARDS COMPLAINTS"
-   ]
-  },
-  {
-   "council": "basildon",
-   "councilName": "Basildon Council",
-   "area": "south",
-   "committee": "Licensing Committee",
-   "date": "2026-12-10",
-   "time": "7.00 p.m.",
-   "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=222&MId=9519",
-   "items": [
-    "REVIEW OF COUNCIL’S STATEMENT OF PAVEMENT LICENSING POLICY – BUSINESS AND PLANNING Act 2020 POST CONSULTATION",
-    "LICENSING FEES AND CHARGES 2027/28"
-   ]
-  },
   {
    "council": "maldon",
    "councilName": "Maldon District Council",
@@ -55,21 +30,6 @@
    ]
   },
   {
-   "council": "basildon",
-   "councilName": "Basildon Council",
-   "area": "south",
-   "committee": "Council",
-   "date": "2026-12-15",
-   "time": "7.30 p.m.",
-   "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=216&MId=9632",
-   "items": [
-    "NOTICES OF MOTION:",
-    "ACTION TAKEN ON PREVIOUSLY AGREED MOTIONS",
-    "Mutually Agreed Resignation Scheme (MARS)",
-    "Proportionality"
-   ]
-  },
-  {
    "council": "maldon",
    "councilName": "Maldon District Council",
    "area": "maldon",
@@ -80,13 +40,23 @@
    "items": []
   },
   {
-   "council": "basildon",
-   "councilName": "Basildon Council",
-   "area": "south",
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
    "committee": "Cabinet",
-   "date": "2026-12-17",
-   "time": "7.00 p.m.",
-   "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=297&MId=9506",
+   "date": "2026-12-21",
+   "time": "10.30 am",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=134&MId=2953",
+   "items": []
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Premises / Personal Licences Sub-Committee",
+   "date": "2026-12-21",
+   "time": "2.00 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=329&MId=2952",
    "items": []
   }
  ]
