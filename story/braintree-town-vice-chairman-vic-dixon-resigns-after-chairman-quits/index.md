@@ -1,4 +1,4 @@
-# Braintree Town vice chairman Vic Dixon quits a day after the chairman
+# Braintree Town vice chairman Vic Dixon quits a day after Lee Harding
 
 **The vice chairman resigned a day after chairman Lee Harding stepped down over players' claims of unpaid wages. They were the club's only two directors.**
 
