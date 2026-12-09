@@ -4413,7 +4413,8 @@
  },
  {
   "ids": [
-   "basildon-fourth-uk-retail-displacement-index-empty-shops-eastgate"
+   "basildon-fourth-uk-retail-displacement-index-empty-shops-eastgate",
+   "basildon-council-commissioners-what-it-means-for-residents-what-next"
   ],
   "name": "Shoppers in Eastgate Shopping Centre, Basildon",
   "label": "Picture",
@@ -4486,5 +4487,35 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/thurrock-op-dispatch/",
   "addedBy": "Essex Police news sweep, 9 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "basildon-council-money-727m-borrowing-sempre-section-114-warning"
+  ],
+  "name": "Graphic: Basildon Council's borrowing and budget figures, from the government's review",
+  "label": "Graphic",
+  "wide": "/img/people/basildon-council-money-727m-borrowing-sempre-section-114-warning-wide.jpg",
+  "og": "/img/people/basildon-council-money-727m-borrowing-sempre-section-114-warning-og.jpg",
+  "creator": "The Seax",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner session, 9 Dec 2026 (distinct pictures for the Basildon takeover package; figures from the GOV.UK review)"
+ },
+ {
+  "ids": [
+   "basildon-council-commissioners-how-it-compares-other-councils"
+  ],
+  "name": "Graphic: councils sent government commissioners since 2014",
+  "label": "Graphic",
+  "wide": "/img/people/basildon-council-commissioners-how-it-compares-other-councils-wide.jpg",
+  "og": "/img/people/basildon-council-commissioners-how-it-compares-other-councils-og.jpg",
+  "creator": "The Seax",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner session, 9 Dec 2026 (distinct pictures for the Basildon takeover package; figures from the GOV.UK review)"
  }
 ]
