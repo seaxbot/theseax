@@ -6,8 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Lei
 
 ## Key points
 
-- Polls open 7am to 10pm on Thursday 10 December
-- Eight candidates for one seat
+- Five polling stations across the ward
 - Vacancy follows Green councillor Stuart Allen's resignation
 - Accepted photo ID needed to vote
 
@@ -25,7 +24,9 @@ Rio Holder (Restore Britain); Lydia Ann Hyde (Labour and Cooperative Party); Jas
 
 The Green Party's candidate, Simon Gittus, is Stuart Allen's husband, the party said when it selected him.
 
-Polling stations are open from 7am to 10pm. There are five: Our Lady of Lourdes Centre in Marguerite Drive, two booths at Leigh Wesley Church Hall in Elm Road, Leigh Library in Broadway West, and the Glendale Room at West Leigh Baptist Church, 1150 London Road.
+Polling stations are open from 7am to 10pm. There are five: Our Lady of Lourdes Centre in Marguerite Drive and two booths at Leigh Wesley Church Hall in Elm Road.
+
+The others are Leigh Library in Broadway West and the Glendale Room at West Leigh Baptist Church, 1150 London Road.
 
 Voters should check their poll card for which station to use, and must bring an accepted form of photo ID.
 

@@ -1,4 +1,4 @@
-# Thurrock taxi fares could rise for the first time since 2022
+# Thurrock taxi fares could rise for the first time in four years
 
 **A 10-mile daytime hackney cab trip would go up from £25.99 to £30.56 under proposals councillors consider on Monday.**
 
@@ -6,8 +6,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Thu
 
 ## Key points
 
-- First rise since August 2022
-- 10-mile daytime trip: £25.99 to £30.56
+- Proposal came from the taxi trade
+- Christmas five-mile trip: £24.80 to £30.50
 - At least 14 days for public objections
 - Committee meets 7pm Monday 14 December
 

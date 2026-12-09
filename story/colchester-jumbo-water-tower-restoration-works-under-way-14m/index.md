@@ -6,9 +6,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 ## Key points
 
-- Preliminary works under way; tower closed to the public
 - Work expected to take up to two years
 - £11.3m National Lottery Heritage Fund grant
+- Sir Robert McAlpine Special Projects is the contractor
 
 ## The story
 
