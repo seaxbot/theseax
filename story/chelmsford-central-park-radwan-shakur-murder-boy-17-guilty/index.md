@@ -46,7 +46,7 @@ Essex Police said serious violence involving knives has fallen by 17% in a year 
 
 ## Sources
 
-- [Essex Police](https://www.essex.police.uk/news/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/chelmsford-teenager-convicted-of-radwan-shakurs-murder/)
 - [The Seax: Chelmsford murder trial: boy, 17, tells jury he carried knife for protection](https://theseax.com/story/ct-chelmsford-central-park-murder-trial-boy-denies-turf-war/)
 - [The Seax: Two teenagers deny murdering Radwan Shakur, 21, in Chelmsford's Central Park · The Seax](https://theseax.com/story/chelmsford-central-park-radwan-shakur-murder-trial/)
 
