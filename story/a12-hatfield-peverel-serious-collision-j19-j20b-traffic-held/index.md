@@ -32,7 +32,7 @@ The section between Boreham and Hatfield Peverel is one of the busiest on the A1
 
 It is the latest in a run of crashes on the A12 in Essex. On 2 December a driver was seriously hurt when his car hit a tree near Marks Tey.
 
-Police have not said how the crash happened. Anyone who saw it can contact Essex Police.
+Police have not said how the crash happened.
 
 ## Sources
 
