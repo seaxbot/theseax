@@ -1,20 +1,20 @@
-# Princess of Wales makes Christmas wreaths with Mary Berry at RHS Hyde Hall
+# Princess of Wales hosts children's charity Christmas event at Hyde Hall in Rettendon
 
-**She foraged for leaves with children supported by her charities, then made wreaths by the lake at the garden near Chelmsford.**
+**Dame Mary Berry joined her as children supported by Action for Children, Family Action, EACH and Child Bereavement UK foraged for leaves and made Christmas wreaths.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Rettendon, Essex, England. Published: Wednesday 9 December 2026, 20:57 (UK time). Section: News. Topic: Community.
 
 ## Key points
 
-- Children came with Action for Children, Family Action, EACH and Child Bereavement UK
-- Dame Mary Berry handed out brownies and hot chocolate
-- The gathering came two days before the princess's Westminster Abbey carol service
+- The children made wreaths by the lake after foraging in the woods
+- Mary Berry handed out brownies and hot chocolate
+- The event came two days before the princess's Westminster Abbey carol service
 
 ## The story
 
-The Princess of Wales spent Wednesday afternoon foraging for leaves and making Christmas wreaths with children at RHS Garden Hyde Hall, near Chelmsford.
+The Princess of Wales hosted a Christmas event for children supported by charities at RHS Garden Hyde Hall in Rettendon on Wednesday afternoon.
 
-She hosted a small festive gathering on Wednesday 9 December for children supported by some of her and the Prince of Wales's patronages. Dame Mary Berry joined her.
+The children all receive help from charities that are among her and the Prince of Wales's patronages. Dame Mary Berry joined the princess for the small festive gathering on Wednesday 9 December.
 
 ## Foraging and wreaths
 
@@ -42,7 +42,7 @@ The princess has long championed gardening and the outdoors for children's wellb
 
 ## About Hyde Hall
 
-Hyde Hall, at Rettendon between Chelmsford and South Woodham Ferrers, is one of the RHS's five gardens in England and the only one in Essex. It covers about 360 acres of gardens and farmland on a hilltop and draws visitors from across the county.
+Hyde Hall, in Rettendon between Chelmsford and South Woodham Ferrers, is one of the RHS's five gardens in England and the only one in Essex. It covers about 360 acres of gardens and farmland on a hilltop and draws visitors from across the county.
 
 ## Sources
 
