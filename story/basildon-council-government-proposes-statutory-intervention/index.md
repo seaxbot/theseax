@@ -2,7 +2,7 @@
 
 **Ministers want commissioners to run its money and top jobs for three years. A review found a culture of fear and paralysis.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 9 December 2026, 19:34 (UK time). Updated: Wednesday 9 December 2026, 20:30. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 9 December 2026, 19:34 (UK time). Updated: Wednesday 9 December 2026, 23:00. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -34,7 +34,7 @@ The government first stepped in during July, issuing a best value notice over "s
 
 The reviewers' biggest worry for residents is money. The council had borrowed £727.1m by the end of September, and pays about £25.4m a year in financing costs. Its general fund budget for this year, which pays for most day-to-day services, is £49.9m, and it is forecast to overspend by £2.8m.
 
-The council's own figures show a gap of £14.5m a year in its budget by 2029/30, and its finance chief says there are not enough reserves to cover it. The reviewers think a section 114 notice is likely within the next few years, if not this year. That is when a council's finance officer formally says it cannot balance its budget, which stops all but essential spending.
+The council's own figures show a gap of £14.5m a year in its budget by 2029/30, and its finance chief says there are not enough reserves to cover it. The reviewers think a section 114 notice is likely within the next few years, if not this year. That is when a council's finance officer formally says it cannot balance its budget, after which new spending is banned except on essential services.
 
 The council's housing company, Sempre, lost £13.3m in 2024/25, and the reviewers found it had no chair and no board minutes since October 2025. In April the Regulator of Social Housing gave the council's housing service the lowest possible rating, C4, for serious failings.
 
@@ -46,7 +46,7 @@ Ministers also plan to appoint a political adviser to work with councillors. The
 
 ## What it means for residents
 
-Councillors would stay in office and the council would still deliver services such as bins, housing and planning. Commissioners would not run day-to-day services, but they could block or change budget decisions they think put the council's recovery at risk.
+Councillors would stay in office and the council would still deliver services such as bins, housing and planning. Commissioners would not run day-to-day services, but they could propose changes to budgets they think put the council's recovery at risk.
 
 Residents could see tougher savings as the council tries to close its budget gap. Commissioners would also have a say in work on reorganising Essex councils, under which Basildon and the other district councils are due to be replaced by larger unitary councils.
 
@@ -59,6 +59,8 @@ The council is run by a Conservative minority administration led by Andy Barnes,
 ## What happens next
 
 The council has until 29 December to make representations to the government. Ministers will then decide whether to issue the directions and appoint commissioners.
+
+More on the Basildon takeover: [how Basildon compares with other councils](https://theseax.com/story/basildon-council-commissioners-how-it-compares-other-councils/); [where the money went](https://theseax.com/story/basildon-council-money-727m-borrowing-sempre-section-114-warning/); [what it means for you](https://theseax.com/story/basildon-council-commissioners-what-it-means-for-residents-what-next/).
 
 ## Sources
 
