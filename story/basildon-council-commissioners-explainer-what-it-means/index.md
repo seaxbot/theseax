@@ -40,15 +40,7 @@ The council's housing company, Sempre, lost £13.3m in 2024/25, and the reviewer
 
 ## What commissioners would do
 
-A team of commissioners would take control of key powers for three years. These would include:
-
-- the council's finances, including setting the budget, borrowing and savings
-
-- commercial deals, property, investments and procurement
-
-- hiring and firing the chief executive and other senior officers
-
-- how the council is governed and how big decisions are scrutinised
+A team of commissioners would take control of key powers for three years. They would oversee the council's finances, including the budget, borrowing and savings. They would also control commercial deals, property, investments and procurement, as well as hiring and firing the chief executive and other senior officers. How the council is governed and how big decisions are scrutinised would come under them too.
 
 Ministers also plan to appoint a political adviser to work with councillors. The council would have to write an improvement plan, review every company it owns within a year, and report on progress every six months.
 
