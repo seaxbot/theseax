@@ -24,7 +24,7 @@ His co-defendant, Blaise Romeo Mfinda, 19, from Chelmsford, was found not guilty
 
 The court heard Radwan had travelled from London that day and was with friends near the skate park when the two defendants rode up on bicycles.
 
-The prosecution said the attack came from the boy's belief that Radwan and his friends were dealing drugs in an area seen as someone else's territory. Essex Police said evidence at the trial showed Radwan was not armed and was not trying to attack or provoke the boy when he was stabbed, and there was no evidence the pair knew each other.
+The prosecution said the attack came from the boy's belief that Radwan and his friends were dealing drugs in an area seen as someone else's territory. Essex Police said evidence at the trial showed Radwan was not armed. He was not trying to attack or provoke the boy when he was stabbed, and there was no evidence the pair knew each other.
 
 Witnesses described seeing a knife in the boy's waistband before he swung it. Radwan was stabbed through the heart and in the knee. Friends and passers-by tried to help him, but he died shortly afterwards.
 
@@ -32,7 +32,7 @@ Witnesses described seeing a knife in the boy's waistband before he swung it. Ra
 
 Detectives from Essex Police's Serious Crime Directorate used CCTV, witness accounts, forensic evidence and electronic monitoring data. CCTV showed the boy riding towards the park on an electric bike shortly before the attack, and a phone believed to be his was found at the scene.
 
-Afterwards he abandoned his broken bike and a bag of cannabis, which officers found in the Burgess Springs area with his fingerprints on the bike. CCTV then picked him up near the railway station before he took a taxi home, where he reported losing his phone. He was arrested at home at about 9pm. The knife was never found.
+Afterwards he abandoned his broken bike and a bag of cannabis. Officers found both in the Burgess Springs area, with his fingerprints on the bike. CCTV then picked him up near the railway station before he took a taxi home, where he reported losing his phone. He was arrested at home at about 9pm. The knife was never found.
 
 ## 'He had his whole life ahead of him'
 
@@ -48,7 +48,7 @@ Essex Police said serious violence involving knives has fallen by 17% in a year 
 
 - [Essex Police](https://www.essex.police.uk/news/)
 - [The Seax: Chelmsford murder trial: boy, 17, tells jury he carried knife for protection](https://theseax.com/story/ct-chelmsford-central-park-murder-trial-boy-denies-turf-war/)
-- [The Seax: Two teenagers deny murdering Radwan Shakur, 21, in Chelmsford's Central Park · The Seax](https://theseax.com/story/chelmsford-central-park-radwan-shakur-murder-trial/)
+- [The Seax: Two teenagers deny murdering Radwan Shakur, 21, in Chelmsford's Central Park](https://theseax.com/story/chelmsford-central-park-radwan-shakur-murder-trial/)
 
 ---
 Story page: https://theseax.com/story/chelmsford-central-park-radwan-shakur-murder-boy-17-guilty/
