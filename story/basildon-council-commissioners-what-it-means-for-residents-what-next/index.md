@@ -1,4 +1,4 @@
-# Basildon Council takeover: what it means for your bins, homes and council tax
+# What Basildon Council's crisis means for your bins, homes and council tax
 
 **Councillors stay and services carry on. But commissioners would oversee the money, top jobs and big decisions.**
 
@@ -50,7 +50,7 @@ The council has until 29 December to make its case to the government. Ministers 
 
 If they do, the council would have to write an improvement and recovery plan and report on it every six months. It would have to review every company it owns within a year, and work with commissioners on plans to replace Essex's councils with larger unitary councils. The council would pay the commissioners' fees and expenses.
 
-More on the Basildon takeover: [the main story](https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/); [how Basildon compares with other councils](https://theseax.com/story/basildon-council-commissioners-how-it-compares-other-councils/); [where the money went](https://theseax.com/story/basildon-council-money-727m-borrowing-sempre-section-114-warning/).
+More on Basildon Council's crisis: [the main story](https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/); [how Basildon compares with other councils](https://theseax.com/story/basildon-council-commissioners-how-it-compares-other-councils/); [where the money went](https://theseax.com/story/basildon-council-money-727m-borrowing-sempre-section-114-warning/).
 
 ## Sources
 

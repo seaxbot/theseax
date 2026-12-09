@@ -46,7 +46,7 @@ The reviewers warn that some savings ideas would break promises made at the May 
 
 If commissioners are appointed, they would oversee the budget and could propose changes to it. Ministers also want them to strictly limit future borrowing and capital spending.
 
-More on the Basildon takeover: [the main story](https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/); [how Basildon compares with other councils](https://theseax.com/story/basildon-council-commissioners-how-it-compares-other-councils/); [what it means for you](https://theseax.com/story/basildon-council-commissioners-what-it-means-for-residents-what-next/).
+More on Basildon Council's crisis: [the main story](https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/); [how Basildon compares with other councils](https://theseax.com/story/basildon-council-commissioners-how-it-compares-other-councils/); [what it means for you](https://theseax.com/story/basildon-council-commissioners-what-it-means-for-residents-what-next/).
 
 ## Sources
 

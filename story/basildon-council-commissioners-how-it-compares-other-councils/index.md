@@ -1,4 +1,4 @@
-# How Basildon's takeover compares with other councils sent commissioners
+# How Basildon compares with other councils who were sent commissioners
 
 **Other district councils were taken over mainly for debt. Basildon's review puts councillors' behaviour at the heart of it.**
 
@@ -42,7 +42,7 @@ Interventions often run longer than first planned. Slough's has been extended ag
 
 For Basildon, ministers have proposed three years. The council has until 29 December to respond.
 
-More on the Basildon takeover: [the main story](https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/); [where the money went](https://theseax.com/story/basildon-council-money-727m-borrowing-sempre-section-114-warning/); [what it means for you](https://theseax.com/story/basildon-council-commissioners-what-it-means-for-residents-what-next/).
+More on Basildon Council's crisis: [the main story](https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/); [where the money went](https://theseax.com/story/basildon-council-money-727m-borrowing-sempre-section-114-warning/); [what it means for you](https://theseax.com/story/basildon-council-commissioners-what-it-means-for-residents-what-next/).
 
 ## Sources
 
