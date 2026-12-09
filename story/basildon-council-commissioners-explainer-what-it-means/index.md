@@ -18,7 +18,7 @@ Ministers want to send government-appointed commissioners into Basildon Borough 
 
 On Wednesday 9 December the Ministry of Housing, Communities and Local Government published a damning review of the council, alongside a letter setting out a proposed intervention. The Housing Secretary says they are satisfied the council is failing its Best Value Duty, the legal requirement on every council to run its services and money well.
 
-Local government minister Jim McMahon called sending in commissioners "a significant step, but one I consider necessary", trade magazine LGC reported.
+Local government minister Jim McMahon said sending in commissioners was necessary, pointing to the review's conclusion that the council could not improve fast enough without outside help, trade magazine LGC reported.
 
 ## What the review found
 
