@@ -3877,6 +3877,34 @@
    "perWeek": 2,
    "approval": "admin approval",
    "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: local information and support for Colchester communities. Rules: be kind, no hate, no self-promotion/spam/irrelevant links, privacy. A welcome card shows on first visit (closed, not acted on). First Seax post (Princess of Wales at Hyde Hall) held for approval 23:14."
+  },
+  {
+   "id": "eppingforestforum",
+   "key": "epping-forest-forum",
+   "name": "Epping Forest Forum",
+   "members": 14212,
+   "postsMonth": 109,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "epping",
+    "loughton",
+    "waltham abbey",
+    "ongar",
+    "chigwell",
+    "buckhurst hill",
+    "theydon",
+    "north weald"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "admin approval",
+   "owner": "Paul Morris",
+   "avoidTags": [
+    "Politics",
+    "Council Watch"
+   ],
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. Group by Paul Morris (eppingforestforum.com), not Essex Live. About: questions, views, news and memories welcome, keep it clean, NO POLITICS OR RELIGION. Rules: be kind, no hate, no promotions or spam. First Seax post (Princess of Wales at Hyde Hall) held for approval 23:17."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
