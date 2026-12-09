@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Hat
 
 ## Key points
 
-- All lanes reopened just after 6.20pm
+- Leftover delays of up to 30 minutes as queues cleared
 - Northbound was shut between junction 19 (Boreham) and Hatfield Peverel
 - Delays reached up to two hours; police have not given details of injuries
 
