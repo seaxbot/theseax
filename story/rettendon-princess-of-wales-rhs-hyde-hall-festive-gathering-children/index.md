@@ -1,6 +1,6 @@
-# Mary Berry joins the Princess of Wales making Christmas wreaths at RHS Hyde Hall
+# Princess of Wales makes Christmas wreaths with Mary Berry at RHS Hyde Hall
 
-**The princess foraged for leaves with children supported by her charities, then made wreaths by the lake at the garden near Chelmsford.**
+**She foraged for leaves with children supported by her charities, then made wreaths by the lake at the garden near Chelmsford.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Rettendon, Essex, England. Published: Wednesday 9 December 2026, 20:57 (UK time). Section: News. Topic: Community.
 
