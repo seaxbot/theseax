@@ -1,4 +1,4 @@
-# Essex fire service staff meet the King and Queen after summer of wildfires
+# Three Essex fire staff honoured at Buckingham Palace wildfire reception
 
 **Daniel Hart, Nicola Jones and Kieran Godfree went to a Buckingham Palace reception for firefighters and control room staff.**
 
