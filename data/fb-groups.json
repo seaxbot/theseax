@@ -3855,6 +3855,28 @@
    "perWeek": 2,
    "approval": "instant",
    "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: a help-each-other community group for Corringham and Stanford-le-Hope. Rules: be kind, no hate, privacy, no self-promotion/spam/irrelevant links. Keep to Thurrock stories that matter locally. First Seax post (Thurrock taxi fares) live at once 23:11."
+  },
+  {
+   "id": "2669752193122535",
+   "key": "colchester-community-notice-board",
+   "name": "Colchester Community Notice Board (UK)",
+   "members": 15515,
+   "postsMonth": 1246,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "colchester",
+    "stanway",
+    "wivenhoe",
+    "lexden",
+    "greenstead",
+    "mile end",
+    "highwoods"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "admin approval",
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: local information and support for Colchester communities. Rules: be kind, no hate, no self-promotion/spam/irrelevant links, privacy. A welcome card shows on first visit (closed, not acted on). First Seax post (Princess of Wales at Hyde Hall) held for approval 23:14."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
