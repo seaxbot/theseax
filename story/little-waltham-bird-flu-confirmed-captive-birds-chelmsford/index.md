@@ -18,7 +18,7 @@ The government confirmed the case on Wednesday 9 December. It involves "other ca
 
 ## Who is in the zone
 
-A 3km captive bird (monitoring) controlled zone has been declared around the premises. A map published by the government shows it covers Little Waltham, Chatham Green and Blasford Hill. It also takes in the northern edge of Broomfield, the Belsteads and Channels area of north Springfield, Russell Green and the farmland east of the A131 towards Lyons Hall.
+A 3km captive bird (monitoring) controlled zone has been declared around the premises. A map published by the government shows it covers Little Waltham, Chatham Green and Blasford Hill. It also takes in the northern edge of Broomfield, the Belsteads area of north Springfield, Russell Green and the farmland east of the A131 towards Lyons Hall.
 
 Anyone who keeps birds in that area, including pet chickens, ducks, geese, pigeons or birds of prey, must follow the rules for the zone. The government's disease zone map shows the exact boundary.
 
