@@ -1,24 +1,30 @@
-# Harlow councillors to vote on fighting asylum homes plan at special meeting
+# Harlow councillors vote tonight on fighting asylum homes plan
 
-**The council has received six property notices in a single week. Councillors meet on 9 December.**
+**The 7pm special meeting follows six property notices in a single week. It will be webcast live.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Tuesday 1 December 2026, 20:02 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Wednesday 9 December 2026, 06:52 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
-- Motion calls on Home Secretary to withdraw plans
+- Motion asks Home Secretary to withdraw the plans
 - 358 Harlow households in temporary accommodation
-- Council wants to know rents, numbers and costs
+- Labour group says asylum seekers are not the problem
 
 ## The story
 
-Harlow councillors will meet next week to vote on opposing government plans to rent private homes in the town for asylum seekers.
+Harlow councillors will vote tonight on whether to oppose government plans to rent private homes in the town for asylum seekers.
 
-Council chair Andrew Johnson has agreed a request from council leader Dan Swords for a special Full Council meeting. It will be held at 7pm on Wednesday 9 December in the Civic Centre.
+The special Full Council meeting starts at 7pm in the Council Chamber at the Civic Centre. Council chair Andrew Johnson agreed to hold it at the request of council leader Dan Swords.
+
+## How to watch
+
+The meeting will be shown live on the council's webcast site at harlow.public-i.tv.
 
 ## Six homes in a week
 
-A Home Office contractor, which has not been named, told the council about plans to rent six private homes in Harlow in a single week. More notices are expected, and the council has objected to every one so far.
+A Home Office contractor told the council about plans to rent six private homes in Harlow in a single week. The contractor has not been named.
+
+The council has objected to every notice so far and says more are expected.
 
 ## What the motion says
 
@@ -38,18 +44,28 @@ The motion asks the leader to demand that the Home Office discloses how many peo
 
 It calls on Harlow MP Chris Vince to back the motion and raise residents' concerns with ministers. The leader would also write to the Prime Minister, the Home Secretary and the Housing Secretary.
 
-## Earlier opposition
+## What others have said
 
-Cllr Swords first went public with the plans last week, telling the Government to "drop these plans now". Last year the council opposed plans to house asylum seekers at Redstone House in the town centre.
+Labour group leader Cllr James Griggs said on 26 November that "asylum seekers are not the problem". He accused the council's Conservative administration of "trying to outdo Reform and deflect blame".
 
-Residents can watch the meeting live on the council's website.
+Hannah Ellis, the Conservative parliamentary candidate for Harlow, has backed the council in opposing the plans.
+
+Mr Vince, Harlow's Labour MP, responded on 26 November by defending the Government's record on asylum. The Seax has found no response from him to the motion itself.
+
+The Seax has found no public comment from the Home Office on the Harlow homes.
+
+Last year the council opposed plans to house asylum seekers at Redstone House in the town centre. The Seax will report tonight's result after the meeting.
 
 ## Sources
 
 - [Harlow Council](https://harlow.moderngov.co.uk/mgAi.aspx?ID=18532)
 - [Harlow Council: meeting agenda, 9 December](https://harlow.moderngov.co.uk/ieListDocuments.aspx?CId=123&MId=2953&Ver=4)
+- [Harlow Council: live webcast](https://harlow.public-i.tv/core/portal/home)
 - [Your Harlow: extraordinary meeting called](https://www.yourharlow.com/2026/12/01/council-leader-dan-swords-calls-extraordinary-full-council-meeting-on-governments-asylum-accommodation-plans/)
 - [Your Harlow: council demands plan is dropped](https://www.yourharlow.com/2026/11/26/harlow-council-demands-government-drop-plan-to-place-asylum-seekers-in-several-private-rented-homes-across-harlow/)
+- [Your Harlow: Labour leader James Griggs responds](https://www.yourharlow.com/2026/11/26/harlow-labour-leader-james-griggs-asylum-seekers-are-not-the-problem/)
+- [Your Harlow: MP Chris Vince responds](https://www.yourharlow.com/2026/11/26/harlow-mp-chris-vince-responds-to-council-concerns-over-asylum-seeker-placements-in-town/)
+- [Your Harlow: Conservative candidate backs council](https://www.yourharlow.com/2026/11/26/conservative-candidate-slams-government-over-plans-to-house-asylum-seekers-in-harlow/)
 
 ---
 Story page: https://theseax.com/story/harlow-council-special-meeting-vote-asylum-private-rented-homes/

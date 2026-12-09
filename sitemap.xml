@@ -8,6 +8,7 @@
 <url><loc>https://theseax.com/corrections/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://theseax.com/briefing/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://theseax.com/story/the-seax-launches/</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://theseax.com/story/harlow-council-special-meeting-vote-asylum-private-rented-homes/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://theseax.com/story/cw-basildon-possible-space-sensory-room-library/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://theseax.com/story/brentwood-council-london-level-parking-fines-government-review-vote/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://theseax.com/story/epping-forest-planning-committees-cancelled-406-delegated-decisions-everything-epping-forest-exclusive/</loc><lastmod>2026-12-08</lastmod></url>
@@ -162,7 +163,6 @@
 <url><loc>https://theseax.com/story/colchester-united-moses-sesay-alleged-racist-abuse-grimsby-fans-removed/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://theseax.com/story/s-grimsby-colchester-2026-12-01/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/story/s-redbridge-canvey-2026-11-30/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://theseax.com/story/harlow-council-special-meeting-vote-asylum-private-rented-homes/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/story/wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/story/essex-county-council-potholes-highways-repairs-in-house-april-2027/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://theseax.com/story/castle-point-mayors-awards-2027-nominations-open/</loc><lastmod>2026-12-01</lastmod></url>
@@ -1185,7 +1185,7 @@
 <url><loc>https://theseax.com/news/braintree/</loc><lastmod>2026-12-08</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/witham/</loc><lastmod>2026-12-06</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/halstead/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/harlow/</loc><lastmod>2026-12-08</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/harlow/</loc><lastmod>2026-12-09</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/epping/</loc><lastmod>2026-12-08</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/loughton/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/waltham-abbey/</loc><lastmod>2026-12-05</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
@@ -1211,7 +1211,7 @@
 <url><loc>https://theseax.com/news/water-and-reservoirs/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/new-homes/</loc><lastmod>2026-12-07</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/southend-airport/</loc><lastmod>2026-12-08</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/asylum-accommodation/</loc><lastmod>2026-12-07</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/asylum-accommodation/</loc><lastmod>2026-12-09</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/university-of-essex/</loc><lastmod>2026-11-25</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/investigates/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/whats-on/christmas/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
