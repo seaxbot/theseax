@@ -18,9 +18,9 @@ The reviewers say it is likely the council will reach "Section 114 territory" at
 
 ## The borrowing
 
-That was the council's total borrowing at the end of September. It costs about £25.4m a year gross to service: £14.5m from the general fund, which pays for most day-to-day services, and £10.9m from the council housing account.
+The council owed £727.1m at the end of September. The reviewers estimate that paying the interest and setting money aside to repay it costs about £25.4m a year. Of that, £14.5m comes from the general fund, the budget that pays for most day-to-day services and is £49.9m this year. The other £10.9m comes from the separate council housing account.
 
-Of that borrowing, £42m went into investments. The reviewers found those assets now bring in a net return of £124,000 a year, or 0.3%.
+£42m of the borrowing went on investments. The reviewers found those assets now bring in a net return of just £124,000 a year, or 0.3%.
 
 ## This year and next
 

@@ -32,7 +32,7 @@ The government first stepped in during July, issuing a best value notice over "s
 
 ## The money
 
-The reviewers' biggest worry for residents is money. The council had borrowed £727.1m by the end of September, and pays about £25.4m a year in financing costs. Its general fund budget for this year, which pays for most day-to-day services, is £49.9m, and it is forecast to overspend by £2.8m.
+The reviewers' biggest worry for residents is money. By the end of September the council had borrowed £727.1m, including £42m spent on investments. The reviewers estimate that paying the interest and setting money aside to repay it costs about £25.4m a year. Of that, £14.5m comes from the general fund, the £49.9m budget that pays for most day-to-day services, and £10.9m from the separate council housing account. On top of that, the general fund is forecast to overspend by £2.8m this year.
 
 The council's own figures show a gap of £14.5m a year in its budget by 2029/30, and its finance chief says there are not enough reserves to cover it. The reviewers think a section 114 notice is likely within the next few years, if not this year. That is when a council's finance officer formally says it cannot balance its budget, after which new spending is banned except on essential services.
 
