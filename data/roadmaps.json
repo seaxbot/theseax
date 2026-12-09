@@ -1306,8 +1306,15 @@
   "sig": "[[], \"Ongar\", null]"
  },
  "ongar-harvey-toci-death-man-to-face-court": {
-  "none": "no road named",
-  "sig": "[[], \"Ongar\", null]"
+  "after": 3,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-09T06:00:43Z",
+  "road": "Blake Hall Road",
+  "sig": "[[\"Blake Hall Road\"], \"Ongar\", null]",
+  "src": "/img/maps/ongar-harvey-toci-death-man-to-face-court.svg",
+  "town": "Ongar",
+  "w": 1200
  },
  "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree": {
   "none": "no road named",
