@@ -1,18 +1,17 @@
-# Ongar crash: man to face court over death of 16 year old Harvey Toci
+# Man in court today over death of Ongar teenager Harvey Toci
 
-**Harvey Toci, 16, died when a car left the road near Ongar in June 2025. A 20 year old man is now due in court.**
+**James Crawford, 20, is charged with causing Harvey's death by careless driving. Harvey, 16, died when a car left Blake Hall Road.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Monday 7 December 2026, 13:35 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Monday 7 December 2026, 13:35 (UK time). Updated: Wednesday 9 December 2026, 06:00. Section: News. Topic: Police.
 
 ## Key points
 
-- Car left Blake Hall Road at about 12.20am
-- James Crawford, 20, faces a careless driving charge
-- First hearing at Chelmsford Magistrates' Court on Wednesday
+- Car left Blake Hall Road at about 12.20am on 26 June 2025
+- First hearing at Chelmsford Magistrates' Court today
 
 ## The story
 
-A man is due before magistrates on Wednesday 9 December charged with causing the death of 16 year old Harvey Toci by careless driving, Essex Police said.
+A man is due before magistrates in Chelmsford today charged with causing the death of 16 year old Harvey Toci by careless driving, Essex Police said.
 
 James Crawford, 20, of Woodsome Road in Highgate, north London, has been summonsed to Chelmsford Magistrates' Court. A summons is a formal order to attend court, so he has not been held in custody. Police said he was arrested at the time of the incident.
 
@@ -30,7 +29,7 @@ He had worked as a barber alongside his dad for a year. His family said he enjoy
 
 ## What happens next
 
-The case opens at Chelmsford Magistrates' Court on Wednesday. Mr Crawford has not yet entered a plea, and the charge is only an allegation until a court decides the case. The Seax will report the outcome of the hearing.
+The case opens at Chelmsford Magistrates' Court today. Mr Crawford has not yet entered a plea, and the charge is only an allegation until a court decides the case. The Seax will report the outcome of the hearing.
 
 ## Sources
 
