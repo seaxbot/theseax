@@ -1,4 +1,4 @@
-# Braintree Town left with no chairman or vice chairman as Vic Dixon quits
+# Braintree Town vice chairman Vic Dixon quits a day after the chairman
 
 **The vice chairman resigned a day after chairman Lee Harding stepped down over players' claims of unpaid wages. They were the club's only two directors.**
 
@@ -26,13 +26,11 @@ In April the club said the board had shrunk to the two of them, after the death 
 
 Harding resigned on Tuesday, hours after the players issued a joint statement saying many of them were owed several weeks' wages. They said a plan to pay the money had not been kept and that "communication on the matter went silent".
 
-The club's statement on Tuesday said Harding had resigned "having seen the comments from players this morning".
-
 ## Talks with buyers
 
 In his chairman's notes in a matchday programme in October, Harding wrote that he and Dixon had spoken to several interested parties. He said he was worried that many were mainly interested in the club's assets, chiefly its land, rather than the football.
 
-He also said the club was owed hundreds of thousands of pounds by the FA, UEFA and FIFA, and that members had approved changes to allow new investors to buy shares, subject to National League approval.
+He also said the club was owed hundreds of thousands of pounds by the FA, UEFA and FIFA. Members had approved changes to let new investors buy shares, subject to National League approval.
 
 ## On the pitch
 
