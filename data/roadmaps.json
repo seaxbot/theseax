@@ -571,6 +571,10 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "colchester-jumbo-water-tower-restoration-works-under-way-14m": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
  "colchester-leisure-world-8m-repairs-approved-temporary-closures": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
@@ -972,6 +976,17 @@
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
  },
+ "great-burstead-1300-homes-redrow-scoping-opinion-basildon": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-09T07:09:05Z",
+  "road": "Southend Road",
+  "sig": "[[\"Southend Road\"], \"Billericay\", null]",
+  "src": "/img/maps/great-burstead-1300-homes-redrow-scoping-opinion-basildon.svg",
+  "town": "Billericay",
+  "w": 1200
+ },
  "great-wakering-pupil-wins-rochford-chairman-christmas-card-2026": {
   "none": "no road named",
   "sig": "[[], \"Great Wakering\", null]"
@@ -1180,6 +1195,10 @@
  "leigh-on-sea-greggs-broadway-opens-14-jobs": {
   "none": "no road called Keep The Broadway near Leigh-on-Sea",
   "sig": "[[\"Leigh Broadway\", \"Sea's Broadway\", \"Keep The Broadway\"], \"Leigh-on-Sea\", null]"
+ },
+ "leigh-ward-by-election-southend-10-december-eight-candidates-preview": {
+  "none": "no road named",
+  "sig": "[[], \"Leigh-on-Sea\", null]"
  },
  "linford-tip-booking-system-thurrock-january-2027": {
   "none": "no road named",
@@ -1750,6 +1769,10 @@
   "sig": "[[], \"Thurrock\", null]"
  },
  "thurrock-local-plan-cabinet-march-2027-deadline-28880-homes": {
+  "none": "no road named",
+  "sig": "[[], \"Thurrock\", null]"
+ },
+ "thurrock-taxi-fares-rise-proposal-licensing-committee-14-december": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
  },
