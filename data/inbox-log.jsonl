@@ -1,4 +1,3 @@
-{"at":"2026-11-23T13:21:35Z","stage":"inbox","unhandled":4}
 {"at":"2026-11-23T13:27:16Z","stage":"done","handled":2,"stories":[],"events":0,"flags":2,"left":2}
 {"at":"2026-11-23T17:21:23Z","stage":"started"}
 {"at":"2026-11-23T17:21:49Z","stage":"inbox","unhandled":4}
@@ -197,4 +196,5 @@
 {"at":"2026-12-09T13:21:48Z","stage":"inbox","unhandled":18}
 {"at":"2026-12-09T13:23:32Z","stage":"done","handled":7,"stories":["southend-daughter-raises-2800-hospital-chronic-pain-team-mums-memory","nhs-essex-health-roadshow-150-residents-southend-harlow-clacton"],"events":1,"flags":1,"left":11,"embargo":"2026-12-10T00:01Z"}
 {"at":"2026-12-09T17:21:03Z","stage":"started"}
+{"at":"2026-12-09T17:21:49Z","stage":"inbox","unhandled":22}
 {"at":"2026-12-09T17:27:51Z","stage":"done","handled":10,"stories":["basildon-ford-lorry-little-havens-hospice-colours-dunton"],"events":1,"flags":3,"left":12}
