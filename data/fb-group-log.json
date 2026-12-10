@@ -7018,8 +7018,8 @@
    "s": "rettendon-princess-of-wales-rhs-hyde-hall-festive-gathering-children",
    "t": 1796859812958,
    "h": "Princess of Wales hosts children's charity Christmas event in Rettendon",
-   "result": "pending",
-   "note": "9 Dec late run 23:41; Princess of Wales owner push, Chelmsford-area step (Wickford); group's 3rd Seax post today (cap 3); posted 23:43, held for admin approval"
+   "result": "live",
+   "note": "9 Dec late run 23:41; Princess of Wales owner push, Chelmsford-area step (Wickford); group's 3rd Seax post today (cap 3); posted 23:43, held for admin approval Approved, seen live 10 Dec 16:07."
   },
   {
    "g": "grays-discussion-page",
@@ -7676,6 +7676,14 @@
    "h": "Southend and Thurrock councils would be scrapped under revived plan",
    "result": "live",
    "note": "Trial 2 Dec. Five councils lead (w9, Essex-wide), 8 of 20; Uttlesford/West Essex angle (Stansted, Dunmow)"
+  },
+  {
+   "g": "wickford-chat-group-9041",
+   "s": "essex-five-unitary-councils-minded-to-southend-thurrock-april-2029",
+   "t": 1796918935833,
+   "h": "Southend and Thurrock councils would be scrapped under revived plan",
+   "result": "pending",
+   "note": "Trial 2 Dec. Five councils lead (w9, Essex-wide), 9 of 20; Basildon/Wickford angle; held for admin approval"
   }
  ],
  "joins": [
