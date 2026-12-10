@@ -14,6 +14,7 @@ def run(cmd):
 ed = json.load(open("edition.json"))
 live = {s["id"] for s in ed.get("stories", [])}
 if abs((now - LEAD_AT).total_seconds()) <= 3000:
+    print("lead slot: cancelled by owner 10 Dec 07:36 (keep Highlands Farm second, not the lead)"); sys.exit(0)
     if HH in live and (ed.get("lead") or {}).get("id") != HH:
         r = run(["python3", "tools/setlead.py", HH, LEAD_UNTIL]); print("LEAD SET" if r.returncode == 0 else "STOP: setlead failed")
     else: print("lead slot: nothing to do")
