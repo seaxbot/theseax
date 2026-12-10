@@ -6826,8 +6826,8 @@
    "s": "rettendon-princess-of-wales-rhs-hyde-hall-festive-gathering-children",
    "t": 1796852880539,
    "h": "Princess of Wales hosts children's charity Christmas event in Rettendon",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 20:50 Princess of Wales Hyde Hall, 2 of 11; submitted to group admins for approval 21:48"
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 20:50 Princess of Wales Hyde Hall, 2 of 11; submitted to group admins for approval 21:48 No longer pending at 08:57 on 10 Dec, none declined or removed: approved."
   },
   {
    "g": "new-beaulieu-residents-group-0734",
@@ -7236,6 +7236,14 @@
    "h": "Thurrock cabinet backs Local Plan for homes and jobs",
    "result": "live",
    "note": "Trial 2 Dec; Thurrock Local Plan cabinet (w6), 5 of 11; Thurrock group"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "little-waltham-bird-flu-confirmed-captive-birds-chelmsford",
+   "t": 1796893180000,
+   "h": "Bird flu control zone set up around Little Waltham after case confirmed",
+   "result": "pending",
+   "note": "Trial 2 Dec; Little Waltham bird flu (w8), 3 of 11; submitted for admin approval"
   }
  ],
  "joins": [
