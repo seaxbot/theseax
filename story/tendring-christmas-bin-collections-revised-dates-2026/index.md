@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ten
 
 - Christmas Day collections move to Tuesday 29 December
 - Collections run up to two days late until 16 January
-- Two extra black bags allowed at the first collection after Christmas
+- Garden waste collections pause over Christmas and New Year
 
 ## The story
 
@@ -20,15 +20,15 @@ Tendring District Council published its festive timetable on Thursday 10 Decembe
 
 Anyone due a collection on Christmas Day will get it on Tuesday 29 December instead.
 
-That pushes back the rest of the week. Rounds due on 28 and 29 December move two days later, to 30 and 31 December. A collection due on 30 December moves to Saturday 2 January.
+That pushes back the rest of the week. Rounds due on 28 and 29 December move two days later, to 30 and 31 December. A collection due on 30 December moves to 2 January, a Saturday.
 
-New Year's Eve collections move to Monday 4 January. Those due on New Year's Day move to 5 January.
+New Year's Eve collections move to 4 January. Those due on New Year's Day move to 5 January.
 
 ## Into January
 
-Crews will still be catching up in the first full week of the year. Monday to Thursday collections from 4 to 7 January will all be two days late. The round due on Friday 8 January moves to the following Monday.
+Crews will still be catching up in the first full week of the year. Monday to Thursday collections from 4 to 7 January will all be two days late. The Friday round that week moves to the following Monday.
 
-In the week of 11 January, every collection is one day later than usual. That means Friday's round is collected on Saturday 16 January. Normal days return after that.
+In the week of 11 January, every collection is one day later than usual. That means Friday's round is collected on the Saturday, 16 January. Normal days return after that.
 
 ## Extra bags, garden waste and trees
 
