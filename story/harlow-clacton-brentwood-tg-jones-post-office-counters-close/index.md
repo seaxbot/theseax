@@ -33,29 +33,11 @@ Southend's main counter, at 207 High Street, shut on 23 September, two months la
 
 For the three counters still open, distances are in a straight line from the closing branch, as the Post Office's branch finder gives them. Walking routes are longer: the Post Office's letter puts Mark Hall about 1.2 miles from Harlow's branch, for example.
 
-Harlow:
+- Harlow: Mark Hall, 34 The Stow, 0.6 miles; Staple Tye, 0.7 miles; Bush Fair, 0.7 miles
 
-- Mark Hall, 34 The Stow: 0.6 miles
+- Clacton: Magdalen Green, 191 Old Road, 0.3 miles; Great Clacton, 52 North Road, 0.7 miles; Bluehouse Avenue Drop + Collect, a lighter-format branch, 0.8 miles
 
-- Staple Tye, Staple Tye Shopping Centre: 0.7 miles
-
-- Bush Fair, Corner House: 0.7 miles
-
-Clacton:
-
-- Magdalen Green, 191 Old Road: 0.3 miles
-
-- Great Clacton, 52 North Road: 0.7 miles
-
-- Bluehouse Avenue Drop + Collect, a lighter-format branch: 0.8 miles
-
-Brentwood:
-
-- Warley Hill, 19 Warley Hill: 0.3 miles
-
-- Ongar Road, 255 Ongar Road: 0.4 miles
-
-- Eastham Crescent: 0.7 miles
+- Brentwood: Warley Hill, 0.3 miles; Ongar Road, 0.4 miles; Eastham Crescent, 0.7 miles
 
 For Basildon and Southend, the Post Office's closure letters give route distances:
 
