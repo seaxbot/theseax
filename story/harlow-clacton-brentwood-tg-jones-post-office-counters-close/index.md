@@ -19,15 +19,15 @@ The closures follow the restructuring of TG Jones, the former WH Smith high stre
 
 Harlow Post Office, inside TG Jones at 32 Broad Walk, closes first, on Wednesday 30 December. The Post Office is pointing customers to Mark Hall Post Office in The Stow, about 1.2 miles away, and Staple Tye Post Office, about 1.5 miles away. It says both offer a similar range of services.
 
-Clacton-on-Sea Post Office, at TG Jones in Pier Avenue, follows on Monday 4 January. The nearest alternative, Magdalen Green Post Office in Old Road, is about 0.7 miles away but does not offer Passport Check & Send. Holland-on-Sea Post Office in Stratford Road, about 1.9 miles away, lacks on-demand travel insurance and the full travel money range.
+Clacton-on-Sea Post Office, at TG Jones in Pier Avenue, follows on 4 January. The nearest alternative, Magdalen Green Post Office in Old Road, is about 0.7 miles away but does not offer Passport Check & Send. Holland-on-Sea Post Office in Stratford Road, about 1.9 miles away, lacks on-demand travel insurance and the full travel money range.
 
-Brentwood Post Office, upstairs in TG Jones at the Baytree Centre, closes on Tuesday 5 January. Warley Hill Post Office is about 0.7 miles away, but it has no Passport Check & Send, vehicle tax or full travel money service. The only other branch the Post Office names is Harold Hill, in Farnham Road, Romford, about 4.2 miles away.
+Brentwood Post Office, upstairs in TG Jones at the Baytree Centre, closes on 5 January. Warley Hill Post Office is about 0.7 miles away, but it has no Passport Check & Send, vehicle tax or full travel money service. The only other branch the Post Office names is Harold Hill, in Farnham Road, Romford, about 4.2 miles away.
 
 ## Basildon and Southend have already lost theirs
 
-Basildon Post Office, in TG Jones in Town Square, closed on Monday 21 September. Customers are directed to Kingswood Post Office in Clay Hill Road, about 0.9 miles away, which does not offer Passport Check & Send or vehicle tax, or to the Pitsea branch in Tesco, about 2.3 miles away.
+Basildon Post Office, in TG Jones in Town Square, closed on 21 September. Customers are directed to Kingswood Post Office in Clay Hill Road, about 0.9 miles away, which does not offer Passport Check & Send or vehicle tax. The other option is the Pitsea branch in Tesco, about 2.3 miles away.
 
-Southend-on-Sea Post Office, at 207 High Street, closed on Wednesday 23 September, two months later than first planned. It ran from the floor above the TG Jones shop, Retail Gazette reported. The Post Office's letters cite the postmaster's resignation and the loss of the premises. Sutton Road Post Office, about 0.5 miles away, and Westcliff-on-Sea Post Office in Hamlet Court Road, about 0.8 miles away, are the nearest branches.
+Southend-on-Sea Post Office, at 207 High Street, closed on 23 September, two months later than first planned. It ran from the floor above the TG Jones shop, Retail Gazette reported. The Post Office's letters cite the postmaster's resignation and the loss of the premises. Sutton Road Post Office, about 0.5 miles away, and Westcliff-on-Sea Post Office in Hamlet Court Road, about 0.8 miles away, are the nearest branches.
 
 ## Will they be replaced?
 
