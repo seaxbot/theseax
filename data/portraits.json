@@ -4633,5 +4633,37 @@
   "licenseUrl": "",
   "source": "",
   "addedBy": "owner session, 9 Dec 2026 (distinct pictures for the Basildon takeover package; figures from the GOV.UK review); replaced 10 Dec 2026 with district-council borrowing graphic (owner)"
+ },
+ {
+  "ids": [
+   "southend-seafront-car-meet-78-drivers-convicted"
+  ],
+  "match": "Southend car meet",
+  "name": "A pick-up truck spins its wheels in a cloud of smoke at the Southend car meet",
+  "label": "Picture",
+  "wide": "/img/people/southend-seafront-car-meet-78-drivers-convicted-wide.jpg",
+  "og": "/img/people/southend-seafront-car-meet-78-drivers-convicted-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/seventy-eight-drivers-convicted-in-three-dedicated-court-sessions-following-southend-car-meet/",
+  "addedBy": "Essex Police news sweep, 10 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "chelmsford-joseph-maina-jailed-police-chase"
+  ],
+  "match": "Chelmsford driver jailed",
+  "name": "Joseph Maina",
+  "label": "Picture",
+  "wide": "/img/people/chelmsford-joseph-maina-jailed-police-chase-wide.jpg",
+  "og": "/img/people/chelmsford-joseph-maina-jailed-police-chase-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/chelmsford-dangerous-driver-jailed/",
+  "addedBy": "Essex Police news sweep, 10 Dec 2026 (owner's rule: pictures from the Essex Police website)"
  }
 ]
