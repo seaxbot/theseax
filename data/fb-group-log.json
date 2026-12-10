@@ -6930,8 +6930,8 @@
    "s": "rettendon-princess-of-wales-rhs-hyde-hall-festive-gathering-children",
    "t": 1796856976894,
    "h": "Princess of Wales hosts children's charity Christmas event in Rettendon",
-   "result": "pending",
-   "note": "9 Dec late run 22:41; Princess of Wales owner push, Chelmsford-area step (Wickford); group newly added for 250-a-day rule; posted 22:56, held for admin approval"
+   "result": "live",
+   "note": "9 Dec late run 22:41; Princess of Wales owner push, Chelmsford-area step (Wickford); group newly added for 250-a-day rule; posted 22:56, held for admin approval Approved 10 Dec about 08:45 (seen under Published)."
   },
   {
    "g": "braintree-essex-community",
@@ -7204,6 +7204,14 @@
    "h": "Essex Police asks Home Office to fund more officers for Wethersfield",
    "result": "live",
    "note": "Trial 2 Dec; Wethersfield policing (w7), 5 of 11; Braintree district"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "wethersfield-asylum-centre-essex-police-asks-home-office-officers-1700",
+   "t": 1796892406669,
+   "h": "Essex Police asks Home Office to fund more officers for Wethersfield",
+   "result": "live",
+   "note": "Trial 2 Dec; Wethersfield policing (w7), 6 of 11; Braintree district village"
   }
  ],
  "joins": [
