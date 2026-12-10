@@ -1,6 +1,36 @@
 [
  {
   "ids": [
+   "aru-chelmsford-adaptem-6-7m-intellectual-disabilities-technology"
+  ],
+  "name": "Picture supplied by Anglia Ruskin University",
+  "label": "Picture",
+  "wide": "/img/people/aru-chelmsford-adaptem-6-7m-intellectual-disabilities-technology-wide.jpg",
+  "og": "/img/people/aru-chelmsford-adaptem-6-7m-intellectual-disabilities-technology-og.jpg",
+  "creator": "Anglia Ruskin University",
+  "provider": "Anglia Ruskin University",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.aru.ac.uk/news/6-7m-project-to-support-most-vulnerable-in-society",
+  "addedBy": "photo desk 10 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
+   "chelmsford-lung-cancer-screening-last-chance-mobile-unit"
+  ],
+  "name": "Picture supplied by NHS Essex",
+  "label": "Picture",
+  "wide": "/img/people/chelmsford-lung-cancer-screening-last-chance-mobile-unit-wide.jpg",
+  "og": "/img/people/chelmsford-lung-cancer-screening-last-chance-mobile-unit-og.jpg",
+  "creator": "NHS Essex",
+  "provider": "NHS Essex",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.icb.nhs.uk/news/lung-cancer-screening-in-chelmsford/",
+  "addedBy": "photo desk 10 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "basildon-ford-lorry-little-havens-hospice-colours-dunton"
   ],
   "name": "The Ford car transporter in Little Havens colours",
