@@ -4204,5 +4204,29 @@
   "filter": "essex",
   "id": 464,
   "added": "2026-12-05"
+ },
+ {
+  "name": "IOPC (Essex Police investigations and outcomes)",
+  "url": "https://www.policeconduct.gov.uk/news?field_police_force_target_id=40",
+  "group": "courts",
+  "area": "all",
+  "kind": "O",
+  "filter": "none",
+  "id": 465,
+  "added": "2026-12-10",
+  "page": "links",
+  "match": "policeconduct\\.gov\\.uk/news/."
+ },
+ {
+  "name": "IOPC news (all forces, Essex mentions)",
+  "url": "https://www.policeconduct.gov.uk/news",
+  "group": "courts",
+  "area": "all",
+  "kind": "O",
+  "filter": "essex",
+  "id": 466,
+  "added": "2026-12-10",
+  "page": "links",
+  "match": "policeconduct\\.gov\\.uk/news/."
  }
 ]
