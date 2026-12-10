@@ -1,6 +1,3 @@
-{"at":"2026-11-24T09:21:16Z","stage":"inbox","unhandled":5}
-{"at":"2026-11-24T09:26:46Z","stage":"done","handled":4,"stories":[],"events":0,"flags":0,"left":1,"error":"web fetch of Ofsted report pages not permitted"}
-{"at":"2026-11-24T13:20:31Z","stage":"started"}
 {"at":"2026-11-24T13:20:57Z","stage":"inbox","unhandled":4}
 {"at":"2026-11-24T13:26:36Z","stage":"done","handled":1,"stories":[],"events":1,"flags":2,"left":3,"error":"web fetch of Ofsted report pages not permitted"}
 {"at":"2026-11-24T17:20:31Z","stage":"started"}
@@ -199,3 +196,5 @@
 {"at":"2026-12-10T13:21:35Z","stage":"inbox","unhandled":19}
 {"at":"2026-12-10T13:23:12Z","stage":"done","handled":5,"stories":["tendring-christmas-bin-collections-revised-dates-2026"],"events":2,"flags":1,"left":14}
 {"at":"2026-12-10T17:20:47Z","stage":"started"}
+{"at":"2026-12-10T17:21:31Z","stage":"inbox","unhandled":17}
+{"at":"2026-12-10T17:26:46Z","stage":"done","handled":4,"stories":[],"events":0,"flags":1,"left":13,"error":"web fetch tool refused, no sources read"}
