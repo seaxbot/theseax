@@ -1,6 +1,25 @@
 [
  {
   "ids": [
+   "thurrock-local-plan-cabinet-march-2027-deadline-28880-homes",
+   "thurrock-local-plan-cabinet-approves-17000-jobs"
+  ],
+  "match": "\\bThurrock\\b.*\\b(Local Plan|new homes|homes)\\b|\\b(Local Plan|new homes)\\b.*\\bThurrock\\b",
+  "notMatch": "\\b(died|dies|death|dead|body|killed|fatal\\w*|inquest|stabb?\\w*|assault\\w*|attack\\w*|arrest\\w*|charged|jailed|court|police|fire|blaze|arson|evict\\w*)\\b",
+  "name": "View across Thurrock towards the QE2 Bridge and the Thames",
+  "label": "Picture",
+  "wide": "/img/people/thurrock-skyline-homes-wide.jpg",
+  "og": "/img/people/thurrock-skyline-homes-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "noCaption": true,
+  "addedBy": "owner, 10 Dec 2026 15:59 (owner-supplied picture for the Thurrock homes / Local Plan stories, replacing the civic offices picture on them; no credit given yet, so no caption)"
+ },
+ {
+  "ids": [
    "tendring-christmas-bin-collections-revised-dates-2026"
   ],
   "name": "Tendring District Council bins and recycling boxes out for collection",
@@ -913,9 +932,7 @@
   "addedBy": "owner, 2 Dec 2026 (from the vineyard's own website)"
  },
  {
-  "ids": [
-   "thurrock-local-plan-cabinet-march-2027-deadline-28880-homes"
-  ],
+  "ids": [],
   "match": "Thurrock [Cc]ouncil|Thurrock.*([Cc]ouncil|Local Plan|[Cc]abinet|[Cc]ouncillor)",
   "name": "Thurrock Council civic offices",
   "label": "Picture",
