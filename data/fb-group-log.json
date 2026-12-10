@@ -7208,10 +7208,18 @@
   {
    "g": "silver-end-news-and-events",
    "s": "wethersfield-asylum-centre-essex-police-asks-home-office-officers-1700",
-   "t": 1796892406669,
+   "t": 1796892433000,
    "h": "Essex Police asks Home Office to fund more officers for Wethersfield",
    "result": "live",
    "note": "Trial 2 Dec; Wethersfield policing (w7), 6 of 11; Braintree district village"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "east-hanningfield-highlands-farm-explosion-21-firefighters-hurt-six-still-off-work",
+   "t": 1796892620000,
+   "h": "Six firefighters still off work months after Highlands Farm explosion",
+   "result": "live",
+   "note": "Trial 2 Dec; Highlands Farm (w9), 4 of 11; county group, county fire service story"
   }
  ],
  "joins": [
