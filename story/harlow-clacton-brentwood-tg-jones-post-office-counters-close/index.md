@@ -27,7 +27,7 @@ Brentwood Post Office, upstairs in TG Jones at the Baytree Centre, closes on 5 J
 
 Basildon Post Office, in TG Jones in Town Square, closed on 21 September. The Post Office sent customers to Kingswood Post Office in Clay Hill Road, which does not offer Passport Check & Send or vehicle tax, and to the Pitsea branch in Tesco.
 
-Southend-on-Sea Post Office, at 207 High Street, closed on 23 September, two months later than first planned. It ran from the floor above the TG Jones shop, Retail Gazette reported. The Post Office's letters cite the postmaster's resignation and the loss of the premises.
+Southend's main counter, at 207 High Street, shut on 23 September, two months later than first planned. It ran from the floor above the TG Jones shop, Retail Gazette reported. The Post Office's letters cite the postmaster's resignation and the loss of the premises.
 
 ## The nearest branches
 
