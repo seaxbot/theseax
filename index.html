@@ -5442,6 +5442,11 @@ function seaxSourcesWhenNear(){
 }
 let seaxStageT = 0, seaxGen = 0;
 function renderAll(staged){
+  /* 10 Dec 2026 (owner: the front page kept flicking back to an old Halloween page): while today's edition is still on
+     its way, never draw the old built-in sample. The Competition, Sponsored and Pinned boxes asked for a full redraw as
+     soon as their files loaded, which drew the 31 Oct sample for a moment. The live edition's own first draw (or the
+     fallback when it fails, which sets SEAX_ED_READY first) picks everything up. */
+  if(window.SEAX_ED_READY === false) return;
   document.documentElement.classList.remove("seax-wait");
   clearTimeout(seaxStageT);
   if(typeof renderPinned === "function") renderPinned();
