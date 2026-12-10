@@ -7634,8 +7634,8 @@
    "s": "essex-five-unitary-councils-minded-to-southend-thurrock-april-2029",
    "t": 1796917810154,
    "h": "Southend and Thurrock councils would be scrapped under revived plan",
-   "result": "pending",
-   "note": "Trial 2 Dec. Five councils lead (w9, Essex-wide), 3 of 20; Basildon/Wickford angle; held for admin approval"
+   "result": "live",
+   "note": "Trial 2 Dec. Five councils lead (w9, Essex-wide), 3 of 20; Basildon/Wickford angle; held for admin approval Approved, seen 10 Dec 20:43."
   },
   {
    "g": "billericay-community-support",
@@ -7716,6 +7716,14 @@
    "h": "Thurrock Minor Injuries Unit adds walk-in GP for winter",
    "result": "live",
    "note": "Trial 2 Dec; Thurrock MIU walk-in GP (w6, Thurrock), 1 of 11"
+  },
+  {
+   "g": "wickford-local",
+   "s": "basildon-council-government-proposes-statutory-intervention",
+   "t": 1796935424261,
+   "h": "'Broken' Basildon Council in crisis: ministers move to seize control",
+   "result": "pending",
+   "note": "Trial 2 Dec; Basildon intervention (w8, Basildon borough), Wickford angle, government letter picture. Held for admin approval."
   }
  ],
  "joins": [
