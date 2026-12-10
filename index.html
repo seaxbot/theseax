@@ -4716,7 +4716,8 @@ async function pullLiveWx(){
     const p = parseLiveWx(await r.json());
     if(!p) return;
     LIVEWX = p;
-    if(ED && ED.weather){ applyLiveWx(ED.weather); renderWeather(); renderToday(); renderTicker(); }
+    /* 10 Dec 2026: not before today's edition has arrived, or the ticker briefly shows the old 31 Oct sample (Halloween flicker) */
+    if(ED && ED.weather && window.SEAX_ED_READY !== false){ applyLiveWx(ED.weather); renderWeather(); renderToday(); renderTicker(); }
   }catch(_){}
 }
 function normalise(d){
@@ -4765,6 +4766,7 @@ function renderChips(){
 }
 
 function renderTicker(){
+  if(window.SEAX_ED_READY === false) return;   /* 10 Dec 2026: never from the old built-in sample while today's edition loads */
   const now = new Date(), st = solar(now), nowMs = now.getTime();
   const age = t => { const m = Math.round((nowMs - new Date(t).getTime())/6e4); if(!isFinite(m) || m < 0) return ""; if(m < 60) return m < 2 ? "Just in" : `${m}m ago`; const h = Math.round(m/60); return h < 24 ? `${h}h ago` : ""; };
   const pool = [];
@@ -5487,8 +5489,9 @@ function tickMinute(){
   updateLiveLine();
   const k = dayKey(n);
   if(k !== lastDay){ lastDay = k; renderAll(); }
-  else { renderWeather(); renderTicker(); renderToday(); }
-  renderPinned(); renderPinnedNews(); renderFixturesNews();
+  /* 10 Dec 2026: the minute redraws wait for today's edition too (they drew the old built-in sample into the ticker) */
+  else if(window.SEAX_ED_READY !== false){ renderWeather(); renderTicker(); renderToday(); }
+  if(window.SEAX_ED_READY !== false){ renderPinned(); renderPinnedNews(); renderFixturesNews(); }
   if(typeof ED !== "undefined" && ED && weekendOn() !== !document.getElementById("weekend").hidden) renderAll();   /* the section switches itself on and off on time */
 }
 setInterval(() => { tickSecond(); const m = new Date().getMinutes(); if(m !== lastMinute){ lastMinute = m; tickMinute(); } }, 1000);
