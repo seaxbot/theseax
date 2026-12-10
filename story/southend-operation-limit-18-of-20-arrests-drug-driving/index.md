@@ -2,11 +2,11 @@
 
 **Twenty people were arrested during one day of police road checks in Southend. All but two were suspected of driving on drugs.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Thursday 10 December 2026, 17:00 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Thursday 10 December 2026, 17:00 (UK time). Updated: Thursday 10 December 2026, 20:20. Section: News. Topic: Police.
 
 ## Key points
 
-- 18 of 20 Southend arrests were for suspected drug driving
+- One driver held for drink driving, one for refusing a specimen
 - 130 speeding offences and 7 uninsured vehicles seized
 - All positive drug tests showed cannabis or cocaine
 - Operation Limit runs across Essex through December
