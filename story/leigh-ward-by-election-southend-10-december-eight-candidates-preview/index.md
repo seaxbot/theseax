@@ -1,8 +1,8 @@
-# Leigh votes tomorrow: eight candidates in Southend council by-election
+# Leigh votes today: eight candidates in Southend council by-election
 
-**Polls are open from 7am to 10pm on Thursday 10 December to fill the Leigh ward seat left by Green councillor Stuart Allen.**
+**Polls are open from 7am to 10pm today (Thursday 10 December) to fill the Leigh ward seat left by Green councillor Stuart Allen.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Wednesday 9 December 2026, 07:40 (UK time). Section: News. Topic: Elections.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Thursday 10 December 2026, 00:01 (UK time). Section: News. Topic: Elections.
 
 ## Key points
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Lei
 
 ## The story
 
-Voters in Leigh choose a new Southend-on-Sea City councillor on Thursday 10 December, with eight candidates standing for one seat.
+Voters in Leigh choose a new Southend-on-Sea City councillor today (Thursday 10 December), with eight candidates standing for one seat.
 
 The by-election follows the resignation of Green councillor Stuart Allen. The South East Essex Green Party said in October that he was stepping down for health reasons, having represented Leigh since May 2024.
 
