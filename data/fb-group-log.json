@@ -6938,8 +6938,8 @@
    "s": "rettendon-princess-of-wales-rhs-hyde-hall-festive-gathering-children",
    "t": 1796857171245,
    "h": "Princess of Wales hosts children's charity Christmas event in Rettendon",
-   "result": "pending",
-   "note": "9 Dec late run 22:41; Princess of Wales owner push, Essex town groups step; group newly added for 250-a-day rule; posted 22:59, held for admin approval"
+   "result": "live",
+   "note": "9 Dec late run 22:41; Princess of Wales owner push, Essex town groups step; group newly added for 250-a-day rule; posted 22:59, held for admin approval 10 Dec 07:53: approved, shown under Published."
   },
   {
    "g": "grays-discussion-page",
@@ -7123,6 +7123,14 @@
    "t": 1796889055000,
    "h": "'Broken' Basildon Council in crisis: ministers move to seize control",
    "result": "live",
+   "note": "Trial 2 Dec"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "wethersfield-asylum-centre-essex-police-asks-home-office-officers-1700",
+   "t": 1796889240000,
+   "h": "Essex Police asks Home Office to fund more officers for Wethersfield",
+   "result": "pending",
    "note": "Trial 2 Dec"
   }
  ],
