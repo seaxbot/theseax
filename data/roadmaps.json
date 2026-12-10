@@ -404,6 +404,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "chelmsford-joseph-maina-jailed-police-chase": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "chelmsford-kingpins-bowl-pixel-floor-game-uks-biggest": {
   "after": 0,
   "h": 750,
@@ -1678,6 +1682,10 @@
   "src": "/img/maps/southend-sea-life-adventure-canopy-appeal-allowed.svg",
   "town": "Southend-on-Sea",
   "w": 1200
+ },
+ "southend-seafront-car-meet-78-drivers-convicted": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
  },
  "southend-shoplifter-jailed-48-weeks-one-stop-sutton-road-ban": {
   "after": 1,
