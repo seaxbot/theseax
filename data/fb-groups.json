@@ -3925,6 +3925,48 @@
    "perWeek": 2,
    "approval": "instant",
    "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. Silver End village between Witham and Braintree. Rules: general posting (news, issues, missing animals) as it happens; business adverts once a week; bump event posts rather than repost; be kind. First Seax post (Braintree Town vice chairman) live at once 23:20."
+  },
+  {
+   "id": "1438240436194507",
+   "key": "chelmsford-social",
+   "name": "Chelmsford social.",
+   "members": 927,
+   "postsMonth": 262,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "springfield",
+    "broomfield",
+    "writtle",
+    "great baddow",
+    "galleywood",
+    "beaulieu"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "added for 250-a-day rule (10 Dec 2026, 9 Dec 23:41 run). Already joined. About: general Chelmsford area news and chat. No written rules seen; admin Tristram, moderator Alex; no Group by banner."
+  },
+  {
+   "id": "388559037270684",
+   "key": "chelmsford-community-page-0684",
+   "name": "chelmsford community page",
+   "members": 303,
+   "postsMonth": 152,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "springfield",
+    "broomfield",
+    "writtle",
+    "great baddow",
+    "galleywood",
+    "beaulieu"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "added for 250-a-day rule (10 Dec 2026, 9 Dec 23:41 run). Already joined. No About text or written rules seen; admin Craig; created March 2024; no Group by banner."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
