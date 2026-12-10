@@ -1,8 +1,8 @@
-# Harlow, Clacton and Brentwood to lose main Post Offices within a week
+# Harlow, Clacton and Brentwood to lose main Post Offices over New Year
 
 **The counters inside TG Jones shut between 30 December and 5 January. Basildon and Southend have already lost theirs.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Clacton & Brentwood, Essex, England. Published: Thursday 10 December 2026, 07:10 (UK time). Updated: Thursday 10 December 2026, 07:15. Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Clacton & Brentwood, Essex, England. Published: Thursday 10 December 2026, 07:10 (UK time). Updated: Thursday 10 December 2026, 07:20. Section: News. Topic: Business.
 
 ## Key points
 
