@@ -282,7 +282,16 @@ def main():
     res = (gql(key, q).get("createPost")) or {}
     post = res.get("post")
     if not post:
-        print("Buffer did not accept the post:", res.get("__typename"), res.get("message")); sys.exit(1)
+        msg = res.get("message") or ""
+        if "same content is already scheduled or was sent" in msg:
+            # 10 Dec 2026: two pushes seconds apart both offered the same story; Buffer already has it, so this is
+            # not a failure (it was emailing the owner "All jobs have failed"). Record it so it is not offered again.
+            posts.append({"id": sid, "kind": kind, "headline": headline, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                          "update": kind == "update", "buffer": "duplicate", **({"push": pkey} if pkey else {})})
+            st["posts"] = posts[-800:]
+            json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print("already with Buffer (duplicate), nothing to do:", headline); return
+        print("Buffer did not accept the post:", res.get("__typename"), msg); sys.exit(1)
     posts.append({"id": sid, "kind": kind, "headline": headline, "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
                   "update": kind == "update", "buffer": post.get("id"), **({"push": pkey} if pkey else {})})
     st["posts"] = posts[-800:]

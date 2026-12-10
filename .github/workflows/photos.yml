@@ -25,5 +25,17 @@ jobs:
           git add -A img/stock data/photos.json img/people data/portraits.json data/logo-misses.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -qm "Stock photos"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*7)); done
+          # 10 Dec 2026: other desks push at the same moment; a rebase clash used to fail the job (owner got
+          # "All jobs have failed" emails). On a clash, start again from the newest main and redo the photos.
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*7))
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 -u tools/photos.py || true
+            python3 -u tools/sourcephotos.py || true
+            git add -A img/stock data/photos.json img/people data/portraits.json data/logo-misses.json 2>/dev/null || true
+            git diff --cached --quiet && exit 0
+            git commit -qm "Stock photos"
+          done
           exit 1
