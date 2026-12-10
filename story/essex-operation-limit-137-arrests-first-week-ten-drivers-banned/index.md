@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 ## Key points
 
 - 88 drug driving and 28 drink driving arrests in seven days
-- Ten drivers banned for a combined 235 months
+- Bans add up to 235 months, nearly 20 years
 - 20 drug driving offences on Friday 4 December and 24 the next day
 - Operation Limit runs through the Christmas period
 
