@@ -37,6 +37,7 @@ The Seax will report the result.
 - [Southend-on-Sea City Council](https://www.southend.gov.uk/downloads/file/9838/notice-of-poll-and-situation-of-polling-stations-leigh-ward)
 - [southend.gov.uk](https://www.southend.gov.uk/elections-registering-vote/elections-2026/3)
 - [southeastessex.greenparty.org.uk](https://southeastessex.greenparty.org.uk/news/2026/10/23/south-east-essex-green-party-thanks-stuart-allen-as-he-steps-down-as-leigh-councillor/)
+- [South East Essex Green Party: Simon Gittus selected for Leigh by-election](https://southeastessex.greenparty.org.uk/news/2026/10/31/south-east-essex-green-party-select-leigh-resident-simon-gittus-for-council-by-election/)
 
 ---
 Story page: https://theseax.com/story/leigh-ward-by-election-southend-10-december-eight-candidates-preview/
