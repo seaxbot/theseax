@@ -46,6 +46,10 @@
   "town": "Ardleigh",
   "w": 1200
  },
+ "aru-chelmsford-adaptem-6-7m-intellectual-disabilities-technology": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
@@ -412,6 +416,10 @@
   "w": 1200
  },
  "chelmsford-local-plan-hearings-finish-inspectors-report-next": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
+ "chelmsford-lung-cancer-screening-last-chance-mobile-unit": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
@@ -1842,6 +1850,10 @@
   "sig": "[[], \"Thurrock\", null]"
  },
  "thurrock-budget-savings-scrutiny-24-november-preview": {
+  "none": "no road named",
+  "sig": "[[], \"Thurrock\", null]"
+ },
+ "thurrock-cabinet-health-wellbeing-strategy-2027-2030": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
  },
