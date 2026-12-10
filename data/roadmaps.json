@@ -335,6 +335,17 @@
   "none": "no road named",
   "sig": "[[], \"Benfleet\", null]"
  },
+ "chelmsford-andrews-place-261-affordable-homes-approved": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-10T18:37:28Z",
+  "road": "Andrews Place",
+  "sig": "[[\"Andrews Place\", \"Cramphorn Walk\", \"Wheatfield Way\"], \"Chelmsford\", null]",
+  "src": "/img/maps/chelmsford-andrews-place-261-affordable-homes-approved.svg",
+  "town": "Chelmsford",
+  "w": 1200
+ },
  "chelmsford-army-and-navy-inquiry-opens-preview": {
   "after": 0,
   "h": 750,
@@ -1917,6 +1928,10 @@
   "sig": "[[], \"Thurrock\", null]"
  },
  "thurrock-local-plan-cabinet-march-2027-deadline-28880-homes": {
+  "none": "no road named",
+  "sig": "[[], \"Thurrock\", null]"
+ },
+ "thurrock-minor-injuries-unit-gp-winter-pressure": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
  },
