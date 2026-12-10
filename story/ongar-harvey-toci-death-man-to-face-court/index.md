@@ -1,23 +1,30 @@
-# Man in court today over death of Ongar teenager Harvey Toci
+# Ongar teenager Harvey Toci: driver admits causing his death
 
-**James Crawford, 20, is charged with causing Harvey's death by careless driving. Harvey, 16, died when a car left Blake Hall Road.**
+**James Crawford, 20, admitted causing Harvey's death by careless driving. Harvey, 16, died when a car left Blake Hall Road, near Ongar.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Monday 7 December 2026, 13:35 (UK time). Updated: Wednesday 9 December 2026, 06:00. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Monday 7 December 2026, 13:35 (UK time). Updated: Thursday 10 December 2026, 15:49. Section: News. Topic: Police.
 
 ## Key points
 
+- Pleaded guilty at Chelmsford Magistrates' Court on 9 December
+- Sentencing due at the same court on 27 January
 - Car left Blake Hall Road at about 12.20am on 26 June 2025
-- First hearing at Chelmsford Magistrates' Court today
 
 ## The story
 
-A man is due before magistrates in Chelmsford today charged with causing the death of 16 year old Harvey Toci by careless driving, Essex Police said.
+The driver of the car in which 16 year old Harvey Toci died near Ongar has pleaded guilty, so there will be no trial, Essex Police said.
 
-James Crawford, 20, of Woodsome Road in Highgate, north London, has been summonsed to Chelmsford Magistrates' Court. A summons is a formal order to attend court, so he has not been held in custody. Police said he was arrested at the time of the incident.
+James Crawford, 20, of Woodsome Road in Highgate, north London, entered the plea at Chelmsford Magistrates' Court on Wednesday 9 December. He was given an interim driving ban, which keeps him off the road until he is sentenced.
+
+## What happens next
+
+Crawford is due to be sentenced at the same court on 27 January.
+
+Detective Constable Sarah Lucas, of the force's Serious Collision Investigation Unit, said her thoughts were with Harvey's family. She said she hoped the result, and the sentencing next month, would help them move forward.
 
 ## What police said happened
 
-Harvey died on Thursday 26 June 2025. According to the force, the car he was in left Blake Hall Road, near Ongar, and came to a stop in a ditch at about 12.20am.
+Harvey died on Thursday 26 June 2025. According to the force, the car he was in left Blake Hall Road and came to a stop in a ditch at about 12.20am.
 
 ## Harvey's family
 
@@ -27,13 +34,10 @@ He had worked as a barber alongside his dad for a year. His family said he enjoy
 
 "All the family members and friends will greatly miss Harvey very much," they said. They asked to be left alone to grieve.
 
-## What happens next
-
-The case opens at Chelmsford Magistrates' Court today. Mr Crawford has not yet entered a plea, and the charge is only an allegation until a court decides the case. The Seax will report the outcome of the hearing.
-
 ## Sources
 
-- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/ongar-man-in-court-over-death-of-harvey-toci/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/ongar-man-admits-causing-death-of-harvey-toci/)
+- [Essex Police: Ongar: Man in court over death of Harvey Toci](https://www.essex.police.uk/news/essex/news/news/2026/december/ongar-man-in-court-over-death-of-harvey-toci/)
 
 ---
 Story page: https://theseax.com/story/ongar-harvey-toci-death-man-to-face-court/

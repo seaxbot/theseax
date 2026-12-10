@@ -1,44 +1,44 @@
-# A12 reopens near Hatfield Peverel after serious crash
+# Hatfield Peverel A12 crash: police appeal for dashcam footage
 
-**All lanes reopened just after 6.20pm, National Highways said, after a crash involving several vehicles shut the northbound carriageway for more than three hours.**
+**Police say a Kia hit two other vehicles on the northbound A12 near Hatfield Peverel. Its driver was taken to hospital.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Wednesday 9 December 2026, 19:47 (UK time). Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Wednesday 9 December 2026, 19:47 (UK time). Updated: Thursday 10 December 2026, 13:44. Section: News. Topic: Police.
 
 ## Key points
 
-- Leftover delays of up to 30 minutes as queues cleared
-- Northbound was shut between junction 19 (Boreham) and Hatfield Peverel
-- Delays reached up to two hours; police have not given details of injuries
+- Kia driver, a man in his 50s, taken to hospital
+- No arrests have been made
+- Road reopened just after 6.20pm
+- Quote incident 759 of 9 December
 
 ## The story
 
-The A12 has fully reopened near Hatfield Peverel after a serious crash involving several vehicles, National Highways said.
+Essex Police has appealed for dashcam footage of a crash on the A12 at Hatfield Peverel on Wednesday 9 December. The northbound carriageway was shut for three hours.
 
-All lanes were open again just after 6.20pm, according to National Highways, as reported by BBC News. Drivers were warned of leftover delays of up to 30 minutes northbound and 20 minutes southbound as the queues cleared.
+Police were called shortly before 2.45pm. The force said a black Kia Sportage had hit two other vehicles on the northbound side.
 
-The crash happened at about 3pm on Wednesday. National Highways said the northbound carriageway was closed between junction 19 (Boreham) and junction 20b (Hatfield Peverel), and traffic was held in both directions for a time.
+## What police are looking at
 
-Emergency services, including the air ambulance, were sent to the scene, BBC News reported. Essex Police said the crash involved a number of vehicles. The force has not given details of any injuries.
+Police said the investigation is at an early stage. One line of enquiry is that the Kia joined the northbound A12 the wrong way, using the exit slip road. No arrests have been made.
+
+The Kia's driver, a man in his 50s, was taken to hospital. Police said his injuries are not life-threatening or life-changing. There are no reports of anyone else being seriously hurt.
 
 ## Clearing the road
 
-At about 4.30pm police said one lane was moving again while officers worked with National Highways to clear debris. National Highways said contractors were also sent to help with traffic management and to clear a substantial oil spill.
+BBC News reported that emergency services, including the air ambulance, were sent to the scene. National Highways said the northbound carriageway was closed between junction 19 (Boreham) and junction 20b (Hatfield Peverel). Traffic was held in both directions for a time.
 
-"The incident involves a number of vehicles and emergency services are continuing to work at the scene as quickly as possible," Essex Police said earlier. The force thanked drivers for their patience.
+According to National Highways, contractors were sent to clear debris and a large oil spill. All lanes reopened just after 6.20pm.
 
-## Delays
+Delays reached up to two hours at one point, and queues stretched back beyond junction 18 at Sandon. Essex County Council's travel team said the B1137 was very slow between Boreham and Hatfield Peverel as drivers looked for another way round.
 
-Delays on the approach reached up to two hours at one point, National Highways said, with queues earlier stretching back beyond junction 18 at Sandon. Essex County Council's travel team said the B1137 was very slow between Boreham and Hatfield Peverel as drivers looked for another way round.
+## Can you help?
 
-## A busy stretch of road
-
-The section between Boreham and Hatfield Peverel is one of the busiest on the A12, the main route between Chelmsford, Witham and Colchester. On 2 December a driver was seriously hurt when his car hit a tree near Marks Tey.
-
-The Seax will update this story if police release more information.
+Anyone with dashcam footage or information can contact Essex Police online, through its Live Chat service or by calling 101. Quote incident 759 of 9 December. You can also stay anonymous by contacting the independent charity Crimestoppers.
 
 ## Sources
 
-- [Essex Police](https://www.facebook.com/essexpoliceuk)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/hatfield-peverel-a12-collision-appeal/)
+- [Essex Police on Facebook](https://www.facebook.com/essexpoliceuk)
 - [BBC News: Multi-vehicle crash shuts A12 stretch for several hours](https://www.bbc.com/news/articles/cmlywpe92z7zo)
 - [Essex Travel News (Essex County Council)](https://x.com/Essex_Travel)
 - [National Highways: live traffic updates](https://nationalhighways.co.uk/travel-updates/)
