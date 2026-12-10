@@ -46,9 +46,9 @@ Ministers also plan to appoint a political adviser to work with councillors. The
 
 ## What it means for residents
 
-Councillors would stay in office and the council would still deliver services such as bins, housing and planning. Commissioners would not run day-to-day services, but they could propose changes to budgets they think put the council's recovery at risk.
+Basildon is a district council, so services run by Essex County Council, such as schools, social care and roads, would not be affected. Councillors would stay in office and Basildon would still deliver bins, council housing and planning. Commissioners would not run day-to-day services, but could propose changes to budgets that put the council's recovery at risk.
 
-Residents could see tougher savings as the council tries to close its budget gap. Commissioners would also have a say in work on reorganising Essex councils, under which Basildon and the other district councils are due to be replaced by larger unitary councils.
+Residents could see tougher savings as the council tries to close its budget gap. Commissioners would also work with the council on plans to reorganise Essex's councils. The government withdrew its March decision to create five unitary councils in September, and expects to decide again by early 2027.
 
 Neighbouring Thurrock Council has had commissioners since 2022, after it ran up huge debts from failed investments. [Ministers said last month](https://theseax.com/story/thurrock-council-minister-seventh-commissioners-report-assurance-plan/) it is far stronger but its recovery is not yet secure.
 
