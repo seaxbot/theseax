@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## Key points
 
-- The meet was on Southend seafront on 28 March
+- Southend City Council's CCTV unit helped identify drivers
 - Cases were heard at Basildon and Chelmsford magistrates' courts
 - Average penalty was 5.8 points; the top financial penalty was £1,925
 - One in three convicted drivers came from Essex
