@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "basildon-ford-lorry-little-havens-hospice-colours-dunton"
+  ],
+  "name": "The Ford car transporter in Little Havens colours",
+  "label": "Picture",
+  "wide": "/img/people/basildon-ford-lorry-little-havens-hospice-colours-dunton-wide.jpg",
+  "og": "/img/people/basildon-ford-lorry-little-havens-hospice-colours-dunton-og.jpg",
+  "creator": "Havens Hospices",
+  "provider": "Havens Hospices",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "inbox desk 10 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
+  "ids": [
    "harlow-council-special-meeting-vote-asylum-private-rented-homes"
   ],
   "name": "Harlow councillors in the Council Chamber at the special meeting on 9 December",
@@ -2540,29 +2555,6 @@
   ],
   "addedBy": "owner, 22 Nov 2026 (Phoenix Ward Pokémon Christmas appeal; pictures supplied by the organiser)",
   "noCaption": true
- },
- {
-  "charity": "havens-hospices",
-  "ids": [
-   "southend-stock-road-havens-hospices-reuse-shop-100-tonnes",
-   "c-havens-hospices-schools-santa-run-2026",
-   "c-little-havens-invisible-backpack-grief-artwork",
-   "c-little-havens-fastwarm-corporate-members-thundersley",
-   "c-havens-hospices-big-yes-christmas-appeal-2026",
-   "basildon-ford-lorry-little-havens-hospice-colours-dunton"
-  ],
-  "name": "Havens Hospices",
-  "label": "Logo",
-  "wide": "/img/people/logo-havens-hospices-wide.jpg",
-  "og": "/img/people/logo-havens-hospices-og.jpg",
-  "creator": "Havens Hospices",
-  "provider": "Havens Hospices",
-  "license": "",
-  "licenseUrl": "",
-  "source": "https://www.havenshospices.org.uk/",
-  "notMatch": "\\b(dies|died|death|dead|killed|fatal|crash|collision|stabb|shot|murder|manslaughter|jailed|sentenced|court|charged|guilty|arrest|police|fraud|theft|stole|inquest|coroner|abuse|assault)",
-  "addedBy": "photo desk 23 Nov 2026 (owner's rule, 22 Nov 2026: charity stories always use the charity's logo)",
-  "match": "\\bHavens[\\s-]Hospices\\b"
  },
  {
   "charity": "essex-community-foundation",
