@@ -7354,7 +7354,7 @@
    "s": "essex-police-budget-gap-5m-fire-service-1-4m-commissioner-funding-settlement",
    "t": 1796900661576,
    "h": "Essex Police faces £5m hole in next year's budget",
-   "result": "pending",
+   "result": "live",
    "note": "Trial 2 Dec; Essex Police budget gap (w7, Essex-wide), 7 of 20; submitted for admin approval"
   },
   {
@@ -7474,7 +7474,7 @@
    "s": "essex-anti-social-behaviour-up-70-percent-summer-violence-four-year-high",
    "t": 1796910637296,
    "h": "Anti-social behaviour in Essex up more than 70% on last year",
-   "result": "pending",
+   "result": "live",
    "note": "Trial 2 Dec"
   },
   {
@@ -7548,6 +7548,14 @@
    "h": "Anti-social behaviour in Essex up more than 70% on last year",
    "result": "live",
    "note": "Trial 2 Dec"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "essex-operation-limit-137-arrests-first-week-ten-drivers-banned",
+   "t": 1796913883675,
+   "h": "Essex Police arrest 137 suspected drink and drug drivers in a week",
+   "result": "live",
+   "note": "Trial 2 Dec; Operation Limit (w6, Essex-wide), 1 of 20"
   }
  ],
  "joins": [
