@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 ## Key points
 
-- Hearings are in Court Room 2 at Seax House, from 10am each day.
+- Hearings are at Seax House, from 10am each day.
 - The coroner's report went to the body that represents England's ambulance services.
 - Anyone sent such a report must reply within 56 days.
 
