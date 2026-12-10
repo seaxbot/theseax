@@ -1,46 +1,36 @@
-# Thurrock races national deadline to submit its Local Plan
+# Thurrock councillors approve Local Plan for 28,880 homes
 
-**Cabinet is asked to send the plan for 28,880 homes to full council. Officers warn missing the March cut-off could cost 18 months.**
+**The plan now goes to the Housing Secretary. Thurrock has had no up-to-date plan for more than a decade.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Thurrock, Essex, England. Published: Wednesday 2 December 2026, 08:59 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Thurrock, Essex, England. Published: Wednesday 2 December 2026, 08:59 (UK time). Updated: Thursday 10 December 2026, 15:58. Section: News. Topic: Council.
 
 ## Key points
 
-- Government cut-off is 31 March 2027
-- Hearings expected next spring or summer
-- Council hopes to adopt the plan in 2028
+- Plan expected to help create nearly 17,000 jobs
+- More than half of the borough stays Green Belt
+- Submission comes before the 31 March 2027 cut-off
 
 ## The story
 
-Thurrock Council is racing to send its Local Plan to the government before a national deadline, with officers warning that missing it could set the process back 18 months or more.
+Thurrock Council's full council has agreed the borough's Local Plan, the council announced on Thursday 10 December. The plan sets out where new homes, jobs, roads, schools and health services should go up to 2044.
 
-The council's cabinet will be asked on Wednesday 2 December to recommend the 2024 to 2044 plan goes to full council for approval, before it is submitted to the Housing Secretary.
+The plan identifies a need for 28,880 more homes and is expected to help create nearly 17,000 jobs. Thurrock Council said more than half of the borough will remain Green Belt.
 
-The plan identifies a need for 28,880 more homes in Thurrock by 2044.
+Cllr Tom Kelly, Thurrock Council's cabinet member for regeneration, said the borough had gone without an up-to-date plan for more than a decade. He said that had left Thurrock open to speculative development and costly planning appeals.
 
-## The deadline
-
-The government announced on 23 October that plans must be submitted by 31 March 2027 to be examined under the existing, or "legacy", planning system.
-
-If Thurrock misses it, officers say the council could have to move to the new planning system from April. That would mean delays and significant updates to the evidence behind the plan, the Local Democracy Reporting Service reported.
-
-Officers also warn that missing the deadline could cause further complications if local government reorganisation goes ahead.
+"Thurrock Council has taken back control by approving this Local Plan," he said. He thanked councillors from all parties and warned housebuilders they must provide the infrastructure residents need.
 
 ## What happens next
 
-If councillors approve it, the plan will be examined by an independent planning inspector, who will test whether it is legally compliant and "sound".
+The plan will now be submitted to the Secretary of State. Councils must submit plans by 31 March 2027 to be examined under the existing planning system, and officers had warned that missing that date could set the process back 18 months or more.
 
-Hearings are expected to begin in spring or summer 2027. Examinations usually take at least 12 months, and the council hopes to adopt the plan in 2028.
-
-## Why it matters
-
-Thurrock's current core planning policies were last updated in 2015. Without an up-to-date plan, decisions lean heavily on the national presumption in favour of sustainable development, which makes it harder to refuse unwanted schemes.
-
-The latest consultation on the plan closed in November.
+An independent planning inspector will then test whether it is legally compliant and sound. Hearings are expected in spring or summer 2027, and the council hopes to adopt the plan in 2028.
 
 ## Sources
 
-- [Your Thurrock (LDRS)](https://www.yourthurrock.com/2026/12/01/thurrock-council-races-to-submit-its-long-awaited-draft-local-plan-before-government-deadline/)
+- [Thurrock Council](https://www.thurrock.gov.uk/news/full-council-approves-local-plan-deliver-jobs-homes-and-vital-infrastructure)
+- [The Seax: earlier report on the deadline](https://www.yourthurrock.com/2026/12/01/thurrock-council-races-to-submit-its-long-awaited-draft-local-plan-before-government-deadline/)
+- [Your Thurrock: Local Plan approved by councillors](https://www.yourthurrock.com/2026/12/10/major-step-has-been-taken-towards-boroughs-future-with-a-local-plan-approved-by-councillors/)
 - [Yellow Advertiser: Thurrock races to submit Local Plan](https://www.yellowad.co.uk/thurrock-council-races-to-submit-long-awaited-draft-local-plan-before-government-deadline/)
 - [Thurrock Council: draft Local Plan published](https://www.thurrock.gov.uk/news/draft-thurrock-local-plan-published-ahead-cabinet-meeting)
 - [Thurrock Council: cabinet papers, 26 August 2026](https://democracy.thurrock.gov.uk/documents/g7004/Public%20reports%20pack%2026th-Aug-2026%2019.00%20Cabinet.pdf?T=10)
