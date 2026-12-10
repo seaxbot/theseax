@@ -1,8 +1,8 @@
-# Southend and Thurrock councils face axe as Essex shake-up returns
+# Southend and Thurrock councils would be scrapped under revived plan
 
 **Ministers want five new councils to replace all 15 across Essex from April 2029. The decision is provisional and can still be challenged.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Thursday 10 December 2026, 14:54 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Thursday 10 December 2026, 14:54 (UK time). Updated: Thursday 10 December 2026, 14:54. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -24,13 +24,13 @@ Under the new timetable, elections to the new councils would be held in May 2028
 
 The government first picked the five-council model on 25 March. Reform-led Essex County Council, which wanted three councils covering north, mid and south Essex, confirmed in June that it would seek a judicial review. On 7 September ministers withdrew the decision after updated legal advice and began a review of the whole programme. In October they confirmed that reorganisation would go ahead.
 
-Southend welcomed the news. Cllr Daniel Cowan, Leader of Southend City Council, said residents' questions were practical ones: "will my bins be collected, will potholes be filled, will my local library or school remain open, and will vulnerable residents continue to be supported? The answer to all of these is yes." He added: "Day-to-day services will continue as normal while planning for the new arrangements progresses."
+Southend welcomed the news. Its leader, Cllr Daniel Cowan, said residents would want to know whether bins would still be collected, potholes filled and libraries and schools kept open. "The answer to all of these is yes," he said. "Day-to-day services will continue as normal while planning for the new arrangements progresses."
 
 Thurrock is fighting it. Cllr Richard Bingley, Leader of Thurrock Council, called the plan to merge the borough with Basildon "hugely disappointing", arguing that pairing "two councils in intervention is not a sensible idea". He said Thurrock would make strong representations to the government. Thurrock had argued for a four-council model that would have put it with Brentwood, Epping Forest and Harlow.
 
 Essex County Council has opposed the five-council plan from the start. When it was withdrawn in September, its leader, Cllr Peter Harris, said: "This unwanted, unnecessary and financially unhinged reorganisation of Essex's councils is over."
 
-Representations close on 12 January, the trade title Local Government Chronicle reported. Ministers made a similar minded-to decision for Hampshire on the same day. Until the new councils take over, the existing councils carry on running services as normal.
+According to the trade title Local Government Chronicle, representations close on 12 January. Ministers made a similar minded-to decision for Hampshire on the same day. Until the new councils take over, the existing councils carry on running services as normal.
 
 ## Sources
 
