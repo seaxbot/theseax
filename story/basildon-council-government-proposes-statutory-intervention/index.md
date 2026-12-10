@@ -1,4 +1,4 @@
-# Government moves to take over 'broken' Basildon Council with £727m of debt
+# 'Broken' Basildon Council in crisis: ministers move to seize control
 
 **Ministers want commissioners to run its money and top jobs for three years. A review found a culture of fear and paralysis.**
 
