@@ -1,8 +1,8 @@
-# Harlow, Clacton and Brentwood to lose town centre Post Offices within a week
+# Harlow, Clacton and Brentwood to lose main Post Offices within a week
 
 **The counters inside TG Jones shut between 30 December and 5 January. Basildon and Southend have already lost theirs.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Clacton & Brentwood, Essex, England. Published: Thursday 10 December 2026, 07:10 (UK time). Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Clacton & Brentwood, Essex, England. Published: Thursday 10 December 2026, 07:10 (UK time). Updated: Thursday 10 December 2026, 07:15. Section: News. Topic: Business.
 
 ## Key points
 
@@ -11,23 +11,57 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Har
 
 ## The story
 
-Post Office counters inside TG Jones shops in Harlow, Clacton and Brentwood will close within six days of each other, according to letters the Post Office has published for customers. Each is its town centre branch, used for banking, bill payments, parcels and passport checks.
+Post Office counters inside TG Jones shops in Harlow, Clacton and Brentwood will close within six days of each other, according to letters the Post Office has published for customers. Each is the branch that carries its town's name, in the main shopping area, used for banking, bill payments, parcels and passport checks.
 
 The closures follow the restructuring of TG Jones, the former WH Smith high street chain, which expects to shut up to 150 of its roughly 450 shops. Post Office records analysed by the Guardian show 36 counters inside TG Jones shops closed this year, with 34 more due to go by early 2027.
 
 ## When each counter closes
 
-Harlow Post Office, inside TG Jones at 32 Broad Walk, closes first, on Wednesday 30 December. The Post Office is pointing customers to Mark Hall Post Office in The Stow, about 1.2 miles away, and Staple Tye Post Office, about 1.5 miles away. It says both offer a similar range of services.
+Harlow Post Office, inside TG Jones at 32 Broad Walk, closes first, on Wednesday 30 December. Its nearest alternatives are all in neighbourhood centres outside the town centre. The Post Office says Mark Hall and Staple Tye offer a similar range of services.
 
-Clacton-on-Sea Post Office, at TG Jones in Pier Avenue, follows on 4 January. The nearest alternative, Magdalen Green Post Office in Old Road, is about 0.7 miles away but does not offer Passport Check & Send. Holland-on-Sea Post Office in Stratford Road, about 1.9 miles away, lacks on-demand travel insurance and the full travel money range.
+Clacton-on-Sea Post Office, at TG Jones in Pier Avenue, follows on 4 January. The closest branch, Magdalen Green Post Office in Old Road, does not offer Passport Check & Send. Holland-on-Sea Post Office, also named in the Post Office's letter, lacks on-demand travel insurance and the full travel money range.
 
-Brentwood Post Office, upstairs in TG Jones at the Baytree Centre, closes on 5 January. Warley Hill Post Office is about 0.7 miles away, but it has no Passport Check & Send, vehicle tax or full travel money service. The only other branch the Post Office names is Harold Hill, in Farnham Road, Romford, about 4.2 miles away.
+Brentwood Post Office, upstairs in TG Jones at the Baytree Centre, closes on 5 January. The closest branch, Warley Hill, has no Passport Check & Send, vehicle tax or full travel money service. The other branch named in the Post Office's letter is Harold Hill, in Farnham Road, Romford.
 
 ## Basildon and Southend have already lost theirs
 
-Basildon Post Office, in TG Jones in Town Square, closed on 21 September. Customers are directed to Kingswood Post Office in Clay Hill Road, about 0.9 miles away, which does not offer Passport Check & Send or vehicle tax. The other option is the Pitsea branch in Tesco, about 2.3 miles away.
+Basildon Post Office, in TG Jones in Town Square, closed on 21 September. The Post Office sent customers to Kingswood Post Office in Clay Hill Road, which does not offer Passport Check & Send or vehicle tax, and to the Pitsea branch in Tesco.
 
-Southend-on-Sea Post Office, at 207 High Street, closed on 23 September, two months later than first planned. It ran from the floor above the TG Jones shop, Retail Gazette reported. The Post Office's letters cite the postmaster's resignation and the loss of the premises. Sutton Road Post Office, about 0.5 miles away, and Westcliff-on-Sea Post Office in Hamlet Court Road, about 0.8 miles away, are the nearest branches.
+Southend-on-Sea Post Office, at 207 High Street, closed on 23 September, two months later than first planned. It ran from the floor above the TG Jones shop, Retail Gazette reported. The Post Office's letters cite the postmaster's resignation and the loss of the premises.
+
+## The nearest branches
+
+For the three counters still open, distances are in a straight line from the closing branch, as the Post Office's branch finder gives them. Walking routes are longer: the Post Office's letter puts Mark Hall about 1.2 miles from Harlow's branch, for example.
+
+Harlow:
+
+- Mark Hall, 34 The Stow: 0.6 miles
+
+- Staple Tye, Staple Tye Shopping Centre: 0.7 miles
+
+- Bush Fair, Corner House: 0.7 miles
+
+Clacton:
+
+- Magdalen Green, 191 Old Road: 0.3 miles
+
+- Great Clacton, 52 North Road: 0.7 miles
+
+- Bluehouse Avenue Drop + Collect, a lighter-format branch: 0.8 miles
+
+Brentwood:
+
+- Warley Hill, 19 Warley Hill: 0.3 miles
+
+- Ongar Road, 255 Ongar Road: 0.4 miles
+
+- Eastham Crescent: 0.7 miles
+
+For Basildon and Southend, the Post Office's closure letters give route distances:
+
+- Basildon: Kingswood, about 0.9 miles; Pitsea, about 2.3 miles
+
+- Southend: Sutton Road, about 0.5 miles; Westcliff-on-Sea, Hamlet Court Road, about 0.8 miles
 
 ## Will they be replaced?
 
@@ -40,6 +74,7 @@ The Seax first reported the TG Jones shop closures in Harlow, Brentwood and Clac
 ## Sources
 
 - [Post Office](https://www.postofficeviews.co.uk/national-consultation-team/brentwood-cm14-4bx-213114/)
+- [Post Office branch finder](https://www.postoffice.co.uk/branch-finder)
 - [Post Office: Clacton-on-Sea letter](https://www.postofficeviews.co.uk/national-consultation-team/clacton-on-sea-co15-1qq-204116/)
 - [Post Office: Harlow letter](https://www.postofficeviews.co.uk/national-consultation-team/harlow-cm20-1jd-011124/)
 - [Post Office: Basildon letter](https://www.postofficeviews.co.uk/national-consultation-team/basildon-ss14-1ba-009104/)
