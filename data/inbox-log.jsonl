@@ -1,5 +1,3 @@
-{"at":"2026-11-24T17:21:10Z","stage":"inbox","unhandled":9}
-{"at":"2026-11-24T17:27:24Z","stage":"done","handled":6,"stories":[],"events":0,"flags":1,"left":3,"error":"web fetch of Ofsted report pages not permitted"}
 {"at":"2026-11-24T20:20:32Z","stage":"started"}
 {"at":"2026-11-24T20:20:54Z","stage":"inbox","unhandled":3}
 {"at":"2026-11-24T20:26:17Z","stage":"done","handled":0,"stories":[],"events":0,"flags":2,"left":3,"error":"web fetch of Ofsted report pages not permitted"}
@@ -199,3 +197,4 @@
 {"at":"2026-12-10T20:21:24Z","stage":"inbox","unhandled":19}
 {"at":"2026-12-10T20:22:11Z","stage":"done","handled":7,"stories":[],"events":3,"flags":1,"left":12}
 {"at":"2026-12-11T09:20:52Z","stage":"started"}
+{"at":"2026-12-11T09:22:46Z","stage":"done","handled":5,"stories":["chadwell-st-mary-missing-13-year-old-girl-police-appeal-islington"],"events":0,"flags":0,"left":10}
