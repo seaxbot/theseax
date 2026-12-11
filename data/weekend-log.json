@@ -25,5 +25,14 @@
   "data": "Department for Transport STATS19 2021 to 2025 and RAS0403; ONS mid-2025 population",
   "from": "2026-12-04T17:00:00Z",
   "until": "2026-12-07T07:00:00Z"
+ },
+ {
+  "weekend": "2026-12-12",
+  "id": "essex-long-term-empty-homes-october-2026-analysis",
+  "headline": "Essex long-term empty homes top 10,000 for first time on record",
+  "topic": "long-term empty homes, empty homes premium and second homes by council area",
+  "data": "MHCLG Council Taxbase 2023 to 2026 (published 18 Nov 2026) and Live Table 615; MHCLG homelessness tables April to June 2026 for context",
+  "from": "2026-12-11T17:00:00Z",
+  "until": "2026-12-14T07:00:00Z"
  }
 ]

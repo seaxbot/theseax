@@ -1,48 +1,48 @@
 {
  "_note": "The Weekend (owner's section, 21 Nov 2026): a prominent weekend feature shown on the front page just below the lead, between 'from' and 'until' (UTC), then it hides itself. The feature story is not repeated in the lead slots, News grid or the Only on The Seax row while the section is up. 'tiles' must not repeat facts in the headline. 'checker' mounts the neighbourhood crime checker beside the feature. The newsroom never edits this file. 'more' (owner, 27 Nov 2026: 'we need 3 bits'): two further pieces shown beside the feature, each {id or href, kicker, headline, image, alt, dek, cta}.",
- "from": "2026-12-04T18:00:00Z",
- "until": "2026-12-07T07:00:00Z",
+ "from": "2026-12-11T17:00:00Z",
+ "until": "2026-12-14T07:00:00Z",
  "title": "The Weekend",
  "feature": {
-  "id": "essex-gcse-results-2026-every-school-analysis",
+  "id": "essex-long-term-empty-homes-october-2026-analysis",
   "kicker": "The big read",
-  "headline": "Half of Essex's areas lag England for GCSE results",
-  "image": "/img/people/essex-gcse-2026-exam-hall-wide.jpg",
-  "alt": "Teenagers sitting an exam at rows of desks in a school hall",
-  "dek": "The grammar schools top the national tables, but our analysis of every state secondary's 2026 GCSE results shows a county of two halves. Find your school below.",
+  "headline": "Essex long-term empty homes top 10,000 for first time on record",
+  "image": "/img/people/essex-empty-homes-2026-wide.jpg",
+  "alt": "Line chart of long-term empty homes in Essex each October, falling to 4,469 in 2015 and rising to 10,014 in 2026",
+  "dek": "Our analysis of council tax records shows how many homes are standing empty in every part of Essex, and for how long. Check your area below.",
   "tiles": [
    {
-    "n": "56%",
-    "t": "of Brentwood teenagers got grade 5+ in English and maths",
-    "c": "The best in Essex",
+    "n": "19.7",
+    "t": "long-term empty homes for every 1,000 in Brentwood",
+    "c": "The highest rate in Essex",
     "dir": "up"
    },
    {
-    "n": "31%",
-    "t": "in Tendring",
-    "c": "The lowest, against 46% in England",
+    "n": "+34%",
+    "t": "in Southend in a year",
+    "c": "From 715 to 956, the biggest rise",
+    "dir": "up"
+   },
+   {
+    "n": "241",
+    "t": "homes empty for more than ten years",
+    "c": "Paying extra council tax; 73 in Braintree",
     "dir": "flat"
-   },
-   {
-    "n": "40 of 97",
-    "t": "non-selective schools beat the England average",
-    "c": "Brentwood Ursuline did best",
-    "dir": "up"
    }
   ],
   "cta": "Read the full analysis",
-  "checker": "/data/schools/essex-gcse-2026.json",
-  "checkerType": "schools"
+  "checker": "/data/emptyhomes/essex-2026.json",
+  "checkerType": "emptyhomes"
  },
  "more": [
   {
-   "id": "essex-road-deaths-2025-highest-since-2016-analysis",
+   "id": "essex-gcse-results-2026-every-school-analysis",
    "kicker": "Check your area",
-   "headline": "Check road safety where you live",
-   "image": "/img/people/essex-road-deaths-crash-scene-wide.jpg",
-   "alt": "Police and paramedics at the scene of a crash on a wet main road",
-   "dek": "Our analysis of five years of police records shows where serious crashes happen in your area.",
-   "cta": "Look up your area"
+   "headline": "See how your school did at GCSE",
+   "image": "/img/people/essex-gcse-2026-exam-hall-wide.jpg",
+   "alt": "Teenagers sitting an exam at rows of desks in a school hall",
+   "dek": "Our analysis of every Essex state secondary's 2026 GCSE results. Find your school and compare it with England.",
+   "cta": "Find your school"
   },
   {
    "href": "/whats-on/christmas/",
