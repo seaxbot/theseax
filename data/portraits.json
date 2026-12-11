@@ -4802,5 +4802,23 @@
    }
   ],
   "addedBy": "Owner, 11 Dec 2026: use the Victorian terrace picture for the empty homes analysis; the feature's chart moves below the story"
+ },
+ {
+  "charity": "farleigh-hospice",
+  "ids": [
+   "chelmsford-farleigh-hospice-santa-fun-run-650-raise-25000"
+  ],
+  "name": "Farleigh Hospice",
+  "label": "Logo",
+  "wide": "/img/people/logo-farleigh-hospice-wide.jpg",
+  "og": "/img/people/logo-farleigh-hospice-og.jpg",
+  "creator": "Farleigh Hospice",
+  "provider": "Farleigh Hospice",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.farleighhospice.org",
+  "notMatch": "\\b(dies|died|death|dead|killed|fatal|crash|collision|stabb|shot|murder|manslaughter|jailed|sentenced|court|charged|guilty|arrest|police|fraud|theft|stole|inquest|coroner|abuse|assault)",
+  "addedBy": "photo desk 11 Dec 2026 (owner's rule, 22 Nov 2026: charity stories always use the charity's logo)",
+  "match": "\\bFarleigh[\\s-]Hospice\\b"
  }
 ]
