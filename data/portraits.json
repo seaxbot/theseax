@@ -1,6 +1,36 @@
 [
  {
   "ids": [
+   "c-thurrock-give-a-gift-1000-presents-vulnerable-children-2026"
+  ],
+  "name": "Picture supplied by Thurrock Council",
+  "label": "Picture",
+  "wide": "/img/people/c-thurrock-give-a-gift-1000-presents-vulnerable-children-2026-wide.jpg",
+  "og": "/img/people/c-thurrock-give-a-gift-1000-presents-vulnerable-children-2026-og.jpg",
+  "creator": "Thurrock Council",
+  "provider": "Thurrock Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.thurrock.gov.uk/news/thousands-donated-bring-christmas-cheer-vulnerable-children",
+  "addedBy": "photo desk 11 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
+   "high-laver-ongar-interim-high-court-injunction-planning-enforcement-epping-forest"
+  ],
+  "name": "Picture supplied by Epping Forest District Council",
+  "label": "Picture",
+  "wide": "/img/people/high-laver-ongar-interim-high-court-injunction-planning-enforcement-epping-forest-wide.jpg",
+  "og": "/img/people/high-laver-ongar-interim-high-court-injunction-planning-enforcement-epping-forest-og.jpg",
+  "creator": "Epping Forest District Council",
+  "provider": "Epping Forest District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.eppingforestdc.gov.uk/interim-high-court-injunction-granted/",
+  "addedBy": "photo desk 11 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "chelmsford-alfie-aldridge-27-missing-appeal-grey-mini"
   ],
   "name": "Alfie Aldridge",
