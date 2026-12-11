@@ -48,6 +48,8 @@ Darts did not leave Purfleet straight away. The Tavern hosted the Players Champi
 
 Today the venue mostly runs comedy shows and club nights, with bookings well into 2027. Ally Pally will be packed for the next three weeks, but the modern World Championship's story starts on the A1306.
 
+Picture: the Circus Tavern by David Anstiss, CC BY-SA 2.0, via Wikimedia Commons.
+
 ## Sources
 
 - [Professional Darts Corporation](https://www.pdc.tv/node/6033)
