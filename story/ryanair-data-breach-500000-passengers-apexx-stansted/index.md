@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sta
 
 The personal details of about 500,000 Ryanair passengers have been caught up in a data breach at one of the airline's payment providers, Ryanair said on Friday 11 December.
 
-The airline said names, contact details and booking reference numbers were affected, but no payment information.
+Names, contact details and booking reference numbers were affected, but no payment information, the airline said.
 
 Ryanair is the biggest airline at Stansted, so many Essex travellers are likely to be among its customers. The airline has not said which passengers, bookings or airports are affected.
 
@@ -26,9 +26,9 @@ Ryanair said it had been working with APEXX to understand what happened. APEXX i
 
 ## What Ryanair is doing
 
-The airline said it is notifying all affected customers and putting measures in place to protect their bookings from unauthorised interference. It said it has also told the data protection authorities.
+Ryanair said it is notifying all affected customers and putting measures in place to protect their bookings from unauthorised interference. It has also told the data protection authorities.
 
-Ryanair has not said when the breach happened or how passengers will be contacted. We will update this story as more details emerge.
+It has not said when the breach happened or how passengers will be contacted. We will update this story as more details emerge.
 
 ## Sources
 
