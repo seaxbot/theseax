@@ -6,9 +6,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bre
 
 ## Key points
 
-- Maldon & Tiptree have no game on Saturday
 - All three kick off at 3pm
-- Stanway are 21st, eight points from safety
+- St Albans and Lewes are both on 32 points
+- Stanway beat fourth-placed Dartford a week ago
 
 ## The story
 

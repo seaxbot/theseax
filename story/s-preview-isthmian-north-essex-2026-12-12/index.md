@@ -16,7 +16,7 @@ Nine Essex clubs play in the Isthmian North on Saturday 12 December, all at 3pm.
 
 Concord Rangers (13th) host runaway leaders Cambridge City at Canvey Island, while Canvey Island (15th) go to fifth-placed Newmarket Town. Canvey beat ten-man Lowestoft Town 4-1 on Tuesday.
 
-Grays Athletic (19th) travel to second-placed Redbridge, who beat Canvey 4-0 earlier this month. Brightlingsea Regent (20th) go to AFC Sudbury (18th) in a meeting of two sides near the bottom.
+Grays Athletic (19th) travel to second-placed Redbridge, who beat Canvey 4-0 recently. Brightlingsea Regent (20th) go to AFC Sudbury (18th) in a meeting of two sides near the bottom.
 
 ## Sources
 
