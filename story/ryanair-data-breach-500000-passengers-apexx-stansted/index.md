@@ -1,6 +1,6 @@
 # Ryanair data breach hits personal details of 500,000 passengers
 
-**Names, contact details and booking references were caught up in a breach at a payment firm the airline uses. Ryanair, Stansted's biggest airline, says no card details were taken.**
+**Names, contact details and booking references were caught up in a breach at a payment firm the airline uses. Stansted is Ryanair's biggest base; the airline says no card details were taken.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Stansted Airport, Essex, England. Published: Friday 11 December 2026, 19:28 (UK time). Section: News. Topic: Business.
 
@@ -16,7 +16,7 @@ The personal details of about 500,000 Ryanair passengers have been caught up in 
 
 Names, contact details and booking reference numbers were affected, but no payment information, the airline said.
 
-Ryanair is the biggest airline at Stansted, so many Essex travellers are likely to be among its customers. The airline has not said which passengers, bookings or airports are affected.
+Stansted is Ryanair's biggest base, so many Essex travellers are likely to be among its customers. The airline has not said which passengers, bookings or airports are affected.
 
 ## What happened
 
@@ -36,6 +36,7 @@ It has not said when the breach happened or how passengers will be contacted. We
 - [LBC](https://www.lbc.co.uk/article/half-a-million-ryanair-passengers-affected-by-third-party-data-breach-5HjdpKk_2/)
 - [Reuters via MarketScreener](https://www.marketscreener.com/news/ryanair-says-third-party-data-breach-affected-about-500-000-customers-personal-data-ce7850d9d98ef622)
 - [Aviation24.be](https://aviation24.be/airlines/ryanair/ryanair-informs-500000-passengers-after-third-party-data-breach)
+- [Ryanair on Stansted as its largest base (Cambridge Network)](https://www.cambridgenetwork.co.uk/news/london-stansted-celebrates-25th-anniversary-official-opening)
 
 ---
 Story page: https://theseax.com/story/ryanair-data-breach-500000-passengers-apexx-stansted/
