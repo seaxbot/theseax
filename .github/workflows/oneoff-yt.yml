@@ -1,0 +1,21 @@
+name: One-off YouTube captions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/oneoff-yt.yml", "tools/oneoff/yt_transcript.py"]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q youtube-transcript-api
+      - run: mkdir -p /tmp/out && python3 -u tools/oneoff/yt_transcript.py /tmp/out KykMqczHHl4
+      - if: always()
+        run: |
+          cd /tmp/out && git init -q -b yt-captions && git config user.name seaxbot && git config user.email seaxbot@users.noreply.github.com
+          git add -A && git commit -qm "YouTube captions" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" yt-captions
