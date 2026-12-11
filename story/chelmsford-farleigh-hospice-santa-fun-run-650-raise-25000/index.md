@@ -2,7 +2,7 @@
 
 **About 650 Santas and elves ran, jogged and walked round Central Park. The money pays for hospice care across mid Essex.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 11 December 2026, 13:26 (UK time). Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 11 December 2026, 13:26 (UK time). Section: News. Topic: Charity.
 
 ## Key points
 
