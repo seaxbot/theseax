@@ -16,7 +16,7 @@ Much of Essex is in for a sharp frost tonight, with temperatures falling as low 
 
 The Met Office says skies will stay partly cloudy and dry through Friday evening, with long clear spells overnight. Winds will be light, so frost will form across many areas away from the coast.
 
-By 6.30pm it was already down to 2C in Chelmsford, where it felt more like -2C. At the same time it was 3C in Southend and Clacton and 2C in Braintree, the Met Office said.
+The Met Office forecast that it would already be down to 3C in Southend and Clacton, and 2C in Braintree, by 7pm. In Chelmsford it was 2C at about 5.30pm but felt more like -2C, according to Open-Meteo.
 
 ## What to expect
 
