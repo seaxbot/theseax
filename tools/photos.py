@@ -275,12 +275,12 @@ def commons_file(name):
                  "foreign_landing_url": ii.get("descriptionurl") or "", "source": "Wikimedia Commons", "kind": "commons"}]
     return []
 
-def save_image(url, path):
+def save_image(url, path, min_w=700):
     from PIL import Image, ImageFile
     ImageFile.LOAD_TRUNCATED_IMAGES = True
     data = get(url, binary=True)
     im = Image.open(io.BytesIO(data)).convert("RGB")
-    if im.width < 700:
+    if im.width < min_w:
         raise ValueError("too small")
     if im.width > 1200:
         im = im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS)
@@ -327,7 +327,8 @@ def main():
             break
         n += 1
         cands = []
-        if kw.startswith("File:"):  # the owner pinned one exact Wikimedia Commons file to this story
+        pinned = kw.startswith("File:")
+        if pinned:  # the owner pinned one exact Wikimedia Commons file to this story
             try:
                 cands = [dict(r, _kw=kw[5:]) for r in commons_file(kw)]
             except Exception as e:
@@ -349,7 +350,8 @@ def main():
             time.sleep(1.2)
         for r in cands:
             try:
-                w, h = save_image(r["url"], os.path.join(ROOT, "img", "stock", f"{sid}.jpg"))
+                # owner, 11 Dec 2026: an owner-pinned file is accepted down to 600px wide (many geograph files are 640px)
+                w, h = save_image(r["url"], os.path.join(ROOT, "img", "stock", f"{sid}.jpg"), 600 if pinned else 700)
             except Exception as e:
                 print(f"  image failed {r.get('url', '')[:80]}: {e}"); continue
             lic = (r.get("license") or "").lower()
