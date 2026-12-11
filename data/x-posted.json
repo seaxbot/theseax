@@ -2196,6 +2196,14 @@
    "at": "2026-12-11T09:22:58Z",
    "update": false,
    "buffer": "6b1bc0f21b2fd3a98abad033"
+  },
+  {
+   "id": "a12-northbound-closed-j16-j17-galleywood-howe-green-van-lorry-crash",
+   "kind": "update",
+   "headline": "A12 northbound reopens near Chelmsford after serious crash",
+   "at": "2026-12-11T09:49:56Z",
+   "update": true,
+   "buffer": "6b1bc744fed779e3434b6abd"
   }
  ]
 }
