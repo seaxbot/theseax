@@ -849,7 +849,7 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 @media (prefers-reduced-motion:reduce){.wk-cup .st{animation:none;opacity:.8}}
 .wk-three{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:stretch;position:relative}
 .wk-three.solo{grid-template-columns:1fr}
-.wk-more{display:grid;grid-template-rows:1fr 1fr;gap:22px}
+.wk-more{display:grid;grid-auto-rows:1fr;gap:22px}
 .wk-more a{display:flex;flex-direction:column;background:#fff;border-radius:10px;overflow:hidden;color:var(--ink);text-decoration:none;box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
 .wk-more .wk-img img{aspect-ratio:16/8;object-fit:cover}
 .wk-more .wk-mtext{padding:14px 18px 18px;display:flex;flex-direction:column;flex:1}
@@ -5406,8 +5406,8 @@ function renderWeekend(){
   const ckCls = f.checkerType === "emptyhomes" ? "seax-elookup" : f.checkerType === "schools" ? "seax-slookup" : f.checkerType === "roads" ? "seax-rlookup" : f.checkerType === "hygiene" ? "seax-hlookup" : f.checkerType === "price" ? "seax-plookup" : "seax-lookup";
   const checker = f.checker && /^\/data\//.test(f.checker) ? `<div class="wk-below"><div class="${ckCls}" data-src="${esc(f.checker)}"></div></div>` : "";
   /* the checker is joined to the bottom of the big read as one card (owner, 27 Nov 2026: "link the story and the selector") */
-  /* "more": two further pieces beside the big read (owner, 27 Nov 2026: "we need 3 bits"). Each is a story id or a page address. */
-  const more = (WK.more||[]).slice(0,2).map((m, i) => { const ms = m.id && typeof ED !== "undefined" && ED && (ED.stories||[]).find(x => x && x.id === m.id) || null;
+  /* "more": two further pieces beside the big read (owner, 27 Nov 2026: "we need 3 bits"); up to three when the owner wants a bigger section (11 Dec 2026). Each is a story id or a page address. */
+  const more = (WK.more||[]).slice(0,3).map((m, i) => { const ms = m.id && typeof ED !== "undefined" && ED && (ED.stories||[]).find(x => x && x.id === m.id) || null;
     const mh = m.headline || (ms && ms.headline); if(!mh) return "";
     const mhref = m.href || (ms ? storyHref(ms) : "/story/" + encodeURIComponent(m.id) + "/");
     return `<a href="${esc(mhref)}">${m.image ? `<div class="wk-img"><img src="${esc(m.image)}" alt="${esc(m.alt || "")}" width="1200" height="600" loading="lazy"></div>` : ""}<div class="wk-mtext"><span class="wk-kick">${esc(m.kicker || "Also this weekend")}</span><h3>${esc(mh)}</h3>${m.dek ? `<p>${esc(m.dek)}</p>` : ""}<span class="wk-link">${esc(m.cta || "Read more")} →</span></div></a>`; }).join("");

@@ -68,7 +68,7 @@ Edit data/weekend.json: "from" this Friday 17:00 UK (in UTC), "until" Monday 07:
 
 THREE PIECES (owner, 27 Nov 2026: "the weekend section needs a refresh... I think we need 3 bits"; he also disliked the
 old strap "Our own analysis to take your time over" as odd phrasing). The section now shows the big read with two
-smaller pieces beside it, numbered 1 to 3, and the look-up below. Always set "more" to exactly two entries, each
+smaller pieces beside it, numbered 1 to 3, and the look-up below. Always set "more" to two entries (the owner may ask for a third, as on 11 Dec 2026: "it's ok to make this section a bit bigger"; the page shows up to three), each
 {"id" (a live story) or "href" (a page on the site), "kicker", "headline", "image", "alt", "dek", "cta"}:
 - piece 2, something to check or explore: another Seax Analysis or Seax Investigates story from the last two weeks that
   has a look-up or charts and is still current (kicker "Check your area" or similar);
