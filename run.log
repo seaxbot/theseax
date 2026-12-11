@@ -1,0 +1,56 @@
+food ok
+contracts ok
+petitions ok
+prices ok
+crime ok
+insolvency: total 119 first entry keys ['author', 'category', 'content', 'f:familyName', 'f:name', 'f:notice-code', 'f:status', 'geo:Point', 'id', 'link', 'published', 'title', 'updated']
+{"id": "https://www.thegazette.co.uk/id/notice/5270979", "f:status": "published", "f:notice-code": "2503", "f:name": "Jemma", "f:familyName": "Raymond", "title": "Patrick Gallagher", "link": [{"@href": "https://www.thegazette.co.uk/id/notice/5270979", "@rel": "self"}, {"@href": "https://www.thegazette.co.uk/notice/5270979"}, {"@href": "https://www.thegazette.co.uk/notice/5270979/data.ttl", "@rel": "alternate", "@title": "TURTLE", "@type": "text/turtle"}, {"@href": "https://www.thegazette.co.uk/notice/5270979/data.jsonld", "@rel": "alternate", "@title": "JSON-LD", "@type": "application/json"}, {"@href": "https://www.thegazette.co.uk/notice/5270979/data.rdf", "@rel": "alternate", "@title": "RDF/XML", "@type": "application/rdf+xml"}, {"@href": "https://www.thegazette.co.uk/notice/5270979/data.ttl?view=linked-data", "@rel": "alternate", "@title": "TURTLE", "@type": "text/turtle"}, {"@href": "https://www.thegazette.co.uk/notice/5270979/data.json?view=linked-data", "@rel": "alternate", "@title": "JSON-SIMPLE", "@type": "application/json"}, {"@href": "https://www.thegazette.co.uk/notice/5270979/data.rdfjson?view=linked-data", "@rel": "alternate", "@title": "JSON-RDF", "@type": "application/rdf+json"}, {"@href": "https://www.thegazette.co.uk/notice/5270979/data.rdf?view=linked-data", "@rel": "alternate", "@title": "RDF/XML", "@type": "application/rdf+xml"}, {"@href": "https://www.thegazette.co.uk/notice/5270979/data.xml?view=linked-data", "@rel": "alternate", "@title": "XML", "@type"
+insolvency ok
+elections: count 5817 first item keys ['by_election_reason', 'cancellation_reason', 'cancelled', 'children', 'created', 'current', 'division', 'elected_role', 'election_id', 'election_subtype', 'election_title', 'election_type', 'group', 'identifier_type', 'metadata', 'modified', 'organisation', 'poll_open_date', 'replaced_by', 'replaces', 'requires_voter_id', 'seats_contested', 'tags', 'timetable', 'voting_system']
+elections: sample {"election_id": "local.aberdeen-city.airyhallbroomhillgarthdee.2027-05-06", "election_title": "Aberdeen City local election Airyhall/Broomhill/Garthdee", "poll_open_date": "2027-05-06", "timetable": {"notice_of_election_deadline": "2027-03-24", "close_of_nominations": "2027-04-02", "sopn_publish_deadline": "2027-04-05", "registration_deadline": "2027-04-19", "postal_vote_application_deadline": "2027-04-20", "proxy_vote_application_deadline": "2027-04-27", "vac_application_deadline": null, "replacement_pack_start_date": "2027-04-29"}, "election_type": {"name": "Local elections", "election_type": "local"}, "election_subtype": null, "organisation": {"official_identifier": "ABE", "organisation_t
+elections ok
+THE SEAX DATA DESK  |  collected Friday 11 December 2026, 21:22 UTC
+Official open data, worked out for Essex. Leads for the newsroom: read ops/newsroom.md (DATA DESK) before writing.
+
+== FOOD HYGIENE (Food Standards Agency) ==
+  Ratings of 0 or 1 first seen by the desk in the last 40 hours (inspected in the last 45 days): 3
+  - RATING 0 | Sonali Indian Takeaway | Takeaway/sandwich shop | Sonali Indian Take Away, 22 East Hill, Colchester, Essex CO1 2QX | Colchester | inspected 5 November 2026 | https://ratings.food.gov.uk/business/1827167
+  - RATING 1 | Bosworths Family Butchers | Retailers - other | 8A Church Hill, Loughton, Essex IG10 1LA | Epping Forest | inspected 11 November 2026 | https://ratings.food.gov.uk/business/668800
+  - RATING 1 | Shikha Indian Takeaway | Caring Premises | 3 Evelyn House, 164 Queens Road, Buckhurst Hill, Essex IG9 5BD | Epping Forest | inspected 11 November 2026 | https://ratings.food.gov.uk/business/589439
+  Share of rated premises with a rating of 0, 1 or 2, by council (highest first):
+  - Rochford: 4.8% (was 4.4% on 20 November 2026) | zero-rated 4, one-rated 15, two-rated 8 of 565 rated | rated 5: 83.4%
+  - Tendring: 3.9% (was 4.2% on 20 November 2026) | zero-rated 4, one-rated 20, two-rated 23 of 1194 rated | rated 5: 66.7%
+  - Southend-On-Sea: 3.2% | zero-rated 2, one-rated 11, two-rated 30 of 1365 rated | rated 5: 71.4%
+  - Basildon: 2.7% (was 2.8% on 20 November 2026) | zero-rated 2, one-rated 18, two-rated 13 of 1225 rated | rated 5: 81.4%
+  - Thurrock: 2.5% (was 2.4% on 20 November 2026) | zero-rated 0, one-rated 15, two-rated 15 of 1190 rated | rated 5: 73.4%
+  - Epping Forest: 2.3% (was 2.1% on 20 November 2026) | zero-rated 0, one-rated 16, two-rated 6 of 938 rated | rated 5: 85.1%
+  - Braintree: 1.4% | zero-rated 0, one-rated 8, two-rated 8 of 1183 rated | rated 5: 85.5%
+  - Uttlesford: 1.4% (was 1.1% on 20 November 2026) | zero-rated 0, one-rated 5, two-rated 4 of 655 rated | rated 5: 89.2%
+  - Brentwood: 1.2% | zero-rated 0, one-rated 7, two-rated 1 of 692 rated | rated 5: 82.5%
+  - Chelmsford: 1.0% | zero-rated 0, one-rated 8, two-rated 6 of 1460 rated | rated 5: 91.9%
+  - Harlow: 1.0% (was 0.6% on 20 November 2026) | zero-rated 0, one-rated 4, two-rated 2 of 622 rated | rated 5: 82.0%
+  - Maldon: 1.0% | zero-rated 2, one-rated 2, two-rated 2 of 598 rated | rated 5: 89.0%
+  - Castle Point: 0.8% | zero-rated 0, one-rated 3, two-rated 1 of 501 rated | rated 5: 92.8%
+  - Colchester: 0.8% (was 0.9% on 20 November 2026) | zero-rated 3, one-rated 5, two-rated 3 of 1463 rated | rated 5: 91.4%
+
+== CONTRACT AWARDS (Find a Tender and Contracts Finder, last 8 days) ==
+  New awards by Essex public bodies or for work in Essex: 4 (from 1344 UK award notices scanned)
+  - £6,200,000 | ESSEX COUNTY COUNCIL | CO0298 Communications and Marketing Framework 2 | to Big Wave PR Limited, Blue Tiger Marketing Ltd, ETC Communications Ltd, FOUR COMMUNICATIONS LIMITED, Genesis PR Limited, Jellyfielder Studios Ltd | awarded 23 August 2024 | runs 2026-09-09 to 2028-09-08 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/7dbc0693-53c2-47ad-be58-4e1db5c70f9e-924261
+  - £700,484 | Braintree District Council | Finance System | to OneAdvanced Limited | awarded 29 November 2026 | runs 2026-11-30 to 2031-11-29 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/05dc9959-4069-4154-97f7-b5df45b095d5-923847
+  - £44,675 | The Princess Alexandra Hospital NHS Trust | PAHT - RIBA 1 Feasibility Works | to Castons Consulting Limited | awarded 20 November 2026 | runs 2026-11-03 to 2027-03-31 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/c61d2593-2ece-4900-83be-b713dd5989a5-924202
+  - value not given | London Borough of Camden | Grays Inn Road project | to Single Homeless Project | awarded 10 December 2026 | Find a Tender | https://www.find-tender.service.gov.uk/Notice/117192-2026
+
+== PARLIAMENT PETITIONS (the 25 biggest open petitions) ==
+  Essex signs these far MORE than the typical UK constituency (ratio = median Essex seat / median UK seat):
+  - x3.43 | Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations | Essex 4,139 of 66,034 signatures | top: Clacton 539 (UK rank 8 of 650) | https://petition.parliament.uk/petitions/781048
+  - x2.23 | Permanent driving ban on intoxicated drivers guilty of causing death | Essex 2,278 of 87,037 signatures | top: Chelmsford 298 (UK rank 77 of 650) | https://petition.parliament.uk/petitions/771401
+  - x1.76 | Launch a public inquiry into the regulation of animal experimentation | Essex 2,688 of 60,371 signatures | top: Clacton 240 (UK rank 5 of 650) | https://petition.parliament.uk/petitions/778680
+  - x1.5 | Make catapult attacks against animals a standalone criminal offence | Essex 3,419 of 90,430 signatures | top: Rayleigh and Wickford 268 (UK rank 24 of 650) | https://petition.parliament.uk/petitions/777710
+  - x1.41 | Stop using public money to fund animal experiments | Essex 1,352 of 36,305 signatures | top: Maldon 100 (UK rank 10 of 650) | https://petition.parliament.uk/petitions/783326
+  - x1.37 | Require asylum seekers & foreign criminals to be detained on remote UK islands | Essex 1,485 of 36,589 signatures | top: Braintree 169 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/778453
+  - x1.29 | Launch a public inquiry into illegal migration in the UK | Essex 3,727 of 99,201 signatures | top: Clacton 300 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/773633
+  - x1.27 | General election now – and always call one if a PM is replaced | Essex 1,257 of 32,522 signatures | top: Clacton 131 (UK rank 1 of 650) | https://petition.parliament.uk/petitions/771833
+  Essex signs these far LESS:
+  Most new Essex signatures since the last run:
+  - +220 | Hold a UK-wide public consultation before further expansion of AI data centres | https://petition.parliament.uk/petitions/783905
+  - +127 | End the religious slaughter exemption and require ir
