@@ -2,33 +2,39 @@
 
 **Amanda Anglish told police twice that he was breaching a restraining order. No action was taken, and days later he tried to kill her.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 11 December 2026, 17:15 (UK time). Updated: Friday 11 December 2026, 17:35. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 11 December 2026, 17:15 (UK time). Updated: Friday 11 December 2026, 17:32. Section: News. Topic: Police.
 
 ## Key points
 
-- An acting sergeant and a trainee sergeant are under investigation for potential misconduct
+- The officers are an acting sergeant and a trainee sergeant
 - She gave police two statements about the breaches, the BBC reported
 - Disciplinary proceedings will not necessarily follow, the IOPC says
 
 ## The story
 
-Two Essex Police officers are under investigation over how reports that Mark May was breaching a restraining order were handled in the weeks before he tried to murder his former partner in Chelmsford.
+Two Essex Police officers are being investigated over how they dealt with a woman's warnings that her ex-partner was breaking a court order to stay away from her. Days later, he tried to kill her.
 
-In a statement, the Independent Office for Police Conduct (IOPC) confirmed that an acting police sergeant and a trainee police sergeant have been served notices that they are being investigated for potential misconduct.
+Amanda Anglish gave Essex Police two statements saying Mark May was repeatedly breaching a restraining order, the BBC reported. No action was taken, it said. On 6 June, May attacked her with an angle grinder outside her flat in Chelmsford.
 
-The IOPC said this relates to alleged failures to adequately supervise, oversee, direct and make decisions about the reported breaches. The notices were served in August.
+The two officers are an acting sergeant and a trainee sergeant. The police watchdog, the Independent Office for Police Conduct (IOPC), is looking at whether they did enough to protect her and to find and arrest May.
 
-Amanda Anglish gave Essex Police two statements saying May was repeatedly breaching the order, the BBC reported. No action was taken, it said, and days later he attacked her outside her flat.
+## The IOPC's statement in full
 
-## What the watchdog is examining
+The IOPC gave The Seax this statement:
 
-The IOPC began its investigation in June, after Essex Police made a mandatory conduct referral.
+"We can confirm that two Essex Police officers are being investigated as part of our ongoing investigation into the handling of reports of breaches of a restraining order by Mark May.
 
-It is looking at how the force handled breaches of the restraining order reported between 6 May and 6 June 2026. It is also examining whether the risk to Ms Anglish was properly assessed, managed and safeguarded, including what was done to find and arrest May.
+"An acting police sergeant and a trainee police sergeant have been served notices that they are being investigated for potential misconduct over alleged failures to adequately supervise, oversee, direct and make decisions in relation to the reported breaches.
 
-Investigators are also looking at how far supervisors oversaw, directed and made decisions in the investigations into the breaches.
+"The notices were served in August.
 
-The IOPC stressed that serving the notices does not mean disciplinary proceedings will necessarily follow. It will decide that when its investigation ends, and said all parties are being kept informed.
+"We began an investigation in June following Essex's mandatory conduct referral.
+
+"Our investigation includes looking at Essex Police's handling of reported restraining order breaches reported between 6 May 2026 and 6 June 2026; whether the risk to the victim was appropriately assessed, managed and safeguarded, including actions taken to locate and arrest Mr May; and the nature and extent of supervisory oversight, direction and decision-making in relation to the investigations.
+
+"The serving of notices does not mean that disciplinary proceedings will necessarily take place. On conclusion of our investigation, we will decide whether disciplinary proceedings should follow.
+
+"All parties are being kept informed of developments in the investigation."
 
 ## What the police say
 
@@ -62,7 +68,7 @@ Anyone affected by domestic abuse can call the free 24-hour National Domestic Ab
 
 ## Sources
 
-- [Independent Office for Police Conduct](https://www.policeconduct.gov.uk/)
+- [Independent Office for Police Conduct (statement to The Seax)](https://www.policeconduct.gov.uk/)
 - [BBC News: trial report](https://www.bbc.co.uk/news/articles/cjwy5rd6d0yno)
 - [BBC News: May admits attempted murder](https://www.bbc.co.uk/news/articles/cm752xg995dwo)
 - [Essex Police, June 2026](https://www.essex.police.uk/news/essex/news/news/2026/june/chelmsford-attempted-murder-investigation/)
