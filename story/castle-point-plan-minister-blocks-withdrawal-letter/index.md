@@ -1,6 +1,6 @@
 # Castle Point councillors face three options on Green Belt homes
 
-**Castle Point Borough Council has published a report on how to answer planning inspectors who want more homes on Green Belt land.**
+**Castle Point councillors must decide how to answer inspectors who want more homes on Green Belt land.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Benfleet, Castle Point, Essex, England. Published: Monday 7 December 2026, 21:50 (UK time). Updated: Friday 11 December 2026, 21:48. Section: News. Topic: Politics.
 
