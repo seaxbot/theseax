@@ -2,7 +2,7 @@
  "_note": "The Weekend (owner's section, 21 Nov 2026): a prominent weekend feature shown on the front page just below the lead, between 'from' and 'until' (UTC), then it hides itself. The feature story is not repeated in the lead slots, News grid or the Only on The Seax row while the section is up. 'tiles' must not repeat facts in the headline. 'checker' mounts the neighbourhood crime checker beside the feature. The newsroom never edits this file. 'more' (owner, 27 Nov 2026: 'we need 3 bits'): two further pieces shown beside the feature, each {id or href, kicker, headline, image, alt, dek, cta}.",
  "from": "2026-12-11T17:00:00Z",
  "until": "2026-12-14T07:00:00Z",
- "title": "The Weekend",
+ "title": "The Weekend: the full story",
  "feature": {
   "id": "essex-long-term-empty-homes-october-2026-analysis",
   "kicker": "The big read",
@@ -39,8 +39,8 @@
    "href": "/news/basildon-council-takeover/",
    "kicker": "Special report",
    "headline": "Basildon Council in crisis: what it means for you",
-   "image": "/img/people/basildon-fourth-uk-retail-displacement-index-empty-shops-eastgate-wide.jpg",
-   "alt": "Shoppers in Eastgate Shopping Centre, Basildon",
+   "image": "/img/people/weekend-basildon-centre-council-offices-wide.jpg",
+   "alt": "The Basildon Centre, Basildon Council's offices. Photo: Richard Kelly, CC BY-SA 4.0, via Wikimedia Commons",
    "dek": "Ministers want to send commissioners in. Our special report explains the money, what changes for residents and how Basildon compares.",
    "cta": "Read the special report"
   },
