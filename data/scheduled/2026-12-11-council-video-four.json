@@ -1,0 +1,222 @@
+{
+ "publishAt": "2026-12-11T05:30:00Z",
+ "note": "Owner's request, Thu 10 Dec 2026 23:43: put all four council video leads live from 05:30 with relevant pictures, triple checked. Checked against council papers (Thurrock agency report and appendices s55792/s55801/s55802/s55803, Tilbury call-in s55616 and Appendix 4 s55621), the YouTube captions read directly (Colchester Scrutiny 8 Dec, Chelmsford Full Council 9 Dec), opencouncil.network meeting write-ups, the Community360 administrators' notice and the Charity Commission register. No Newsquest or Reach source used.",
+ "items": [
+  {
+   "section": "stories",
+   "desk": "owner",
+   "researched": true,
+   "original": true,
+   "id": "thurrock-council-agency-staff-bill-16m-top-day-rate-bin-rounds",
+   "tag": "Politics",
+   "icon": "council",
+   "areas": [
+    "south"
+   ],
+   "place": "Grays",
+   "weight": 7,
+   "headline": "Thurrock Council's agency staff bill reached £16.2m last year",
+   "summary": "The top agency day rate is £1,172.87. One worker has been on the bin rounds through an agency since March 2021.",
+   "points": [
+    "208 agency staff out of 2,355 posts",
+    "21 agency workers have been in place two years or more",
+    "Councillors want a plan with targets to cut agency use"
+   ],
+   "body": [
+    "Thurrock Council spent £16.2m on agency staff in 2025/26 and expects to spend about £15.6m this year, a report to councillors shows.",
+    "The council had 208 agency workers out of 2,355 posts on 24 November, according to the report to the Corporate Overview and Scrutiny Committee on Thursday 3 December. About half work in the Place directorate, which runs services such as bin collections, street cleaning and grounds maintenance.",
+    "A list of placements published with the report shows 33 roles charged at more than £500 a day. The highest, a management post in the Place directorate that started in August, is charged at £1,172.87 a day. A legal services role filled through an agency since December 2021 costs £1,025.97 a day.",
+    "Some agency workers have been in place for years. One on waste collection started in March 2021, five and three quarter years ago, and a street cleaner started in May 2021. In all, 21 agency workers have been in place for two years or more, and 59 for at least a year.",
+    "The report says agency costs are mostly paid from the budgets of the vacant posts they cover, but that overall they now cost more than employing permanent staff in those posts. The council has committed to cutting agency spending by £460,000 and has removed 261 obsolete vacant positions from its staffing list.",
+    "Most agency staff are supplied through Matrix, which acts as a broker between the council and recruitment agencies. Cabinet extended its contract by a year in September, with a new procurement due within 12 months. Cllr Alex Anderson, the cabinet member responsible, told the committee the council could not renegotiate Matrix's fees outside procurement law.",
+    "Thurrock says it is harder to recruit because it competes with London councils on pay, and because of uncertainty over local government reorganisation. Its agency headcount fell from 227 in October 2025 to 198 in November 2026.",
+    "The committee asked for quarterly reports, a plan with percentage targets to reduce agency staffing, a review of everyone engaged for more than a year, and a copy of the Matrix contract. Officers said they would consider recruiting permanent staff after six months of an agency placement rather than 12."
+   ],
+   "source": "Thurrock Council",
+   "url": "https://democracy.thurrock.gov.uk/documents/s55792/Management%20of%20Agency%20Workers.pdf",
+   "also": [
+    {
+     "name": "Thurrock Council: agency workers over £500 a day",
+     "url": "https://democracy.thurrock.gov.uk/documents/s55801/x.pdf"
+    },
+    {
+     "name": "Thurrock Council: longest agency placements",
+     "url": "https://democracy.thurrock.gov.uk/documents/s55802/x.pdf"
+    },
+    {
+     "name": "Thurrock Council: meeting recording, 3 December",
+     "url": "https://www.youtube.com/watch?v=FQZA6LKPwYY"
+    }
+   ],
+   "verified": {
+    "at": "2026-12-11T00:00:19Z",
+    "sig": "50c5db28fd2891c8",
+    "checks": {
+     "figures": "Every figure read from the council's own report and appendices (s55792 Management of Agency Workers: £16.2m 2025/26, £15.6m projected, 208 of 2,355 posts, 227 to 198, 261 obsolete posts, £460,000 target; s55801 over £500/day list: 33 roles counted one by one, top £1,172.87 Place directorate management from 21 Aug 2026, legal £1,025.97 from 8 Dec 2021; s55802/s55803 length profile: waste collection from 1 Mar 2021 = 5.75 years, street cleansing area 1 from 24 May 2021 = 5.52 years, 21 at 2+ years, 59 at 1+ year; Place 99 = 50.8%). Corrected the video lead, which called 5.75 years an average: it is the longest single placement.",
+     "independent": "Three sources agree: the council report and appendices, the Open Council Network write-up of the meeting (spend, headcount, top rate, Matrix, recommendations, six-month review) and the council video desk's caption notes. Cllr Anderson's Matrix fees line appears in both the write-up and captions.",
+     "readback": "Read as a reader: no named agency worker, all anonymised as in the council papers; nothing implies wrongdoing by individuals; council's reasons for using agency staff included. No Newsquest or Reach source. House style checked."
+    }
+   }
+  },
+  {
+   "section": "stories",
+   "desk": "owner",
+   "researched": true,
+   "original": true,
+   "id": "tilbury-23-acres-green-belt-sale-call-in-rejected-statera",
+   "tag": "Politics",
+   "icon": "council",
+   "areas": [
+    "south"
+   ],
+   "place": "North View Avenue, Tilbury",
+   "weight": 7,
+   "showMap": true,
+   "headline": "Tilbury green belt land can go up for sale after challenge fails",
+   "summary": "Councillors rejected a call-in over 23 acres north of North View Avenue. Any sale must still come back to cabinet.",
+   "points": [
+    "The land is in the green belt and flood zone 3",
+    "A petition against the sale reached 636 names",
+    "Energy firm Statera held early talks about a wider data centre plan"
+   ],
+   "body": [
+    "Thurrock Council can now test the market for about 23 acres of council-owned green belt land in Tilbury, after a challenge to the decision failed.",
+    "Cabinet declared the land, north-west of North View Avenue and north of Leicester Road, surplus on 14 October and agreed in principle to sell it to raise money for the council's financial recovery. Ward councillor Bailey Scott called the decision in, and on Thursday 3 December the Corporate Overview and Scrutiny Committee rejected the call-in, so the decision stands.",
+    "The land is in the Metropolitan Green Belt, Flood Zone 3 and an Environment Agency water storage area. Many residents know it as St Chad's Fields. In the call-in, Cllr Scott raised those constraints and the cumulative loss of open land around Tilbury, alongside the Lower Thames Crossing and new housing at Biggin Lane and Chadwell Hill.",
+    "Cllr Scott also asked about earlier data centre proposals. In papers for the meeting, the council confirmed that officers had held informal, exploratory talks with Statera Energy about its wider plans for the area. It said the land fell within an area Statera looked at in an earlier data centre screening exercise, but that no agreement, option or exclusivity had been granted and there is no preferred buyer.",
+    "A petition against the sale had 356 signatures when the call-in was lodged in October and 636 by the night of the meeting.",
+    "The council says the decision does not change the land's green belt status, allocate it for development or grant planning permission. Detailed flood, drainage and ecology checks have not been done because there is no development scheme. Any sale, including the buyer and the price, must go back to cabinet for approval before a contract is signed."
+   ],
+   "source": "Thurrock Council",
+   "url": "https://democracy.thurrock.gov.uk/documents/s55616/Call-in%20to%20Cabinet%20Decision%20Proposed%20Disposal%20of%20Land%20North%20of%20North%20View%20Avenue%20and%20Leicester%20Road.pdf",
+   "also": [
+    {
+     "name": "Thurrock Council: supplementary information, Appendix 4",
+     "url": "https://democracy.thurrock.gov.uk/documents/s55621/Appendix%204.%20Supplementary%20information%20for%20North%20View%20Avenue%20Tilbury.pdf"
+    },
+    {
+     "name": "Change.org petition",
+     "url": "https://www.change.org/p/stop-the-sale-of-our-local-green-space-of-23-acres-in-tilbury"
+    },
+    {
+     "name": "Thurrock Council: meeting recording, 3 December",
+     "url": "https://www.youtube.com/watch?v=FQZA6LKPwYY"
+    }
+   ],
+   "verified": {
+    "at": "2026-12-11T00:00:19Z",
+    "sig": "cf630b4a473cdfb7",
+    "checks": {
+     "figures": "23 acres, designations (Metropolitan Green Belt, Flood Zone 3, EA water storage area), 14 October cabinet decision, 16 October call-in by Cllr Bailey Scott, 356 signatures at call-in, Statera Energy talks all read from the call-in report s55616 and Appendix 4 s55621. 636 signatures from the Open Council Network write-up and the caption notes.",
+     "independent": "Council call-in report and officers' Appendix 4, Open Council Network write-up of the 3 December meeting (call-in rejected, Statera, 636), and the Change.org petition page (St Chad's Fields, 23 acres). Video desk captions agree.",
+     "readback": "Read as a reader: says the land can be marketed, not that it has been sold; council's position (no buyer, no development approved, returns to cabinet) given in full. Horse owners' claims left out for legal care. Map used, as no Commons picture shows the exact land."
+    }
+   }
+  },
+  {
+   "section": "stories",
+   "desk": "owner",
+   "researched": true,
+   "original": true,
+   "id": "colchester-council-budget-gap-means-jobs-reserves-warning",
+   "followUp": "colchester-council-4-6m-budget-gap-2027-28-cabinet-2-december",
+   "newAngle": "At the Scrutiny Panel on 8 December the chief executive said the gap means jobs, and the resources portfolio holder warned reserves could run out.",
+   "tag": "Politics",
+   "icon": "council",
+   "areas": [
+    "colchester"
+   ],
+   "place": "Colchester Town Hall",
+   "weight": 7,
+   "headline": "Colchester budget gap 'means jobs', council chief executive warns",
+   "summary": "Colchester City Council faces a £4.6m gap next year. Its resources chief fears reserves could run out \"fairly shortly\".",
+   "points": [
+    "Homelessness costs make up about £4m of the gap",
+    "Council housing income covers only 36% of its interest",
+    "Reorganisation work has cost the council £364,000"
+   ],
+   "body": [
+    "Colchester City Council's budget gap will mean job losses, its chief executive has told councillors, as the cabinet member in charge of its money warned that its reserves could soon run out.",
+    "The council faces an emerging gap of £4.6m in 2027/28, rising to £10.6m by 2031/32, and expects to overspend by £1.8m this year, the Scrutiny Panel heard on Tuesday 8 December.",
+    "Homelessness and temporary accommodation make up about £4m of the gap, as more households are placed in costly bed and breakfast rooms. Closing Leisure World for repairs will cost about £1.2m in lost income. Essex County Council stopped paying recycling credits for food and garden waste on 1 June, which costs Colchester £480,000 this year and about £600,000 a year after that.",
+    "The chief executive told the panel that large numbers of staff had joined a webinar about the budget the week before. \"It means jobs and we can't start talking about job cuts until we've done appropriate consultation with staff.\"",
+    "Cllr William Sunnucks, portfolio holder for resources, said the council was using its reserves this year and next. \"I'm worried that we're going to run out fairly shortly in the future,\" he said. He wants council housing income to cover its interest bill within five years. \"At the moment, it's only covering 36% of our interest, which I think is an alarming figure.\"",
+    "He also told the panel the council had leased a fleet of waste vehicles and \"sort of forgot to put the lease costs into the budget\".",
+    "Cllr Sunnucks said Tendring and Braintree spend \"massively less\" on temporary accommodation than Colchester, and the housing portfolio holder wants to know why. An external review of housing and temporary accommodation found some good practice but raised concerns about performance.",
+    "Officers said the council's own extra costs on local government reorganisation, including staff time and its business case, came to £364,000.",
+    "Councillors will get a confidential briefing on savings before Christmas, and the panel's meeting on 19 January will be given over to the budget. The council's budget consultation closes at 9am on Monday 14 December."
+   ],
+   "source": "Colchester City Council",
+   "url": "https://www.youtube.com/watch?v=vgB0YOlhaz4",
+   "also": [
+    {
+     "name": "Colchester City Council: budget consultation",
+     "url": "https://www.new.colchester.gov.uk/"
+    },
+    {
+     "name": "Open Council Network: Scrutiny Panel, 8 December",
+     "url": "https://opencouncil.network/meetings/186688"
+    }
+   ],
+   "verified": {
+    "at": "2026-12-11T00:00:19Z",
+    "sig": "e9e14387acbed6f5",
+    "checks": {
+     "figures": "£4.6m, £1.8m overspend at month six, £480,000 and £600,000 recycling credits, £364,000 LGR, 36% interest cover, lease costs line: all read word for word from the YouTube captions of the 8 December Scrutiny Panel (timestamps 9:07, 9:32, 24:49, 25:09, 34:16, 19:18). £10.6m by 2031/32, ~£4m homelessness, ~£1.2m Leisure World and Altair review from the Open Council Network write-up of the report.",
+     "independent": "Captions read directly in the browser, Open Council Network write-up of the meeting and report, and the council's own consultation page for the 14 December closing date. Quotes from chief executive (2:22:04 to 2:22:21) and Cllr Sunnucks (33:11 to 34:23) checked against captions.",
+     "readback": "Read as a reader: says the gap 'means jobs' as the chief executive said, not that cuts are agreed; the emerging, not final, nature of the gap is clear; follow-up of our 26 Nov story. No Newsquest or Reach source."
+    }
+   }
+  },
+  {
+   "section": "stories",
+   "desk": "owner",
+   "researched": true,
+   "original": true,
+   "id": "chelmsford-community-transport-community360-no-replacement",
+   "tag": "Community",
+   "icon": "transport",
+   "areas": [
+    "chelmsford"
+   ],
+   "place": "Chelmsford",
+   "weight": 6,
+   "headline": "Chelmsford community bus and car service still has no replacement",
+   "summary": "The service stopped when charity Community360 went into administration in November. Essex County Council is leading talks on what comes next.",
+   "points": [
+    "Administrators were appointed on 9 November",
+    "It also ran in Colchester and Maldon",
+    "No date has been given for a new service"
+   ],
+   "body": [
+    "People in Chelmsford who cannot use ordinary buses have been left without community transport since the charity that ran it went into administration, and no replacement has been confirmed.",
+    "The service used minibuses with paid and volunteer drivers, plus a volunteer car scheme, for members who could not use normal transport because of disability, vulnerability or where they live. It began as Chelmsford Community Transport, which merged with Colchester-based charity Community360.",
+    "Community360, which had supported community groups for almost 60 years, entered administration on 9 November. Charles Turner and Bradley Parrott of Opus Restructuring & Insolvency were appointed joint administrators, who said its community transport services had ceased or were ceasing. The charity had also taken over community transport schemes in Colchester and Maldon.",
+    "At Chelmsford City Council's full council meeting on Wednesday 9 December, a councillor's question said the closure had hit many vulnerable residents and asked whether the council could help.",
+    "Cllr Natacha Dudley, cabinet member for health and wellbeing, said there is no confirmed replacement provider. Essex County Council, as the social care authority, has prime responsibility and is leading talks on future community transport, she said. Officers have also met a provider that is in discussions with the county about a role in Chelmsford.",
+    "Officers have asked for costings for short-term help with essential journeys while longer-term options are explored, she said. The council is also working with Chelmsford CVS to find the residents and groups most affected, and advising people about help with travel costs the NHS can give in some circumstances."
+   ],
+   "source": "Chelmsford City Council",
+   "url": "https://www.youtube.com/watch?v=hKAyhof5RmM",
+   "also": [
+    {
+     "name": "Opus Restructuring & Insolvency: Community360 administration",
+     "url": "https://opusllp.com/restructuring-insolvency/case-community360-in-administration/"
+    },
+    {
+     "name": "Charity Commission: Community360",
+     "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/3992214/full-print"
+    }
+   ],
+   "verified": {
+    "at": "2026-12-11T00:00:19Z",
+    "sig": "95e3009c45d6af47",
+    "checks": {
+     "figures": "Administration on 9 November with Charles Turner and Bradley Parrott of Opus from the administrators' own notice; transport ceased from the same notice; almost 60 years from Opus and UK Fundraising; Maldon and Colchester schemes from the Charity Commission register; council answer read from Chelmsford Full Council captions (25:19 to 27:54).",
+     "independent": "Administrators' notice (Opus), Charity Commission register, UK Fundraising, Chelmsford City Council's meeting recording, and the council's own cabinet list confirming Cllr Natacha Dudley is cabinet member for health and wellbeing.",
+     "readback": "Read as a reader: no claim about the Charity Commission inquiry repeated; council's and county's positions given as stated; questioner not named because the name was unclear on the recording. No Newsquest or Reach source."
+    }
+   }
+  }
+ ]
+}
