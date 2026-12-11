@@ -7924,6 +7924,14 @@
    "h": "A12 northbound shut near Chelmsford after serious crash",
    "result": "live",
    "note": "Trial 2 Dec; lead (w9, A12 closure, Colchester-bound angle); seen live in group feed"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "a12-northbound-closed-j16-j17-galleywood-howe-green-van-lorry-crash",
+   "t": 1796980675748,
+   "h": "A12 northbound shut near Chelmsford after serious crash",
+   "result": "live",
+   "note": "Trial 2 Dec; lead (w9, A12 closure); seen live in group feed"
   }
  ],
  "joins": [
