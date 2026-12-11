@@ -7778,8 +7778,16 @@
    "s": "chelmsford-community-transport-community360-no-replacement",
    "t": 1796975827317,
    "h": "Chelmsford community bus and car service still has no replacement",
-   "result": "pending",
-   "note": "Trial 2 Dec; submitted to group admins for approval"
+   "result": "live",
+   "note": "Trial 2 Dec; submitted to group admins for approval; approved by admin (notification about 07:58)"
+  },
+  {
+   "g": "grays-discussion-page",
+   "s": "thurrock-council-agency-staff-bill-16m-top-day-rate-bin-rounds",
+   "t": 1796976027269,
+   "h": "Thurrock Council's agency staff bill reached £16.2m last year",
+   "result": "live",
+   "note": "Trial 2 Dec; seen live in group feed"
   }
  ],
  "joins": [
