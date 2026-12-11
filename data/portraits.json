@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "a12-northbound-closed-j16-j17-galleywood-howe-green-van-lorry-crash"
+  ],
+  "name": "Police car blue lights",
+  "label": "Picture",
+  "wide": "/img/topics/bluelights.jpg",
+  "og": "/img/og/bluelights.jpg",
+  "plainCaption": "Library image, not the scene of this story.",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner desk, 11 Dec 2026 (owner's rule: road crash and closure stories show a police photo; the A12 sign card fell back to a map on the story page)"
+ },
+ {
+  "ids": [
    "chelmsford-andrews-place-261-affordable-homes-approved"
   ],
   "name": "Picture supplied by Chelmsford City Council",
