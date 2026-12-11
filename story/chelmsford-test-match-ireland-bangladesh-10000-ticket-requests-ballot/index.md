@@ -6,9 +6,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 ## Key points
 
-- The four-day Test runs from 19 to 22 May 2027
-- Essex members do not need to enter the ballot
-- The ballot closes on 6 January, Cricket Ireland says
+- Ireland v Bangladesh runs from 19 to 22 May 2027
+- Essex members can skip the ballot and buy priority tickets
+- Cricket Ireland says about 3,000 seats will be available each day
 
 ## The story
 
