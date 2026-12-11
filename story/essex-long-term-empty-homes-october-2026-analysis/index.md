@@ -2,7 +2,7 @@
 
 **More homes across Essex have stood empty for over six months than in any year since 2004. Brentwood has the most for its size.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 11 December 2026, 10:21 (UK time). Section: Courts. Topic: Property.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 11 December 2026, 10:21 (UK time). Section: News. Topic: Property.
 
 ## Key points
 
