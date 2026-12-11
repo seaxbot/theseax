@@ -8427,7 +8427,15 @@
    "t": 1797011228559,
    "h": "Police appeal to find missing Chelmsford man Alfie Aldridge, 27",
    "result": "live",
-   "note": "Trial 2 Dec. 11 Dec about 17:53, missing person appeal counts as public safety (allowed any day); first try at 17:43 skipped because the story page was not yet deployed and the preview had no picture; re-scraped in the Sharing Debugger; seen in Published."
+   "note": "Trial 2 Dec. 11 Dec about 17:47, missing person appeal counts as public safety (allowed any day); first try at 17:43 skipped because the story page was not yet deployed and the preview had no picture; re-scraped in the Sharing Debugger; seen in Published."
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "chelmsford-alfie-aldridge-27-missing-appeal-grey-mini",
+   "t": 1797011434994,
+   "h": "Police appeal to find missing Chelmsford man Alfie Aldridge, 27",
+   "result": "live",
+   "note": "Trial 2 Dec. 11 Dec about 17:50:40, grey Mini lookout angle (safety notice fits the group's neighbourhood-watch About); its 3rd Seax post today; seen in Published."
   }
  ],
  "joins": [
