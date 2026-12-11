@@ -1317,6 +1317,17 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-lung-cancer-screening-mobile-unit-lister-medical-centre": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-11T19:09:33Z",
+  "road": "Abercrombie Way",
+  "sig": "[[\"Abercrombie Way\"], \"Harlow\", null]",
+  "src": "/img/maps/harlow-lung-cancer-screening-mobile-unit-lister-medical-centre.svg",
+  "town": "Harlow",
+  "w": 1200
+ },
  "harlow-market-square-first-phase-rebuild-finished": {
   "after": 0,
   "h": 750,
