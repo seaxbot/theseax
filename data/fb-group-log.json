@@ -6922,8 +6922,8 @@
    "s": "rettendon-princess-of-wales-rhs-hyde-hall-festive-gathering-children",
    "t": 1796856797606,
    "h": "Princess of Wales hosts children's charity Christmas event in Rettendon",
-   "result": "pending",
-   "note": "9 Dec late run 22:41; Princess of Wales owner push, Chelmsford-area step (SWF); group newly added for 250-a-day rule; posted 22:53, held for admin approval"
+   "result": "live",
+   "note": "9 Dec late run 22:41; Princess of Wales owner push, Chelmsford-area step (SWF); group newly added for 250-a-day rule; posted 22:53, held for admin approval; approved, seen in Published 11 Dec 08:49"
   },
   {
    "g": "wickford-local",
@@ -7852,6 +7852,14 @@
    "h": "A12 northbound shut near Chelmsford after serious crash",
    "result": "live",
    "note": "Trial 2 Dec; lead (w9, Chelmsford, A12 closure, public safety so allowed on a non-Wednesday); seen live in group feed"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "a12-northbound-closed-j16-j17-galleywood-howe-green-van-lorry-crash",
+   "t": 1796978794405,
+   "h": "A12 northbound shut near Chelmsford after serious crash",
+   "result": "live",
+   "note": "Trial 2 Dec; lead (w9, Chelmsford, A12 closure); seen live in group feed"
   }
  ],
  "joins": [
