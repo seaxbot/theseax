@@ -14,6 +14,17 @@
  ],
  "items": [
   {
+   "id": "https://theseax.com/story/essex-weather-sharp-frost-tonight-minus-3-milder-rain-weekend/",
+   "url": "https://theseax.com/story/essex-weather-sharp-frost-tonight-minus-3-milder-rain-weekend/",
+   "title": "Essex set for sharp frost tonight as temperatures fall to -3C",
+   "summary": "Clear skies will let temperatures drop below freezing across much of Essex overnight. Rain arrives by Saturday evening and it turns milder.",
+   "content_text": "Clear skies will let temperatures drop below freezing across much of Essex overnight. Rain arrives by Saturday evening and it turns milder.",
+   "date_published": "2026-12-11T18:50:20Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
    "id": "https://theseax.com/story/thurrock-council-leader-richard-bingley-reorganisation-misguided-basildon/",
    "url": "https://theseax.com/story/thurrock-council-leader-richard-bingley-reorganisation-misguided-basildon/",
    "title": "Thurrock leader attacks plan to merge his council with Basildon",
@@ -660,17 +671,6 @@
    "date_published": "2026-12-09T18:36:36Z",
    "tags": [
     "News"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/s-canvey-lowestoft-2026-12-08/",
-   "url": "https://theseax.com/story/s-canvey-lowestoft-2026-12-08/",
-   "title": "Canvey Island beat ten-man Lowestoft Town 4-1 at home",
-   "summary": "Canvey Island made it two wins in a row. They now sit fifteenth in the Isthmian North.",
-   "content_text": "Canvey Island made it two wins in a row. They now sit fifteenth in the Isthmian North.",
-   "date_published": "2026-12-09T18:20:00Z",
-   "tags": [
-    "Sport"
    ]
   }
  ]
