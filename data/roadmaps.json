@@ -973,6 +973,10 @@
   "none": "roads called Church Street far apart near Braintree: not sure which",
   "sig": "[[\"Church Street\"], \"Braintree\", null]"
  },
+ "essex-long-term-empty-homes-october-2026-analysis": {
+  "none": "no road named",
+  "sig": "[[], \"Brentwood\", null]"
+ },
  "essex-nhs-32000-extra-gp-appointments-winter-2026": {
   "none": "no road named",
   "sig": "[[], null, null]"
