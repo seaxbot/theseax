@@ -2300,6 +2300,14 @@
    "at": "2026-12-11T19:08:13Z",
    "update": false,
    "buffer": "6b1c4a1d8f298016c659d3ed"
+  },
+  {
+   "id": "ryanair-data-breach-500000-passengers-apexx-stansted",
+   "kind": "story",
+   "headline": "Ryanair data breach hits personal details of 500,000 passengers",
+   "at": "2026-12-11T20:22:50Z",
+   "update": false,
+   "buffer": "6b1c5b9af0acc85bade0afcf"
   }
  ]
 }
