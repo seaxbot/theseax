@@ -1,4 +1,45 @@
 {
- "at": "2026-12-11T07:47:59.417689+00:00",
- "meetings": []
+ "at": "2026-12-11T22:21:21.236665+00:00",
+ "meetings": [
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Planning Committee",
+   "date": "2026-12-15",
+   "time": "5.00 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=162&MId=2864",
+   "items": [
+    "Report of the Corporate Director (Planning & Community) - A.1 - 25-01445-FUL - Land adjacent to Old Ipswich Road, North of Crown Quarry Access, Ardleigh, CO7 7QR",
+    "Report of the Corporate Director (Planning & Community) - A.2 - 26-01241-FUL - Jaywick Enterprise Centre, Lotus Way, Jaywick, Clacton-on-Sea, CO15 2LU"
+   ]
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Cabinet",
+   "date": "2026-12-21",
+   "time": "10.30 am",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=134&MId=2953",
+   "items": [
+    "Cabinet Members' Items - Report of the Economic Growth, Regeneration & Tourism Portfolio Holder - A.5 - Carnarvon Terrace Regeneration Project: Housing Delivery Strategy, Proposed HRA Appropriation and Progress Update",
+    "Cabinet Members' Items - Joint Report of the Housing & Planning Portfolio Holder and the Corporate Finance & Governance Portfolio Holder - A.7 - Updated Housing Revenue Account Business Plan and Budget Proposals 2027/28",
+    "Leader of the Council's Items - A.1 - Highlight Priority Actions 2026-28 - First Year Monitoring Report and proposed Update/Adjustment of the Priorities to 31 March 2028",
+    "Cabinet Members' Items - Report of the Corporate Finance & Governance Portfolio Holder - A.2 - The Local Council Tax Support Scheme for 2027/28"
+   ]
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Premises / Personal Licences Sub-Committee",
+   "date": "2026-12-21",
+   "time": "2.00 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=329&MId=2952",
+   "items": [
+    "Report of the Assistant Director (Corporate Policy & Support) - A.1 - Review of a Premises Licence - Clacton Local 24/7, 137-139 Old Road, Clacton-on-Sea, CO15 3AT (Ref: 26/00580/PREREV)"
+   ]
+  }
+ ]
 }
