@@ -1,0 +1,112 @@
+Contents,,
+This worksheet contains one table with a list of the tables and forms contained within this workbook.,,
+Tables contained in this workbook,,
+Table Number,Form,Content
+,Council Taxbase (CTB) Form,"Number of dwellings in each authority as at 9th September 2026, with details on exemptions, discounts and premiums as at 5th October 2026."
+,CTB Supplementary Form,Breakdown of exemptions by Class B & D-W.
+,CT Support Form,Reduction in taxbase due to Council Tax Support.
+,Family Annexe Form,Reduction in taxbase due to Family Annexe discount.
+,Empty Properties Form,Empty homes subject to discounts and premiums.
+,Second Homes Form,Second homes subject to discounts and premiums.
+1.01,Council Taxbase Data,Table 1.01 Total Number of Dwellings on Valuation List (Line 1)
+1.02,Council Taxbase Data,Table 1.02. Number of dwellings on valuation list exempt on 5 October 2026 (Line 2)
+1.03,Council Taxbase Data,Table 1.03. Number of demolished dwellings and dwellings outside area of authority on 5 October 2026 (Line 3)
+1.04,Council Taxbase Data,Table 1.04. Number of chargeable dwellings on 5 October 2026 (Line 4)
+1.05,Council Taxbase Data,Table 1.05. Number of chargeable dwellings in line 4 subject to disabled reduction on 5 October 2026 (Line 5)
+1.06,Council Taxbase Data,Table 1.06. Number of dwellings effectively subject to council tax for this band by virtue of disabled relief (Line 6)
+1.07,Council Taxbase Data,Table 1.07. Number of chargeable dwellings adjusted in accordance with lines 5 and 6 (Line 7)
+1.08,Council Taxbase Data,Table 1.08. Number of dwellings in line 7 entitled to a single adult household 25% discount on 5 October 2026 (Line 8)
+1.09,Council Taxbase Data,Table 1.09. Number of dwellings in line 7 entitled to a 25% discount on 5 October 2026 due to all but one resident being disregarded for council tax purposes (Line 9)
+1.1,Council Taxbase Data,Table 1.10. Number of dwellings in line 7 entitled to a 50% discount on 5 October 2026 due to all residents being disregarded for council tax purposes (Line 10)
+1.11,Council Taxbase Data,Table 1.11. Number of dwellings in line 7 classed as second homes on 5 October 2026 (Line 11) 
+1.12,Council Taxbase Data,Table 1.12. Number of dwellings in line 7 classed as second homes and receiving no (0%) discount and not being charged a premium on 5 October 2026 (Line 11a)
+1.1300000000000001,Council Taxbase Data,Table 1.13. Number of dwellings in line 7 classed as second homes and receiving a discount on 5 October 2026 (Line 11b)
+1.1400000000000001,Council Taxbase Data,Table 1.14. Number of dwellings in line 7 classed as second homes and being charged the Second Homes Premium on 5 October 2026 (Line 11c)
+1.1500000000000001,Council Taxbase Data,Table 1.15. Number of dwellings in line 7 classed as empty and receiving no (0%) discount and not being charged a premium on 5 October 2026 (Line 12)
+1.1600000000000001,Council Taxbase Data,Table 1.16. Number of dwellings in line 7 classed as empty and receiving a discount on 5 October 2026 (Line 13)
+1.1700000000000002,Council Taxbase Data,Table 1.17. Number of dwellings in line 7 classed as empty and being charged the Empty Homes Premium on 5 October 2026 (Line 14)
+1.1800000000000002,Council Taxbase Data,Table 1.18. Total number of dwellings in line 7 classed as empty on 5 October 2026 (Line 15)
+1.1900000000000002,Council Taxbase Data,Table 1.19. Number of dwellings that are classed as empty on 5 October 2026 and have been for more than 6 months (Line 16)
+1.2,Council Taxbase Data,Table 1.20. The number of dwellings included in line 16 above which are empty on 5 October 2026 because of the flooding that occurred between October 2023 and January 2024 and are only empty because of the flooding (Line 16a)
+1.21,Council Taxbase Data,Table 1.21. Number of dwellings that are classed as empty on 5 October 2026 and have been for more than 6 months and are eligible to be treated under empty homes discount class D (formerly Class A exemptions) (Line 17)
+1.22,Council Taxbase Data,Table 1.22. Number of dwellings that are classed as empty and have been empty for more than 6 months excluding those that are subject to empty homes discount class D or empty due to flooding (Line 18)
+1.23,Council Taxbase Data,Table 1.23. Number of dwellings in line 7 where there is liability to pay 100% council tax before Family Annexe discount (Line 19)
+1.24,Council Taxbase Data,Table 1.24. Number of dwellings in line 7 that are assumed to be subject to a discount or a premium before Family Annexe discount (Line 20)
+1.25,Council Taxbase Data,Table 1.25. Reduction in taxbase as a result of the Family Annexe discount (Line 21)
+1.26,Council Taxbase Data,Table 1.26. Number of dwellings equivalents after applying discounts and premiums to calculate taxbase (Line 22)
+1.27,Council Taxbase Data,Table 1.27. Total number of band D equivalents (Line 22 x Line 23)
+1.28,Council Taxbase Data,Table 1.28. Number of band D equivalents of contributions in lieu (Line 25)
+1.29,Council Taxbase Data,Table 1.29. Tax base (Line 26)
+1.3,Council Taxbase Data,Table 1.30. Number of dwellings equivalents after applying discounts and premiums to calculate taxbase (Line 22)
+1.31,Council Taxbase Data,Table 1.31. Reduction in taxbase as a result of local council tax support (Line 28)
+1.32,Council Taxbase Data,"Table 1.32. Number of dwellings equivalents after applying discounts, premiums and local tax support to calculate taxbase (Line 29)"
+1.33,Council Taxbase Data,Table 1.33. Total number of band D equivalents after allowance for council tax support (Line 29 x Line 30)
+1.34,Council Taxbase Data,Table 1.34. Number of band D equivalents of contributions in lieu (Line 25)
+1.35,Council Taxbase Data,Table 1.35. Tax base after allowance for council tax support (Line 33)
+2.01,Supplementary Data,"Table 2.01. Number of dwellings on the Valuation List on 9 September 2026 that were in exempt classes B, D to W"
+2.0199999999999996,Supplementary Data,Table 2.02. Reduced Council Tax discount granted
+2.0299999999999994,Supplementary Data,Table 2.03. Class M exemptions as at 31 May 2026 (Number of Class M Student Exemptions)
+2.039999999999999,Supplementary Data,Table 2.04. Class M exemptions as at 5 October 2026 (Number of Class M Student Exemptions)
+2.049999999999999,Supplementary Data,Table 2.05. Class N exemptions as at 31 May 2026 (Number of Class N Student Exemptions)
+2.0599999999999987,Supplementary Data,Table 2.06. Class N exemptions as at 5 October 2026 (Number of Class N Student Exemptions)
+2.0699999999999985,Supplementary Data,Table 2.07. Class M+N exemptions as at 31 May 2026 (Number of Class M+N Student Exemptions)
+2.0799999999999983,Supplementary Data,Table 2.08. Class M+N exemptions as at 6 October 2026 (Number of Class M+N Student Exemptions)
+3.01,Council Tax Support Data,Table 3.01. Council tax foregone due to pensioners claiming council tax support (£)
+3.0199999999999996,Council Tax Support Data,Table 3.02. Council tax foregone due to working age people claiming council tax support (£)
+3.0299999999999994,Council Tax Support Data,Table 3.03. Total council tax foregone for Council Tax Support (£)
+3.039999999999999,Council Tax Support Data,Table 3.04. Average council tax by band (£)
+3.049999999999999,Council Tax Support Data,Table 3.05. Reduction in council tax base due to council tax support - pensioners (dwelling equivalents)
+3.0599999999999987,Council Tax Support Data,Table 3.06. Reduction in council tax base due to council tax support - working age people (dwelling equivalents)
+3.0699999999999985,Council Tax Support Data,Table 3.07. Total reduction in council tax base due to council tax support (dwelling equivalents)
+4.01,Family Annexe Data,Table 4.01. Reduction in taxbase as a result of the Family Annexe discount (shown to two decimal places)
+4.02,Family Annexe Data,Table 4.02. Actual number of properties subject to the Family Annexe discount
+5.01,Empty Properties Data,Table 5.01. Empty Property Council Tax Discount (no discount)
+5.02,Empty Properties Data,Table 5.02. Empty Property Council Tax Discount (10% discount)
+5.029999999999999,Empty Properties Data,Table 5.03. Empty Property Council Tax Discount (25% discount)
+5.039999999999999,Empty Properties Data,Table 5.04. Empty Property Council Tax Discount (50% discount)
+5.049999999999999,Empty Properties Data,Table 5.05. Empty Property Council Tax Discount (100% discount)
+5.059999999999999,Empty Properties Data,Table 5.06. Empty Property Council Tax Discount (variable discount as reported by authority)
+5.0699999999999985,Empty Properties Data,Table 5.07. Empty Property Council Tax Discount (total receiving a discount)
+5.079999999999998,Empty Properties Data,Table 5.08. Empty Property Council Tax Discount (total including dwellings not subject to a discount)
+5.089999999999998,Empty Properties Data,Table 5.09. Has the authority applied the Empty Homes Premium in 2026-27?
+5.099999999999998,Empty Properties Data,"Table 5.10. If no dwellings are reported in the '0% (no premium)' rows in the premium tables, please indicate why."
+5.109999999999998,Empty Properties Data,Table 5.11. Is the authority able to complete the empty for between 1 and 2 years table?
+5.119999999999997,Empty Properties Data,"Table 5.12. Empty Property Council Tax Premium (empty for between 1 to 2 years, no premium charged)"
+5.129999999999997,Empty Properties Data,"Table 5.13. Empty Property Council Tax Premium (empty for between 1 to 2 years, 50% premium)"
+5.139999999999997,Empty Properties Data,"Table 5.14. Empty Property Council Tax Premium (empty for between 1 to 2 years, 100% premium)"
+5.149999999999997,Empty Properties Data,"Table 5.15. Empty Property Council Tax Premium (empty for between 1 to 2 years, variable premium as reported by local authority)"
+5.159999999999997,Empty Properties Data,"Table 5.16. Empty Property Council Tax Premium (empty for between 1 to 2 years, total charged a premium)"
+5.169999999999996,Empty Properties Data,"Table 5.17. Empty Property Council Tax Premium (empty for between 2 to 5 years, no premium charged)"
+5.179999999999996,Empty Properties Data,"Table 5.18. Empty Property Council Tax Premium (empty for between 2 to 5 years, 10% premium)"
+5.189999999999996,Empty Properties Data,"Table 5.19. Empty Property Council Tax Premium (empty for between 2 to 5 years, 25% premium)"
+5.199999999999996,Empty Properties Data,"Table 5.20. Empty Property Council Tax Premium (empty for between 2 to 5 years, 50% premium)"
+5.2099999999999955,Empty Properties Data,"Table 5.21. Empty Property Council Tax Premium (empty for between 2 to 5 years, 100% premium)"
+5.219999999999995,Empty Properties Data,"Table 5.22. Empty Property Council Tax Premium (empty for between 2 to 5 years, variable premium as reported by local authority)"
+5.229999999999995,Empty Properties Data,"Table 5.23. Empty Property Council Tax Premium (empty for between 2 to 5 years, total charged a premium)"
+5.239999999999995,Empty Properties Data,"Table 5.24. Empty Property Council Tax Premium (empty for between 5 to 10 years, no premium)"
+5.249999999999995,Empty Properties Data,"Table 5.25. Empty Property Council Tax Premium (empty for between 5 to 10 years, 50% premium)"
+5.2599999999999945,Empty Properties Data,"Table 5.26. Empty Property Council Tax Premium (empty for between 5 to 10 years, 100% premium)"
+5.269999999999994,Empty Properties Data,"Table 5.27. Empty Property Council Tax Premium (empty for between 5 to 10 years, 150% premium)"
+5.279999999999994,Empty Properties Data,"Table 5.28. Empty Property Council Tax Premium (empty for between 5 to 10 years, 200% premium)"
+5.289999999999994,Empty Properties Data,"Table 5.29. Empty Property Council Tax Premium (empty for between 5 to 10 years, variable premium as reported by authority)"
+5.299999999999994,Empty Properties Data,"Table 5.30. Empty Property Council Tax Premium (empty for between 5 to 10 years, total charged a premium)"
+5.309999999999993,Empty Properties Data,"Table 5.31. Empty Property Council Tax Premium (empty for over 10 years, no premium)"
+5.319999999999993,Empty Properties Data,"Table 5.32. Empty Property Council Tax Premium (empty for over 10 years, 100% premium)"
+5.329999999999993,Empty Properties Data,"Table 5.33. Empty Property Council Tax Premium (empty for over 10 years, 150% premium)"
+5.339999999999993,Empty Properties Data,"Table 5.34. Empty Property Council Tax Premium (empty for over 10 years, 200% premium)"
+5.3499999999999925,Empty Properties Data,"Table 5.35. Empty Property Council Tax Premium (empty for over 10 years, 250% premium)"
+5.359999999999992,Empty Properties Data,"Table 5.36. Empty Property Council Tax Premium (empty for over 10 years, 300% premium)"
+5.369999999999992,Empty Properties Data,"Table 5.37. Empty Property Council Tax Premium (empty for over 10 years, variable premium as reported by authority)"
+5.379999999999992,Empty Properties Data,"Table 5.38. Empty Property Council Tax Premium (empty for over 10 years, total charged a premium)"
+5.389999999999992,Empty Properties Data,Table 5.39. Number of dwellings not charged a premium because they have an exception
+6.01,Second Homes Data,Table 6.01. Second Homes Council Tax Discount (no discount and no premium)
+6.02,Second Homes Data,Table 6.02. Second Homes Council Tax Discount (10% discount)
+6.03,Second Homes Data,Table 6.03. Second Homes Council Tax Discount (50% discount)
+6.04,Second Homes Data,Table 6.04. Second Homes Council Tax Discount (variable discount as reported by authority)
+6.05,Second Homes Data,Table 6.05. Second Homes Council Tax Discount (total including dwellings not subject to a discount or premium)
+6.06,Second Homes Data,Table 6.06. Has the authority applied the Second Homes Premium in 2026-27?
+6.07,Second Homes Data,Table 6.07. Second Homes Council Tax Premium (50% premium)
+6.08,Second Homes Data,Table 6.08. Second Homes Council Tax Premium (100% premium)
+6.09,Second Homes Data,Table 6.09. Second Homes Council Tax Premium (variable premium as reported by local authority)
+6.1,Second Homes Data,Table 6.10. Second Homes Council Tax Premium (total charged a premium)
+6.11,Second Homes Data,Table 6.11 Number of dwellings not charged a premium because they have an exception [note f]

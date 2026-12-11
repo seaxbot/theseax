@@ -1,0 +1,28 @@
+Council Taxbase: Local Authority Level Data for 2024
+"Published by the Ministry of Housing, Communities and Local Government (MHCLG) on 13 November 2024 (originally), and revised on 13 December and 7 March 2025"
+Purpose
+"These tables provide local authority level data on the total number of dwellings, the number of dwellings that are exempt from council tax, and the number liable for council tax. For dwellings liable for council tax, it also gives summary figures for the number receiving different types of council tax discounts and those paying a premium. Data from this workbook have been used to compile the statistics release Local Authority Council Taxbase England 2024 which was published on 13 November 2024. This is available on the Department’s website at: https://www.gov.uk/government/collections/council-taxbase-statistics
+
+The data is based on a snapshot of the VOA's council tax list as at the 15 September 2024, with all other data based on a snapshot of the authority's council tax system on the 7 October 2024. 
+
+This year's tables include an additional table in the 'Flex Empty' tab to reflect the introduction of the Empty Homes Premium on properties that have been empty for between 1 and 2 years, where a premium of up to 100% could be applied. Some authorities have been unable to report data split between 1 and 2 years, and 2 to 5 years, which has the same maximum premium. Where this was the case, authorities were asked to report them all in the 2 to 5 years table.
+
+Additionally, we have included a no (0) premium category in each of the Empty Homes Premium tables. This was to capture properties that had been given local exceptions to the premium or where the premium wasn't being applied but had been empty for more than 1 year. Dwellings that have now been recorded in this category may have been reported in the no discount category in previous years.
+
+The main CTB form Lines 12 to 14 will have been affected by these changes, and we have made adjustments to ensure it is clear what is being used in these lines."
+Uses of the data
+Definitions and uses of the data are described in the technical notes document on the Department’s website.
+Data collection and quality
+"The information in this release is based on data returned to the Ministry of Housing, Communities and Local Government  (MHCLG). All 296 local authorities in England completed the CTB form in October 2024. Figures are subjected to rigorous pre-defined validation tests both within the form itself, while the form is being completed by the authority and also by MHCLG as the data are received and stored. "
+Revisions
+Local authorities are invited to resubmit data where errors in previous returns have occurred. Where data have been revised these have been flagged in the notes worksheet. Revised data are also flagged with [r] and [r1] in column or row headings. The revision published on 13 December 2024 only affected Table 3b and was a result of revisions to how five LAs have reported their data between the 1-2 year and 2-5 year empty categories. The 7 March 2025 revision only affects the Council Taxbase Data in this workbook. This change is a result of a revision by one local authority regarding the number of properties empty for more than 6 months. These revisions do not affect the total number of empty properties or total number of empty properties being charged a premium. 
+Workbook Properties
+This workbook has five worksheets that replicate the form that is distributed to each authority and displays this data from selections made in the drop-down box. There are five worksheets that format this data in an accessible way with a contents page to navigate each table of data collected from the Council Taxbase(October 2024) form.
+Accessibility Statement
+"We have implemented GSS accessibility guidance for statistics in our spreadsheets. While we are aware that the 'CTB Form', 'CTB Supplementary Form', 'CT Support', 'Family Annexe' and 'Flex Empty' tabs are not accessible, they are provided to aid the understanding of the data. The tabs containing the underlying data have been set up to follow accessibility good practice guidance. We would welcome any feedback for further improvements at the email address below."
+Contact
+For enquiries about these data please contact: ctb.stats@communities.gov.uk
+Latest release
+"This workbook was originally published on 13 November 2024, and revised on 13 December 2024 and 7 March 2025."
+Next release
+The next publication is scheduled for November 2025.

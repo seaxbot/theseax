@@ -1,0 +1,23 @@
+Notes,,,
+This worksheet contains notes presented throughout the workbook for local authority level data.,,,
+Notes,Note Text,Applicable Worksheet,Applicable Table
+[note a],"A Class M exemption relates to a hall of residence provided predominantly for the accommodation of students, and a Class N exemption relates to a dwelling which is occupied only by students, the foreign spouses of students, or school and college leavers.","CTB Supplementary Form
+Supplementary Data","Part 3 of the CTB Supplementary Form.
+Tables 2.03 to 2.08."
+[note b],The figure entered in the total cell should equal the sum of the amounts entered for Class M and Class N exemptions in Table 1 of the CTB(Supplementary)(October 2026) form. ,"CTB Supplementary Form
+Supplementary Data","Part 3 of the CTB Supplementary Form (October totals).
+Tables 2.04, 2.06 and 2.08 (Totals)."
+[note c],Totals may not sum exactly due to rounding.,"CT Support
+Council Tax Support Data","Column 10 (Total) of the CT Support Form.
+Tables 3.01, 3.02, 3.03, 3.05, 3.06 and 3.07 (Totals)."
+[note d],Totals may not sum exactly due to rounding.,"Family Annexe
+Family Annexe Data","Column 10 (Total) of the Family Annexe Form.
+Table 4.01 (Total)."
+[note e],Caution should be taken with this data as some authorities reported that they were unable to split the number of dwellings empty for between 1 and 2 years so have included these dwellings in the 2 to 5 years category.,"Empty Properties
+Empty Properties Data","Table B0 and Table B1.
+Tables 5.12 to 5.23."
+[note f],This includes second homes not charged a premium and not receiving a discount.,"Second Homes
+Second Homes Data","Table B1.
+Table 6.11."
+[x],This indicates that data was not available or has been suppressed.,All,All
+[z],This indicates that the cell is not applicable. This could be because it is not required or that it is not appropriate to aggregate the data.,All,All

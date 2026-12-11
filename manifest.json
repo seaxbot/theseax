@@ -1,0 +1,125 @@
+{
+ "_at": "2026-12-11T10:11:31Z",
+ "files": [
+  {
+   "key": "ctb2026",
+   "title": "Local authority Council Taxbase in England 2026",
+   "url": "https://www.gov.uk/government/statistics/council-taxbase-2026-in-england/local-authority-council-taxbase-in-england-2026",
+   "file": "pages/ctb2026_local-authority-council-taxbase-in-england-2026.html"
+  },
+  {
+   "key": "ctb2026",
+   "title": "Local authority Council Taxbase in England 2026: Technical notes",
+   "url": "https://www.gov.uk/government/statistics/council-taxbase-2026-in-england/local-authority-council-taxbase-in-england-2026-technical-notes",
+   "file": "pages/ctb2026_local-authority-council-taxbase-in-england-2026-technical-no.html"
+  },
+  {
+   "key": "ctb2026",
+   "title": "Tables 1 to 5: Council Taxbase in England 2026",
+   "url": "https://assets.publishing.service.gov.uk/media/6afb260cb14d3f1c4d0a6545/Tables_1-5.ods",
+   "file": "raw/ctb2026_Tables_1-5.ods",
+   "sha256": "dc0d930dbe1eaf019262b0ced789f48bbaee1ee7bb07e3f44914ad8e905f8fe7",
+   "bytes": 294906
+  },
+  {
+   "key": "ctb2026",
+   "title": "Council Taxbase: Local authority level data for 2026",
+   "url": "https://assets.publishing.service.gov.uk/media/6afc29ac47f792f4fbe08886/2026_Local_Authority_Drop_Down.xlsx",
+   "file": "raw/ctb2026_2026_Local_Authority_Drop_Down.xlsx",
+   "sha256": "e0af5c99cb79d30dc77da12c189f58d8cf04ff41bd443fcae8f8782d5c944644",
+   "bytes": 1802906
+  },
+  {
+   "key": "ctb2025",
+   "title": "Local authority Council Taxbase in England 2025 (revised)",
+   "url": "https://www.gov.uk/government/statistics/council-taxbase-2025-in-england/local-authority-council-taxbase-in-england-2025",
+   "file": "pages/ctb2025_local-authority-council-taxbase-in-england-2025-revised-.html"
+  },
+  {
+   "key": "ctb2025",
+   "title": "Local authority Council Taxbase in England 2025: Technical notes (revised)",
+   "url": "https://www.gov.uk/government/statistics/council-taxbase-2025-in-england/local-authority-council-taxbase-in-england-2025-technical-notes",
+   "file": "pages/ctb2025_local-authority-council-taxbase-in-england-2025-technical-no.html"
+  },
+  {
+   "key": "ctb2025",
+   "title": "Tables 1 to 5: Council Taxbase in England 2025 (revised)",
+   "url": "https://assets.publishing.service.gov.uk/media/6a7eef0b0ad4bc475be7de98/Tables_1_-_5_2025.ods",
+   "file": "raw/ctb2025_Tables_1_-_5_2025.ods",
+   "sha256": "424cf07dac390a88abf7dda95cdf34de15ad9ff8416fe87cfd46ce1c1f99492d",
+   "bytes": 338087
+  },
+  {
+   "key": "ctb2025",
+   "title": "Council Taxbase: Local authority level data for 2025 (revised)",
+   "url": "https://assets.publishing.service.gov.uk/media/696f605ff6aa424b452e3359/2025_Local_Authority_Drop_Down.xlsx",
+   "file": "raw/ctb2025_2025_Local_Authority_Drop_Down.xlsx",
+   "sha256": "9fd74444f25278b53f7666dc23ff060d1996adcfe27e74caf63aef2b5b19af06",
+   "bytes": 1800242
+  },
+  {
+   "key": "ctb2024",
+   "title": "Local authority Council Taxbase in England: 2024 (revised)",
+   "url": "https://www.gov.uk/government/statistics/council-taxbase-2024-in-england/local-authority-council-taxbase-in-england-2024",
+   "file": "pages/ctb2024_local-authority-council-taxbase-in-england-2024-revised-.html"
+  },
+  {
+   "key": "ctb2024",
+   "title": "Local authority Council Taxbase in England 2024: Technical notes (revised)",
+   "url": "https://www.gov.uk/government/statistics/council-taxbase-2024-in-england/local-authority-council-taxbase-in-england-2024-technical-notes",
+   "file": "pages/ctb2024_local-authority-council-taxbase-in-england-2024-technical-no.html"
+  },
+  {
+   "key": "ctb2024",
+   "title": "Tables 1 to 5: Council Taxbase in England, 2024 (revised)",
+   "url": "https://assets.publishing.service.gov.uk/media/6a7eef9f92ec93e1e03299f7/Council_Taxbase_Tables_1_to_5__2024.ods",
+   "file": "raw/ctb2024_Council_Taxbase_Tables_1_to_5__2024.ods",
+   "sha256": "c69dc6eda14a9b56ae385810e72ef64f392797fc394200c611eb738cbf29eb2a",
+   "bytes": 80379
+  },
+  {
+   "key": "ctb2024",
+   "title": "Council Taxbase: Local authority level data for 2024 (revised)",
+   "url": "https://assets.publishing.service.gov.uk/media/67cab2ba8247839c255ae419/Council_Taxbase_Local_Authority_Level_Data_2024.ods",
+   "file": "raw/ctb2024_Council_Taxbase_Local_Authority_Level_Data_2024.ods",
+   "sha256": "53cabc3b5d2973002e24348808286d49d76bd46447a4a59458fd44c458d74a04",
+   "bytes": 1710744
+  },
+  {
+   "key": "ctb2023",
+   "title": "Local authority Council Taxbase in England: 2023",
+   "url": "https://www.gov.uk/government/statistics/council-taxbase-2023-in-england/local-authority-council-taxbase-in-england-2023",
+   "file": "pages/ctb2023_local-authority-council-taxbase-in-england-2023.html"
+  },
+  {
+   "key": "ctb2023",
+   "title": "Local authority Council Taxbase in England 2023: Technical notes (revised)",
+   "url": "https://www.gov.uk/government/statistics/council-taxbase-2023-in-england/local-authority-council-taxbase-in-england-2023-technical-notes",
+   "file": "pages/ctb2023_local-authority-council-taxbase-in-england-2023-technical-no.html"
+  },
+  {
+   "key": "ctb2023",
+   "title": "Tables 1 to 5: Council Taxbase in England, 2023 (revised)",
+   "url": "https://assets.publishing.service.gov.uk/media/6a7ef0490ad4bc475be7de9c/Council_Taxbase_Tables_1_to_5__2023__revised.ods",
+   "file": "raw/ctb2023_Council_Taxbase_Tables_1_to_5__2023__revised.ods",
+   "sha256": "8a86b45cb342d6e66201737a2b81123ec8ccffe608c29f5e20a5d69a482c6b26",
+   "bytes": 89029
+  },
+  {
+   "key": "ctb2023",
+   "title": "Council Taxbase: Local authority level data for 2023 (revised)",
+   "url": "https://assets.publishing.service.gov.uk/media/65df0a7dcf7eb1e5f4f57f66/Council_Taxbase_Local_Authority_Level_Data_2023__revised_.ods",
+   "file": "raw/ctb2023_Council_Taxbase_Local_Authority_Level_Data_2023__revised_.ods",
+   "sha256": "7e30fe39bbd6292f471eba2fa0d5f368b5c79922112f41ba91c7864417056440",
+   "bytes": 1570735
+  },
+  {
+   "key": "lt615",
+   "title": "Table 615: vacant dwellings by local authority district: England, from 2004",
+   "url": "https://assets.publishing.service.gov.uk/media/6a2bf816e50716856ed4afdd/Live_Table_615.ods",
+   "file": "raw/lt615_Live_Table_615.ods",
+   "sha256": "16d404d2595e5e779afde9fb6b1f316a47b58388be038838f257a09eb89f4dae",
+   "bytes": 311603
+  }
+ ]
+}

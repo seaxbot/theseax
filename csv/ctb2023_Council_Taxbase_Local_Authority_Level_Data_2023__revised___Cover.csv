@@ -1,0 +1,18 @@
+Council Taxbase: Local Authority Level Data for 2023
+"Published by the Department for Levelling Up, Housing and Communities (DLUHC) on 8 November 2023 (revision published on 28 February 2024)"
+Purpose
+"These tables provide local authority level data on the total number of dwellings, the number of dwellings that are exempt from council tax, and the number liable for council tax. For dwellings liable for council tax, it also gives summary figures for the number receiving different types of council tax discounts and those paying a premium. Data from this workbook have been used to compile the statistics release Local Authority Council Taxbase England 2023 which was published on 8 November 2023. This is available on the Department’s website at: https://www.gov.uk/government/collections/council-taxbase-statistics"
+Uses of the data
+Definitions and uses of the data are described in the technical notes document on the Department’s website.
+Data collection and quality
+"The information in this release is based on data returned to the Department for Levelling Up, Housing and Communities (DLUHC). All 296 local authorities in England completed the CTB form in October 2023. Figures are subjected to rigorous pre-defined validation tests both within the form itself, while the form is being completed by the authority and also by DLUHC as the data are received and stored. "
+Revisions
+"Local authorities are invited to resubmit data where errors in previous returns have occurred. Where data have been revised these have been flagged in the notes worksheet. Revised data are also flagged with [r] in column or row headings.
+
+Since it's original publication in November 2023, data has been revised for three local authorities. These revisions affect the dwellings subject to a discount, empty homes and taxbase data and are flagged within the table where they apply."
+Workbook Properties
+This workbook has five worksheets that replicate the form that is distributed to each authority and displays this data from selections made in the drop-down box. There are five worksheets that format this data in an accessible way with a contents page to navigate each table of data collected from the Council Taxbase(October 2023) form.
+Accessibility Statement
+"We are in the process of implementing GSS accessibility guidance for our statistics in spreadsheets within the Local Taxation data collection team at DLUHC. While we are aware that the 'CTB Form', 'CTB Supplementary Form', 'CT Support', 'Family Annexe' and 'Flex Empty' tabs are not accessible for machine readers, they are provided to aid the understanding of the data. The tabs containing the underlying data have been set up to follow accessibility good practice guidance. We are seeking feedback on the progress we have made and if you would like to provide any thoughts please contact the e-mail below."
+Contact
+For enquiries about these data please contact: ctb.stats@levellingup.gov.uk

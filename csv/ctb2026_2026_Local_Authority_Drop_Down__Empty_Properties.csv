@@ -1,0 +1,109 @@
+,,,,,,,,,,,,,,,,,,,,,,,ENG,,,,,,,,,
+,,,Select local authority by clicking on the box below and using the drop-down button,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Empty Properties:,England,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"This tab shows dwellings empty for less than 1 year in the Empty Property Council Tax Discount section (Table A), and dwellings empty for 1 year or more in the Empty Property Council Tax Premium section (Tables B0 to B4).",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Empty Property Council Tax Discount (Dwellings empty for less than 1 year),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"The discounts authority awards for dwellings that are recorded as empty for the purposes of council tax as at 5 October 2026, and that are not reported in the empty properties council tax premium tables, by band and percentage discount.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Table A - Actual dwelling numbers,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Percentage
+Discount",Band A Column 2,Band B Column 3,Band C Column 4,Band D Column 5,Band E Column 6,Band F Column 7,Band G Column 8,Band H Column 9,Total Column 10,,,,,,,,,,,,,,,,,,,,,
+,,0 (no discount),117897,74462,70113,41785,22416,10596,7265,1626,346160, Transferred to line 12 of CTB Form,,,,,,,,,,,,,,,,,,,,
+,,10,10,17,12,10,5,3,1,0,58,,,,,,,,,,,,,,,,,,,,,
+,,25,4404,2443,1653,897,500,265,218,45,10425,,,,,,,,,,,,,,,,,,,,,
+,,50,2135,1285,1241,742,468,278,215,33,6397,,,,,,,,,,,,,,,,,,,,,
+,,100,5714,3797,3138,1689,889,459,325,47,16058,,,,,,,,,,,,,,,,,,,,,
+,,Variable,421,102,70,31,15,8,0,1,648,,,,,,,,,,,,,,,,,,,,,
+,,Total (with discount),12684,7644,6114,3369,1877,1013,759,126,33586, Transferred to line 13 of CTB Form,,,,,,,,,,,,,,,,,,,,
+,,Total,130581,82106,76227,45154,24293,11609,8024,1752,379746,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Empty Property Council Tax Premium (Dwellings empty for 1 year or more),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Note: This is the premium being charged on top of the 100% standard council tax rate. For example, if a ratepayer is being charged a premium of 100% this is reported as 100% not the 200% they would be charged.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Has the authority applied the Empty Homes Premium in 2026-27?,,,,,,[z],,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Where no dwellings are reported in the '0% (no premium)' rows in Tables B0 to B3, this is because",,,,,,,,,[z],,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Table B0 - Actual dwelling numbers (empty for between 1 and 2 years) [note e],,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,The premium authority charges for dwellings that have been empty for between 1 and 2 years as at 5 October 2026 and not included in Table A above.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Was the authority able to complete Table B0 (empty for between 1 and 2 years)?,,,,,,,[z],,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Percentage
+Premium",Band A Column 2,Band B Column 3,Band C Column 4,Band D Column 5,Band E Column 6,Band F Column 7,Band G Column 8,Band H Column 9,Total Column 10,,,,,,,,,,,,,,,,,,,,,
+,,0 (no premium),4937,3213,3751,2667,1547,864,652,109,17740, Transferred to line 12 of CTB Form,,,,,,,,,,,,,,,,,,,,
+,,50,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,
+,,100,21042,12942,12330,8339,4956,2596,1910,581,64696,,,,,,,,,,,,,,,,,,,,,
+,,Variable,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,
+,,Total (with premium),21042,12942,12330,8339,4956,2596,1910,581,64696, Transferred to line 14 of CTB Form,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Table B1 - Actual dwelling numbers (empty for between 2 and 5 years) [note e],,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,The premium authority charges for dwellings that have been empty for between 2 and 5 years as at 5 October 2026 and not included in Table A above.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Percentage
+Premium",Band A Column 2,Band B Column 3,Band C Column 4,Band D Column 5,Band E Column 6,Band F Column 7,Band G Column 8,Band H Column 9,Total Column 10,,,,,,,,,,,,,,,,,,,,,
+,,0 (no premium),2197,1514,1471,938,579,323,269,47,7338, Transferred to line 12 of CTB Form,,,,,,,,,,,92,93.0,94.0,95.0,96.0,97.0,98.0,99.0,100.0,101.0
+,,10,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,92,93.0,94.0,95.0,96.0,97.0,98.0,99.0,100.0,101.0
+,,25,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,103,104.0,105.0,106.0,107.0,108.0,109.0,110.0,111.0,112.0
+,,50,113,78,65,28,18,9,12,0,323,,,,,,,,,,,,114,115.0,116.0,117.0,118.0,119.0,120.0,121.0,122.0,123.0
+,,100,28794,13893,13421,8989,5553,3404,2965,1271,78290,,,,,,,,,,,,125,126.0,127.0,128.0,129.0,130.0,131.0,132.0,133.0,134.0
+,,Variable,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,136,137.0,138.0,139.0,140.0,141.0,142.0,143.0,144.0,145.0
+,,Total (with premium),28907,13971,13486,9017,5571,3413,2977,1271,78613, Transferred to line 14 of CTB Form,,,,,,,,,,,,147.0,148.0,149.0,150.0,151.0,152.0,153.0,154.0,155.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Table B2 - Actual dwelling numbers (empty for between 5 and 10 years),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,The premium authority charges for dwellings that have been empty for between 5 and 10 years as at 5 October 2026 and not included in Table A above.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Percentage
+Premium",Band A Column 2,Band B Column 3,Band C Column 4,Band D Column 5,Band E Column 6,Band F Column 7,Band G Column 8,Band H Column 9,Total Column 10,,,,,,,,,,,,,,,,,,,,,
+,,0 (no premium),401,189,180,103,61,26,35,12,1007, Transferred to line 12 of CTB Form,,,,,,,,,,,157,158.0,159.0,160.0,161.0,162.0,163.0,164.0,165.0,166.0
+,,50,70,47,40,13,8,6,10,2,196,,,,,,,,,,,,157,158.0,159.0,160.0,161.0,162.0,163.0,164.0,165.0,166.0
+,,100,168,78,53,58,31,15,25,16,444,,,,,,,,,,,,168,169.0,170.0,171.0,172.0,173.0,174.0,175.0,176.0,177.0
+,,150,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,179,180.0,181.0,182.0,183.0,184.0,185.0,186.0,187.0,188.0
+,,200,8643,3147,2600,1674,917,558,537,383,18459,,,,,,,,,,,,190,191.0,192.0,193.0,194.0,195.0,196.0,197.0,198.0,199.0
+,,Variable,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,201,202.0,203.0,204.0,205.0,206.0,207.0,208.0,209.0,210.0
+,,Total (with premium),8881,3272,2693,1745,956,579,572,401,19099, Transferred to line 14 of CTB Form,,,,,,,,,,,,212.0,213.0,214.0,215.0,216.0,217.0,218.0,219.0,220.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Table B3 - Actual dwelling numbers (empty for more than 10 years),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,The premium authority charges for dwellings that have been empty for more than 10 years as at 5 October 2026 and not included in Table A above.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Percentage
+Premium",Band A Column 2,Band B Column 3,Band C Column 4,Band D Column 5,Band E Column 6,Band F Column 7,Band G Column 8,Band H Column 9,Total Column 10,,,,,,,,,,,,,,,,,,,,,
+,,0 (no premium),596,340,217,131,53,26,25,5,1393, Transferred to line 12 of CTB Form,,,,,,,,,,,222,223.0,224.0,225.0,226.0,227.0,228.0,229.0,230.0,231.0
+,,100,50,29,10,10,5,2,5,1,112,,,,,,,,,,,,222,223.0,224.0,225.0,226.0,227.0,228.0,229.0,230.0,231.0
+,,150,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,233,234.0,235.0,236.0,237.0,238.0,239.0,240.0,241.0,242.0
+,,200,66,26,20,22,6,4,1,4,149,,,,,,,,,,,,244,245.0,246.0,247.0,248.0,249.0,250.0,251.0,252.0,253.0
+,,250,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,255,256.0,257.0,258.0,259.0,260.0,261.0,262.0,263.0,264.0
+,,300,3685,1516,978,666,363,191,178,108,7685,,,,,,,,,,,,266,267.0,268.0,269.0,270.0,271.0,272.0,273.0,274.0,275.0
+,,Variable,23,17,14,2,7,3,6,0,72,,,,,,,,,,,,277,278.0,279.0,280.0,281.0,282.0,283.0,284.0,285.0,286.0
+,,Total (with premium),3824,1588,1022,700,381,200,190,113,8018, Transferred to line 14 of CTB Form,,,,,,,,,,,,288.0,289.0,290.0,291.0,292.0,293.0,294.0,295.0,296.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Table B4 - Actual dwelling numbers (empty properties not charged a premium),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,The number of empty properties as at 5 October 2026 that are included in the tables above that are not charged a premium because they are subject to an exception. This data may not be available for all authorities.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,"Number not being charged a premium
+Column 2",,,"Number not being charged a premium because they have an exception
+Column 3",,,,,,,,,,,,,,,,,,,,,,,,
+,,Empty homes premium 1-2 years,,,17740,,,5533,,,,,,,,,,,,,,,,,,,,,,,,
+,,Empty homes premium 2-5 years,,,7338,,,4444,,,,,,,,,,,,,,,,,,,,,,,,
+,,Empty homes premium 5-10 years,,,1007,,,307,,,,,,,,,,,,,,,,,,,,,,,,
+,,Empty homes premium 10 years or more,,,1393,,,306,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,[note e] Caution should be taken with this data as some authorities reported that they were unable to split the number of dwellings empty for between 1 and 2 years so have included these dwellings in the 2 to 5 years category.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

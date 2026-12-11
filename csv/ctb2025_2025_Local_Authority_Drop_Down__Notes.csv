@@ -1,0 +1,19 @@
+Notes,,,
+This worksheet contains notes presented throughout the workbook for local authority level data.,,,
+Notes,Note Text,Applicable Worksheet,Applicable Table
+[note a],"A class M exemption relates to a hall of residence provided predominantly for the accommodation of students, and a class N exemption relates to a dwelling which is occupied only by students, the foreign spouses of students, or school and college leavers.",CTB Supplementary Form,Part 3 of the CTB Supplementary Form.
+[note b],The figure entered in the total cell should equal the sum of the amounts entered for class M and class N exemptions in Table 1 of the CTB(Supplementary)(October 2025) form. ,CTB Supplementary Form,Part 3 of the CTB Supplementary Form.
+[note c],Totals may not sum exactly due to rounding.,CT Support ,Column 10 (Total) of the CT Support Form.
+[note d],Totals may not sum exactly due to rounding.,Family Annexe,Column 10 (Total) of the Family Annexe Form.
+[note e],Caution should be taken with this data as some authorities reported that they were unable to split the number of dwellings empty for between 1 and 2 years so have included these dwellings in the 2 to 5 years category.,Empty Properties,Table B0 and Table B1.
+[note f],The sum of Class M and Class N in Table 1 does not match the total in Table 8 because a Class N exemption was awarded on an unbanded property.,Supplementary Data,Table 2.01 and Table 2.08.
+[note g],The data for properties empty for 5-10 years and over 10 years charged a 100% premium is under investigation.,Empty Properties,Table 5.26 and Table 5.32.
+[x],This indicates that data was not available or has been suppressed. Refer to the notes column in each worksheet for further information.,All,All
+[z],This indicates that the cell is not applicable. This could be because it is not required or that it is not appropriate to aggregate the data.,All,All
+[r],This data has been revised since the original publication.,"Council Taxbase Data
+Council Tax Support Data
+Empty Properties Data
+Second Homes Data","Tables 1.08 to 1.19, 1.21 to 1.24 and 1.26 to 1.35.
+Tables 3.01 to 3.03 and 3.05 to 3.07.
+Tables 5.01, 5.04, 5.05, 5.07, 5.08, 5.12, 5.14, 5.16, 5.17, 5.21, 5.23 to 5.26, 5.28, 5.30 to 5.32, 5.34, 5.36 and 5.38.
+Tables 6.01, 6.03, 6.05, 6.07, 6.09, 6.11 and 6.12."

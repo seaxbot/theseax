@@ -1,0 +1,101 @@
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+CTB(October 2024),,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,1,,,,,,,,,,,,,,,,,,,,,
+,Calculation of Council Tax Base,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,Select local authority by clicking on the box below and using the drop-down button,,,,,,,,,,,,,,,,,,,,,,,,,,
+,England,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+, ,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,Dwellings shown on the Valuation List for the authority on Monday 15 September 2024,,"Band A entitled to disabled relief reduction 
+Column 1","Band A 
+Column 2","Band B 
+Column 3","Band C 
+Column 4","Band D 
+Column 5","Band E 
+Column 6","Band F 
+Column 7","Band G 
+Column 8","Band H 
+Column 9","TOTAL 
+Column 10",,,,,,,,,,,,,,,
+,Part 1,,,,,,,,,,,,,,,,,Ecode,ENG,,,,,,,,
+,1. Total number of dwellings on the Valuation List,,,6095978,5003354,5635886,4021976,2517933,1337801,908554,153939,25675421,,,,,,,6,7.0,8.0,9.0,10.0,11.0,12.0,13.0,14.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,2. Number of dwellings on valuation list exempt on 7 October 2024 (Class B & D to W exemptions),,,284009,144735,135389,89785,50552,24215,15478,3795,747958,,,,,,,16,17.0,18.0,19.0,20.0,21.0,22.0,23.0,24.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,3. Number of demolished dwellings and dwellings outside area of authority on 7 October 2024,,,762,221,156,160,102,69,56,20,1546,,,,,,,26,27.0,28.0,29.0,30.0,31.0,32.0,33.0,34.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,4. Number of chargeable dwellings on 7 October 2024 (treating demolished dwellings etc as exempt) (lines 1-2-3),,,5811207,4858398,5500341,3932031,2467279,1313517,893020,150124,24925917,,,,,,,36,37.0,38.0,39.0,40.0,41.0,42.0,43.0,44.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,5. Number of chargeable dwellings in line 4 subject to disabled reduction on 7 October 2024,,,16501,21193,28876,25830,20633,11522,9288,4607,138450,,,,,,,46,47.0,48.0,49.0,50.0,51.0,52.0,53.0,54.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,6. Number of dwellings effectively subject to council tax for this band by virtue of disabled relief (line 5 after reduction),,16501,21193,28876,25830,20633,11522,9288,4607,,138450,,,,,,56,57,58.0,59.0,60.0,61.0,62.0,63.0,64.0,65.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,"7. Number of chargeable dwellings adjusted in accordance with lines 5 and 6 (lines 4-5+6 or in the case of column 1, line 6)",,16501,5815899,4866081,5497295,3926834,2458168,1311283,888339,145517,24925917,,,,,,67,68,69.0,70.0,71.0,72.0,73.0,74.0,75.0,76.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,8. Number of dwellings in line 7 entitled to a single adult household 25% discount on 7 October 2024,,4598,2848025,1931151,1752568,991814,506333,228856,130465,15407,8409217,,,,,,78,79,80.0,81.0,82.0,83.0,84.0,85.0,86.0,87.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,9. Number of dwellings in line 7 entitled to a 25% discount on 7 October 2024 due to all but one resident being disregarded for council tax purposes,,683,53420,52757,62596,42910,24483,12371,6644,577,256441,,,,,,89,90,91.0,92.0,93.0,94.0,95.0,96.0,97.0,98.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,10. Number of dwellings in line 7 entitled to a 50% discount on 7 October 2024 due to all residents being disregarded for council tax purposes,,247,10397,8222,7620,5864,4440,4733,6583,2237,50343,,,,,,100,101,102.0,103.0,104.0,105.0,106.0,107.0,108.0,109.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,11. Number of dwellings in line 7 classed as second homes on 7 October 2024 (b/fwd from Flex Empty tab),,,68446,46845,53221,43431,29879,17857,15132,5059,279870,,,,,,,111,112.0,113.0,114.0,115.0,116.0,117.0,118.0,119.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,12. Number of dwellings in line 7 classed as empty and receiving no (0%) discount and not being charged a premium on 7 October 2024 (b/fwd from Flex Empty tab),,,115432,71938,69228,43653,24067,12279,8479,1923,346999,,,,,,,121,122.0,123.0,124.0,125.0,126.0,127.0,128.0,129.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,13. Number of dwellings in line 7 classed as empty and receiving a discount on 7 October 2024 and not shown in line 12 (b/fwd from Flex Empty tab),, ,13326,7672,6626,3709,2165,1177,857,126,35658,,,,,,,131,132.0,133.0,134.0,135.0,136.0,137.0,138.0,139.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,14. Number of dwellings in line 7 classed as empty and being charged the Empty Homes Premium on 7 October 2024 (b/fwd from Flex Empty tab),,,49212,21631,18981,13022,7405,4223,3490,1642,119606,,,,,,,141,142.0,143.0,144.0,145.0,146.0,147.0,148.0,149.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,"15. Total number of dwellings in line 7 classed as empty on 7 October 2024 (lines 12, 13 & 14).",,,177970,101241,94835,60384,33637,17679,12826,3691,502263,,,,,,,151,152.0,153.0,154.0,155.0,156.0,157.0,158.0,159.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,"16. Number of dwellings that are classed as empty on 7 October 2024 and have been for more than 6 months.
+NB These properties should have already been included in line 15 above.",, ,97915,51494,49438,32722,19076,10453,8256,2726,272080,,,,,,,161,162.0,163.0,164.0,165.0,166.0,167.0,168.0,169.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,16a.  The number of dwellings included in line 16 above which are empty on 7 October 2024 because of the flooding that occurred between 1 December 2015 and 31 March 2016 and are only empty because of the flooding.,,,1,0,0,0,0,0,0,0,1,,,,,,,171,172.0,173.0,174.0,175.0,176.0,177.0,178.0,179.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,16b.  The number of dwellings included in line 16 above which are empty on 7 October 2024 because of the flooding that occurred between November 2019 and February 2020 and are only empty because of the flooding.,,,0,0,0,0,0,0,0,0,0,,,,,,,181,182.0,183.0,184.0,185.0,186.0,187.0,188.0,189.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,16c.  The number of dwellings included in line 16 above which are empty on 7 October 2024 because of the flooding that occurred between October 2023 and January 2024 and are only empty because of the flooding.,,,141,105,79,57,63,36,21,1,503,,,,,,,181,182.0,183.0,184.0,185.0,186.0,187.0,188.0,189.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,"17. Number of dwellings that are classed as empty on 7 October 2024 and have been for more than 6 months and are eligible to be treated under empty homes discount class D (formerly Class A exemptions). NB These properties should have already been included in line 15 above.  Do NOT include any dwellings included in line 16a, 16b, 16c above.",,,1844,1103,1325,862,660,418,396,84,6692,,,,,,,191,192.0,193.0,194.0,195.0,196.0,197.0,198.0,199.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,18. Number of dwellings that are classed as empty and have been empty for more than 6 months excluding those that are subject to empty homes discount class D or empty due to flooding (Line 16 - line 16a - line 16b - line 16c - line 17) (equivalent to Line 18 in previous forms).,,,95929,50286,48034,31803,18353,9999,7839,2641,264884,,,,,,,201,202.0,203.0,204.0,205.0,206.0,207.0,208.0,209.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,19. Number of dwellings in line 7 where there is liability to pay 100% council tax before Family Annexe discount,,10973,2836770,2843942,3648021,2868890,1912926,1059655,740103,125466,16046746,,,,,,211,212,213.0,214.0,215.0,216.0,217.0,218.0,219.0,220.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ ,20. Number of dwellings in line 7 that are assumed to be subject to a discount or a premium before Family Annexe discount,,5528,2979129,2022139,1849274,1057944,545242,251628,148236,20051,8879171,,,,,,222,223,224.0,225.0,226.0,227.0,228.0,229.0,230.0,231.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,21. Reduction in taxbase as a result of the Family Annexe discount (b/fwd from Family Annexe tab),,21.065,5044.10508,609.61,320.735,150.51,82.13,48.18,18.655,1.5,6296.49008,,,,,,233,234,235.0,236.0,237.0,238.0,239.0,240.0,241.0,242.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,22. Number of dwellings equivalents after applying discounts and premiums to calculate taxbase,,15036.185,5134058.19492,4386989.24,5057283.615,3677892.39,2330315.87,1252669.82,854294.245,142362.55,22850902.10992,,,,,,244,245,246.0,247.0,248.0,249.0,250.0,251.0,252.0,253.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,23. Ratio to band D,,5/9,6/9,7/9,8/9,9/9,11/9,13/9,15/9,18/9,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,"24. Total number of band D equivalents
+(to 1 decimal place)(line 22 x line 23)",,8354.7,3422705.5,3412104.2,4495362.9,3677899.2,2848165,1809412.3,1423827.3,284725.1,21382556.2,,,,,,255,256,257.0,258.0,259.0,260.0,261.0,262.0,263.0,264.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,25. Number of band D equivalents of contributions in lieu (in respect of Class O exempt dwellings) in 2024-25 (to 1 decimal place),,,,,,,,,,,36833.91,,,,,,,266,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,26. Tax base (to 1 decimal place) (line 24 col 10 + line 25),,,,,,,,,,,21419390.1,,,,,,,268,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,Part 2,,,,,,,,,,,,,,,,,,,,,,,,,,
+,27. Number of dwellings equivalents after applying discounts and premiums to calculate tax base (Line 22),,15036.185,5134058.19492,4386989.24,5057283.615,3677892.39,2330315.87,1252669.82,854294.245,142362.55,22850902.10992,,,,,,270,271,272.0,273.0,274.0,275.0,276.0,277.0,278.0,279.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,28.Reduction in taxbase as a result of local council tax support (b/fwd from CT Support tab),,4772.81,1202971.54,575459.58,423108.27,194401.51,68100.31,20946.69,7179.86,385.44,2497326.01,,,,,,281,282,283.0,284.0,285.0,286.0,287.0,288.0,289.0,290.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,"29. Number of dwellings equivalents after applying discounts, premiums and local tax support to calculate taxbase",,10263.375,3931086.65492,3811529.66,4634175.345,3483490.88,2262215.56,1231723.13,847114.385,141977.11,20353576.09992,,,,,,292,293,294.0,295.0,296.0,297.0,298.0,299.0,300.0,301.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,30. Ratio to band D,,5/9,6/9,7/9,8/9,9/9,11/9,13/9,15/9,18/9,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,31. Total number of band D equivalents after allowance for council tax support (to 1 decimal place) (line 29 x line 30),,5702.6,2620724.7,2964523.3,4119266.6,3483492.7,2764930.8,1779156.6,1411860.3,283953.8,19433611.4,,,,,,303,304,305.0,306.0,307.0,308.0,309.0,310.0,311.0,312.0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,32. Number of band D equivalents of contributions in lieu (in respect of Class O exempt dwellings) in 2024-25 (to 1 decimal place)(line 25),,,,,,,,,,,36833.91,,,,,,,314,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,33. Tax base after allowance for council tax support (to 1 decimal place) (line 31 col 10 + line 32),,,,,,,,,,,19470445.3,,,,,,,316,,,,,,,,

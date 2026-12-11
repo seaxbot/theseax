@@ -1,0 +1,9 @@
+Notes,,,
+This worksheet contains notes presented throughout the workbook for local authority level data.,,,
+Notes,Note Text,Applicable Worksheet,Applicable Table
+[note 1],The sum of class M and N exemptions in Part 1 does not match the total M and N exemptions In Part 3 due to differences in report timings for one authority.,CTB Supplementary Form,Part 1 and Part 3 of the CTB Supplementary Form.
+[note 2],"A class M exemption relates to a hall of residence provided predominantly for the accommodation of students, and a class N exemption relates to a dwelling which is occupied only by students, the foreign spouses of students, or school and college leavers.",CTB Supplementary Form,Part 3 of the CTB Supplementary Form.
+[note 3],The figure entered in the total cell should equal the sum of the amounts entered for class M and class N exemptions in Table 1 of the CTB(Supplementary)(October 2023) form. ,CTB Supplementary Form,Part 3 of the CTB Supplementary Form.
+[note 4],Totals may not sum exactly due to rounding.,CT Support ,Column 10 (Total) of the CT Support Form.
+[note 5],Totals may not sum exactly due to rounding.,Family Annexe,Column 10 (Total) of the Family Annexe Form.
+[r],"Data has been revised for three local authorities. These revisions affect the dwellings subject to a discount, empty homes and taxbase data and are flagged within the table where they apply.",CTB Form; Council Taxbase Data,"Line 8, 9, 10, 16, 17, 18, 19, 20, 22, 24, 26, 27, 29, 31, 33"
