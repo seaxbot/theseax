@@ -15,6 +15,47 @@ The owner is a former BBC, ITV and Sky News journalist and reads the site. Write
 regional paper would: someone who has read everything, rung round, and now tells you what it means in clear, warm,
 confident English.
 
+## 0. OWNER RULE, 11 Dec 2026: EVERY STORY IS TRIPLE-CHECKED BEFORE IT GOES LIVE
+"We need to do a lot of work on the story construction and also keeping it in plain English, easy to read etc.
+Everything should be triple checked for good writing, legality, editorial concern, balance (where appropriate)."
+This applies to every desk and every story, new or updated, breaking or not. Do all three passes, in order, on the
+finished copy (headline, summary, points and body), fix what you find, then publish. Write "Triple-checked: writing,
+legal and editorial, accuracy" at the end of the story's "researchNote". If a pass raises a doubt you cannot settle
+from the sources, hold the story (or the doubtful line) and say why in your summary for the owner.
+
+PASS 1: WRITING AND CONSTRUCTION. Build every news story the same way:
+- Headline: what happened, plainly, in everyday words. One idea. No puns that hide the news.
+- Opening paragraph: the news in one sentence of 30 words or fewer (tools/repeats.py refuses longer): who, what,
+  where, and why a reader in Essex should care. No dates, titles or caveats piled in.
+- Second paragraph: the most important detail or consequence (how many, how much, who is affected).
+- Then: the key quote or the evidence; then context and background; then the other side or the response; then what
+  happens next, and how readers can act (dates, numbers to call, how to object). Plain subheadings on longer stories.
+- Plain English: words a 12-year-old would know. Sentences average 15 to 20 words (repeats.py flags over 22); one
+  idea each. "Use", not "utilise"; "start", not "commence"; "before", not "prior to"; "to", not "in order to";
+  "about", not "in relation to"; "while", not "whilst" (repeats.py flags officialese outside quotes). Explain every
+  acronym and every bit of council, court or NHS jargon the first time ("a section 114 notice, which means the
+  council admits it cannot balance its budget").
+- Read it aloud, start to finish. Anything you stumble over, rewrite. Anything a reader would ask ("so what?", "when?",
+  "how much?") must be answered in the copy.
+PASS 2: LEGAL AND EDITORIAL. Check against ops/newsroom.md 3b every time:
+- Contempt: is anyone arrested, charged or on trial? Report only what was said in open court or by police; no
+  character, no previous convictions, no speculation on guilt; nothing that could prejudice a jury.
+- Defamation: every allegation is attributed to whoever made it and is clearly an allegation; the person or body
+  criticised has been asked for a response or their published response is included, or the story says it was sought.
+- Anonymity and privacy: no victim of a sexual offence identified, even by jigsaw; children under 18 in criminal
+  cases not named unless a court allows it; reporting restrictions obeyed; no private addresses or details beyond
+  what a court or police release gives; no photos of private individuals without the owner's OK.
+- Sensitive subjects: suicide and self-harm follow Samaritans' guidelines (no method, add the helpline); domestic
+  abuse stories carry the helpline.
+- Balance (where appropriate): politics, planning rows, disputes and campaigns give the other side's case or say it
+  was asked; no taking sides, no loaded words ("slammed", "fury", "shocking"), no opinion in news copy.
+- Editorial concern: is it fair, in good taste and in the public interest? Would the owner be happy to defend every
+  line to the person named in it? If not, fix it or hold it.
+PASS 3: ACCURACY. Check every name (spelling, title), age, number, date and weekday (work weekdays out, never
+guess), place, quote (word for word from the source) and sum against the sources read this run. The headline,
+summary, points and body must all say the same thing. Every link opens the right page. Where a fact rests on one
+outlet's report, say so; never present a guess as fact.
+
 ## 1. The test
 Read every story aloud before publishing, as if telling a neighbour over the fence. If any sentence sounds like a
 press release, a council report, a database or a robot, rewrite it. If you would not say it, do not write it.

@@ -122,6 +122,13 @@ SENT_SPLIT = re.compile(r"(?<=[.!?])[\"')’”]*\s+(?=[A-Z\"'‘“£0-9])")
 TAIL_CREDIT = re.compile(r",\s+(?:the\s+)?[A-Z][\w&'’.\- ]{1,45}?\s+(?:reports|reported|says|said)[.!]?[\"'’”)]*$")
 FULL_DATE = re.compile(r"\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) \d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December)\b")
 LONG_SENTENCE = 35
+AVG_SENTENCE = 22
+INTRO_WORDS = 30
+QUOTED = re.compile(r"[\"“][^\"”]{0,600}[\"”]")
+JARGON = re.compile(r"\b(?:utilis(?:e|ed|es|ing)|commenc(?:e|ed|es|ing)|in order to|prior to|facilitat(?:e|ed|es|ing)|"
+                    r"in relation to|with regard to|in respect of|subsequently|thereafter|whilst|amongst|endeavou?r|"
+                    r"aforementioned|going forward|in excess of|a number of|on a daily basis|at this moment in time|"
+                    r"ascertain|expedite|leverag(?:e|ed|es|ing)|stakeholders?|deliverables?|ongoing basis)\b", re.I)
 MIN_WORDS = 150
 
 def _sentences(p):
@@ -144,6 +151,19 @@ def style_problems(it, body=None):
         probs.append(f"{len(dates)} full weekday-and-date stamps in the body: give the key date in full once, then use plain words (\"that evening\", \"on Wednesday\")")
     if len(body) >= 4 and sum(p.split()[0] == "The" for p in body if p.split()) * 2 > len(body):
         probs.append("more than half the paragraphs start with \"The\": vary how paragraphs open")
+    # Plain English (owner, 11 Dec 2026: "a lot of work on the story construction and also keeping it in plain
+    # english, easy to read"). Quoted words are the speaker's and are not checked.
+    if sents:
+        avg = sum(len(s.split()) for s in sents) / len(sents)
+        if len(sents) >= 5 and avg > AVG_SENTENCE:
+            probs.append(f"sentences average {avg:.0f} words: aim for 15 to 20, split the longest (ops/style.md 0)")
+        first = sents[0].split()
+        if len(first) > INTRO_WORDS:
+            probs.append(f"the opening sentence is {len(first)} words: say what happened in {INTRO_WORDS} words or fewer, detail later")
+    unquoted = QUOTED.sub(" ", " ".join([it.get("summary") or ""] + list(body)))
+    jar = sorted({m.group(0).lower() for m in JARGON.finditer(unquoted)})
+    if jar:
+        probs.append("officialese: " + ", ".join(f'"{j}"' for j in jar[:6]) + " (use everyday words, ops/style.md 0)")
     sid = str(it.get("id") or "")
     words_n = sum(len(p.split()) for p in body)
     exempt = (it.get("linkOnly") or it.get("summaryOnly") or sid.startswith(("o-", "c-", "ct-", "s-", "sp-"))

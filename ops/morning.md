@@ -1,5 +1,8 @@
 # Owner's morning email: standing instructions (owner's request, 29 Nov 2026)
 
+OWNER RULE, 11 Dec 2026: every story, new or updated, goes through the three-pass check in ops/style.md section 0 (writing and construction in plain English; legal and editorial, including balance; accuracy) before it is published. Read that section every run.
+
+
 The owner asked (29 Nov 2026) for an email every morning at 07:00 UK time with: story leads, ideas, things researched,
 updates made to the site, how many stories were posted to Facebook groups the previous day, fresh stories that were on
 the site the previous day, how many AI searches the site is getting, how many Google News searches it is getting, what
