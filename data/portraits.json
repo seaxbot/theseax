@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "epping-forest-council-statement-asylum-private-rented-homes-objections"
+  ],
+  "name": "Epping Forest District Council's Civic Offices in Epping",
+  "label": "",
+  "wide": "/img/people/epping-forest-council-statement-asylum-private-rented-homes-objections-civic-wide.jpg",
+  "og": "/img/people/epping-forest-council-statement-asylum-private-rented-homes-objections-civic-og.jpg",
+  "creator": "Richard Kelly",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Epping_Civic_Offices.jpg",
+  "addedBy": "owner, 11 Dec 2026 (use the council offices picture, not the text graphic)"
+ },
+ {
+  "ids": [
    "chelmsford-royal-mail-delivery-office-backlog-marie-goldman-visit"
   ],
   "name": "Royal Mail's Chelmsford delivery office",
@@ -144,21 +159,6 @@
   "licenseUrl": "",
   "source": "https://rds.eppingforestdc.gov.uk/mgUserInfo.aspx?UID=79",
   "addedBy": "owner, 11 Dec 2026 (council's official councillor photo, set on a blurred background)"
- },
- {
-  "ids": [
-   "epping-forest-council-statement-asylum-private-rented-homes-objections"
-  ],
-  "name": "Picture supplied by Epping Forest District Council",
-  "label": "Picture",
-  "wide": "/img/people/epping-forest-council-statement-asylum-private-rented-homes-objections-wide.jpg",
-  "og": "/img/people/epping-forest-council-statement-asylum-private-rented-homes-objections-og.jpg",
-  "creator": "Epping Forest District Council",
-  "provider": "Epping Forest District Council",
-  "license": "",
-  "licenseUrl": "",
-  "source": "https://www.eppingforestdc.gov.uk/statement-on-asylum-seekers-private-rented-accommodation/",
-  "addedBy": "photo desk 11 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
  },
  {
   "ids": [
