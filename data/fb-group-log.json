@@ -7842,8 +7842,8 @@
    "s": "basildon-council-planning-committee-votes-no-longer-recorded-minutes",
    "t": 1796977344593,
    "h": "Basildon Council stopped recording how planning councillors vote",
-   "result": "pending",
-   "note": "Trial 2 Dec; submitted to group admins for approval"
+   "result": "live",
+   "note": "Trial 2 Dec; submitted to group admins for approval; approved, seen in Published 11 Dec 16:46."
   },
   {
    "g": "chelmsford-community-uk-3332",
@@ -8380,6 +8380,14 @@
    "h": "Essex fire service has busiest three months on record",
    "result": "live",
    "note": "Trial 2 Dec. 11 Dec 14:04, safety news; seen in Published."
+  },
+  {
+   "g": "wickford-chat-group-9041",
+   "s": "basildon-tony-ball-former-council-leader-dale-farm-dies",
+   "t": 1797007396628,
+   "h": "Former Basildon council leader Tony Ball dies",
+   "result": "pending",
+   "note": "Trial 2 Dec. 11 Dec 16:48, Wickford MP tribute angle; submitted to group admins for approval, seen in Pending."
   }
  ],
  "joins": [
