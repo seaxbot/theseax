@@ -1,0 +1,20 @@
+name: One-off Circus Tavern photos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/oneoff-circus.yml", "tools/oneoff/circus_photos.py"]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: mkdir -p /tmp/out && python3 -u tools/oneoff/circus_photos.py /tmp/out
+      - if: always()
+        run: |
+          cd /tmp/out && git init -q -b circus-photos && git config user.name seaxbot && git config user.email seaxbot@users.noreply.github.com
+          git add -A && git commit -qm "Circus Tavern photo search" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" circus-photos
