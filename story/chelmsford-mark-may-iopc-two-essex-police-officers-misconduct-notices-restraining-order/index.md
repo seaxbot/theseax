@@ -1,24 +1,24 @@
-# Two Essex Police officers investigated over Mark May restraining order breaches
+# Two Essex Police officers investigated over handling of Mark May breaches
 
 **Amanda Anglish told police twice that he was breaching a restraining order. No action was taken, and days later he tried to kill her.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 11 December 2026, 17:15 (UK time). Updated: Friday 11 December 2026, 17:25. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 11 December 2026, 17:15 (UK time). Updated: Friday 11 December 2026, 17:35. Section: News. Topic: Police.
 
 ## Key points
 
-- An acting sergeant and a trainee sergeant have been served misconduct notices
+- An acting sergeant and a trainee sergeant are under investigation for potential misconduct
 - She gave police two statements about the breaches, the BBC reported
-- Notices do not mean disciplinary proceedings will follow
+- Disciplinary proceedings will not necessarily follow, the IOPC says
 
 ## The story
 
 Two Essex Police officers are under investigation over how reports that Mark May was breaching a restraining order were handled in the weeks before he tried to murder his former partner in Chelmsford.
 
-The Independent Office for Police Conduct (IOPC) confirmed the investigation to The Seax on Friday 11 December. An acting police sergeant and a trainee police sergeant have been served notices that they are being investigated for potential misconduct.
+In a statement, the Independent Office for Police Conduct (IOPC) confirmed that an acting police sergeant and a trainee police sergeant have been served notices that they are being investigated for potential misconduct.
 
-The IOPC said the allegations concern failures to adequately supervise, oversee, direct and make decisions about the reported breaches. The notices were served in August.
+The IOPC said this relates to alleged failures to adequately supervise, oversee, direct and make decisions about the reported breaches. The notices were served in August.
 
-Amanda Anglish gave Essex Police two statements saying May was repeatedly breaching the order, the BBC reported. No action was taken, and days later he attacked her outside her flat.
+Amanda Anglish gave Essex Police two statements saying May was repeatedly breaching the order, the BBC reported. No action was taken, it said, and days later he attacked her outside her flat.
 
 ## What the watchdog is examining
 
@@ -32,7 +32,7 @@ The IOPC stressed that serving the notices does not mean disciplinary proceeding
 
 ## What the police say
 
-Essex Police told the BBC it could not comment while the investigation was ongoing. A spokeswoman said tackling violence against women and girls was a priority, and that the force took "robust action" against domestic abusers.
+Essex Police told the BBC it could not comment while the IOPC investigation was ongoing. A spokeswoman said tackling violence against women and girls was a priority, and that the force had a "strong focus" on domestic abuse and took "robust action" against perpetrators.
 
 ## What the court heard
 
@@ -62,7 +62,7 @@ Anyone affected by domestic abuse can call the free 24-hour National Domestic Ab
 
 ## Sources
 
-- [Independent Office for Police Conduct (statement to The Seax)](https://www.policeconduct.gov.uk/)
+- [Independent Office for Police Conduct](https://www.policeconduct.gov.uk/)
 - [BBC News: trial report](https://www.bbc.co.uk/news/articles/cjwy5rd6d0yno)
 - [BBC News: May admits attempted murder](https://www.bbc.co.uk/news/articles/cm752xg995dwo)
 - [Essex Police, June 2026](https://www.essex.police.uk/news/essex/news/news/2026/june/chelmsford-attempted-murder-investigation/)
