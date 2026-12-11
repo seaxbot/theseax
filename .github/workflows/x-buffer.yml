@@ -17,6 +17,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
+      # 11 Dec 2026: a run started by an older push read an old data/x-posted.json and then hit a merge conflict
+      # saving it. Always work from the latest main.
+      - name: Sync to latest main
+        run: git fetch -q --depth=1 origin main && git reset -q --hard FETCH_HEAD
       - run: python3 -u tools/xbuffer.py
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
@@ -24,8 +28,29 @@ jobs:
         run: |
           git config user.name "The Seax policy"
           git config user.email "seaxbot@users.noreply.github.com"
-          git add data/x-posted.json 2>/dev/null || true
-          git diff --cached --quiet && exit 0
-          git commit -qm "X post via Buffer"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*7)); done
+          git diff --quiet -- data/x-posted.json && exit 0
+          cp data/x-posted.json /tmp/x-mine.json
+          # merge our new posts into the latest copy on main, so a parallel save can never conflict (11 Dec 2026)
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth=1 origin main && git reset -q --hard FETCH_HEAD
+            python3 - <<'PY'
+          import json
+          mine = json.load(open("/tmp/x-mine.json"))
+          try:
+              cur = json.load(open("data/x-posted.json"))
+          except Exception:
+              cur = {}
+          key = lambda p: (p.get("id") or "", p.get("kind") or "", p.get("headline") or "", p.get("at") or "")
+          seen = {key(p) for p in cur.get("posts") or []}
+          for k in ("channelId", "channelName"):
+              cur.setdefault(k, mine.get(k))
+          cur["posts"] = ((cur.get("posts") or []) + [p for p in mine.get("posts") or [] if key(p) not in seen])[-800:]
+          json.dump(cur, open("data/x-posted.json", "w"), indent=1, ensure_ascii=False)
+          PY
+            git add data/x-posted.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "X post via Buffer"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i*7))
+          done
           exit 1
