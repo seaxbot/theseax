@@ -15,9 +15,9 @@ def get(path, **q):
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
-def window(hours):
+def window(hours, since=None):
     end = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)
-    start = end - timedelta(hours=hours)
+    start = since or (end - timedelta(hours=hours))
     f = "%Y-%m-%dT%H:%M:%SZ"
     q = {"start": start.strftime(f), "end": end.strftime(f)}
     out = {"start": q["start"], "end": q["end"]}
@@ -44,7 +44,9 @@ def window(hours):
 
 if not TOKEN:
     sys.exit("GOATCOUNTER_TOKEN secret is not set")
-data = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "day": window(24), "week": window(24 * 7)}
+data = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "day": window(24), "week": window(24 * 7),
+        # owner, 11 Dec 2026: "what about since site launch 9 nov"
+        "sinceLaunch": window(0, since=datetime(2026, 11, 9, tzinfo=timezone.utc))}
 os.makedirs(OUT, exist_ok=True)
 json.dump(data, open(os.path.join(OUT, "goatcounter.json"), "w"), ensure_ascii=False, indent=1)
 d = data["day"]
