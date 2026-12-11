@@ -1,0 +1,22 @@
+name: Scheduled story - AI complaints 07:00 Sat 12 Dec
+# Backstop for the owner's scheduled story (11 Dec 2026). The publish script does nothing if the story is already live.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "2 7 12 12 *"
+    - cron: "32 7 12 12 *"
+permissions:
+  contents: write
+concurrency: scheduled-ai-complaints
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          [ "$(date -u +%Y%m%d%H%M)" -ge 202612120700 ] || { echo "too early"; exit 0; }
+          git config user.name "The Seax scheduler"
+          git config user.email "seaxbot@users.noreply.github.com"
+          python3 data/scheduled/2026-12-12-ai-complaints-publish.py
