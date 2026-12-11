@@ -28,7 +28,7 @@ Anyone who has seen Alfie or knows where he is should contact Essex Police, quot
 
 ## Sources
 
-- [Essex Police (Chelmsford District Facebook)](https://www.facebook.com/ChelmsfordPolice/)
+- [Essex Police](https://www.essex.police.uk/)
 
 ---
 Story page: https://theseax.com/story/chelmsford-alfie-aldridge-27-missing-appeal-grey-mini/
