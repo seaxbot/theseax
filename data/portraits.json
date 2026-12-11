@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "ryanair-data-breach-500000-passengers-apexx-stansted"
+  ],
+  "name": "Ryanair Boeing 737 aircraft",
+  "label": "Picture",
+  "wide": "/img/people/ryanair-data-breach-500000-passengers-apexx-stansted-wide.jpg",
+  "og": "/img/people/ryanair-data-breach-500000-passengers-apexx-stansted-og.jpg",
+  "creator": "Ryanair",
+  "provider": "Ryanair",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://corporate.ryanair.com/news/ryanair-appoints-handler-at-london-stansted-airport/",
+  "addedBy": "inbox desk 11 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
+  "ids": [
    "harlow-lung-cancer-screening-mobile-unit-lister-medical-centre"
   ],
   "name": "The CT scanner inside the mobile screening unit in Harlow",
