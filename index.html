@@ -5691,17 +5691,19 @@ function leadKicker(s){
 /* ---------- special report package (owner, 9 Dec 2026) ----------
    ED.packages: [{"id","kicker","title","link","ids":[main id, then the others], "until": ISO}] . Shown as one box under the
    lead; its stories are kept out of the six below so they are not repeated. */
-function activePkg(){
+/* "hidden": true (owner, 11 Dec 2026: "lose, but not delete") keeps the package and its page but drops the front-page
+   box; its stories still stay out of the grid and More Essex news so they are not repeated there. */
+function activePkg(withHidden){
   const P = Array.isArray(ED.packages) ? ED.packages : [];
   const now = Date.now();
   for(const p of P){
-    if(!p || !Array.isArray(p.ids) || (p.until && Date.parse(p.until) < now)) continue;
+    if(!p || !Array.isArray(p.ids) || (p.until && Date.parse(p.until) < now) || (p.hidden && !withHidden)) continue;
     const items = p.ids.map(id => ED.stories.find(s => s.id === id)).filter(Boolean);
     if(items.length >= 2) return {p, items};
   }
   return null;
 }
-function pkgIds(){ const a = activePkg(); return a ? a.items.map(s => s.id) : []; }
+function pkgIds(){ const a = activePkg(true); return a ? a.items.map(s => s.id) : []; }
 function renderPkg(leadId){
   const box = document.getElementById("pkgBox"); if(!box) return;
   const a = activePkg();
