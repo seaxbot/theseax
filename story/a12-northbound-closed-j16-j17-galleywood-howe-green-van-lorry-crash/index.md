@@ -1,28 +1,26 @@
-# A12 northbound shut near Chelmsford after serious crash
+# A12 northbound reopens near Chelmsford after serious crash
 
-**A van and a lorry crashed between Galleywood and Howe Green. Recovering one badly damaged vehicle could take some time.**
+**A van and a lorry crashed between Galleywood and Howe Green. The road was shut for about six hours.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: A12 Galleywood interchange, Chelmsford, Essex, England. Published: Friday 11 December 2026, 08:34 (UK time). Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: A12 Galleywood interchange, Chelmsford, Essex, England. Published: Friday 11 December 2026, 08:34 (UK time). Updated: Friday 11 December 2026, 09:49. Section: News. Topic: Travel.
 
 ## Key points
 
-- Closed since the early hours of Friday
-- Diversion via the A414, A1016 and A130
-- No delays on the approach, National Highways says
+- Closed from the early hours of Friday
+- Recovery of one vehicle took several hours
+- The diversion has now been lifted
 
 ## The story
 
-The A12 northbound is closed near Chelmsford after a serious crash involving a van and a lorry in the early hours of Friday 11 December.
+The A12 northbound near Chelmsford has reopened after being shut for about six hours following a serious crash between a van and a lorry.
 
-The carriageway is shut between junction 16 (Galleywood) and junction 17 (Howe Green). National Highways first reported the closure at 3.24am.
+The carriageway was closed between junction 16 (Galleywood) and junction 17 (Howe Green) in the early hours of Friday 11 December. National Highways first reported the closure at 3.24am, and had lifted its closure alert by mid-morning.
 
-Essex Police are at the scene, and National Highways contractors are helping with traffic management. National Highways said recovery had been arranged for one of the vehicles, but that because of the extensive damage to it, recovery was likely to take some time.
+Essex Police attended, and National Highways contractors helped with traffic management. National Highways said one of the vehicles was so badly damaged that recovering it would take some time, and later described the recovery work as complex.
 
-In its latest update, National Highways said the road remained closed and that complex recovery work was under way. It said there were no delays on the approach.
+While the road was shut, northbound drivers were diverted off at junction 15 (Webbs Farm) and around Chelmsford on the A414, A1016 and A130, rejoining at junction 19 (Boreham Interchange).
 
-Drivers heading north are being diverted off the A12 at junction 15 (Webbs Farm) and along the A414 to the A414/A1114 roundabout. The route then follows the A1016 and the A130 to rejoin the A12 at junction 19 (Boreham Interchange), marked by a hollow triangle symbol on road signs.
-
-National Highways advises drivers to allow extra time, and live updates are on its X account, @HighwaysEAST, and on 0300 123 5000. We will update this story as we hear more.
+There has been no update yet on anyone hurt in the crash. Live traffic updates are on National Highways' X account, @HighwaysEAST, and on 0300 123 5000.
 
 ## Sources
 
