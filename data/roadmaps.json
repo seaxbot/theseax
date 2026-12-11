@@ -395,6 +395,10 @@
   "town": "Chelmsford",
   "w": 1200
  },
+ "chelmsford-community-transport-community360-no-replacement": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "chelmsford-first-mens-test-match-ireland-bangladesh-2027": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -582,6 +586,10 @@
   "sig": "[[], \"Colchester\", null]"
  },
  "colchester-council-4-6m-budget-gap-2027-28-cabinet-2-december": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
+ "colchester-council-budget-gap-means-jobs-reserves-warning": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
@@ -1911,6 +1919,10 @@
   "town": "Corringham",
   "w": 1200
  },
+ "thurrock-council-agency-staff-bill-16m-top-day-rate-bin-rounds": {
+  "none": "no road named",
+  "sig": "[[], \"Grays\", null]"
+ },
  "thurrock-council-minister-seventh-commissioners-report-assurance-plan": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
@@ -1957,6 +1969,17 @@
  "thurrock-thameside-theatre-rapunzel-panto-90-per-cent-sold": {
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
+ },
+ "tilbury-23-acres-green-belt-sale-call-in-rejected-statera": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-11T05:31:18Z",
+  "road": "North View Avenue",
+  "sig": "[[\"North View Avenue\", \"Biggin Lane\", \"Chadwell Hill\"], \"Tilbury\", null]",
+  "src": "/img/maps/tilbury-23-acres-green-belt-sale-call-in-rejected-statera.svg",
+  "town": "Tilbury",
+  "w": 1200
  },
  "tilbury-eviction-notices-thurrock-council-leader-support": {
   "none": "no road named",
