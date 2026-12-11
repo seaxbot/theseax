@@ -36,13 +36,13 @@
  },
  "more": [
   {
-   "href": "/news/basildon-council-takeover/",
-   "kicker": "Special report",
-   "headline": "Basildon Council in crisis: what it means for you",
-   "image": "/img/people/weekend-basildon-centre-council-offices-wide.jpg",
-   "alt": "The Basildon Centre, Basildon Council's offices. Photo: Richard Kelly, CC BY-SA 4.0, via Wikimedia Commons",
-   "dek": "Ministers want to send commissioners in. Our special report explains the money, what changes for residents and how Basildon compares.",
-   "cta": "Read the special report"
+   "id": "circus-tavern-purfleet-world-darts-championship-history",
+   "kicker": "Darts special",
+   "headline": "How Purfleet became the home of world darts",
+   "image": "/img/stock/circus-tavern-purfleet-world-darts-championship-history.jpg",
+   "alt": "The Circus Tavern on the Arterial Road, Purfleet. Photo: David Anstiss, CC BY-SA 2.0, via Wikimedia Commons",
+   "dek": "Ally Pally is back. We look at the 14 years the World Championship spent at the Circus Tavern, and that 2007 final.",
+   "cta": "Read the story"
   },
   {
    "href": "/whats-on/christmas/",
