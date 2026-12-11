@@ -7,8 +7,8 @@
   "id": "essex-long-term-empty-homes-october-2026-analysis",
   "kicker": "The big read",
   "headline": "Essex long-term empty homes top 10,000 for first time on record",
-  "image": "/img/people/essex-empty-homes-2026-wide.jpg",
-  "alt": "Line chart of long-term empty homes in Essex each October, falling to 4,469 in 2015 and rising to 10,014 in 2026",
+  "image": "/img/people/essex-empty-homes-terrace-wide.jpg",
+  "alt": "A row of Victorian terraced houses with bay windows and parked cars",
   "dek": "Our analysis of council tax records shows how many homes are standing empty in every part of Essex, and for how long. Check your area below.",
   "tiles": [
    {
@@ -36,13 +36,13 @@
  },
  "more": [
   {
-   "id": "essex-gcse-results-2026-every-school-analysis",
-   "kicker": "Check your area",
-   "headline": "See how your school did at GCSE",
-   "image": "/img/people/essex-gcse-2026-exam-hall-wide.jpg",
-   "alt": "Teenagers sitting an exam at rows of desks in a school hall",
-   "dek": "Our analysis of every Essex state secondary's 2026 GCSE results. Find your school and compare it with England.",
-   "cta": "Find your school"
+   "href": "/news/basildon-council-takeover/",
+   "kicker": "Special report",
+   "headline": "Basildon Council in crisis: what it means for you",
+   "image": "/img/people/basildon-fourth-uk-retail-displacement-index-empty-shops-eastgate-wide.jpg",
+   "alt": "Shoppers in Eastgate Shopping Centre, Basildon",
+   "dek": "Ministers want to send commissioners in. Our special report explains the money, what changes for residents and how Basildon compares.",
+   "cta": "Read the special report"
   },
   {
    "href": "/whats-on/christmas/",
