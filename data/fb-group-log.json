@@ -7754,14 +7754,22 @@
    "s": "basildon-council-planning-committee-votes-no-longer-recorded-minutes",
    "t": 1796975257912,
    "h": "Basildon Council stopped recording how planning councillors vote",
-   "result": "pending",
-   "note": "Trial 2 Dec; submitted to group admins for approval"
+   "result": "live",
+   "note": "Trial 2 Dec; submitted to group admins for approval; approved by admin within minutes (notification 07:52)"
   },
   {
    "g": "little-thurrock-community-fo-2316",
    "s": "tilbury-23-acres-green-belt-sale-call-in-rejected-statera",
    "t": 1796975449737,
    "h": "Tilbury green belt land can go up for sale after challenge fails",
+   "result": "live",
+   "note": "Trial 2 Dec; seen live in group feed"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "colchester-council-budget-gap-means-jobs-reserves-warning",
+   "t": 1796975640142,
+   "h": "Colchester budget gap 'means jobs', council chief executive warns",
    "result": "live",
    "note": "Trial 2 Dec; seen live in group feed"
   }
