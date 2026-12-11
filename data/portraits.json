@@ -4746,5 +4746,19 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/arrests-for-Christmas-drug-driving-campaign/",
   "addedBy": "Essex Police news sweep, 10 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "essex-long-term-empty-homes-october-2026-analysis"
+  ],
+  "name": "Chart: long-term empty homes in Essex each October, 2004 to 2026",
+  "label": "Chart",
+  "wide": "/img/people/essex-empty-homes-2026-wide.jpg",
+  "og": "/img/people/essex-empty-homes-2026-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "source": "",
+  "plainCaption": "Homes empty for more than six months in Essex's 14 council areas each October, 2004 to 2026. Chart: The Seax. Source: MHCLG council tax records.",
+  "addedBy": "11 Dec 2026: weekend feature desk, empty homes Seax Analysis; the feature's own chart as the main picture (ops/weekend.md 4)"
  }
 ]
