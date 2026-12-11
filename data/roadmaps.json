@@ -54,6 +54,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "aru-chelmsford-pharmacy-degree-mpharm-september-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
@@ -113,6 +117,17 @@
  "basildon-shay-joyner-29-missing-appeal": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
+ },
+ "basildon-tony-ball-former-council-leader-dale-farm-dies": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-11T15:37:20Z",
+  "road": "Crays Hill",
+  "sig": "[[\"Crays Hill\"], \"Basildon\", null]",
+  "src": "/img/maps/basildon-tony-ball-former-council-leader-dale-farm-dies.svg",
+  "town": "Basildon",
+  "w": 1200
  },
  "basildon-town-centre-safety-wardens-underpasses-committee-backs": {
   "none": "no road named",
@@ -816,6 +831,10 @@
   "sig": "[[], \"Epping\", null]"
  },
  "epping-forest-council-crushes-fly-tipping-truck-first-time": {
+  "none": "no road named",
+  "sig": "[[], \"Epping\", null]"
+ },
+ "epping-forest-council-leader-qualis-fraud-allegations-review-paused": {
   "none": "no road named",
   "sig": "[[], \"Epping\", null]"
  },
