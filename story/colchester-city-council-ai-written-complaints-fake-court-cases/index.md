@@ -1,4 +1,4 @@
-# Complaints written by AI swamp Colchester City Council
+# Colchester City Council hit by flood of AI-written complaints
 
 **Residents used to send a short email. Now they send five pages of legal speak, an officer told councillors.**
 
