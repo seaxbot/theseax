@@ -1255,6 +1255,10 @@
   "town": "Halstead",
   "w": 1200
  },
+ "halstead-friends-of-felines-mystic-one-eyed-cat-new-home": {
+  "none": "no road named",
+  "sig": "[[], \"Halstead\", null]"
+ },
  "hanningfield-reservoir-record-low-35-percent-hosepipe-ban": {
   "none": "no road named",
   "sig": "[[], \"Hanningfield\", null]"
