@@ -23,6 +23,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "a414-westbound-serious-crash-van-car-chelmsford-road-closed-12-december": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "actual-radio-trailer-a12-crash-colchester-christmas-market": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
