@@ -8722,8 +8722,8 @@
    "s": "wickford-a130-drink-driver-jailed-ambulance-crash-officer",
    "t": 1797063106575,
    "h": "Wickford A130 drink driver who hit ambulance is jailed",
-   "result": "pending",
-   "note": "Trial 2 Dec; Wickford A130 drink driver jailed (w6, Wickford; now the lead) 2 of 11; posted 08:11, submitted to admins for approval; injured-crew angle, driver not named in hook"
+   "result": "live",
+   "note": "Trial 2 Dec; Wickford A130 drink driver jailed (w6, Wickford; now the lead) 2 of 11; posted 08:11, submitted to admins for approval; injured-crew angle, driver not named in hook Approved about 08:15 (notification)."
   },
   {
    "g": "saffron-walden-residents-1720",
@@ -8732,6 +8732,14 @@
    "h": "Ryanair data breach hits personal details of 500,000 passengers",
    "result": "live",
    "note": "Trial 2 Dec; Ryanair data breach (w7, Essex-wide) 4 of 20; posted 08:14, live at once; statement attributed, no claim that local passengers are affected"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "chelmsford-royal-mail-delivery-office-backlog-marie-goldman-visit",
+   "t": 1797063488455,
+   "h": "Chelmsford MP finds late-November post still stuck at delivery office",
+   "result": "live",
+   "note": "Trial 2 Dec; Chelmsford Royal Mail backlog (w6, Chelmsford) 2 of 11; posted 08:18, live at once; MP's account attributed"
   }
  ],
  "joins": [
