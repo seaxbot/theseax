@@ -5836,7 +5836,9 @@ function renderToday(){
     const nightNow = now > st.set || now < st.rise;
     const parts = [`<span class="wk">Now</span>${ico(w.now.icon, nightNow, w.now.temp, isWindy(w.now), w.now.desc)}<b>${esc(w.now.temp)}°C</b>&nbsp;${low(w.now.desc)}`];
     if(today && ukHour < 16) parts.push(`<!--opt--><span class="wk">Later</span>${ico(today.icon, false, today.hi, isWindy(today), today.desc)}high&nbsp;<b>${esc(today.hi)}°C</b>${rain(today)}`);
-    if(today && ukHour < 23) parts.push(`<!--opt--><span class="wk">Tonight</span>${ico(today.icon, true, today.lo, isWindy(today), today.desc)}low&nbsp;<b>${esc(today.lo)}°C</b>`);
+    /* "Tonight" uses the overnight low (6pm to 8am) from the feed, not the day's minimum, which is often the early morning (owner, 12 Dec 2026) */
+    const tn = (w.tonight && Number.isFinite(+w.tonight.lo)) ? w.tonight : (tmrw && Number.isFinite(+tmrw.lo) ? {lo: Math.min(tmrw.lo, Number.isFinite(+w.now.temp) ? +w.now.temp : tmrw.lo), icon: tmrw.icon, desc: tmrw.desc} : null);
+    if(tn && ukHour < 23) parts.push(`<!--opt--><span class="wk">Tonight</span>${ico(tn.icon, true, tn.lo, isWindy(today), tn.desc)}low&nbsp;<b>${esc(tn.lo)}°C</b>`);
     if(tmrw) parts.push(`<span class="wk">Tomorrow</span>${ico(tmrw.icon, false, tmrw.hi, isWindy(tmrw), tmrw.desc)}<b>${esc(tmrw.hi)}°C</b>${rain(tmrw)}`);
     const dayName = d => esc(new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Europe/London"}).format(new Date(d.date + "T12:00:00Z")));
     /* five days in all (owner's choice, Nov 2026): now, tomorrow and the three days after */

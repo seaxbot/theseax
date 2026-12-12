@@ -208,6 +208,10 @@ def weather_line(ed, uk):
     if not d:
         return []
     desc = str(d.get("desc") or "").strip().lower()
+    # tonight's low is the overnight one (6pm to 8am) when the feed has it, not the day's minimum (owner, 12 Dec 2026)
+    tn = w.get("tonight") if isinstance(w.get("tonight"), dict) and isinstance(w["tonight"].get("lo"), (int, float)) else None
+    if tn and str(tn.get("until", ""))[:10] > f"{uk:%Y-%m-%d}":
+        d = dict(d, lo=tn["lo"])
     rain = f", {d.get('rain')}% chance of rain" if str(d.get("rain", "")).isdigit() and int(d["rain"]) >= 20 else ""
     out = [f"{WX_EMOJI.get(d.get('icon'), '') + ' ' if WX_EMOJI.get(d.get('icon')) else ''}{desc + ', ' if desc else ''}high of {d.get('hi')}C{rain}, "
            f"falling to {d.get('lo')}C tonight.{' 🥶' if isinstance(d.get('lo'), (int, float)) and d['lo'] < 2 else ''}"]

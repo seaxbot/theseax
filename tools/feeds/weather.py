@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 U = ("https://api.open-meteo.com/v1/forecast?latitude=51.7356&longitude=0.4685"
      "&current=temperature_2m,apparent_temperature,weather_code,wind_gusts_10m,wind_direction_10m,precipitation_probability"
      "&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max,wind_gusts_10m_max,wind_speed_10m_max"
+     "&hourly=temperature_2m,weather_code"
      "&timezone=Europe%2FLondon&wind_speed_unit=mph&forecast_days=7")
 CODES = {0: ("Clear", "sun"), 1: ("Mostly sunny", "sun"), 2: ("Partly cloudy", "cloudsun"), 3: ("Overcast", "cloud"),
          45: ("Fog", "fog"), 48: ("Fog", "fog"), 51: ("Drizzle", "rain"), 53: ("Drizzle", "rain"), 55: ("Drizzle", "rain"),
@@ -33,6 +34,20 @@ def main(out):
         w["days"].append({"date": day, "hi": round(d["temperature_2m_max"][i]), "lo": round(d["temperature_2m_min"][i]), "desc": ds,
                           "icon": ic, "rain": d["precipitation_probability_max"][i] or 0, "gust": round(d["wind_gusts_10m_max"][i]),
                           "wind": round(d["wind_speed_10m_max"][i])})
+    # tonight (owner, 12 Dec 2026: the strip showed the day's minimum, which was the frosty early morning, as "Tonight"):
+    # the lowest hourly temperature from 6pm today (or now, if later) to 8am tomorrow, with the most common weather then
+    h = j.get("hourly") or {}
+    hrs = list(zip(h.get("time", []), h.get("temperature_2m", []), h.get("weather_code", [])))
+    if hrs and d["time"]:
+        today = d["time"][0]
+        tmrw = d["time"][1] if len(d["time"]) > 1 else today
+        nowloc = (c.get("time") or "")[:13]
+        start = max(f"{today}T18", nowloc)
+        night = [x for x in hrs if start <= x[0][:13] <= f"{tmrw}T08" and x[1] is not None]
+        if night:
+            codes = [x[2] for x in night]
+            ds, ic = CODES.get(max(set(codes), key=codes.count), ("Cloudy", "cloud"))
+            w["tonight"] = {"lo": round(min(x[1] for x in night)), "desc": ds, "icon": ic, "until": f"{tmrw}T08:00"}
     json.dump(w, open(out, "w"), ensure_ascii=False, indent=1)
     print("weather", w["updatedAt"], w["days"][0])
 if __name__ == "__main__":
