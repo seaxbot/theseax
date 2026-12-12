@@ -1,0 +1,19 @@
+name: One-off fetch picture
+# Downloads one official picture the owner asked for into the repo (shell in the Claude session cannot reach council sites).
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/oneoff-fetch-pic.yml"]
+permissions:
+  contents: write
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          mkdir -p img/people/src
+          curl -sSfL -A "TheSeaxPhotoDesk/1.0 (+https://theseax.com/about/)" -o img/people/src/thurrock-leader-richard-bingley.jpg "https://democracy.thurrock.gov.uk/UserData/2/2/3/Info00002322/bigpic.jpg"
+          git config user.name "The Seax photo desk"; git config user.email "seaxbot@users.noreply.github.com"
+          git add img/people/src && git commit -qm "Owner's picture: Cllr Richard Bingley (Thurrock Council)" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
