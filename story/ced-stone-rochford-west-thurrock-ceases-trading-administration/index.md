@@ -1,6 +1,6 @@
-# Rochford's CED Stone stops trading after 48 years, around 40 jobs lost
+# Leading Essex landscaping firm CED Stone closes, around 40 jobs lost
 
-**The paving supplier, based for decades in West Thurrock, is in administration. Its boss says it will hit staff hard.**
+**The paving supplier, founded 48 years ago and based for decades in West Thurrock, is in administration.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Rochford, Essex, England. Published: Saturday 12 December 2026, 08:49 (UK time). Section: News. Topic: Business.
 
