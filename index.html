@@ -5394,6 +5394,8 @@ function weekendOn(){ const now = Date.now(), f = WK && WK.feature; return !!(f 
 function weekendId(){ return weekendOn() ? WK.feature.id : null; }
 /* owner, 28 Nov 2026 ("it's ok to be on both"): a story the owner has put on top (lead "ownerUntil" still running) may lead
    the page and be The Weekend's feature at the same time; any other time the feature stays out of the lead slots */
+/* a "more" card with "keepOut": true is shown only in The Weekend, not in the News lists, while the section is up (owner, 12 Dec 2026: "take out the purfleet darts from news and keep it in weekend") */
+function weekendKeepOut(id){ return !!(id && weekendOn() && (WK.more||[]).some(m => m && m.keepOut && m.id === id)); }
 function weekendSkipId(){ const id = weekendId(), L = (typeof ED !== "undefined" && ED && ED.lead) || null; return (id && L && L.id === id && L.ownerUntil && Date.now() < +new Date(L.ownerUntil)) ? null : id; }
 function renderWeekend(){
   const el = document.getElementById("weekend"); if(!el) return;
@@ -5631,7 +5633,7 @@ function rankStories(list, now){ return list.slice().sort((a,b) => frontScore(b,
 function frontPicks(){
   const now = Date.now();
   const pid = pinnedId();
-  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId() && s.id !== compSkipId() && s.id !== sponSkipId());
+  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId());
   const ranked = rankStories(list, now);
   let lead = null;
   const L = ED.lead || {};
@@ -5962,7 +5964,7 @@ function renderToday(){
 /* ---------- news: tiered ---------- */
 function renderNews(){
   const pid = pinnedId();
-  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && s.id !== compSkipId() && s.id !== sponSkipId()).slice().sort(byTime);
+  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId()).slice().sort(byTime);
   /* stories in the special report box are not repeated in the grid or More Essex news (owner, 9 Dec 2026) */
   const used = new Set([...heroList.map(s => s && s.id), ...pkgIds()]);
   const ranked = rankStories(all.filter(s => !used.has(s.id)), Date.now());

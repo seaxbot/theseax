@@ -1,5 +1,5 @@
 {
- "_note": "The Weekend (owner's section, 21 Nov 2026): a prominent weekend feature shown on the front page just below the lead, between 'from' and 'until' (UTC), then it hides itself. The feature story is not repeated in the lead slots, News grid or the Only on The Seax row while the section is up. 'tiles' must not repeat facts in the headline. 'checker' mounts the neighbourhood crime checker beside the feature. The newsroom never edits this file. 'more' (owner, 27 Nov 2026: 'we need 3 bits'): two further pieces shown beside the feature, each {id or href, kicker, headline, image, alt, dek, cta}.",
+ "_note": "The Weekend (owner's section, 21 Nov 2026): a prominent weekend feature shown on the front page just below the lead, between 'from' and 'until' (UTC), then it hides itself. The feature story is not repeated in the lead slots, News grid or the Only on The Seax row while the section is up. 'tiles' must not repeat facts in the headline. 'checker' mounts the neighbourhood crime checker beside the feature. The newsroom never edits this file. A 'more' card with \"keepOut\": true keeps that story out of the News lists while the section is up (owner, 12 Dec 2026). 'more' (owner, 27 Nov 2026: 'we need 3 bits'): two further pieces shown beside the feature, each {id or href, kicker, headline, image, alt, dek, cta}.",
  "from": "2026-12-11T17:00:00Z",
  "until": "2026-12-14T07:00:00Z",
  "title": "The Weekend Read",
@@ -42,7 +42,8 @@
    "image": "/img/stock/circus-tavern-purfleet-world-darts-championship-history.jpg",
    "alt": "The Circus Tavern on the Arterial Road, Purfleet. Photo: David Anstiss, CC BY-SA 2.0, via Wikimedia Commons",
    "dek": "Ally Pally is back. We look at the 14 years the World Championship spent at the Circus Tavern, and that 2007 final.",
-   "cta": "Read the story"
+   "cta": "Read the story",
+   "keepOut": true
   },
   {
    "href": "/news/basildon-council-takeover/",
