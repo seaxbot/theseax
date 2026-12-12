@@ -18,9 +18,13 @@ From 1994 to 2007, the Professional Darts Corporation held its world championshi
 
 ## A cabaret club on the old A13
 
-The Tavern opened at Meads Corner in 1974 as an entertainment complex, on the Arterial Road that used to carry the A13 from London. It seats 1,100 people.
+The Tavern opened at Meads Corner in 1974 as an entertainment complex. Its early programmes gave the address as London Road (A13), Purfleet, and the phone number as Purfleet 4001. It seats 1,100 people.
 
-In its early years it was a stop for big touring acts. Concert listings show the Four Tops playing a run of nights there in October 1978, Chas and Dave in April 1981 and the Shadows on their Silver Tour in late 1983.
+It was run by Wheatley Taverns, the company of the impresario Bob Wheatley. At its height the group ran 28 nightclubs and cabaret venues across the South and East, from Caesars Palace in Luton to the Windmill at Copford and the Barn at Braintree.
+
+The Tavern billed its nights as "star cabaret". Diners sat at tables in front of the stage, and the headline acts played a week at a time. In August 1975, Des O'Connor topped the bill from 4 to 9 August, followed by the Drifters, the Brother Lees and the comedy double act Wayne King and Terry Turner, with Brian Lee as compere.
+
+Big touring acts kept coming. Concert listings show the Four Tops playing a run of nights there in October 1978, Chas and Dave in April 1981 and the Shadows on their Silver Tour in late 1983.
 
 ## Darts splits in two
 
@@ -72,7 +76,9 @@ The World Seniors Championship was played there every year from 2022 to 2025, br
 
 ## The Tavern today
 
-Today the venue mostly runs comedy shows and club nights, including a retro night in its smaller Clowns Bar, with bookings well into 2027.
+The Tavern marked its 50th birthday in 2024 and now mostly runs comedy shows and club nights, including a retro night in its smaller Clowns Bar.
+
+Comedy is still the big draw, half a century after Des O'Connor. Its 2027 line-up includes the Ginger Giggle Club on 20 February, Katie Hopkins on 30 April and 1 May, Gary Delaney on 22 May and Jim Davidson on 23 October.
 
 Ally Pally will be packed for the next three weeks. But the story of the modern World Championship starts on the Arterial Road at Purfleet.
 
@@ -93,6 +99,7 @@ Main picture: the Circus Tavern by David Anstiss, CC BY-SA 2.0, via Wikimedia Co
 - [The Concert Database: Purfleet Circus Tavern](https://theconcertdatabase.com/venues/purfleet-circus-tavern)
 - [setlist.fm: Circus Tavern, Purfleet](https://www.setlist.fm/venue/circus-tavern-purfleet-england-6bd42aee.html)
 - [Time Out: World Darts Championship to stay at Alexandra Palace until 2031](https://www.timeout.com/london/news/its-official-the-world-darts-championship-is-set-to-stay-at-alexandra-palace-until-2031-120925)
+- [Pub Wiki: Bob Wheatley and Wheatley Taverns](https://pubwiki.co.uk/EssexPubs/GreatSaling/kbwheatley.shtml)
 
 ---
 Story page: https://theseax.com/story/circus-tavern-purfleet-world-darts-championship-history/
