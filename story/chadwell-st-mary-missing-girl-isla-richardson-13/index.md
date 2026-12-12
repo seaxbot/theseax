@@ -1,26 +1,21 @@
-# Chadwell St Mary girl, 13, missing since Tuesday
+# Missing Chadwell St Mary girl, 13, found safe
 
-**Police are appealing for help to find Isla Richardson. They believe she may have travelled to the Islington area of London.**
+**Isla Richardson had been missing since Tuesday afternoon. Police thanked everyone who shared their appeal.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wokingdon Road, Chadwell St Mary, Essex, England. Published: Friday 11 December 2026, 10:31 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wokingdon Road, Chadwell St Mary, Essex, England. Published: Saturday 12 December 2026, 23:04 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- Last seen in the Wokingdon Road area at about 3pm on 8 December
-- She was wearing a black hoodie, black tracksuit trousers and white Crocs
-- Call 101 quoting incident 1291 of 8 December
+- She was last seen on Tuesday 8 December
+- Police had thought she may have gone to Islington
 
 ## The story
 
-Essex Police are asking for help to find 13-year-old Isla Richardson, who is missing from the Chadwell St Mary area.
+Isla Richardson, the 13-year-old girl who went missing from Chadwell St Mary, has been found safe, Essex Police said on Saturday evening.
 
-She was last seen in the Wokingdon Road area at around 3pm on Tuesday 8 December.
+She had last been seen in the Wokingdon Road area at around 3pm on Tuesday 8 December, and officers had believed she may have travelled to the Islington area of London.
 
-Isla is described as 5ft 4in tall and slim, with very long, straight ginger hair. When she was last seen she was wearing a black hoodie, black tracksuit trousers and white Crocs.
-
-Officers believe she may have travelled to the Islington area of London.
-
-Anyone who has seen her or has information about where she is should call Essex Police on 101, or 999 in an emergency, quoting incident 1291 of 8 December.
+Announcing the news, the force's Thurrock district team said: "Thank you to everyone who shared our appeal."
 
 ## Sources
 

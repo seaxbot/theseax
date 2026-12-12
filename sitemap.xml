@@ -8,6 +8,7 @@
 <url><loc>https://theseax.com/corrections/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://theseax.com/briefing/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://theseax.com/story/the-seax-launches/</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://theseax.com/story/chadwell-st-mary-missing-girl-isla-richardson-13/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://theseax.com/story/s-solent-chieftains-2026-12-12/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://theseax.com/story/s-preview-colchester-salford-2026-12-12/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://theseax.com/story/s-isthmian-north-roundup-2026-12-12/</loc><lastmod>2026-12-12</lastmod></url>
@@ -54,7 +55,6 @@
 <url><loc>https://theseax.com/story/stansted-busiest-november-2-17m-passengers-christmas-1-5m/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://theseax.com/story/essex-fire-service-busiest-quarter-on-record-6727-incidents-response-times/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://theseax.com/story/grays-operation-limit-21-arrests-driver-arrested-twice/</loc><lastmod>2026-12-11</lastmod></url>
-<url><loc>https://theseax.com/story/chadwell-st-mary-missing-girl-isla-richardson-13/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://theseax.com/story/leigh-ward-by-election-result-greens-hold-simon-gittus/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://theseax.com/story/essex-long-term-empty-homes-october-2026-analysis/</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://theseax.com/story/a12-northbound-closed-j16-j17-galleywood-howe-green-van-lorry-crash/</loc><lastmod>2026-12-11</lastmod></url>
@@ -1276,7 +1276,7 @@
 <url><loc>https://theseax.com/news/saffron-walden-uttlesford/</loc><lastmod>2026-12-12</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/harlow-epping/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/traffic-travel/</loc><lastmod>2026-12-12</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/crime/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/crime/</loc><lastmod>2026-12-12</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/health/</loc><lastmod>2026-12-12</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/business/</loc><lastmod>2026-12-12</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/education/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
