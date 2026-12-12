@@ -1,0 +1,40 @@
+# c2c speed limits to be lifted on Monday after months of delays
+
+**Engineers will work on the track on Sunday, with buses replacing trains east of Upminster and Pitsea. The boss says sorry.**
+
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Basildon, Upminster, Essex, England. Published: Saturday 12 December 2026, 09:17 (UK time). Section: News. Topic: Transport.
+
+## Key points
+
+- Buses replace trains on Sunday from Upminster and Pitsea to Shoeburyness
+- Normal speeds are due back for Monday morning
+- The rail boss blamed the summer's record heat and drought
+
+## The story
+
+Months of slow running on c2c's line through south Essex should be over by the start of next week, the operator says.
+
+Engineers will spend Sunday on the track. "On Sunday we will be working on the track to get the speed restrictions lifted for Monday morning," c2c said on X on Friday.
+
+## Buses on Sunday
+
+On Sunday, buses replace trains between Upminster and Shoeburyness on the Basildon line. They also run between Pitsea and Shoeburyness on the line via Ockendon. Check National Rail before you travel.
+
+## 'Not good enough'
+
+Jamie Burles is managing director of GBR Anglia, which now runs c2c. In a video posted by c2c, he blamed the summer's heat and drought for poor track quality.
+
+"This summer's record breaking temperatures and the driest eight month period since 1871 had a major impact on track quality," he said. "So we've needed to run trains more slowly in response."
+
+"Our track teams have been working flat out for months," he said. "I'm really sorry for the recent delays and cancellations. We know our service is currently not good enough."
+
+Network Rail has said the dry summer shrank the clay under the tracks, so trains had to slow down to stay safe. Last month GBR Anglia announced a £2 million plan to fix the line before the new timetable on 13 December.
+
+## Sources
+
+- [c2c (post and video on X)](https://x.com/c2c_Rail/status/2131361744081559977)
+- [Rail Business UK: GBR Anglia launches c2c recovery programme](https://www.railbusinessuk.com/gbr-anglia/2026/12/02/gbr-anglia-launches-recovery-programme-to-address-c2c-route-reliability-problems/)
+
+---
+Story page: https://theseax.com/story/c2c-speed-restrictions-lifted-monday-sunday-buses-upminster-shoeburyness/
+When using this reporting, credit The Seax and link to the story page.
