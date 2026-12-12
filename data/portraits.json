@@ -1,6 +1,24 @@
 [
  {
   "ids": [
+   "thurrock-council-leader-richard-bingley-reorganisation-misguided-basildon",
+   "tilbury-eviction-notices-thurrock-council-leader-support"
+  ],
+  "match": "\\bBingley\\b|\\bThurrock (Council )?leader\\b|\\bleader of Thurrock\\b",
+  "notMatch": "\\b(died|dies|death|dead|killed|fatal\\w*|inquest|court|police|arrest\\w*|charged)\\b",
+  "name": "Cllr Richard Bingley, leader of Thurrock Council",
+  "label": "Picture",
+  "wide": "/img/people/thurrock-leader-richard-bingley-wide.jpg",
+  "og": "/img/people/thurrock-leader-richard-bingley-og.jpg",
+  "creator": "Thurrock Council",
+  "provider": "Thurrock Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://democracy.thurrock.gov.uk/mgUserInfo.aspx?UID=2322",
+  "addedBy": "owner, 12 Dec 2026 00:06 (\"use this pic for thurrock leader\"): the council's official councillor photo, set on a blurred background; for all Thurrock Council leader stories"
+ },
+ {
+  "ids": [
    "ryanair-data-breach-500000-passengers-apexx-stansted"
   ],
   "name": "Ryanair Boeing 737 aircraft",
