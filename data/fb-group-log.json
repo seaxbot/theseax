@@ -8930,8 +8930,8 @@
    "s": "stansted-contactless-egates-facial-recognition-early-2027",
    "t": 1797070285713,
    "h": "Stansted arrivals to skip passport scan at new eGates by early 2027",
-   "result": "pending",
-   "note": "Trial 2 Dec; Stansted eGates (w6, Uttlesford; neighbouring Braintree district); its 2nd Seax post today; submitted for admin approval 10:11"
+   "result": "live",
+   "note": "Trial 2 Dec; Stansted eGates (w6, Uttlesford; neighbouring Braintree district); its 2nd Seax post today; submitted for admin approval 10:11; approved (Facebook notification seen 12 Dec 11:45 run)"
   },
   {
    "g": "braintree-hub-2264",
@@ -9010,8 +9010,8 @@
    "s": "southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday",
    "t": 1797072180000,
    "h": "OK, it's officially Christmas! Coca-Cola truck heads to Southend on Monday",
-   "result": "pending",
-   "note": "Not a desk post: the owner crossposted the Page's Coca-Cola post here at about 10:43 (Facebook notification 'Your post was crossposted to ...'); seen by the 10:41 run as pending. Do not post this story here again."
+   "result": "live",
+   "note": "Not a desk post: the owner crossposted the Page's Coca-Cola post here at about 10:43 (Facebook notification 'Your post was crossposted to ...'); seen by the 10:41 run as pending. Do not post this story here again.; approved (Facebook notification seen 12 Dec 11:45 run)"
   },
   {
    "g": "chelmsford-community-uk-3645",
@@ -9060,6 +9060,14 @@
    "h": "A414 shut near Chelmsford after serious crash between van and car",
    "result": "live",
    "note": "Trial 2 Dec; NEW lead A414 crash near Chelmsford (w7, Chelmsford; passes the legal check: Essex Police statement, no one named, injuries not reported so none stated) 1 of 11; public safety item, allowed any day; map preview; live, seen in Published 11:47"
+  },
+  {
+   "g": "maldon-essex-local-4675",
+   "s": "heybridge-westcombe-park-medical-centre-delayed-no-full-time-gp",
+   "t": 1797076215000,
+   "h": "Heybridge 'has no full-time GP surgery' as medical centre stalls",
+   "result": "pending",
+   "note": "Trial 2 Dec; Heybridge GP surgery delay (w6, Maldon; passes the legal check: councillor's and leader's words, attributed) 1 of 11; Maldon's pending had cleared (owner's Coca-Cola crosspost approved); submitted for admin approval 11:50"
   }
  ],
  "joins": [
