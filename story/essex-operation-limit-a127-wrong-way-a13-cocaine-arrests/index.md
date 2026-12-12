@@ -1,4 +1,4 @@
-# Suspected stolen car driven the wrong way along the A127 after failing to stop for police
+# Suspected stolen car driven the wrong way along the A127
 
 **A suspected stolen car was driven the wrong way along the A127 after failing to stop. Two London men were arrested.**
 
@@ -6,8 +6,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## Key points
 
-- Suspected stolen car driven the wrong way along the A127 on 6 December
-- Two London men arrested and released under investigation
+- Men held on suspicion of dangerous driving, drug driving and vehicle theft
+- All the suspects have been released under investigation
 - 15 wraps of suspected cocaine found after an A13 stop at Stanford-le-Hope
 - Call 999 if a drink or drug driver poses an immediate danger
 
