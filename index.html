@@ -4774,7 +4774,7 @@ function renderTicker(){
   const pool = [];
   /* every section in one stream, strictly newest first */
   const add = (s, label) => { if(s && s.headline && s.time) pool.push({t: new Date(s.time).getTime(), text: (label ? label + ": " : "") + s.headline, href: storyHref(s), time: s.time}); };
-  ED.stories.forEach(s => add(s));
+  ED.stories.forEach(s => { if(!(typeof weekendKeepOut === "function" && weekendKeepOut(s.id))) add(s); });
   ED.sport.stories.forEach(s => add(s));
   deskItems().forEach(s => add(s, s.org));
   ED.community.forEach(s => add(s, s.org));
