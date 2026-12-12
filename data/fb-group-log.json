@@ -9090,8 +9090,8 @@
    "s": "a414-westbound-serious-crash-van-car-chelmsford-road-closed-12-december",
    "t": 1797076800000,
    "h": "A414 shut near Chelmsford after serious crash between van and car",
-   "result": "pending",
-   "note": "Trial 2 Dec; A414 crash near Chelmsford (w7, Chelmsford; neighbouring Epping Forest district, A414 corridor) 4 of 11; pending admin approval 12:00"
+   "result": "live",
+   "note": "Trial 2 Dec; A414 crash near Chelmsford (w7, Chelmsford; neighbouring Epping Forest district, A414 corridor) 4 of 11; pending admin approval 12:00 Approved: seen in Published at 16:51 on 12 Dec."
   },
   {
    "g": "billericay-community-support",
@@ -9132,6 +9132,14 @@
    "h": "c2c speed limits to be lifted on Monday after months of delays",
    "result": "live",
    "note": "Trial 2 Dec; c2c speed limits lifted (w7, south Essex) 4 of 11; posted about 16:46, Stanford-le-Hope commuters on c2c; hook does not say where the slow running was. Its newest post was no longer ours. Live at once (seen in Published)."
+  },
+  {
+   "g": "epping-forest-forum",
+   "s": "ryanair-data-breach-500000-passengers-apexx-stansted",
+   "t": 1797094212851,
+   "h": "Ryanair data breach hits personal details of 500,000 passengers",
+   "result": "pending",
+   "note": "Trial 2 Dec; Ryanair data breach (w7, Essex-wide) 19 of 20; posted about 16:53, submitted to admins for approval (seen in Pending); Ryanair statement attributed, no claim that local passengers are affected; its 3rd Seax post today (A414, and the overnight Circus Tavern post whose outcome is unknown)."
   }
  ],
  "joins": [
