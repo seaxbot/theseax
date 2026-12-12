@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "stansted-contactless-egates-facial-recognition-early-2027"
+  ],
+  "name": "Picture supplied by GOV.UK (Home Office)",
+  "label": "Picture",
+  "wide": "/img/people/stansted-contactless-egates-facial-recognition-early-2027-wide.jpg",
+  "og": "/img/people/stansted-contactless-egates-facial-recognition-early-2027-og.jpg",
+  "creator": "GOV.UK (Home Office)",
+  "provider": "GOV.UK (Home Office)",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.gov.uk/government/publications/getting-through-the-uk-border-faster/contactless-travel-using-egates",
+  "addedBy": "photo desk 12 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "colchester-city-council-ai-written-complaints-fake-court-cases"
   ],
   "match": "(?!x)x",
