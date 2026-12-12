@@ -1,38 +1,46 @@
-# Essex set for sharp frost tonight as temperatures fall to -3C
+# Frosty start in Essex gives way to a milder, damp weekend
 
-**Clear skies will let temperatures drop below freezing across much of Essex overnight. Rain arrives by Saturday evening and it turns milder.**
+**Saturday began below freezing across much of Essex. Cloud and drizzle move in through the day, and it stays milder on Sunday and into next week.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 11 December 2026, 18:50 (UK time). Section: News. Topic: Weather.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 11 December 2026, 18:50 (UK time). Updated: Saturday 12 December 2026, 05:06. Section: News. Topic: Weather.
 
 ## Key points
 
-- Lows of -3C, coldest away from the coast
-- No Met Office weather warnings in force
-- Milder and wetter from Saturday night
+- Highs of about 11C on Saturday and Sunday, says Open-Meteo
+- Rain chance rises to 78% in Chelmsford on Sunday
+- Overnight lows stay well above freezing from tonight
 
 ## The story
 
-Much of Essex is in for a sharp frost tonight, with temperatures falling as low as -3C.
+Essex woke up to a frosty start on Saturday, but the cold will not last.
 
-The Met Office says skies will stay partly cloudy and dry through Friday evening, with long clear spells overnight. Winds will be light, so frost will form across many areas away from the coast.
+## Frosty start
 
-The Met Office forecast that it would already be down to 3C in Southend and Clacton, and 2C in Braintree, by 7pm. In Chelmsford it was 2C at about 5.30pm but felt more like -2C, according to Open-Meteo.
+Open-Meteo showed Chelmsford at -1C shortly after midnight, with a feels-like temperature of -4C. It forecast a low of -3C for the early hours of Saturday.
 
-## What to expect
+Allow extra time to clear windscreens this morning, and take care on untreated roads and pavements.
 
-Drivers heading out early on Saturday should allow extra time to clear windscreens and take care on untreated roads and pavements, where there could be icy patches.
+## Today
 
-It is worth checking on elderly neighbours and relatives, and keeping pets indoors overnight.
+Open-Meteo forecasts a high of 11C in Chelmsford, with a 67% chance of rain. Drizzle is expected later, with gusts up to 24mph.
 
-## Saturday and beyond
+On Friday afternoon, the Met Office said cloud would build through Saturday, with light rain arriving by dusk.
 
-Saturday starts cold and partly cloudy. Cloud will build through the day, and light rain should arrive by dusk. Highs will reach about 9C.
+## Tonight
 
-Saturday night will be much milder than tonight. The Met Office says Sunday will be mostly dry and cloudy, with fresh winds and mild temperatures. Patchy rain is expected on Monday, becoming more widespread and persistent on Tuesday.
+It will be much milder than last night. Open-Meteo forecasts a low of about 5C in Chelmsford, so frost is not expected.
 
-There are no Met Office weather warnings in force for Essex for the next week.
+## Sunday
 
-We will update this story with the full weekend forecast on Saturday morning.
+Open-Meteo forecasts a high of 11C, a 78% chance of rain and gusts up to 27mph. The Met Office's Friday outlook said Sunday would be mostly dry and cloudy, with fresh winds.
+
+## Early next week
+
+It stays mild. Open-Meteo forecasts highs of 11C on Monday and 13C on Tuesday. The Met Office said on Friday that patchy rain on Monday would become more widespread and persistent on Tuesday.
+
+## Warnings
+
+There were no Met Office weather warnings for Essex when we last checked on Friday evening. Check the Met Office warnings page for the latest before you travel.
 
 ## Sources
 
