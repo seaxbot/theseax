@@ -1,0 +1,21 @@
+newsnow ok 106 items; feeds 415/435 read (269 unchanged), 20 failed; new in 4h {'O': 0, 'M': 20, 'L': 18}; in 24h {'O': 39, 'M': 80, 'L': 84}
+  failed: Feering Parish Council | ParseError: not well-formed (invalid token): line 574, column 378
+  failed: Althorne Parish Council | URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f
+  failed: CommunityAd magazines | HTTP 403
+  failed: Lakeside shopping centre | robots.txt does not allow this feed
+  failed: Community 360 (Braintree & Colchester) | ParseError: not well-formed (invalid token): line 87, column 407
+  failed: Havens Hospices | HTTP 403
+  failed: Third Sector | HTTP 403
+  failed: Sanctus, Chelmsford | HTTP 403
+  failed: Hertfordshire Police (Essex mentions only) | HTTP 403
+  failed: Cambridgeshire Police (Essex mentions only) | HTTP 403
+  failed: British Transport Police (Essex mentions only) | HTTP 403
+  failed: Hampshire and Isle of Wight Constabulary (Essex mentions only) | HTTP 403
+  failed: Bedfordshire Police (Essex mentions only) | HTTP 403
+  failed: Thames Valley Police (Essex mentions only) | HTTP 403
+  failed: Surrey Police (Essex mentions only) | HTTP 403
+  failed: City of London Police (Essex mentions only) | HTTP 403
+  failed: Suffolk Police (Essex mentions only) | HTTP 403
+  failed: Norfolk Police (Essex mentions only) | HTTP 403
+  failed: Kent Police (Essex mentions only) | HTTP 403
+  failed: Sussex Police (Essex mentions only) | HTTP 403
