@@ -9066,8 +9066,16 @@
    "s": "heybridge-westcombe-park-medical-centre-delayed-no-full-time-gp",
    "t": 1797076215000,
    "h": "Heybridge 'has no full-time GP surgery' as medical centre stalls",
-   "result": "pending",
-   "note": "Trial 2 Dec; Heybridge GP surgery delay (w6, Maldon; passes the legal check: councillor's and leader's words, attributed) 1 of 11; Maldon's pending had cleared (owner's Coca-Cola crosspost approved); submitted for admin approval 11:50"
+   "result": "live",
+   "note": "Trial 2 Dec; Heybridge GP surgery delay (w6, Maldon; passes the legal check: councillor's and leader's words, attributed) 1 of 11; Maldon's pending had cleared (owner's Coca-Cola crosspost approved); submitted for admin approval 11:50; approved about 11:51 (notification)"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "a414-westbound-serious-crash-van-car-chelmsford-road-closed-12-december",
+   "t": 1797076405000,
+   "h": "A414 shut near Chelmsford after serious crash between van and car",
+   "result": "live",
+   "note": "Trial 2 Dec; A414 crash near Chelmsford (w7, Chelmsford) 2 of 11; its 3rd Seax post today; live, seen in Published 11:53"
   }
  ],
  "joins": [
