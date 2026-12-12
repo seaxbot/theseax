@@ -42,6 +42,7 @@ Operation Limit runs through December. If you think someone is driving under the
 ## Sources
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/essex-police-steps-up-action-against-drink-and-drug-driving-this-christmas/)
+- [Your Thurrock](https://www.yourthurrock.com/2026/12/12/grays-21-arrests-in-one-day-as-part-of-christmas-anti-drink-and-drug-driving-road-safety-campaign/)
 
 ---
 Story page: https://theseax.com/story/essex-operation-limit-a127-wrong-way-a13-cocaine-arrests/
