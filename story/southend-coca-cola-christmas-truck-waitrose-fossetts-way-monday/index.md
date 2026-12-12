@@ -1,4 +1,4 @@
-# Coca-Cola Christmas truck returns to Southend on Monday
+# OK, it's officially Christmas! Coca-Cola truck heads to Southend on Monday
 
 **The lit-up lorry parks at Waitrose on Fossetts Way from 11am to 8pm. Entry is free.**
 
