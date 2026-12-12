@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "ced-stone-rochford-west-thurrock-ceases-trading-administration"
+  ],
+  "match": "(?!x)x",
+  "name": "The Kyoto Garden in Holland Park, London, one of the projects CED Stone supplied",
+  "label": "Picture",
+  "wide": "/img/people/ced-stone-kyoto-garden-holland-park-wide.jpg",
+  "og": "/img/people/ced-stone-kyoto-garden-holland-park-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 12 Dec 2026 08:50 (\"pic for CED stone: Kyoto garden at Holland Park\")"
+ },
+ {
+  "ids": [
    "stansted-contactless-egates-facial-recognition-early-2027"
   ],
   "name": "Picture supplied by GOV.UK (Home Office)",
