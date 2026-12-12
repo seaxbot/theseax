@@ -869,6 +869,8 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .wk-below{position:relative}
 .wk-below .seax-lookup,.wk-below .seax-hlookup,.wk-below .seax-plookup{margin:0;background:#fff;color:var(--ink);border-radius:10px}
 .wk-below > div{max-height:470px;overflow:auto}
+/* Level columns on desktop (owner, 12 Dec 2026: "make weekend read level"): the side cards take exactly the height of the big read, with their pictures shrinking to fit, so the two columns finish together. */
+@media (min-width:961px){.wk-three > .wk-more,.wk-three:has(.wk-main) > .wk-more{align-self:stretch;contain:size;grid-auto-rows:minmax(0,1fr)}.wk-three > .wk-main{align-self:stretch}.wk-more a{min-height:0}.wk-more .wk-img{flex:1 1 0;min-height:70px;overflow:hidden}.wk-more .wk-img img{height:100%;aspect-ratio:auto;object-fit:cover}.wk-more p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 @media (max-width:960px){.wk-main .seax-hlookup .hl-out{max-height:none;overflow:visible}.wk-three{grid-template-columns:1fr}.wk-more{grid-template-rows:none;grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.wk-more{grid-template-columns:1fr}.wk-more h3{font-size:19px}}
 @media (max-width:960px){.wk-grid{grid-template-columns:1fr}.wk-side .seax-lookup .sl-out{max-height:none}}
