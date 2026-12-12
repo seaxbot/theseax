@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "stansted-contactless-egates-facial-recognition-early-2027"
+  ],
+  "match": "(?!x)x",
+  "name": "A traveller looks into the camera at a contactless eGate",
+  "plainCaption": "A traveller looks into the camera at a contactless eGate. Library image, not taken at Stansted.",
+  "wide": "/img/people/contactless-egates-face-check-wide.jpg",
+  "og": "/img/people/contactless-egates-face-check-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 12 Dec 2026 08:55 (\"egates face stansted story pix\")"
+ },
+ {
+  "ids": [
    "ced-stone-rochford-west-thurrock-ceases-trading-administration"
   ],
   "match": "(?!x)x",
