@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "colchester-city-council-ai-written-complaints-fake-court-cases"
+  ],
+  "match": "(?!x)x",
+  "name": "Illustration: a council officer reads a long complaint written with AI",
+  "label": "Illustration",
+  "wide": "/img/people/ai-complaints-illustration-wide.jpg",
+  "og": "/img/people/ai-complaints-illustration-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 12 Dec 2026 08:41 (\"use this pic\") for the Colchester AI complaints story"
+ },
+ {
+  "ids": [
    "thurrock-council-leader-richard-bingley-reorganisation-misguided-basildon",
    "tilbury-eviction-notices-thurrock-council-leader-support"
   ],
