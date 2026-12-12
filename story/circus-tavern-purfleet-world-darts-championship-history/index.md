@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Pur
 
 The World Darts Championship got under way at Alexandra Palace on Friday, with £5 million in prize money and Luke Littler chasing a third title in a row. Only one player has done that before, and he did it at the Circus Tavern in Purfleet.
 
-From 1994 to 2007, the Professional Darts Corporation held its world championship at the Tavern every Christmas. For 14 winters, a cabaret club on the Arterial Road was the most important room in darts.
+From 1994 to 2007, the Professional Darts Corporation held its world championship at the Tavern every Christmas. For 14 winters, a cabaret club on the Arterial Road was the most important room in world darts.
 
 ## A cabaret club on the old A13
 
