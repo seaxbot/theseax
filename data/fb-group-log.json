@@ -8810,8 +8810,8 @@
    "s": "ryanair-data-breach-500000-passengers-apexx-stansted",
    "t": 1797066277496,
    "h": "Ryanair data breach hits personal details of 500,000 passengers",
-   "result": "pending",
-   "note": "Trial 2 Dec; Ryanair data breach (w7, Essex-wide) 11 of 20; posted 09:04, submitted to admins for approval; statement attributed, no claim that local passengers are affected"
+   "result": "live",
+   "note": "Trial 2 Dec; Ryanair data breach (w7, Essex-wide) 11 of 20; posted 09:04, submitted to admins for approval; statement attributed, no claim that local passengers are affected; approved about 09:47 (notification)"
   },
   {
    "g": "west-thurrock-4522",
@@ -8866,8 +8866,8 @@
    "s": "c2c-speed-restrictions-lifted-monday-sunday-buses-upminster-shoeburyness",
    "t": 1797068770149,
    "h": "c2c speed limits to be lifted on Monday after months of delays",
-   "result": "pending",
-   "note": "Trial 2 Dec; c2c speed limits lifted Monday (w7, south Essex); its 3rd Seax post today; submitted for admin approval 09:46"
+   "result": "live",
+   "note": "Trial 2 Dec; c2c speed limits lifted Monday (w7, south Essex); its 3rd Seax post today; submitted for admin approval 09:46; approved about 09:47 (notification)"
   },
   {
    "g": "west-thurrock-4522",
@@ -8906,8 +8906,8 @@
    "s": "stansted-contactless-egates-facial-recognition-early-2027",
    "t": 1797069714293,
    "h": "Stansted arrivals to skip passport scan at new eGates by early 2027",
-   "result": "pending",
-   "note": "Trial 2 Dec; Stansted eGates (w6, Uttlesford; neighbouring Braintree area); its 3rd Seax post today; submitted for admin approval 10:01"
+   "result": "live",
+   "note": "Trial 2 Dec; Stansted eGates (w6, Uttlesford; neighbouring Braintree area); its 3rd Seax post today; submitted for admin approval 10:01; approved about 10:02 (notification)"
   }
  ],
  "joins": [
