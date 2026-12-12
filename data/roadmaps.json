@@ -1794,6 +1794,17 @@
   "town": "Southend",
   "w": 1200
  },
+ "southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-12T10:33:34Z",
+  "road": "Fossetts Way",
+  "sig": "[[\"Fossetts Way\", \"Eastern Avenue\"], \"Southend-on-Sea\", null]",
+  "src": "/img/maps/southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday.svg",
+  "town": "Southend-on-Sea",
+  "w": 1200
+ },
  "southend-college-trio-nonetheless-bbc-introducing-debut-single": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
