@@ -5047,5 +5047,20 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/grays-21-arrests/",
   "addedBy": "Essex Police news sweep, 11 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "match": "\\bCastle Point (Borough )?[Cc]ouncil\\b|\\bCastle Point\\b.*\\b([Cc]ouncil|councillors?|Local Plan|local plan|budget|cabinet|leader|planning)\\b",
+  "notMatch": "\\b(died|dies|death|dead|killed|fatal\\w*|inquest|court|police|arrest\\w*|charged|crash|fire)\\b",
+  "generic": true,
+  "name": "Castle Point Borough Council's offices in Kiln Road, Thundersley",
+  "label": "Picture",
+  "wide": "/img/people/castle-point-council-offices-wide.jpg",
+  "og": "/img/people/castle-point-council-offices-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 12 Dec 2026 00:47 (\"use this for castle point council stories if nothing better\"): owner-supplied aerial photo of the council offices; generic, so any story-specific picture wins"
  }
 ]
