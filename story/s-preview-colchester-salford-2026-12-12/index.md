@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 ## The story
 
-Colchester United went down 1-0 to second-placed Salford City at the Peninsula Stadium on Saturday, a result that keeps them out of the League Two relegation zone only on goal difference. Brendan Wiredu, who used to play for the U's, scored the only goal in the 76th minute.
+Colchester United lost 1-0 to second-placed Salford City at the Peninsula Stadium on Saturday 12 December. The result keeps them out of the League Two relegation zone only on goal difference. Brendan Wiredu, who used to play for the U's, scored the only goal in the 76th minute.
 
 Captain Jack Tucker kept the scores level in a quiet first half with a last-ditch tackle in the six-yard box to stop Macauley Langstaff. After the break Norris turned Adrian Akande's curling shot over the bar, Kelly Nmai had a goal ruled out for offside and Langstaff headed against a post. Wiredu then struck from the edge of the area after an error by Sean Raggett, and Moses Sesay's deflected shot went just wide before Norris kept out Payne's free-kick heading for the corner.
 

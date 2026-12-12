@@ -6,7 +6,6 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bil
 
 ## Key points
 
-- Billericay trailed 1-0 at half-time
 - Slough are 22nd in the National League South
 - Slough have won four of their 21 league games
 
