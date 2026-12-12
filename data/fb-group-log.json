@@ -8690,8 +8690,8 @@
    "s": "chelmsford-royal-mail-delivery-office-backlog-marie-goldman-visit",
    "t": 1797062338109,
    "h": "Chelmsford MP finds late-November post still stuck at delivery office",
-   "result": "pending",
-   "note": "Trial 2 Dec; Chelmsford Royal Mail backlog (w6, Chelmsford) 1 of 11; posted 07:58, submitted to admins for approval; MP's words attributed"
+   "result": "live",
+   "note": "Trial 2 Dec; Chelmsford Royal Mail backlog (w6, Chelmsford) 1 of 11; posted 07:58, submitted to admins for approval; MP's words attributed Approved within minutes (notification)."
   },
   {
    "g": "ongar-community-group-essex-roup",
@@ -8700,6 +8700,14 @@
    "h": "Epping Forest leader hits back over Qualis fraud claims",
    "result": "live",
    "note": "Trial 2 Dec; Epping Forest leader on Qualis claims (w6, Epping) 1 of 11; posted 08:02, live at once; leader's statement attributed, claims kept as unproven, no one accused named"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "ryanair-data-breach-500000-passengers-apexx-stansted",
+   "t": 1797062728068,
+   "h": "Ryanair data breach hits personal details of 500,000 passengers",
+   "result": "live",
+   "note": "Trial 2 Dec; Ryanair data breach (w7, Essex-wide) 3 of 20; posted 08:05, live at once; Stansted angle. NEAR MISS: first draft called Ryanair 'Stansted's biggest airline', which the story does not say; cleared and reworded before posting"
   }
  ],
  "joins": [
