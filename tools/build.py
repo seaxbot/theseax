@@ -2090,6 +2090,15 @@ def body_with_charts(it, body, opening=""):
         out.append(f'<h2 class="bsub" style="font-size:1.25em;line-height:1.25;margin:1.6em 0 .4em">{E(p[3:].strip())}</h2>' if p.startswith("## ") else f"<p>{emph(xlinks(ilinks(E(p)), allowed))}</p>")
         for c in charts:
             if int(c.get("after", len(paras) - 1)) == i or (i == len(paras) - 1 and int(c.get("after", 0)) >= len(paras)):
+                if c.get("kind") == "youtube" and re.fullmatch(r"[A-Za-z0-9_-]{11}", str(c.get("vid") or "")):
+                    # a second YouTube video inside the story body (owner, 12 Dec 2026: the 2007 final again under "The greatest final")
+                    yv = str(c["vid"]); yu = f"https://www.youtube.com/watch?v={yv}"
+                    out.append(f'<figure class="stock chart"><a href="{yu}" target="_blank" rel="noopener" data-vid="{yv}" '
+                               f'onclick="var f=document.createElement(\'iframe\');f.src=\'https://www.youtube-nocookie.com/embed/\'+this.dataset.vid+\'?autoplay=1&rel=0&playsinline=1\';f.allow=\'autoplay; encrypted-media; picture-in-picture\';f.allowFullscreen=true;f.style.cssText=\'display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px\';this.replaceWith(f);return false" '
+                               f'style="position:relative;display:block;border-radius:10px;overflow:hidden"><img src="https://i.ytimg.com/vi/{yv}/hqdefault.jpg" width="480" height="360" alt="{E(c.get("alt") or "Play video")}" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block">'
+                               '<span aria-hidden="true" style="position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;background:rgba(204,0,0,.92);border-radius:14px"><span style="position:absolute;left:30px;top:15px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff"></span></span></a>'
+                               f'<figcaption><b>Video</b>: {E(c.get("caption") or "")} <a href="{yu}" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>')
+                    continue
                 if c.get("kind") == "video":  # our own short clip (owner, 1 Dec 2026: Grimsby v Colchester)
                     if c.get("warning"):  # red warning box above the clip (owner, 1 Dec 2026)
                         out.append(f'<p class="cwarn" role="note" style="background:#fdf1f1;border-left:5px solid #c8102e;padding:12px 14px;border-radius:6px;font-size:.95em;margin:1.2em 0 .4em"><b>Warning:</b> {E(str(c["warning"]))}</p>')
