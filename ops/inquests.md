@@ -51,3 +51,7 @@ It merges your items into the edition's "stories" or "courts" by id (marking the
 
 ## 6. FINISH
 One line: shortlist size (hearings, openings, outcomes), candidates searched, stories published or updated (ids), anything removed, and whether the push succeeded.
+
+
+## OWNER HOLD: HARDCASTLE INQUEST (owner, Sat 12 Dec 2026)
+The owner said: "Let's wait for coroner ruling but have the background all ready to go". The inquest into Paul Hardcastle, 35 (ct-inq-hardcastle-20260112, died 12 Jan 2026 after a police chase near Ongar), is listed for Monday 14 December. Write NO preview or on-the-day story. The background, sources and legal notes are ready in ops/drafts/ct-inq-hardcastle-20260112.json. Once the conclusion is on the coroner's list, or a readable or official report of the hearing gives it (never a Newsquest or Reach title), publish an OUTCOME story (kind B) with id "ct-inq-hardcastle-20260112". Lead on the conclusion, worded exactly as the list or report gives it, and attribute it. Add what the hearing heard only as a readable or official report states it. Then use the draft's backgroundBody, and end with a short line explaining what an inquest is. Follow the draft's "legal" list. If the hearing is adjourned with no conclusion, publish nothing and say so in the run summary. This note lapses once the outcome story is live, or on 31 Jan 2027.

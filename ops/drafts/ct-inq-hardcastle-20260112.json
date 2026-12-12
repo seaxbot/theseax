@@ -1,0 +1,55 @@
+{
+ "note": "OWNER HOLD (12 Dec 2026): background for the Hardcastle inquest outcome story. Do NOT publish a preview or on-the-day story. Publish only once the coroner's conclusion is known. See ops/inquests.md and ops/newsroom.md note b0zzt.",
+ "id": "ct-inq-hardcastle-20260112",
+ "section": "stories",
+ "kind": "court",
+ "org": "Essex Coroner",
+ "tag": "Court",
+ "icon": "court",
+ "place": "Ongar",
+ "areas": [
+  "epping"
+ ],
+ "weight": 6,
+ "source": "Essex Coroner",
+ "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Hardcastle",
+ "listing": "HARDCASTLE Paul, 35 Years, died 12 January 2026 at Ongar, Essex. Opening 5 February 2026 09:30; Inquest Hearing Monday 14 December 2026 10:00, Court Room 3, Library Hub (one day). Venue town not stated: give no town.",
+ "identity": "Name, age 35 and date of death 12 January match Essex Police (13 Jan), Your Harlow (6 Feb), LBC and Greatest Hits Radio (23 Oct). He was the son of the musician and producer Paul Hardcastle; reports call him Paul Hardcastle Jr.",
+ "backgroundBody": [
+  "## What happened",
+  "Essex Police said his motorbike crashed into a van on the A414 near Bobbingworth at about 6.38pm on 12 January. He died at the scene.",
+  "A police car had been chasing the bike. The force said the chase began after a report that the bike had failed to stop for officers in Ongar High Street a short time earlier.",
+  "The inquest was opened on 5 February. Your Harlow reported that the hearing was told he died from chest and abdominal injuries.",
+  "## The police watchdog",
+  "Because police were chasing him, the case went to the Independent Office for Police Conduct (IOPC), which looks into complaints and serious incidents involving police. Essex Police said this referral is mandatory in cases like this.",
+  "Greatest Hits Radio reported in October that the watchdog found officers had behaved properly in the pursuit.",
+  "The same investigation turned up body-worn video of three other officers who went to the scene afterwards. They had not been part of the chase. The footage showed them joking about his death, in a story first reported by The Times.",
+  "Essex Police apologised to the family. It called the remarks \"needless, insensitive and unacceptable\" and said the behaviour was \"addressed directly with the officers involved\".",
+  "His father has pushed for tougher action against the three officers. \"It was the constant laughing and sniggering,\" he told LBC."
+ ],
+ "also": [
+  {
+   "name": "Essex Police",
+   "url": "https://www.essex.police.uk/news/essex/news/news/2026/january/bobbingworth-fatal-collision-on-a414/"
+  },
+  {
+   "name": "Your Harlow",
+   "url": "https://www.yourharlow.com/2026/02/06/paul-hardcastles-son-died-from-chest-injuries-in-crash-on-a414/"
+  },
+  {
+   "name": "Greatest Hits Radio Essex",
+   "url": "https://www.hellorayo.co.uk/greatest-hits/essex/news/essex-police-apology-paul-hardcastle-son-body-worn-video"
+  },
+  {
+   "name": "LBC",
+   "url": "https://www.lbc.co.uk/article/police-joked-at-the-scene-of-my-sons-death-says-paul-hardcastle-5HjdkLt_2/"
+  }
+ ],
+ "legal": [
+  "Essex Police said on 13 Jan that the van driver was arrested and released under investigation. No source read by 12 Dec says how that ended. Do not mention the van driver's arrest unless police or a court report its outcome, and then only as they state it.",
+  "Never say or hint why he crashed or who was at fault beyond what the coroner's conclusion or a report of the hearing states, attributed.",
+  "If anything read shows the death was self-inflicted, or the listed conclusion is suicide, publish nothing (inquest rule 2 i).",
+  "The father is a public figure; the son is named in body only, not in the headline. Use at most one quote under 15 words from any one outlet's copy."
+ ],
+ "headlineIdea": "Ongar police chase motorcyclist's death was <conclusion>, inquest finds (rewrite around the conclusion; must contain 'inquest' or 'coroner'; 50 to 70 characters)"
+}
