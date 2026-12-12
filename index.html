@@ -5302,6 +5302,11 @@ function fixturesNewsStory(){
   /* no doubling up (owner, 5 Dec 2026): if today's club preview is already a News story, the round-up card stays out */
   const inNewsNow = new Set((ED.stories || []).map(x => x && x.id));
   const previewInNews = [...inNewsNow].some(i => /^s-preview-/.test(i||"") && (i||"").endsWith(ukDayKey(now)));
+  /* SATURDAYS (owner, 12 Dec 2026: "remove southend united preview from more essex news and keep it in sport... the main
+     sports fixtures for the weekend... moved up to top news section from 0600 - yes lets make that a rule every Saturday"):
+     the fixtures round-up holds this News card from 06:00 to 15:00 UK, and club previews stay in Sport only. */
+  const isSat = new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",weekday:"short"}).format(now) === "Sat";
+  if(isSat) return (ukHour >= 6 && ukHour < 15 && !previewInNews) ? (st.find(x => x && x.id === id && x.headline) || null) : null;
   const fx = ukHour < 15 && !previewInNews ? st.find(x => x && x.id === id && x.headline) : null;
   if(fx) return fx;
   /* match-day previews for Southend United and Colchester United (owner's rule, 20 Nov 2026): the preview takes the same

@@ -1,3 +1,5 @@
+OWNER RULE, Sat 12 Dec 2026 00:54 (EVERY SATURDAY WITH SIGNIFICANT SPORT): club previews (Southend United, Colchester United and the rest) no longer take a card in the News section on Saturdays; they stay in Sport only. Instead the SATURDAY FIXTURES ROUND-UP (step 5S, id "s-essex-fixtures-<Saturday's date>") is the News card, shown from 06:00 to 15:00 UK (index.html does this by itself). So it must be live BEFORE 06:00: the FRIDAY 23:05 run writes it (with the next day's date in the id and "kickoff" set to the first 3pm kick-off), using the fixtures and the previews the 18:05 run wrote; the Saturday 07:05 run then updates the same id with any team news. "Significant sport" means Southend United or Colchester United play, or at least five Essex men's first teams play that day; if not, skip the round-up. Everything else in step 5S still applies.
+
 # The Seax sport desk: standing instructions
 
 OWNER RULE, 11 Dec 2026: every story, new or updated, goes through the three-pass check in ops/style.md section 0 (writing and construction in plain English; legal and editorial, including balance; accuracy) before it is published. Read that section every run.
