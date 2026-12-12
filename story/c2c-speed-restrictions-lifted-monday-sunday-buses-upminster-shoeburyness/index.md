@@ -28,7 +28,9 @@ Jamie Burles is managing director of GBR Anglia, which now runs c2c. In a video 
 
 "Our track teams have been working flat out for months," he said. "I'm really sorry for the recent delays and cancellations. We know our service is currently not good enough."
 
-Network Rail has said the dry summer shrank the clay under the tracks, so trains had to slow down to stay safe. Last month GBR Anglia announced a £2 million plan to fix the line before the new timetable on 13 December.
+Network Rail has said the dry summer shrank the clay under the tracks, so trains had to slow down to stay safe. Last month GBR Anglia announced a [£2 million plan](https://theseax.com/story/c2c-gbr-anglia-2m-reliability-plan-december-works/) to fix the line before the new timetable on 13 December.
+
+For the full picture of how c2c went from one of Britain's most punctual railways to this, read our investigation: [From best in Britain to below standard: what's going wrong at c2c](https://theseax.com/story/c2c-best-in-britain-to-not-good-enough-investigation/).
 
 ## Sources
 
