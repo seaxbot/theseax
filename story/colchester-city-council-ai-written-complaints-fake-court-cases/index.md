@@ -1,4 +1,4 @@
-# AI complaints quoting fake court cases swamp Colchester City Council
+# Complaints written by AI swamp Colchester City Council
 
 **Residents used to send a short email. Now they send five pages of legal speak, an officer told councillors.**
 
