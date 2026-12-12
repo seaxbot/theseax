@@ -1,0 +1,23 @@
+page 1: 10 rows
+page 2: 10 rows
+page 3: 10 rows
+page 4: 10 rows
+page 5: 10 rows
+page 6: 10 rows
+page 7: 10 rows
+page 8: 10 rows
+page 9: 10 rows
+page 10: 10 rows
+page 11: 10 rows
+page 12: 10 rows
+page 13: 10 rows
+page 14: 10 rows
+page 15: 10 rows
+page 16: 10 rows
+page 17: 10 rows
+page 18: 10 rows
+page 19: 10 rows
+page 20: 10 rows
+page 21: 10 rows
+case url check: https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Martin -> 10 rows, finds MARTIN Terry James
+{"generated": "2026-12-12T08:56:37Z", "pagesRead": 21, "lastPage": 357, "rows": 191, "cases": 158, "caseUrlCheck": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Martin -> 10 rows, finds MARTIN Terry James", "errors": []}
