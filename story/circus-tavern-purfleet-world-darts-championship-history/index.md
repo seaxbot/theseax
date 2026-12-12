@@ -14,23 +14,39 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Pur
 
 The World Darts Championship got under way at Alexandra Palace on Friday, with £5 million in prize money and Luke Littler chasing a third title in a row. Only one player has done that before, and he did it at the Circus Tavern in Purfleet.
 
-From 1994 to 2007, the Professional Darts Corporation held its world championship at the Tavern every Christmas. The venue opened at Meads Corner on the Arterial Road in 1974 as a cabaret and function club. For 14 winters it was the most important room in darts.
+From 1994 to 2007, the Professional Darts Corporation held its world championship at the Tavern every Christmas. For 14 winters, a cabaret club on the Arterial Road was the most important room in darts.
 
-## How it started
+## A cabaret club on the old A13
 
-It began with a split. In the early 1990s, 16 of the world's top players broke away from the game's governing body and set up their own organisation. They needed a home for their own world championship, and the first one was played at the Tavern from 28 December 1993 to 2 January 1994.
+The Tavern opened at Meads Corner in 1974 as an entertainment complex, on the Arterial Road that used to carry the A13 from London. It seats 1,100 people.
 
-The prize fund was £64,000, and the winner took home £16,000. This year's champion will collect £1 million.
+In its early years it was a stop for big touring acts. Concert listings show the Four Tops playing a run of nights there in October 1978, Chas and Dave in April 1981 and the Shadows on their Silver Tour in late 1983.
 
-Dennis Priestley won that first title, beating a young Phil Taylor 6-1 in the final. It was the start of an extraordinary run for Taylor. He won eight world titles in a row at the Tavern from 1995 to 2002. His streak of 44 straight wins there only ended when Canada's John Part beat him in the 2003 final.
+## Darts splits in two
+
+In January 1992, the world's top 16 players and their managers broke away from the British Darts Organisation, which ran the sport. They set up the World Darts Council, which later became the PDC.
+
+Co-founder Tommy Cox said later that players were being stopped from earning a living in pubs, clubs and exhibitions. In 1993, Sky Sports agreed to show their own world championship, and they needed somewhere to stage it.
+
+They chose the Tavern. Dennis Priestley, who won that first title, has said it was "ideal for us at the time because it was small and compact". Even so, the new organisation struggled to fill it at first.
+
+The first championship ran from 28 December 1993 to 2 January 1994. Only 24 players took part, in groups of three. The prize fund was £64,000, and the winner took home £16,000. This year's champion will collect £1 million.
+
+Priestley beat a young Phil Taylor 6-1 in the final. Taylor later remembered the crowd as quiet at first, then building up, and the room as "very smoky and warm".
+
+## Barry Hearn walks in
+
+One early visitor was the sports promoter Barry Hearn. He said one of the PDC's founders told him to come to the Circus Tavern and see what he thought. Hearn called it a "terrific atmosphere" and thought the game could be huge.
+
+He went on to become the PDC's chairman. Walk-on music, now a huge part of every night at Ally Pally, was brought in during those early years to help turn the players into stars.
+
+## The Taylor years
+
+Taylor won eight world titles in a row at the Tavern from 1995 to 2002. His streak of 44 straight wins there only ended when Canada's John Part beat him in the 2003 final.
 
 Taylor played in all 14 finals held at Purfleet and won 11 of them.
 
-## Great nights
-
-The Tavern was small, low-ceilinged and packed, and the PDC itself has described its "cauldron-like atmosphere". Some of the sport's best matches happened there. In the 1996 final, Priestley hit 15 maximums and averaged over 101, and still lost 6-4 to Taylor.
-
-In 2004, Taylor beat Kevin Painter 7-6 in the first PDC world final to be decided by a sudden-death leg.
+Some of the sport's best matches were played there. In the 1996 final, Priestley hit 15 maximums and averaged over 101, and still lost 6-4 to Taylor. In 2004, Taylor beat Kevin Painter 7-6 in the first PDC world final to be decided by a sudden-death leg.
 
 ## The greatest final
 
@@ -40,15 +56,27 @@ Taylor raced into a 3-0 lead in sets. Van Barneveld fought back, levelled at 5-5
 
 Sky Sports pundit Wayne Mardle later called it "the best match I ever saw".
 
-Nobody in the room knew it was the end of an era. On 2 April 2007, PDC chairman Barry Hearn announced that the championship was moving to Alexandra Palace, where it has been played ever since.
+## Too small to keep it
+
+Nobody in the room knew it was the end of an era. On 2 April 2007, Hearn announced that the championship was moving to Alexandra Palace.
+
+He said the Tavern had become "something of a Mecca" for darts fans around the world, but the PDC had to move if it was to keep growing. He added that the 2007 final could have sold out the Tavern four or five times over.
+
+Ally Pally offered more than 2,500 seats a session. In 2024 and 2025, Hearn suggested the sport might outgrow Ally Pally too, comparing it to the move from Purfleet. The PDC has since agreed to stay there until at least 2031.
+
+## After the Worlds
+
+Darts did not leave Purfleet straight away. The Tavern hosted the PDC's Players Championship Finals in 2009 and 2010, and the BDO's World Masters in 2019.
+
+The World Seniors Championship was played there every year from 2022 to 2025, bringing old favourites back to the oche. Robert Thornton won the first one, beating Martin Adams in the final.
 
 ## The Tavern today
 
-Darts did not leave Purfleet straight away. The Tavern hosted the Players Championship Finals in 2009 and 2010, and the World Seniors Championship was played there every year from 2022 to 2025.
+Today the venue mostly runs comedy shows and club nights, including a retro night in its smaller Clowns Bar, with bookings well into 2027.
 
-Today the venue mostly runs comedy shows and club nights, with bookings well into 2027. Ally Pally will be packed for the next three weeks, but the modern World Championship's story starts on the A1306.
+Ally Pally will be packed for the next three weeks. But the story of the modern World Championship starts on the Arterial Road at Purfleet.
 
-Picture: the Circus Tavern by David Anstiss, CC BY-SA 2.0, via Wikimedia Commons.
+Main picture: the Circus Tavern by David Anstiss, CC BY-SA 2.0, via Wikimedia Commons.
 
 ## Sources
 
@@ -59,6 +87,12 @@ Picture: the Circus Tavern by David Anstiss, CC BY-SA 2.0, via Wikimedia Commons
 - [Sky Sports: Van Barneveld reflects on the 2007 final](https://www.skysports.com/darts/news/12288/11184077/raymond-van-barneveld-reflects-on-2007-world-darts-championship-and-his-final-against-phil-taylor)
 - [Wikipedia: Circus Tavern](https://en.wikipedia.org/wiki/Circus_Tavern)
 - [Sporting Life: World Darts Championship 2027 draw and schedule](https://www.sportinglife.com/darts/news/pdc-world-darts-championship-2027-draw-schedule-betting-odds-results-and-live-sky-sports-tv-coverage-for-the-ally-pally-showpiece/235778)
+- [Sky Sports: World Darts Championship celebrating 25 years](https://www.skysports.com/darts/news/11184436/world-darts-championship-celebrating-25-years)
+- [DartsNews: Dennis Priestley reflects on the darts split](https://dartsnews.com/pdc/i-probably-had-the-most-to-lose-dennis-priestley-reflects-on-bitter-darts-split-and-rivalry-with-phil-taylor)
+- [PDC: World Championship moves to Alexandra Palace (2 April 2007)](https://pdc.tv/node/5919)
+- [The Concert Database: Purfleet Circus Tavern](https://theconcertdatabase.com/venues/purfleet-circus-tavern)
+- [setlist.fm: Circus Tavern, Purfleet](https://www.setlist.fm/venue/circus-tavern-purfleet-england-6bd42aee.html)
+- [Time Out: World Darts Championship to stay at Alexandra Palace until 2031](https://www.timeout.com/london/news/its-official-the-world-darts-championship-is-set-to-stay-at-alexandra-palace-until-2031-120925)
 
 ---
 Story page: https://theseax.com/story/circus-tavern-purfleet-world-darts-championship-history/
