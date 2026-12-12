@@ -5,7 +5,6 @@
   ],
   "match": "(?!x)x",
   "name": "The Kyoto Garden in Holland Park, London, one of the projects CED Stone supplied",
-  "label": "Picture",
   "wide": "/img/people/ced-stone-kyoto-garden-holland-park-wide.jpg",
   "og": "/img/people/ced-stone-kyoto-garden-holland-park-og.jpg",
   "creator": "",
@@ -13,7 +12,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 12 Dec 2026 08:50 (\"pic for CED stone: Kyoto garden at Holland Park\")"
+  "addedBy": "owner, 12 Dec 2026 08:50 (\"pic for CED stone: Kyoto garden at Holland Park\")",
+  "plainCaption": "The Kyoto Garden in Holland Park, London, one of the projects CED Stone supplied."
  },
  {
   "ids": [
