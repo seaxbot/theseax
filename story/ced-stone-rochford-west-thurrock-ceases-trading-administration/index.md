@@ -1,4 +1,4 @@
-# Rochford stone firm CED Stone stops trading after 48 years
+# Rochford's CED Stone stops trading after 48 years, around 40 jobs lost
 
 **The paving supplier, based for decades in West Thurrock, is in administration. Its boss says it will hit staff hard.**
 
@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Roc
 
 - FRP Advisory was appointed administrator in November
 - The family firm was founded in 1975
-- How many jobs are lost has not been confirmed
+- About 40 jobs are thought to have gone
 
 ## The story
 
@@ -28,7 +28,7 @@ Its stone was used in the Evolution Garden at the Natural History Museum and in 
 
 In 2021 the firm, then with six depots, raised £8.5 million in new funding with advice from FRP.
 
-It has not been confirmed how many people have lost their jobs, or what happens to customers' orders and deposits.
+The group employed 79 people at its last published accounts, for 2023. Around 40 people are thought to have lost their jobs, though the administrators have not confirmed a figure or said what happens to customers' orders and deposits.
 
 ## Sources
 
@@ -36,6 +36,7 @@ It has not been confirmed how many people have lost their jobs, or what happens 
 - [The Dirt: CED Stone ceases trading after nearly 50 years](https://thedirt.news/ced-stone-ceases-trading-after-nearly-50-years/)
 - [Brit Brief: Essex stone firm CED enters administration](https://britbrief.co.uk/business/smes/essex-stone-firm-ced-enters-administration-after-48-years.html)
 - [Stone Specialist: CED Stone Group £8.5m refinancing (2021)](https://www.stonespecialist.com/news/natural-engineered-stone-company-news/ced-stone-group-targets-further-growth-following)
+- [The Dirt: CED group employed 79 (2023 accounts, Companies House)](https://thedirt.news/ced-stone-ceases-trading-after-nearly-50-years/)
 
 ---
 Story page: https://theseax.com/story/ced-stone-rochford-west-thurrock-ceases-trading-administration/
