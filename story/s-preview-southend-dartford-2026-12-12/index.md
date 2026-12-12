@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
-Southend United start the defence of the FA Trophy they won at Wembley in May when they host Dartford at Roots Hall in the third round on Saturday 12 December (3pm).
+Southend United begin their FA Trophy defence at home to Dartford at Roots Hall on Saturday 12 December (3pm). They won the trophy at Wembley in May.
 
 The Shrimpers are second in the National League, 13 points behind unbeaten leaders Boreham Wood. They come into the tie on a four-game unbeaten run after Oli Coker's stoppage-time winner beat Boston United 3-2 on Tuesday.
 
