@@ -1172,6 +1172,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "felsted-parish-council-hedgehog-grove-solar-farm-objection-big-walk": {
+  "none": "no town to search near",
+  "sig": "[[\"Hedgehog Grove\", \"Flitch Way\", \"Big Walk\"], null, null]"
+ },
  "felsted-school-isi-inspection-2026-all-standards-met": {
   "none": "no road named",
   "sig": "[[], null, null]"
