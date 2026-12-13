@@ -26,9 +26,9 @@ Daniels accepted there are limits on what can be done with the squad, but said w
 
 He was also critical of training clips shared by the club. "I want to see a Colchester side that takes the game to teams, not one we're relieved to see sitting 22nd," he added, before concluding: "It's time for a change."
 
-## Next up
-
 Born in South Benfleet, Daniels left Colchester for Exeter City in 1991, where he made 117 league appearances, and later played for Northampton Town, Dover Athletic, Ramsgate and Folkestone Invicta.
+
+## Next up
 
 The club has not commented. Danny Cowley's side host Port Vale at the JobServe Community Stadium on Tuesday night.
 
