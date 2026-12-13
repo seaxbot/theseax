@@ -1,13 +1,13 @@
-# Former Southend midfielder Peter Butler dies, aged 60
+# Southend United pay tribute to promotion hero Peter Butler, who has died at 60
 
 **He played 167 games for the Shrimpers before a long coaching career that ended with Bangladesh's women's team.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Sunday 13 December 2026, 13:37 (UK time). Updated: Sunday 13 December 2026, 13:38. Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Sunday 13 December 2026, 13:37 (UK time). Updated: Sunday 13 December 2026, 21:29. Section: News. Topic: Football.
 
 ## Key points
 
 - He died in hospital in England on Saturday after a short illness with cancer
-- Southend United called him a key member of its back-to-back promotion sides
+- He also played for West Ham and managed Botswana and Liberia
 - He led Bangladesh women to their first AFC Women's Asian Cup
 
 ## The story

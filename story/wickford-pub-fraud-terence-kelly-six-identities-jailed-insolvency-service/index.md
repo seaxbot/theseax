@@ -1,14 +1,13 @@
-# Pub operator with Wickford venue jailed for nearly 11 years over £2.5m debts
+# Wickford pub boss invented identities and faked cancer to dodge £2.5m debts
 
-**Terence Kelly used invented names to dodge debts at pubs across England, including Wickford. He also faked cancer to delay court.**
+**Terence Kelly, who ran pubs from the Midlands to Essex, has been jailed for 10 years and nine months.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wickford, Essex, England. Published: Sunday 13 December 2026, 18:50 (UK time). Section: News. Topic: Courts.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wickford, Essex, England. Published: Sunday 13 December 2026, 18:50 (UK time). Updated: Sunday 13 December 2026, 21:29. Section: News. Topic: Courts.
 
 ## Key points
 
-- Sentence of 10 years and nine months at Birmingham Crown Court
+- Sentenced at Birmingham Crown Court on Friday
 - Debts of more than £2.5m across four pub companies
-- Faked cancer to dodge bankruptcy interviews and delay court
 - Banned as a company director for 15 years
 
 ## The story

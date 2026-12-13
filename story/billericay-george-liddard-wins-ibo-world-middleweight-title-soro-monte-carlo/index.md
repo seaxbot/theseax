@@ -1,8 +1,8 @@
-# Billericay's George Liddard is world champion after late stoppage
+# What's next for Billericay's new world champion George Liddard?
 
 **The unbeaten 24-year-old stopped Michel Soro in the final minute in Monte Carlo to win the IBO middleweight title.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Billericay, Essex, England. Published: Sunday 13 December 2026, 10:47 (UK time). Section: News. Topic: Boxing.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Billericay, Essex, England. Published: Sunday 13 December 2026, 10:47 (UK time). Updated: Sunday 13 December 2026, 21:29. Section: News. Topic: Boxing.
 
 ## Key points
 

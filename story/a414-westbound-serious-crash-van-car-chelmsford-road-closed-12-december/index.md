@@ -1,12 +1,12 @@
-# Woman dies in A414 crash near Chelmsford as van driver is arrested
+# Tiptree man, 22, arrested after woman dies in A414 crash near Chelmsford
 
 **The woman, in her 50s, died at the scene. Police say the van driver failed to stop.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: A414, Chelmsford, Essex, England. Published: Sunday 13 December 2026, 11:52 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: A414, Chelmsford, Essex, England. Published: Sunday 13 December 2026, 11:52 (UK time). Updated: Sunday 13 December 2026, 21:29. Section: News. Topic: Police.
 
 ## Key points
 
-- A 22-year-old Tiptree man has been arrested on suspicion of causing death by dangerous driving
+- He is held on suspicion of causing death by dangerous driving, failing to stop and drink or drug driving
 - He remains in hospital
 - Police are appealing for information, quoting incident 211 of 12 December
 

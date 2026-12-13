@@ -1,8 +1,8 @@
-# Henry Nowak killer's mother seeks legal aid to fight deportation
+# Mother who hid knife used to kill Henry Nowak bids for legal aid to stay in UK
 
-**Kiran Kaur hid the knife her son used to kill the Chafford Hundred teenager. The Home Office wants to send her to India.**
+**Kiran Kaur was freed early and detained by immigration officers. The Home Office wants to send her to India.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chafford Hundred, Essex, England. Published: Sunday 13 December 2026, 16:18 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chafford Hundred, Essex, England. Published: Sunday 13 December 2026, 16:18 (UK time). Updated: Sunday 13 December 2026, 21:29. Section: News. Topic: Court.
 
 ## Key points
 

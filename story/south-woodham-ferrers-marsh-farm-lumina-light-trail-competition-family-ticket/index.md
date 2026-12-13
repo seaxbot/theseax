@@ -1,8 +1,8 @@
-# LAST CHANCE: Win a family ticket to Marsh Farm's Lumina light trail
+# Hours left to win a family ticket to Marsh Farm's Lumina light trail
 
 **Entries close at 11.59pm tonight for our prize of two adult and two child tickets to the South Woodham Ferrers lantern trail.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: South Woodham Ferrers, Marsh Farm, Essex, England. Published: Sunday 13 December 2026, 11:01 (UK time). Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: South Woodham Ferrers, Marsh Farm, Essex, England. Published: Sunday 13 December 2026, 11:01 (UK time). Updated: Sunday 13 December 2026, 21:29. Section: News. Topic: Community.
 
 ## Key points
 
