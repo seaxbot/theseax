@@ -1,17 +1,17 @@
-# COMPETITION: Win a family ticket to Marsh Farm's Lumina light trail
+# LAST CHANCE: Win a family ticket to Marsh Farm's Lumina light trail
 
-**A mile-long lantern trail has lit up a South Woodham Ferrers farm park. One reader can win a family ticket.**
+**Entries close at 11.59pm tonight for our prize of two adult and two child tickets to the South Woodham Ferrers lantern trail.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: South Woodham Ferrers, Marsh Farm, Essex, England. Published: Tuesday 1 December 2026, 06:10 (UK time). Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: South Woodham Ferrers, Marsh Farm, Essex, England. Published: Sunday 13 December 2026, 11:01 (UK time). Section: News. Topic: Community.
 
 ## Key points
 
-- Closing date: 11.59pm, Sunday 13 December
-- Enter by email: comp@theseax.com
+- Answer one question to enter
+- Email comp@theseax.com
 
 ## The story
 
-Marsh Farm Animal Adventure Park in South Woodham Ferrers has switched on Lumina, a new winter light trail that winds for a mile through the farm and its neighbouring Tipi Village. The Seax has a family ticket to give away.
+Today is the last day to enter our competition. Marsh Farm Animal Adventure Park in South Woodham Ferrers has switched on Lumina, a mile-long winter light trail through the farm and its Tipi Village. The Seax has a family ticket to give away.
 
 The trail is split into five themed worlds: Dazzling Nature, Whimsical Wonderland, Dinosaur World, Ice Adventure and Fantasy World. Each is filled with giant glowing sculptures and traditional Chinese-style lanterns.
 
