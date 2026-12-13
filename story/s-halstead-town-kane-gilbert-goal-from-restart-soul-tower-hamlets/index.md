@@ -1,6 +1,6 @@
-# Halstead Town's Kane Gilbert scores 'goal of the season contender'
+# Britain's Goal of the Season? Halstead Town striker scores from the halfway line
 
-**The striker scored straight from the restart after Soul Tower Hamlets had equalised. It won the game 3-2.**
+**Kane Gilbert shot straight from the kick-off after Soul Tower Hamlets had equalised. It won the game 3-2.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Halstead, Essex, England. Published: Sunday 13 December 2026, 13:18 (UK time). Section: Sport. Topic: Football.
 
@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Hal
 
 Halstead Town are asking whether Kane Gilbert has scored the goal of the season.
 
-The striker struck in the 80th minute against Soul Tower Hamlets at the Milbank Stadium on Saturday. The visitors had just scored their second goal to make it 2-2, and Gilbert scored from the restart.
+The striker struck in the 80th minute against Soul Tower Hamlets at the Milbank Stadium on Saturday. The visitors had just scored to make it 2-2, and Gilbert shot straight from the kick-off and scored from the halfway line.
 
 It turned out to be the winner, as Halstead won 3-2 in the Essex Senior League in front of a crowd of 197.
 
