@@ -1910,6 +1910,10 @@
   "town": "Southend",
   "w": 1200
  },
+ "southend-sir-david-amess-statue-westcliff-man-35-charged-criminal-damage": {
+  "none": "no road named",
+  "sig": "[[], \"Westcliff\", null]"
+ },
  "southend-southchurch-library-new-build-existing-site-scrutiny": {
   "after": 1,
   "h": 750,
