@@ -1,25 +1,28 @@
-# A414 shut near Chelmsford after serious crash between van and car
+# Woman dies in A414 crash near Chelmsford as van driver is arrested
 
-**Police expect to stay at the scene for several hours. Drivers are told to check before they travel.**
+**The woman, in her 50s, died at the scene. Police say the van driver failed to stop.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: A414, Chelmsford, Essex, England. Published: Saturday 12 December 2026, 11:30 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: A414, Chelmsford, Essex, England. Published: Sunday 13 December 2026, 11:52 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- The crash was reported at about 4.45am on Saturday
-- Police want dashcam footage, quoting incident 211 of 12 December
+- A 22-year-old Tiptree man has been arrested on suspicion of causing death by dangerous driving
+- He remains in hospital
+- Police are appealing for information, quoting incident 211 of 12 December
 
 ## The story
 
-The A414 near Chelmsford has been closed after a serious crash involving a van and a car on the westbound side, Essex Police said.
+A woman has died after a crash between a car and a van on the A414 near Chelmsford, and a 22-year-old man has been arrested.
 
-Officers are working with ambulance and fire crews at the scene. The collision was reported at about 4.45am on Saturday 12 December, and police said officers would be in the area for several hours while they carry out initial enquiries.
+The collision on the westbound carriageway was reported at about 4.45am on Saturday 12 December, Essex Police said.
 
-"Drivers should check before travelling and we thank you for your patience while we carry out this work," the force's Chelmsford district team said.
+Officers arrived quickly and found the driver of the car, a woman in her 50s, seriously injured. Despite the efforts of emergency workers, she was pronounced dead at the scene.
 
-Police have not said how many people were hurt or how badly. The condition of those involved has not been reported.
+Police said the driver of the van failed to stop. He was later found, and the 22-year-old from Tiptree has been arrested on suspicion of causing death by dangerous driving, failing to stop, and driving while unfit through drink or drugs. He remains in hospital for treatment.
 
-Anyone with information, or dashcam footage from the area around that time, is asked to contact Essex Police quoting incident 211 of Saturday 12 December.
+The road was closed for several hours on Saturday while officers, ambulance and fire crews worked at the scene.
+
+Anyone with information is asked to contact Essex Police quoting incident 211 of Saturday 12 December.
 
 ## Sources
 

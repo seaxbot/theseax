@@ -8,6 +8,7 @@
 <url><loc>https://theseax.com/corrections/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://theseax.com/briefing/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://theseax.com/story/the-seax-launches/</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://theseax.com/story/a414-westbound-serious-crash-van-car-chelmsford-road-closed-12-december/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://theseax.com/story/leigh-on-sea-finish-line-fund-defibrillator-pads-angus-browne-old-leigh/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://theseax.com/story/south-woodham-ferrers-marsh-farm-lumina-light-trail-competition-family-ticket/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://theseax.com/story/westcliff-samuel-beckman-charged-criminal-damage-southend-video/</loc><lastmod>2026-12-13</lastmod></url>
@@ -22,7 +23,6 @@
 <url><loc>https://theseax.com/story/s-isthmian-north-roundup-2026-12-12/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://theseax.com/story/s-preview-billericay-slough-2026-12-12/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://theseax.com/story/s-southend-dartford-fa-trophy-2026-12-12/</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://theseax.com/story/a414-westbound-serious-crash-van-car-chelmsford-road-closed-12-december/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://theseax.com/story/southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://theseax.com/story/dartford-tunnel-crash-a282-northbound-traffic-held-12-december/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://theseax.com/story/c2c-speed-restrictions-lifted-monday-sunday-buses-upminster-shoeburyness/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1324,7 +1324,7 @@
 <url><loc>https://theseax.com/news/writtle/</loc><lastmod>2026-11-19</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/a12/</loc><lastmod>2026-12-13</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/a130/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/a414/</loc><lastmod>2026-12-12</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/a414/</loc><lastmod>2026-12-13</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/data-centres/</loc><lastmod>2026-12-09</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/army-and-navy/</loc><lastmod>2026-11-23</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/water-and-reservoirs/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
