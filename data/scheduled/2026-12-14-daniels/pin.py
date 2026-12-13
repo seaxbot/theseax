@@ -15,7 +15,7 @@ if not s:
     sys.exit("STOP: story not in edition")
 pins = [p for p in (e.get("frontPin") or []) if isinstance(p, dict) and p.get("id") != ID and (p.get("until") or "") > now]
 e["frontPin"] = [{"id": ID, "until": UNTIL}] + pins
-json.dump(e, open("edition.json", "w"), ensure_ascii=False, indent=1)
+json.dump(e, open("edition.json", "w"), ensure_ascii=False, separators=(",", ":"))
 subprocess.run(["git", "add", "edition.json"], check=True)
 subprocess.run(GIT + ["commit", "-qm", "Scott Daniels story into top stories (owner, 6am)"], check=True)
 subprocess.run(["git", "-c", "push.negotiate=true", "push", "-q", "origin", "HEAD:main"], check=True)
