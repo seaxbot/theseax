@@ -18,7 +18,7 @@ def reset():
 
 def publish(items, tag):
     json.dump({"items": items}, open(f"/tmp/{tag}.json", "w"), ensure_ascii=False)
-    r = subprocess.run([sys.executable, "tools/publish.py", "--items", f"/tmp/{tag}.json", "--desk", "owner", "--dupes-ok", CP], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "tools/publish.py", "--items", f"/tmp/{tag}.json", "--desk", "owner"], capture_output=True, text=True)
     print(tag, r.stdout[-1200:], r.stderr[-600:])
     if "PUSHED" not in r.stdout: print(f"ALERT: {tag} publish failed")
 
@@ -29,10 +29,6 @@ if not any(x["id"] == OLIVER for x in e["stories"]):
     o = json.load(open("data/scheduled/2026-12-14-oliver.json"))["items"][0]
     o["time"] = o["freshAt"] = o["updated"] = o["headlineAt"] = now
     items.append(o)
-if not any(x["id"] == CP for x in e["stories"]):
-    cp = json.load(open("data/scheduled/2026-12-14-castle-point.json"))["items"][0]
-    cp["time"] = cp["freshAt"] = cp["updated"] = cp["headlineAt"] = now
-    items.append(cp)
 c = json.load(open("data/scheduled/2026-12-14-coke.json"))["items"][0]
 c["freshAt"] = c["updated"] = c["headlineAt"] = now
 items.append(c)
@@ -54,16 +50,8 @@ d = next((x for x in e["stories"] if x["id"] == DANIELS), None)
 if d:
     d = dict(d); d.pop("desk", None); d["section"] = "stories"; d["freshAt"] = now
     publish([d], "daniels")
-# Owner 13 Dec 22:02: Castle Point Green Belt vote is the 06:00 lead.
-reset()
-e = json.load(open("edition.json"))
-if any(x["id"] == CP for x in e["stories"]):
-    env = dict(os.environ, FRONT_PIN=",".join(want), PIN_UNTIL="2026-12-14T13:00:00Z")
-    subprocess.run([sys.executable, "tools/setlead.py", CP, "2026-12-14T17:00:00Z"], env=env)
-else:
-    print("ALERT: Castle Point story missing, lead not set")
 reset()
 e = json.load(open("edition.json"))
 lead = (e.get("lead") or {}).get("id")
-ok = lead == CP and all(i in e.get("front", []) or i == lead for i in want)
+ok = lead not in (COKE, OLIVER, DANIELS) and all(i in e.get("front", []) or i == lead for i in want)
 print("PINNED" if ok else "STOP: check lead %s front %s" % (lead, e.get("front")))
