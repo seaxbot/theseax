@@ -36,7 +36,7 @@ Anyone in immediate danger should call 999. Essex Compass offers confidential su
 
 ## Sources
 
-- [Essex Police](https://www.essex.police.uk/news/essex/news/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/southend-domestic-suspects-arrested/)
 - [Essex Compass](https://www.essexcompass.org.uk/)
 
 ---
