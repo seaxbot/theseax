@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ave
 
 ## Key points
 
-- Enfield are unbeaten in their last three league games
+- Aveley have let in 35 league goals, Enfield 23
 - Alex Akrofi took charge of Aveley in September
 - Enfield have scored 55 league goals this season
 
