@@ -5316,5 +5316,21 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/a12-guilty-dangerous-driver/",
   "addedBy": "Essex Police news sweep, 13 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "chafford-hundred-henry-nowak-killer-mother-kiran-kaur-legal-aid-deportation"
+  ],
+  "match": "(?!x)x",
+  "name": "Kiran Kaur",
+  "plainCaption": "Kiran Kaur. Picture: Hampshire Police",
+  "wide": "/img/people/chafford-hundred-henry-nowak-killer-mother-kiran-kaur-legal-aid-deportation-wide.jpg",
+  "og": "/img/people/chafford-hundred-henry-nowak-killer-mother-kiran-kaur-legal-aid-deportation-og.jpg",
+  "creator": "Hampshire Police",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 13 Dec 2026 16:23 (Kaur police photo; main picture from 19:00)"
  }
 ]
