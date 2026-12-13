@@ -1,4 +1,4 @@
-# Westcliff man, 35, charged over Sir David Amess statue video
+# Westcliff man charged after allegedly spitting at David Amess statue
 
 **Samuel Beckman faces charges of criminal damage, a public order offence and drug possession. He is due in court in March.**
 
