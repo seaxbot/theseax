@@ -18,7 +18,7 @@ def reset():
 
 def publish(items, tag):
     json.dump({"items": items}, open(f"/tmp/{tag}.json", "w"), ensure_ascii=False)
-    r = subprocess.run([sys.executable, "tools/publish.py", "--items", f"/tmp/{tag}.json", "--desk", "owner"], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "tools/publish.py", "--items", f"/tmp/{tag}.json", "--desk", "owner", "--dupes-ok", CP], capture_output=True, text=True)
     print(tag, r.stdout[-1200:], r.stderr[-600:])
     if "PUSHED" not in r.stdout: print(f"ALERT: {tag} publish failed")
 
