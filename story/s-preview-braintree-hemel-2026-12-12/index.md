@@ -1,26 +1,23 @@
-# Braintree Town go to Hemel Hempstead after week of boardroom turmoil
+# Braintree Town held to goalless draw at Hemel Hempstead
 
-**The Iron are five points clear of Hemel in the National League South after their chairman and vice chairman quit.**
+**The Braintree side kept a clean sheet in Hertfordshire in new Hemel manager Tom Williams' first game in charge.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Hemel Hempstead, Essex, England. Published: Friday 11 December 2026, 18:57 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Saturday 12 December 2026, 19:03 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Braintree are 17th, Hemel 21st
-- Braintree lost 3-0 at Tonbridge on Tuesday
-- Kick-off 3pm on Saturday
+- Braintree's Louie Johnson chipped just over midway through the first half
+- Hemel's Jesse Effa hit the crossbar early on
 
 ## The story
 
-Braintree Town travel to Hemel Hempstead Town in the National League South on Saturday 12 December (3pm).
+Braintree Town drew 0-0 away at Hemel Hempstead Town in the National League South on Saturday 12 December.
 
-It has been a difficult week off the pitch. Chairman Lee Harding stood down after players went public about unpaid wages, and vice chairman Vic Dixon quit a day later. [Read our report](https://theseax.com/story/braintree-town-vice-chairman-vic-dixon-resigns-after-chairman-quits/).
-
-On the pitch, Braintree are 17th with 21 points. They won 3-1 at Maidenhead United a week ago but lost 3-0 at Tonbridge Angels on Tuesday. Hemel are 21st with 16 points and lost 3-0 at Chelmsford City on Monday. Neither club had published team news when we checked.
+Goalkeeper Sam Howes saved a header and a late free kick, according to Hemel's own report. Hemel had the ball in the net in stoppage time, but it was ruled out for offside.
 
 ## Sources
 
-- [Football Web Pages](https://www.footballwebpages.co.uk/national-league-south/league-table)
+- [Hemel Hempstead Town FC](https://www.hemelfc.com/post/on-the-whistle-hemel-hempstead-town-0-0-braintree-town)
 
 ---
 Story page: https://theseax.com/story/s-preview-braintree-hemel-2026-12-12/
