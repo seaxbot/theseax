@@ -1,6 +1,26 @@
 [
  {
   "ids": [
+   "southend-sir-david-amess-statue-westcliff-man-35-charged-criminal-damage"
+  ],
+  "match": "(?!x)x",
+  "name": "The statue of Sir David Amess on Chalkwell seafront",
+  "label": "File picture",
+  "caption": "The statue of Sir David Amess on the seafront at Chalkwell",
+  "tall": true,
+  "w": 752,
+  "h": 688,
+  "wide": "/img/people/sir-david-amess-statue-chalkwell-wide.jpg",
+  "og": "/img/people/sir-david-amess-statue-chalkwell-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 13 Dec 2026 13:05 (\"pic to use\") for the Amess statue charge story"
+ },
+ {
+  "ids": [
    "greater-anglia-1066-free-tickets-school-groups-bayeux-tapestry"
   ],
   "name": "A Great British Railways Anglia train at a station platform",
