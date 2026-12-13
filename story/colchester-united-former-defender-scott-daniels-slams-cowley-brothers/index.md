@@ -34,7 +34,7 @@ Born in South Benfleet, Daniels left Colchester for Exeter City in 1991, where h
 
 Danny Cowley, with his brother Nicky as his assistant, took over on 4 January 2024 after Matthew Etherington was sacked. The Us were five points above the drop zone at the time and survived that season by three points.
 
-The brothers, who grew up in Essex, made their names taking Concord Rangers and Braintree Town up the non-league ladder before winning promotions with Lincoln City, then managing Huddersfield Town and Portsmouth.
+The brothers, who grew up in Essex, made their names in non-league with Concord Rangers and Braintree Town before winning two promotions with Lincoln City, then managing Huddersfield Town and Portsmouth.
 
 Their first full season at Colchester ended with a 10th-place finish in 2024-25, and Danny Cowley passed 100 games in charge last season, more than he managed at either Portsmouth or Huddersfield. This season, though, has been a struggle, with four wins from 18 league games.
 
