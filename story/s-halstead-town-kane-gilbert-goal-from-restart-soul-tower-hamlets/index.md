@@ -16,14 +16,32 @@ The club posted the video on X on Sunday morning, asking: "Goal of the season co
 
 ## The game
 
-Halstead led 2-1 at half-time. Gilbert scored twice and Eveleigh got the other goal.
+Halstead led 2-1 at half-time. Gilbert scored twice and Eveleigh got the other goal, before the visitors drew level late on.
 
-Gilbert is a long-serving forward for the Humbugs, and has been one of their leading scorers for several seasons.
+It completed a double over Soul Tower Hamlets for the Humbugs. They also won the away game at Mile End in September 1-0, with Alfie Cleal scoring, also in the 80th minute.
+
+Soul Tower Hamlets were runners-up in the league last season, two points behind the champions, but lost in the play-off semi-finals.
+
+## Gilbert's season
+
+The two goals took Gilbert to 18 for the season in all competitions, according to Football Web Pages. That makes him Halstead's leading scorer, with 11 in the league and seven in cup games.
+
+He has been one of the club's most reliable scorers for several seasons, and reached 28 goals by February in the 2023-24 campaign.
+
+## The table
+
+Halstead are 11th in the Essex Senior League with 28 points from 20 games, one point behind ninth-placed Soul Tower Hamlets. Heybridge Swifts lead the table on 50 points.
+
+Halstead travel to Woodford Town in the league next Saturday, 19 December.
 
 ## Sources
 
 - [Halstead Town FC (on X)](https://x.com/HalsteadTownFC/status/2132052866810646582)
-- [Football Web Pages: Halstead Town results 2026-27](https://www.footballwebpages.co.uk/halstead-town/fixtures-results)
+- [Football Web Pages: Halstead Town results and scorers 2026-27](https://www.footballwebpages.co.uk/halstead-town/fixtures-results)
+- [Football Web Pages: Essex Senior League table](https://www.footballwebpages.co.uk/essex-senior-league/league-table)
+- [Football Web Pages: Soul Tower Hamlets 0-1 Halstead Town, 5 September](https://www.footballwebpages.co.uk/match/2026-2027/essex-senior-league/soul-tower-hamlets/halstead-town/588495)
+- [Halstead Town FC: Halstead Town 1-4 Tilbury, February 2024 (Gilbert's 28th)](https://www.halsteadtownfc.com/match/1022/20231216-tilbury)
+- [Clapton CFC preview: Soul Tower Hamlets' 2025-26 season](https://www.claptoncfc.co.uk/?p=33127)
 
 ---
 Story page: https://theseax.com/story/s-halstead-town-kane-gilbert-goal-from-restart-soul-tower-hamlets/
