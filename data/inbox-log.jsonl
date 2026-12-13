@@ -1,6 +1,3 @@
-{"at":"2026-11-26T20:21:06Z","stage":"started"}
-{"at": "2026-11-26T20:21:32Z", "stage": "inbox", "unhandled": 7}
-{"at": "2026-11-26T20:27:18Z", "stage": "done", "handled": 2, "stories": [], "events": 3, "flags": 1, "left": 5, "error": "web fetch not permitted, no page could be read"}
 {"at":"2026-11-27T09:20:29Z","stage":"started"}
 {"at": "2026-11-27T09:21:11Z", "stage": "inbox", "unhandled": 11}
 {"at": "2026-11-27T09:26:29Z", "stage": "done", "handled": 5, "stories": [], "events": 0, "flags": 1, "left": 6, "error": "web fetch not permitted, no page could be read"}
@@ -199,3 +196,5 @@
 {"at": "2026-12-13T09:21:35Z", "stage": "inbox", "unhandled": 11, "error": "web-fetch agent, Ofsted pages not readable"}
 {"at": "2026-12-13T09:26:54Z", "stage": "done", "handled": 1, "stories": [], "events": 0, "flags": 0, "left": 13}
 {"at":"2026-12-13T13:20:54Z","stage":"started"}
+{"at": "2026-12-13T13:21:21Z", "stage": "inbox", "unhandled": 15}
+{"at": "2026-12-13T13:23:18Z", "stage": "done", "handled": 7, "stories": [], "events": 4, "flags": 0, "left": 8}
