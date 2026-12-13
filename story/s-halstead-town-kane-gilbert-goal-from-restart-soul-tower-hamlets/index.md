@@ -1,6 +1,6 @@
 # Britain's Goal of the Season? Halstead Town striker scores from the halfway line
 
-**Kane Gilbert shot straight from the kick-off after Soul Tower Hamlets had equalised. It won the game 3-2.**
+**Kane Gilbert shot straight from the kick-off after Soul Tower Hamlets had equalised. The home side won the game 3-2.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Halstead, Essex, England. Published: Sunday 13 December 2026, 13:18 (UK time). Section: News. Topic: Sport.
 
