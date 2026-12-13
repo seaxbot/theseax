@@ -1,8 +1,8 @@
-# Former Colchester defender slams Cowley brothers with the Us 22nd
+# Former Colchester defender brands Cowleys 'Chuckle Brothers' with the Us 22nd
 
 **Scott Daniels, who played 73 league games for the club, says it is time for a change at the top.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Sunday 13 December 2026, 21:44 (UK time). Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Sunday 13 December 2026, 21:44 (UK time). Updated: Sunday 13 December 2026, 21:45. Section: News. Topic: Football.
 
 ## Key points
 
@@ -24,7 +24,9 @@ Colchester are 22nd, out of the relegation places only on goal difference, after
 
 Daniels accepted there are limits on what can be done with the squad, but said whoever took the job knew that. "The Cowleys have had nearly three years to get more out of the players they've got," he wrote. "And the board shouldn't get a free pass either. They appointed them and have to decide whether this is good enough."
 
-He was also critical of training clips shared by the club. "I want to see a Colchester side that takes the game to teams, not one we're relieved to see sitting 22nd," he added, before concluding: "It's time for a change."
+He was also critical of training clips shared by the club, saying they looked "like a PE lesson". "I want to see a Colchester side that takes the game to teams, not one we're relieved to see sitting 22nd," he added.
+
+"For a club I've played for and still care about, it's disgraceful that this is where we are," he concluded. "The Chuckle Brothers have had their time. It's time for a change."
 
 Born in South Benfleet, Daniels left Colchester for Exeter City in 1991, where he made 117 league appearances, and later played for Northampton Town, Dover Athletic, Ramsgate and Folkestone Invicta.
 
