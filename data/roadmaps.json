@@ -1720,6 +1720,10 @@
   "none": "no road named",
   "sig": "[[], \"Stansted\", null]"
  },
+ "s-halstead-town-kane-gilbert-goal-from-restart-soul-tower-hamlets": {
+  "none": "no road named",
+  "sig": "[[], \"Halstead\", null]"
+ },
  "s-preview-colchester-mansfield-2026-12-05": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
