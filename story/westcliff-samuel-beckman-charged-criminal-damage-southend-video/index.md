@@ -2,7 +2,7 @@
 
 **Samuel Beckman, 35, faces charges of criminal damage, drug possession and a public order offence.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Westcliff, Essex, England. Published: Sunday 13 December 2026, 10:59 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Westcliff, Essex, England. Published: Sunday 13 December 2026, 10:59 (UK time). Section: Courts. Topic: Police.
 
 ## Key points
 
@@ -20,7 +20,7 @@ He is due to appear at Southend Magistrates' Court on 22 March 2027.
 
 ## Sources
 
-- [Essex Police](https://www.essex.police.uk/news/essex/news/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/southend-charged-criminal-damage/)
 
 ---
 Story page: https://theseax.com/story/westcliff-samuel-beckman-charged-criminal-damage-southend-video/

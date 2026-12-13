@@ -2,7 +2,7 @@
 
 **Three vehicles were involved in Wednesday's crash on the northbound A12. No one was seriously hurt.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Sunday 13 December 2026, 10:59 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Sunday 13 December 2026, 10:59 (UK time). Section: Courts. Topic: Court.
 
 ## Key points
 
@@ -25,7 +25,7 @@ Dangerous driving carries a maximum sentence of two years in prison, an unlimite
 
 ## Sources
 
-- [Essex Police](https://www.essex.police.uk/news/essex/news/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/a12-guilty-dangerous-driver/)
 - [Essex Police Braintree District](https://www.facebook.com/EPBraintree)
 - [The Seax: Hatfield Peverel A12 crash appeal](https://theseax.com/story/a12-hatfield-peverel-serious-collision-j19-j20b-traffic-held/)
 
