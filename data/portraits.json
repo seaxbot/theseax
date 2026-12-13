@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "wickford-pub-fraud-terence-kelly-six-identities-jailed-insolvency-service"
+  ],
+  "name": "Picture supplied by Insolvency Service",
+  "label": "Picture",
+  "wide": "/img/people/wickford-pub-fraud-terence-kelly-six-identities-jailed-insolvency-service-wide.jpg",
+  "og": "/img/people/wickford-pub-fraud-terence-kelly-six-identities-jailed-insolvency-service-og.jpg",
+  "creator": "Insolvency Service",
+  "provider": "Insolvency Service",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud",
+  "addedBy": "photo desk 13 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "s-halstead-town-kane-gilbert-goal-from-restart-soul-tower-hamlets"
   ],
   "match": "(?!x)x",
