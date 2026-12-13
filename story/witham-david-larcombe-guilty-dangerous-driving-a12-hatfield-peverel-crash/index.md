@@ -2,7 +2,7 @@
 
 **Three vehicles were involved in Wednesday's crash on the northbound A12. No one was seriously hurt.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Sunday 13 December 2026, 10:59 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Sunday 13 December 2026, 10:59 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
