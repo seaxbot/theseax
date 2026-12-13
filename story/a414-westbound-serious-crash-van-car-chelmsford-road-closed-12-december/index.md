@@ -27,6 +27,7 @@ Anyone with information is asked to contact Essex Police quoting incident 211 of
 ## Sources
 
 - [Essex Police (Chelmsford District)](https://www.facebook.com/EPChelmsford)
+- [Yellow Advertiser](https://www.yellowad.co.uk/arrest-made-following-fatal-collision-near-chelmsford/)
 
 ---
 Story page: https://theseax.com/story/a414-westbound-serious-crash-van-car-chelmsford-road-closed-12-december/
