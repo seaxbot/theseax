@@ -14,9 +14,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wes
 
 A man has been charged with criminal damage after a video appearing to show someone spitting on the statue of Sir David Amess was shared online.
 
-Samuel Beckman, 35, from Westcliff-on-Sea, has also been charged with a public order offence and possession of a Class B drug.
+Samuel Beckman, 35, of Shakespeare Drive, Westcliff, has also been charged with a public order offence and possession of a Class B drug.
 
-Essex Police said it was told on 21 October about the video, which had been posted on TikTok. He is due to appear at Southend Magistrates' Court on 22 March.
+Essex Police said a report was made on Wednesday 21 October about the video, which had been posted on TikTok, and a man was arrested at the time. He is due to appear at Southend Magistrates' Court on 22 March.
 
 ## The statue
 
@@ -44,7 +44,8 @@ Ali Harbi Ali was found guilty of his murder at the Old Bailey in 2022 and given
 
 ## Sources
 
-- [Essex Police (via GB News)](https://gbnews.com/news/sir-david-amess-man-charged-criminal-damage-video-spitting-on-memorial)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/southend-charged-criminal-damage/)
+- [GB News: man charged over video at Sir David Amess memorial](https://gbnews.com/news/sir-david-amess-man-charged-criminal-damage-video-spitting-on-memorial)
 - [ITV Anglia: Seafront statue unveiled to Sir David Amess (2024)](https://itv.com/news/anglia/2024-04-11/life-sized-statue-to-murdered-mp-is-unveiled-in-home-city)
 - [Hello Rayo Essex: date confirmed for the statue unveiling](https://www.hellorayo.co.uk/greatest-hits/essex/news/date-confirmed-for-sir-david-amess-statue-to-be-unveiled)
 - [Art UK: Sir David Amess statue record](https://artuk.org/discover/artworks/sir-david-amess-19522021-mp-342111)
