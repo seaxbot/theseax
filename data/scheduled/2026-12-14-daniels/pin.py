@@ -1,7 +1,7 @@
 """Owner, Sun 13 Dec 2026 21:50-21:55. At 06:00 Mon 14 Dec:
 - publish the Jamie Oliver / Barleylands story and the 'today' rewrite of the Coca-Cola truck story
 - refresh the Scott Daniels / Cowley brothers story
-- make the Coca-Cola truck story the lead until 12:00Z, with Oliver, Daniels and c2c pinned first under it until 13:00Z
+- pin Coca-Cola, Oliver, Daniels and c2c first under the lead until 13:00Z (Coca-Cola must NOT be the lead)
 Run from the repo root: python3 data/scheduled/2026-12-14-daniels/pin.py"""
 import json, os, subprocess, sys, datetime
 
@@ -31,19 +31,26 @@ if not any(x["id"] == OLIVER for x in e["stories"]):
 c = json.load(open("data/scheduled/2026-12-14-coke.json"))["items"][0]
 c["freshAt"] = c["updated"] = c["headlineAt"] = now
 items.append(c)
-d = next((x for x in e["stories"] if x["id"] == DANIELS), None)
-if d:
-    d = dict(d); d.pop("desk", None); d["section"] = "stories"; d["freshAt"] = now
-    items.append(d)
 publish(items, "morning")
 
+# Owner 13 Dec 22:00: Coca-Cola is NOT the lead (not news). Pin it high under the lead instead; the lead is picked
+# by the 6am editor from real news.
 reset()
 e = json.load(open("edition.json"))
 have = {x["id"] for x in e["stories"]}
-pins = [i for i in (OLIVER, DANIELS, C2C) if i in have]
-env = dict(os.environ, FRONT_PIN=",".join(pins), PIN_UNTIL="2026-12-14T13:00:00Z")
-subprocess.run([sys.executable, "tools/setlead.py", COKE, "2026-12-14T12:00:00Z"], env=env)
+want = [i for i in (COKE, OLIVER, DANIELS, C2C) if i in have]
+keep = [p for p in (e.get("frontPin") or []) if isinstance(p, dict) and p.get("id") not in want and (p.get("until") or "") > now]
+e["frontPin"] = [{"id": i, "until": "2026-12-14T13:00:00Z"} for i in want] + keep
+json.dump(e, open("edition.json", "w"), ensure_ascii=False, separators=(",", ":"))
+subprocess.run(["git", "add", "edition.json"], check=True)
+subprocess.run(["git", "-c", "user.name=The Seax editor", "-c", "user.email=seaxbot@users.noreply.github.com", "commit", "-qm", "Morning pins: Coke, Oliver, Daniels, c2c (owner)"], check=True)
+subprocess.run(["git", "-c", "push.negotiate=true", "push", "-q", "origin", "HEAD:main"], check=True)
+d = next((x for x in e["stories"] if x["id"] == DANIELS), None)
+if d:
+    d = dict(d); d.pop("desk", None); d["section"] = "stories"; d["freshAt"] = now
+    publish([d], "daniels")
 reset()
 e = json.load(open("edition.json"))
-ok = (e.get("lead") or {}).get("id") == COKE and all(i in e.get("front", []) for i in pins)
-print("PINNED" if ok else "STOP: check lead %s front %s" % ((e.get("lead") or {}).get("id"), e.get("front")))
+lead = (e.get("lead") or {}).get("id")
+ok = lead != COKE and all(i in e.get("front", []) or i == lead for i in want)
+print("PINNED" if ok else "STOP: check lead %s front %s" % (lead, e.get("front")))
