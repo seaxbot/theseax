@@ -1,0 +1,71 @@
+{
+ "items": [
+  {
+   "id": "southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday",
+   "tag": "What's On",
+   "icon": "whatson",
+   "areas": [
+    "southend"
+   ],
+   "place": "Southend-on-Sea",
+   "lat": 51.5555,
+   "lon": 0.701,
+   "weight": 6,
+   "time": "2026-12-12T10:33:10Z",
+   "freshAt": "2026-12-12T10:36:52Z",
+   "headline": "Southend welcomes the Coca-Cola Christmas truck today from 11am",
+   "summary": "Festive games, photos and sample cans at Waitrose on Fossetts Way until 8pm. Entry costs nothing.",
+   "points": [
+    "Cans on offer include the new Holiday Creamy Vanilla",
+    "Coca-Cola is giving food charity Felix the equivalent of one million meals",
+    "The truck last came to Southend in 2017"
+   ],
+   "body": [
+    "Holidays are coming to Southend today. The Coca-Cola Christmas truck is parked at Waitrose on Fossetts Way, next to Eastern Avenue, until 8pm.",
+    "## What to expect",
+    "Families can drop in at any time, and it is free to get in. There are photo opportunities with the illuminated truck, festive games and merchandise giveaways.",
+    "Free sample cans are being handed out, including Coca-Cola Original Taste, Coca-Cola Zero Sugar, Diet Coke and Holiday Creamy Vanilla.",
+    "## A million meals",
+    "Coca-Cola is pairing this year's tour with Felix, the UK's biggest food redistribution charity. It is donating the equivalent of one million meals to people in need this winter, matching what it gave last year.",
+    "Felix was created this year when FareShare merged with The Felix Project, which was set up in London in 2016. It rescues good surplus food from supermarkets, wholesalers and farms that would otherwise be thrown away, and passes it to more than 8,000 charities and community groups across the UK.",
+    "\"The Coca-Cola Christmas Truck Tour is a much-loved part of the festive season,\" said Charlotte Butt, senior brand manager at Coca-Cola Great Britain.",
+    "Paul Amadi, chief marketing and income generation officer at Felix, thanked the company for its continued support. \"At a time when demand for food support is growing and the cost of living is hitting hard, food from Felix reaches over 8,000 charities in every corner of the UK,\" he said.",
+    "He warned that winter would be especially hard, with some people forced to choose between keeping warm and eating.",
+    "## Back in Southend",
+    "It is not the truck's first trip to the city. It stopped on the High Street, outside the Victoria shopping centre, on 29 November 2017, and it has also called at Lakeside and Basildon in past years.",
+    "This year, for the first time, the public voted on where the truck should stop. The tour began in Bristol.",
+    "Expect the car park to be busy, especially after school and into the evening, so allow extra time if you are driving."
+   ],
+   "source": "The Seax",
+   "url": "https://theseax.com/story/southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday/",
+   "also": [
+    {
+     "name": "Yorkshire Evening Post: Coca-Cola truck and Felix pledge",
+     "url": "https://www.yorkshireeveningpost.co.uk/whats-on/coca-cola-christmas-truck-brings-winter-wonderland-to-leeds-9498571"
+    },
+    {
+     "name": "Felix: about the charity",
+     "url": "https://fareshare.org.uk/fareshareandfelix/"
+    },
+    {
+     "name": "Civil Society: FareShare and Felix Project merge",
+     "url": "https://www.civilsociety.co.uk/news/major-food-charity-formally-relaunches-after-merger.html"
+    },
+    {
+     "name": "DesignMyNight: Coca-Cola truck tour 2026",
+     "url": "https://www.designmynight.com/uk/blog/coca-cola-christmas-truck-tour-dates"
+    },
+    {
+     "name": "Alamy: the truck in Southend High Street, 29 November 2017",
+     "url": "https://www.alamy.com/stock-image-the-coca-cola-christmas-truck-visited-southend-on-sea-as-a-stop-on-166800261.html"
+    }
+   ],
+   "researched": true,
+   "researchNote": "Owner supplied the details and picture 10:31 Sat 12 Dec and asked to publish. 2017 Southend visit confirmed by Alamy photo record (29 Nov 2017, High Street, Victoria shopping centre). Public vote and Bristol first stop from DesignMyNight. Basildon (2023) and Lakeside visits seen in Newsquest copy only: stated as background, not credited. Felix meals pledge seen only in Newsquest copy: left out. 10:36 owner asked to build out with Coca-Cola's charity initiative: Felix pledge and quotes from Yorkshire Evening Post (National World) Leeds stop report; Felix background from Felix site and Civil Society. 13 Dec 21:55 owner: rewrite for 'today' and move up at 06:00 Mon 14 Dec (scheduled).",
+   "headlineAt": "2026-12-12T10:35:23Z",
+   "updated": "2026-12-12T10:36:52Z",
+   "freshUrl": "https://theseax.com/story/southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday/",
+   "section": "stories"
+  }
+ ]
+}
