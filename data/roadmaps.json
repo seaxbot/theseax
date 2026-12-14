@@ -249,6 +249,10 @@
   "none": "no road named",
   "sig": "[[], \"Braintree\", null]"
  },
+ "braintree-town-steve-pitt-departs-national-league-south-tom-austin-interim": {
+  "none": "roads called Cressing Road far apart near Braintree: not sure which",
+  "sig": "[[\"Cressing Road\"], \"Braintree\", null]"
+ },
  "braintree-town-vice-chairman-vic-dixon-resigns-after-chairman-quits": {
   "none": "no road named",
   "sig": "[[], \"Braintree\", null]"
