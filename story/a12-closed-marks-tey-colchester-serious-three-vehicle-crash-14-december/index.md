@@ -1,18 +1,18 @@
-# A12 crash near Marks Tey kills man as northbound road stays shut
+# A12 near Marks Tey: man dies after van, lorry and car collide
 
-**Police are appealing for witnesses and footage after the collision involving a van, a lorry and a car.**
+**He was treated for serious injuries but died at the scene. Detectives want witnesses and dashcam footage.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 18:43. Section: News. Topic: Crash.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 23:08. Section: News. Topic: Crash.
 
 ## Key points
 
-- Emergency services treated him for serious injuries, but he could not be saved
-- Police have left, but the road surface must be tested before northbound reopens
+- Police were called at about 8.50am to the northbound carriageway
+- His family has been told; he has not been named
 - Call 101, use Live Chat or contact Crimestoppers anonymously
 
 ## The story
 
-A man has died after a van, a lorry and a car crashed on the A12 between Marks Tey and Colchester on Monday morning, Essex Police said.
+A man has died after a crash involving a van, a lorry and a car on the A12 between Marks Tey and Colchester on Monday morning, Essex Police said.
 
 Officers were called at about 8.50am to the northbound carriageway. The man was treated for serious injuries but died at the scene, despite the efforts of emergency services.
 
@@ -24,13 +24,13 @@ Detectives are asking anyone who saw the collision, or has footage including fro
 
 Information can be shared online through the Essex Police website, using its Live Chat service, or by calling 101. People who want to stay anonymous can contact the independent charity Crimestoppers.
 
-## Road still closed
+## Road closure
 
-Nearly ten hours after the crash, the A12 northbound was still closed between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green).
+The northbound carriageway between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green) was closed for most of the day.
 
-In an update at about 6.40pm, National Highways said police and recovery teams had left the scene and the oil spill had been treated. The road surface still has to be tested before the carriageway can safely reopen.
+At about 6.40pm, National Highways said police and recovery teams had left the scene and the oil spill had been treated. It said the road surface needed testing before the carriageway could safely reopen.
 
-There are severe delays in the area. Drivers are urged to check their route before travelling and to follow the signed diversion.
+Drivers should check National Highways for the latest before travelling.
 
 ## Morning of disruption
 
