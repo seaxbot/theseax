@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Mar
 
 ## The story
 
-A man has died after a crash involving a van, a lorry and a car on the A12 between Marks Tey and Colchester this morning, Monday 14 December, Essex Police said.
+A man has died after a van, a lorry and a car crashed on the A12 between Marks Tey and Colchester on Monday morning, Essex Police said.
 
 Officers were called at about 8.50am to the northbound carriageway. The man was treated for serious injuries but died at the scene, despite the efforts of emergency services.
 
