@@ -1,8 +1,8 @@
 # Colchester's hospital trust sees A&E corridor care almost triple since May
 
-**Mid and South Essex cut its A&E figure by two-thirds. But 22 patients a day were cared for in ward corridors.**
+**Mid and South Essex cut its A&E figure by two-thirds.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Monday 14 December 2026, 08:27 (UK time). Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Monday 14 December 2026, 08:27 (UK time). Updated: Monday 14 December 2026, 08:45. Section: News. Topic: Health.
 
 ## Key points
 
