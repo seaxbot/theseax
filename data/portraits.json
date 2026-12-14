@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "basildon-jason-harvey-absconded-hmp-sudbury-derbyshire-police-appeal"
+  ],
+  "match": "(?!x)x",
+  "name": "Jason Harvey",
+  "plainCaption": "Jason Harvey. Picture: Derbyshire Constabulary",
+  "wide": "/img/people/basildon-jason-harvey-absconded-hmp-sudbury-derbyshire-police-appeal-wide.jpg",
+  "og": "/img/people/basildon-jason-harvey-absconded-hmp-sudbury-derbyshire-police-appeal-og.jpg",
+  "creator": "Derbyshire Constabulary",
+  "provider": "Derbyshire Constabulary",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 14 Dec 2026 13:57 (police appeal photo)"
+ },
+ {
+  "ids": [
    "rayleigh-serious-incident-hockley-road-high-street-closed"
   ],
   "match": "(?!x)x",
