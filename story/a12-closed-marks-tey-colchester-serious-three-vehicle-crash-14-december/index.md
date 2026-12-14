@@ -2,12 +2,12 @@
 
 **Police are appealing for witnesses and footage after the collision involving a van, a lorry and a car.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 18:16. Section: News. Topic: Crash.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 18:43. Section: News. Topic: Crash.
 
 ## Key points
 
 - Emergency services treated him for serious injuries, but he could not be saved
-- Northbound is still closed between junction 25 and junction 26 (Eight Ash Green)
+- Police have left, but the road surface must be tested before northbound reopens
 - Call 101, use Live Chat or contact Crimestoppers anonymously
 
 ## The story
@@ -26,11 +26,11 @@ Information can be shared online through the Essex Police website, using its Liv
 
 ## Road still closed
 
-More than nine hours after the crash, the A12 northbound was still closed between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green).
+Nearly ten hours after the crash, the A12 northbound was still closed between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green).
 
-Police said significant delays continue while work goes on to clear the scene and make the carriageway safe. National Highways said earlier that the crashed vehicles must be recovered and an oil spill treated before the road can reopen.
+In an update at about 6.40pm, National Highways said police and recovery teams had left the scene and the oil spill had been treated. The road surface still has to be tested before the carriageway can safely reopen.
 
-Drivers are urged to check their route before travelling and to follow the signed diversion.
+There are severe delays in the area. Drivers are urged to check their route before travelling and to follow the signed diversion.
 
 ## Morning of disruption
 
