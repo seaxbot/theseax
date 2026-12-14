@@ -2,13 +2,13 @@
 
 **A van and a lorry were among three vehicles in the collision on the northbound carriageway at 8.50am.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 10:37. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 10:55. Section: News. Topic: Travel.
 
 ## Key points
 
+- Delays of 40 minutes, with 5 miles of queues on the approach
 - Northbound is shut from junction 25 (Marks Tey) to junction 26 (Eight Ash Green)
 - Southbound is shut from junction 26
-- Emergency services are still at the scene
 
 ## The story
 
@@ -20,7 +20,9 @@ Essex Police said the collision happened on the northbound carriageway between M
 
 The northbound A12 is closed between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green). Emergency services have also closed the southbound carriageway from junction 26.
 
-Traffic is being diverted off the road, and queues have built up on the approaches to the closure.
+National Highways said shortly before 10.45am that the road remained closed in both directions between junctions 25 and 26. It reported delays of 40 minutes on the approach and 5 miles of congestion.
+
+Diversion routes are in operation, and National Highways has published the route on its website.
 
 Northbound traffic is being turned off at junction 25, where a traffic camera showed police officers and a line of cones across the carriageway.
 
@@ -32,6 +34,8 @@ The Seax will update this story when we know more.
 
 - [Essex Police, Colchester District (Facebook)](https://www.facebook.com/EssexPoliceColchester)
 - [Essex Travel News on X](https://x.com/EssexTravelNews)
+- [National Highways: A12 diversion routes](https://nationalhighways.co.uk/roads-and-travel/)
+- [National Highways: East on X](https://x.com/HighwaysEAST)
 
 ---
 Story page: https://theseax.com/story/a12-closed-marks-tey-colchester-serious-three-vehicle-crash-14-december/
