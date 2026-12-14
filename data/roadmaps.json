@@ -637,6 +637,10 @@
   "town": "Clacton-on-Sea",
   "w": 1200
  },
+ "clacton-princes-theatre-sleeping-beauty-panto-five-star-reviews": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton-on-Sea\", null]"
+ },
  "clacton-replacement-christmas-tree-town-square-2026": {
   "none": "no road called Town Square near Clacton-on-Sea",
   "sig": "[[\"Town Square\"], \"Clacton-on-Sea\", null]"
