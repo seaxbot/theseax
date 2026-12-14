@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "castle-point-rochford-17-drug-driving-arrests-operation-limit-111mph"
+  ],
+  "match": "(?!x)x",
+  "name": "Speed gun reading 111mph",
+  "plainCaption": "A speed gun reading of 111mph during Saturday's operation. Picture: Essex Police",
+  "wide": "/img/people/castle-point-rochford-17-drug-driving-arrests-operation-limit-111mph-wide.jpg",
+  "og": "/img/people/castle-point-rochford-17-drug-driving-arrests-operation-limit-111mph-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/castle-point-and-rochford-17-drug-driving-arrests-as-police-warn-the-high-could-cost-you-your-licence/",
+  "addedBy": "owner, 14 Dec 2026 (Essex Police release photo)"
+ },
+ {
+  "ids": [
    "pitsea-community-diagnostic-centre-one-year-on-mps-tour-opening-summer"
   ],
   "match": "(?!x)x",
