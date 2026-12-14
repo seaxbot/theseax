@@ -9762,8 +9762,8 @@
    "s": "a12-closed-marks-tey-colchester-serious-three-vehicle-crash-14-december",
    "t": 1797246843567,
    "h": "A12 closed both ways near Colchester after serious crash at Marks Tey",
-   "result": "pending",
-   "note": "Trial 2 Dec; 14 Dec 10:41 run; A12 Marks Tey closure (w9, lead) 10 of 11; joining the A12 at Marks Tey angle (A120); group clear of pending; legal check passed; posted 11:13, Facebook said submitted to admins for approval"
+   "result": "live",
+   "note": "Trial 2 Dec; 14 Dec 10:41 run; A12 Marks Tey closure (w9, lead) 10 of 11; joining the A12 at Marks Tey angle (A120); group clear of pending; legal check passed; posted 11:13, Facebook said submitted to admins for approval; admin approved (notification seen 17:44)"
   },
   {
    "g": "new-beaulieu-residents-group-0734",
@@ -9802,8 +9802,8 @@
    "s": "pitsea-community-diagnostic-centre-one-year-on-mps-tour-opening-summer",
    "t": 1797266643141,
    "h": "Pitsea's new diagnostic centre, with library, on track to open next summer",
-   "result": "pending",
-   "note": "Trial 2 Dec; 14 Dec 16:41 run; NEW Pitsea diagnostic centre (w6, Basildon) 1 of 11; Basildon borough NHS centre, matters to Wickford; group clear of pending; composer read The Seax; preview showed the building site picture; legal check passed (NHS trust facts only, no individuals beyond story); Facebook: submitted to group admins for approval"
+   "result": "live",
+   "note": "Trial 2 Dec; 14 Dec 16:41 run; NEW Pitsea diagnostic centre (w6, Basildon) 1 of 11; Basildon borough NHS centre, matters to Wickford; group clear of pending; composer read The Seax; preview showed the building site picture; legal check passed (NHS trust facts only, no individuals beyond story); Facebook: submitted to group admins for approval; admin approved (notification seen 17:44)"
   },
   {
    "g": "billericay-community-support",
@@ -9812,6 +9812,14 @@
    "h": "Pitsea's new diagnostic centre, with library, on track to open next summer",
    "result": "live",
    "note": "Trial 2 Dec; 14 Dec 16:41 run; NEW Pitsea diagnostic centre (w6, Basildon) 2 of 11; useful local NHS news for Billericay (Basildon borough, Basildon and Billericay MP in story); group clear of pending; composer read The Seax; preview showed the building site picture; legal check passed (NHS trust facts only); posted 16:47, shown in my_posted_content (live)"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "rochford-robbie-ellis-missing-police-appeal-14-december",
+   "t": 1797270240657,
+   "h": "Rochford police appeal for help to find missing Robbie Ellis",
+   "result": "live",
+   "note": "Trial 2 Dec; 14 Dec 17:41 run; NEW Rochford missing Robbie Ellis (w7, police appeal) 1 of 11; Southend link in story; composer read The Seax; police photo preview; legal check passed (police appeal facts only); live at once in feed"
   }
  ],
  "joins": [
