@@ -1,8 +1,8 @@
 # Braintree Town in turmoil as manager Steve Pitt quits amid Maidenhead link
 
-**Reports suggest he will be the new Maidenhead United boss. It comes days after Braintree's chairman and vice chairman quit.**
+**Reports suggest he will be the new Maidenhead United boss. It comes days after he spoke of an "unbreakable bond" with his players.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Monday 14 December 2026, 23:12. Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Monday 14 December 2026, 23:15. Section: News. Topic: Football.
 
 ## Key points
 
@@ -35,6 +35,14 @@ The club thanked Pitt for his efforts over 114 games in charge, during what it c
 The statement also said Lee Harding thanked Pitt for his time as manager and for achieving the safety target set when he first joined.
 
 The club announced last Tuesday that Harding had resigned as chairman with immediate effect. Monday's statement did not explain his current role.
+
+## 'Unbreakable bond'
+
+Pitt's departure comes just days after he told the Non-League Paper he had an "unbreakable bond" with his Braintree players.
+
+In the interview, published on Sunday, he assured the squad that their pay dispute with the club's departed owners would be resolved.
+
+The paper reported that Harding says the contracted players have since been paid. It also said the club was placed under a transfer embargo on Wednesday.
 
 ## Pitt's statement
 
@@ -73,6 +81,7 @@ Despite the off-field problems, the players won 3-1 at Maidenhead United and dre
 - [Braintree Town FC](https://braintreetownfc.com/news/club-statement-steve-pitt-departs)
 - [Braintree Town FC on X](https://x.com/braintreetownfc)
 - [Steve Pitt's statement on X](https://x.com/StevePitt3)
+- [The Non-League Paper: Unbreakable!](https://www.thenonleaguefootballpaper.com/latest-news/non-league-paper/634596/unbreakable/)
 
 ---
 Story page: https://theseax.com/story/braintree-town-steve-pitt-departs-national-league-south-tom-austin-interim/
