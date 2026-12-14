@@ -9690,8 +9690,16 @@
    "s": "a12-closed-marks-tey-colchester-serious-three-vehicle-crash-14-december",
    "t": 1797245049128,
    "h": "A12 closed both ways near Colchester after serious crash at Marks Tey",
-   "result": "pending",
-   "note": "Trial 2 Dec; 14 Dec 10:41 run; A12 Marks Tey closure (w9, lead) 1 of 11; group clear of pending; legal check passed (police and Essex Travel News facts only, no injuries or names); posted 10:43, Facebook said submitted to admins for approval"
+   "result": "live",
+   "note": "Trial 2 Dec; 14 Dec 10:41 run; A12 Marks Tey closure (w9, lead) 1 of 11; group clear of pending; legal check passed (police and Essex Travel News facts only, no injuries or names); posted 10:43, Facebook said submitted to admins for approval; approved within minutes: my_pending_content empty, Published count 5 to 6 at 10:45"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "a12-closed-marks-tey-colchester-serious-three-vehicle-crash-14-december",
+   "t": 1797245244969,
+   "h": "A12 closed both ways near Colchester after serious crash at Marks Tey",
+   "result": "live",
+   "note": "Trial 2 Dec; 14 Dec 10:41 run; A12 Marks Tey closure (w9, lead) 2 of 11; heading-north angle (Tiptree sits on the A12 south of the closure); group clear of pending; legal check passed; posted 10:47, shown at once in the group feed"
   }
  ],
  "joins": [
