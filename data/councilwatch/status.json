@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T05:53:20.624684+00:00",
+ "at": "2026-12-14T08:15:02.026622+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -32,7 +32,7 @@
    "name": "Maldon District Council",
    "system": "mg",
    "base": "https://democracy.maldon.gov.uk",
-   "meetings": 10,
+   "meetings": 6,
    "changed": 0,
    "state": "ok",
    "note": ""
@@ -114,7 +114,7 @@
    "system": "chelmsford",
    "base": "https://www.chelmsford.gov.uk",
    "meetings": 2,
-   "changed": 2,
+   "changed": 1,
    "state": "ok",
    "note": ""
   },
@@ -141,7 +141,7 @@
   "thurrock": 3,
   "southend": 3,
   "epping": 3,
-  "maldon": 13,
+  "maldon": 9,
   "tendring": 3,
   "harlow": 3,
   "basildon": 3,
