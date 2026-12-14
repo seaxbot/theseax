@@ -1,32 +1,34 @@
-# A12 reopens southbound near Colchester after serious crash at Marks Tey
+# A12 northbound near Colchester to stay shut for hours after Marks Tey crash
 
-**One lane is open northbound past the scene. Three vehicles, including a van and a lorry, were involved.**
+**Police need to investigate the scene. The southbound carriageway has reopened.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 11:43. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 13:04. Section: News. Topic: Travel.
 
 ## Key points
 
-- Southbound reopened at about 11.30am
-- Northbound is still partly blocked between junctions 25 and 26
-- Expect slow traffic southbound from Colchester
+- Northbound is closed between junction 25 (Marks Tey) and junction 26 (Eight Ash Green)
+- Delays of 30 minutes, with 4 miles of queues
+- Three vehicles, including a van and a lorry, were involved
 
 ## The story
 
-The A12 southbound has reopened near Colchester, and one lane is open northbound, after a serious crash this morning, Monday 14 December.
+The A12 northbound near Colchester will stay closed for several hours after a serious crash this morning, Monday 14 December, so police can investigate.
 
-Essex Travel News, run by Essex County Council, said at 11.32am that the southbound carriageway had reopened. The northbound carriageway between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green) is still partly blocked, with one lane open.
+National Highways said at about 1pm that the northbound carriageway between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green) would remain closed while Essex Police carries out investigation work at the scene. The southbound carriageway has reopened.
+
+It reported delays of 30 minutes and 4 miles of congestion on the approach, with diversion routes in place.
 
 ## What happened
 
 Essex Police said the collision happened on the northbound carriageway between Marks Tey and Colchester at 8.50am and involved three vehicles, including a van and a lorry.
 
-Both carriageways were closed for more than two and a half hours. National Highways reported delays of 40 minutes and 5 miles of congestion at the height of the closure, with diversions in place.
+Both carriageways were shut for more than two and a half hours. At the height of the closure, National Highways reported delays of 40 minutes and 5 miles of queues.
 
 ## Knock-on queues around Colchester
 
 Essex County Council's live traffic map showed queues spreading well beyond the A12 by late morning. Roads through Stanway, Copford, Eight Ash Green, Fordstreet, Lexden and Heckfordbridge were all slow, along with routes into Colchester town centre.
 
-Traffic was still slow southbound between junction 29 (Crown Interchange) and junction 26 shortly after 11am, and it may take some time to clear.
+Anyone heading north towards Colchester should allow extra time and follow the signed diversion.
 
 Essex Police has not yet given an update on anyone hurt. The Seax will update this story when we know more.
 
