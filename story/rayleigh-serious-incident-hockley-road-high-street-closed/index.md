@@ -2,7 +2,7 @@
 
 **Jacqueline Larke died after being hit by a car in Hockley Road. Her daughter says she was a funny and loving mum.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Friday 4 December 2026, 11:40 (UK time). Updated: Monday 14 December 2026, 12:20. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Friday 4 December 2026, 11:40 (UK time). Updated: Monday 14 December 2026, 13:07. Section: News. Topic: Transport.
 
 ## Key points
 
@@ -32,9 +32,7 @@ She said her mum was a very spiritual woman. The thought of her watching over th
 
 ## Road closed for hours
 
-Hockley Road was closed between the High Street and Rectory Garth while police dealt with the crash. Drivers were sent via Bull Lane and Upway, and police said the road reopened shortly before 12.40am the next morning.
-
-Rochford District Council called off an extraordinary council meeting due to take place nearby that evening because of the closure. Rochford councillor Danielle Belton gave an update from the scene on social media.
+Hockley Road was closed between the High Street and Rectory Garth while police dealt with the crash. Drivers were sent via Bull Lane and Upway, and the road reopened shortly before 12.40am the next morning. A Rochford District Council meeting due to take place nearby that evening was called off.
 
 ## Can you help?
 
