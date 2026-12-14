@@ -458,7 +458,38 @@ def main():
     inbox.sort(key=lambda r: (r["stage"] != "decided", -max([i["score"] for i in r["items"]] or [0])))
     json.dump({"at": NOW.isoformat(), "window": [str(TODAY - timedelta(days=BACK)), str(TODAY + timedelta(days=AHEAD))], "meetings": inbox},
               open(os.path.join(out, "inbox.json"), "w"), ensure_ascii=False, indent=1)
-    cal.sort(key=lambda r: (r["date"], r["time"]))
+    # owner, 14 Dec 2026: meetings in the newsroom diary (and data/councilwatch/manual.json) also go in the calendar,
+    # so a council whose site refuses the collector still shows its known meetings
+    try:
+        extra = []
+        repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        try:
+            extra += json.load(open(os.path.join(repo, "data", "councilwatch", "manual.json"))).get("meetings") or []
+        except Exception:
+            pass
+        try:
+            ed = json.load(open(os.path.join(repo, "edition.json")))
+            for d in ed.get("diary") or []:
+                if d.get("kind") in ("meeting", "decision") and d.get("status", "open") != "done" and re.search(r"[Cc]ouncil|[Cc]abinet|[Cc]ommittee", d.get("what", "")):
+                    extra.append({"council": "", "councilName": d.get("place", ""), "area": (d.get("areas") or [""])[0],
+                                  "committee": d.get("what", ""), "date": d.get("date", ""), "time": d.get("time", ""),
+                                  "url": d.get("url", ""), "items": [], "from": "diary"})
+        except Exception:
+            pass
+        for m in extra:
+            if m.get("date", "") < TODAY.isoformat():
+                continue
+            same = [r for r in cal if r.get("date") == m.get("date")]
+            if m.get("from") == "diary":
+                # skip a diary line when a listed meeting that day is from the council it names
+                if any((r.get("councilName") or "x").split()[0] in m.get("committee", "") for r in same):
+                    continue
+            elif any((r.get("councilName") or "") == m.get("councilName") and (r.get("committee") or "")[:12].lower() == (m.get("committee") or "")[:12].lower() for r in same):
+                continue
+            cal.append(m)
+    except Exception as ex:
+        print("calendar extras failed:", ex)
+    cal.sort(key=lambda r: (r["date"], r.get("time", "")))
     json.dump({"at": NOW.isoformat(), "meetings": cal[:120]}, open(os.path.join(out, "calendar.json"), "w"), ensure_ascii=False, indent=1)
     json.dump({"at": NOW.isoformat(), "councils": status, "requests": F.count}, open(os.path.join(out, "status.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(state, open(sp, "w"), ensure_ascii=False)

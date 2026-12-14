@@ -2,6 +2,67 @@
  "at": "2026-12-14T05:53:20.624684+00:00",
  "meetings": [
   {
+   "council": "thurrock",
+   "councilName": "Thurrock Council",
+   "area": "south",
+   "committee": "Licensing committee: proposed taxi fare rise",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://democracy.thurrock.gov.uk/ieListDocuments.aspx?CId=169&MId=7028",
+   "items": []
+  },
+  {
+   "council": "castlepoint",
+   "councilName": "Castle Point Borough Council",
+   "area": "south",
+   "committee": "Special council: response to the Local Plan inspectors and Green Belt homes",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://theseax.com/story/castle-point-green-belt-vote-special-council-castle-point-plan-14-december/",
+   "items": []
+  },
+  {
+   "council": "basildon",
+   "councilName": "Basildon Council",
+   "area": "south",
+   "committee": "Council",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.basildonmeetings.info/ieListDocuments.aspx?CId=216&MId=9632",
+   "items": []
+  },
+  {
+   "council": "thurrock",
+   "councilName": "Thurrock Council",
+   "area": "south",
+   "committee": "Cabinet: 2027/28 budget savings proposals",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://theseax.com/story/thurrock-budget-savings-scrutiny-24-november-preview/",
+   "items": []
+  },
+  {
+   "council": "southend",
+   "councilName": "Southend-on-Sea City Council",
+   "area": "southend",
+   "committee": "Cabinet: next steps for Southchurch Library",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.southend.gov.uk/news/article/3637/more-than-2-600-residents-engage-in-southchurch-library-review-as-four-options-remain-under-consideration",
+   "items": []
+  },
+  {
+   "council": "",
+   "councilName": "Basildon, Westgate Shopping Park",
+   "area": "south",
+   "committee": "Basildon Council's target date to decide Home Bargains' plan to double its Westgate store",
+   "date": "2027-01-07",
+   "time": "",
+   "url": "https://basildontoday.co.uk/home-bargains-basildon-westgate-bigger-store/",
+   "items": [],
+   "from": "diary"
+  },
+  {
    "council": "chelmsford",
    "councilName": "Chelmsford City Council",
    "area": "chelmsford",
@@ -10,6 +71,17 @@
    "time": "",
    "url": "https://www.chelmsford.gov.uk/committee-meetings/treasury-management-and-investment-sub-committee-january-2027/",
    "items": []
+  },
+  {
+   "council": "",
+   "councilName": "Chelmsford (County Hall)",
+   "area": "all",
+   "committee": "Essex County Council's cabinet considers its 2027/28 budget proposals, shaped by the consultation on closing a £170m funding gap",
+   "date": "2027-01-15",
+   "time": "",
+   "url": "https://www.yourharlow.com/2026/11/14/your-money-your-say-essex-county-council-launches-2027-2028-budget-consultation/",
+   "items": [],
+   "from": "diary"
   }
  ]
 }
