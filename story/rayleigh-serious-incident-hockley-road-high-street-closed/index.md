@@ -1,14 +1,14 @@
-# Daughter pays tribute to Jacqueline Larke, who died after being hit by a car in Rayleigh
+# Rayleigh crash: daughter pays tribute to Jacqueline Larke, 69
 
-**Jacqueline Larke, 69, died after being hit by a car in Rayleigh on 3 December. Her daughter says she was funny and loving.**
+**Jacqueline Larke died after being hit by a car in Hockley Road. Her daughter says she was a funny and loving mum.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Rayleigh, Essex, England. Published: Friday 4 December 2026, 11:40 (UK time). Updated: Monday 14 December 2026, 12:20. Section: News. Topic: Transport.
 
 ## Key points
 
-- Jacqueline Larke, 69, died at the scene in Hockley Road on Thursday 3 December
-- Her daughter Samantha Watson thanked a midwife who was with her mum at the scene
-- Police are still investigating and want CCTV and dashcam footage, quoting incident 934 of 3 December
+- She was hit near Holy Trinity Church shortly before 5.20pm and died at the scene
+- Her daughter Samantha Watson thanked a midwife who was with her mum
+- Police want CCTV and dashcam footage, quoting incident number 934
 
 ## The story
 
