@@ -1,8 +1,8 @@
-# Basildon link as police hunt prisoner who walked out of open jail
+# Basildon link as police hunt prisoner who absconded from open jail
 
-**Jason Harvey, 48, from Romford, failed to return to HMP Sudbury on Saturday night. Police say do not approach him.**
+**Jason Harvey, 48, from Romford, failed to return to HMP Sudbury in Derbyshire. Police say do not approach him.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Monday 14 December 2026, 13:58 (UK time). Section: News. Topic: Crime.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Monday 14 December 2026, 13:58 (UK time). Updated: Monday 14 December 2026, 14:01. Section: News. Topic: Crime.
 
 ## Key points
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bas
 
 Police are asking people in Basildon to look out for a prisoner who absconded from an open prison in Derbyshire at the weekend.
 
-Jason Harvey, 48, left HMP Sudbury at 8pm on Saturday 12 December and failed to return, Derbyshire Constabulary said. Essex Police's Basildon district team has shared the appeal because he has links to the town.
+Derbyshire Constabulary said Jason Harvey, 48, absconded from HMP Sudbury at 8pm on Saturday 12 December and failed to return to the prison. Essex Police's Basildon district team has shared the appeal because he has links to the town.
 
 Harvey is from Romford. Police say he also has links to Dagenham, Poplar, East Ham, Charlton, the Isle of Dogs, Rainham, Limehouse and Forest Gate in London, and to East Hertfordshire.
 
