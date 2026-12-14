@@ -1,6 +1,3 @@
-{"at":"2026-11-27T20:27:04Z","stage":"done","handled":1,"stories":[],"events":1,"flags":0,"left":2,"error":"web fetch not permitted, Ofsted reports not read"}
-{"at":"2026-11-28T09:20:38Z","stage":"started"}
-{"at":"2026-11-28T09:21:03Z","stage":"inbox","unhandled":6}
 {"at":"2026-11-28T09:21:18Z","stage":"done","handled":4,"stories":[],"events":0,"flags":2,"left":2}
 {"at":"2026-11-28T13:20:59Z","stage":"started"}
 {"at":"2026-11-28T13:21:32Z","stage":"inbox","unhandled":2}
@@ -200,3 +197,4 @@
 {"at": "2026-12-14T13:26:45Z", "stage": "done", "handled": 7, "stories": [], "events": 0, "flags": 0, "left": 2}
 {"at":"2026-12-14T17:20:50Z","stage":"started"}
 {"at":"2026-12-14T17:21:35Z","stage":"inbox","unhandled":16}
+{"at":"2026-12-14T17:26:53Z","stage":"done","handled":12,"stories":[],"events":0,"flags":2,"left":5}
