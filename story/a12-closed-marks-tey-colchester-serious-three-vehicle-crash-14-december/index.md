@@ -2,7 +2,7 @@
 
 **A van and a lorry were among three vehicles in the collision on the northbound carriageway at 8.50am.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 10:27. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 10:37. Section: News. Topic: Travel.
 
 ## Key points
 
@@ -21,6 +21,8 @@ Essex Police said the collision happened on the northbound carriageway between M
 The northbound A12 is closed between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green). Emergency services have also closed the southbound carriageway from junction 26.
 
 Traffic is being diverted off the road, and queues have built up on the approaches to the closure.
+
+Northbound traffic is being turned off at junction 25, where a traffic camera showed police officers and a line of cones across the carriageway.
 
 "All emergency services are continuing to work at the scene," Essex Police said. The force has asked drivers to check before they travel and said it will give an update as soon as it can.
 
