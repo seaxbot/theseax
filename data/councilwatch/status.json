@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T20:18:26.978470+00:00",
+ "at": "2026-12-14T05:53:20.624684+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -44,7 +44,7 @@
    "meetings": 0,
    "changed": 0,
    "state": "unreachable",
-   "note": "calendar 0 TimeoutError('The read operation timed out')"
+   "note": "calendar 502 HTTP Error 502: Bad Gateway"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -113,8 +113,8 @@
    "name": "Chelmsford City Council",
    "system": "chelmsford",
    "base": "https://www.chelmsford.gov.uk",
-   "meetings": 1,
-   "changed": 1,
+   "meetings": 2,
+   "changed": 2,
    "state": "ok",
    "note": ""
   },
@@ -148,6 +148,6 @@
   "brentwood": 3,
   "uttlesford": 3,
   "rochford": 1,
-  "chelmsford": 2
+  "chelmsford": 3
  }
 }
