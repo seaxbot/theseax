@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "braintree-town-steve-pitt-departs-national-league-south-tom-austin-interim"
+  ],
+  "match": "(?!x)x",
+  "name": "Steve Pitt",
+  "plainCaption": "Steve Pitt on the touchline at Braintree Town. Picture: Braintree Town FC",
+  "wide": "/img/people/braintree-town-steve-pitt-departs-wide.jpg",
+  "og": "/img/people/braintree-town-steve-pitt-departs-og.jpg",
+  "creator": "Braintree Town FC",
+  "provider": "Braintree Town FC",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://braintreetownfc.com/news/club-statement-steve-pitt-departs",
+  "addedBy": "owner, 14 Dec 2026 23:03 (club statement photo, owner sent)"
+ },
+ {
+  "ids": [
    "rochford-robbie-ellis-missing-police-appeal-14-december"
   ],
   "match": "(?!x)x",
