@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "rayleigh-serious-incident-hockley-road-high-street-closed"
+  ],
+  "match": "(?!x)x",
+  "name": "Jacqueline Larke with her daughter Samantha Watson",
+  "plainCaption": "Jacqueline Larke with her daughter Samantha Watson. Picture: family handout via Essex Police",
+  "wide": "/img/people/rayleigh-serious-incident-hockley-road-high-street-closed-larke-wide.jpg",
+  "og": "/img/people/rayleigh-serious-incident-hockley-road-high-street-closed-larke-og.jpg",
+  "creator": "Family handout via Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/rayleigh-tributes-following-fatal-collision/",
+  "addedBy": "owner, 14 Dec 2026 13:06 (tribute photo replaces the scene picture; councillor video removed)"
+ },
+ {
+  "ids": [
    "clacton-princes-theatre-sleeping-beauty-panto-five-star-reviews"
   ],
   "name": "Picture supplied by Tendring District Council",
@@ -4571,22 +4587,6 @@
   "license": "",
   "licenseUrl": "",
   "plainCaption": "A Bellway home elsewhere. Picture: Bellway",
-  "addedBy": "owner desk, 3 Dec 2026"
- },
- {
-  "ids": [
-   "rayleigh-serious-incident-hockley-road-high-street-closed"
-  ],
-  "name": "Emergency services in Rayleigh",
-  "wide": "/img/people/rayleigh-high-street-closed-emergency-services-wide.jpg",
-  "og": "/img/people/rayleigh-high-street-closed-emergency-services-og.jpg",
-  "source": "Hockley and Hawkwell People Facebook group",
-  "label": "Picture",
-  "creator": "Cllr Michael Sutton-Wheatley",
-  "provider": "",
-  "license": "",
-  "licenseUrl": "",
-  "plainCaption": "Emergency services at the top of Rayleigh High Street on Thursday evening. Picture: Cllr Michael Sutton-Wheatley",
   "addedBy": "owner desk, 3 Dec 2026"
  },
  {
