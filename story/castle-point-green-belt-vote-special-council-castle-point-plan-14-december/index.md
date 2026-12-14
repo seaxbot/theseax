@@ -1,8 +1,8 @@
-# Castle Point councillors vote today on Green Belt homes the inspectors want
+# Castle Point councillors vote today on Green Belt homes
 
 **Officers back accepting extra Green Belt sites. The housing minister has already ruled out scrapping the plan.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Benfleet, Castle Point, Essex, England. Published: Monday 14 December 2026, 05:45 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Benfleet, Castle Point, Essex, England. Published: Monday 14 December 2026, 05:45 (UK time). Updated: Monday 14 December 2026, 08:05. Section: News. Topic: Politics.
 
 ## Key points
 
