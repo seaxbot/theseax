@@ -2053,7 +2053,7 @@ def body_with_charts(it, body, opening=""):
     "This story needs visualisations to make it clear")."""
     paras = [str(p) for p in body if str(p).strip()]
     allowed = {str(u) for u in [it.get("url")] + [a.get("url") for a in (it.get("also") or []) if isinstance(a, dict)] if u}
-    charts = [c for c in (it.get("charts") or []) if isinstance(c, dict) and str(c.get("src") or "").startswith(("/img/", "/video/"))]
+    charts = [c for c in (it.get("charts") or []) if isinstance(c, dict) and (str(c.get("src") or "").startswith(("/img/", "/video/")) or c.get("kind") == "table")]
     rmap = roadmap_of(it)
     # interactive look-ups (owner, 20 Nov 2026: "a selector [so] people could select any one of their 56 neighbourhoods")
     # house price look-up (owner, 24 Nov 2026: "a dropdown to select your area"), same shape, type "price-lookup"
