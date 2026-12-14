@@ -1,40 +1,49 @@
-# A12 northbound near Colchester still shut eight hours after Marks Tey crash
+# A12 crash near Marks Tey kills man as northbound road stays shut
 
-**Police are still investigating, and an oil spill must be cleaned up before the road can reopen.**
+**Police are appealing for witnesses and footage after the collision involving a van, a lorry and a car.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 16:57. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 18:16. Section: News. Topic: Crash.
 
 ## Key points
 
-- Northbound is closed between junction 25 (Marks Tey) and junction 26 (Eight Ash Green)
-- The southbound carriageway reopened late this morning
-- Three vehicles, including a van and a lorry, were involved
+- Emergency services treated him for serious injuries, but he could not be saved
+- Northbound is still closed between junction 25 and junction 26 (Eight Ash Green)
+- Call 101, use Live Chat or contact Crimestoppers anonymously
 
 ## The story
 
-The A12 northbound near Colchester was still closed more than eight hours after a serious crash this morning, Monday 14 December, as the evening rush hour began.
+A man has died after a crash involving a van, a lorry and a car on the A12 between Marks Tey and Colchester this morning, Monday 14 December, Essex Police said.
 
-National Highways said in its latest update, shortly after 4pm, that the road remained shut between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green) so police could continue their collision investigation.
+Officers were called at about 8.50am to the northbound carriageway. The man was treated for serious injuries but died at the scene, despite the efforts of emergency services.
 
-The crashed vehicles also have to be recovered, and an oil spill treated, before the carriageway can reopen. A signed diversion is in place, and drivers heading north should allow plenty of extra time.
+Police said his family has been told and will be supported as their enquiries continue. He has not been named.
 
-## What happened
+## Appeal for witnesses
 
-Essex Police said the collision happened on the northbound carriageway between Marks Tey and Colchester at 8.50am and involved three vehicles, including a van and a lorry.
+Detectives are asking anyone who saw the collision, or has footage including from a dashcam, to come forward.
 
-Both carriageways were shut for more than two and a half hours. At the height of the closure, National Highways reported delays of 40 minutes and 5 miles of queues.
+Information can be shared online through the Essex Police website, using its Live Chat service, or by calling 101. People who want to stay anonymous can contact the independent charity Crimestoppers.
 
-## Knock-on queues around Colchester
+## Road still closed
 
-Essex County Council's live traffic map showed queues spreading well beyond the A12 by late morning. Roads through Stanway, Copford, Eight Ash Green, Fordstreet, Lexden and Heckfordbridge were all slow, along with routes into Colchester town centre.
+More than nine hours after the crash, the A12 northbound was still closed between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green).
 
-Anyone heading north towards Colchester should allow extra time and follow the signed diversion.
+Police said significant delays continue while work goes on to clear the scene and make the carriageway safe. National Highways said earlier that the crashed vehicles must be recovered and an oil spill treated before the road can reopen.
 
-Essex Police has not yet given an update on anyone hurt. The Seax will update this story when we know more.
+Drivers are urged to check their route before travelling and to follow the signed diversion.
+
+## Morning of disruption
+
+Both carriageways were shut for more than two and a half hours after the crash. At the height of the closure, National Highways reported delays of 40 minutes and 5 miles of queues.
+
+Essex County Council's live traffic map showed queues spreading through Stanway, Copford, Eight Ash Green, Fordstreet, Lexden and Heckfordbridge, and into Colchester town centre.
+
+The southbound carriageway reopened late in the morning.
 
 ## Sources
 
-- [Essex Police, Colchester District (Facebook)](https://www.facebook.com/EssexPoliceColchester)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/a12-detectives-investigating-fatal-collision/)
+- [Essex Police Colchester District on Facebook](https://www.facebook.com/EssexPoliceColchester)
 - [Essex Travel News on X](https://x.com/EssexTravelNews)
 - [National Highways: A12 diversion routes](https://nationalhighways.co.uk/roads-and-travel/)
 - [National Highways: East on X](https://x.com/HighwaysEAST)
