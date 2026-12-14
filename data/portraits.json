@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "rochford-robbie-ellis-missing-police-appeal-14-december"
+  ],
+  "match": "(?!x)x",
+  "name": "Robbie Ellis",
+  "plainCaption": "Robbie Ellis. Picture: Essex Police",
+  "wide": "/img/people/rochford-robbie-ellis-missing-police-appeal-14-december-wide.jpg",
+  "og": "/img/people/rochford-robbie-ellis-missing-police-appeal-14-december-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 14 Dec 2026 17:08 (police missing appeal photo)"
+ },
+ {
+  "ids": [
    "castle-point-rochford-17-drug-driving-arrests-operation-limit-111mph"
   ],
   "match": "(?!x)x",
