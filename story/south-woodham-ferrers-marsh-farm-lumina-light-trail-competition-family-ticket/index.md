@@ -1,17 +1,17 @@
-# Hours left to win a family ticket to Marsh Farm's Lumina light trail
+# Our Marsh Farm Lumina family ticket competition has now closed
 
-**Entries close at 11.59pm tonight for our prize of two adult and two child tickets to the South Woodham Ferrers lantern trail.**
+**Thank you to everyone who entered. A winner will be drawn at random from the correct answers this morning.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: South Woodham Ferrers, Marsh Farm, Essex, England. Published: Sunday 13 December 2026, 11:01 (UK time). Updated: Sunday 13 December 2026, 21:29. Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: South Woodham Ferrers, Marsh Farm, Essex, England. Published: Sunday 13 December 2026, 11:01 (UK time). Updated: Monday 14 December 2026, 00:00. Section: News. Topic: Community.
 
 ## Key points
 
-- Answer one question to enter
-- Email comp@theseax.com
+- The winner will be contacted by email
+- The prize is two adult and two child tickets
 
 ## The story
 
-Today is the last day to enter our competition. Marsh Farm Animal Adventure Park in South Woodham Ferrers has switched on Lumina, a mile-long winter light trail through the farm and its Tipi Village. The Seax has a family ticket to give away.
+**This competition is now closed.** Entries closed at 11.59pm on Sunday 13 December. Thank you to everyone who entered.
 
 The trail is split into five themed worlds: Dazzling Nature, Whimsical Wonderland, Dinosaur World, Ice Adventure and Fantasy World. Each is filled with giant glowing sculptures and traditional Chinese-style lanterns.
 
@@ -27,9 +27,7 @@ Lumina is open from 4.30pm on selected evenings until late February. Tickets sta
 
 The prize is a family ticket for two adults and two children.
 
-To enter, answer this question: **How many themed worlds can you explore on the Lumina trail?** A) Three, B) Five or C) Seven.
-
-Email your answer, your name and a phone number to **comp@theseax.com** by **11.59pm on Sunday 13 December**. The winner will be drawn at random from all correct entries on Monday 14 December and contacted by email, in time to go before Christmas.
+The answer was B) Five.
 
 *The small print:* UK residents aged 18 or over. One entry per person. The prize is two adult and two child open tickets to Lumina at Marsh Farm. Rides and food are not included. There is no cash alternative, and the prize cannot be transferred or sold. Tickets are provided by Marsh Farm, and visits depend on the trail's opening dates. We'll use entrants' details only to run this draw and will delete them afterwards. The editor's decision is final.
 
