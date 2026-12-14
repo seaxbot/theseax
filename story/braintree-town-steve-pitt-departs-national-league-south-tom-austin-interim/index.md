@@ -1,6 +1,6 @@
-# Braintree Town in turmoil as manager Steve Pitt quits for rival club
+# Braintree Town in turmoil as manager Steve Pitt quits amid Maidenhead link
 
-**He resigned to join another National League South club. It comes days after the chairman and vice chairman quit.**
+**Reports suggest he will be the new Maidenhead United boss. It comes days after Braintree's chairman and vice chairman quit.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Monday 14 December 2026, 23:12. Section: News. Topic: Football.
 
@@ -12,13 +12,21 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 ## The story
 
-Braintree Town manager Steve Pitt has left the club after accepting an offer from another National League South side.
+Braintree Town manager Steve Pitt has left the club after accepting an offer from another National League South side, with reports suggesting he will be Maidenhead United's new boss.
 
-The Iron confirmed his departure in a statement on Monday 14 December. It did not say which club he is joining.
+The Iron confirmed his departure in a statement on Monday 14 December. Neither club has confirmed where he is going.
 
 Tom Austin, who stays at the club, will take charge as interim manager for the coming games.
 
 It is the latest blow in a turbulent week at Cressing Road. The chairman and vice chairman have both resigned after players went public over unpaid wages.
+
+## Maidenhead link
+
+Maidenhead United have been looking for a new manager since sacking Ryan Peters earlier this month. Their chairman, Peter Griffin, said last week the club hoped to name his replacement before Saturday's FA Trophy tie at Cray Wanderers.
+
+No appointment was announced before the game, which Maidenhead lost 1-0.
+
+Braintree won 3-1 at Maidenhead's York Road ground the previous Saturday, with Pitt in the dugout.
 
 ## What the club said
 
@@ -45,6 +53,8 @@ Pitt thanked the players, coaching staff, volunteers and supporters for standing
 ## A week of departures
 
 Harding stepped down on 8 December, hours after the squad issued a joint statement saying many players were owed several weeks' wages.
+
+Pitt said at the time that he had been "blindsided" by the players' statement.
 
 Vice chairman Vic Dixon resigned the following day, after 23 years at the club. The pair were the only two directors of the club's company listed at Companies House.
 
