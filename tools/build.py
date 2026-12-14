@@ -2099,6 +2099,14 @@ def body_with_charts(it, body, opening=""):
                                '<span aria-hidden="true" style="position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;background:rgba(204,0,0,.92);border-radius:14px"><span style="position:absolute;left:30px;top:15px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff"></span></span></a>'
                                f'<figcaption><b>Video</b>: {E(c.get("caption") or "")} <a href="{yu}" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>')
                     continue
+                if c.get("kind") == "table" and isinstance(c.get("rows"), list):
+                    # a small data table inside the story (owner, 14 Dec 2026: corridor care by trust)
+                    hd = "".join(f'<th style="text-align:{"right" if j else "left"};padding:6px 8px;border-bottom:2px solid #222">{E(str(h))}</th>' for j, h in enumerate(c.get("head") or []))
+                    rws = "".join("<tr>" + "".join(f'<td style="padding:6px 8px;border-bottom:1px solid #ddd{";text-align:right" if j else ""}">{E(str(v))}</td>' for j, v in enumerate(r)) + "</tr>" for r in c["rows"] if isinstance(r, list))
+                    out.append(f'<figure class="stock chart" style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:.95em">'
+                               + (f"<thead><tr>{hd}</tr></thead>" if hd else "") + f"<tbody>{rws}</tbody></table>"
+                               + (f'<figcaption>{E(c.get("caption") or "")}</figcaption>' if c.get("caption") else "") + "</figure>")
+                    continue
                 if c.get("kind") == "video":  # our own short clip (owner, 1 Dec 2026: Grimsby v Colchester)
                     if c.get("warning"):  # red warning box above the clip (owner, 1 Dec 2026)
                         out.append(f'<p class="cwarn" role="note" style="background:#fdf1f1;border-left:5px solid #c8102e;padding:12px 14px;border-radius:6px;font-size:.95em;margin:1.2em 0 .4em"><b>Warning:</b> {E(str(c["warning"]))}</p>')
