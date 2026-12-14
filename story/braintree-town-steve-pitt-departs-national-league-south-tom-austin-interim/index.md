@@ -1,14 +1,14 @@
 # Braintree Town in turmoil as manager Steve Pitt quits for rival club
 
-**He has taken a job at another National League South club. It comes days after the chairman and vice chairman resigned.**
+**He resigned to join another National League South club. It comes days after the chairman and vice chairman quit.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Monday 14 December 2026, 23:12. Section: News. Topic: Football.
 
 ## Key points
 
 - Tom Austin will be interim manager for the coming games
 - Pitt was in charge for 114 games
-- The club has not named his new team
+- Pitt hinted at problems "behind the scenes" in his own statement
 
 ## The story
 
@@ -28,6 +28,20 @@ The statement also said Lee Harding thanked Pitt for his time as manager and for
 
 The club announced last Tuesday that Harding had resigned as chairman with immediate effect. Monday's statement did not explain his current role.
 
+## Pitt's statement
+
+In a personal statement on X, Pitt said he had resigned after a formal approach from another club. He said it was a difficult decision and not one he had taken lightly.
+
+He said he had given everything to Braintree, "often in extremely challenging circumstances".
+
+"Football is a results-driven industry, and I fully understand the expectations that come with management," he said. "However, there are often circumstances behind the scenes that those outside of a football club will never fully see or appreciate."
+
+He said he had made considerable personal sacrifices, and that his commitment and loyalty to the club had never wavered.
+
+Pitt thanked the players, coaching staff, volunteers and supporters for standing by him. He also thanked Lee Harding for giving him the chance to lead the club a little over two years ago.
+
+"There comes a time when you must also consider what is right for yourself and your family," he said.
+
 ## A week of departures
 
 Harding stepped down on 8 December, hours after the squad issued a joint statement saying many players were owed several weeks' wages.
@@ -38,7 +52,7 @@ Neither statement said who is now running the club or when the players will be p
 
 ## Pitt's time in charge
 
-Pitt, a former Tottenham Hotspur and Colchester United winger, had earlier been assistant to Angelo Harrop at Braintree. He returned as manager after Harrop was sacked, with the club then fighting relegation from the National League.
+Pitt, a former Tottenham Hotspur and Colchester United winger, had been assistant to Angelo Harrop at Braintree. He returned as manager a little over two years ago after Harrop was sacked, with the club fighting relegation from the National League.
 
 The Iron were relegated from the National League last season and spent the summer under a transfer embargo.
 
@@ -48,6 +62,7 @@ Despite the off-field problems, the players won 3-1 at Maidenhead United and dre
 
 - [Braintree Town FC](https://braintreetownfc.com/news/club-statement-steve-pitt-departs)
 - [Braintree Town FC on X](https://x.com/braintreetownfc)
+- [Steve Pitt's statement on X](https://x.com/StevePitt3)
 
 ---
 Story page: https://theseax.com/story/braintree-town-steve-pitt-departs-national-league-south-tom-austin-interim/
