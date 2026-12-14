@@ -1,22 +1,22 @@
-# A12 northbound near Colchester to stay shut for hours after Marks Tey crash
+# A12 northbound near Colchester still shut eight hours after Marks Tey crash
 
-**Police need to investigate the scene. The southbound carriageway has reopened.**
+**Police are still investigating, and an oil spill must be cleaned up before the road can reopen.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 13:16. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 16:57. Section: News. Topic: Travel.
 
 ## Key points
 
 - Northbound is closed between junction 25 (Marks Tey) and junction 26 (Eight Ash Green)
-- Delays of 50 minutes, with 5 miles of queues
+- The southbound carriageway reopened late this morning
 - Three vehicles, including a van and a lorry, were involved
 
 ## The story
 
-The A12 northbound near Colchester will stay closed for several hours after a serious crash this morning, Monday 14 December, so police can investigate.
+The A12 northbound near Colchester was still closed more than eight hours after a serious crash this morning, Monday 14 December, as the evening rush hour began.
 
-National Highways said shortly after 1pm that the northbound carriageway between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green) would stay closed for several hours. Essex Police needs to carry out investigation work at the scene. The southbound carriageway has reopened.
+National Highways said in its latest update, shortly after 4pm, that the road remained shut between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green) so police could continue their collision investigation.
 
-Delays on the approach have grown again, to 50 minutes, with 5 miles of congestion. Diversion routes are in place.
+The crashed vehicles also have to be recovered, and an oil spill treated, before the carriageway can reopen. A signed diversion is in place, and drivers heading north should allow plenty of extra time.
 
 ## What happened
 
