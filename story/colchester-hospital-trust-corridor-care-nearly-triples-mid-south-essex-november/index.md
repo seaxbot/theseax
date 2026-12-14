@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 ## The story
 
-Patients at the trust that runs Colchester Hospital were cared for in A&E corridors 19 times a day on average in November, almost three times as often as in May, NHS England figures show.
+Colchester Hospital's trust recorded 19 episodes of A&E corridor care a day in November, almost three times as many as in May, NHS England figures show.
 
 East Suffolk and North Essex NHS Foundation Trust, which also runs Ipswich Hospital, has seen its figure rise in five of the six months since counting began. It went from seven a day in May to 16 in October and 19 in November.
 
