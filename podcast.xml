@@ -16,6 +16,16 @@
 <itunes:type>episodic</itunes:type>
 <copyright>The Seax</copyright>
 <item>
+<title>Evening update: Monday 14 December 2026</title>
+<description>The latest Essex news bulletin from The Seax. Full stories at theseax.com.</description>
+<link>https://theseax.com/</link>
+<guid isPermaLink="false">https://theseax.com/audio/bulletin-2026-12-14-pm.mp3#2026-12-14T17:02:21Z</guid>
+<pubDate>Mon, 14 Dec 2026 17:02:21 +0000</pubDate>
+<enclosure url="https://theseax.com/audio/bulletin-2026-12-14-pm.mp3" length="4683694" type="audio/mpeg"/>
+<itunes:duration>146</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning update: Monday 14 December 2026</title>
 <description>The latest Essex news bulletin from The Seax. Full stories at theseax.com.</description>
 <link>https://theseax.com/</link>
@@ -83,16 +93,6 @@
 <pubDate>Fri, 11 Dec 2026 07:02:09 +0000</pubDate>
 <enclosure url="https://theseax.com/audio/bulletin-2026-12-11-am.mp3" length="4512331" type="audio/mpeg"/>
 <itunes:duration>141</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Evening update: Thursday 10 December 2026</title>
-<description>The latest Essex news bulletin from The Seax. Full stories at theseax.com.</description>
-<link>https://theseax.com/</link>
-<guid isPermaLink="false">https://theseax.com/audio/bulletin-2026-12-10-pm.mp3#2026-12-10T17:02:45Z</guid>
-<pubDate>Thu, 10 Dec 2026 17:02:45 +0000</pubDate>
-<enclosure url="https://theseax.com/audio/bulletin-2026-12-10-pm.mp3" length="4569173" type="audio/mpeg"/>
-<itunes:duration>143</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
