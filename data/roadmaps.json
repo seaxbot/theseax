@@ -394,6 +394,10 @@
   "none": "no road named",
   "sig": "[[], \"Benfleet\", null]"
  },
+ "castle-point-rochford-17-drug-driving-arrests-operation-limit-111mph": {
+  "none": "no road named",
+  "sig": "[[], \"Rochford\", null]"
+ },
  "ced-stone-rochford-west-thurrock-ceases-trading-administration": {
   "none": "no road named",
   "sig": "[[], \"Rochford\", null]"
@@ -602,6 +606,17 @@
  "chelmsford-walk-away-campaign-nights-out": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
+ },
+ "chelmsford-wharf-road-firearms-arrests-traffic-stop-guns-cash-watches": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-14T17:01:37Z",
+  "road": "Wharf Road",
+  "sig": "[[\"Wharf Road\"], \"Chelmsford\", null]",
+  "src": "/img/maps/chelmsford-wharf-road-firearms-arrests-traffic-stop-guns-cash-watches.svg",
+  "town": "Chelmsford",
+  "w": 1200
  },
  "christmas-in-essex-guide-seax-festive-events": {
   "none": "no road named",
