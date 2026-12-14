@@ -1056,6 +1056,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-fire-six-new-on-call-firefighters-december-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Waltham Abbey\", null]"
+ },
  "essex-five-unitary-councils-minded-to-southend-thurrock-april-2029": {
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
@@ -2204,6 +2208,10 @@
   "sig": "[[], \"Thurrock\", null]"
  },
  "thurrock-cabinet-health-wellbeing-strategy-2027-2030": {
+  "none": "no road named",
+  "sig": "[[], \"Thurrock\", null]"
+ },
+ "thurrock-chip-homelessness-programme-five-year-funding-cabinet": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
  },
