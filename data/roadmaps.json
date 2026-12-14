@@ -1296,6 +1296,10 @@
   "town": "Billericay",
   "w": 1200
  },
+ "great-dunmow-pedestrian-dies-chelmsford-road-collision-4-december": {
+  "none": "2 different roads called Chelmsford Road near Great Dunmow: not sure which",
+  "sig": "[[\"Chelmsford Road\"], \"Great Dunmow\", null]"
+ },
  "great-wakering-pupil-wins-rochford-chairman-christmas-card-2026": {
   "none": "no road named",
   "sig": "[[], \"Great Wakering\", null]"
