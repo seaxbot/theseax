@@ -1,6 +1,6 @@
 # Chelmsford car stop over cannabis smell uncovers two guns
 
-**A woman, 25, and a man, 26, were arrested. More suspected firearms, drugs, cash and watches were found at a nearby property.**
+**A woman, 25, and a man, 26, were arrested. More suspected guns, drugs, cash and watches were found at a Wharf Road property.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Wharf Road, Chelmsford, Essex, England. Published: Monday 14 December 2026, 17:01 (UK time). Section: News. Topic: Crime.
 
