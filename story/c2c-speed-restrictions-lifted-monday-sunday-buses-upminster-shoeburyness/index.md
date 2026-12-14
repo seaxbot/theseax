@@ -1,24 +1,24 @@
-# c2c speed limits to be lifted on Monday after months of delays
+# c2c speed limits due to be lifted today after months of delays
 
-**Engineers will work on the track on Sunday, with buses replacing trains east of Upminster and Pitsea. The boss says sorry.**
+**Engineers worked on the track on Sunday, with buses replacing trains east of Upminster and Pitsea. The boss has said sorry.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Basildon, Upminster, Essex, England. Published: Saturday 12 December 2026, 09:17 (UK time). Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Basildon, Upminster, Essex, England. Published: Saturday 12 December 2026, 09:17 (UK time). Updated: Monday 14 December 2026, 08:05. Section: News. Topic: Transport.
 
 ## Key points
 
-- Buses replace trains on Sunday from Upminster and Pitsea to Shoeburyness
-- Normal speeds are due back for Monday morning
+- Buses replaced trains on Sunday from Upminster and Pitsea to Shoeburyness
+- Normal speeds are due back this morning
 - The rail boss blamed the summer's record heat and drought
 
 ## The story
 
-Months of slow running on c2c's line through south Essex should be over by the start of next week, the operator says.
+Months of slow running on c2c's line through south Essex are due to end today, the operator says.
 
-Engineers will spend Sunday on the track. "On Sunday we will be working on the track to get the speed restrictions lifted for Monday morning," c2c said on X on Friday.
+Engineers spent Sunday on the track. "On Sunday we will be working on the track to get the speed restrictions lifted for Monday morning," c2c said on X on Friday.
 
-## Buses on Sunday
+## Sunday's work
 
-On Sunday, buses replace trains between Upminster and Shoeburyness on the Basildon line. They also run between Pitsea and Shoeburyness on the line via Ockendon. Check National Rail before you travel.
+On Sunday, buses replaced trains between Upminster and Shoeburyness on the Basildon line, and between Pitsea and Shoeburyness on the line via Ockendon. Check National Rail before you travel today.
 
 ## 'Not good enough'
 

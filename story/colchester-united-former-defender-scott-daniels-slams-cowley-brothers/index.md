@@ -20,7 +20,7 @@ Scott Daniels, who came through the club's youth system and played 73 league gam
 
 ## 'Time for a change'
 
-Colchester are 22nd, out of the relegation places only on goal difference. Saturday's late 1-0 defeat at Salford City was a third loss in a row, after a 2-1 defeat at Grimsby Town on 1 December and a 1-0 home FA Cup exit to League One Mansfield Town four days later.
+Colchester are 22nd, out of the relegation places only on goal difference. Saturday's late 1-0 defeat at Salford City was a third loss in a row. It followed a 2-1 defeat at Grimsby Town on 1 December and a 1-0 home FA Cup exit to League One Mansfield Town four days later.
 
 Daniels accepted there are limits on what can be done with the squad, but said whoever took the job knew that. "The Cowleys have had nearly three years to get more out of the players they've got," he wrote. "And the board shouldn't get a free pass either. They appointed them and have to decide whether this is good enough."
 
