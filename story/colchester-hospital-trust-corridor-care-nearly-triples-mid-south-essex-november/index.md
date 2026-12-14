@@ -58,7 +58,15 @@ The aim is no corridor care in any A&E or ward by December 2028, confirmed by Ma
 
 Across England, there were 3,826 cases a day in November, the highest since counting began. That is 2,895 in A&Es and 931 patients on wards.
 
-NHS England describes the collection as new and still being checked, and November's figures are provisional. They will be revised next month.
+## About these figures
+
+NHS England says this is a new collection that should be treated as immature. Hospitals are still settling how they record corridor care, so some changes may reflect recording as well as real change.
+
+November's figures are provisional and can be revised. The May to October figures are final.
+
+The figures are for whole trusts, not single hospitals. Colchester's trust includes Ipswich Hospital, and Mid and South Essex covers Basildon, Broomfield and Southend.
+
+They are raw daily averages, not adjusted for the size of each trust, and they count episodes of care rather than individual patients.
 
 ## Sources
 
