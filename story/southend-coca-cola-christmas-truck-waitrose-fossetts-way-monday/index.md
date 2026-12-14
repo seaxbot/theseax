@@ -1,24 +1,24 @@
-# OK, it's officially Christmas! Coca-Cola truck heads to Southend on Monday
+# Southend welcomes the Coca-Cola Christmas truck today from 11am
 
-**The lit-up lorry parks at Waitrose on Fossetts Way from 11am to 8pm. Entry is free.**
+**Festive games, photos and sample cans at Waitrose on Fossetts Way until 8pm. Entry costs nothing.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Saturday 12 December 2026, 10:33 (UK time). Updated: Saturday 12 December 2026, 10:36. Section: News. Topic: What's On.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Saturday 12 December 2026, 10:33 (UK time). Updated: Monday 14 December 2026, 06:00. Section: News. Topic: What's On.
 
 ## Key points
 
-- Free cans include the new Holiday Creamy Vanilla
+- Cans on offer include the new Holiday Creamy Vanilla
 - Coca-Cola is giving food charity Felix the equivalent of one million meals
-- It stopped outside the Victoria shopping centre in 2017
+- The truck last came to Southend in 2017
 
 ## The story
 
-Holidays are coming to Southend. The Coca-Cola Christmas truck will park up at Waitrose on Fossetts Way, next to Eastern Avenue, on Monday 14 December.
+Holidays are coming to Southend today. The Coca-Cola Christmas truck is parked at Waitrose on Fossetts Way, next to Eastern Avenue, until 8pm.
 
 ## What to expect
 
-Families can visit from 11am until 8pm, and it is free to get in. There will be photo opportunities with the illuminated truck, festive games and merchandise giveaways.
+Families can drop in at any time, and it is free to get in. There are photo opportunities with the illuminated truck, festive games and merchandise giveaways.
 
-Free sample cans will be handed out, including Coca-Cola Original Taste, Coca-Cola Zero Sugar, Diet Coke and Holiday Creamy Vanilla.
+Free sample cans are being handed out, including Coca-Cola Original Taste, Coca-Cola Zero Sugar, Diet Coke and Holiday Creamy Vanilla.
 
 ## A million meals
 
