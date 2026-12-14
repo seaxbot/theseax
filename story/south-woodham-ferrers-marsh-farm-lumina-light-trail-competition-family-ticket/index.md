@@ -11,6 +11,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
+**The winner has been drawn.** [Read who won](https://theseax.com/story/south-woodham-ferrers-marsh-farm-lumina-competition-winner/)
+
 **This competition is now closed.** Entries closed at 11.59pm on Sunday 13 December. Thank you to everyone who entered.
 
 The trail is split into five themed worlds: Dazzling Nature, Whimsical Wonderland, Dinosaur World, Ice Adventure and Fantasy World. Each is filled with giant glowing sculptures and traditional Chinese-style lanterns.
