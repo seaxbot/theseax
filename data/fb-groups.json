@@ -4680,6 +4680,35 @@
    ],
    "status": "caution",
    "note": "added for 250-a-day rule (15 Dec 2026, 17:41 run). Already joined (groups/joins). Private county-wide group for parents and carers, admin Felicity, about 640 posts a month, no Group by banner, not Essex Live. Rules: be kind, one post a day, no repeat posts in a day, promotions only for Essex child groups/classes/activities, no irrelevant links, 'non related content will not be approved'. Family, schools and child-safety stories only; posts likely admin approved."
+  },
+  {
+   "id": "southockendonnetmums",
+   "key": "south-ockendon-families",
+   "name": "South Ockendon Families",
+   "members": 2172,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "south ockendon",
+    "ockendon",
+    "thurrock",
+    "aveley"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 17:41 run). Already joined (groups/joins). Private parents group for South Ockendon and nearby families (Thurrock), admin Leanne, about 160 posts a month, no Group by banner, not Essex Live. Rules: be kind, no hate, privacy; no ban on links. Family, schools and child-safety stories only. First Seax post (school vapes) showed greyed, logged pending."
+  },
+  {
+   "id": "brightlingseababymums",
+   "key": "brightlingsea-baby-mums",
+   "name": "Brightlingsea Baby Mums and Dads",
+   "members": 896,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "brightlingsea"
+   ],
+   "status": "off",
+   "note": "vetted 15 Dec 2026 (17:41 run), not for Seax: baby groups and meet-ups only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
