@@ -2,7 +2,7 @@
 
 **Reports suggest he will be the new Maidenhead United boss. It comes days after he spoke of an "unbreakable bond" with his players.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Monday 14 December 2026, 23:16. Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Tuesday 15 December 2026, 00:13. Section: News. Topic: Football.
 
 ## Key points
 
@@ -12,9 +12,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 ## The story
 
-Braintree Town manager Steve Pitt has left the club after accepting an offer from another National League South side, with reports suggesting he will be Maidenhead United's new boss.
+Braintree Town manager Steve Pitt has quit the club, less than a week after both its chairman and vice chairman resigned.
 
-The Iron confirmed his departure in a statement on Monday 14 December. Neither club has confirmed where he is going.
+He has accepted an offer from another National League South side, with reports suggesting he will be Maidenhead United's new boss. The club confirmed his departure on Monday 14 December, but neither club has said where he is going.
 
 Tom Austin, who stays at the club, will take charge as interim manager for the coming games.
 
