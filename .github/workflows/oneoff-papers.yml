@@ -1,0 +1,27 @@
+name: One-off fetch council papers
+# Owner, 15 Dec 2026 23:55: check council video leads against the papers. Fetches public agenda papers, converts to
+# text and pushes them to the "papers" branch (never main).
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/oneoff-papers.yml"]
+permissions:
+  contents: write
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          sudo apt-get -qq install -y poppler-utils >/dev/null
+          mkdir -p out && cd out
+          UA="Mozilla/5.0 (compatible; TheSeaxNewsDesk/1.0; +https://theseax.com/about/)"
+          get(){ curl -sSfL -A "$UA" --max-time 120 -o "$1.pdf" "$2" && pdftotext -layout "$1.pdf" "$1.txt" || echo "FAIL $1 $2" >> fails.txt; }
+          get thurrock-s106 "https://democracy.thurrock.gov.uk/documents/s56046/INT2627%2017%20Planning%20Sec%20106%20Agreements%20Final%20Report.pdf"
+          get thurrock-jml "https://democracy.thurrock.gov.uk/documents/s56047/Final%20Report%20JML%20INT2627-15%201.pdf"
+          get thurrock-ia-progress "https://democracy.thurrock.gov.uk/documents/s56048/Internal%20Audit%20Progress%20Update%20-%20Dec%202026.pdf"
+          get thurrock-q2-risk "https://democracy.thurrock.gov.uk/documents/s56043/Appendix%201%20-%20Corporate%20Risk%20Register.pdf"
+          curl -sSfL -A "$UA" --max-time 60 "https://colchester.moderngov.co.uk/mgCalendarMonthView.aspx?M=12&DD=2026&CID=0&OT=&C=-1&MR=0&DL=0&ACT=Go" -o colchester-cal.html || echo "FAIL colchester cal" >> fails.txt
+          curl -sSfL -A "$UA" --max-time 60 "https://braintree.moderngov.co.uk/mgCalendarMonthView.aspx?M=12&DD=2026&CID=0&OT=&C=-1&MR=0&DL=0&ACT=Go" -o braintree-cal.html || echo "FAIL braintree cal" >> fails.txt
+          rm -f *.pdf; ls -la; cat fails.txt 2>/dev/null || true
+          git init -q && git checkout -q -b papers && git add -A && git -c user.name=seaxbot -c user.email=seaxbot@users.noreply.github.com commit -qm "papers $(date -u +%FT%T)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" papers
