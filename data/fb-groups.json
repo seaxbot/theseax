@@ -4264,9 +4264,10 @@
     "stanford",
     "thurrock"
    ],
-   "status": "caution",
+   "status": "off",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created 2014, residents' and businesses' forum (cfhforum.wordpress.com), three admins, no Group by banner, not Essex Live, about 121 posts a month; no written rules shown. Thurrock stories only. Vetted the same run and NOT added: Hockley & Hawkwell group (rule bans reshared news articles), Hockley & Hawkwell 2.0k (residents-only, run by a local party), Friends of Hullbridge (positive Hullbridge-only posts), Buckhurst Hill/Chigwell/Loughton (Promote2u, paid advertising only), Hockley Happenings (traders, no politics), Your Hadleigh Essex (participation review pending), Stanford le Hope 200 and Real Stanford Le Hope (tiny)."
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created 2014, residents' and businesses' forum (cfhforum.wordpress.com), three admins, no Group by banner, not Essex Live, about 121 posts a month; no written rules shown. Thurrock stories only. Vetted the same run and NOT added: Hockley & Hawkwell group (rule bans reshared news articles), Hockley & Hawkwell 2.0k (residents-only, run by a local party), Friends of Hullbridge (positive Hullbridge-only posts), Buckhurst Hill/Chigwell/Loughton (Promote2u, paid advertising only), Hockley Happenings (traders, no politics), Your Hadleigh Essex (participation review pending), Stanford le Hope 200 and Real Stanford Le Hope (tiny). 15 Dec 2026 (17:41 run): first Seax post (claimant count) DECLINED by admins; set off, do not post again unless the owner asks.",
+   "approval": "admin approval (declined)"
   },
   {
    "id": "castlepointcommunity",
