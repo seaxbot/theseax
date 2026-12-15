@@ -1,6 +1,3 @@
-{"at":"2026-11-28T20:26:39Z","stage":"done","handled":4,"stories":[],"events":0,"flags":1,"left":2,"error":"web fetch of Ofsted report page not permitted, council pages not read"}
-{"at":"2026-11-29T09:20:58Z","stage":"started"}
-{"at":"2026-11-29T09:21:22Z","stage":"inbox","unhandled":7}
 {"at":"2026-11-29T09:28:53Z","stage":"done","handled":6,"stories":["tendring-55-recycling-banks-removed-december-january","brightlingsea-promenade-first-phase-open-before-christmas"],"events":1,"flags":1,"left":1,"error":"web fetch of Ofsted report page not permitted, report not read"}
 {"at":"2026-11-29T13:21:11Z","stage":"started"}
 {"at": "2026-11-29T13:26:42Z", "stage": "inbox", "unhandled": 1}
@@ -200,3 +197,4 @@
 {"at":"2026-12-15T13:28:20Z","stage":"done","handled":6,"stories":["colchester-sport-physical-activity-surveys-adults-young-people-january-2027","nhs-essex-christmas-health-advice-nhs-111-self-care-pharmacy-opening"],"events":3,"flags":1,"left":5,"error":"web fetch of report pages blocked, permission not granted"}
 {"at":"2026-12-15T17:20:48Z","stage":"started"}
 {"at":"2026-12-15T17:21:28Z","stage":"inbox","unhandled":13}
+{"at":"2026-12-15T17:28:21Z","stage":"done","handled":12,"stories":["basildon-hospital-pain-doctor-simon-thomson-patrick-wall-medal","walton-on-the-naze-pupils-name-anglian-water-tunnelling-machine-digger-blaster","epping-forest-free-business-start-up-support-entrepreneur-programme"],"events":0,"flags":2,"left":1,"error":"web fetch of report pages blocked, permission not granted"}
