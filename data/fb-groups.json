@@ -4150,6 +4150,66 @@
    "match": [],
    "status": "off",
    "note": "vetted 15 Dec 2026: wildlife interest group, 47 members, an old Seax post still Pending; not a news group."
+  },
+  {
+   "id": "534503677009609",
+   "key": "stanford-le-hope-pet-sos-9609",
+   "name": "Stanford le Hope Pet SOS",
+   "members": 558,
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 15 Dec 2026: lost and found pets only; not for news."
+  },
+  {
+   "id": "1886459884768104",
+   "key": "things-going-on-in-ockendon-8104",
+   "name": "Things going on in Ockendon & Aveley",
+   "members": 1600,
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 15 Dec 2026: family activities and events group (about 2 posts a day); What's On stories for Ockendon only, none yet."
+  },
+  {
+   "id": "413283285503352",
+   "key": "worlds-end-tilbury-3352",
+   "name": "Worlds End tilbury",
+   "members": 283,
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 15 Dec 2026: no About or rules, 3 posts a month; not worth posting."
+  },
+  {
+   "id": "735524362781692",
+   "key": "hadleigh-thundersley-community-archive-1692",
+   "name": "Hadleigh & Thundersley Community Archive",
+   "members": 3500,
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 15 Dec 2026: local history archive, not news."
+  },
+  {
+   "id": "506215635116870",
+   "key": "the-pitsea-community-group-6870",
+   "name": "The Pitsea Community Group",
+   "members": 677,
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 15 Dec 2026: rule bans self-promotion and irrelevant links; an earlier Seax post shows Pending admin approval."
+  },
+  {
+   "id": "271849073253339",
+   "key": "canvey-island-traffic-updates-3339",
+   "name": "Canvey Island & Surrounding Areas Traffic Updates",
+   "members": 19300,
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 15 Dec 2026: traffic updates only, rule bans self-promotion and irrelevant links."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
