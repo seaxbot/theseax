@@ -2,7 +2,7 @@
 
 **Most of the price will cut the company's debt to the council. Property backing a separate loan has fallen in value.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Springwood Grove, Essex, England. Published: Tuesday 15 December 2026, 00:40 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Springwood Grove, Essex, England. Published: Tuesday 15 December 2026, 00:40 (UK time). Updated: Tuesday 15 December 2026, 00:55. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -15,6 +15,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Epp
 Epping Forest District Council is close to buying 45 new homes from Qualis, the company it owns, in a £19.8m deal that also eases the firm's debts.
 
 Council leader Chris Whitbread announced it at the end of Monday night's cabinet meeting. He said the homes at Springwood Grove in Epping would become council-owned social housing, subject to final agreement with Homes England.
+
+Springwood Grove is a development of 29 flats and 16 townhouses off Epping High Street. Qualis launched the homes for private sale in May 2024.
 
 ## How the deal works
 
@@ -48,7 +50,7 @@ Asked by Cllr Paul Kelleher whether the £30m would be repaid by 2030, Mr Sparks
 
 The council had £277.5m of external borrowing at the end of September, at an average interest rate of 3.5%, the report shows.
 
-Committee chair Cllr Jon Whitehouse pointed to a council measure of financing costs as a share of its net revenue. It stands at 10% this year and is forecast to reach 15% within about four years, which he called "a sobering thought".
+Committee chair Cllr Jon Whitehouse pointed to a council measure of financing costs as a share of its net revenue. The report puts it at 10% for 2025/26, rising to a forecast 15% in later years. He called that "a sobering thought".
 
 Cllr Owen said that without asset sales to pay down debt the position was "just not sustainable".
 
