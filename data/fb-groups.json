@@ -5143,6 +5143,34 @@
    ],
    "status": "off",
    "note": "Vetted 15 Dec 2026 (21:41 run): set up to connect businesses and people looking for referrals; business networking group, not for news."
+  },
+  {
+   "id": "5571471842881919",
+   "key": "spotted-in-harlow-1919",
+   "name": "Spotted in Harlow",
+   "members": 1849,
+   "postsMonth": 565,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "harlow"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 21:41 run). Already joined (groups/joins). Created February 2022, admin Mark, no Group by banner, not Essex Live. About: 'Harlow news'; no written rules shown; local businesses post there. NOT the same group as spotted-in-harlow-3360 (19.7k, off). Published list already held one older Seax post. Harlow stories. First desk post (claimant count, Harlow figure) live at once."
+  },
+  {
+   "id": "68191573572",
+   "key": "wickford-village-group-3572",
+   "name": "Wickford Village Group",
+   "members": 926,
+   "postsMonth": 21,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "wickford"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2009, admin Julie, no About text or written rules shown, quiet (about 21 posts a month). Wickford stories only; rotate with Wickford Local and Wickford Discussion Group (never the same story in two Wickford groups the same day). Not posted yet."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
