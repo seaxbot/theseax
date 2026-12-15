@@ -1,6 +1,38 @@
 [
  {
   "ids": [
+   "epping-forest-section-106-6-49m-held-228000-spent-infrastructure-funding-statement"
+  ],
+  "name": "Epping Forest District Council's Civic Offices in Epping",
+  "label": "",
+  "wide": "/img/people/epping-forest-council-statement-asylum-private-rented-homes-objections-civic-wide.jpg",
+  "og": "/img/people/epping-forest-council-statement-asylum-private-rented-homes-objections-civic-og.jpg",
+  "creator": "Richard Kelly",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Epping_Civic_Offices.jpg",
+  "addedBy": "owner desk, 15 Dec 2026 (reused existing picture)",
+  "match": "(?!x)x"
+ },
+ {
+  "ids": [
+   "epping-forest-council-springwood-grove-45-homes-qualis-19-8m-loan-security-shortfall"
+  ],
+  "name": "Cllr Chris Whitbread, leader of Epping Forest District Council",
+  "label": "Picture",
+  "wide": "/img/people/epping-forest-council-leader-qualis-fraud-allegations-review-paused-whitbread-wide.jpg",
+  "og": "/img/people/epping-forest-council-leader-qualis-fraud-allegations-review-paused-whitbread-og.jpg",
+  "creator": "Epping Forest District Council",
+  "provider": "Epping Forest District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://rds.eppingforestdc.gov.uk/mgUserInfo.aspx?UID=79",
+  "addedBy": "owner desk, 15 Dec 2026 (reused existing picture)",
+  "match": "(?!x)x"
+ },
+ {
+  "ids": [
    "braintree-town-steve-pitt-departs-national-league-south-tom-austin-interim"
   ],
   "match": "(?!x)x",
