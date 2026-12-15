@@ -1,6 +1,20 @@
 [
  {
   "ids": [
+   "ct-inq-hardcastle-20260112"
+  ],
+  "match": "(?!x)x",
+  "name": "Paul Hardcastle with his son, Paul Hardcastle Jr",
+  "label": "Picture",
+  "plainCaption": "Paul Hardcastle, left, with his son Paul Hardcastle Jr. Picture: Phoenix FM",
+  "wide": "/img/people/ongar-paul-hardcastle-jr-inquest-phoenix-wide.jpg",
+  "og": "/img/people/ongar-paul-hardcastle-jr-inquest-phoenix-og.jpg",
+  "creator": "Phoenix FM",
+  "provider": "Phoenix FM",
+  "addedBy": "owner, 15 Dec 2026 08:12 (credit: Phoenix)"
+ },
+ {
+  "ids": [
    "essex-claimant-count-november-2026-council-areas"
   ],
   "match": "(?i)^Essex\\b.*(claimant|out-of-work benefit|jobless)",
