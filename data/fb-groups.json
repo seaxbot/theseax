@@ -4493,6 +4493,25 @@
    ],
    "status": "caution",
    "note": "added for 250-a-day rule (15 Dec 2026, 14:41 run). Already joined (groups/joins). Created 2007, admin Charlotte, no Group by banner, not Essex Live, about 104 posts a month (many local business adverts), no written rules; About: who lives in Waltham Abbey. First Seax post (Epping S106) held Pending admin approval."
+  },
+  {
+   "id": "238806250474703",
+   "key": "waltham-abbey-community-safety-4703",
+   "name": "Waltham abbey community safety",
+   "members": 2400,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "waltham abbey",
+    "epping forest"
+   ],
+   "status": "caution",
+   "avoidTags": [
+    "Politics",
+    "Council",
+    "Council Watch"
+   ],
+   "note": "added for 250-a-day rule (15 Dec 2026, 14:41 run). Already joined (groups/joins). Admin Julie, no Group by banner, not Essex Live, about 251 posts a month; About: gauging interest in a community safety group; rules: be kind, no hate, privacy (no ban on links). Community safety group: police and safety stories only, no council stories. First Seax post (school vapes) live at once."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
