@@ -10050,8 +10050,8 @@
    "s": "essex-claimant-count-november-2026-council-areas",
    "t": 1797324590000,
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big; claimant count push 08:45); 15 Dec 08:41 run; claimant count 3; Epping Forest figure (2,630, up 180); ONS statistics, no politics (group rule); no Seax post pending; composer read The Seax; laptop jobs preview; legal check passed x3; submitted to group admins for approval"
+   "result": "declined",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big; claimant count push 08:45); 15 Dec 08:41 run; claimant count 3; Epping Forest figure (2,630, up 180); ONS statistics, no politics (group rule); no Seax post pending; composer read The Seax; laptop jobs preview; legal check passed x3; submitted to group admins for approval; 15 Dec 13:01: no longer pending and not in Published or Declined/Removed with feedback, so declined without feedback"
   },
   {
    "g": "we-love-southendonsea-nsea",
@@ -10476,6 +10476,14 @@
    "h": "Essex County Council's Amazon account still open to some former staff",
    "result": "live",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; ECC Amazon 10; ECC area (Braintree district); its 3rd Seax post today; no Seax post pending (checked 12:55); newest group post not ours; composer read The Seax; Amazon logo preview; 'no evidence anyone ordered anything after leaving' kept; no suggestion of fraud; legal check passed x3; live (my_posted_content)"
+  },
+  {
+   "g": "epping-forest-forum",
+   "s": "essex-school-vapes-etomidate-spice-police-tests",
+   "t": 1797339600000,
+   "h": "Essex police tests find rare anaesthetic in vape seized at school",
+   "result": "pending",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; School vapes 6; non-political police story (group bans politics); its 2nd Seax post today; no Seax post pending (checked 12:59); newest group post not ours; composer read The Seax; vapes picture preview; no school or pupil identified; legal check passed x3; pending admin approval (my_pending_content)"
   }
  ],
  "joins": [
