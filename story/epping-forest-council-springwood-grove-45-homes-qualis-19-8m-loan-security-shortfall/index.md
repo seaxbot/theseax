@@ -2,7 +2,7 @@
 
 **Most of the price will cut the company's debt to the council. Property backing a separate loan has fallen in value.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Springwood Grove, Essex, England. Published: Tuesday 15 December 2026, 00:40 (UK time). Updated: Tuesday 15 December 2026, 00:55. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Springwood Grove, Essex, England. Published: Tuesday 15 December 2026, 05:30 (UK time). Section: News. Topic: Politics.
 
 ## Key points
 
