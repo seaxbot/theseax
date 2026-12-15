@@ -118,6 +118,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "basildon-hospital-stillbirths-urgent-review": {
+  "none": "no road named",
+  "sig": "[[], \"Basildon\", null]"
+ },
  "basildon-hospital-westminster-hall-debate-mark-francois-9-december": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
@@ -1089,6 +1093,10 @@
  "essex-county-council-potholes-highways-repairs-in-house-april-2027": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "essex-county-council-reforming-essex-2026-30-strategy-consultation": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
  },
  "essex-county-council-supplier-data-breach-cyber-chief-audit-committee": {
   "none": "no road named",
@@ -2304,6 +2312,10 @@
   "sig": "[[], \"Thurrock\", null]"
  },
  "thurrock-chip-homelessness-programme-five-year-funding-cabinet": {
+  "none": "no road named",
+  "sig": "[[], \"Thurrock\", null]"
+ },
+ "thurrock-council-515000-electric-vehicle-charging-points": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
  },
