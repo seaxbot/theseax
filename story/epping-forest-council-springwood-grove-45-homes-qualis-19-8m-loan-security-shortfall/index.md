@@ -1,6 +1,6 @@
 # Epping Forest council to buy 45 homes from its own firm Qualis for £19.8m
 
-**Most of the price will cut the company's debt to the council. Property backing a separate £30m loan has fallen in value.**
+**Most of the price will cut the company's debt to the council. Property backing a separate loan has fallen in value.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Springwood Grove, Essex, England. Published: Tuesday 15 December 2026, 00:40 (UK time). Section: News. Topic: Politics.
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Epp
 
 ## The story
 
-Epping Forest District Council is close to buying 45 new homes from Qualis, the company it owns, in a £19.8m deal that will also ease the firm's debts to the council.
+Epping Forest District Council is close to buying 45 new homes from Qualis, the company it owns, in a £19.8m deal that also eases the firm's debts.
 
 Council leader Chris Whitbread announced it at the end of Monday night's cabinet meeting. He said the homes at Springwood Grove in Epping would become council-owned social housing, subject to final agreement with Homes England.
 
@@ -57,8 +57,6 @@ Mr Sparks said a report on restructuring Qualis's debts would go to councillors 
 ## Background
 
 Qualis was set up by the council to develop and manage property. Last week Cllr Whitbread criticised a councillor who made fraud claims about the company at a full council meeting, saying they came without evidence. A cross-party group scoping an independent review of Qualis's finances has been paused.
-
-The Seax has asked Qualis for comment.
 
 ## Sources
 
