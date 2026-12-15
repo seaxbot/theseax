@@ -2764,6 +2764,14 @@
    "at": "2026-12-15T13:28:08Z",
    "update": true,
    "buffer": "6b21406833fce54b3286f511"
+  },
+  {
+   "id": "basildon-hospital-stillbirths-urgent-review",
+   "kind": "story",
+   "headline": "Basildon Hospital reviews stillbirths after rate doubles in two years",
+   "at": "2026-12-15T15:37:48Z",
+   "update": false,
+   "buffer": "6b215ecd3f49dae97eaaab13"
   }
  ]
 }
