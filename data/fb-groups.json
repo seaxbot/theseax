@@ -3996,6 +3996,44 @@
     2
    ],
    "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2011, admin Jack, about 218 posts a day, no Group by banner, not Essex Live. About: information and details for Chelmsford residents. Rules: business posts Monday and Tuesday only, once every 24 hours; jobs must show wage; crime/ASB posts need a police reference number (so no crime stories here); no MLM, no animal sales."
+  },
+  {
+   "id": "2455930874874733",
+   "key": "walton-on-the-naze-news-3733",
+   "name": "Walton on the Naze news",
+   "members": 1400,
+   "postsMonth": 57,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "walton",
+    "walton-on-the-naze",
+    "frinton",
+    "kirby",
+    "tendring"
+   ],
+   "status": "hold",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created July 2026, admin Anne Marie, no Group by banner, not Essex Live. About: everything about Walton on the Naze, updated daily; be polite, non party political, no anon or nickname posts. Walton or Tendring stories only, nothing party political. HOLD 15 Dec 13:07: no \"Write something\" post box shown for The Seax Page, so it cannot post here."
+  },
+  {
+   "id": "1493443614298530",
+   "key": "brightlingsea-and-surrounding-8530",
+   "name": "Brightlingsea and surrounding areas NO RULES Group",
+   "members": 3300,
+   "postsMonth": 480,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "brightlingsea",
+    "tendring",
+    "st osyth",
+    "thorrington",
+    "alresford"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2015, admins Alison and Tracey, about 16 posts a day, no Group by banner, not Essex Live. About: advertise events happening (local). Rules: Facebook's standard ones (no promotions, spam or irrelevant links; be kind; no hate). Brightlingsea or Tendring stories only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
