@@ -1,6 +1,6 @@
-# Braintree Town's Steve Pitt confirmed as new Maidenhead United manager
+# Braintree Town in turmoil as Steve Pitt quits for Maidenhead
 
-**He joins with immediate effect, less than a week after Braintree's chairman and vice chairman quit.**
+**Maidenhead United confirmed he joins with immediate effect. It comes days after Braintree's chairman and vice chairman quit.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Tuesday 15 December 2026, 11:50. Section: News. Topic: Football.
 
