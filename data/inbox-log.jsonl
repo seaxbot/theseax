@@ -1,5 +1,3 @@
-{"at":"2026-11-29T09:28:53Z","stage":"done","handled":6,"stories":["tendring-55-recycling-banks-removed-december-january","brightlingsea-promenade-first-phase-open-before-christmas"],"events":1,"flags":1,"left":1,"error":"web fetch of Ofsted report page not permitted, report not read"}
-{"at":"2026-11-29T13:21:11Z","stage":"started"}
 {"at": "2026-11-29T13:26:42Z", "stage": "inbox", "unhandled": 1}
 {"at": "2026-11-29T13:26:42Z", "stage": "done", "handled": 1, "stories": [], "events": 0, "flags": 1, "left": 0, "error": "web fetch of Ofsted report page not permitted, report not read"}
 {"at":"2026-11-29T17:21:22Z","stage":"started"}
@@ -199,3 +197,4 @@
 {"at":"2026-12-15T17:21:28Z","stage":"inbox","unhandled":13}
 {"at":"2026-12-15T17:28:21Z","stage":"done","handled":12,"stories":["basildon-hospital-pain-doctor-simon-thomson-patrick-wall-medal","walton-on-the-naze-pupils-name-anglian-water-tunnelling-machine-digger-blaster","epping-forest-free-business-start-up-support-entrepreneur-programme"],"events":0,"flags":2,"left":1,"error":"web fetch of report pages blocked, permission not granted"}
 {"at":"2026-12-15T20:21:13Z","stage":"started"}
+{"at": "2026-12-15T20:22:35Z", "stage": "done", "handled": 7, "stories": ["epping-forest-council-offices-christmas-closure-bins-housing-benefit-dates"], "events": 0, "flags": 1, "left": 0}
