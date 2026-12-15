@@ -5,7 +5,7 @@ import json, subprocess, sys
 from datetime import datetime, timezone
 ROTA = [  # (UTC hour, story id, hold until). Owner 18:09: on merit, change about every 3 hours; data breach (our exclusive) already led this morning.
  (19, "basildon-hospital-stillbirths-urgent-review", "2026-12-15T22:00:00Z"),
- (22, "essex-christmas-rail-shenfield-buses-forest-gate-c2c-grays-27-december", "2026-12-16T06:15:00Z"),
+ (22, "lower-thames-crossing-highways-financing-bill-passes-commons-tolls-14-december", "2026-12-16T06:15:00Z"),
 ]
 now = datetime.now(timezone.utc)
 due = [r for r in ROTA if r[0] == now.hour or (r[0] == now.hour + 1 and now.minute >= 50)]
