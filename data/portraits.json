@@ -1,6 +1,19 @@
 [
  {
   "ids": [
+   "essex-county-council-amazon-account-former-staff-audit-review-bo-davis"
+  ],
+  "match": "(?!x)x",
+  "name": "An Amazon Prime illustration of a phone showing products",
+  "plainCaption": "Illustration: Amazon",
+  "wide": "/img/people/essex-county-council-amazon-account-audit-wide.jpg",
+  "og": "/img/people/essex-county-council-amazon-account-audit-og.jpg",
+  "creator": "Amazon",
+  "provider": "Amazon",
+  "addedBy": "owner, 15 Dec 2026 06:34 (owner supplied)"
+ },
+ {
+  "ids": [
    "essex-fire-six-new-on-call-firefighters-december-2026"
   ],
   "name": "Picture supplied by Essex County Fire and Rescue Service",
