@@ -4341,6 +4341,44 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created October 2024, admin Ellie-Mae, no Group by banner, not Essex Live, about 219 posts a month. About: open group for locals to ask questions, get advice and recommendations; local businesses may advertise. No written rules shown. Chelmsford district / South Woodham stories. Vetted the same run and NOT added: Great Holland community news (villagers only), Dunmow pay it forward (no promotions), Halstead Community Connections (non-profit Halstead organisations only), Great Dunmow (70) and Dunmow art project (640, dormant)."
+  },
+  {
+   "id": "689619951158113",
+   "key": "burnham-on-crouch-community-hub-8113",
+   "name": "Burnham-on-Crouch Community Hub",
+   "members": 4100,
+   "postsMonth": 321,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "burnham",
+    "burnham-on-crouch",
+    "maldon",
+    "dengie",
+    "southminster"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created 2015, three admins (Maria and others), no Group by banner, not Essex Live, about 321 posts a month; no About text or written rules shown. Maldon district stories. Vetted the same run and NOT added: halstead town essex (42 members)."
+  },
+  {
+   "id": "boccg",
+   "key": "burnham-on-crouch-community-group-boccg",
+   "name": "Burnham On Crouch Community Group",
+   "members": 2800,
+   "postsMonth": 62,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "burnham",
+    "burnham-on-crouch",
+    "maldon",
+    "dengie",
+    "southminster"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created November 2022, admins Julie and Claire, no Group by banner, not Essex Live, about 62 posts a month; no About text or written rules shown. Maldon district stories."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
