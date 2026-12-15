@@ -10612,6 +10612,14 @@
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
    "result": "pending",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 13:41 run; CLAIMANT COUNT 44; NEW group added for the 250-a-day rule (1.3k, Halstead and villages, Braintree district); first Seax post; rules read first; welcome card closed, nothing accepted; composer read The Seax; Braintree figure (2,755, up 205), ONS credited, 'out-of-work benefits' only, no blame; stock jobs picture preview; legal check passed x3; pending admin approval (my_pending_content); clock 14:18:25"
+  },
+  {
+   "g": "earls-colne-community-9521",
+   "s": "essex-claimant-count-november-2026-council-areas",
+   "t": 1797344460000,
+   "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 13:41 run; CLAIMANT COUNT 45; NEW group added for the 250-a-day rule (1.1k, Earls Colne, Braintree district); first Seax post; composer read The Seax; Braintree figure (2,755, up 205) and the county rise (1,400, faster than the UK), 'out-of-work benefits' only, no blame; stock jobs picture preview; legal check passed x3; live at once (my_posted_content); clock 14:21:30"
   }
  ],
  "joins": [
