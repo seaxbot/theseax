@@ -1,13 +1,11 @@
 """Owner, 15 Dec 2026 18:05: "vary lead from 1900 onwards wherever you see fit - all good stories".
-Run from the checkout root at each hour 19:00-22:00 UK (UTC): python3 data/scheduled/2026-12-15-leads.py
+Run from the checkout root at 19:00 and 22:00 UK (UTC): python3 data/scheduled/2026-12-15-leads.py
 Sets the lead for the hour due now (within 40 minutes), held until the next swap. Skips any story no longer live."""
 import json, subprocess, sys
 from datetime import datetime, timezone
-ROTA = [  # (UTC hour, story id, hold until)
- (19, "essex-christmas-rail-shenfield-buses-forest-gate-c2c-grays-27-december", "2026-12-15T20:00:00Z"),
- (20, "lower-thames-crossing-highways-financing-bill-passes-commons-tolls-14-december", "2026-12-15T21:00:00Z"),
- (21, "basildon-hospital-stillbirths-urgent-review", "2026-12-15T22:00:00Z"),
- (22, "essex-county-council-supplier-data-breach-cyber-chief-audit-committee", "2026-12-16T06:00:00Z"),
+ROTA = [  # (UTC hour, story id, hold until). Owner 18:09: on merit, change about every 3 hours; data breach (our exclusive) already led this morning.
+ (19, "basildon-hospital-stillbirths-urgent-review", "2026-12-15T22:00:00Z"),
+ (22, "essex-christmas-rail-shenfield-buses-forest-gate-c2c-grays-27-december", "2026-12-16T06:15:00Z"),
 ]
 now = datetime.now(timezone.utc)
 due = [r for r in ROTA if r[0] == now.hour or (r[0] == now.hour + 1 and now.minute >= 50)]
