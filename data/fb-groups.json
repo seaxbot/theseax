@@ -4290,6 +4290,40 @@
     5
    ],
    "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Admins Verdant Shield and Ad min, no Group by banner, not Essex Live, about 768 posts a month. About: community group for Castle Point, 'share local news'. Rules: be kind, no hate, honesty, no fakes; self-promotion, spam and irrelevant links not allowed, local business promotion posts FRIDAYS ONLY: so Seax posts on Fridays only, Castle Point stories only. Vetted the same run and NOT added: OUR ESSEX (115 members), Essex breaking news (Group by Essex Updates, another outlet; no posts in a month)."
+  },
+  {
+   "id": "2010416466436509",
+   "key": "wivenhoe-community-group-6509",
+   "name": "Wivenhoe Community Group",
+   "members": 1900,
+   "postsMonth": 534,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "wivenhoe",
+    "colchester"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created September 2025, admin Simon, no Group by banner, not Essex Live, about 534 posts a month. About: a no-censorship page for Wivenhoe residents, businesses serving Wivenhoe and anyone else; business posts once a week. Rules: be kind, no hate. Colchester borough stories, at most one Seax post a week. Vetted the same run and NOT added: Wivenhoe Community Notice Board (20.7k; advertising only for Wivenhoe-based people and groups, one a month, all posts approved)."
+  },
+  {
+   "id": "584185991377337",
+   "key": "holland-on-sea-community-news-7337",
+   "name": "Holland on sea Essex community posting group news",
+   "members": 752,
+   "postsMonth": 223,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "holland-on-sea",
+    "holland on sea",
+    "clacton",
+    "tendring"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created May 2025, admin Vicky, no Group by banner, not Essex Live, about 223 posts a month; name says community posting and news; no About text or written rules. Tendring stories only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
