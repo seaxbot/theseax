@@ -1,6 +1,48 @@
 [
  {
   "ids": [
+   "christmas-rescued-bears-bruno-bella-first-christmas-sanctuary"
+  ],
+  "match": "(?!x)x",
+  "name": "A rescued brown bear behind bars before its release",
+  "label": "Picture: International Animal Rescue",
+  "plainCaption": "A rescued brown bear behind bars before its release. Picture: International Animal Rescue",
+  "wide": "/img/people/christmas-filler-bears-bruno-bella-wide.jpg",
+  "og": "/img/people/christmas-filler-bears-bruno-bella-og.jpg",
+  "creator": "International Animal Rescue",
+  "provider": "International Animal Rescue (press release via Pressat)",
+  "addedBy": "owner, 15 Dec 2026 17:49 (get pics from the source); fetched 17:59 with owner approval"
+ },
+ {
+  "ids": [
+   "christmas-eve-science-facts-royal-institution-christmas-lecturers"
+  ],
+  "match": "(?!x)x",
+  "name": "Professor Jim Al-Khalili, this year's Royal Institution Christmas Lecturer",
+  "label": "Picture: Royal Institution",
+  "plainCaption": "Professor Jim Al-Khalili, this year's Royal Institution Christmas Lecturer. Picture: Royal Institution",
+  "wide": "/img/people/christmas-filler-royal-institution-science-wide.jpg",
+  "og": "/img/people/christmas-filler-royal-institution-science-og.jpg",
+  "creator": "Royal Institution",
+  "provider": "Royal Institution (press release via Pressat)",
+  "addedBy": "owner, 15 Dec 2026 17:49 (get pics from the source); fetched 17:59 with owner approval"
+ },
+ {
+  "ids": [
+   "christmas-sepsis-survivor-amputee-charity-hope-nick-mccall"
+  ],
+  "match": "(?!x)x",
+  "name": "Nick McCall with his partner, Stacey",
+  "label": "Picture: Finding Your Feet",
+  "plainCaption": "Nick McCall with his partner, Stacey. Picture: Finding Your Feet",
+  "wide": "/img/people/christmas-filler-sepsis-survivor-nick-mccall-wide.jpg",
+  "og": "/img/people/christmas-filler-sepsis-survivor-nick-mccall-og.jpg",
+  "creator": "Finding Your Feet",
+  "provider": "Finding Your Feet (press release via Pressat)",
+  "addedBy": "owner, 15 Dec 2026 17:49 (get pics from the source); fetched 17:59 with owner approval"
+ },
+ {
+  "ids": [
    "colchester-tendring-a1331-link-road-a120-phase-two-2028-2030"
   ],
   "name": "Picture supplied by Essex Highways",
