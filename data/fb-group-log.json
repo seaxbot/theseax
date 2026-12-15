@@ -10004,6 +10004,14 @@
    "h": "Essex County Council data hit by breach at one of its suppliers",
    "result": "live",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 07:41 run; lead ECC supplier data breach 11; ECC area (Braintree district); no Seax post pending; composer read The Seax; legal check passed x3; live at once"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-county-council-supplier-data-breach-cyber-chief-audit-committee",
+   "t": 1797322697000,
+   "h": "Essex County Council data hit by breach at one of its suppliers",
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 07:41 run; lead ECC supplier data breach 12; county group; no Seax post pending; composer read The Seax; legal check passed x3; live at once"
   }
  ],
  "joins": [
