@@ -4653,6 +4653,33 @@
    ],
    "status": "caution",
    "note": "added for 250-a-day rule (15 Dec 2026, 16:41 run). Already joined (groups/joins). Created April 2024, admin is the Page 'Harwich and Dovercourt Life' (not Essex Live), about 170 posts a month. About: 'Post local community news here.' No written rules. First Seax post (claimant count, Tendring figure) live at once."
+  },
+  {
+   "id": "essexmums",
+   "key": "young-essex-mums",
+   "name": "Young Essex mums",
+   "members": 5360,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 17:41 run). Already joined (groups/joins). County-wide parents group: 'All young mums (and dads) in Essex'. Created 2007, admin 'Essex' and 2 others, about 1,300 posts a month, no Group by banner, not Essex Live, no written rules shown. Suits family, schools and child-safety stories only. First Seax post (school vapes) live at once.",
+   "approval": "instant"
+  },
+  {
+   "id": "essexparents",
+   "key": "essex-parents",
+   "name": "Essex Parents",
+   "members": 3909,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 17:41 run). Already joined (groups/joins). Private county-wide group for parents and carers, admin Felicity, about 640 posts a month, no Group by banner, not Essex Live. Rules: be kind, one post a day, no repeat posts in a day, promotions only for Essex child groups/classes/activities, no irrelevant links, 'non related content will not be approved'. Family, schools and child-safety stories only; posts likely admin approved."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
