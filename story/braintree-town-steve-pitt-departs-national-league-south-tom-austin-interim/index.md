@@ -18,7 +18,7 @@ He has accepted an offer from another National League South side, with reports s
 
 Tom Austin, who stays at the club, will take charge as interim manager for the coming games.
 
-It is the latest blow in a turbulent week at Cressing Road. The chairman and vice chairman have both resigned after players went public over unpaid wages.
+It is the latest blow in a turbulent week at Cressing Road, which began when the players went public over unpaid wages.
 
 ## Maidenhead link
 
