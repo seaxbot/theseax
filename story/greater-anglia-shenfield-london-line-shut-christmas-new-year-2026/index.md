@@ -2,7 +2,7 @@
 
 **Essex rail passengers face buses to the Tube for a week over New Year. Trains also finish early on Christmas Eve.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Shenfield, Essex, England. Published: Friday 27 November 2026, 13:40 (UK time). Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Shenfield, Essex, England. Published: Friday 27 November 2026, 13:40 (UK time). Updated: Tuesday 15 December 2026, 18:20. Section: News. Topic: Transport.
 
 ## Key points
 
@@ -22,6 +22,12 @@ On Christmas Eve, services start thinning out from 7pm and stop by 10pm. The Sta
 
 Rob Mullen, GBR Anglia's chief customer and commercial officer, said: "Our trains will finish earlier than usual on Christmas Eve." There are no trains on Christmas Day. On Boxing Day the only service is a limited Stansted Express between the airport and Tottenham Hale, calling at Harlow Town and Bishop's Stortford. Tickets can be used on the Underground between Tottenham Hale and Liverpool Street at no extra cost.
 
+## c2c in Thurrock
+
+c2c trains will also not run between Liverpool Street and Barking, or between Barking and Grays via Purfleet, from Sunday 27 to Tuesday 29 December, because of track work at Barking.
+
+Buses will run between Upminster, Rainham, Purfleet and Grays, and c2c trains that normally use Liverpool Street will run to Fenchurch Street instead. Passengers for Dagenham Dock can use London bus routes EL2 and 287.
+
 ## More work in the new year
 
 Late on Monday 4 January, work near Clacton changes two trains. The 10.56pm from Colchester to Walton-on-the-Naze will end at Clacton-on-Sea, with a bus on to Walton via Kirby Cross and Frinton-on-Sea. The 11.18pm from Liverpool Street to Clacton will be replaced by a bus between Colchester and Clacton.
@@ -33,6 +39,7 @@ The festive closure comes before the weekend cancellations planned on lines into
 - [National Rail](https://www.nationalrail.co.uk/travel-information/bank-holiday-information-greater-anglia/)
 - [Bishop's Stortford Independent](https://www.bishopsstortfordindependent.co.uk/news/plan-ahead-for-greater-anglia-timetable-changes-this-christm-9493244/)
 - [Greater Anglia](https://www.greateranglia.co.uk/about-us/news-desk/news-articles/reminder-greater-anglia-issues-travel-advice-christmas-and-new-1)
+- [National Rail: amended c2c services 27 to 29 December](https://www.nationalrail.co.uk/engineering-works/c-2-c-services-sunday-27-to-tuesday-29-december-20261227/)
 
 ---
 Story page: https://theseax.com/story/greater-anglia-shenfield-london-line-shut-christmas-new-year-2026/
