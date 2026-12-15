@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ong
 
 ## The story
 
-The son of 1980s pop star Paul Hardcastle was more than three times the drink-drive limit when he died in a crash during a police chase near Ongar, an inquest has heard.
+Paul Hardcastle's son was more than three times the drink-drive limit when he died in a crash during a police chase near Ongar, an inquest has heard.
 
 Paul Hardcastle Jr, 35, was a musician and DJ who ran a live events company. His inquest was held on Monday 14 December, the Essex Coroner's court list shows.
 
