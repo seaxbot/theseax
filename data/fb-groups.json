@@ -4065,6 +4065,61 @@
    "match": [],
    "status": "off",
    "note": "vetted 15 Dec 2026 (12:41 run), NOT for posting: Group by Viera Aesthetics, a business networking group mostly outside Essex; professional businesses Mondays only."
+  },
+  {
+   "id": "4422462291127605",
+   "key": "great-waltham-grapevine-7605",
+   "name": "Great Waltham Grapevine",
+   "members": 1300,
+   "postsMonth": 164,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "great waltham",
+    "little waltham",
+    "ford end",
+    "howe street"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Village group, admins Richard and Louise, no Group by banner, not Essex Live. Rules: be kind, no hate, privacy (no screenshots outside the group), no self-promotion, spam or irrelevant links; business promotions once a month. Great Waltham stories only, at most one a month; not used on 15 Dec (no Great Waltham story)."
+  },
+  {
+   "id": "3125417870821764",
+   "key": "westcliff-on-sea-1764",
+   "name": "Westcliff-on-Sea",
+   "members": 10500,
+   "postsMonth": 2056,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "westcliff",
+    "southend",
+    "leigh-on-sea",
+    "chalkwell"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Admin Mark, about 59 posts a day, no rules or About text, no Group by banner. A Seax post has been Pending admin approval since about 9 Dec (still pending 15 Dec 13:12): skip until it clears."
+  },
+  {
+   "id": "670984718134972",
+   "key": "rayleigh-peoples-group-4972",
+   "name": "Rayleigh peoples group",
+   "members": 3700,
+   "postsMonth": 540,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "rayleigh",
+    "rochford",
+    "hockley",
+    "hullbridge",
+    "rawreth"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). About: for the people of Rayleigh and surrounding areas to chat, get help, look for a business; no rules listed; about 18 posts a day. A Seax post has been Pending admin approval since about 9 Dec (still pending 15 Dec 13:12): skip until it clears."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
