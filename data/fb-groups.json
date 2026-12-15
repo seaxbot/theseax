@@ -4763,6 +4763,46 @@
    "match": [],
    "status": "off",
    "note": "Vetted 15 Dec 2026 (18:41 run): campaign group against the Lower Thames Crossing; rule 6 says members join with personal accounts only, not accounts that promote companies or groups, so no posts as The Seax Page. Also politics-free zone, LTC posts only."
+  },
+  {
+   "id": "1618197431725806",
+   "key": "stanford-corringham-families",
+   "name": "Stanford and Corringham families",
+   "members": 2469,
+   "postsMonth": 318,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "stanford",
+    "corringham",
+    "thurrock"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 18:41 run). Already joined (groups/joins). Created April 2015; admin is the Page Mini Athletics South West Essex (not Essex Live); about 320 posts a month. About: for parents to ask questions, share stories, advertise family events and recommend family days out; no trades adverts, 'keep it family based'. No written rules shown. Family, schools and child-safety stories only. First Seax post (school vapes) held for admin approval."
+  },
+  {
+   "id": "198349704781245",
+   "key": "dunmow-community-art-project",
+   "name": "Great Dunmow and surrounding villages community art project",
+   "members": 640,
+   "status": "off",
+   "note": "Vetted 15 Dec 2026 (18:41 run): community art project group, about 12 posts a month; not a news group."
+  },
+  {
+   "id": "605391096714869",
+   "key": "dunmow-pay-it-forward",
+   "name": "Dunmow and surrounding areas - pay it forward",
+   "members": 4528,
+   "status": "off",
+   "note": "Vetted 15 Dec 2026 (18:41 run): pay-it-forward help group; rules: no selling, no promotions, spam or irrelevant links."
+  },
+  {
+   "id": "1780267768892198",
+   "key": "billericay-wickford-rayleigh-basildon-jobs",
+   "name": "Billericay, Wickford, Rayleigh and Basildon Jobs Board",
+   "members": 12813,
+   "status": "off",
+   "note": "Vetted 15 Dec 2026 (18:41 run): jobs adverts board only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
