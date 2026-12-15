@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "epping-forest-council-offices-christmas-closure-bins-housing-benefit-dates"
+  ],
+  "name": "Picture supplied by Epping Forest District Council",
+  "label": "Picture",
+  "wide": "/img/people/epping-forest-council-offices-christmas-closure-bins-housing-benefit-dates-wide.jpg",
+  "og": "/img/people/epping-forest-council-offices-christmas-closure-bins-housing-benefit-dates-og.jpg",
+  "creator": "Epping Forest District Council",
+  "provider": "Epping Forest District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.eppingforestdc.gov.uk/council-services-over-the-festive-period/",
+  "addedBy": "photo desk 15 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "lower-thames-crossing-highways-financing-bill-passes-commons-tolls-14-december"
   ],
   "match": "(?!x)x",
