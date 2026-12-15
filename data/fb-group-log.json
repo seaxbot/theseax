@@ -10596,6 +10596,14 @@
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
    "result": "live",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 13:41 run; CLAIMANT COUNT 42; NEW group added for the 250-a-day rule (396, South Woodham Ferrers, Chelmsford district); first Seax post; About read first; composer read The Seax; Chelmsford figure (3,070, up 95), ONS credited, 'out-of-work benefits' only, no blame; stock jobs picture preview; legal check passed x3; live at once (my_posted_content); clock 14:12:15"
+  },
+  {
+   "g": "burnham-on-crouch-community-group-boccg",
+   "s": "essex-claimant-count-november-2026-council-areas",
+   "t": 1797344100000,
+   "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
+   "result": "pending",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 13:41 run; CLAIMANT COUNT 43; NEW group added for the 250-a-day rule (2.8k, Burnham-on-Crouch, Maldon district); first Seax post; composer read The Seax; Maldon figure (1,010, up 70), ONS credited, 'out-of-work benefits' only, no blame; stock jobs picture preview; legal check passed x3; pending admin approval (my_pending_content); clock 14:15:20"
   }
  ],
  "joins": [
