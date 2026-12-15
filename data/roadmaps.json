@@ -118,6 +118,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "basildon-hospital-pain-doctor-simon-thomson-patrick-wall-medal": {
+  "none": "no road named",
+  "sig": "[[], \"Basildon\", null]"
+ },
  "basildon-hospital-stillbirths-urgent-review": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
@@ -988,6 +992,10 @@
   "w": 1200
  },
  "epping-forest-council-statement-asylum-private-rented-homes-objections": {
+  "none": "no road named",
+  "sig": "[[], \"Epping\", null]"
+ },
+ "epping-forest-free-business-start-up-support-entrepreneur-programme": {
   "none": "no road named",
   "sig": "[[], \"Epping\", null]"
  },
@@ -2472,6 +2480,10 @@
   "src": "/img/maps/waltham-abbey-sewardstone-road-fatal-crash-two-vans-appeal.svg",
   "town": "Waltham Abbey",
   "w": 1200
+ },
+ "walton-on-the-naze-pupils-name-anglian-water-tunnelling-machine-digger-blaster": {
+  "none": "no road named",
+  "sig": "[[], \"Walton\", null]"
  },
  "warley-burst-water-main-floodwater-five-houses": {
   "none": "no road named",
