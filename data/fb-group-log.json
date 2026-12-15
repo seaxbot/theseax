@@ -10490,16 +10490,16 @@
    "s": "essex-county-council-supplier-data-breach-cyber-chief-audit-committee",
    "t": 1797339840000,
    "h": "Essex County Council data hit by breach at one of its suppliers",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; ECC SUPPLIER BREACH 17 (the lead); NEW group added for the 250-a-day rule (64.3k, Chelmsford); first Seax post; Tuesday is an allowed business-post day under its rules; rules read first; composer read The Seax; County Hall picture preview; 'affected our data' quoted, supplier and data not named, never said residents' data was taken; draft 'County Hall committee' changed to 'council committee' before posting; legal check passed x3; pending admin approval (my_pending_content)"
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; ECC SUPPLIER BREACH 17 (the lead); NEW group added for the 250-a-day rule (64.3k, Chelmsford); first Seax post; Tuesday is an allowed business-post day under its rules; rules read first; composer read The Seax; County Hall picture preview; 'affected our data' quoted, supplier and data not named, never said residents' data was taken; draft 'County Hall committee' changed to 'council committee' before posting; legal check passed x3; pending admin approval (my_pending_content); admin approved by 13:20 (notification), live"
   },
   {
    "g": "brightlingsea-and-surrounding-8530",
    "s": "essex-claimant-count-november-2026-council-areas",
    "t": 1797340020000,
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; CLAIMANT COUNT 34; NEW group added for the 250-a-day rule (3.3k, Brightlingsea, Tendring district); first Seax post; rules read first; composer read The Seax; Tendring figure (3,610, up 215, biggest rise in numbers), ONS credited, 'out-of-work benefits' only, no blame; stock jobs picture preview; legal check passed x3; pending admin approval (my_pending_content)"
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; CLAIMANT COUNT 34; NEW group added for the 250-a-day rule (3.3k, Brightlingsea, Tendring district); first Seax post; rules read first; composer read The Seax; Tendring figure (3,610, up 215, biggest rise in numbers), ONS credited, 'out-of-work benefits' only, no blame; stock jobs picture preview; legal check passed x3; pending admin approval (my_pending_content); admin approved by 13:20 (notification), live"
   },
   {
    "g": "takeley-and-canfield-matters-3082",
@@ -10516,6 +10516,14 @@
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
    "result": "pending",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; CLAIMANT COUNT 36; NEW group added for the 250-a-day rule (16.3k, South Ockendon, Thurrock); first Seax post; rules read first; other news Pages post there; composer read The Seax; Thurrock figure (5,015, up 155, most claimants), ONS credited, 'out-of-work benefits' only, no blame; stock jobs picture preview; legal check passed x3; pending admin approval (my_pending_content)"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "southend-united-fossetts-training-ground-community-hub-planning-application-rochford",
+   "t": 1797342240000,
+   "h": "Southend United submit plans for community hub at Fossetts training ground",
+   "result": "pending",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 13:41 run; NEW Southend United Fossetts community hub plan (w6, 13:10); composer read The Seax; club picture preview; facts only from the story (three pitches to all-weather, floodlights, stand, pavilion, Rochford decides); legal check passed x3; its 3rd Seax post today; pending admin approval (my_pending_content)"
   }
  ],
  "joins": [
