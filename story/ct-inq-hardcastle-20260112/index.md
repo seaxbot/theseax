@@ -1,8 +1,8 @@
-# Ongar crash: Paul Hardcastle's son died in road collision, coroner rules
+# Ongar: Paul Hardcastle's son was three times drink-drive limit, inquest hears
 
-**He was more than three times the drink-drive limit when his motorbike hit a van during a police chase.**
+**The coroner said alcohol probably affected his judgment, including his decision to try to get away from police.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Tuesday 15 December 2026, 07:52 (UK time). Updated: Tuesday 15 December 2026, 08:15. Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Tuesday 15 December 2026, 07:52 (UK time). Updated: Tuesday 15 December 2026, 08:30. Section: News. Topic: Court.
 
 ## Key points
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ong
 
 ## The story
 
-A coroner has ruled that the son of 1980s pop star Paul Hardcastle died in a road traffic collision during a police chase near Ongar.
+The son of 1980s pop star Paul Hardcastle was more than three times the drink-drive limit when he died in a crash during a police chase near Ongar, an inquest has heard.
 
 Paul Hardcastle Jr, 35, was a musician and DJ who ran a live events company. His inquest was held on Monday 14 December, the Essex Coroner's court list shows.
 
