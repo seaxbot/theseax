@@ -1,8 +1,8 @@
-# Essex: 1,400 more people now on out-of-work benefits than a year ago
+# Essex: 1,400 more people claiming unemployment benefits than a year ago
 
 **Tendring and Uttlesford saw the biggest jumps. Southend was the only part of the county where numbers went down.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 15 December 2026, 08:25 (UK time). Section: News. Topic: Money.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 15 December 2026, 08:25 (UK time). Updated: Tuesday 15 December 2026, 08:40. Section: News. Topic: Money.
 
 ## Key points
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 More people across Essex are signing on for out-of-work benefits than a year ago, new official figures show.
 
-In November, 39,030 people in the county were claiming benefits because they were out of work or not earning enough. That is 1,400 more than in November 2025.
+In November, 39,030 people in the county were claiming unemployment benefits. That is 1,400 more than in November 2025.
 
 It means the number has gone up by 3.7% in a year. That is faster than the UK as a whole, where it rose by 2.5%.
 
@@ -22,11 +22,11 @@ The figures were published on Tuesday morning by the Office for National Statist
 
 ## Who is counted
 
-The figures are known as the claimant count. They include people on Jobseeker's Allowance and people on Universal Credit who have to look for work to get it.
+The figures are known as the claimant count. The ONS describes it as people getting a benefit mainly because they are unemployed.
 
-Not everyone counted is jobless. Some have a job but earn so little that they are expected to look for more hours or better pay.
+It covers Jobseeker's Allowance and people on Universal Credit who have to look for work to get it. Some have a job but earn so little that they must look for more hours or better pay.
 
-So the figures are a rough guide to how many people are struggling to find enough work, rather than an exact count of the unemployed.
+It is the only measure of unemployment published every month for each Essex council area.
 
 ## Where the numbers went up
 
@@ -56,6 +56,18 @@ Southend was the only part of Essex where the number went down. There were 4,820
 
 In Harlow and Thurrock, numbers dipped slightly between October and November, both falling by 50.
 
+## The wider picture in the East
+
+The ONS also publishes a separate unemployment rate from a survey of households. It is only available for the whole East of England each month, not for Essex on its own.
+
+That survey found 4.0% of people in the East who were working or looking for work were unemployed in August to October. That is down 0.9 percentage points on a year earlier.
+
+But a smaller share of people in the region are in work. The proportion of 16 to 64 year olds with a job fell by 0.9 points in a year to 77.0%.
+
+At the same time, more people are outside the jobs market altogether, for example because of long-term sickness, caring or study. That share rose 1.7 points to 19.6%.
+
+The ONS warns that the survey figures can jump around, and that long-term trends matter more than short-term changes.
+
 ## Area by area
 
 The table below shows how many people were claiming in each area in November, compared with a year earlier. The final column shows the share of working-age residents claiming.
@@ -75,6 +87,7 @@ Citizens Advice can help with questions about Universal Credit and what you may 
 ## Sources
 
 - [Office for National Statistics](https://www.ons.gov.uk/releases/labourmarketintheregionsoftheukdecember2026)
+- [ONS: Labour market in the regions of the UK, December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/regionallabourmarket/december2026)
 - [Nomis: claimant count by local authority (ONS)](https://www.nomisweb.co.uk/datasets/ucjsa)
 
 ---
