@@ -1,8 +1,8 @@
-# Braintree Town in turmoil as manager Steve Pitt quits for rivals
+# Braintree Town's Steve Pitt confirmed as new Maidenhead United manager
 
-**Reports suggest he will be Maidenhead United's new boss. He follows the chairman and vice chairman out, days after hailing an "unbreakable bond" with players.**
+**He joins with immediate effect, less than a week after Braintree's chairman and vice chairman quit.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Tuesday 15 December 2026, 00:15. Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Tuesday 15 December 2026, 11:50. Section: News. Topic: Football.
 
 ## Key points
 
@@ -12,17 +12,21 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 ## The story
 
-Braintree Town manager Steve Pitt has quit the club, less than a week after both its chairman and vice chairman resigned.
+Steve Pitt has been named Maidenhead United's new manager, a day after he quit as Braintree Town boss.
 
-He has accepted an offer from another National League South side, with reports suggesting he will be Maidenhead United's new boss. The club confirmed his departure on Monday 14 December, but neither club has said where he is going.
+Maidenhead announced on Tuesday 15 December that he joins with immediate effect. His departure from Braintree comes less than a week after both its chairman and vice chairman resigned.
 
 Tom Austin, who stays at the club, will take charge as interim manager for the coming games.
 
 It is the latest blow in a turbulent week at Cressing Road, which began when the players went public over unpaid wages.
 
-## Maidenhead link
+## New club
 
-Maidenhead United have been looking for a new manager since sacking Ryan Peters earlier this month. Their chairman, Peter Griffin, said last week the club hoped to name his replacement before Saturday's FA Trophy tie at Cray Wanderers.
+Maidenhead had been looking for a new manager since Ryan Peters left. Their chairman, Peter Griffin, said last week the club hoped to name his replacement before Saturday's FA Trophy tie at Cray Wanderers.
+
+Announcing the appointment, Griffin said: "We have spoken to a number of candidates, but it was clear that Steve is an excellent fit for the club."
+
+Maidenhead said his years in Essex football, including boardroom roles at Heybridge Swifts, Chelmsford City and Billericay Town, meant he knew the player market in the area well.
 
 No appointment was announced before the game, which Maidenhead lost 1-0.
 
@@ -79,6 +83,7 @@ Despite the off-field problems, the players won 3-1 at Maidenhead United and dre
 ## Sources
 
 - [Braintree Town FC](https://braintreetownfc.com/news/club-statement-steve-pitt-departs)
+- [Maidenhead United: Steve Pitt Named Men's First Team Manager](https://www.maidenheadunitedfc.org/news/steve-pitt-named-men-s-first-team-manager/)
 - [Braintree Town FC on X](https://x.com/braintreetownfc)
 - [Steve Pitt's statement on X](https://x.com/StevePitt3)
 - [The Non-League Paper: Unbreakable!](https://www.thenonleaguefootballpaper.com/latest-news/non-league-paper/634596/unbreakable/)
