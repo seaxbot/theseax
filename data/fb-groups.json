@@ -4379,6 +4379,43 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created November 2022, admins Julie and Claire, no Group by banner, not Essex Live, about 62 posts a month; no About text or written rules shown. Maldon district stories."
+  },
+  {
+   "id": "2228292354652712",
+   "key": "halstead-surrounding-villages-2712",
+   "name": "Halstead and the surrounding villages",
+   "members": 1300,
+   "postsMonth": 462,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "halstead",
+    "hedingham",
+    "yeldham",
+    "gosfield",
+    "braintree"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created June 2026, admins 'The Admin', moderators Juli and Shelley, no Group by banner, not Essex Live, about 462 posts a month. About: local group for Halstead and nearby villages (Sible and Castle Hedingham, the Yeldhams). Rules: no hate, be kind, advertising allowed one per business per day, no raffles, no fundraisers. Braintree district stories. Vetted the same run and NOT added: South woodham ferrers discussion page (92)."
+  },
+  {
+   "id": "511368128329521",
+   "key": "earls-colne-community-9521",
+   "name": "Earls Colne community",
+   "members": 1100,
+   "postsMonth": 440,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "earls colne",
+    "colne",
+    "halstead",
+    "braintree"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created October 2024, admin Gavin, no Group by banner, not Essex Live, about 440 posts a month; no About text or written rules shown. Braintree district stories."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
