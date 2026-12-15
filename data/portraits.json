@@ -24,7 +24,9 @@
   "creator": "Richard Kelly",
   "provider": "Wikimedia Commons",
   "addedBy": "owner, 15 Dec 2026 06:53 (swap letter for Basildon Centre)",
-  "license": "CC BY-SA 4.0"
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "label": "Picture"
  },
  {
   "ids": [
@@ -37,7 +39,8 @@
   "og": "/img/people/essex-county-council-amazon-account-audit-og.jpg",
   "creator": "Amazon",
   "provider": "Amazon",
-  "addedBy": "owner, 15 Dec 2026 06:34 (owner supplied)"
+  "addedBy": "owner, 15 Dec 2026 06:34 (owner supplied)",
+  "label": "Picture"
  },
  {
   "ids": [

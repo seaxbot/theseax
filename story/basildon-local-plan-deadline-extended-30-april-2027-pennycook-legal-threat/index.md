@@ -2,7 +2,7 @@
 
 **The housing minister has moved the deadline to 30 April 2027. He says there will be no further extension.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Tuesday 15 December 2026, 06:55 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Tuesday 15 December 2026, 06:55 (UK time). Updated: Tuesday 15 December 2026, 06:56. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -54,7 +54,7 @@ Basildon's current Local Plan dates from 1998. In July the minister used powers 
 
 In October, as councillors prepared to vote on withdrawing the plan, he warned that doing so would be unlawful. The council instead passed a motion allowing withdrawal only as a last resort, if a legal challenge failed.
 
-Separately, ministers have proposed sending commissioners into the council. A government-ordered review found serious problems with how it is run.
+Separately, ministers have proposed sending commissioners into the council. A government-ordered review found serious problems with how it is run. [Read our special report: Basildon Council in crisis, and what it means for you](https://theseax.com/news/basildon-council-takeover/).
 
 ## Full council tonight
 

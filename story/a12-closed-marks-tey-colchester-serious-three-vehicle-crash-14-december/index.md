@@ -2,11 +2,11 @@
 
 **He was treated for serious injuries but died at the scene. Detectives want witnesses and dashcam footage.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Monday 14 December 2026, 23:56. Section: News. Topic: Crash.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Marks Tey, A12, Essex, England. Published: Monday 14 December 2026, 10:17 (UK time). Updated: Tuesday 15 December 2026, 06:42. Section: News. Topic: Crash.
 
 ## Key points
 
-- Northbound stays shut overnight while the damaged road surface is resurfaced
+- Northbound reopened before 6am on Tuesday after overnight resurfacing
 - His family has been told; he has not been named
 - Call 101, use Live Chat or contact Crimestoppers anonymously
 
@@ -24,15 +24,11 @@ Detectives are asking anyone who saw the collision, or has footage including fro
 
 Information can be shared online through the Essex Police website, using its Live Chat service, or by calling 101. People who want to stay anonymous can contact the independent charity Crimestoppers.
 
-## Closed overnight for resurfacing
+## Road reopened
 
-The northbound carriageway between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green) will stay closed overnight.
+The northbound carriageway between junction 25 (A120, Marks Tey) and junction 26 (Eight Ash Green) reopened shortly before 6am on Tuesday 15 December, about 21 hours after the crash.
 
-National Highways said shortly before midnight that resurfacing work had been confirmed to repair the road surface, which was damaged by a fuel spill from the crash.
-
-Earlier, at about 6.40pm, it said police and recovery teams had left the scene. A signed diversion is in place, and National Highways said there were no delays on the approach late on Monday night.
-
-Drivers should check National Highways for the latest before travelling on Tuesday morning.
+National Highways said overnight resurfacing had been needed to repair the road, which was damaged by a fuel spill. It reported no delays on the approach after the road reopened.
 
 ## Morning of disruption
 
