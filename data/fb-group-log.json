@@ -9948,6 +9948,14 @@
    "h": "Essex County Council data hit by breach at one of its suppliers",
    "result": "pending",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 07:41 run; lead ECC supplier data breach 4; County Hall angle; no Seax post pending; composer read The Seax; one draft ('not yet known') corrected to 'has not yet said' before posting; legal check passed x3; pending admin approval"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "essex-county-council-supplier-data-breach-cyber-chief-audit-committee",
+   "t": 1797321389000,
+   "h": "Essex County Council data hit by breach at one of its suppliers",
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 07:41 run; lead ECC supplier data breach 5; ECC area (Uttlesford); no Seax post pending; composer read The Seax; legal check passed x3; live at once"
   }
  ],
  "joins": [
