@@ -9882,8 +9882,8 @@
    "s": "rochford-robbie-ellis-missing-police-appeal-14-december",
    "t": 1797271770009,
    "h": "Rochford police appeal for help to find missing Robbie Ellis",
-   "result": "pending",
-   "note": "Trial 2 Dec; 14 Dec 17:41 run; Rochford missing Robbie Ellis (w7) 5 of 11; Braintree-area link in story (group rule: Gosfield and nearby towns); its A12 post approved at 17:44 so clear; composer read The Seax; police photo preview; legal check passed; shown in my_pending_content (pending approval)"
+   "result": "live",
+   "note": "Trial 2 Dec; 14 Dec 17:41 run; Rochford missing Robbie Ellis (w7) 5 of 11; Braintree-area link in story (group rule: Gosfield and nearby towns); its A12 post approved at 17:44 so clear; composer read The Seax; police photo preview; legal check passed; shown in my_pending_content (pending approval); approved by admin (notification about 09:04 on 15 Dec), now live"
   },
   {
    "g": "coggeshall-essex-4914",
@@ -10100,6 +10100,14 @@
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
    "result": "live",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big; claimant count push 08:45); 15 Dec 08:41 run; claimant count 9; Thurrock figure (5,015, 4.3%, most in Essex); no Seax post pending; composer read The Seax; laptop jobs preview; legal check passed x3; live at once"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "essex-claimant-count-november-2026-council-areas",
+   "t": 1797325885000,
+   "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
+   "result": "pending",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big; claimant count push 08:45); 15 Dec 08:41 run; claimant count 10; Braintree district figure (2,755, up 205); earlier Robbie Ellis post approved 09:04, so no Seax post pending; composer read The Seax; laptop jobs preview; legal check passed x3; submitted to group admins for approval"
   }
  ],
  "joins": [
