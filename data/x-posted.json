@@ -2756,6 +2756,14 @@
    "at": "2026-12-15T13:02:57Z",
    "update": false,
    "buffer": "6b213a82aa2253115b727f27"
+  },
+  {
+   "id": "essex-claimant-count-november-2026-council-areas",
+   "kind": "update",
+   "headline": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
+   "at": "2026-12-15T13:28:08Z",
+   "update": true,
+   "buffer": "6b21406833fce54b3286f511"
   }
  ]
 }
