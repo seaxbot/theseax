@@ -10556,6 +10556,14 @@
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
    "result": "pending",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 13:41 run; CLAIMANT COUNT 37; NEW group added for the 250-a-day rule (3.7k, Hullbridge, Rochford district); first Seax post; rules read first (admin approval, no spam or irrelevant links); composer read The Seax; Rochford figure (1,215, up 30), ONS credited, 'out-of-work benefits' only, no blame; stock jobs picture preview; legal check passed x3; pending admin approval (my_pending_content); clock 13:56:35"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "essex-claimant-count-november-2026-council-areas",
+   "t": 1797343140000,
+   "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 13:41 run; CLAIMANT COUNT 38; NEW group added for the 250-a-day rule (6.7k, Braintree); first Seax post; rules read first; composer read The Seax; Braintree figure (2,755, up 205), 'out-of-work benefits' only, official figures, no blame; stock jobs picture preview; legal check passed x3; live at once (my_posted_content, Published 1); clock 13:59:41"
   }
  ],
  "joins": [
