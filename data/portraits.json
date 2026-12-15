@@ -1,6 +1,19 @@
 [
  {
   "ids": [
+   "basildon-local-plan-deadline-extended-30-april-2027-pennycook-legal-threat"
+  ],
+  "match": "(?!x)x",
+  "name": "The housing minister's letter to Basildon Borough Council, dated 10 December 2026",
+  "plainCaption": "The minister's letter of 10 December. Source: GOV.UK",
+  "wide": "/img/people/basildon-local-plan-pennycook-extension-letter-wide.jpg",
+  "og": "/img/people/basildon-local-plan-pennycook-extension-letter-og.jpg",
+  "creator": "Ministry of Housing, Communities and Local Government",
+  "provider": "GOV.UK",
+  "addedBy": "owner desk, 15 Dec 2026 (rendered from the published letter)"
+ },
+ {
+  "ids": [
    "essex-county-council-amazon-account-former-staff-audit-review-bo-davis"
   ],
   "match": "(?!x)x",
