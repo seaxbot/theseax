@@ -1,56 +1,76 @@
-# Essex claimant count rises 3.7% in a year to more than 39,000 people
+# Essex: 1,400 more people now on out-of-work benefits than a year ago
 
-**Uttlesford and Tendring saw the sharpest rises. The county's increase outpaced the UK as a whole.**
+**Tendring and Uttlesford saw the biggest jumps. Southend was the only part of the county where numbers went down.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 15 December 2026, 08:30 (UK time). Section: News. Topic: Money.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 15 December 2026, 08:25 (UK time). Section: News. Topic: Money.
 
 ## Key points
 
-- Harlow has the highest rate in Essex, at 4.4% of working-age residents
-- Southend-on-Sea is the only area where the figure fell
-- Tendring added 120 claimants in a single month
+- More than 39,000 people across Essex are now claiming
+- Harlow has the highest share of its working-age people claiming
+- Tendring alone added 120 claimants in a single month
 
 ## The story
 
-The number of people claiming unemployment-related benefits across Essex has risen by 1,400 in a year, official figures published on Tuesday show.
+More people across Essex are signing on for out-of-work benefits than a year ago, new official figures show.
 
-There were 39,030 claimants in the county's 14 council areas in November 2026, up from 37,630 in November 2025. That is a rise of 3.7%.
+In November, 39,030 people in the county were claiming benefits because they were out of work or not earning enough. That is 1,400 more than in November 2025.
 
-Across the UK, the number rose by 2.5% over the same period. In the East of England it rose by 3.5%.
+It means the number has gone up by 3.7% in a year. That is faster than the UK as a whole, where it rose by 2.5%.
 
-## What the figures measure
+The figures were published on Tuesday morning by the Office for National Statistics (ONS).
 
-The claimant count is published every month by the Office for National Statistics. It counts people claiming Jobseeker's Allowance, and people on Universal Credit who are required to look for work.
+## Who is counted
 
-That means it includes some people who already have a job but earn too little and must look for more work. It is not the same as the official unemployment rate, which comes from a survey.
+The figures are known as the claimant count. They include people on Jobseeker's Allowance and people on Universal Credit who have to look for work to get it.
 
-The local figures are rounded to the nearest five and are not adjusted for the time of year. The latest month is provisional and can be revised.
+Not everyone counted is jobless. Some have a job but earn so little that they are expected to look for more hours or better pay.
 
-## Where claims rose most
+So the figures are a rough guide to how many people are struggling to find enough work, rather than an exact count of the unemployed.
 
-Uttlesford saw the biggest rise in percentage terms, up 13.6% from 1,030 to 1,170. It still has the lowest rate in Essex, with 2.0% of working-age residents claiming.
+## Where the numbers went up
 
-Tendring had the biggest increase in numbers, up 215 to 3,610. Of that, 120 came in the last month alone. Its rate is now 4.1%.
+Numbers rose in 13 of Essex's 14 council areas over the year.
 
-Braintree was up 205, or 8.0%, and Epping Forest up 180, or 7.3%. Maldon rose by 7.4%, from 940 to 1,010.
+Tendring, which covers Clacton, Frinton, Walton and Harwich, saw the biggest increase in people. It went up by 215 to 3,610.
 
-## Highest rates
+Most of that rise came recently. Tendring added 120 claimants between October and November alone, more than anywhere else in Essex.
 
-Harlow has the highest share of working-age residents claiming, at 4.4%. That is above the UK figure of 3.8%.
+Uttlesford, around Saffron Walden and Great Dunmow, had the sharpest rise in percentage terms. Its number went up from 1,030 to 1,170, a jump of 13.6%.
 
-Thurrock, at 4.3%, Southend-on-Sea, at 4.2%, and Tendring, at 4.1%, are also above the UK rate. Thurrock has the most claimants of any Essex area, at 5,015.
+Even so, Uttlesford still has the lowest share of people claiming in the county. Only 2% of its working-age residents are on these benefits.
 
-Southend-on-Sea is the only part of Essex where the number fell over the year, down 80 to 4,820.
+Braintree was up 205, or 8%, to 2,755. Epping Forest rose by 180 to 2,630, and Maldon by 70 to 1,010.
+
+## Where it is highest
+
+Harlow has the highest share of working-age people claiming in Essex. About 4.4% of residents aged 16 to 64 are on these benefits, or roughly one in 23.
+
+Thurrock, Southend and Tendring are not far behind, all at between 4.1% and 4.3%. All four are above the UK average of 3.8%.
+
+Thurrock has the most claimants of any Essex area in total, with 5,015 people.
+
+## The one place that fell
+
+Southend was the only part of Essex where the number went down. There were 4,820 people claiming in November, 80 fewer than a year earlier.
+
+In Harlow and Thurrock, numbers dipped slightly between October and November, both falling by 50.
 
 ## Area by area
 
-The table shows the number of claimants in each council area in November 2026 and a year earlier, with the change and the share of residents aged 16 to 64 who are claiming.
+The table below shows how many people were claiming in each area in November, compared with a year earlier. The final column shows the share of working-age residents claiming.
 
-## Month on month
+## What the figures do and don't tell us
 
-Between October and November, the Essex total rose by 160. Tendring and Braintree saw the biggest monthly rises, while Thurrock and Harlow each fell by 50.
+The local numbers are rounded to the nearest five, and the latest month is provisional, so it can be revised.
 
-The figures were published alongside the ONS's regional labour market statistics for December 2026.
+They are also not adjusted for the time of year. That means it is fairest to compare November with November, as we have done here.
+
+## If you are looking for work
+
+Jobcentre Plus offices can help with job searching and benefit claims. Free careers advice is available from the National Careers Service on 0800 100 900.
+
+Citizens Advice can help with questions about Universal Credit and what you may be entitled to.
 
 ## Sources
 
