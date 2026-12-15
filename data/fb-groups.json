@@ -5024,6 +5024,27 @@
    ],
    "status": "caution",
    "note": "added for 250-a-day rule (15 Dec 2026, 20:41 run). Already joined (groups/joins). Created October 2025, admin Dean, moderator Rob, no Group by banner, not Essex Live, about 175 posts a month; links are posted there. About: Aveley Community Group for residents to connect and share information; rules: no abuse, harassment, hate or bullying. Shows a welcome pop-up on first visit (closed with X, nothing agreed). Aveley/Thurrock and county stories. First Seax post (school vapes) live at once."
+  },
+  {
+   "id": "1250100512228152",
+   "key": "benfleet-hadleigh-canvey-community",
+   "name": "Benfleet Hadleigh Canvey Community Advice & Info",
+   "members": 17900,
+   "postsMonth": 300,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "benfleet",
+    "hadleigh",
+    "canvey",
+    "thundersley",
+    "castle point"
+   ],
+   "status": "caution",
+   "days": [
+    2
+   ],
+   "note": "added for 250-a-day rule (15 Dec 2026, 20:41 run). Already joined (groups/joins). Created October 2022, 3 admins (Louise and 2 others), no Group by banner, not Essex Live, about 300 posts a month. About: connecting local people with local businesses and each other. Rules: business ads ONLY on Tuesdays (1 per business, repeat offenders banned), be kind, no hate or bullying. Treat Seax posts as business posts: Tuesdays only, one a week. First Seax post (school vapes, Tue 15 Dec) went to Pending with a Participation review asking to agree to the Tuesday-ads rule (NOT answered)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
