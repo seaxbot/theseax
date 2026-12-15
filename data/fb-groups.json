@@ -4727,6 +4727,42 @@
    ],
    "status": "caution",
    "note": "added for 250-a-day rule (15 Dec 2026, 18:41 run). Already joined (groups/joins). Created June 2017; admins: the group's own admin account and Jessica, moderator Kieran; no Group by banner, not Essex Live; about 1,800 posts a month. About: 'for everyone who has connections to Loughton Essex and surrounding areas! Advertise, Share News, Ask for Recommendations.' Rules: be kind, no hate or bullying, businesses must be reliable. Parents, schools, family and Loughton/Epping Forest stories. First Seax post (school vapes) held for admin approval."
+  },
+  {
+   "id": "1672688039556191",
+   "key": "halstead-mummies",
+   "name": "Halstead Mummies",
+   "members": 1544,
+   "postsMonth": 303,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "halstead"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 18:41 run). Already joined (groups/joins). Created August 2020, admin Tracie, no Group by banner, not Essex Live, about 300 posts a month. About: 'A group for mums local to Halstead'. Rules: be kind, no hate or bullying, no promotions/spam/irrelevant links, privacy. Family, schools and child-safety stories only, never adverts. First Seax post (school vapes) live at once."
+  },
+  {
+   "id": "essextraffic",
+   "key": "essex-traffic-travel-info",
+   "name": "Essex Traffic & Travel Information UK",
+   "members": 2236,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [],
+   "status": "hold",
+   "note": "Vetted 15 Dec 2026 (18:41 run): already joined; admins include Harwich Standard and 11 others; About: share traffic and travel updates or anything that affects our roads. HOLD: shows 3 Seax posts Pending admin approval; about 6 posts a month. Roads and travel stories only once the pending clears."
+  },
+  {
+   "id": "NoLTChere",
+   "key": "thames-crossing-action-group",
+   "name": "Thames Crossing Action Group",
+   "members": 9906,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "Vetted 15 Dec 2026 (18:41 run): campaign group against the Lower Thames Crossing; rule 6 says members join with personal accounts only, not accounts that promote companies or groups, so no posts as The Seax Page. Also politics-free zone, LTC posts only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
