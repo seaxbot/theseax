@@ -2,13 +2,13 @@
 
 **The council's cyber security chief told councillors on Monday it had been notified that morning. She gave no details.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, County Hall, Essex, England. Published: Tuesday 15 December 2026, 06:35 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, County Hall, Essex, England. Published: Tuesday 15 December 2026, 06:35 (UK time). Updated: Tuesday 15 December 2026, 06:40. Section: News. Topic: Politics.
 
 ## Key points
 
 - The supplier and the type of data have not been named
 - An internal audit gave "limited assurance" on how the council manages supplier cyber risk
-- Councillors went into private session to ask questions
+- Councillors went into private session to ask further questions
 
 ## The story
 
@@ -16,7 +16,7 @@ Essex County Council has been told that one of its suppliers has suffered a secu
 
 Mary Umoh, the council's assistant director for cyber security, revealed it at a meeting of its Audit, Governance and Standards Committee on Monday 14 December.
 
-The Seax has asked Essex County Council which supplier was involved, what data was affected, how many people could be affected and whether residents need to take any action.
+"We've just been notified this morning of one of our supply chains again that has been breached and it's affected our data," she told councillors. "We've not had time to really go into that."
 
 ## Sources
 
