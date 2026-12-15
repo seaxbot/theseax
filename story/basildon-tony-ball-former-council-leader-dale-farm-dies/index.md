@@ -20,6 +20,7 @@ He later returned as an Essex County Council member and held the education portf
 
 - [BBC News](https://www.bbc.co.uk/news/articles/c6y49exwk1y9o)
 - [Yahoo News (BBC copy)](https://www.yahoo.com/news/world/articles/councillor-led-dale-farm-evictions-143917147.html)
+- [Essex County Council](https://www.essex.gov.uk/news/2026/tributes-paid-former-essex-county-councillor-tony-ball)
 
 ---
 Story page: https://theseax.com/story/basildon-tony-ball-former-council-leader-dale-farm-dies/
