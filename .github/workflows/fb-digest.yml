@@ -37,6 +37,12 @@ jobs:
       - run: python3 -u tools/fbdigest.py --slot "${{ github.event.inputs.slot || 'auto' }}"
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      # Owner-requested single-story Page posts (data/social-push.json) go out on the first run after their 'after' time
+      # (owner, 15 Dec 2026: "Go big on Facebook posts today"). Each message is posted once.
+      - if: ${{ !github.event.inputs.slot || github.event.inputs.slot == 'auto' }}
+        run: python3 -u tools/fbdigest.py --slot push
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
       - name: Save what was posted
         run: |
           git config user.name "The Seax policy"
