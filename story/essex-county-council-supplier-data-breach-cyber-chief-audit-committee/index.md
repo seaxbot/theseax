@@ -16,7 +16,7 @@ Essex County Council has been told that one of its suppliers has suffered a secu
 
 Mary Umoh, the council's assistant director for cyber security, revealed it at a meeting of its Audit, Governance and Standards Committee on Monday 14 December.
 
-"We've just been notified this morning of one of our supply chains again that has been breached and it's affected our data," she told councillors. "We've not had time to really go into that."
+The Seax has asked Essex County Council which supplier was involved, what data was affected, how many people could be affected and whether residents need to take any action.
 
 ## Sources
 
