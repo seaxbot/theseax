@@ -553,6 +553,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "chelmsford-moulsham-street-e-scooters-police-mp-warning": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-15T12:10:05Z",
+  "road": "Moulsham Street",
+  "sig": "[[\"Moulsham Street\"], \"Chelmsford\", null]",
+  "src": "/img/maps/chelmsford-moulsham-street-e-scooters-police-mp-warning.svg",
+  "town": "Chelmsford",
+  "w": 1200
+ },
  "chelmsford-mp-pauls-law-dysphagia-training-birch-care-home": {
   "none": "no road named",
   "sig": "[[], \"Birch\", null]"
@@ -1231,6 +1242,10 @@
   "sig": "[[], null, null]"
  },
  "essex-road-deaths-2025-highest-since-2016-analysis": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
+ "essex-school-vapes-etomidate-spice-police-tests": {
   "none": "no road named",
   "sig": "[[], null, null]"
  },
@@ -2000,6 +2015,10 @@
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
  "southend-operation-limit-18-of-20-arrests-drug-driving": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
+ },
+ "southend-operation-limit-21-arrests-drug-supply-suspect": {
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
  },
