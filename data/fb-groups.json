@@ -4836,6 +4836,22 @@
    "match": [],
    "status": "caution",
    "note": "added for 250-a-day rule (15 Dec 2026, 18:41 run). Already joined (groups/joins). Created January 2015, admin Mark, no Group by banner, not Essex Live, about 400 posts a month. About: for parents in Essex to discuss and share, for parents, kids and businesses in Essex that involve children. No written rules shown. Family, schools and child-safety stories only. First Seax post (school vapes) live at once."
+  },
+  {
+   "id": "GreatNotley",
+   "key": "great-notley-braintree",
+   "name": "Great Notley (including White Court), Braintree",
+   "members": 34400,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "great notley",
+    "braintree",
+    "white court"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 19:41 run). Already joined (groups/joins). About: chat to neighbours, share ideas, recommend local businesses, keep everyone up to date with what's happening in Great Notley. Rules: be kind, no hate, privacy, no promotions or advertising unless a community event or location in Great Notley; only approved advertisers may advertise. Braintree-district stories only. First Seax post (claimant count, Braintree figure) went to Pending with a Participation review (questions NOT answered).",
+   "approval": "admin"
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
