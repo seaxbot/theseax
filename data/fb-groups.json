@@ -4447,6 +4447,22 @@
    ],
    "status": "off",
    "note": "Vetted 15 Dec 2026 (14:41 run) for the 250-a-day rule: already joined, admins Emma and Jayleigh, no Group by banner, not Essex Live, about 35 posts a day; Facebook's standard rules (no promotions, spam or irrelevant links). OFF: the first Seax post (Epping S106, 14:53) was declined within seconds, so the group auto-declines Seax links. Do not retry."
+  },
+  {
+   "id": "1540649216741004",
+   "key": "mersea-locals-1004",
+   "name": "mersea locals",
+   "members": 669,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "mersea",
+    "west mersea",
+    "east mersea",
+    "colchester"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 14:41 run). Already joined (groups/joins). Created September 2023, admin Hazel, no Group by banner, not Essex Live, about 160 posts a month, no written rules or About text. First Seax post (claimant count, Colchester figure) live at once."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
