@@ -4034,6 +4034,37 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2015, admins Alison and Tracey, about 16 posts a day, no Group by banner, not Essex Live. About: advertise events happening (local). Rules: Facebook's standard ones (no promotions, spam or irrelevant links; be kind; no hate). Brightlingsea or Tendring stories only."
+  },
+  {
+   "id": "246011020723082",
+   "key": "takeley-and-canfield-matters-3082",
+   "name": "Takeley and Canfield Matters - Improved",
+   "members": 4000,
+   "postsMonth": 630,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "takeley",
+    "great canfield",
+    "little canfield",
+    "stansted",
+    "uttlesford",
+    "dunmow"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2021, admin Roderick, about 21 posts a day, no Group by banner, not Essex Live. About: for everyone living in the Takeley and Canfield area. One rule: use common sense, keep it friendly. Takeley, Stansted or Uttlesford stories only."
+  },
+  {
+   "id": "3968226903251782",
+   "key": "buckhurst-hill-chigwell-loughton-viera",
+   "name": "Buckhurst Hill*Chigwell*Loughton*Woodford*Epping*Chingford*Romford",
+   "members": 5500,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 15 Dec 2026 (12:41 run), NOT for posting: Group by Viera Aesthetics, a business networking group mostly outside Essex; professional businesses Mondays only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
