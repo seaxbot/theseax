@@ -16,8 +16,8 @@ jobs:
       - run: |
           mkdir -p img/people/src/nh-ltc
           i=0
-          for u in "https://nationalhighways.co.uk/media/5mzmleg0/ltc-what-is-ltc-banner.jpg?width=1600" "https://nationalhighways.co.uk/media/fs0l05cw/ltc-why-need-ltc-banner.jpg?width=1600" "https://nationalhighways.co.uk/media/jlsbibot/ltc-benefits-09.jpg?width=1600" "https://nationalhighways.co.uk/media/c5xb4nzm/img_6258.jpg?width=1600" "https://nationalhighways.co.uk/media/f1dma4wg/mardyke-valley.jpg?width=1600" "https://nationalhighways.co.uk/media/2xmnmbov/04_2017_137.jpg?width=1600"; do
-            i=$((i+1)); curl -sSfL -A "TheSeaxPhotoDesk/1.0 (+https://theseax.com/about/)" -o "img/people/src/nh-ltc/$i.jpg" "$u" || echo "fail $u"
+          for u in "https://nationalhighways.co.uk/media/5mzmleg0/ltc-what-is-ltc-banner.jpg" "https://nationalhighways.co.uk/media/fs0l05cw/ltc-why-need-ltc-banner.jpg" "https://nationalhighways.co.uk/media/jlsbibot/ltc-benefits-09.jpg" "https://nationalhighways.co.uk/media/c5xb4nzm/img_6258.jpg" "https://nationalhighways.co.uk/media/f1dma4wg/mardyke-valley.jpg" "https://nationalhighways.co.uk/media/2xmnmbov/04_2017_137.jpg" "https://nationalhighways.co.uk/media/5mzmleg0/ltc-what-is-ltc-banner.jpg?width=600&height=400&v=1da6ee8ff9565e0&hmac=7f8b06b53ebc1bc7b03f827abcfc62ed570dcab1bcebc79e616cd7163159118c" "https://nationalhighways.co.uk/media/c5xb4nzm/img_6258.jpg?width=600&height=400&v=1dd7c237a38df30&hmac=92c2798ea38ffb197b2ab272463186249d087106f8ba71b565b21c2b2e07cf89"; do
+            i=$((i+1)); curl -sSfL -A "Mozilla/5.0 (compatible; TheSeaxPhotoDesk/1.0; +https://theseax.com/about/)" -o "img/people/src/nh-ltc/$i.jpg" "$u" || { echo "fail $u"; rm -f "img/people/src/nh-ltc/$i.jpg"; }
           done
           ls -la img/people/src/nh-ltc
           git config user.name "The Seax photo desk"; git config user.email "seaxbot@users.noreply.github.com"
