@@ -2139,8 +2139,15 @@
   "w": 1200
  },
  "southend-united-fossetts-training-ground-community-hub-planning-application-rochford": {
-  "none": "no road named",
-  "sig": "[[], \"Southend\", null]"
+  "after": 2,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-15T13:04:05Z",
+  "road": "Sutton Road",
+  "sig": "[[\"Sutton Road\"], \"Southend\", null]",
+  "src": "/img/maps/southend-united-fossetts-training-ground-community-hub-planning-application-rochford.svg",
+  "town": "Southend",
+  "w": 1200
  },
  "southend-united-frankie-banks-freedom-of-the-city": {
   "none": "no road named",
