@@ -3970,6 +3970,32 @@
    "status": "caution",
    "perWeek": 3,
    "note": "added for 250-a-day rule (10 Dec 2026, 9 Dec 23:41 run). Already joined. No About text or written rules seen; admin Craig; created March 2024; no Group by banner."
+  },
+  {
+   "id": "chelmsford.community.group",
+   "key": "chelmsford-community-group-ccg",
+   "name": "Chelmsford Community Group",
+   "members": 64300,
+   "postsMonth": 2326,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "springfield",
+    "great baddow",
+    "writtle",
+    "broomfield",
+    "galleywood",
+    "moulsham",
+    "beaulieu"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "days": [
+    1,
+    2
+   ],
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2011, admin Jack, about 218 posts a day, no Group by banner, not Essex Live. About: information and details for Chelmsford residents. Rules: business posts Monday and Tuesday only, once every 24 hours; jobs must show wage; crime/ASB posts need a police reference number (so no crime stories here); no MLM, no animal sales."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",

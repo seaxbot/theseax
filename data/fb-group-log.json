@@ -10442,16 +10442,16 @@
    "s": "essex-school-vapes-etomidate-spice-police-tests",
    "t": 1797338700000,
    "h": "Essex police tests find rare anaesthetic in vape seized at school",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; School vapes 2; its 2nd Seax post today; no Seax post pending before (checked 12:44); composer read The Seax; vapes picture preview; no school or pupil identified; legal check passed x3; PACING SLIP: only about 1 minute after the City of Southend post (clock read but gap not compared); pending admin approval (my_pending_content)"
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; School vapes 2; its 2nd Seax post today; no Seax post pending before (checked 12:44); composer read The Seax; vapes picture preview; no school or pupil identified; legal check passed x3; PACING SLIP: only about 1 minute after the City of Southend post (clock read but gap not compared); pending admin approval (my_pending_content); admin approved (notification seen 13:06)"
   },
   {
    "g": "chelmsford-community-uk-3645",
    "s": "essex-school-vapes-etomidate-spice-police-tests",
    "t": 1797338820000,
    "h": "Essex police tests find rare anaesthetic in vape seized at school",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; School vapes 3; its 3rd Seax post today; no Seax post pending before (checked 12:44); composer read The Seax; vapes picture preview; no school or pupil identified; legal check passed x3; PACING SLIP: about 2.5 minutes after Our Southend (clock gate timed out); pending admin approval (my_pending_content)"
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; School vapes 3; its 3rd Seax post today; no Seax post pending before (checked 12:44); composer read The Seax; vapes picture preview; no school or pupil identified; legal check passed x3; PACING SLIP: about 2.5 minutes after Our Southend (clock gate timed out); pending admin approval (my_pending_content); admin approved (notification seen 13:06)"
   },
   {
    "g": "our-thurrock-community-1282",
@@ -10484,6 +10484,14 @@
    "h": "Essex police tests find rare anaesthetic in vape seized at school",
    "result": "pending",
    "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; School vapes 6; non-political police story (group bans politics); its 2nd Seax post today; no Seax post pending (checked 12:59); newest group post not ours; composer read The Seax; vapes picture preview; no school or pupil identified; legal check passed x3; pending admin approval (my_pending_content)"
+  },
+  {
+   "g": "chelmsford-community-group-ccg",
+   "s": "essex-county-council-supplier-data-breach-cyber-chief-audit-committee",
+   "t": 1797339840000,
+   "h": "Essex County Council data hit by breach at one of its suppliers",
+   "result": "pending",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; ECC SUPPLIER BREACH 17 (the lead); NEW group added for the 250-a-day rule (64.3k, Chelmsford); first Seax post; Tuesday is an allowed business-post day under its rules; rules read first; composer read The Seax; County Hall picture preview; 'affected our data' quoted, supplier and data not named, never said residents' data was taken; draft 'County Hall committee' changed to 'council committee' before posting; legal check passed x3; pending admin approval (my_pending_content)"
   }
  ],
  "joins": [
