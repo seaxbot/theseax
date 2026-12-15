@@ -1,5 +1,6 @@
 name: One-off fetch picture
-# Downloads one official picture the owner asked for into the repo (shell in the Claude session cannot reach council sites).
+# Downloads release pictures the owner asked for into the repo (shell in the Claude session cannot reach the source sites).
+# 15 Dec 2026 17:59: owner approved fetching the Pressat Christmas filler pictures ("get pics from the source").
 on:
   push:
     branches: [main]
@@ -13,7 +14,10 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
       - run: |
-          mkdir -p img/people/src
-          curl -sSfL -A "TheSeaxPhotoDesk/1.0 (+https://theseax.com/about/)" -o img/people/src/thurrock-leader-richard-bingley.jpg "https://democracy.thurrock.gov.uk/UserData/2/2/3/Info00002322/bigpic.jpg"
+          mkdir -p img/people/src/pressat
+          for f in 52bd200011efe20c2853401883b4032b.JPG fdebcc4f8041cf4179ed561d17f3494e.JPG 6143fa8c44ebd7ecedc972b43ee0e638.JPG 6ee17a2add8c51446f7c4b6da79415fa.jpg 7bbb1a8a880fc2fc646e16d9bd548019.jpg 000ee5f478fd499cad171f26c2b19d5b.JPG d2b1ae2e514834e48999c5a3bb6abe6b.jpg e476c3111ca874bd28645ff2e5d8fb25.jpeg bba11bfd18c8f9dd60ebcc6b984348c9.jpeg 846cdc353c3ca286314b8bf90820ec9d.jpeg 480c6084ddd4ff42a06ad006f98c7887.jpeg; do
+            curl -sSfL -A "TheSeaxPhotoDesk/1.0 (+https://theseax.com/about/)" -o "img/people/src/pressat/$f" "https://pressat.co.uk/media/uploads/$f" || echo "fail $f"
+          done
+          ls -la img/people/src/pressat
           git config user.name "The Seax photo desk"; git config user.email "seaxbot@users.noreply.github.com"
-          git add img/people/src && git commit -qm "Owner's picture: Cllr Richard Bingley (Thurrock Council)" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git add img/people/src && git commit -qm "Owner's pictures: Pressat Christmas fillers" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
