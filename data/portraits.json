@@ -1,6 +1,20 @@
 [
  {
   "ids": [
+   "lower-thames-crossing-highways-financing-bill-passes-commons-tolls-14-december"
+  ],
+  "match": "(?!x)x",
+  "name": "An artist's impression of the Lower Thames Crossing tunnel entrance, with the Thames beyond",
+  "label": "Picture: National Highways",
+  "plainCaption": "An artist's impression of the Lower Thames Crossing tunnel entrance, with the Thames beyond. Picture: National Highways",
+  "wide": "/img/people/lower-thames-crossing-tunnel-portal-render-wide.jpg",
+  "og": "/img/people/lower-thames-crossing-tunnel-portal-render-og.jpg",
+  "creator": "National Highways",
+  "provider": "National Highways (nationalhighways.co.uk Lower Thames Crossing page)",
+  "addedBy": "owner, 15 Dec 2026 18:06 (use this site to find picture); fetched with owner approval 18:19"
+ },
+ {
+  "ids": [
    "christmas-rescued-bears-bruno-bella-first-christmas-sanctuary"
   ],
   "match": "(?!x)x",
