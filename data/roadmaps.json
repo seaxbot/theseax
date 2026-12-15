@@ -1539,6 +1539,17 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-under-18s-nights-return-playhouse-february-2027": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-15T12:37:07Z",
+  "road": "Market Square",
+  "sig": "[[\"Market Square\"], \"Harlow\", null]",
+  "src": "/img/maps/harlow-under-18s-nights-return-playhouse-february-2027.svg",
+  "town": "Harlow",
+  "w": 1200
+ },
  "harwich-port-cocaine-network-boss-bradley-stainer-jailed-18-years": {
   "none": "no road named",
   "sig": "[[], \"Harwich\", null]"
