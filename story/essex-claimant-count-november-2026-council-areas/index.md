@@ -1,6 +1,6 @@
-# Essex claimant count rises to 39,000 with Tendring and Uttlesford up most
+# Essex claimant count rises 3.7% in a year to more than 39,000 people
 
-**1,400 more people were claiming in November than a year earlier. The county's rise outpaced the UK as a whole.**
+**Uttlesford and Tendring saw the sharpest rises. The county's increase outpaced the UK as a whole.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 15 December 2026, 08:30 (UK time). Section: News. Topic: Money.
 
