@@ -1,8 +1,8 @@
-# Ongar police chase rider died in road traffic collision, coroner rules
+# Ongar crash: Paul Hardcastle's son died in road collision, coroner rules
 
-**Paul Hardcastle's son was more than three times the drink-drive limit, an inquest heard. He died after a police chase near Ongar.**
+**He was more than three times the drink-drive limit when his motorbike hit a van during a police chase.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Tuesday 15 December 2026, 07:52 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Ongar, Essex, England. Published: Tuesday 15 December 2026, 07:52 (UK time). Updated: Tuesday 15 December 2026, 08:15. Section: News. Topic: Court.
 
 ## Key points
 
