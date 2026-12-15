@@ -4120,6 +4120,36 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). About: for the people of Rayleigh and surrounding areas to chat, get help, look for a business; no rules listed; about 18 posts a day. A Seax post has been Pending admin approval since about 9 Dec (still pending 15 Dec 13:12): skip until it clears."
+  },
+  {
+   "id": "948313565548206",
+   "key": "south-ockendon-news-8206",
+   "name": "South Ockendon News !",
+   "members": 16300,
+   "postsMonth": 270,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "south ockendon",
+    "ockendon",
+    "aveley",
+    "thurrock",
+    "belhus"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). About: South Ockendon News, report anything going on in and around South Ockendon to keep others aware; about 9 posts a day; no Group by banner, not Essex Live. Rules: no hate speech or bullying, be kind. Ockendon or Thurrock stories."
+  },
+  {
+   "id": "883942794981327",
+   "key": "ockendon-aveley-wildlife-1327",
+   "name": "ockendon, Aveley, chadwell &tilbury and grays wildlife group",
+   "members": 47,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 15 Dec 2026: wildlife interest group, 47 members, an old Seax post still Pending; not a news group."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
