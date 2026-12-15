@@ -950,8 +950,15 @@
   "sig": "[[], \"Epping\", null]"
  },
  "epping-forest-council-springwood-grove-45-homes-qualis-19-8m-loan-security-shortfall": {
-  "none": "no road called Springwood Grove near Epping",
-  "sig": "[[\"Springwood Grove\"], \"Epping\", null]"
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-15T00:28:29Z",
+  "road": "High Street",
+  "sig": "[[\"Springwood Grove\", \"High Street\"], \"Epping\", null]",
+  "src": "/img/maps/epping-forest-council-springwood-grove-45-homes-qualis-19-8m-loan-security-shortfall.svg",
+  "town": "Epping",
+  "w": 1200
  },
  "epping-forest-council-statement-asylum-private-rented-homes-objections": {
   "none": "no road named",
