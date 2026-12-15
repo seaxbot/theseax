@@ -4575,6 +4575,52 @@
    ],
    "status": "hold",
    "note": "Vetted 15 Dec 2026 (14:41 run): already joined, admins Danny and 4 others, no Group by banner, not Essex Live, about 179 posts a month, no written rules. HOLD: no post box for the Page (admin posts only, it seems)."
+  },
+  {
+   "id": "210956752256966",
+   "key": "little-thurrock-news-6966",
+   "name": "Little Thurrock News",
+   "members": 4000,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "little thurrock",
+    "grays",
+    "thurrock"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 15:41 run). Already joined (groups/joins). Admin Vincent, no Group by banner, not Essex Live, about 1,070 posts a month. About: an additional page supporting the Little Thurrock Community Forum (same audience as little-thurrock-community-fo-2316), so never give it a story the Forum already has the same day. Rules: be kind, no hate, privacy; posts promoting a political view 'may' be removed; multiple posts on the same subject may be removed. Not posted yet."
+  },
+  {
+   "id": "876506918849291",
+   "key": "strictly-burnham-on-crouch-9291",
+   "name": "Strictly Burnham on Crouch",
+   "members": 1700,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "burnham-on-crouch",
+    "burnham on crouch",
+    "burnham"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 15:41 run). Already joined (groups/joins). Created July 2026, admin IamthePower, 3 moderators, no Group by banner, not Essex Live, about 80 posts a month. About: 'Strictly Burnham on Crouch', for people who live or have a business in Burnham; only rule: no negativity about other residents or businesses; 'quality posts' preferred. Only stories that name Burnham-on-Crouch; not county stories (Burnham already has four other Seax groups). Not posted yet."
+  },
+  {
+   "id": "171456093052564",
+   "key": "real-stanford-le-hope-2564",
+   "name": "The Real Stanford Le Hope Say it as it is",
+   "members": 348,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "stanford-le-hope",
+    "stanford le hope",
+    "corringham",
+    "thurrock"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (15 Dec 2026, 15:41 run). Already joined (groups/joins). Created October 2013, admin Mark, no Group by banner, not Essex Live, about 49 posts a month. About: free speech within and around Stanford-le-Hope, 'this site can be seen by minors'; no written rules. First Seax post (claimant count, Thurrock figure) live at once."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
