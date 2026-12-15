@@ -1,8 +1,8 @@
 # Braintree Town in turmoil as manager Steve Pitt quits for rivals
 
-**Reports suggest he will be the new Maidenhead United boss. It comes days after he spoke of an "unbreakable bond" with his players.**
+**Reports suggest he will be Maidenhead United's new boss. He follows the chairman and vice chairman out, days after hailing an "unbreakable bond" with players.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Tuesday 15 December 2026, 00:13. Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Cressing Road, Essex, England. Published: Monday 14 December 2026, 23:08 (UK time). Updated: Tuesday 15 December 2026, 00:15. Section: News. Topic: Football.
 
 ## Key points
 
