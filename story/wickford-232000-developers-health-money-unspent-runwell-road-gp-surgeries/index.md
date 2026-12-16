@@ -2,7 +2,7 @@
 
 **The money from new homes on Runwell Road has to be used by 2035. Two Wickford GP practices are under pressure, the council says.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wickford, Essex, England. Published: Wednesday 16 December 2026, 08:30 (UK time). Section: Courts. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wickford, Essex, England. Published: Wednesday 16 December 2026, 07:48 (UK time). Section: News. Topic: Health.
 
 ## Key points
 

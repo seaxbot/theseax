@@ -2,7 +2,7 @@
 
 **Tendring councillors voted three to one for the plant next to Crown Quarry. It can run up to 100 nights a year.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Ardleigh, Essex, England. Published: Wednesday 16 December 2026, 08:30 (UK time). Section: Courts. Topic: Planning.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Ardleigh, Essex, England. Published: Wednesday 16 December 2026, 07:48 (UK time). Section: News. Topic: Planning.
 
 ## Key points
 

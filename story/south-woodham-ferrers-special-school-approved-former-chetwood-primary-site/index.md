@@ -2,7 +2,7 @@
 
 **The school for 102 secondary-age pupils will replace a primary school building empty since 2009. Neighbours worry about traffic.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: South Woodham Ferrers, Essex, England. Published: Wednesday 16 December 2026, 08:30 (UK time). Section: Courts. Topic: Education.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: South Woodham Ferrers, Essex, England. Published: Wednesday 16 December 2026, 07:48 (UK time). Section: News. Topic: Education.
 
 ## Key points
 

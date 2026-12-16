@@ -2,7 +2,7 @@
 
 **Cllr Andy Barnes told residents "it's not good enough" as councillors voted 23 to 11 to work with the commissioners.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 16 December 2026, 08:30 (UK time). Section: Courts. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 16 December 2026, 07:48 (UK time). Section: News. Topic: Politics.
 
 ## Key points
 
