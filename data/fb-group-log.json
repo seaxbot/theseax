@@ -11026,8 +11026,8 @@
    "s": "essex-claimant-count-november-2026-council-areas",
    "t": 1797364335000,
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 19:41 run; composer read The Seax; legal check passed x3; CLAIMANT COUNT; Braintree figure (2,755, +205); 'out-of-work benefits', ONS credited, no blame; NEW group added for the 250-a-day rule (Great Notley (including White Court), Braintree, 34.4k); in Pending; Facebook showed a Participation review asking how we are connected to Great Notley: NOT answered, closed; Post clicked about 19:52:15"
+   "result": "declined",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 19:41 run; composer read The Seax; legal check passed x3; CLAIMANT COUNT; Braintree figure (2,755, +205); 'out-of-work benefits', ONS credited, no blame; NEW group added for the 250-a-day rule (Great Notley (including White Court), Braintree, 34.4k); in Pending; Facebook showed a Participation review asking how we are connected to Great Notley: NOT answered, closed; Post clicked about 19:52:15; 16 Dec 12:45: my_pending_content empty and Declined shows 2 posts, none published: declined"
   },
   {
    "g": "maldon-residents-group",
@@ -11090,8 +11090,8 @@
    "s": "epping-forest-section-106-6-49m-held-228000-spent-infrastructure-funding-statement",
    "t": 1797367889000,
    "h": "Epping Forest council holds £6.49m from developers but spent £228,000",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 20:41 run; composer read The Seax; legal check passed x3; EPPING S106 (w6, Epping Forest); figures from the council's statement, Loughton angle (Epping Forest College site receipt); no comment on councillors; sister group Loughton Mums & Dads and Everyone does not have this story; its 2nd Seax post today; 'submitted to group admins for approval'"
+   "result": "live",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 20:41 run; composer read The Seax; legal check passed x3; EPPING S106 (w6, Epping Forest); figures from the council's statement, Loughton angle (Epping Forest College site receipt); no comment on councillors; sister group Loughton Mums & Dads and Everyone does not have this story; its 2nd Seax post today; 'submitted to group admins for approval'; 16 Dec 12:46: no longer in my_pending_content, not declined or removed, Published shows 2 posts: approved, logged live"
   },
   {
    "g": "maldon-juicy-gossip",
@@ -11948,6 +11948,14 @@
    "h": "Chelmsford police to launch e-scooter crackdown in new year",
    "result": "live",
    "note": "Owner push 16 Dec (scheduled 11:41 run); police facts only (parents asked not to buy them, private land only, three or four seized a week); no rider identified; group's 2nd Seax post today; composer read The Seax; legal check passed x3; police picture; live, showed 'Just now' in the group feed"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "essex-rents-house-prices-november-2026-thurrock-epping-forest-council-areas",
+   "t": 1797425280000,
+   "h": "Thurrock rents rise fastest in Essex, up 5.5% in a year",
+   "result": "pending",
+   "note": "Owner push 16 Dec (scheduled 12:41 run); Epping Forest figure (dearest, £1,849, up about 4.6%); composer read The Seax; legal check passed x3 (ONS figures only); housing picture; 'submitted to group admins', logged pending"
   }
  ],
  "joins": [
