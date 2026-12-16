@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 ## Key points
 
-- The hearing is in Court Room 2 at Essex Coroner's Court, from 10am each day.
+- Hearings start at 10am each day at Essex Coroner's Court in Chelmsford.
 - Ambulance chiefs say they told every UK ambulance service about the coroner's concern while the review goes on.
 - Revised guidance needs approval from two national ambulance bodies before it is released.
 
