@@ -5680,8 +5680,8 @@
     "hawkwell",
     "rochford"
    ],
-   "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Created May 2017, admins Julie and Michael; About: community group for residents of Hockley and Hawkwell, run by Rochford District Residents. Rules: residents of Hockley and Hawkwell; no advertising (free items allowed); no blank profiles; no anonymous posts. No Group by banner, not Essex Live. Rochford-district public-interest news only, sparingly (one a day at most)."
+   "status": "off",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Created May 2017, admins Julie and Michael; About: community group for residents of Hockley and Hawkwell, run by Rochford District Residents. Rules: residents of Hockley and Hawkwell; no advertising (free items allowed); no blank profiles; no anonymous posts. No Group by banner, not Essex Live. Rochford-district public-interest news only, sparingly (one a day at most). SET OFF the same run: the 15 Dec 13:41 run had already vetted it off (residents only, run by a local party) in ops/fbgroups.md; one rents post went in at 20:47 before that note was found (live). No more posts."
   },
   {
    "id": "720508442046571",
@@ -5749,8 +5749,8 @@
    "match": [
     "hullbridge"
    ],
-   "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Admins Danielle and Joe, no Group by banner, not Essex Live. About: POSITIVE news about what's happening in Hullbridge, community events, thank yous, offers of help. Rules: be kind and positive; community advertising allowed, no repeated or irrelevant links; stay on topic (posts not about Hullbridge may be removed). Only upbeat stories that name Hullbridge; never county or district stories. Not posted yet."
+   "status": "off",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Admins Danielle and Joe, no Group by banner, not Essex Live. About: POSITIVE news about what's happening in Hullbridge, community events, thank yous, offers of help. Rules: be kind and positive; community advertising allowed, no repeated or irrelevant links; stay on topic (posts not about Hullbridge may be removed). Only upbeat stories that name Hullbridge; never county or district stories. Not posted yet. SET OFF: matches the 15 Dec 13:41 run's verdict (positive Hullbridge-only)."
   },
   {
    "id": "hockleyandhawkwellcoronavirus",
@@ -5833,7 +5833,7 @@
     "swf"
    ],
    "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. No admin named, no Group by banner, not Essex Live, no written rules; About: 'feel free to discuss what you like just be kind!'. Small (92 members). SWF and Chelmsford-district stories."
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. No admin named, no Group by banner, not Essex Live, no written rules; About: 'feel free to discuss what you like just be kind!'. Small (92 members). SWF and Chelmsford-district stories. (The 15 Dec 13:41 run listed it among tiny groups not added; added now because it is active, 25 posts a month, with no rules against news links.)"
   },
   {
    "id": "wivenhoe",
@@ -5846,8 +5846,8 @@
    "match": [
     "wivenhoe"
    ],
-   "status": "caution",
-   "note": "vetted 16 Dec 2026, 20:41 run: Already joined. Admins Wivenhoe Town Regatta 2026 and Wiv. Rules: information not argument; advertising only for Wivenhoe-based people, businesses, events and groups, at most one a calendar month; members must have joined a month before posting; no posts used to build audiences; all posts approved by moderators. Only a story squarely about Wivenhoe, at most one a month; probably declined. Not posted yet."
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: Already joined. Admins Wivenhoe Town Regatta 2026 and Wiv. Rules: information not argument; advertising only for Wivenhoe-based people, businesses, events and groups, at most one a calendar month; members must have joined a month before posting; no posts used to build audiences; all posts approved by moderators. Only a story squarely about Wivenhoe, at most one a month; probably declined. Not posted yet. SET OFF: matches the 15 Dec 13:41 run's verdict (advertising only for Wivenhoe-based, one a month)."
   },
   {
    "id": "122187653713",
@@ -5913,6 +5913,91 @@
    ],
    "status": "off",
    "note": "vetted 16 Dec 2026, 20:41 run: a lost-friends group; rule bans self-promotion and irrelevant links."
+  },
+  {
+   "id": "1563360290377353",
+   "key": "radwinter-saffron-walden-7353",
+   "name": "Radwinter - Saffron Walden Essex",
+   "members": 3588,
+   "postsMonth": 696,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "radwinter",
+    "saffron walden",
+    "uttlesford",
+    "stansted"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Admins Nicola and Julie, no Group by banner, not Essex Live. About: village 5 miles east of Saffron Walden, 'post anything you wish'. Rules: no spam, only post things beneficial to members, business/promotional posts limited; be kind; no hate. Uttlesford stories, sparingly."
+  },
+  {
+   "id": "littleclactonandweeley",
+   "key": "little-clacton-weeley-community-news",
+   "name": "Little Clacton, Weeley Heath & Weeley Community News",
+   "members": 13264,
+   "postsMonth": 513,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "little clacton",
+    "weeley"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Group by the Little Clacton, Weeley Heath and Weeley Page (community, not a news outlet, not Essex Live). About: local GOOD news; no persistent advertising, no negativity. Only upbeat stories that name Little Clacton or Weeley; nothing negative. Not posted yet."
+  },
+  {
+   "id": "406883244153253",
+   "key": "waltham-abbey-waltham-cross-3253",
+   "name": "Waltham Abbey Waltham Cross",
+   "members": 457,
+   "postsMonth": 221,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "waltham abbey",
+    "epping forest"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Admin Edyta, no About text, no written rules, no Group by banner, not Essex Live. Waltham Abbey and Epping Forest stories."
+  },
+  {
+   "id": "542803182420186",
+   "key": "loughton-community-group-0186",
+   "name": "Loughton Community Group",
+   "members": 35933,
+   "postsMonth": 388,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "loughton"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: rule 1 bans all business advertising and any for-profit organisation (permanent ban); not safe for a news Page."
+  },
+  {
+   "id": "289999298261410",
+   "key": "great-holland-community-news",
+   "name": "Great Holland - Essex - Community news",
+   "members": 4047,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "great holland"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: members should live in the village (the 15 Dec 13:41 run also judged it off: villagers only)."
+  },
+  {
+   "id": "1518318008472848",
+   "key": "langdon-hills-laindon-grays-lietuviai",
+   "name": "Langdon Hills, Laindon, Grays, Essex lietuviai",
+   "members": 566,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: a Lithuanian-language social group."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
