@@ -16,8 +16,8 @@ jobs:
       - run: |
           mkdir -p img/people/src/pm16
           i=0
-          for u in "https://braintreetownfc.com/api/public/news-image/site?a=george-borg-joins-under-new-role-as-director-of-football&n=featured" "https://www.essex.ac.uk/-/media/header-images/2026/december/chris-nicholson---1000-x-1000.jpg"; do
-            i=$((i+1)); curl -sSfL -A "Mozilla/5.0 (compatible; TheSeaxPhotoDesk/1.0; +https://theseax.com/about/)" -o "img/people/src/pm16/$i.jpg" "$u" || { echo "fail $u"; rm -f "img/people/src/pm16/$i.jpg"; }
+          for u in "https://www.essex.ac.uk/-/media/header-images/2026/december/chris-nicholson---1000-x-1000.jpg?w=600&hash=E5F67E215AB9DB510E35A43355C4F75C" "https://www.essex.ac.uk/-/media/header-images/2026/december/chris-nicholson---1000-x-1000.jpg?mw=1000"; do
+            i=$((i+1)); curl -sSfL -A "Mozilla/5.0 (compatible; TheSeaxPhotoDesk/1.0; +https://theseax.com/about/)" -o "img/people/src/pm16/n$i.jpg" "$u" || { echo "fail $u"; rm -f "img/people/src/pm16/n$i.jpg"; }
           done
           ls -la img/people/src/pm16
           git config user.name "The Seax photo desk"; git config user.email "seaxbot@users.noreply.github.com"
