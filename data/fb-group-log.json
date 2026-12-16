@@ -11330,8 +11330,8 @@
    "s": "thurrock-council-leavers-laptops-security-passes-audit-limited-assurance",
    "t": 1797408846000,
    "h": "Thurrock council took up to a year to get equipment back from leavers",
-   "result": "pending",
-   "note": "Trial 2 Dec; 16 Dec 07:41 run; composer read The Seax; legal check passed x3; THURROCK LEAVERS AUDIT; audit findings and the 'massive red flag' quote attributed to a councillor as in the story; newest group post was a business's; Post clicked 08:14:06; its 1st Seax post today; held: Pending 1 post (admin approval). Aveley Village skipped this run: its newest post was still ours (claimant count)"
+   "result": "live",
+   "note": "Trial 2 Dec; 16 Dec 07:41 run; composer read The Seax; legal check passed x3; THURROCK LEAVERS AUDIT; audit findings and the 'massive red flag' quote attributed to a councillor as in the story; newest group post was a business's; Post clicked 08:14:06; its 1st Seax post today; held: Pending 1 post (admin approval). Aveley Village skipped this run: its newest post was still ours (claimant count); admin approved, seen in notifications 16 Dec 11:16 (10:41 run), now live"
   },
   {
    "g": "braintree-hub-community-group-9690",
@@ -11820,6 +11820,14 @@
    "h": "Thurrock rents rise fastest in Essex, up 5.5% in a year",
    "result": "live",
    "note": "Owner push 16 Dec (scheduled 10:41 run); Uttlesford figure framed for the Essex side of a Herts/Essex group; composer read The Seax; legal check passed x3 (ONS figures only); housing picture; live, confirmed in my_posted_content"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-rents-house-prices-november-2026-thurrock-epping-forest-council-areas",
+   "t": 1797419883831,
+   "h": "Thurrock rents rise fastest in Essex, up 5.5% in a year",
+   "result": "live",
+   "note": "Owner push 16 Dec (scheduled 10:41 run); county overview; group's 2nd Seax post today; draft 'this year to November' reworded to 'over the past year' before posting; composer read The Seax; legal check passed x3 (ONS figures only); housing picture; live, confirmed in my_posted_content"
   }
  ],
  "joins": [
