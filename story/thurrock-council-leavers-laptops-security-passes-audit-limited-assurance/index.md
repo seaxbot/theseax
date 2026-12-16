@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Gra
 
 ## The story
 
-THURROCK COUNCIL took up to a year to get equipment back from some staff who left, and keeps no register of its security passes, auditors found.
+Thurrock Council took up to a year to get equipment back from some staff who left, and keeps no register of its security passes, auditors found.
 
 The audit looked at how the council handles staff who join, move jobs or leave, including closing their computer accounts and getting back laptops, phones and other kit. It gave the council only "limited assurance", the second lowest of four ratings, and made five high-priority recommendations and four medium ones.
 

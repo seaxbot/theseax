@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Gra
 
 ## The story
 
-About £2m that developers paid THURROCK COUNCIL for local schools, roads and other services has passed the date by which it should have been spent.
+About £2m that developers paid Thurrock Council for local schools, roads and other services has passed the date by which it should have been spent.
 
 The council's internal auditors found it is holding around £14m of this money, known as section 106 contributions, and said the old balances should be sorted out "as a matter of urgency".
 

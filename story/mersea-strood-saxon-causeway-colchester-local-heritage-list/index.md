@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wes
 
 ## The story
 
-The Strood, the causeway that carries the only road onto Mersea Island, has been added to COLCHESTER CITY COUNCIL's list of locally important heritage.
+The Strood, the causeway that carries the only road onto Mersea Island, has been added to Colchester City Council's list of locally important heritage.
 
 Councillors on the local plan committee voted unanimously on Monday 14 December to include it, overruling a recommendation from officers not to.
 

@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 ## The story
 
-BRAINTREE DISTRICT COUNCIL will work to make the government's plan for five new councils in Greater Essex succeed, despite having backed a three-council model.
+Braintree District Council will work to make the government's plan for five new councils in Greater Essex succeed, despite having backed a three-council model.
 
 Under the plan, Braintree would join Colchester and Tendring in a new north east Essex council, which would also take on Essex County Council's services in the area.
 

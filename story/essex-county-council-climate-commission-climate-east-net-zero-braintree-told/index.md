@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 Essex County Council has told Braintree which of its climate and environment schemes will carry on, after County Hall changed its approach to climate policy.
 
-Cllr Peter Schwier, a member of BRAINTREE DISTRICT COUNCIL's cabinet, read out the county council's written answer at full council on Monday 14 December.
+Cllr Peter Schwier, a member of Braintree District Council's cabinet, read out the county council's written answer at full council on Monday 14 December.
 
 ## What continues
 

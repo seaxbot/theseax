@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 Only 96 of the 924 new homes completed in Colchester last year were affordable, about one in ten, against the council's target of 30%.
 
-The figures are in COLCHESTER CITY COUNCIL's monitoring statement for April 2025 to March 2026, which its local plan committee agreed to publish on Monday 14 December.
+The figures are in Colchester City Council's monitoring statement for April 2025 to March 2026, which its local plan committee agreed to publish on Monday 14 December.
 
 ## The figures
 

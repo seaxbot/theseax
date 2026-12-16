@@ -16,7 +16,7 @@ A Southend man has admitted breaching a court order that bans him from asking pe
 
 Richard Lewis, 40, is subject to a criminal behaviour order that runs until April 2030, Essex Police said.
 
-On 7 December, SOUTHEND-ON-SEA CITY COUNCIL's CCTV operators saw him approaching members of the public in the city centre and asking them for cigarettes and money.
+On 7 December, Southend City Council's CCTV operators saw him approaching members of the public in the city centre and asking them for cigarettes and money.
 
 He admitted breaching the order at Southend Magistrates' Court on 8 December. The case was adjourned until 18 February, when he will be sentenced along with other cases.
 
