@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T07:28:09.419641+00:00",
+ "at": "2026-12-16T16:18:00.817756+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -41,10 +41,10 @@
    "name": "Tendring District Council",
    "system": "mg",
    "base": "https://tdcdemocracy.tendringdc.gov.uk",
-   "meetings": 9,
-   "changed": 2,
+   "meetings": 2,
+   "changed": 0,
    "state": "ok",
-   "note": "per-council time cap reached"
+   "note": "meeting 502"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -142,7 +142,7 @@
   "southend": 3,
   "epping": 3,
   "maldon": 12,
-  "tendring": 10,
+  "tendring": 5,
   "harlow": 3,
   "basildon": 3,
   "brentwood": 3,
