@@ -773,6 +773,17 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "colchester-city-centre-pavement-sweeper-washer-cleaner-streets": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-16T18:37:20Z",
+  "road": "St Nicholas Square",
+  "sig": "[[\"High Street\", \"St Nicholas Square\", \"Head Street\"], \"Colchester\", null]",
+  "src": "/img/maps/colchester-city-centre-pavement-sweeper-washer-cleaner-streets.svg",
+  "town": "Colchester",
+  "w": 1200
+ },
  "colchester-city-council-ai-written-complaints-fake-court-cases": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
