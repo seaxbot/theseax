@@ -11042,8 +11042,8 @@
    "s": "essex-claimant-count-november-2026-council-areas",
    "t": 1797364752000,
    "h": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 19:41 run; composer read The Seax; legal check passed x3; CLAIMANT COUNT; Maldon figure (1,010, +70); 'out-of-work benefits', ONS credited, no blame; NEW group added for the 250-a-day rule (Maldon District Community Hub, 5.1k); in Pending; Participation review (connection to Maldon District) NOT answered, closed; Post clicked about 19:59:12"
+   "result": "declined",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 19:41 run; composer read The Seax; legal check passed x3; CLAIMANT COUNT; Maldon figure (1,010, +70); 'out-of-work benefits', ONS credited, no blame; NEW group added for the 250-a-day rule (Maldon District Community Hub, 5.1k); in Pending; Participation review (connection to Maldon District) NOT answered, closed; Post clicked about 19:59:12; DECLINED: found in its Declined list at 22:15 16 Dec (21:41 run); the admins approved the Page's participation request at about 22:11 but declined this post"
   },
   {
    "g": "loughton-mums-dads-everyone",
