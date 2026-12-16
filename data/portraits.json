@@ -2130,7 +2130,8 @@
  },
  {
   "ids": [
-   "basildon-hospital-gas-and-air-suspended-maternity-staff-safety"
+   "basildon-hospital-gas-and-air-suspended-maternity-staff-safety",
+   "chelmsford-marie-goldman-health-minister-meeting-intensive-recovery-programme"
   ],
   "name": "Marie Goldman, MP for Chelmsford",
   "label": "Picture",
@@ -6222,24 +6223,5 @@
   "source": "https://www.mynewsdesk.com/uk/hm-revenue-customs-hmrc/pressreleases/criminals-using-social-media-to-recruit-cigarette-smugglers-3483771",
   "addedBy": "owner, 16 Dec 2026 20:14 (\"Put live\" Stansted cigarettes)",
   "licenseUrl": "https://www.mynewsdesk.com/uk/hm-revenue-customs-hmrc/pressreleases/criminals-using-social-media-to-recruit-cigarette-smugglers-3483771"
- },
- {
-  "ids": [
-   "chelmsford-marie-goldman-health-minister-meeting-intensive-recovery-programme"
-  ],
-  "match": "(?!x)x",
-  "name": "Marie Goldman, MP for Chelmsford",
-  "tall": true,
-  "w": 963,
-  "h": 963,
-  "plainCaption": "Marie Goldman, Liberal Democrat MP for Chelmsford. Picture: Marie Goldman MP",
-  "wide": "/img/people/chelmsford-marie-goldman-health-minister-meeting-full.jpg",
-  "og": "/img/people/chelmsford-marie-goldman-health-minister-meeting-og.jpg",
-  "creator": "Marie Goldman MP",
-  "provider": "Marie Goldman MP's Facebook page, 16 Dec 2026",
-  "license": "Supplied by the MP's office",
-  "licenseUrl": "https://www.facebook.com/",
-  "source": "owner screenshot",
-  "addedBy": "owner, 16 Dec 2026 20:32"
  }
 ]
