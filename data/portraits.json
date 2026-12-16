@@ -6191,5 +6191,20 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/thief-banned-essex-bp-garages/",
   "addedBy": "Essex Police news sweep, 16 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "stansted-airport-one-million-cigarettes-seized-hmrc-crackdown"
+  ],
+  "match": "(?!x)x",
+  "name": "Seized cigarettes and suitcases",
+  "plainCaption": "Cigarettes, tobacco and suitcases seized from air passengers in an earlier operation at Manchester Airport. Picture: HMRC",
+  "wide": "/img/people/stansted-airport-cigarettes-hmrc-wide.jpg",
+  "og": "/img/people/stansted-airport-cigarettes-hmrc-og.jpg",
+  "creator": "HMRC",
+  "provider": "HM Revenue and Customs press release, 27 Nov 2026",
+  "license": "Press release picture",
+  "source": "https://www.mynewsdesk.com/uk/hm-revenue-customs-hmrc/pressreleases/criminals-using-social-media-to-recruit-cigarette-smugglers-3483771",
+  "addedBy": "owner, 16 Dec 2026 20:14 (\"Put live\" Stansted cigarettes)"
  }
 ]
