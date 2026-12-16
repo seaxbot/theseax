@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "thurrock-council-section-106-2m-expired-14m-developer-money-audit"
+  ],
+  "match": "(?!x)x",
+  "name": "Illustration: a calendar deadline and £2m",
+  "label": "Illustration",
+  "wide": "/img/people/thurrock-s106-2m-deadline-illustration-wide.jpg",
+  "og": "/img/people/thurrock-s106-2m-deadline-illustration-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 16 Dec 2026 07:22 (\"Use this pic for that story\")"
+ },
+ {
+  "ids": [
    "essex-county-council-shock-five-unitary-plan-legal-challenge-option"
   ],
   "match": "(?!x)x",
