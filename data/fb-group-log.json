@@ -12852,6 +12852,14 @@
    "h": "Wickford: £232,000 from developers for health care still unspent",
    "result": "pending",
    "note": "Scheduled 20:41 run 16 Dec; NEW GROUP (added this run); council's figures only; Pending with a Participation review (questions not answered)"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "wickford-232000-developers-health-money-unspent-runwell-road-gp-surgeries",
+   "t": 1797455439779,
+   "h": "Wickford: £232,000 from developers for health care still unspent",
+   "result": "live",
+   "note": "Scheduled 20:41 run 16 Dec; NEW GROUP (added this run); council's own words on capacity pressure attributed (a first draft saying 'Wickford's GP surgeries are under pressure' was cleared as too general); live at once"
   }
  ],
  "joins": [
