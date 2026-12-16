@@ -1,6 +1,6 @@
 name: One-off fetch picture
 # Downloads release pictures the owner asked for into the repo (shell in the Claude session cannot reach the source sites).
-# 16 Dec 2026 07:22: owner asked for a Colchester homes picture from Wikimedia Commons (CC BY-SA, credited).
+# 16 Dec 2026 07:24: owner asked for the Wikimedia Commons Strood picture (Lee Garton, CC BY-SA 3.0).
 on:
   push:
     branches: [main]
@@ -14,11 +14,11 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
       - run: |
-          mkdir -p img/people/src/colchester-homes
+          mkdir -p img/people/src/strood
           i=0
-          for u in "https://upload.wikimedia.org/wikipedia/commons/4/4a/New_housing_estate_on_Layer_Road%2C_Colchester_-_geograph.org.uk_-_6070082.jpg" "https://upload.wikimedia.org/wikipedia/commons/d/d1/New_Kiln_Road%2C_Colchester_-_geograph.org.uk_-_8148614.jpg" "https://upload.wikimedia.org/wikipedia/commons/c/cb/New_Kiln_Road%2C_Colchester_-_geograph.org.uk_-_8148615.jpg"; do
-            i=$((i+1)); curl -sSfL -A "Mozilla/5.0 (compatible; TheSeaxPhotoDesk/1.0; +https://theseax.com/about/)" -o "img/people/src/colchester-homes/$i.jpg" "$u" || { echo "fail $u"; rm -f "img/people/src/colchester-homes/$i.jpg"; }
+          for u in "https://upload.wikimedia.org/wikipedia/commons/1/18/Mersea_Causeway_The_Strood_-_panoramio.jpg"; do
+            i=$((i+1)); curl -sSfL -A "Mozilla/5.0 (compatible; TheSeaxPhotoDesk/1.0; +https://theseax.com/about/)" -o "img/people/src/strood/$i.jpg" "$u" || { echo "fail $u"; rm -f "img/people/src/strood/$i.jpg"; }
           done
-          ls -la img/people/src/colchester-homes
+          ls -la img/people/src/strood
           git config user.name "The Seax photo desk"; git config user.email "seaxbot@users.noreply.github.com"
-          git add img/people/src && git commit -qm "Owner's pictures: Colchester homes (Wikimedia Commons)" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git add img/people/src && git commit -qm "Owner's pictures: the Strood (Wikimedia Commons)" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
