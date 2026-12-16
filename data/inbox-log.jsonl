@@ -1,6 +1,3 @@
-{"at": "2026-11-29T17:21:44Z", "stage": "inbox", "unhandled": 1}
-{"at": "2026-11-29T17:21:51Z", "stage": "done", "handled": 1, "stories": [], "events": 0, "flags": 1, "left": 0}
-{"at":"2026-11-29T20:21:19Z","stage":"started"}
 {"at": "2026-11-29T20:21:51Z", "stage": "inbox", "unhandled": 0}
 {"at": "2026-11-29T20:21:51Z", "stage": "done", "handled": 0, "stories": [], "events": 0, "flags": 1, "left": 0}
 {"at":"2026-11-30T09:20:48Z","stage":"started"}
@@ -200,3 +197,4 @@
 {"at":"2026-12-16T09:26:49Z","stage":"done","handled":5,"stories":[],"events":0,"flags":1,"left":0,"error":"web fetch of report page blocked, permission not granted"}
 {"at":"2026-12-16T13:21:06Z","stage":"started"}
 {"at":"2026-12-16T13:21:27Z","stage":"inbox","unhandled":5}
+{"at":"2026-12-16T13:27:53Z","stage":"done","handled":5,"stories":["witham-fern-house-surgery-national-award-diabetes-care","harlow-st-clare-hospice-sahara-trek-raises-118000"],"events":0,"flags":1,"left":0,"error":"web fetch of report pages blocked, permission not granted"}
