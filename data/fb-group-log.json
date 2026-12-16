@@ -12594,8 +12594,8 @@
    "s": "essex-county-council-shock-five-unitary-plan-legal-challenge-option",
    "t": 1797446800000,
    "h": "Essex County Council keeps legal challenge open over five-council plan",
-   "result": "pending",
-   "note": "Scheduled 18:41 run 16 Dec; leader's quote attributed, 12 January date; neutral."
+   "result": "live",
+   "note": "Scheduled 18:41 run 16 Dec; leader's quote attributed, 12 January date; neutral.; approved (notification seen about 20:58 16 Dec, 20:41 run)"
   },
   {
    "g": "little-thurrock-news-6966",
@@ -12828,6 +12828,14 @@
    "h": "Essex County Council keeps legal challenge open over five-council plan",
    "result": "live",
    "note": "Scheduled 20:41 run 16 Dec; Epping Forest angle, leader's words attributed; a first draft saying 'views are due by 12 January' was cleared (it is councils that respond) before posting; live at once"
+  },
+  {
+   "g": "wivenhoe-community-group-6509",
+   "s": "colchester-tendring-a1331-link-road-a120-phase-two-2028-2030",
+   "t": 1797454841147,
+   "h": "Colchester's A1331 link to the A120 to start in 2028 and open by 2030",
+   "result": "pending",
+   "note": "Scheduled 20:41 run 16 Dec; Essex Highways dates only; submitted to group admins for approval"
   }
  ],
  "joins": [
