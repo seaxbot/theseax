@@ -5737,6 +5737,182 @@
    ],
    "status": "off",
    "note": "vetted 16 Dec 2026, 20:41 run: dead (1 post in a month), 66 members."
+  },
+  {
+   "id": "318290759076459",
+   "key": "friends-of-hullbridge-6459",
+   "name": "Friends of Hullbridge",
+   "members": 13436,
+   "postsMonth": 1698,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "hullbridge"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Admins Danielle and Joe, no Group by banner, not Essex Live. About: POSITIVE news about what's happening in Hullbridge, community events, thank yous, offers of help. Rules: be kind and positive; community advertising allowed, no repeated or irrelevant links; stay on topic (posts not about Hullbridge may be removed). Only upbeat stories that name Hullbridge; never county or district stories. Not posted yet."
+  },
+  {
+   "id": "hockleyandhawkwellcoronavirus",
+   "key": "the-hockley-and-hawkwell-group",
+   "name": "The Hockley and Hawkwell Group",
+   "members": 2672,
+   "postsMonth": 8,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "hockley",
+    "hawkwell"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: rule 1 bars reshares of news articles; quiet (8 posts a month)."
+  },
+  {
+   "id": "1336464421469196",
+   "key": "hockley-happenings-9196",
+   "name": "Hockley Happenings",
+   "members": 1369,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "hockley"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: a group for Hockley traders; rule 6 no politics or controversy. Not a news group."
+  },
+  {
+   "id": "2383645702",
+   "key": "brightlingsea-5702",
+   "name": "Brightlingsea",
+   "members": 68,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "brightlingsea"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: dead (no posts in a month)."
+  },
+  {
+   "id": "478730238836644",
+   "key": "brightlingsea-community-talk-6644",
+   "name": "Brightlingsea Community Talk",
+   "members": 98,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "brightlingsea"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: dead (no posts in a month)."
+  },
+  {
+   "id": "southwoodhamferrerscommunity",
+   "key": "south-woodham-ferrers-community-219",
+   "name": "South Woodham Ferrers Community",
+   "members": 219,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "south woodham"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: dead (no posts in a month); business profiles need a paid fee."
+  },
+  {
+   "id": "1102156407669192",
+   "key": "swf-discussion-page-9192",
+   "name": "South woodham ferrers discussion page",
+   "members": 92,
+   "postsMonth": 25,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "south woodham",
+    "woodham ferrers",
+    "swf"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. No admin named, no Group by banner, not Essex Live, no written rules; About: 'feel free to discuss what you like just be kind!'. Small (92 members). SWF and Chelmsford-district stories."
+  },
+  {
+   "id": "wivenhoe",
+   "key": "wivenhoe-community-notice-board",
+   "name": "Wivenhoe Community Notice Board",
+   "members": 20683,
+   "postsMonth": 334,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "wivenhoe"
+   ],
+   "status": "caution",
+   "note": "vetted 16 Dec 2026, 20:41 run: Already joined. Admins Wivenhoe Town Regatta 2026 and Wiv. Rules: information not argument; advertising only for Wivenhoe-based people, businesses, events and groups, at most one a calendar month; members must have joined a month before posting; no posts used to build audiences; all posts approved by moderators. Only a story squarely about Wivenhoe, at most one a month; probably declined. Not posted yet."
+  },
+  {
+   "id": "122187653713",
+   "key": "great-dunmow-3713",
+   "name": "Great Dunmow",
+   "members": 70,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "dunmow"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: dead (no posts in a month)."
+  },
+  {
+   "id": "3270245229790354",
+   "key": "halstead-community-connections",
+   "name": "Halstead Community Connections",
+   "members": 449,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "halstead"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: rule: posts only from non-profit Halstead-based clubs and organisations."
+  },
+  {
+   "id": "94512788895",
+   "key": "halstead-town-essex-8895",
+   "name": "halstead town essex",
+   "members": 42,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "halstead"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: 42 members; not a real community group."
+  },
+  {
+   "id": "BurnhamReview",
+   "key": "burnham-dengie-hundred-review",
+   "name": "Burnham & Dengie Hundred Review",
+   "members": 549,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "burnham"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: a magazine's group, dead (no posts in a month)."
+  },
+  {
+   "id": "421706231505218",
+   "key": "thurrock-grays-where-are-you-now",
+   "name": "THURROCK AND GRAYS ESSEX CITIZENS WHERE ARE YOU NOW.",
+   "members": 5603,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "grays"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: a lost-friends group; rule bans self-promotion and irrelevant links."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
