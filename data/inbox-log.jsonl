@@ -199,3 +199,4 @@
 {"at":"2026-12-16T13:21:27Z","stage":"inbox","unhandled":5}
 {"at":"2026-12-16T13:27:53Z","stage":"done","handled":5,"stories":["witham-fern-house-surgery-national-award-diabetes-care","harlow-st-clare-hospice-sahara-trek-raises-118000"],"events":0,"flags":1,"left":0,"error":"web fetch of report pages blocked, permission not granted"}
 {"at":"2026-12-16T17:20:51Z","stage":"started"}
+{"at":"2026-12-16T17:21:11Z","stage":"inbox","unhandled":6}
