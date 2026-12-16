@@ -6393,6 +6393,137 @@
    ],
    "status": "caution",
    "note": "added for 250-a-day rule (16 Dec 2026, 21:41 run). Already joined (groups/joins). Admin account 'Wickford' (same network as Essex, Basildon and Billericay Locals Connected), no Group by banner, not Essex Live, no About text or rules; about 31 posts a day. Avoid giving it the same story as its sister groups on the same day."
+  },
+  {
+   "id": "600565383439989",
+   "key": "for-the-love-of-essex-suffolk-and-norfolk-9989",
+   "name": "For the Love of Essex, Suffolk, and Norfolk",
+   "members": 40000,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "note": "Owner asked to join, 16 Dec 2026 23:08. Joined. History, stories and photos of old Essex, Suffolk and Norfolk: only heritage, history and nostalgia stories (e.g. Circus Tavern feature), never hard news. Read rules before the first post.",
+   "joined": "2026-12-16"
+  },
+  {
+   "id": "210461320020663",
+   "key": "essexinformationgroup-0663",
+   "name": "ESSEXINFORMATIONGROUP",
+   "members": 17800,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "basildon",
+    "essex"
+   ],
+   "status": "caution",
+   "note": "Owner asked to join, 16 Dec 2026 23:08. Joined. Basildon-based community information group (local councillors post there). Read rules before the first post.",
+   "joined": "2026-12-16"
+  },
+  {
+   "id": "whatsupmaldon",
+   "key": "whats-up-maldon-group-ldon",
+   "name": "Whats Up Maldon Group",
+   "members": 6400,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "maldon",
+    "heybridge"
+   ],
+   "status": "caution",
+   "note": "Owner asked to join, 16 Dec 2026 23:08. Joined. Maldon and Heybridge news, information, recommendations. Read rules before the first post.",
+   "joined": "2026-12-16"
+  },
+  {
+   "id": "3358177017766815",
+   "key": "the-other-frinton-chat-6815",
+   "name": "The Other Frinton Chat",
+   "members": 5800,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "frinton",
+    "walton",
+    "kirby"
+   ],
+   "status": "caution",
+   "note": "Owner asked to join, 16 Dec 2026 23:08. Joined. About: no politics. Read rules before the first post.",
+   "joined": "2026-12-16"
+  },
+  {
+   "id": "1625672561020627",
+   "key": "the-clacton-on-sea-community-page-0627",
+   "name": "The Clacton On Sea Community Page",
+   "members": 19900,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "clacton",
+    "jaywick",
+    "holland-on-sea"
+   ],
+   "status": "caution",
+   "note": "Found already joined, 16 Dec 2026 23:10. About says it is for advertising events and services in Clacton: read rules before the first post.",
+   "joined": "2026-12-16"
+  },
+  {
+   "id": "1132429890222075",
+   "key": "clacton-on-sea-community-hub-the-original-2075",
+   "name": "Clacton on Sea Community Hub (THE ORIGINAL)",
+   "members": 11300,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "clacton",
+    "jaywick",
+    "holland-on-sea"
+   ],
+   "status": "hold",
+   "note": "Owner asked to join, 16 Dec 2026 23:08. Join request pending admin approval."
+  },
+  {
+   "id": "161710618814561",
+   "key": "the-impartial-billericay-community-page-4561",
+   "name": "The Impartial Billericay Community Page",
+   "members": 9700,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "billericay"
+   ],
+   "status": "hold",
+   "note": "Owner asked to join, 16 Dec 2026 23:08. Join request pending; group asks membership questions (do you live in Billericay etc.) left for the owner to answer."
+  },
+  {
+   "id": "1169607666576281",
+   "key": "south-woodham-ferrers-essex-6281",
+   "name": "SOUTH WOODHAM FERRERS - ESSEX",
+   "members": 5800,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "south woodham ferrers"
+   ],
+   "status": "hold",
+   "note": "Owner asked to join, 16 Dec 2026 23:08. Join request pending; membership questions (agree to no advertising except designated posts, be respectful) left for the owner to answer."
+  },
+  {
+   "id": "332136814887784",
+   "key": "grays-thurrock-community-7784",
+   "name": "Grays Thurrock Community",
+   "members": 7600,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "grays",
+    "thurrock"
+   ],
+   "status": "hold",
+   "note": "Join request already pending (seen 16 Dec 2026 23:10)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
