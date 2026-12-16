@@ -1607,6 +1607,10 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-st-clare-hospice-sahara-trek-raises-118000": {
+  "none": "no road named",
+  "sig": "[[], \"Harlow\", null]"
+ },
  "harlow-stuart-buckland-45-missing-appeal": {
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
@@ -2657,6 +2661,17 @@
  "witham-david-larcombe-guilty-dangerous-driving-a12-hatfield-peverel-crash": {
   "none": "no road named",
   "sig": "[[], \"Witham\", null]"
+ },
+ "witham-fern-house-surgery-national-award-diabetes-care": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-16T13:28:09Z",
+  "road": "Newland Street",
+  "sig": "[[\"Newland Street\"], \"Witham\", null]",
+  "src": "/img/maps/witham-fern-house-surgery-national-award-diabetes-care.svg",
+  "town": "Witham",
+  "w": 1200
  },
  "witham-spa-road-play-area-fire-appeal": {
   "after": 1,
