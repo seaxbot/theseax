@@ -2109,6 +2109,17 @@
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
  },
+ "southend-little-legs-nursery-ofsted-needs-attention-rochford-road": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-16T12:00:50Z",
+  "road": "Rochford Road",
+  "sig": "[[\"Rochford Road\"], \"Southend\", null]",
+  "src": "/img/maps/southend-little-legs-nursery-ofsted-needs-attention-rochford-road.svg",
+  "town": "Southend",
+  "w": 1200
+ },
  "southend-mencap-disability-hate-crime-report-appeal": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
