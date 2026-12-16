@@ -5983,5 +5983,25 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_Square,_South_Woodham_Ferrers.jpg",
   "addedBy": "owner, 16 Dec 2026 07:38 (\"use appropriate pics\")"
+ },
+ {
+  "ids": [
+   "southend-little-legs-nursery-ofsted-needs-attention-rochford-road"
+  ],
+  "match": "(?!x)x",
+  "name": "Little Legs Nursery and Pre-School on Rochford Road, Southend",
+  "label": "Picture",
+  "plainCaption": "Little Legs on Rochford Road, Southend. Picture: Google Street View",
+  "wide": "/img/people/southend-little-legs-nursery-rochford-road-tall.jpg",
+  "og": "/img/people/southend-little-legs-nursery-rochford-road-og.jpg",
+  "tall": true,
+  "w": 800,
+  "h": 1177,
+  "creator": "Google Street View",
+  "provider": "Google",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 16 Dec 2026 12:05: \"Pic is here\" (Google Street View screenshot of the nursery frontage, phone UI cropped off)"
  }
 ]
