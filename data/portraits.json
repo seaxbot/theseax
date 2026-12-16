@@ -6129,5 +6129,51 @@
   "licenseUrl": "",
   "source": "https://braintreetownfc.com/news/george-borg-joins-under-new-role-as-director-of-football",
   "addedBy": "owner, 16 Dec 2026 14:31 (sent the club's post to check); the club's own announcement picture"
+ },
+ {
+  "ids": [
+   "westcliff-southend-bangla-bazar-mouse-infestation-prosecution-london-road"
+  ],
+  "match": "(?!x)x",
+  "name": "Gnawed packaging found by council inspectors",
+  "label": "Picture",
+  "plainCaption": "Food packaging found by inspectors at the shop. Picture: Southend-on-Sea City Council",
+  "wide": "/img/people/westcliff-bangla-bazar-packaging.jpg",
+  "og": "/img/people/westcliff-bangla-bazar-og.jpg",
+  "tall": true,
+  "w": 900,
+  "h": 1200,
+  "creator": "Southend-on-Sea City Council",
+  "provider": "Southend-on-Sea City Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://x.com/SouthendCityC/status/2133231480063111296",
+  "more": [
+   {
+    "name": "Damaged floor at the shop",
+    "wide": "/img/people/westcliff-bangla-bazar-floor.jpg",
+    "plainCaption": "Inside the premises during the council's inspection. Picture: Southend-on-Sea City Council",
+    "creator": "Southend-on-Sea City Council"
+   },
+   {
+    "name": "A stained fridge at the shop",
+    "wide": "/img/people/westcliff-bangla-bazar-fridge.jpg",
+    "plainCaption": "Council inspectors photographed the state of the premises. Picture: Southend-on-Sea City Council",
+    "creator": "Southend-on-Sea City Council"
+   },
+   {
+    "name": "The shop's cold room",
+    "wide": "/img/people/westcliff-bangla-bazar-coldroom.jpg",
+    "plainCaption": "The cold room at the premises. Picture: Southend-on-Sea City Council",
+    "creator": "Southend-on-Sea City Council"
+   },
+   {
+    "name": "Councillor Irene Ferguson",
+    "wide": "/img/people/westcliff-bangla-bazar-ferguson.jpg",
+    "plainCaption": "Cllr Irene Ferguson. Picture: Southend-on-Sea City Council",
+    "creator": "Southend-on-Sea City Council"
+   }
+  ],
+  "addedBy": "owner, 16 Dec 2026 20:00: 'use the pics from' the council's X post (4 inspection photos) plus the council's own release photo"
  }
 ]
