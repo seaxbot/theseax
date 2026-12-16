@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "colchester-924-homes-128-affordable-14-percent-monitoring-statement-2026"
+  ],
+  "match": "(?!x)x",
+  "name": "New housing estate on Layer Road, Colchester",
+  "plainCaption": "New homes on Layer Road, Colchester. Picture: David Howard, Geograph, CC BY-SA 2.0",
+  "wide": "/img/people/colchester-layer-road-new-homes-wide.jpg",
+  "og": "/img/people/colchester-layer-road-new-homes-og.jpg",
+  "creator": "David Howard",
+  "provider": "Wikimedia Commons (Geograph)",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:New_housing_estate_on_Layer_Road,_Colchester_-_geograph.org.uk_-_6070082.jpg",
+  "addedBy": "owner, 16 Dec 2026 07:22 (\"use Colchester homes pic from wiki\")"
+ },
+ {
+  "ids": [
    "thurrock-council-section-106-2m-expired-14m-developer-money-audit"
   ],
   "match": "(?!x)x",
