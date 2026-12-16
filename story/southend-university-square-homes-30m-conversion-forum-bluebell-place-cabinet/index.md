@@ -1,46 +1,27 @@
-# Southend's University Square homes plan could cost £30m on top of purchase
+# Southend Council drops University Square purchase as planned
 
-**The council wants to turn the empty student block into 165 homes. Cabinet decides on buying it on Thursday.**
+**The council says converting the empty student block into about 165 homes would not be good value. It is now looking at other options.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 14 December 2026, 08:20 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 14 December 2026, 08:20 (UK time). Updated: Wednesday 16 December 2026, 21:36. Section: News. Topic: Council.
 
 ## Key points
 
-- The university spent about £14m recladding the building
-- Keeping the Forum space empty would cost about £547,000 a year
-- 51 Bluebell Place homes would cost £16.6m
+- The block has 556 student bedrooms
+- The university closed its Southend campus in August
 
 ## The story
 
-Converting Southend's former University of Essex student block into council homes could cost around £30m, on top of what the council pays to buy it, a report to cabinet says.
+Southend-on-Sea City Council said on Wednesday 16 December that it will not buy University Square on the basis it had planned. The empty former University of Essex block stands on Queens Road. The council said going ahead "would not be financially prudent" after detailed checks.
 
-Cabinet will decide on Thursday, 17 December, whether to buy University Square on Queens Road. The price is kept in confidential papers. The building was put up for sale through competitive bidding after the university closed its Southend campus in August.
+Further investigations found "significant challenges" in turning the block into good-quality homes. The council said the cost would not be value for money. It is now looking at whether other options could work, and any new plan would need a fresh cabinet decision.
 
-## What the council would get
+Two other parts of the plan were due before cabinet on Thursday 17 December. One was taking over the university's space in the Forum library building. The other was buying 51 affordable homes at Bluebell Place, Fossetts Way. The council's update does not say what happens to them.
 
-The 15-year-old block has 556 student bedrooms: 496 in cluster flats and 60 studios. Early work suggests it could become about 165 self-contained homes, modelled as 77 Extra Care homes and 88 general needs affordable homes.
-
-The report says the university recently spent about £14m recladding the building with compliant materials. It also comes with a 312-space car park and four commercial units on long leases.
-
-## The cost and the risk
-
-Early estimates put the conversion at £25m to £30m, including fees and contingency. The report warns the figure carries "substantial uncertainty" because detailed design could not be done in time for the bid.
-
-Planning and preparation would take one to two years, with a similar time for the building work. Meanwhile, parts of the block could be used for temporary accommodation or social care needs. A separate report on the conversion would come back to cabinet later.
-
-Once the homes are let, previous modelling estimated rent of about £1.24m a year at 90 per cent occupancy. Housing people in Extra Care could also save adult social care between £350,000 and £550,000 a year, the report says.
-
-## The Forum and Bluebell Place
-
-Cabinet is also asked to take over the university's leased space in the Forum library building. Advisers put the cost of holding that space empty at about £418,500 a year in service charges and £128,400 in business rates.
-
-The third deal would buy all 51 two, three and four-bedroom homes being built by Keepmoat at Bluebell Place, Fossetts Way. It would cost an estimated £16.067m plus £571,000 in purchase costs, paid in stages until the homes are finished by December 2028.
-
-Buying all 51 would give 15 more affordable homes than the planning agreement requires. The money would come from capital receipts, council housing reserves, borrowing and developer contributions. About 1,300 households are on Southend's housing waiting list.
+[As The Seax reported on 14 December](https://theseax.com/story/southend-university-square-homes-30m-conversion-forum-bluebell-place-cabinet/), a cabinet report put conversion costs at £25m to £30m on top of the price. It warned the figure carried "substantial uncertainty". The council had hoped for about 165 homes there. Councillor Irene Ferguson, cabinet member for housing, had pointed to around 1,300 households on the waiting list.
 
 ## Sources
 
-- [Southend-on-Sea City Council cabinet report](https://democracy.southend.gov.uk/documents/s74855/University%20Assets%20Cabinet%20Report%20FINAL.pdf)
+- [Southend-on-Sea City Council](https://www.southend.gov.uk/news/article/3643/former-university-sites-set-to-be-purchased-for-affordable-homes-updated-16-12-26)
 - [Cabinet agenda, 17 December 2026](https://democracy.southend.gov.uk/ieListDocuments.aspx?CId=130&MId=5194&Ver=4)
 - [Southend-on-Sea City Council: former university sites](https://www.southend.gov.uk/news/article/3643/former-university-sites-set-to-be-purchased-for-affordable-homes-and-assisted-living)
 
