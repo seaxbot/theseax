@@ -238,6 +238,10 @@
   "none": "no road named",
   "sig": "[[], \"Braintree\", null]"
  },
+ "braintree-council-backs-north-east-essex-unitary-five-council-plan": {
+  "none": "no road named",
+  "sig": "[[], \"Braintree\", null]"
+ },
  "braintree-pupils-try-green-careers-at-town-hall-workshops": {
   "none": "no road named",
   "sig": "[[], \"Braintree\", null]"
@@ -711,6 +715,10 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "colchester-924-homes-128-affordable-14-percent-monitoring-statement-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
  "colchester-american-candy-shop-chill-zone-closed-three-months": {
   "after": 1,
   "h": 750,
@@ -772,6 +780,10 @@
  "colchester-crematorium-carol-services-draw-more-than-150": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
+ },
+ "colchester-daniel-archer-shop-thief-jailed-14-months-bp-ipswich-road": {
+  "none": "roads called Ipswich Road far apart near Colchester: not sure which",
+  "sig": "[[\"Ipswich Road\"], \"Colchester\", null]"
  },
  "colchester-danny-archer-admits-10-thefts-bp-ipswich-road-ban": {
   "none": "roads called Ipswich Road far apart near Colchester: not sure which",
@@ -1086,6 +1098,10 @@
  "essex-county-council-amazon-account-former-staff-audit-review-bo-davis": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
+ },
+ "essex-county-council-climate-commission-climate-east-net-zero-braintree-told": {
+  "none": "no road named",
+  "sig": "[[], \"Braintree\", null]"
  },
  "essex-county-council-covid-inquiry-care-rights-motion-vaccination-amendment": {
   "none": "no road named",
@@ -1770,6 +1786,10 @@
   "none": "no road named",
   "sig": "[[], \"West Mersea\", null]"
  },
+ "mersea-strood-saxon-causeway-colchester-local-heritage-list": {
+  "none": "no road named",
+  "sig": "[[], \"West Mersea\", null]"
+ },
  "navestock-crash-billericay-epping-firefighters-sunday": {
   "none": "no road named",
   "sig": "[[], \"Billericay\", null]"
@@ -2097,6 +2117,10 @@
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
+ "southend-richard-lewis-criminal-behaviour-order-breach-cigarettes-money": {
+  "none": "no road named",
+  "sig": "[[], \"Southend-on-Sea\", null]"
+ },
  "southend-sea-life-adventure-canopy-appeal-allowed": {
   "after": 0,
   "h": 750,
@@ -2371,9 +2395,17 @@
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
  },
+ "thurrock-council-leavers-laptops-security-passes-audit-limited-assurance": {
+  "none": "no road named",
+  "sig": "[[], \"Grays\", null]"
+ },
  "thurrock-council-minister-seventh-commissioners-report-assurance-plan": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
+ },
+ "thurrock-council-section-106-2m-expired-14m-developer-money-audit": {
+  "none": "no road named",
+  "sig": "[[], \"Grays\", null]"
  },
  "thurrock-council-three-directors-recruitment-general-services-vote": {
   "none": "no road named",
