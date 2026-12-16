@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "braintree-council-christmas-new-year-offices-bins-markets-parking"
+  ],
+  "name": "The Christmas tree in Braintree",
+  "label": "Picture",
+  "wide": "/img/people/braintree-council-christmas-new-year-offices-bins-markets-parking-wide.jpg",
+  "og": "/img/people/braintree-council-christmas-new-year-offices-bins-markets-parking-og.jpg",
+  "creator": "Braintree District Council",
+  "provider": "Braintree District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.braintree.gov.uk/advice-environment/christmas-new-year-information/2",
+  "addedBy": "inbox desk 16 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
+  "ids": [
    "colchester-city-centre-pavement-sweeper-washer-cleaner-streets"
   ],
   "name": "Picture supplied by Colchester City Council",
