@@ -2307,12 +2307,12 @@
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
  "southend-university-square-homes-30m-conversion-forum-bluebell-place-cabinet": {
-  "after": 1,
+  "after": 0,
   "h": 750,
-  "kicker": "Where it happened",
-  "made": "2026-12-14T08:21:24Z",
+  "kicker": "On the map",
+  "made": "2026-12-16T21:37:20Z",
   "road": "Queens Road",
-  "sig": "[[\"University Square\", \"Queens Road\"], \"Southend-on-Sea\", null]",
+  "sig": "[[\"University Square\", \"Queens Road\", \"Fossetts Way\"], \"Southend-on-Sea\", null]",
   "src": "/img/maps/southend-university-square-homes-30m-conversion-forum-bluebell-place-cabinet.svg",
   "town": "Southend-on-Sea",
   "w": 1200
