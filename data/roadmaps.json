@@ -1673,6 +1673,17 @@
   "town": "Ingatestone",
   "w": 1200
  },
+ "jaywick-sands-enterprise-centre-solar-panels-heat-pumps-approved": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-16T15:37:15Z",
+  "road": "Lotus Way",
+  "sig": "[[\"Lotus Way\"], \"Jaywick\", null]",
+  "src": "/img/maps/jaywick-sands-enterprise-centre-solar-panels-heat-pumps-approved.svg",
+  "town": "Jaywick",
+  "w": 1200
+ },
  "lakeside-boots-40000-sq-ft-flagship-upsize": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
@@ -2680,6 +2691,10 @@
   "src": "/img/maps/witham-fern-house-surgery-national-award-diabetes-care.svg",
   "town": "Witham",
   "w": 1200
+ },
+ "witham-lodge-farm-primary-school-section-106-revived": {
+  "none": "no road named",
+  "sig": "[[], \"Witham\", null]"
  },
  "witham-spa-road-play-area-fire-appeal": {
   "after": 1,
