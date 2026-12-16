@@ -6253,8 +6253,8 @@
     "walton",
     "tendring"
    ],
-   "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Admin Marc, no About text, no written rules, no Group by banner, not Essex Live; busy (about 34 posts a day). Check the feed is not adverts-only before the first post. Frinton, Walton and Tendring stories. Not posted yet."
+   "status": "off",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Admin Marc, no About text, no written rules, no Group by banner, not Essex Live; busy (about 34 posts a day). Check the feed is not adverts-only before the first post. Frinton, Walton and Tendring stories. Not posted yet. OFF 16 Dec 2026 (21:41 run): newest posts all business adverts (timber shelves, karate offer, brass band, removals); an adverts group, a news post would look like spam. Not posted."
   },
   {
    "id": "780534448625409",
@@ -6269,6 +6269,67 @@
    ],
    "status": "off",
    "note": "vetted 16 Dec 2026, 20:41 run: a what's-on page for gigs, festivals and events; rule bans self-promotion and irrelevant links. Not for news (an events story only, if ever)."
+  },
+  {
+   "postsMonth": 74,
+   "privacy": "Public",
+   "kind": "town",
+   "perWeek": null,
+   "avoidTags": null,
+   "days": null,
+   "approval": null,
+   "id": "918278364157481",
+   "key": "southend-benfleet-rochford-7481",
+   "name": "Southend Benfleet and Rochford",
+   "members": 426,
+   "match": [
+    "southend",
+    "benfleet",
+    "rochford",
+    "leigh-on-sea",
+    "westcliff",
+    "hadleigh"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 21:41 run). Already joined (groups/joins). Admin Colin, no Group by banner, not Essex Live, no written rules; About: \"a trinity of my favourite towns in Essex\"; about 74 posts a month, mostly local business promotions and events. Southend, Benfleet and Rochford stories only."
+  },
+  {
+   "postsMonth": 8,
+   "privacy": "Public",
+   "kind": "town",
+   "perWeek": null,
+   "avoidTags": null,
+   "days": null,
+   "approval": null,
+   "id": "hockleyandhawkwellandrayleighcommunitygroup",
+   "key": "hockley-hawkwell-rayleigh-community",
+   "name": "Hockley, Hawkwell & Rayleigh Community Group",
+   "members": 8137,
+   "match": [
+    "hockley",
+    "hawkwell",
+    "rayleigh"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026 (21:41 run): About says local news, events and businesses, but rules charge £10 a month for business adverts (same set-up as Hockley and Hawkwell People, kept out on 16 Dec); quiet (8 posts a month). Not added for posting."
+  },
+  {
+   "postsMonth": null,
+   "privacy": "Public",
+   "kind": "town",
+   "perWeek": null,
+   "avoidTags": null,
+   "days": null,
+   "approval": null,
+   "id": "780425432688338",
+   "key": "braintree-everything-for-everyone-8338",
+   "name": "Braintree Essex@Everything for Everyone",
+   "members": 1512,
+   "match": [
+    "braintree"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026 (21:41 run): Group by Rumana Hafil; About: buy, sell, swap. Not a news group."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
