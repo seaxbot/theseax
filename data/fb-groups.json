@@ -5612,6 +5612,60 @@
    ],
    "status": "caution",
    "note": "added for 250-a-day rule (16 Dec 2026, 17:41 run). Already joined (groups/joins). Created August 2022, admin Ibrows_by_nelly, about 340 posts a month, many local business posts, no Group by banner, not Essex Live, no written rules. Loughton and Epping Forest stories. First Seax post (rents, Epping Forest figure) live at once."
+  },
+  {
+   "id": "765606138985043",
+   "key": "broomfield-residents-community-5043",
+   "name": "Broomfield Residents Community Group",
+   "members": 706,
+   "postsMonth": 24,
+   "privacy": "Public",
+   "kind": "street",
+   "match": [],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026 (17:41 run), NOT added for posting: Group by Broomfield Residents; About says it is for residents of Broomfield Crescent, Court, Drive, Gate and Road only (a few streets, place not stated); 24 posts a month."
+  },
+  {
+   "id": "1954273068207889",
+   "key": "brightlingsea-community-centre-7889",
+   "name": "The official Brightlingsea Community Centre",
+   "members": 372,
+   "postsMonth": 1,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "brightlingsea"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026 (17:41 run): dead (1 post in a month), joke rule only; not used."
+  },
+  {
+   "id": "995493973858698",
+   "key": "love-leigh-on-sea-8698",
+   "name": "Love Leigh on Sea",
+   "members": 6300,
+   "postsMonth": 1254,
+   "privacy": "Private",
+   "kind": "business",
+   "match": [
+    "leigh-on-sea"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026 (17:41 run): Group by Live Leigh Love Leigh; About: local businesses sharing (shops, bars, restaurants, artisans); a business-promotion group, not for news."
+  },
+  {
+   "id": "534737366370302",
+   "key": "stock-essex-0302",
+   "name": "Stock Essex",
+   "members": 150,
+   "postsMonth": 101,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "stock"
+   ],
+   "status": "caution",
+   "note": "Vetted 16 Dec 2026 (17:41 run): platform for the village of Stock near Billericay and Galleywood, admin Fred, no Group by banner, not Essex Live, no written rules. Stock-only stories; not posted yet."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
