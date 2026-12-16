@@ -6330,6 +6330,69 @@
    ],
    "status": "off",
    "note": "Vetted 16 Dec 2026 (21:41 run): Group by Rumana Hafil; About: buy, sell, swap. Not a news group."
+  },
+  {
+   "postsMonth": 1815,
+   "privacy": "Public",
+   "kind": "town",
+   "perWeek": null,
+   "avoidTags": null,
+   "days": null,
+   "approval": null,
+   "id": "947971878574774",
+   "key": "official-spotted-brightlingsea-4774",
+   "name": "The Official Spotted: Brightlingsea",
+   "members": 34443,
+   "match": [
+    "brightlingsea",
+    "tendring"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 21:41 run). Already joined (groups/joins). Admins Natalie and 3 others, no Group by banner, not Essex Live; about 45 posts a day. About: post anything spotted in Brightlingsea that everyone needs to know. Rules: privacy, no selling animals, no selling or MLM. Brightlingsea and Tendring stories only."
+  },
+  {
+   "postsMonth": 878,
+   "privacy": "Public",
+   "kind": "town",
+   "perWeek": null,
+   "avoidTags": null,
+   "days": null,
+   "approval": null,
+   "id": "6866289656757393",
+   "key": "maldon-burnham-chelmsford-7393",
+   "name": "Maldon, Burnham, Chelmsford & Surrounding Areas",
+   "members": 1471,
+   "match": [
+    "maldon",
+    "burnham",
+    "chelmsford",
+    "heybridge",
+    "south woodham"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 21:41 run). Already joined (groups/joins). Admin Sharon, no Group by banner, not Essex Live; About: created because other local groups restrict business posts and links; about 45 posts a day, many business posts. Maldon, Burnham and Chelmsford stories."
+  },
+  {
+   "postsMonth": 1255,
+   "privacy": "Public",
+   "kind": "town",
+   "perWeek": null,
+   "avoidTags": null,
+   "days": null,
+   "approval": null,
+   "id": "1827698594780934",
+   "key": "chelmsford-maldon-wickford-localsconnect-0934",
+   "name": "Chelmsford - maldon - wickford - basildon - billericay Essex locals connect",
+   "members": 1635,
+   "match": [
+    "chelmsford",
+    "maldon",
+    "wickford",
+    "basildon",
+    "billericay"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 21:41 run). Already joined (groups/joins). Admin account 'Wickford' (same network as Essex, Basildon and Billericay Locals Connected), no Group by banner, not Essex Live, no About text or rules; about 31 posts a day. Avoid giving it the same story as its sister groups on the same day."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
