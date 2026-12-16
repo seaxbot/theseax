@@ -1,6 +1,6 @@
 name: One-off fetch picture
 # Downloads release pictures the owner asked for into the repo (shell in the Claude session cannot reach the source sites).
-# 16 Dec 2026 20:00: owner asked for the Southend City Council X post pictures for the Westcliff food hygiene prosecution story.
+# 16 Dec 2026 20:15: owner asked for the Stansted cigarettes story; HMRC seized-cigarettes picture from its 27 Nov 2026 press release.
 on:
   push:
     branches: [main]
@@ -14,11 +14,11 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
       - run: |
-          mkdir -p img/people/src/sc16
+          mkdir -p img/people/src/hm16
           i=0
-          for u in "https://pbs.twimg.com/media/HZrCsQlWoAAkDqR?format=jpg&name=large" "https://pbs.twimg.com/media/HZrCs50XMAA1f0A?format=jpg&name=large" "https://pbs.twimg.com/media/HZrCtcjXIAA-Fei?format=jpg&name=large" "https://pbs.twimg.com/media/HZrCt_IX0AAyA-2?format=jpg&name=large" "https://www.southend.gov.uk/images/New_Project__32__2.png"; do
-            i=$((i+1)); curl -sSfL -A "Mozilla/5.0 (compatible; TheSeaxPhotoDesk/1.0; +https://theseax.com/about/)" -o "img/people/src/sc16/$i.jpg" "$u" || { echo "fail $u"; rm -f "img/people/src/sc16/$i.jpg"; }
+          for u in "https://mnd-assets.mynewsdesk.com/image/upload/c_limit,f_jpg,q_auto:good,w_1600/roiohopbbdxh38tei2w0op"; do
+            i=$((i+1)); curl -sSfL -A "Mozilla/5.0 (compatible; TheSeaxPhotoDesk/1.0; +https://theseax.com/about/)" -o "img/people/src/hm16/$i.jpg" "$u" || { echo "fail $u"; rm -f "img/people/src/hm16/$i.jpg"; }
           done
-          ls -la img/people/src/sc16
+          ls -la img/people/src/hm16
           git config user.name "The Seax photo desk"; git config user.email "seaxbot@users.noreply.github.com"
-          git add img/people/src && git commit -qm "Owner's pictures: Crown Quarry and South Woodham Ferrers (Wikimedia Commons)" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git add img/people/src && git commit -qm "Owner's picture: HMRC seized cigarettes" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
