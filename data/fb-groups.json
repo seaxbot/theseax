@@ -6040,6 +6040,53 @@
    ],
    "status": "off",
    "note": "vetted 16 Dec 2026, 20:41 run: 27 members, dead (no posts in a month)."
+  },
+  {
+   "id": "2433201800026275",
+   "key": "wickford-chinwag-6275",
+   "name": "Wickford Chinwag",
+   "members": 2691,
+   "postsMonth": 832,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "wickford",
+    "runwell",
+    "shotgate"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Admins Clair and 2 others, no Group by banner, not Essex Live. About: staying updated on what's going on in Wickford. Rules: Facebook's standard (no hate or bullying, be kind, privacy); no ban on links or Pages. Wickford stories. First Seax post (Wickford £232,000, 16 Dec 21:07) went to Pending with a Participation review asking 'are you from Wickford' and 'do you have a business in Wickford' (NOT answered; dialog closed)."
+  },
+  {
+   "id": "2394968191015785",
+   "key": "wickford-unhinged-5785",
+   "name": "Wickford Unhinged",
+   "members": 1862,
+   "postsMonth": 172,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "wickford",
+    "runwell",
+    "shotgate"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Created April 2026, admin Keva, no Group by banner, not Essex Live, no written rules. About: 'Keeping Wickford Alive - No Sensitive Sallys allowed'. Wickford stories."
+  },
+  {
+   "id": "SecretRayleigh",
+   "key": "secret-rayleigh-gossip",
+   "name": "Secret Rayleigh - Gossip!",
+   "members": 12150,
+   "postsMonth": 63,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "rayleigh",
+    "rochford"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Group by Rayleigh Marketing (a local marketing Page, not a news outlet, not Essex Live); admins Secret Rayleigh and 3 others. About: what's going on in Rayleigh, nothing nasty. Rule: just be nice; the admin shares few promotional or business posts unless funny, interesting or Rayleigh-related (so expect posts to be admin-approved). Rayleigh stories only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
