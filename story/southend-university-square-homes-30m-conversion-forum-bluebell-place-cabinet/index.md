@@ -1,4 +1,4 @@
-# Southend Council drops University Square purchase as planned
+# Southend Council drops plan to buy University Square for homes
 
 **The council says converting the empty student block into about 165 homes would not be good value. It is now looking at other options.**
 
