@@ -419,7 +419,7 @@
  },
  "castle-point-green-belt-vote-special-council-castle-point-plan-14-december": {
   "none": "no road named",
-  "sig": "[[], \"Benfleet\", null]"
+  "sig": "[[], \"Canvey Island\", null]"
  },
  "castle-point-mayors-awards-2027-nominations-open": {
   "none": "no road named",
@@ -1927,6 +1927,10 @@
   "src": "/img/maps/rochford-brays-lane-300-homes-approved-appeal-bellway.svg",
   "town": "Rochford",
   "w": 1200
+ },
+ "rochford-community-fund-2026-11-groups-grants": {
+  "none": "no road named",
+  "sig": "[[], \"Great Wakering\", null]"
  },
  "rochford-energy-saving-grants-businesses-community-groups-2027": {
   "none": "no road named",
