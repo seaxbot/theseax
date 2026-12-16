@@ -2623,6 +2623,17 @@
   "none": "no road named",
   "sig": "[[], \"Westcliff\", null]"
  },
+ "westcliff-southend-bangla-bazar-mouse-infestation-prosecution-london-road": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-16T17:40:01Z",
+  "road": "London Road",
+  "sig": "[[\"London Road\"], \"Westcliff\", null]",
+  "src": "/img/maps/westcliff-southend-bangla-bazar-mouse-infestation-prosecution-london-road.svg",
+  "town": "Westcliff",
+  "w": 1200
+ },
  "wethersfield-asylum-centre-essex-police-asks-home-office-officers-1700": {
   "none": "no road named",
   "sig": "[[], \"Wethersfield\", null]"
