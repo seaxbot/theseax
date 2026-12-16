@@ -1,24 +1,26 @@
-# Brentwood Town visit St Albans City in the Isthmian Premier on Tuesday
+# Brentwood Town beaten 5-1 at St Albans City in Isthmian Premier
 
-**Both sides lost on Saturday, and Brentwood start the night six points behind their hosts having played a game more.**
+**Inih Effiong scored three times before half-time at Clarence Park as the Brentwood side lost for the second time in four days.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Brentwood, Essex, England. Published: Monday 14 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Brentwood, Essex, England. Published: Wednesday 16 December 2026, 07:20 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Brentwood have scored 36 league goals and let in 37
-- St Albans have won nine of their 20 league games
+- Louie Kudiabor scored Brentwood's goal
+- The crowd at Clarence Park was 509
+- Brentwood lost 4-3 at home to Carshalton Athletic on Saturday 12 December
 
 ## The story
 
-Brentwood Town play St Albans City away in the Isthmian Premier Division on Tuesday 15 December, with kick-off at 7.45pm. Brentwood are 16th with 26 points from 21 games. St Albans are ninth with 32 points from 20.
+Brentwood Town lost 5-1 away to St Albans City in the Isthmian Premier Division on Tuesday 15 December.
 
-Brentwood lost 4-3 at home to Carshalton Athletic on Saturday 12 December, in front of 353 fans. Four days earlier they beat Newmarket Town 4-1 in the Velocity Cup, the Isthmian League's own cup. St Albans were beaten 2-1 at Stanway Rovers on Saturday.
+St Albans were three goals up after 38 minutes. Lamar Reynolds and Zane Banton, with a penalty, added the others. Brentwood play at Welling United on Friday 18 December at 7.45pm.
 
 ## Sources
 
-- [Football Web Pages](https://www.footballwebpages.co.uk/isthmian-football-league-premier-division/fixtures-results/december)
-- [Football Web Pages: Isthmian Premier on 15 December](https://www.footballwebpages.co.uk/isthmian-football-league-premier-division/20261215)
+- [St Albans City FC](https://stalbanscityfc.com/live/16448032-2BC2-4251-A3D3-3FB507544EA2)
+- [Football Web Pages: Isthmian Premier results](https://www.footballwebpages.co.uk/isthmian-football-league-premier-division/fixtures-results)
+- [Isthmian League: St Albans City](https://www.isthmian.co.uk/clubs/st-albans-city)
 
 ---
 Story page: https://theseax.com/story/s-preview-brentwood-st-albans-2026-12-15/
