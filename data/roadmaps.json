@@ -47,6 +47,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "ardleigh-asphalt-plant-crown-quarry-approved-66-objections": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-16T07:49:20Z",
+  "road": "Old Ipswich Road",
+  "sig": "[[\"Old Ipswich Road\"], \"Ardleigh\", null]",
+  "src": "/img/maps/ardleigh-asphalt-plant-crown-quarry-approved-66-objections.svg",
+  "town": "Ardleigh",
+  "w": 1200
+ },
  "ardleigh-environment-agency-flood-response-depot-approved": {
   "after": 0,
   "h": 750,
@@ -87,6 +98,10 @@
   "sig": "[[], \"Basildon\", null]"
  },
  "basildon-council-government-proposes-statutory-intervention": {
+  "none": "no road named",
+  "sig": "[[], \"Basildon\", null]"
+ },
+ "basildon-council-leader-andy-barnes-apologises-best-value-motion-passed": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
  },
@@ -1997,6 +2012,10 @@
   "none": "no road named",
   "sig": "[[], \"South Woodham Ferrers\", null]"
  },
+ "south-woodham-ferrers-special-school-approved-former-chetwood-primary-site": {
+  "none": "no road named",
+  "sig": "[[], \"South Woodham Ferrers\", null]"
+ },
  "southend-airport-aviation-academy-south-essex-college-dwp": {
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
@@ -2565,6 +2584,17 @@
  "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027": {
   "none": "no road named",
   "sig": "[[], \"Wethersfield\", null]"
+ },
+ "wickford-232000-developers-health-money-unspent-runwell-road-gp-surgeries": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-16T07:49:25Z",
+  "road": "Runwell Road",
+  "sig": "[[\"Runwell Road\"], \"Wickford\", null]",
+  "src": "/img/maps/wickford-232000-developers-health-money-unspent-runwell-road-gp-surgeries.svg",
+  "town": "Wickford",
+  "w": 1200
  },
  "wickford-a130-drink-driver-jailed-ambulance-crash-officer": {
   "none": "no road named",
