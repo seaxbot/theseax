@@ -5171,6 +5171,436 @@
    ],
    "status": "caution",
    "note": "added for 250-a-day rule (15 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2009, admin Julie, no About text or written rules shown, quiet (about 21 posts a month). Wickford stories only; rotate with Wickford Local and Wickford Discussion Group (never the same story in two Wickford groups the same day). Not posted yet."
+  },
+  {
+   "id": "1508866676106628",
+   "key": "chelmsford-news-and-info-6628",
+   "name": "Chelmsford News & Info",
+   "members": 4696,
+   "postsMonth": 86,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "springfield",
+    "great baddow",
+    "writtle",
+    "broomfield"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Admin Todd, created 2015, no Group by banner, no rules listed; a Chelmsford news and information group."
+  },
+  {
+   "id": "1703420573259115",
+   "key": "chelmsford-gossip-5115",
+   "name": "Chelmsford Gossip",
+   "members": 9676,
+   "postsMonth": 46,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "springfield",
+    "great baddow",
+    "writtle"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Admins Steven and Grant, no rules listed. At 08:50 on 16 Dec it already showed 3 Seax posts Pending admin approval (from earlier posting not in this file): skip until they clear."
+  },
+  {
+   "id": "whatsgoingonchelmsford",
+   "key": "whats-going-on-chelmsford",
+   "name": "What's Going On Chelmsford?",
+   "members": 21584,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "chelmsford"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: events-only group ('ONLY CHELMSFORD BASED EVENTS'; no promotions, irrelevant links). Not for news."
+  },
+  {
+   "id": "chelmsfordcommunitygroupuk",
+   "key": "chelmsford-community-group-uk-165",
+   "name": "Chelmsford Community Group (165)",
+   "members": 165,
+   "postsMonth": 46,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Rules: respect admins, no bullying, one advertising post per person per day, 'Feel free to share local news and events as often as you like'."
+  },
+  {
+   "id": "1408355226046376",
+   "key": "chelmsford-city-adjacent-villages-6376",
+   "name": "Chelmsford City & adjacent villages, Essex",
+   "members": 4410,
+   "postsMonth": 6,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "writtle",
+    "broomfield",
+    "great baddow",
+    "springfield",
+    "galleywood"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Quiet (6 posts a month); historical or current Chelmsford stuff. Rules: be kind, no advertising for personal gain, no hate, posts must relate to Chelmsford or an adjacent village only. Chelmsford stories only, at most one a day."
+  },
+  {
+   "id": "762896178519666",
+   "key": "chelmsford-and-maldon-community-9666",
+   "name": "The Chelmsford and Maldon Community Group",
+   "members": 5704,
+   "postsMonth": 6,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "maldon",
+    "heybridge",
+    "south woodham",
+    "danbury"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Admin Lisa, for people who live or work in the Chelmsford and Maldon areas; no rules listed; quiet."
+  },
+  {
+   "id": "1433829144127158",
+   "key": "chelmsford-community-hub-7158",
+   "name": "Chelmsford community hub",
+   "members": 4253,
+   "postsMonth": 1308,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "springfield",
+    "great baddow",
+    "writtle",
+    "broomfield"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Very active; About: supporting local businesses and people, questions, advertising allowed; tags Politics, Volunteering."
+  },
+  {
+   "id": "2356648677903155",
+   "key": "peoples-of-basildon-3155",
+   "name": "The peoples of the Basildon",
+   "members": 919,
+   "postsMonth": 158,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "basildon",
+    "pitsea",
+    "laindon",
+    "vange"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Light-hearted Basildon chat group, admin Mickaela, no rules listed."
+  },
+  {
+   "id": "1748090442103863",
+   "key": "basildon-laindon-3863",
+   "name": "Basildon laindon",
+   "members": 160,
+   "postsMonth": 73,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "basildon",
+    "laindon"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Small, admin Amy, no rules listed."
+  },
+  {
+   "id": "454331138333142",
+   "key": "all-about-basildon-and-wickford-essex-live",
+   "name": "All about Basildon and Wickford (Essex Live)",
+   "members": 5334,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "basildon",
+    "wickford"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: Group by Essex Live (admins Matt Lee - Journalist and Essex Live). NEVER post (no Essex Live groups). At 08:49 on 16 Dec it showed 1 Seax post Pending admin approval from earlier posting: the owner may want to withdraw it."
+  },
+  {
+   "id": "hockleyandhawkwellpeople",
+   "key": "hockley-and-hawkwell-people",
+   "name": "Hockley and Hawkwell People",
+   "members": 39859,
+   "postsMonth": 1052,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "hockley",
+    "hawkwell"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: advertising (except charity) only with a paid £5 donation; a Page's news links would count as advertising. Not added."
+  },
+  {
+   "id": "weloveshoeburynessandthorpebay",
+   "key": "we-love-shoeburyness-thorpe-bay",
+   "name": "We love Shoeburyness and Thorpe Bay",
+   "members": 4473,
+   "postsMonth": 1519,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "shoeburyness",
+    "shoebury",
+    "thorpe bay",
+    "southend"
+   ],
+   "status": "caution",
+   "avoidTags": [
+    "Politics",
+    "Council",
+    "Council Watch"
+   ],
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Rules: no religious or political posts (will not be published), no buy/sell, one post a day for businesses. Non-political Shoeburyness/Southend stories only, one a day."
+  },
+  {
+   "id": "1802701897150291",
+   "key": "my-southend-on-sea-1291",
+   "name": "My Southend on Sea",
+   "members": 3127,
+   "postsMonth": 547,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend",
+    "leigh-on-sea",
+    "westcliff",
+    "shoebury"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Admin Aaly, no rules listed. At 08:50 on 16 Dec it showed 1 Seax post Pending admin approval from earlier posting: skip until it clears."
+  },
+  {
+   "id": "southendonseanoticeboard",
+   "key": "southend-notice-board",
+   "name": "Southend-on-Sea Notice Board",
+   "members": 1009,
+   "postsMonth": 90,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend",
+    "leigh-on-sea",
+    "westcliff",
+    "shoebury"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. For events, offers, jobs, public notices; rules: keep it civil, keep it local and relevant (local matters or a wider story's local relevance), a rule on how business posts get approved."
+  },
+  {
+   "id": "1242373349811628",
+   "key": "our-southend-caps-1628",
+   "name": "OUR SOUTHEND (287)",
+   "members": 287,
+   "postsMonth": 54,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Small, admin Jamie, no rules listed. Not the 10k Our Southend (our-southend-3387)."
+  },
+  {
+   "id": "LoveSouthend",
+   "key": "love-southend-on-sea",
+   "name": "Love Southend-on-Sea",
+   "members": 6047,
+   "postsMonth": 87,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: rule 3 bans self-promotion and irrelevant links (same rule kept Harlow for Everyone out). Not added."
+  },
+  {
+   "id": "colchesternoticeboard",
+   "key": "colchester-notice-board-small",
+   "name": "Colchester Notice Board (125)",
+   "members": 125,
+   "postsMonth": 47,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Small notice board for events, offers, jobs, public notices. Not the 15.5k Colchester Community Notice Board."
+  },
+  {
+   "id": "1965605587097788",
+   "key": "colchester-shopping",
+   "name": "Colchester shopping",
+   "members": 649,
+   "privacy": "Public",
+   "kind": "business",
+   "match": [
+    "colchester"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: shopping and trades promotion group. Not for news."
+  },
+  {
+   "id": "colchester",
+   "key": "colchester-life-eadt",
+   "name": "Colchester Life (East Anglian Daily Times)",
+   "members": 1753,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: run by the East Anglian Daily Times, a rival newspaper (treated like Essex Live groups). Not added."
+  },
+  {
+   "id": "maldoncommunity",
+   "key": "maldon-community-118",
+   "name": "Maldon Community (118)",
+   "members": 118,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "maldon"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: no posts in the last month; business posts need a paid fee. Not added."
+  },
+  {
+   "id": "1116938654990703",
+   "key": "rochford-4x4-club",
+   "name": "Rochford and District 4x4 Club",
+   "members": 2701,
+   "privacy": "Public",
+   "kind": "other",
+   "match": [],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: 4x4 pay and play site group. Not for news."
+  },
+  {
+   "id": "372433528291089",
+   "key": "leigh-on-sea-506",
+   "name": "Leigh-on-Sea (506)",
+   "members": 506,
+   "postsMonth": 206,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "leigh-on-sea",
+    "leigh",
+    "southend"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Active small Leigh group, no admin or rules listed."
+  },
+  {
+   "id": "519095884815913",
+   "key": "rochford-community-page-207",
+   "name": "Rochford Community page (207)",
+   "members": 207,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "rochford"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: no posts in the last month (dead group)."
+  },
+  {
+   "id": "550437229564549",
+   "key": "benfleet-discussion-page-133",
+   "name": "The Benfleet Discussion Page",
+   "members": 133,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "benfleet"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: no posts in the last month (dead group)."
+  },
+  {
+   "id": "8566080797",
+   "key": "canvey-island-220",
+   "name": "Canvey Island (220)",
+   "members": 220,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "canvey"
+   ],
+   "status": "off",
+   "note": "Vetted 16 Dec 2026: 3 posts a month, nearly dead. Not added."
+  },
+  {
+   "id": "715217157424378",
+   "key": "all-things-canvey-4278",
+   "name": "All Things Canvey",
+   "members": 3834,
+   "postsMonth": 762,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "canvey",
+    "castle point",
+    "benfleet"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. For everyone connected with Canvey; local businesses and hobbies welcome to share; admin Ryan."
+  },
+  {
+   "id": "988838204583703",
+   "key": "rayleigh-rochford-castlepoint-streetlife",
+   "name": "Rayleigh, Rochford and CastlePoint Streetlife",
+   "members": 735,
+   "postsMonth": 143,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "rayleigh",
+    "rochford",
+    "castle point",
+    "benfleet",
+    "hockley",
+    "canvey"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Admin Peter, no rules listed."
+  },
+  {
+   "id": "949993126742947",
+   "key": "your-billericay-2947",
+   "name": "Your Billericay",
+   "members": 333,
+   "postsMonth": 12,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "billericay"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Promotes Billericay high street, businesses, culture and community; rules: be kind, no hate."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
