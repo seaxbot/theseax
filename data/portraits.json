@@ -298,7 +298,8 @@
  },
  {
   "ids": [
-   "basildon-local-plan-deadline-extended-30-april-2027-pennycook-legal-threat"
+   "basildon-local-plan-deadline-extended-30-april-2027-pennycook-legal-threat",
+   "basildon-council-leader-andy-barnes-apologises-best-value-motion-passed"
   ],
   "match": "(?!x)x",
   "name": "The Basildon Centre, Basildon Council's offices",
@@ -4235,7 +4236,8 @@
  },
  {
   "ids": [
-   "essex-nhs-32000-extra-gp-appointments-winter-2026"
+   "essex-nhs-32000-extra-gp-appointments-winter-2026",
+   "wickford-232000-developers-health-money-unspent-runwell-road-gp-surgeries"
   ],
   "match": "\\b(GPs?|GP (surgery|surgeries|practices?|appointments?|services?|access)|[Ff]amily doctors?|[Dd]octors' surgery|[Dd]octor's surgery|[Gg]eneral practice)\\b",
   "notMatch": "\\b(Grand Prix|died|dies|death|dead|killed|fatal\\w*|inquest|coroner|court|jailed|sentenced|charged|arrest\\w*|police|assault\\w*|attack\\w*|stabb?\\w*|abuse\\w*|struck off|suspended|misconduct|tribunal|fire|blaze|sexual\\w*|fraud)\\b",
@@ -5948,5 +5950,37 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/southend-drug-driving-arrest/",
   "addedBy": "Essex Police news sweep, 15 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "ardleigh-asphalt-plant-crown-quarry-approved-66-objections"
+  ],
+  "match": "(?!x)x",
+  "name": "Crown Quarry, Ardleigh, during an archaeological dig in 2022",
+  "plainCaption": "Crown Quarry, Ardleigh, during an archaeological dig in 2022. Picture: Colchester Archaeological Trust, Wikimedia Commons, CC BY 4.0",
+  "wide": "/img/people/ardleigh-crown-quarry-wide.jpg",
+  "og": "/img/people/ardleigh-crown-quarry-og.jpg",
+  "creator": "Colchester Archaeological Trust",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Archaeologists_excavating_at_Crown_Quarry,_Old_Ipswich_Road,_Ardleigh,_Essex,_January_-_February_2022.jpg",
+  "addedBy": "owner, 16 Dec 2026 07:38 (\"use appropriate pics\")"
+ },
+ {
+  "ids": [
+   "south-woodham-ferrers-special-school-approved-former-chetwood-primary-site"
+  ],
+  "match": "(?!x)x",
+  "name": "Queen Elizabeth II Square, South Woodham Ferrers",
+  "plainCaption": "Queen Elizabeth II Square, South Woodham Ferrers. Picture: Richard Kelly, Wikimedia Commons, CC BY-SA 4.0",
+  "wide": "/img/people/south-woodham-ferrers-queen-elizabeth-square-wide.jpg",
+  "og": "/img/people/south-woodham-ferrers-queen-elizabeth-square-og.jpg",
+  "creator": "Richard Kelly",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_Square,_South_Woodham_Ferrers.jpg",
+  "addedBy": "owner, 16 Dec 2026 07:38 (\"use appropriate pics\")"
  }
 ]
