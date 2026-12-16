@@ -1090,7 +1090,8 @@ def portrait_figure(p):
     lic = f'<a href="{E(p["licenseUrl"])}" target="_blank" rel="noopener license">{E(p["license"])}</a>' if safe_url(p.get("licenseUrl")) else E(p.get("license"))
     src = f' via <a href="{E(p["source"])}" target="_blank" rel="noopener">{E(p.get("provider") or "source")}</a>' if safe_url(p.get("source")) else ""
     if p.get("plainCaption"):  # exactly this caption, shown once (owner, 23 Nov 2026: "Credit: family handout - Paul Spearing.")
-        return (f'<figure class="stock"><img src="{E(p["wide"])}?v=1" width="1200" height="655" alt="{E(p["name"])}" loading="eager" fetchpriority="high">'
+        # "tall" portrait pictures are shown whole at their own shape here too (owner, 16 Dec 2026: "pic is cut off")
+        return (f'<figure class="stock{" tall" if p.get("tall") else ""}"><img src="{E(p["wide"])}?v=1" width="{E(p.get("w") or 1200) if p.get("tall") else 1200}" height="{E(p.get("h") or 655) if p.get("tall") else 655}" alt="{E(p["name"])}" loading="eager" fetchpriority="high">'
                 f'<figcaption>{E(p["plainCaption"])}</figcaption></figure>')
     if p.get("noCaption"):  # no caption or credit at all (owner's choice, 17 Nov 2026)
         return (f'<figure class="stock"><img src="{E(p["wide"])}?v=1" width="1200" height="655" alt="{E(p["name"])}" loading="eager" fetchpriority="high"></figure>')
