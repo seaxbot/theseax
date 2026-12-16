@@ -1,3 +1,11 @@
+# OWNER RULE (Wed 16 Dec 2026, 23:21, STANDING): FIX WHAT THE BRIEF FLAGS
+Owner: "I also want you to check and fix any issues that are flagged on the Seax morning brief too."
+This OVERRIDES "This desk ADVISES ONLY" below and in the scheduled task's prompt, for fixes only. After the email is sent (never let fixing delay the 06:58 send):
+- Work through every problem the brief flagged about The Seax itself: wrong or out-of-date facts, broken or missing pictures, wrong captions, broken links, style breaches, duplicate stories, stale leads, desks that have stopped, data files with errors.
+- Check each against its source before changing anything (triple check). Fix stories by republishing the same id with tools/publish.py --items FILE --desk owner (time = now, keep researched/also), or fix data and rebuild with tools/build.py, then push. Never delete a story; a story that cannot be stood up is corrected or flagged to the owner.
+- Do NOT publish new stories from the leads section: those stay for the owner (other desks have their own publishing rules).
+- Then send a short second email to news@theseax.com, subject "Morning brief fixes <date>", listing each issue, what was changed (with link) or why it was left, and label it INBOX/UNREAD like the brief. Add the fixes to the morning-log line.
+
 # Owner's morning email: standing instructions (owner's request, 29 Nov 2026)
 
 OWNER RULE, 11 Dec 2026: every story, new or updated, goes through the three-pass check in ops/style.md section 0 (writing and construction in plain English; legal and editorial, including balance; accuracy) before it is published. Read that section every run.

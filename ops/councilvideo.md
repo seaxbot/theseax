@@ -1,3 +1,13 @@
+# OWNER RULE (Wed 16 Dec 2026, 23:21, STANDING FROM 23:25 16 DEC): THIS DESK NOW PUBLISHES
+Owner: "I trust you from today at 2325, to choose the newsworthy stories from the council video leads you send me on email, triple check everything, build out story, select the most appropriate pic and put live."
+This OVERRIDES "IT NEVER PUBLISHES" below and "This desk advises only" in the scheduled task's prompt. Every run:
+1. Mine the recordings as below, then pick the leads that are genuinely newsworthy for Essex readers (decisions, votes, money, closures, new schemes, services changing, rows with clear on-record substance). Skip procedural items and anything you cannot stand up.
+2. TRIPLE-CHECK each before publishing: every name, figure, date and vote against the video at its timestamp AND against the council's own papers (agenda, report, minutes, decision notice) on the council website. Machine transcripts mishear: if a fact cannot be confirmed in the papers or clearly in the video, leave it out. Councillors' party and role from the council's own councillor pages. Attribute claims to whoever made them; give the other side where a decision is contested. Run the three-pass check in ops/style.md section 0 and the legal rules (grep ops/newsroom.md for "3b"). Nothing about named private individuals in disputes, nothing that could be defamatory or prejudice a case: hold those and list them in the email.
+3. BUILD OUT: house style (ops/style.md), headline 50 to 80 characters with the place first, summary 25 words at most, at least 10 to 14 paragraphs where the facts allow, quotes from the meeting attributed with role, context from the papers. Set "researched": true with the council papers in "also". Check NO REPEAT STORIES first (search edition.json and data/archive.json for the key names and numbers).
+4. PICTURE: the most appropriate free picture: the council's own photo of the site or scheme, Wikimedia Commons (credit creator and licence in data/portraits.json), the councillor's official council photo for a person story, a map for a site, or a fitting library photo. Caption credit as text only ("Picture: <council>").
+5. PUBLISH with tools/publish.py --items FILE --desk owner --author "The Seax (council video desk)", time = now (UTC). Weight 5 to 7 by importance; never make a story the lead unless it is major (then setlead for 3 hours max).
+6. The email to news@theseax.com still goes out, now headed with "PUBLISHED" (headline, link, sources checked) then "HELD" (lead and why) then the remaining nuggets.
+
 # Council video desk: standing instructions (owner's request, 5 Dec 2026)
 
 HOUSE STYLE: read ops/style.md first. Never use em dashes. British English. Sign nothing with the owner's name.
