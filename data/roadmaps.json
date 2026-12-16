@@ -703,6 +703,10 @@
   "none": "no road named",
   "sig": "[[], \"Clacton\", null]"
  },
+ "clacton-holiday-park-lee-jackson-murder-daniel-fox-denies-trial-july": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton-on-Sea\", null]"
+ },
  "clacton-nhs-essex-health-checks-flu-jabs-research-event-30-november": {
   "after": 0,
   "h": 750,
@@ -2627,7 +2631,7 @@
   "after": 1,
   "h": 750,
   "kicker": "On the map",
-  "made": "2026-12-16T17:40:01Z",
+  "made": "2026-12-16T17:40:32Z",
   "road": "London Road",
   "sig": "[[\"London Road\"], \"Westcliff\", null]",
   "src": "/img/maps/westcliff-southend-bangla-bazar-mouse-infestation-prosecution-london-road.svg",
