@@ -12482,8 +12482,8 @@
    "s": "basildon-hospital-stillbirths-urgent-review",
    "t": 1797443291564,
    "h": "Basildon Hospital reviews stillbirths after rate doubles in two years",
-   "result": "pending",
-   "note": "Scheduled 17:41 run 16 Dec; Thurrock families use Basildon Hospital; trust board figures only, no case identified, reduced-movements advice from the story; hospital picture; composer read The Seax; legal check passed x3; group's 1st Seax post today; submitted for admin approval"
+   "result": "live",
+   "note": "Scheduled 17:41 run 16 Dec; Thurrock families use Basildon Hospital; trust board figures only, no case identified, reduced-movements advice from the story; hospital picture; composer read The Seax; legal check passed x3; group's 1st Seax post today; submitted for admin approval; approved by an admin (notification about 18:05), logged live"
   },
   {
    "g": "chelmsford-community-uk-3645",
@@ -12524,6 +12524,14 @@
    "h": "Thurrock: Lower Thames Crossing toll law clears the Commons",
    "result": "pending",
    "note": "Scheduled 17:41 run 16 Dec; called a bill backed by MPs, Lords next (a first draft saying 'the law' was cleared before posting); Thames picture; composer read The Seax; legal check passed x3; group's 3rd Seax post today; shown in my_pending_content (admin approval)"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "essex-county-council-reforming-essex-2026-30-strategy-consultation",
+   "t": 1797444506903,
+   "h": "Essex County Council asks residents to shape its four-year plan",
+   "result": "live",
+   "note": "Scheduled 17:41 run 16 Dec; council facts only (draft four-year plan, less bureaucracy, smaller council, difficult decisions, comments until 17 January); Brentwood is an ECC area; Welcome to Essex picture; composer read The Seax; legal check passed x3; group's 3rd Seax post today; live, shown in the group feed as Just now"
   }
  ],
  "joins": [
