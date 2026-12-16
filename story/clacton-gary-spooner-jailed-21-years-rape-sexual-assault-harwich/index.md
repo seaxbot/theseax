@@ -1,4 +1,4 @@
-# Clacton man jailed for 21 years after attacks on a woman and a teenage girl
+# Clacton man jailed for 21 years for sex attacks on two victims
 
 **Gary Spooner, 26, attacked a woman in Harwich and a teenage girl in Clacton last year. A jury found him guilty.**
 
@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Cla
 
 ## Key points
 
-- Jailed for 21 years at Chelmsford Crown Court
+- Sentenced at Chelmsford Crown Court after a jury trial
 - Convicted of two counts of rape and two other sexual offences
 - Given 20-year restraining and sexual harm prevention orders
 - Free support from Synergy Essex on 0300 003 7777
