@@ -5958,8 +5958,8 @@
     "waltham abbey",
     "epping forest"
    ],
-   "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Admin Edyta, no About text, no written rules, no Group by banner, not Essex Live. Waltham Abbey and Epping Forest stories."
+   "status": "off",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Admin Edyta, no About text, no written rules, no Group by banner, not Essex Live. Waltham Abbey and Epping Forest stories. SET OFF the same run after reading the feed: almost all posts are business adverts (adverts-only group)."
   },
   {
    "id": "542803182420186",
@@ -5998,6 +5998,48 @@
    "match": [],
    "status": "off",
    "note": "vetted 16 Dec 2026, 20:41 run: a Lithuanian-language social group."
+  },
+  {
+   "id": "333697715488129",
+   "key": "spotted-in-clacton-8129",
+   "name": "spotted in clacton",
+   "members": 2620,
+   "postsMonth": 1119,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "clacton",
+    "tendring",
+    "jaywick"
+   ],
+   "status": "off",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined. Admin is The Personalisation Station (a local business, not a news outlet, not Essex Live); no About text, no written rules; very busy (about 40 posts a day). Clacton and Tendring stories. SET OFF the same run after reading the feed: almost all posts are business adverts (adverts-only group)."
+  },
+  {
+   "id": "931731550325502",
+   "key": "friends-of-rochford-5502",
+   "name": "Friends of Rochford",
+   "members": 1836,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "rochford"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: a chat group for Rochford volunteers, not a news or community-news group."
+  },
+  {
+   "id": "376505850268390",
+   "key": "south-woodham-ferrers-27",
+   "name": "South Woodham Ferrers (Lizhearts)",
+   "members": 27,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "south woodham"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: 27 members, dead (no posts in a month)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
