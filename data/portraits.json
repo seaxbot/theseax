@@ -6034,5 +6034,23 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/rapist-jailed-for-21-years/",
   "addedBy": "Essex Police news sweep, 16 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "charity": "st-clare-hospice",
+  "ids": [
+   "harlow-st-clare-hospice-sahara-trek-raises-118000"
+  ],
+  "name": "St Clare Hospice",
+  "label": "Logo",
+  "wide": "/img/people/logo-st-clare-hospice-wide.jpg",
+  "og": "/img/people/logo-st-clare-hospice-og.jpg",
+  "creator": "St Clare Hospice",
+  "provider": "St Clare Hospice",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://stclarehospice.org.uk/",
+  "notMatch": "\\b(dies|died|death|dead|killed|fatal|crash|collision|stabb|shot|murder|manslaughter|jailed|sentenced|court|charged|guilty|arrest|police|fraud|theft|stole|inquest|coroner|abuse|assault)",
+  "addedBy": "photo desk 16 Dec 2026 (owner's rule, 22 Nov 2026: charity stories always use the charity's logo)",
+  "match": "\\bSt[\\s-]Clare[\\s-]Hospice\\b"
  }
 ]
