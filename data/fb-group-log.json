@@ -9242,8 +9242,8 @@
    "s": "stansted-contactless-egates-facial-recognition-early-2027",
    "t": 1797149378000,
    "h": "Stansted arrivals to skip passport scan at new eGates by early 2027",
-   "result": "pending",
-   "note": "Trial 2 Dec; 13 Dec 07:41 run; Stansted eGates (w6, Uttlesford; neighbouring west Essex) 9 of 11; no politics, fits rules; posted 08:09, held for admin approval"
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 13 Dec 07:41 run; Stansted eGates (w6, Uttlesford; neighbouring west Essex) 9 of 11; no politics, fits rules; posted 08:09, held for admin approval; 16 Dec 12:47: no longer pending; group shows 3 published and a Declined with feedback list, so live or declined, not checked one by one"
   },
   {
    "g": "chelmsford-community-uk-3645",
@@ -9642,8 +9642,8 @@
    "s": "colchester-hospital-trust-corridor-care-nearly-triples-mid-south-essex-november",
    "t": 1797239340477,
    "h": "Colchester's hospital trust sees A&E corridor care almost triple since May",
-   "result": "pending",
-   "note": "Trial 2 Dec; 14 Dec 08:41 run; corridor care (w7) 6 of 11; Harlow angle (Princess Alexandra four a day, among trusts close to zero), from the story; health statistics, not politics, so within the group's no-politics rule; legal check passed; posted 09:08, submitted for admin approval"
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 14 Dec 08:41 run; corridor care (w7) 6 of 11; Harlow angle (Princess Alexandra four a day, among trusts close to zero), from the story; health statistics, not politics, so within the group's no-politics rule; legal check passed; posted 09:08, submitted for admin approval; 16 Dec 12:47: no longer pending; group shows 3 published and a Declined with feedback list, so live or declined, not checked one by one"
   },
   {
    "g": "essex-uk-community-2437",
@@ -10482,8 +10482,8 @@
    "s": "essex-school-vapes-etomidate-spice-police-tests",
    "t": 1797339600000,
    "h": "Essex police tests find rare anaesthetic in vape seized at school",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; School vapes 6; non-political police story (group bans politics); its 2nd Seax post today; no Seax post pending (checked 12:59); newest group post not ours; composer read The Seax; vapes picture preview; no school or pupil identified; legal check passed x3; pending admin approval (my_pending_content)"
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 12:41 run; School vapes 6; non-political police story (group bans politics); its 2nd Seax post today; no Seax post pending (checked 12:59); newest group post not ours; composer read The Seax; vapes picture preview; no school or pupil identified; legal check passed x3; pending admin approval (my_pending_content); 16 Dec 12:47: no longer pending; group shows 3 published and a Declined with feedback list, so live or declined, not checked one by one"
   },
   {
    "g": "chelmsford-community-group-ccg",
@@ -11034,8 +11034,8 @@
    "s": "essex-school-vapes-etomidate-spice-police-tests",
    "t": 1797364522000,
    "h": "Essex police tests find rare anaesthetic in vape seized at school",
-   "result": "pending",
-   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 19:41 run; composer read The Seax; legal check passed x3; SCHOOL VAPES; 'an Essex school' only, no school, pupil, town or seller named or implied (nothing about Maldon schools); 'contained traces of' wording; Essex Police credited; NEW group added for the 250-a-day rule (Maldon Residents Group, 8.6k); in Pending; Participation review questions (live in Maldon? business?) NOT answered, closed; Post clicked about 19:55:22"
+   "result": "declined",
+   "note": "Trial 2 Dec; OWNER PUSH 15 Dec (go big); 15 Dec 19:41 run; composer read The Seax; legal check passed x3; SCHOOL VAPES; 'an Essex school' only, no school, pupil, town or seller named or implied (nothing about Maldon schools); 'contained traces of' wording; Essex Police credited; NEW group added for the 250-a-day rule (Maldon Residents Group, 8.6k); in Pending; Participation review questions (live in Maldon? business?) NOT answered, closed; Post clicked about 19:55:22; 16 Dec 12:46: pending empty, Declined shows 1 post: declined"
   },
   {
    "g": "maldon-district-community-hub",
@@ -11956,6 +11956,14 @@
    "h": "Thurrock rents rise fastest in Essex, up 5.5% in a year",
    "result": "pending",
    "note": "Owner push 16 Dec (scheduled 12:41 run); Epping Forest figure (dearest, £1,849, up about 4.6%); composer read The Seax; legal check passed x3 (ONS figures only); housing picture; 'submitted to group admins', logged pending"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "southend-little-legs-nursery-ofsted-needs-attention-rochford-road",
+   "t": 1797425275000,
+   "h": "Southend nursery Little Legs told teaching needs attention by Ofsted",
+   "result": "live",
+   "note": "Owner push 16 Dec (scheduled 12:41 run); first group for this story; balanced hook (safeguarding met, parents praise, teaching needs attention), Ofsted facts only; picture is the nursery itself; group's 3rd Seax post today (max); composer read The Seax; legal check passed x3; live, in my_posted_content"
   }
  ],
  "joins": [
