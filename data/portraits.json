@@ -6052,5 +6052,22 @@
   "notMatch": "\\b(dies|died|death|dead|killed|fatal|crash|collision|stabb|shot|murder|manslaughter|jailed|sentenced|court|charged|guilty|arrest|police|fraud|theft|stole|inquest|coroner|abuse|assault)",
   "addedBy": "photo desk 16 Dec 2026 (owner's rule, 22 Nov 2026: charity stories always use the charity's logo)",
   "match": "\\bSt[\\s-]Clare[\\s-]Hospice\\b"
+ },
+ {
+  "ids": [
+   "braintree-town-george-borg-returns-director-of-football"
+  ],
+  "match": "(?!x)x",
+  "name": "George Borg",
+  "label": "Picture",
+  "plainCaption": "George Borg. Picture: Braintree Town FC",
+  "wide": "/img/people/braintree-town-george-borg-wide.jpg",
+  "og": "/img/people/braintree-town-george-borg-og.jpg",
+  "creator": "Braintree Town FC",
+  "provider": "Braintree Town FC",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://braintreetownfc.com/news/george-borg-joins-under-new-role-as-director-of-football",
+  "addedBy": "owner, 16 Dec 2026 14:31 (sent the club's post to check); the club's own announcement picture"
  }
 ]
