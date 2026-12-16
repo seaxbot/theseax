@@ -6085,8 +6085,128 @@
     "rayleigh",
     "rochford"
    ],
+   "status": "off",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Group by Rayleigh Marketing (a local marketing Page, not a news outlet, not Essex Live); admins Secret Rayleigh and 3 others. About: what's going on in Rayleigh, nothing nasty. Rule: just be nice; the admin shares few promotional or business posts unless funny, interesting or Rayleigh-related (so expect posts to be admin-approved). Rayleigh stories only. SET OFF 16 Dec 21:15: its first Seax post (rents) was declined by an admin within minutes.",
+   "approval": "auto-declined"
+  },
+  {
+   "id": "584040098400672",
+   "key": "billericay-toddlers-group-0672",
+   "name": "Billericay and surrounding areas toddlers group",
+   "members": 3431,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: a toddlers and parents group; not a news group."
+  },
+  {
+   "id": "359059827837417",
+   "key": "harlow-spotted-7417",
+   "name": "Harlow spotted",
+   "members": 3506,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: dead (no posts in a month) and an earlier Seax post still Pending admin approval."
+  },
+  {
+   "id": "1447282019785198",
+   "key": "harlow-and-surrounding-areas-5198",
+   "name": "Harlow and Surrounding Areas",
+   "members": 2118,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: run from outside the UK (location Isle of Man, same admin network as 638229565604862); rule bans self-promotion and irrelevant links."
+  },
+  {
+   "id": "638229565604862",
+   "key": "harlow-sawbridgeworth-stortford-2862",
+   "name": "Harlow Sawbridgeworth Bishop's Stortford And Surrounding Areas",
+   "members": 4923,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: run from outside the UK (location Auckland, New Zealand; admin network shared with 1447282019785198); rule bans self-promotion and irrelevant links."
+  },
+  {
+   "id": "509071322483293",
+   "key": "rayleigh-benfleet-thundersley-giveaways",
+   "name": "Rayleigh,benfleet and Thundersley give aways",
+   "members": 773,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: a give-away group."
+  },
+  {
+   "id": "205423033386786",
+   "key": "thurrock-resident-engagement",
+   "name": "Thurrock Resident Engagement",
+   "members": 1695,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: run by Thurrock Council's Resident Engagement Team; not a place for outside news links."
+  },
+  {
+   "id": "thurrockfamiliesshare",
+   "key": "thurrock-families-share",
+   "name": "Thurrock Families Share",
+   "members": 2169,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: participation needs 3 membership questions and rule agreement (never answer); rules say avoid off-site links, once a week."
+  },
+  {
+   "id": "175954680643051",
+   "key": "be-positive-rayleigh",
+   "name": "Be Positive Rayleigh",
+   "members": 213,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: dead (1 post in a month); positive posts only."
+  },
+  {
+   "id": "bowersgifford",
+   "key": "bowers-gifford-north-benfleet-community",
+   "name": "Bowers Gifford And North Benfleet Community Group",
+   "members": 5850,
+   "postsMonth": 126,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "bowers gifford",
+    "north benfleet",
+    "basildon",
+    "pitsea"
+   ],
    "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Group by Rayleigh Marketing (a local marketing Page, not a news outlet, not Essex Live); admins Secret Rayleigh and 3 others. About: what's going on in Rayleigh, nothing nasty. Rule: just be nice; the admin shares few promotional or business posts unless funny, interesting or Rayleigh-related (so expect posts to be admin-approved). Rayleigh stories only."
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Admins Lesley and 4 others, no Group by banner, not Essex Live. About: a representative community board. Rules: be kind, no hate, no promotions or spam (spam and irrelevant links not allowed; first post must not be an advert), privacy. Basildon-borough stories only."
+  },
+  {
+   "id": "357894203679986",
+   "key": "canvey-seafront-9986",
+   "name": "Canvey Seafront",
+   "members": 1748,
+   "postsMonth": 7,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "canvey"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: 'All Things Canvey Seafront', quiet (7 posts a month); too narrow for news."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
