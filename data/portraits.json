@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "mersea-strood-saxon-causeway-colchester-local-heritage-list"
+  ],
+  "match": "(?!x)x",
+  "name": "The Strood causeway to Mersea Island at high tide",
+  "plainCaption": "The Strood causeway to Mersea Island at high tide. Picture: Lee Garton, Wikimedia Commons, CC BY-SA 3.0",
+  "wide": "/img/people/mersea-strood-causeway-wide.jpg",
+  "og": "/img/people/mersea-strood-causeway-og.jpg",
+  "creator": "Lee Garton",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Mersea_Causeway_The_Strood_-_panoramio.jpg",
+  "addedBy": "owner, 16 Dec 2026 07:24 (\"Use this for mersea causeway\")"
+ },
+ {
+  "ids": [
    "colchester-924-homes-128-affordable-14-percent-monitoring-statement-2026"
   ],
   "match": "(?!x)x",
