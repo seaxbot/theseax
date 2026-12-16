@@ -5666,6 +5666,77 @@
    ],
    "status": "caution",
    "note": "Vetted 16 Dec 2026 (17:41 run): platform for the village of Stock near Billericay and Galleywood, admin Fred, no Group by banner, not Essex Live, no written rules. Stock-only stories; not posted yet."
+  },
+  {
+   "id": "1870217529914587",
+   "key": "hockley-and-hawkwell-7529",
+   "name": "Hockley & Hawkwell",
+   "members": 1980,
+   "postsMonth": 315,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "hockley",
+    "hawkwell",
+    "rochford"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Created May 2017, admins Julie and Michael; About: community group for residents of Hockley and Hawkwell, run by Rochford District Residents. Rules: residents of Hockley and Hawkwell; no advertising (free items allowed); no blank profiles; no anonymous posts. No Group by banner, not Essex Live. Rochford-district public-interest news only, sparingly (one a day at most)."
+  },
+  {
+   "id": "720508442046571",
+   "key": "your-hadleigh-essex-6571",
+   "name": "Your Hadleigh Essex",
+   "members": 1002,
+   "postsMonth": 37,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "hadleigh",
+    "castle point"
+   ],
+   "status": "hold",
+   "note": "vetted 16 Dec 2026, 20:41 run: 'Your request to participate is pending approval' (admins Skyline Media and Sandra). Never post until the participation review clears; never answer its questions."
+  },
+  {
+   "id": "275240462904560",
+   "key": "warley-community-essex-4560",
+   "name": "WARLEY COMMUNITY (Essex)",
+   "members": 2570,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "warley",
+    "brentwood"
+   ],
+   "status": "hold",
+   "note": "vetted 16 Dec 2026, 20:41 run: 'Your membership is pending' (join request, not a member). Never post."
+  },
+  {
+   "id": "237689040303964",
+   "key": "stanford-le-hope-3964",
+   "name": "Stanford le Hope",
+   "members": 200,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "stanford-le-hope"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: dead (no posts in the last month), 200 members."
+  },
+  {
+   "id": "1032331236807757",
+   "key": "ongar-essex-7757",
+   "name": "Ongar Essex",
+   "members": 66,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "ongar"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: dead (1 post in a month), 66 members."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
