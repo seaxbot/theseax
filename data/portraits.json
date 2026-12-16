@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "essex-county-council-climate-commission-climate-east-net-zero-braintree-told"
+  ],
+  "match": "(?!x)x",
+  "name": "Illustration: a warm home and an electric car on charge",
+  "label": "Illustration",
+  "wide": "/img/people/essex-green-schemes-warm-homes-ev-illustration-wide.jpg",
+  "og": "/img/people/essex-green-schemes-warm-homes-ev-illustration-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 16 Dec 2026 07:27 (\"For green homes Braintree story use\")"
+ },
+ {
+  "ids": [
    "mersea-strood-saxon-causeway-colchester-local-heritage-list"
   ],
   "match": "(?!x)x",
