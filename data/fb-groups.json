@@ -6207,6 +6207,68 @@
    ],
    "status": "off",
    "note": "vetted 16 Dec 2026, 20:41 run: 'All Things Canvey Seafront', quiet (7 posts a month); too narrow for news."
+  },
+  {
+   "id": "1326859558897987",
+   "key": "basildon-localsconnect-7987",
+   "name": "Basildon - Wickford, Billericay, Rayleigh, Brentwood & Maldon LocalsConnect",
+   "members": 3194,
+   "postsMonth": 2840,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "basildon",
+    "wickford",
+    "billericay",
+    "pitsea",
+    "laindon"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Created October 2025, admin account 'Wickford' (same network as Essex Locals Connected and Billericay Locals Connected), no Group by banner, not Essex Live, no written rules; very busy (about 110 posts a day, many local business posts). Basildon-borough stories."
+  },
+  {
+   "id": "490891519266670",
+   "key": "all-about-colchester-6670",
+   "name": "All about Colchester",
+   "members": 1536,
+   "postsMonth": 23,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2022, admins Shula and Vikki, no Group by banner, not Essex Live, no written rules; About: local info on what Colchester has to offer, local events and places. Quiet. Upbeat Colchester stories."
+  },
+  {
+   "id": "815422685205277",
+   "key": "frinton-walton-3-2k-5277",
+   "name": "Frinton on Sea and Walton on Naze",
+   "members": 3191,
+   "postsMonth": 983,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "frinton",
+    "walton",
+    "tendring"
+   ],
+   "status": "caution",
+   "note": "added for 250-a-day rule (16 Dec 2026, 20:41 run). Already joined (groups/joins). Admin Marc, no About text, no written rules, no Group by banner, not Essex Live; busy (about 34 posts a day). Check the feed is not adverts-only before the first post. Frinton, Walton and Tendring stories. Not posted yet."
+  },
+  {
+   "id": "780534448625409",
+   "key": "it-all-happens-in-colchester",
+   "name": "It all happens in Colchester",
+   "members": 15497,
+   "postsMonth": 458,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "colchester"
+   ],
+   "status": "off",
+   "note": "vetted 16 Dec 2026, 20:41 run: a what's-on page for gigs, festivals and events; rule bans self-promotion and irrelevant links. Not for news (an events story only, if ever)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
