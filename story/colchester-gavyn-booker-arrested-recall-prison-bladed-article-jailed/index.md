@@ -18,7 +18,7 @@ Essex Police said Booker, 34, of no fixed address, was arrested on Sunday 13 Dec
 
 He was also charged with possession of a bladed article. He pleaded guilty and was sentenced to two months in prison at Chelmsford Magistrates' Court on Tuesday 15 December.
 
-Officers thanked everyone who shared their appeal. We reported on [the appeal to find him](https://theseax.com/story/colchester-gavyn-booker-wanted-recall-prison/) in November.
+Officers thanked everyone who shared their appeal, which was first issued in November.
 
 ## Sources
 
