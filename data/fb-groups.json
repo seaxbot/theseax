@@ -7360,7 +7360,7 @@
    ],
    "status": "caution",
    "perWeek": 3,
-   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created July 2024, admin Colin, no Group by banner, not Essex Live; about 311 posts a month; no About text or written rules. Billericay and Basildon borough stories. First Seax post (Christmas services) submitted for admin approval.",
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created July 2024, admin Colin, no Group by banner, not Essex Live; about 311 posts a month; no About text or written rules. Billericay and Basildon borough stories. First Seax post (Christmas services) submitted for admin approval. Approved within minutes (notification 21:09).",
    "approval": "admin approval"
   },
   {
@@ -7395,6 +7395,67 @@
    "status": "caution",
    "perWeek": 1,
    "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2011, admins Don and Joe, no About text or rules shown, quiet (about 4 posts a month). Brentwood stories only, sparingly."
+  },
+  {
+   "id": "378820092460002",
+   "key": "thurrock-essex-traffic-watch",
+   "name": "Thurrock and Essex traffic watch",
+   "members": 4654,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "thurrock",
+    "dartford",
+    "a13",
+    "m25",
+    "a127",
+    "grays",
+    "lakeside"
+   ],
+   "onlyTags": [
+    "Transport",
+    "Travel",
+    "Roads"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "instant",
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2016, admins Zo and 2 others, not Essex Live; about 16 posts a month (Thurrock Nub News posts there). About: 'Sharing info to keep us moving'. Rule: traffic information only, nothing other than traffic-related items. Thurrock and south Essex road and crossing stories only. First Seax post (Dartford tunnel closures) live at once."
+  },
+  {
+   "id": "1155592091913522",
+   "key": "wickford-chat-and-views",
+   "name": "Wickford chat and views",
+   "members": 1583,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "wickford",
+    "runwell",
+    "shotgate",
+    "basildon"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2022, admin is a local diet business (The 1:1 Cambridge diet with Andrea), not Essex Live; about 354 posts a month; no About text or rules shown. Wickford and Basildon borough stories; not posted yet."
+  },
+  {
+   "id": "505272313429830",
+   "key": "spotted-in-clacton-surrounding-9830",
+   "name": "spotted in clacton and surrounding area",
+   "members": 5928,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "clacton",
+    "jaywick",
+    "holland-on-sea",
+    "great clacton",
+    "st osyth"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2020, admins Emma and Pete, not Essex Live; about 541 posts a month. About: 'The best of Clacton in one group. Only friendly posts will be allowed.' At 21:09 on 17 Dec it showed 1 Seax post Pending admin approval (an earlier post, not in the log): skip until it clears; friendly, useful Clacton stories only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",

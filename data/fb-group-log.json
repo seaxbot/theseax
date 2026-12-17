@@ -14418,8 +14418,8 @@
    "s": "christmas-services",
    "t": 1797541568000,
    "h": "christmas-services",
-   "result": "pending",
-   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview; composer read The Seax; Basildon fact from data/xmas-services.json (Christmas Day bins to Tue 29 Dec; no garden waste 25 Dec to 15 Jan, back Mon 18 Jan); share ask; link #basildon; legal check x3; Post clicked about 21:06:08 (a few seconds under 3 minutes after the previous post, as the shell wait timed out; the owner's 16 Dec push allows 1 minute); 'submitted to group admins for approval': pending"
+   "result": "live",
+   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview; composer read The Seax; Basildon fact from data/xmas-services.json (Christmas Day bins to Tue 29 Dec; no garden waste 25 Dec to 15 Jan, back Mon 18 Jan); share ask; link #basildon; legal check x3; Post clicked about 21:06:08 (a few seconds under 3 minutes after the previous post, as the shell wait timed out; the owner's 16 Dec push allows 1 minute); 'submitted to group admins for approval': pending; approved (notification by 21:09): live"
   },
   {
    "g": "loughton-life",
@@ -14428,6 +14428,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview; composer read The Seax; Epping Forest fact from data/xmas-services.json (council car parks free on bank holidays and December weekends); a first draft adding 'handy for Christmas shopping in Loughton' was cut as not in the guide; share ask; link #epping-forest; legal check x3; Post clicked about 21:07:53, only about 1m45s after the previous post (my clock check was skipped by mistake; within the owner's 16 Dec 1-minute rule, not the task's 3-minute rule); showed 'Just now': live"
+  },
+  {
+   "g": "thurrock-essex-traffic-watch",
+   "s": "thurrock-dartford-crossing-tunnel-closures-weekend-19-20-december-christmas-pause",
+   "t": 1797541860000,
+   "h": "Thurrock drivers face overnight Dartford tunnel shutdowns this weekend",
+   "result": "live",
+   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; 2nd group for the Dartford tunnel closures (w5, owner's 16 Dec push allows 5+; closures run until 5.30am Mon 21 Dec, so still live); traffic-only group, story fits; newest post not ours, none pending; QEII bridge preview (story's own picture); composer read The Seax; times and height limits as the story; legal check x3; Post clicked 21:11:00; showed 'Just now': live"
   }
  ],
  "joins": [
