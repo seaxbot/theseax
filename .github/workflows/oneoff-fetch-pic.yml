@@ -16,7 +16,7 @@ jobs:
       - run: |
           mkdir -p img/people/src/rc17
           i=0
-          for u in "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Civic_Suite%2C_2_Hockley_Road%2C_Rayleigh%2C_Essex.jpg/1600px-Civic_Suite%2C_2_Hockley_Road%2C_Rayleigh%2C_Essex.jpg"; do
+          for u in "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Civic_Suite%2C_2_Hockley_Road%2C_Rayleigh%2C_Essex.jpg/1920px-Civic_Suite%2C_2_Hockley_Road%2C_Rayleigh%2C_Essex.jpg"; do
             i=$((i+1)); curl -sSfL -A "Mozilla/5.0 (compatible; TheSeaxPhotoDesk/1.0; +https://theseax.com/about/)" -o "img/people/src/rc17/$i.jpg" "$u" || { echo "fail $u"; rm -f "img/people/src/rc17/$i.jpg"; }
           done
           ls -la img/people/src/rc17
