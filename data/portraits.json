@@ -16,6 +16,23 @@
  },
  {
   "ids": [
+   "rochford-alan-wigington-65-missing-police-appeal-southend"
+  ],
+  "match": "(?!x)x",
+  "name": "Alan Wigington",
+  "label": "Picture",
+  "wide": "/img/people/rochford-alan-wigington-missing-wide.jpg",
+  "og": "/img/people/rochford-alan-wigington-missing-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "Alan Wigington. Picture: Essex Police",
+  "addedBy": "owner 17 Dec 16:09; Essex Police Rochford missing appeal. REMOVE PICTURE WHEN FOUND."
+ },
+ {
+  "ids": [
    "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas"
   ],
   "match": "(?!x)x",
