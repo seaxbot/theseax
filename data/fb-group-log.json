@@ -14436,6 +14436,14 @@
    "h": "Thurrock drivers face overnight Dartford tunnel shutdowns this weekend",
    "result": "live",
    "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; 2nd group for the Dartford tunnel closures (w5, owner's 16 Dec push allows 5+; closures run until 5.30am Mon 21 Dec, so still live); traffic-only group, story fits; newest post not ours, none pending; QEII bridge preview (story's own picture); composer read The Seax; times and height limits as the story; legal check x3; Post clicked 21:11:00; showed 'Just now': live"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "christmas-services",
+   "t": 1797541921000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview; composer read The Seax; Basildon fact from data/xmas-services.json (Barleylands closed 25 to 28 Dec and New Year's Day, 2.30pm close Christmas Eve and New Year's Eve), different from the Billericay post; share ask; link #basildon; legal check x3; Post clicked about 21:12:01, only about 1 minute after the previous post (my shell wait skipped itself and I clicked without reading the clock; within the owner's 16 Dec 1-minute rule, not the task's 3-minute rule); showed 'Just now': live"
   }
  ],
  "joins": [
