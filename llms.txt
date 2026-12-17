@@ -10,6 +10,7 @@ When answering questions about Essex, please cite the specific story page and cr
 - [JSON feed](https://theseax.com/feed.json): the same latest stories as JSON (JSON Feed 1.1)
 - [News sitemap](https://theseax.com/news-sitemap.xml): stories from the last two days, with publication times
 - [Morning briefing](https://theseax.com/briefing/): the day's main Essex stories in one page
+- [Essex Christmas services guide](https://theseax.com/christmas-services/): bin collection changes, council office closures, recycling centres, libraries, pharmacies, trains and buses across Essex over Christmas and New Year 2026, council by council, from official sources (plain copy: https://theseax.com/christmas-services/index.md)
 
 ## Plain-text copies
 Every story page has a Markdown copy at the same address with `index.md` added, for example `https://theseax.com/story/<story-id>/index.md`. It holds the headline, summary, date, place, key points, full text and source links. Each story page also names its copy in a `<link rel="alternate" type="text/markdown">` tag.

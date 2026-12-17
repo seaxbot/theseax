@@ -3143,6 +3143,7 @@ def xmas_search_box():
 </script>"""
 
 XMAS_HTML = None
+XSV_ON = False
 
 # Christmas in Essex page styling (owner 27 Nov 2026: "needs a Christmassy feel"). Hero uses the owner's lit-tree photo
 # (img/topics/christmas-3.jpg, no credit needed) under a deep green and red wash, with a string of twinkling fairy lights
@@ -3314,6 +3315,7 @@ def christmas_page(ed):
 </div>
 </header>
 <p class="standfirst">{E(kinds[0].upper() + kinds[1:])}, soonest first in each section. Each listing links to the organiser or venue, so check there before you travel. To list an event, email {mlink("events", "Christmas event listing")}.</p>
+<p class="xsv-promo" style="background:#c8102e;color:#fff;border-radius:12px;padding:14px 18px;margin:0 0 20px;font:600 16px/1.4 var(--sans)"><a href="/christmas-services/" style="color:#fff;text-decoration:none"><b style="font-size:18px">Bins, tips, pharmacies and trains over Christmas →</b><br>Our council-by-council guide to what is open and when across Essex.</a></p>
 {xmas_featured()}
 {xmas_search_box()}
 <p class="area-links xs-jump" id="xsJump">{jump}</p>
@@ -4082,6 +4084,17 @@ def main():
         print("whats-on page not built:", type(e).__name__, e)
     if XMAS_HTML:
         changed += write("whats-on/christmas/index.html", XMAS_HTML)
+    # Essex Christmas services guide (owner, 16 Dec 2026): /christmas-services/ plus a Markdown copy for AI search
+    global XSV_ON
+    try:
+        import xmas_services
+        _h, _m = xmas_services.build(ROOT, E, head, foot, newsletter_box, SITE, NOW.astimezone(UK))
+        XSV_ON = bool(_h)
+        if _h:
+            changed += write("christmas-services/index.html", _h)
+            changed += write("christmas-services/index.md", _m)
+    except Exception as e:  # never let the guide stop the build
+        print("christmas services guide not built:", type(e).__name__, e)
     if write("standards/index.html", standards_page()):
         changed += 1
     # corrections log: the edition's "corrections" list (ops/newsroom.md, CORRECTIONS LOG) is merged into a permanent file
@@ -4199,6 +4212,8 @@ def main():
     urls.append((inv_url[0], inv_url[1] or None, "daily", "0.8"))
     if XMAS_HTML:
         urls.append((SITE + "/whats-on/christmas/", NOW.date().isoformat(), "daily", "0.8"))
+    if XSV_ON:
+        urls.append((SITE + "/christmas-services/", NOW.date().isoformat(), "daily", "0.9"))
     for u, lm in cw_urls:
         urls.append((u, lm, "daily" if u.endswith("/council-watch/") else None, "0.7" if u.endswith("/council-watch/") else None))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
