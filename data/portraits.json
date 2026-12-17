@@ -16,6 +16,23 @@
  },
  {
   "ids": [
+   "basildon-social-spark-health-hub-basildon-college-300000"
+  ],
+  "match": "(?!x)x",
+  "name": "Artist's impression of the Social Spark hub at Basildon College",
+  "label": "Picture",
+  "wide": "/img/people/basildon-social-spark-hub-college-wide.jpg",
+  "og": "/img/people/basildon-social-spark-hub-college-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "An artist's impression of the Social Spark hub. Picture: Mid and South Essex NHS Foundation Trust",
+  "addedBy": "owner 17 Dec 14:42, trust press release"
+ },
+ {
+  "ids": [
    "tendring-landlords-register-rental-homes-15-january-2027"
   ],
   "name": "Picture supplied by Tendring District Council",
