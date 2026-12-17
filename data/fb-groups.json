@@ -6608,6 +6608,38 @@
    ],
    "status": "off",
    "note": "Vetted 17 Dec 2026 (12:41 run): single-topic group for Rochford's Local Plan, 1 post a month. Off."
+  },
+  {
+   "id": "224467534273047",
+   "key": "east-tilbury-linford-parents-3047",
+   "name": "East Tilbury & Linford Parents.",
+   "members": 1422,
+   "postsMonth": 132,
+   "privacy": "Public",
+   "kind": "parents",
+   "match": [
+    "east tilbury",
+    "linford",
+    "thurrock"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2011, admin Lisa, no Group by banner, not Essex Live; about 132 posts a month. About: keep East Tilbury and Linford parents up to date with what's going on for little ones; no selling or advertising businesses. Family-useful Thurrock and East Tilbury stories only."
+  },
+  {
+   "id": "145838665561537",
+   "key": "corringham-stanford-bmx-1537",
+   "name": "Corrinham/Stanford-le-hope Bmx,Scooter and Skater People",
+   "members": 153,
+   "postsMonth": 0,
+   "privacy": "Public",
+   "kind": "hobby",
+   "match": [
+    "corringham",
+    "stanford-le-hope"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026 (12:41 run): BMX and scooter meets and parts sales, no posts in a month. Off."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
