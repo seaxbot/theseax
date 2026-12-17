@@ -1,4 +1,4 @@
-# Thurrock council tax set to rise 4.99% as council plans £14.7m of savings
+# Thurrock council tax set to rise 4.99% with £14.7m of savings planned
 
 **Thurrock's cabinet has agreed a draft budget for 2027/28. The final decision comes in February after a public consultation.**
 

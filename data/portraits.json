@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "thurrock-draft-budget-2027-council-tax-4-99-savings-14-7m-cabinet"
+  ],
+  "match": "(?!x)x",
+  "name": "Graphic: Thurrock Council's draft budget for 2027/28, from the cabinet meeting on 16 December",
+  "label": "Graphic",
+  "wide": "/img/people/thurrock-draft-budget-2027-council-tax-graphic-wide.jpg",
+  "og": "/img/people/thurrock-draft-budget-2027-council-tax-graphic-og.jpg",
+  "creator": "The Seax",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 17 Dec 2026 07:43 ('think of different pic')"
+ },
+ {
+  "ids": [
    "braintree-council-christmas-new-year-offices-bins-markets-parking"
   ],
   "name": "The Christmas tree in Braintree",
