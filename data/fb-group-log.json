@@ -13724,6 +13724,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "declined",
    "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: Thurrock Tuesday rounds 22 Dec normal, then Wed 30 Dec and Wed 6 Jan, normal from Tue 12 Jan (xmas-services.json binTable); share ask; illustration in preview; legal check passed x3; AUTOMATICALLY DECLINED within a minute (group criterion: author account 3 months old or less); group set hold"
+  },
+  {
+   "g": "real-all-things-colchester",
+   "s": "christmas-services",
+   "t": 1797516123000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: St John's car park closed Christmas Day, other Colchester council car parks as usual (xmas-services.json offices); #colchester; share ask; illustration in preview; legal check passed x3; in my_pending_content, participant review pending (not answered)"
   }
  ],
  "joins": [
