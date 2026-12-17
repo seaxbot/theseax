@@ -13698,8 +13698,16 @@
    "s": "christmas-services",
    "t": 1797515390000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: Colchester main council offices close from 24 Dec, reopen 9am Mon 4 Jan, Helpline alarm service 24 hours on 01206 769779 (xmas-services.json offices); #colchester; share ask; illustration in preview; legal check passed x3; in my_pending_content; approved by an admin about 13:50 (notification), live"
+  },
+  {
+   "g": "walton-on-the-naze-0047",
+   "s": "christmas-services",
+   "t": 1797515573000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "pending",
-   "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: Colchester main council offices close from 24 Dec, reopen 9am Mon 4 Jan, Helpline alarm service 24 hours on 01206 769779 (xmas-services.json offices); #colchester; share ask; illustration in preview; legal check passed x3; in my_pending_content"
+   "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: Naze, Holland Haven and Martello car parks open 8am to 4pm on Christmas Day and New Year's Day, other gated Tendring car parks closed (xmas-services.json offices); #tendring; share ask; illustration in preview; legal check passed x3; in my_pending_content"
   }
  ],
  "joins": [

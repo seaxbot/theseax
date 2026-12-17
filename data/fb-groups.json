@@ -6703,6 +6703,25 @@
    "status": "caution",
    "perWeek": 3,
    "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined (groups/joins). Created May 2019, admins Luke and Trudy, 3 moderators, no Group by banner, not Essex Live, no written rules. About: Colchester crime watch and community hub, a portal for Colchester residents and past residents to keep up on news and issues. Colchester news and public-service info."
+  },
+  {
+   "id": "497405163710047",
+   "key": "walton-on-the-naze-0047",
+   "name": "Walton-On-The-Naze",
+   "members": 25307,
+   "postsMonth": 223,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "walton",
+    "walton-on-the-naze",
+    "frinton",
+    "kirby",
+    "tendring"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined (groups/joins). Created 2014, admin Alex, moderator Hannah, no Group by banner, not Essex Live. About: your local Walton-on-the-Naze group. Rules: no hate or bullying, privacy, be kind, Facebook standard no promotions or spam (irrelevant links). Walton and Tendring stories only, useful, no hype."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
