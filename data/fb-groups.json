@@ -7522,6 +7522,21 @@
    "status": "caution",
    "perWeek": 1,
    "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2020, admin Tasha, no Group by banner, not Essex Live, about 9 posts a month. About: a local group for people new to Epping to chat and meet. No written rules shown. Practical Epping stories only, sparingly (Christmas services fits)."
+  },
+  {
+   "id": "864268740304483",
+   "key": "rayleigh-group-for-action",
+   "name": "Rayleigh Group For Action Of All Kinds",
+   "members": 1154,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "rayleigh",
+    "rochford"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2015, admin Oliver, no Group by banner, not Essex Live, about 68 posts a month (includes local business posts). About: set up as a broader alternative to another Rayleigh action group. No written rules shown. Rayleigh and Rochford district stories."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",

@@ -14394,8 +14394,8 @@
    "s": "christmas-services",
    "t": 1797541035000,
    "h": "christmas-services",
-   "result": "pending",
-   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push, once per group per day), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview (not the bauble); composer read The Seax; Tendring fact from data/xmas-services.json (Christmas Day bins to Tue 29 Dec, normal service Mon 18 Jan); share ask; link #tendring; legal check x3; Post clicked 20:57:15; 'submitted to group admins for approval': pending"
+   "result": "live",
+   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push, once per group per day), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview (not the bauble); composer read The Seax; Tendring fact from data/xmas-services.json (Christmas Day bins to Tue 29 Dec, normal service Mon 18 Jan); share ask; link #tendring; legal check x3; Post clicked 20:57:15; 'submitted to group admins for approval': pending; approved (notification seen 21:57): live"
   },
   {
    "g": "harwich-dovercourt-crime-group",
@@ -14492,6 +14492,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 21:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; newcomers' social group, practical guide fits; no Seax post pending, newest post not ours (10 Dec); owner's illustration in the preview; composer read The Seax; Epping Forest fact from data/xmas-services.json (no garden waste 28 Dec to 10 Jan, restarts Tue 12 Jan with real trees in the green-lidded bin), different from the North Weald post; share ask; link #epping-forest; legal check x3; Post clicked 21:55:50 (shell clock gate); showed 'Just now' at the top of the feed: live"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "rochford-council-money-legal-challenge-local-plan-direction-11783-homes",
+   "t": 1797544735000,
+   "h": "Rochford sets aside money for possible court fight over 11,783-home plan",
+   "result": "live",
+   "note": "Scheduled 21:41 run 17 Dec; NEW GROUP vetted this run; 1st group for the Rochford legal-challenge money story (w6; carried over from earlier runs, 0 groups so far); general Rayleigh group, no rules against council news; no Seax post pending, newest post not ours; Rochford council offices preview (story's own picture); composer read The Seax; facts as the story (unanimous vote, 11,783 homes, consultation to noon 25 Jan); legal check x3; Post clicked 21:58:55 (shell clock gate); showed 'Just now' at the top of the feed: live"
   }
  ],
  "joins": [
