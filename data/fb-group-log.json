@@ -14412,6 +14412,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview; composer read The Seax; Harlow fact from data/xmas-services.json (contact centre closes noon Wed 23 Dec, reopens Mon 4 Jan, emergencies 01279 446666); share ask; link #harlow; legal check x3; Post clicked about 21:03:12 (about 2m54s after the previous post: the shell check read 21:03:07 and the click followed, so a few seconds under the 3-minute gate; the owner's 16 Dec push allows 1 minute); showed 'Just now': live"
+  },
+  {
+   "g": "billericay-discussion",
+   "s": "christmas-services",
+   "t": 1797541568000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview; composer read The Seax; Basildon fact from data/xmas-services.json (Christmas Day bins to Tue 29 Dec; no garden waste 25 Dec to 15 Jan, back Mon 18 Jan); share ask; link #basildon; legal check x3; Post clicked about 21:06:08 (a few seconds under 3 minutes after the previous post, as the shell wait timed out; the owner's 16 Dec push allows 1 minute); 'submitted to group admins for approval': pending"
   }
  ],
  "joins": [
