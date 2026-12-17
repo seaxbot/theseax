@@ -1042,6 +1042,17 @@
   "none": "no road named",
   "sig": "[[], \"Waltham Abbey\", null]"
  },
+ "epping-forest-christmas-giving-campaign-1000-presents-355-children": {
+  "after": 2,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-17T15:37:02Z",
+  "road": "High Street",
+  "sig": "[[\"High Street\"], \"Epping\", null]",
+  "src": "/img/maps/epping-forest-christmas-giving-campaign-1000-presents-355-children.svg",
+  "town": "Epping",
+  "w": 1200
+ },
  "epping-forest-community-fund-google-17-groups": {
   "none": "no road named",
   "sig": "[[], \"Epping\", null]"
