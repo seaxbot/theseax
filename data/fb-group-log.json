@@ -14460,6 +14460,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 21:41 run 17 Dec; Christmas services guide (owner push), its 1st Seax post; no Seax post pending, newest post not ours; owner's illustration in the preview (not the bauble); composer read The Seax; Brentwood fact from data/xmas-services.json (buses replace Greater Anglia trains Shenfield to Newbury Park 27 Dec to 3 Jan, tickets accepted to Stratford and Liverpool Street); share ask; link #brentwood; legal check x3; Post clicked 21:43:10; 'submitted to group admins for approval': pending"
+  },
+  {
+   "g": "local-support-north-weald-epping",
+   "s": "christmas-services",
+   "t": 1797543978000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 21:41 run 17 Dec; Christmas services guide (owner push), its 1st Seax post; help group, practical guide fits; no Seax post pending, newest post not ours; owner's illustration in the preview; composer read The Seax; Epping Forest fact from data/xmas-services.json (Civic Offices, contact centre and Epping Community Hub close noon 24 Dec, reopen 9am Mon 4 Jan; out-of-hours 01992 564000, Qualis 0333 230 0464); share ask; link #epping-forest; legal check x3; Post clicked 21:46:18 (shell clock gate, 3 minutes after the previous post); showed 'Just now' at the top of the feed: live"
   }
  ],
  "joins": [
