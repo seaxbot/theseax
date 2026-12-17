@@ -1,6 +1,6 @@
 # Southend Hospital baby unit gets 3,000 crocheted gingerbread men
 
-**Crocheters from as far away as Scotland and Devon answered a nurse's appeal. Each gingerbread man on the tree stands for a baby cared for this year.**
+**Crocheters as far away as Scotland answered a nurse's appeal. Each gingerbread man on the tree stands for a baby cared for this year.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Thursday 17 December 2026, 12:44 (UK time). Section: News. Topic: Health.
 
