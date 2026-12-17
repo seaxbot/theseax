@@ -22,7 +22,7 @@ Police said earlier that he is known to visit green spaces and public parks.
 
 ## If you see him
 
-Anyone who has seen Robbie, or knows where he may be, is asked to contact Essex Police quoting incident 1319 of 10 December. Reports can be made through the force's website, its online Live Chat, or by calling 101. If you see him now, call 999.
+Anyone who has seen Robbie, or knows where he may be, is asked to contact Essex Police quoting incident 1319 of 10 December. Reports can be made through the force's website, its online Live Chat, or by calling 101.
 
 ## Sources
 
