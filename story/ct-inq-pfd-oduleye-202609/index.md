@@ -1,8 +1,8 @@
-# Southend Hospital sepsis care flawed before patient's death, coroner says
+# Southend Hospital sepsis protocol flawed for patient who died, coroner says
 
 **A woman, 61, died after gallbladder surgery in 2025. The coroner warned the hospital trust about delayed antibiotics and staff training.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Thursday 17 December 2026, 17:45 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Thursday 17 December 2026, 17:45 (UK time). Updated: Thursday 17 December 2026, 17:48. Section: News. Topic: Court.
 
 ## Key points
 
@@ -11,7 +11,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
-A coroner has warned that sepsis care was flawed for a woman who died at Southend Hospital after routine gallbladder surgery.
+A coroner has found that sepsis rules were not followed properly for a woman who died at Southend Hospital after planned gallbladder surgery.
 
 Tamara Oduleye, 61, had keyhole surgery to remove her gallbladder as a day case on 19 June 2025. She came back to the hospital the next morning in severe pain. She died on 23 June 2025.
 
@@ -19,13 +19,13 @@ Area coroner Sonia Hayes said her worsening condition was not escalated overnigh
 
 The inquest ended on 25 August 2026. It found she died from septic shock caused by a bile leak after the operation. The coroner said spotting her decline sooner would have prolonged her life, but may not have prevented her death.
 
-In a report to prevent future deaths, the coroner said the trust's sepsis protocol was "flawed" in her case. Several staff did not notice that vital antibiotics had not been prescribed or given. She also raised concerns about how well staff are trained, and whether they feel able to challenge colleagues.
+In a report to prevent future deaths, the coroner said the way the trust's sepsis protocol was carried out in her case was "flawed". Several staff did not notice that vital antibiotics had not been prescribed or given. She also raised concerns about how well staff are trained, and whether they feel able to challenge colleagues.
 
 The report went to the chief executive of Mid and South Essex NHS Foundation Trust, which runs Southend Hospital.
 
 In its formal reply, the trust said 120 staff had sepsis training on a simulation dummy in September. Monthly sepsis checks now run in the emergency department and on the wards. The critical care outreach team is also training ward staff.
 
-The trust said it promotes Martha's Rule, which lets families ask for an urgent review if they are worried a patient is getting worse.
+The trust said it promotes Martha's Rule, which lets families ask for a review of a patient's care.
 
 ## Sources
 
