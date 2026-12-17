@@ -1,8 +1,8 @@
 # Chelmsford drug dealer jailed after police raid on 'Mark' drug line
 
-**Pedro Noba, 25, went back to dealing heroin and crack cocaine after an earlier jail term. He has been jailed for five years and three months.**
+**Pedro Noba, 25, went back to dealing heroin and crack cocaine after a previous jail term. He has been jailed for over five years.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Thursday 17 December 2026, 16:04 (UK time). Section: Courts. Topic: Courts.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Thursday 17 December 2026, 16:04 (UK time). Section: News. Topic: Courts.
 
 ## Key points
 
