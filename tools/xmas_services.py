@@ -127,7 +127,7 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
             {"@type": "ListItem", "position": 3, "name": "Christmas services guide", "item": url}]}]}
     extra = ('<link rel="alternate" type="text/markdown" href="/christmas-services/index.md">\n'
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
-    html = head(f"{title} · The Seax", desc, url, "christmas", "article", extra) + f"""<main class="wrap prose xsv">
+    html = head(f"{title} · The Seax", desc, url, "/img/og/christmas-services.jpg", "article", extra, "Illustration: wheelie bins, a pharmacy, a train and a bus by a Christmas tree") + f"""<main class="wrap prose xsv">
 {STYLE}
 <div class="kick"><span><a href="/whats-on/christmas/">Christmas in Essex</a></span><span>Service guide</span></div>
 <h1>Essex at Christmas {E(yr)}: bins, tips, pharmacies and trains</h1>
