@@ -19,6 +19,23 @@
  },
  {
   "ids": [
+   "grays-redonate-dream-factory-christmas-appeal-20000"
+  ],
+  "match": "(?!x)x",
+  "name": "The Redonate team",
+  "label": "Picture",
+  "wide": "/img/people/grays-redonate-dream-factory-christmas-appeal-wide.jpg",
+  "og": "/img/people/grays-redonate-dream-factory-christmas-appeal-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "The Redonate team. Picture: Redonate",
+  "addedBy": "owner 17 Dec 10:11, picture supplied by Redonate"
+ },
+ {
+  "ids": [
    "basildon-mental-health-unit-cherrydown-ward-christmas-gifts-charity-funds"
   ],
   "name": "Christmas gift bags decorated by patients on Cherrydown ward, Basildon Mental Health Unit",
