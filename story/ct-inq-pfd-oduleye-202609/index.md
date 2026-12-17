@@ -2,7 +2,7 @@
 
 **A woman, 61, died after gallbladder surgery in 2025. The coroner warned the hospital trust about delayed antibiotics and staff training.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Thursday 17 December 2026, 17:45 (UK time). Updated: Thursday 17 December 2026, 17:48. Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Thursday 17 December 2026, 17:45 (UK time). Updated: Thursday 17 December 2026, 17:50. Section: News. Topic: Court.
 
 ## Key points
 
@@ -21,7 +21,7 @@ The inquest ended on 25 August 2026. It found she died from septic shock caused 
 
 In a report to prevent future deaths, the coroner said the way the trust's sepsis protocol was carried out in her case was "flawed". Several staff did not notice that vital antibiotics had not been prescribed or given. She also raised concerns about how well staff are trained, and whether they feel able to challenge colleagues.
 
-The report went to the chief executive of Mid and South Essex NHS Foundation Trust, which runs Southend Hospital.
+The coroner wrote the report in September to the chief executive of Mid and South Essex NHS Foundation Trust, which runs Southend Hospital. The report and the trust's reply were published by the judiciary on Wednesday 16 December.
 
 In its formal reply, the trust said 120 staff had sepsis training on a simulation dummy in September. Monthly sepsis checks now run in the emergency department and on the wards. The critical care outreach team is also training ward staff.
 
