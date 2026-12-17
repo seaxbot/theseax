@@ -7537,6 +7537,60 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2015, admin Oliver, no Group by banner, not Essex Live, about 68 posts a month (includes local business posts). About: set up as a broader alternative to another Rayleigh action group. No written rules shown. Rayleigh and Rochford district stories."
+  },
+  {
+   "id": "ThurrockCoronavirusCommunitySupport",
+   "key": "our-road-thurrock",
+   "name": "Our Road Thurrock",
+   "members": 1958,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "thurrock",
+    "grays",
+    "tilbury",
+    "stanford-le-hope",
+    "corringham",
+    "south ockendon",
+    "purfleet"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2020, Group by Thurrock Coronavirus Community Action - Stronger Together (community group, not Essex Live), 9 admins, about 43 posts a month; Pages post there (Thurrock Adult Community College). Rules: positive comments and helpful suggestions, no political statements, no hate, no promotions/spam/irrelevant links, privacy, be kind. Helpful practical Thurrock items only (Christmas services, safety, charity), never council politics."
+  },
+  {
+   "id": "275830740780898",
+   "key": "community-connectors-southend",
+   "name": "Community Connectors Southend",
+   "members": 368,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2021, admins Nina and Michelle, no Group by banner, not Essex Live, about 146 posts a month (community help, warm spaces; a councillor posts there). No About text or rules shown. my_pending_content shows Your review is still pending (participant review, NOT answered), so nothing posted; try the Christmas services guide #southend once the review clears."
+  },
+  {
+   "id": "eppingforestlife",
+   "key": "epping-forest-life",
+   "name": "Epping Forest Life",
+   "members": 4192,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "epping",
+    "loughton",
+    "waltham abbey",
+    "ongar",
+    "chigwell",
+    "buckhurst hill",
+    "theydon bois"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2023, About: Local News and Information from across Epping Forest District; admins include Cllr Holly Whitbread and 7 others; about 210 posts a month. At 21:51 on 17 Dec it showed Pending admin approval: 2 posts (not in the log), so skipped; post the Christmas services guide #epping-forest once they clear. No politics in hooks."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
