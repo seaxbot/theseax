@@ -6799,7 +6799,7 @@
    "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created June 2025, admins Southend and RM Waste and Clearances Southend, not Essex Live. About: share the news, all things Southend. Rule 1: NO AI generated content. Only post stories whose preview is a real photo; NOT the Christmas services illustration."
   },
   {
-   "id": "ThurrockCoronavirusCommunitySupport",
+   "id": "2641986569363873",
    "key": "our-road-thurrock",
    "name": "Our Road Thurrock",
    "members": 1958,
@@ -6815,13 +6815,14 @@
     "south ockendon",
     "purfleet"
    ],
-   "status": "caution",
+   "status": "hold",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Group by Thurrock Coronavirus Community Action - Stronger Together, not Essex Live. Rules: positive comments and helpful suggestions, NO political statements, standard no promotions/irrelevant links, be kind, not for complaining. Helpful public-service info only, never council politics.",
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Group by Thurrock Coronavirus Community Action - Stronger Together, not Essex Live. Rules: positive comments and helpful suggestions, NO political statements, standard no promotions/irrelevant links, be kind, not for complaining. Helpful public-service info only, never council politics. HOLD 17 Dec 2026 14:00: first Seax post AUTOMATICALLY declined within a minute, criteria \"New profile: author has had their Facebook account for 3 months or less\". Retry only once the Page is more than 3 months old.",
    "avoidTags": [
     "Politics",
     "Council Watch"
-   ]
+   ],
+   "slug": "ThurrockCoronavirusCommunitySupport"
   },
   {
    "id": "5156516324373707",
