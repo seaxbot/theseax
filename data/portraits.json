@@ -6226,7 +6226,6 @@
  },
  {
   "ids": [
-   "rochford-council-keeps-climate-emergency-declaration-vote-16-14",
    "rochford-council-money-legal-challenge-local-plan-direction-11783-homes",
    "rochford-early-voting-pilot-saturday-1-may-2027-mill-rayleigh"
   ],
@@ -6240,5 +6239,21 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Civic_Suite,_2_Hockley_Road,_Rayleigh,_Essex.jpg",
   "addedBy": "council video desk 17 Dec 2026 (owner rule 16 Dec 23:21)"
+ },
+ {
+  "ids": [
+   "rochford-council-keeps-climate-emergency-declaration-vote-16-14"
+  ],
+  "match": "(?!x)x",
+  "name": "Rochford's climate emergency vote",
+  "label": "Illustration",
+  "wide": "/img/people/rochford-climate-emergency-vote-illustration-wide.jpg",
+  "og": "/img/people/rochford-climate-emergency-vote-illustration-og.jpg",
+  "creator": "",
+  "provider": "Supplied by the owner",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 17 Dec 2026 07:24"
  }
 ]

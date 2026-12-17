@@ -1,4 +1,4 @@
-# Rochford keeps its climate emergency after leader's bid to scrap it fails
+# Rochford keeps climate emergency declaration after bid to scrap it fails
 
 **Councillors voted 16 to 14 against ending the 2023 declaration, rejecting a Reform UK plan to drop the 2030 net zero target.**
 
