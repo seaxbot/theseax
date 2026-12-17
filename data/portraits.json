@@ -16,6 +16,23 @@
  },
  {
   "ids": [
+   "southend-hospital-neonatal-unit-3000-crocheted-gingerbread-men-christmas-tree"
+  ],
+  "match": "(?!x)x",
+  "name": "Neonatal staff with the gingerbread tree at Southend Hospital",
+  "label": "Picture",
+  "wide": "/img/people/southend-hospital-neonatal-gingerbread-tree-wide.jpg",
+  "og": "/img/people/southend-hospital-neonatal-gingerbread-tree-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "From left: student nurse Emily Morgan, nursery nurse Joanne Bryan, who put out the appeal, and neonatal sister Michelle Brown with the gingerbread tree. Picture: Mid and South Essex NHS Foundation Trust",
+  "addedBy": "owner 17 Dec 12:44 'pick best pic and put live'; trust press release"
+ },
+ {
+  "ids": [
    "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned"
   ],
   "match": "(?!x)x",
