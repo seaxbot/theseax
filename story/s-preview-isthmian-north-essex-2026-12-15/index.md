@@ -1,25 +1,24 @@
-# Witham Town visit Wingate & Finchley in the Velocity Cup on Tuesday
+# Witham Town beaten 4-2 at Wingate & Finchley in the Velocity Cup
 
-**Witham face a step up at Wingate, who are unbeaten in five league games in the Isthmian Premier.**
+**The Isthmian North side from Witham fought back from three goals down but go out of the league's own cup.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Monday 14 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Thursday 17 December 2026, 07:09 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Witham have scored 44 league goals in 20 games
-- Wingate went out of the FA Trophy to Hashtag United on penalties
+- Loic Hernandez scored twice for Wingate
+- Witham visit Lowestoft Town in the Isthmian North on Saturday 19 December at 3pm
 
 ## The story
 
-Witham Town play Wingate & Finchley away in the third round of the Velocity Cup, the Isthmian League's own cup, on Tuesday 15 December at 7.45pm. They are the only Essex side from the Isthmian North in action that night.
+Witham Town lost 4-2 at Wingate & Finchley in the third round of the Velocity Cup on Tuesday 15 December. The hosts scored three times in the first 12 minutes, the Isthmian League's report says.
 
-Witham are fifth in the Isthmian North with 38 points from 20 games. They beat Walthamstow 3-0 at home on Saturday 12 December, with goals from Haysom, Smith and Elongo. Four days earlier they lost 1-0 at home to Hashtag United in a county cup quarter-final.
+Tom Stagg scored near the hour and Sonny Dutton made it 3-2. Anointed Chukwu sealed it 13 minutes from time, and Witham's Ollie Bell was sent off late on.
 
 ## Sources
 
-- [Football Web Pages](https://www.footballwebpages.co.uk/witham-town/fixtures-results)
-- [Football Web Pages: Wingate & Finchley](https://www.footballwebpages.co.uk/wingate-and-finchley/fixtures-results)
-- [Football Web Pages: Velocity Cup, 15 December](https://www.footballwebpages.co.uk/isthmian-football-league-cup/20261215)
+- [Isthmian League](https://www.isthmian.co.uk/articles/four-for-the-fourth-place-tags-and-witham-depart-the-velocity-cup)
+- [Non League Matters: Isthmian North fixtures](https://www.nonleaguematters.co.uk/divisions/11/)
 
 ---
 Story page: https://theseax.com/story/s-preview-isthmian-north-essex-2026-12-15/
