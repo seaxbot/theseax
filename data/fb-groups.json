@@ -7150,6 +7150,54 @@
    "status": "off",
    "perWeek": 0,
    "note": "Vetted 17 Dec 2026, 17:41 run. Group by Promote2u: Pages may post only as paid Promote2u members (advertising rules); off."
+  },
+  {
+   "id": "Crimewatch.ChelmsfordAreasUK",
+   "key": "crimewatch-chelmsford-local-areas",
+   "name": "Crimewatch Chelmsford & Local Areas. Essex. UK",
+   "members": 3054,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "chelmsford",
+    "springfield",
+    "great baddow",
+    "writtle",
+    "broomfield",
+    "galleywood",
+    "moulsham"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "instant",
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created March 2016 after a spate of Chelmsford burglaries; 3 admins (Deborah and 2 others), no Group by banner, not Essex Live; about 6 posts a month. Rules: no hate or bullying, be kind (standard). Chelmsford police, crime and safety stories only. First Seax post (Mark drug line jailing) live at once."
+  },
+  {
+   "id": "575141092684335",
+   "key": "canvey-island-crime-neighbourhood-watch",
+   "name": "Canvey Island Crime and Neighbourhood watch",
+   "members": 6246,
+   "privacy": "Private",
+   "kind": "crime",
+   "match": [
+    "canvey"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2016, admin David, not Essex Live; about 3 posts a month. About: report crime and suspicious activity on Canvey Island. Rule: 'No advertising or clickbait posts = instant ban'. Canvey police appeals, missing people and safety stories only, plain wording; not posted yet."
+  },
+  {
+   "id": "979719385921305",
+   "key": "coopers-beach-mersea-community",
+   "name": "Coopers Beach Mersea Island, Community Group",
+   "members": 5473,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "mersea"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026, 20:41 run: already joined; a help group for static caravan owners at Coopers Beach holiday park (tradesmen, selling statics), not a local news or residents' group. Set off."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
