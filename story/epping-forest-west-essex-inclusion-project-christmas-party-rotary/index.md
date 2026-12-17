@@ -28,7 +28,7 @@ For any child who needed a break from the excitement, a quiet room stayed open a
 
 Council officers, Community Champions and Epping Forest Youth Councillors gave up their evening to help with the activities.
 
-Councillor Kaz Rizvi, who is responsible for community health and wellbeing at the council, said: "Events like this provide a fantastic opportunity for children to have fun, build friendships and enjoy activities in a welcoming and inclusive environment."
+Councillor Kaz Rizvi is responsible for community health and wellbeing at the council. The councillor said: "Events like this provide a fantastic opportunity for children to have fun, build friendships and enjoy activities in a welcoming and inclusive environment."
 
 Cllr Rizvi also thanked the Rotary club, the volunteers and the entertainers.
 
