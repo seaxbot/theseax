@@ -13092,6 +13092,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; fact: Braintree garden waste suspended from Mon 21 Dec, restarts Mon 11 Jan (xmas-services.json); #braintree; legal check passed; in Published list at 08:19"
+  },
+  {
+   "g": "wickford-local",
+   "s": "christmas-services",
+   "t": 1797495735958,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; Basildon bins not yet published, so led with First Bus: no services in the Basildon area on Boxing Day or New Year's Day (xmas-services.json); #basildon; first draft adding 'so Wickford trips need planning ahead' cleared before posting; preview showed the owner's illustration; legal check passed; in Pending list at 08:22"
   }
  ],
  "joins": [
