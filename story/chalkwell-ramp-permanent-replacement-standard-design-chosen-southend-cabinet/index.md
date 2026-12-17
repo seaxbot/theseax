@@ -22,27 +22,27 @@ The old ramp was closed on safety grounds and a temporary structure now stands i
 
 The consultation did not give a simple answer. According to the draft minutes, the second option came out ahead once answers were weighted to give more strength to local residents' views. Local residents tended to favour the first option.
 
-The third option had the most first-choice votes overall. It came second on the weighted scores and third among local residents.
+On first-choice votes alone, the third option came top. It came second on the weighted scores and third among local residents.
 
-The minutes say there was a case for any of the three, but "a key driver for the preferred option is cost". Officers met council leader Daniel Cowan and ward councillors on site on 5 November before settling on the recommendation.
+According to the minutes, there was a case for any of the three, but "a key driver for the preferred option is cost". Officers met council leader Daniel Cowan and ward councillors on site on 5 November before settling on the recommendation.
 
 ## What it will cost
 
-The council has not published the price. The estimates are in a confidential part of the report. The minutes say the final cost is not yet known, because the job is big enough to need a competitive tender.
+No price has been published. The estimates are in a confidential part of the report. The minutes say the final cost is not yet known, because the job is big enough to need a competitive tender.
 
-The estimate includes a 7 per cent contingency. How much help will be needed from Network Rail, including any closures of the railway, has only been estimated so far.
+Included in the estimate is a 7 per cent contingency. How much help will be needed from Network Rail, including any closures of the railway, has only been estimated so far.
 
-The money is due to go into the council's capital programme for 2027/28, which needs approval at budget setting. Cabinet will be asked to agree the final contract and its cost before it is awarded.
+Money for the work is due to go into the council's capital programme for 2027/28, which needs approval at budget setting. Cabinet will be asked to agree the final contract and its cost before it is awarded.
 
 ## What residents can expect
 
 Bidders will be asked to keep the temporary ramp open as much as possible while the new one is built. The temporary structure will then be taken away.
 
-The council also wants bidders to look at extras such as cycle storage, storage for local businesses and a remembrance wall, if they fit within the budget. Better landscaping, tree planting and seating will be considered too.
+Council officers also want bidders to look at extras such as cycle storage, storage for local businesses and a remembrance wall, if they fit within the budget. Better landscaping, tree planting and seating will be considered too.
 
 Mr Cowan said he knew how much the ramp mattered to people with mobility problems, families with young children and seafront businesses. "There's nothing particularly glamorous about replacing ageing infrastructure, but it does matter enormously to the people who depend upon it," he said.
 
-The scheme will need planning permission, which will give residents another chance to comment. No start date for building has been given.
+Planning permission will be needed, which will give residents another chance to comment. No start date for building has been given.
 
 ## Sources
 
