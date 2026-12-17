@@ -6758,9 +6758,9 @@
     "westcliff",
     "shoeburyness"
    ],
-   "status": "caution",
+   "status": "hold",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2013, admin Jamie, no rules, not Essex Live. General chat for people in and around Southend."
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2013, admin Jamie, no rules, not Essex Live. General chat for people in and around Southend. HOLD 17 Dec 2026 14:12: the feed is led by shares from a political page (\"Britains News, All for the Right of Britain\"); not posted, poor fit."
   },
   {
    "id": "2220367476",
@@ -6987,6 +6987,41 @@
    "status": "off",
    "members": 2956,
    "note": "Vetted 17 Dec 2026: wanted-items only group. Off."
+  },
+  {
+   "id": "175454742524540",
+   "key": "east-tilbury-tilbury-chadwell-grays-0540",
+   "name": "Join if your from East Tilbury, Tilbury, Chadwell and Grays !!",
+   "members": 4635,
+   "postsMonth": 144,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "tilbury",
+    "east tilbury",
+    "chadwell",
+    "grays",
+    "thurrock"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2011, admins Dawn and Craig, no rules, not Essex Live. 17 Dec 14:13: shows 1 Seax post Pending admin approval (posted earlier, not in the log): skip until it clears."
+  },
+  {
+   "id": "552150055488898",
+   "key": "acl-essex-community-family-learning",
+   "name": "ACL Essex Community & Family Learning",
+   "status": "off",
+   "members": 2208,
+   "note": "Vetted 17 Dec 2026: Group by ACL Essex (adult learning provider), 3 posts a month. Off."
+  },
+  {
+   "id": "1816133862649217",
+   "key": "essex-avenue-community-tra",
+   "name": "Essex Avenue Community TRA",
+   "status": "off",
+   "members": 167,
+   "note": "Vetted 17 Dec 2026: West Bromwich residents group, not Essex. Off."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
