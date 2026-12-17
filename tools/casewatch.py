@@ -23,7 +23,7 @@ for d, h in sorted(hs, key=lambda x: x[0]):
     if now - timedelta(days=10) <= d < now - timedelta(hours=6):
         print("  %s  %s  %s  %s" % (d.strftime("%a %d %b"), h.get("court"), h.get("title"), h.get("url")))
 known = " ".join(str(h.get("title", "")) + " " + str(h.get("url", "")) for _, h in hs).lower()
-rx = re.compile(r"\b(charged|due in court|to appear|appears? in court|remanded|denies|pleads?|trial|awaits sentence|to be sentenced)\b", re.I)
+rx = re.compile(r"\b(charged|due in court|to appear|appears? in court|remanded|denies|pleads?|(?:face|faces|stand|stands|on) trial|trial (?:date|set|in|at|of)|awaits sentence|to be sentenced)\b", re.I)
 done = re.compile(r"\b(jailed|sentenced|banned|fined|cleared|acquitted|convicted|guilty)\b", re.I)
 print("CHARGE AND COURT STORIES IN THE LAST 45 DAYS WITH NO DIARY ENTRY (find the next hearing date)")
 seen = set()
