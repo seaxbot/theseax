@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Gra
 ## Key points
 
 - Average rent would go from £117.53 to £123.71 a week
-- Some lower rents could rise by up to £1 a week more
+- Extra £1 applies to homes below the government's formula rent
 - Final decision due in February
 
 ## The story
