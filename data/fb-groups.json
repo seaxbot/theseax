@@ -7457,6 +7457,26 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2020, admins Emma and Pete, not Essex Live; about 541 posts a month. About: 'The best of Clacton in one group. Only friendly posts will be allowed.' At 21:09 on 17 Dec it showed 1 Seax post Pending admin approval (an earlier post, not in the log): skip until it clears; friendly, useful Clacton stories only."
+  },
+  {
+   "id": "1473015742995567",
+   "key": "crime-watch-colchester",
+   "name": "Crime Watch Colchester",
+   "members": 4952,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "colchester",
+    "stanway",
+    "wivenhoe",
+    "mersea",
+    "tiptree",
+    "west bergholt"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "admin approval",
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2015, admin Marcus, no Group by banner, not Essex Live; quiet (about 4 posts a month). About: report, discuss and help prevent crime in Colchester and surrounding areas. No written rules shown. Colchester police, crime and safety stories and county police campaigns. First Seax post (Operation Limit) submitted for admin approval."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",

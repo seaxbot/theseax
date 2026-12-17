@@ -14444,6 +14444,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview; composer read The Seax; Basildon fact from data/xmas-services.json (Barleylands closed 25 to 28 Dec and New Year's Day, 2.30pm close Christmas Eve and New Year's Eve), different from the Billericay post; share ask; link #basildon; legal check x3; Post clicked about 21:12:01, only about 1 minute after the previous post (my shell wait skipped itself and I clicked without reading the clock; within the owner's 16 Dec 1-minute rule, not the task's 3-minute rule); showed 'Just now': live"
+  },
+  {
+   "g": "crime-watch-colchester",
+   "s": "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
+   "t": 1797542107000,
+   "h": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
+   "result": "pending",
+   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; 22nd group for Operation Limit (Essex-wide, w6); newest post not ours, none pending; breath-test preview (story's own og:image); composer read The Seax; figures as the story, 'on suspicion of' kept, no one named; legal check x3; Post clicked 21:15:07 (shell clock gate to 3 minutes after the previous post); 'submitted to group admins for approval': pending"
   }
  ],
  "joins": [
