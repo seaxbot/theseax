@@ -13460,6 +13460,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 10:41 run 17 Dec; OWNER PUSH Christmas services; fact: Causeway House and customer services close 3pm Christmas Eve, closed 25 to 29 Dec, open Wed 30 Dec, close 3pm New Year's Eve, reopen 9am Mon 4 Jan, phone 01376 552525 (xmas-services.json braintree offices); #braintree; share ask; illustration in preview; legal check passed x3; in Published list at 11:18"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "christmas-services",
+   "t": 1797506460000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:41 run 17 Dec; OWNER PUSH Christmas services; fact: most GP surgeries close on bank holidays, many pharmacies close or short hours, order repeat prescriptions early; NHS Find a pharmacy for 25, 26 Dec and 1 Jan (xmas-services.json health); #chelmsford; share ask; illustration in preview; legal check passed x3; in Published list at 11:21"
   }
  ],
  "joins": [
