@@ -13818,8 +13818,8 @@
    "s": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
    "t": 1797519543000,
    "h": "Lakeside dispersal order from Friday as police warn parents before Christmas",
-   "result": "pending",
-   "note": "Scheduled 14:41 run 17 Dec; 3rd group for this story; its 2nd Seax post today (1st the Christmas guide); newest post in the group not ours; given Lakeside rather than the budget because its sister Little Thurrock Forum already had the budget; facts from the story only: 48-hour dispersal order from Friday 18 Dec, extra police and Lakeside security patrols, no face coverings inside the centre; composer read The Seax; legal check passed x3; in my_pending_content (admin approval)"
+   "result": "live",
+   "note": "Scheduled 14:41 run 17 Dec; 3rd group for this story; its 2nd Seax post today (1st the Christmas guide); newest post in the group not ours; given Lakeside rather than the budget because its sister Little Thurrock Forum already had the budget; facts from the story only: 48-hour dispersal order from Friday 18 Dec, extra police and Lakeside security patrols, no face coverings inside the centre; composer read The Seax; legal check passed x3; in my_pending_content (admin approval); approved by an admin about 17:05 (notification, 16:41 run), live"
   },
   {
    "g": "rayleigh-rochford-castlepoint-streetlife",
@@ -14028,6 +14028,14 @@
    "h": "Chelmsford drug dealer jailed after police raid on 'Mark' drug line",
    "result": "pending",
    "note": "Scheduled 16:41 run 17 Dec; 2nd group for the lead; its 2nd Seax post today (Christmas guide, approved); newest post not ours, none pending before; draft reworded before posting ('prison term' to the story's 'jail term', exact sentence); hook does not name him; composer read The Seax; legal check passed x3; in my_pending_content (held for admin approval)"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
+   "t": 1797527218000,
+   "h": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
+   "result": "live",
+   "note": "Scheduled 16:41 run 17 Dec; 5th group for this Essex-wide story; its 2nd Seax post today (Christmas guide); newest post not ours, none pending; facts from the story only, nobody named; preview showed the story's own picture (breath test); composer read The Seax; legal check passed x3; in my_posted_content as Published at once"
   }
  ],
  "joins": [
