@@ -13268,6 +13268,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 09:41 run 17 Dec; OWNER PUSH Christmas services; fact: c2c runs to and from Fenchurch Street via West Ham, not Liverpool Street or Stratford, Saturday-level service 28 to 31 Dec (xmas-services.json trains); #thurrock; share ask; illustration in preview; legal check passed x3; in Published list at 09:50"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "christmas-services",
+   "t": 1797501215177,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 09:41 run 17 Dec; OWNER PUSH Christmas services; fact: First Bus only X10 and X30 in Chelmsford area on Boxing Day and New Year's Day, no First buses Christmas Day, normal from Mon 4 Jan (xmas-services.json buses); #chelmsford; share ask; illustration in preview; legal check passed x3; in Published list at 09:54"
   }
  ],
  "joins": [
