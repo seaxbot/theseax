@@ -7022,6 +7022,53 @@
    "status": "off",
    "members": 167,
    "note": "Vetted 17 Dec 2026: West Bromwich residents group, not Essex. Off."
+  },
+  {
+   "id": "1436557013169464",
+   "key": "essex-breaking-news-9464",
+   "name": "Essex breaking news",
+   "members": 3200,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 17:41 run). Already joined (groups/joins). Group by Essex Updates (not Essex Live), admins Essex Updates and Steve. About: share latest news, discuss local issues, what's going on around Essex. No written rules. Quiet (no posts in the last month). Essex-wide stories. First Seax post (Christmas guide) held for admin approval.",
+   "approval": "admin approval"
+  },
+  {
+   "id": "657389324732488",
+   "key": "southend-crime-watch-discussions-8488",
+   "name": "Southend Crime Watch & Discussions",
+   "members": 7900,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "southend",
+    "westcliff",
+    "leigh",
+    "shoeburyness",
+    "southchurch"
+   ],
+   "status": "hold",
+   "perWeek": 1,
+   "note": "Vetted 17 Dec 2026, 17:41 run. Already joined. Admins Louise and 4 others; rules: be kind, privacy, no promotions, spam or irrelevant links; quiet (7 posts a month). HOLD: the group shows no post box for the Page."
+  },
+  {
+   "id": "116528648180002",
+   "key": "our-essex-8000",
+   "name": "OUR ESSEX",
+   "members": 115,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 17:41 run). Already joined. Admin Jamie, no rules, no Group by banner, about 8 posts a month. Essex-wide stories."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
