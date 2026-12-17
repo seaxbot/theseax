@@ -3550,6 +3550,22 @@
   "addedBy": "owner, 17 Dec 2026 17:46: use the Southend Hospital Wikipedia/Commons picture for the Tamara Oduleye coroner report story (ahead of the coroner picture)"
  },
  {
+  "ids": [
+   "harlow-rita-mcinerney-sister-delia-freezer-murder-george-gordon-jailed"
+  ],
+  "name": "Delia McInerney",
+  "label": "Picture",
+  "plainCaption": true,
+  "wide": "/img/people/harlow-delia-mcinerney-wide.jpg",
+  "og": "/img/people/harlow-delia-mcinerney-og.jpg",
+  "creator": "Merseyside Police/PA",
+  "provider": "Merseyside Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.itv.com/news/granada/2026-12-17/fraudster-jailed-after-murdering-friend-and-keeping-her-in-his-freezer",
+  "addedBy": "owner, 17 Dec 2026 17:53: use the widely distributed family picture of Delia (released through Merseyside Police/PA)"
+ },
+ {
   "match": "\\b([Ii]nquests?|[Cc]oroners?)\\b|[Cc]oroner['’]s\\b|\\b[Pp]revention of future deaths\\b",
   "name": "HM Coroner's Service",
   "label": "Logo",
