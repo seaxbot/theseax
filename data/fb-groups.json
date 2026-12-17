@@ -7477,6 +7477,20 @@
    "perWeek": 2,
    "approval": "admin approval",
    "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2015, admin Marcus, no Group by banner, not Essex Live; quiet (about 4 posts a month). About: report, discuss and help prevent crime in Colchester and surrounding areas. No written rules shown. Colchester police, crime and safety stories and county police campaigns. First Seax post (Operation Limit) submitted for admin approval."
+  },
+  {
+   "id": "Crimewatch.ColchesterAreas.EssexUK",
+   "key": "crimewatch-colchester-surrounding-areas",
+   "name": "Crimewatch Colchester & Surrounding Areas, Essex UK",
+   "members": 4762,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2016, Group by Essex Great Buy Sell Wanted & Free FB Groups (a group network, not Essex Live, not a news outlet), about 35 posts a month. About: response to burglaries and thefts in Colchester and surrounding areas. Rules: no hate speech or bullying, be kind. Crime and policing stories for Colchester and county-wide only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
