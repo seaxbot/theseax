@@ -6658,6 +6658,30 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (17 Dec 2026, 12:41 run). Already joined (groups/joins). Created April 2020, Lynsey and 2 other admins, no Group by banner, not Essex Live; quiet (11 posts a month). About: everyday questions and answers for Shoeburyness residents. Rules: be kind, no hate, Facebook's standard 'No promotions or spam' (irrelevant links), not a selling site. Useful Shoebury and Southend information only. 17 Dec 13:17: my_pending_content shows 'Your review is still pending' (participant review, not answered); no post made. Retry when the review clears."
+  },
+  {
+   "id": "FriendsofSouthend",
+   "key": "friends-of-southend",
+   "name": "Friends of Southend group",
+   "members": 17566,
+   "postsMonth": 198,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend",
+    "leigh",
+    "westcliff",
+    "shoeburyness",
+    "thorpe bay",
+    "southchurch"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined (groups/joins). Group by Friends of Southend, created 2017, admins include Essex Through Photography, not Essex Live. About: news, things of interest, photos, all things Southend welcome. Rules: no hate or bullying, be kind, NO business or charity advertising (events in the City of Southend once every 7 days), privacy, no political, religious or conspiracy posts. So: Southend news and public-service info only, never political or council-politics stories.",
+   "avoidTags": [
+    "Politics",
+    "Council Watch"
+   ]
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
