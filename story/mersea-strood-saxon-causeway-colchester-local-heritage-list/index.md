@@ -2,7 +2,7 @@
 
 **Councillors overruled officers after Mersea Island Museum pressed the case. Oak piles beneath the road date to around 700 AD.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: West Mersea, Essex, England. Published: Wednesday 16 December 2026, 05:31 (UK time). Section: News. Topic: Heritage.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: West Mersea, Essex, England. Published: Wednesday 16 December 2026, 05:31 (UK time). Updated: Thursday 17 December 2026, 08:02. Section: News. Topic: Heritage.
 
 ## Key points
 
@@ -19,6 +19,8 @@ Councillors on the local plan committee voted unanimously on Monday 14 December 
 ## Saxon timbers
 
 In 1978, workers laying a new water main across the Strood found rows of large oak piles buried deep below the road. They were part of an Anglo-Saxon causeway, dated to the late 7th or very early 8th century, according to Colchester's historic environment record.
+
+The piles were found about 1.6m below the present ground, sealed under later road surfaces, in two rows set at a slight angle to the line of today's road. The layers directly under the modern road are much later: a 2007 survey for a replacement water pipe found bands of chalk and gravel there, and no Saxon timbers at that shallower depth.
 
 Archaeologists believe there could be thousands of piles in all. University College London's Institute of Archaeology has described the causeway as an "unparalleled civil engineering project" for its time.
 
@@ -41,6 +43,7 @@ The museum had put forward 32 Mersea buildings and features. Councillors approve
 - [Colchester City Council Local Plan Committee](https://www.youtube.com/watch?v=xnzmMnXPfjg)
 - [Colchester Heritage Explorer: West Mersea, The Strood (MCC8543)](https://colchesterheritage.co.uk/Monument/MCC8543)
 - [UCL Institute of Archaeology: Early medieval maritime landscape of Mersea Island](https://www.ucl.ac.uk/archaeology/research/directory/early-medieval-maritime-landscape-mersea-island)
+- [Colchester Heritage Explorer: Monitoring of water pipeline replacement, The Strood causeway, 2007 (ECC2711)](https://colchesterheritage.co.uk/Event/ECC2711)
 
 ---
 Story page: https://theseax.com/story/mersea-strood-saxon-causeway-colchester-local-heritage-list/
