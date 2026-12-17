@@ -13690,8 +13690,8 @@
    "s": "christmas-services",
    "t": 1797515159000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group (an older Lazydays post shows Published there); OWNER PUSH Christmas services; fact: Southend wheelie bin and sack collections due New Year's Day picked up Mon 4 Jan, normal from Tue 5 Jan (xmas-services.json binTable); #southend; share ask; illustration in preview; legal check passed x3; in my_pending_content"
+   "result": "live",
+   "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group (an older Lazydays post shows Published there); OWNER PUSH Christmas services; fact: Southend wheelie bin and sack collections due New Year's Day picked up Mon 4 Jan, normal from Tue 5 Jan (xmas-services.json binTable); #southend; share ask; illustration in preview; legal check passed x3; in my_pending_content; approved by an admin about 16:42 (notification, 16:41 run), live"
   },
   {
    "g": "colchester-support-information-hub",
@@ -14002,8 +14002,16 @@
    "s": "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
    "t": 1797526533000,
    "h": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
-   "result": "pending",
-   "note": "Scheduled 16:41 run 17 Dec; 3rd group for this Essex-wide story; its 2nd Seax post today (Christmas guide); newest post not ours, none pending before; facts from the story only, nobody named; preview showed the story's own picture (breath test); composer read The Seax; legal check passed x3; in my_pending_content (held for admin approval)"
+   "result": "live",
+   "note": "Scheduled 16:41 run 17 Dec; 3rd group for this Essex-wide story; its 2nd Seax post today (Christmas guide); newest post not ours, none pending before; facts from the story only, nobody named; preview showed the story's own picture (breath test); composer read The Seax; legal check passed x3; in my_pending_content (held for admin approval); approved by an admin about 16:55 (notification), live"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
+   "t": 1797526695000,
+   "h": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
+   "result": "live",
+   "note": "Scheduled 16:41 run 17 Dec; 4th group for this Essex-wide story; its 2nd Seax post today (Christmas guide); newest post not ours, none pending; facts from the story only, nobody named; preview showed the story's own picture (breath test); composer read The Seax; legal check passed x3; in my_posted_content as Published at once"
   }
  ],
  "joins": [
