@@ -7591,6 +7591,33 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2023, About: Local News and Information from across Epping Forest District; admins include Cllr Holly Whitbread and 7 others; about 210 posts a month. At 21:51 on 17 Dec it showed Pending admin approval: 2 posts (not in the log), so skipped; post the Christmas services guide #epping-forest once they clear. No politics in hooks."
+  },
+  {
+   "id": "184408265466256",
+   "key": "community-crimewatch-colchester",
+   "name": "Community Crimewatch, Lost&Found & Covid-19 Community Support - Colchester",
+   "members": 8651,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2017, admin Keeran, no Group by banner, not Essex Live, quiet (about 4 posts a month). About: to make residents of Colchester and surrounding villages aware of crimes in the area. No written rules shown. Crime and policing stories for Colchester and county-wide only, sparingly."
+  },
+  {
+   "id": "1773107699632994",
+   "key": "speed-camera-alerts-essex",
+   "name": "Speed Camera Alerts Essex",
+   "members": 14741,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "essex"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026 (21:41 run): already joined; admins Robert and Craig; rule 1: any posts MUST coincide with the group title (speed camera alerts only). News stories do not fit. OFF."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
