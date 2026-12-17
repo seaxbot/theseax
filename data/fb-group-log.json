@@ -13100,6 +13100,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "pending",
    "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; Basildon bins not yet published, so led with First Bus: no services in the Basildon area on Boxing Day or New Year's Day (xmas-services.json); #basildon; first draft adding 'so Wickford trips need planning ahead' cleared before posting; preview showed the owner's illustration; legal check passed; in Pending list at 08:22"
+  },
+  {
+   "g": "grays-discussion-page",
+   "s": "christmas-services",
+   "t": 1797495926403,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; fact: Linford recycling centre shut 24, 25, 26 Dec and 1 Jan, 8am to noon on New Year's Eve (xmas-services.json); #thurrock; share ask added (owner, 07:41 rule); owner's illustration in preview; legal check passed; in Pending list at 08:26"
   }
  ],
  "joins": [
