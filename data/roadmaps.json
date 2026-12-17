@@ -622,6 +622,17 @@
   "town": "Chelmsford",
   "w": 1200
  },
+ "chelmsford-new-crematorium-cemetery-galleywood-stock-road-planning-application": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-17T10:17:07Z",
+  "road": "Stock Road",
+  "sig": "[[\"Stock Road\", \"Writtle Road\"], \"Galleywood\", null]",
+  "src": "/img/maps/chelmsford-new-crematorium-cemetery-galleywood-stock-road-planning-application.svg",
+  "town": "Galleywood",
+  "w": 1200
+ },
  "chelmsford-operation-limit-four-arrests-drink-drug-driving": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -1439,6 +1450,10 @@
   "w": 1200
  },
  "grays-essex-fire-museum-best-museum-essex-mums-awards-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Grays\", null]"
+ },
+ "grays-redonate-dream-factory-christmas-appeal-20000": {
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
  },
