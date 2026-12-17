@@ -13380,6 +13380,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "pending",
    "note": "Scheduled 10:41 run 17 Dec; OWNER PUSH Christmas services; fact: no Thurrock bins Christmas Day; Tuesday rounds on Wed 30 Dec then Wed 6 Jan, normal from Tue 12 Jan (xmas-services.json); #thurrock; share ask; illustration in preview; legal check passed x3; in Pending (1) at 10:47"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "christmas-services",
+   "t": 1797504610000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:41 run 17 Dec; OWNER PUSH Christmas services; fact: Burnham Springfield Road recycling centre also closed every Tue, Wed, Thu; all ECC tips shut Christmas Day, Boxing Day, New Year's Day; book a slot before you go (xmas-services.json recycling); deliberately not described as open on Christmas Eve (a Thursday); #maldon; share ask; illustration in preview; legal check passed x3; in Published list at 10:50"
   }
  ],
  "joins": [
