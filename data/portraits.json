@@ -16,6 +16,24 @@
  },
  {
   "ids": [
+   "essex-poundland-stores-keep-trading-administration-alixpartners"
+  ],
+  "match": "\\bPoundland\\b",
+  "notMatch": "\\b(died|dies|death|dead|killed|fatal|stabb\\w*|assault\\w*|court|jailed|sentenced|charged|robbery|arrest\\w*)\\b",
+  "name": "A Poundland store",
+  "label": "Library image",
+  "wide": "/img/people/poundland-store-wide.jpg",
+  "og": "/img/people/poundland-store-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "A Poundland store",
+  "addedBy": "owner 17 Dec 2026 10:25: 'Use this' (Poundland store front) for the Poundland story and Poundland business stories; not crime or court stories"
+ },
+ {
+  "ids": [
    "thurrock-draft-budget-2027-council-tax-4-99-savings-14-7m-cabinet"
   ],
   "match": "(?i)\\bcouncil tax\\b.*\\b(ris(e|es|ing)|up|increase[sd]?|hike[sd]?|go(es)? up|\\d+(\\.\\d+)?%)|\\b(ris(e|es|ing)|increase[sd]?|hike[sd]?)\\b.*\\bcouncil tax\\b",
