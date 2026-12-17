@@ -469,6 +469,10 @@
   "none": "no road named",
   "sig": "[[], \"Chafford Hundred\", null]"
  },
+ "chalkwell-ramp-permanent-replacement-standard-design-chosen-southend-cabinet": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
+ },
  "chelmsford-alfie-aldridge-27-missing-appeal-grey-mini": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -2167,6 +2171,10 @@
   "none": "no road named",
   "sig": "[[], \"South Woodham Ferrers\", null]"
  },
+ "southchurch-library-rebuild-current-site-southend-cabinet-agrees": {
+  "none": "no road named",
+  "sig": "[[], \"Southchurch\", null]"
+ },
  "southend-airport-aviation-academy-south-essex-college-dwp": {
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
@@ -2188,6 +2196,10 @@
   "sig": "[[], \"Southend\", null]"
  },
  "southend-broomfield-hospitals-two-more-surgical-robots-512000": {
+  "none": "no road named",
+  "sig": "[[], \"Southend-on-Sea\", null]"
+ },
+ "southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
@@ -2324,6 +2336,10 @@
  "southend-seafront-car-meet-78-drivers-convicted": {
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
+ },
+ "southend-selective-licensing-new-scheme-5685-rented-homes-consultation-4-january": {
+  "none": "no road named",
+  "sig": "[[], \"Southend-on-Sea\", null]"
  },
  "southend-shoplifter-jailed-48-weeks-one-stop-sutton-road-ban": {
   "after": 1,
