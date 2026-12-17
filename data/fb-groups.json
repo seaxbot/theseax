@@ -7508,6 +7508,20 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2016, admin Veronica, no Group by banner, not Essex Live, about 23 posts a month. About: response to burglaries and thefts in and around Stanford-le-Hope and Corringham. No written rules shown. Crime, policing and safety stories for Thurrock only."
+  },
+  {
+   "id": "340759850449100",
+   "key": "epping-newbies",
+   "name": "Epping Newbies",
+   "members": 163,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "epping"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2020, admin Tasha, no Group by banner, not Essex Live, about 9 posts a month. About: a local group for people new to Epping to chat and meet. No written rules shown. Practical Epping stories only, sparingly (Christmas services fits)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
