@@ -7666,6 +7666,20 @@
    ],
    "status": "off",
    "note": "Vetted 17 Dec 2026 (21:41 run): already joined; a reunion group for people who worked at Broomfield Hospital; no posts in the last month. OFF (dead, not a news audience)."
+  },
+  {
+   "id": "4108203362638143",
+   "key": "colchester-city-community-group-uk",
+   "name": "Colchester City Community group (Uk)",
+   "members": 4611,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2022, admin Bernadine and 7 moderators, no Group by banner, not Essex Live, about 13 posts a month. About: to help people in the Colchester community and promote Colchester businesses. No written rules shown. Not the same group as Colchester City Community, News & Events (off). Practical Colchester stories, sparingly."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
