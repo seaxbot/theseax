@@ -13428,6 +13428,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 10:41 run 17 Dec; OWNER PUSH Christmas services; Basildon bins unpublished so led with buses; fact: no First buses Christmas Day, none in Basildon area Boxing Day or New Year's Day; Sunday service 27, 28 Dec, mostly Saturday service 29 to 31 Dec, normal from Mon 4 Jan (xmas-services.json buses); #basildon; share ask; illustration in preview; legal check passed x3; in Published list at 11:05"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "christmas-services",
+   "t": 1797505720000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "note": "Scheduled 10:41 run 17 Dec; OWNER PUSH Christmas services; fact: Braintree Mon 28 Dec collection on Tue 29, Tue on Wed 30, Wed on Thu 31; bins out by 7am on revised day; normal from Mon 11 Jan (xmas-services.json); #braintree; share ask; illustration in preview; legal check passed x3; in Pending (1) at 11:09"
   }
  ],
  "joins": [
