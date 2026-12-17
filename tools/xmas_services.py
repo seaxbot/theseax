@@ -61,6 +61,19 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
     faq = []
     body = []
     body.append('<div class="xsv-keys"><b>Key dates</b><ul>' + "".join(f"<li>{E(k)}</li>" for k in d["keyDates"]) + "</ul></div>")
+    # owner, 17 Dec 07:41: ask readers to keep it as a handy link and share it with friends and family
+    _u = SITE + "/christmas-services/"
+    _t = "Essex at Christmas: bin days, tips, pharmacies and trains for every council area"
+    import urllib.parse as _up
+    body.append('<div class="xsv-share" style="margin:14px 0;padding:14px 16px;border:2px solid #7a0f1f;border-radius:10px;background:#fff7f2">'
+                '<b style="display:block;font-size:17px;margin-bottom:4px">Keep this page handy over Christmas</b>'
+                '<span>Bookmark it or save it to your phone\'s home screen, and share it with friends and family so nobody misses a changed bin day or a closed tip.</span>'
+                '<span style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">'
+                f'<a style="background:#1877f2;color:#fff;padding:7px 12px;border-radius:6px;text-decoration:none;font-weight:700" href="https://www.facebook.com/sharer/sharer.php?u={_up.quote(_u + "?ref=share-fb")}" target="_blank" rel="noopener">Share on Facebook</a>'
+                f'<a style="background:#25d366;color:#fff;padding:7px 12px;border-radius:6px;text-decoration:none;font-weight:700" href="https://wa.me/?text={_up.quote(_t + " " + _u + "?ref=share-wa")}" target="_blank" rel="noopener">Send on WhatsApp</a>'
+                f'<a style="background:#444;color:#fff;padding:7px 12px;border-radius:6px;text-decoration:none;font-weight:700" href="mailto:?subject={_up.quote(_t)}&amp;body={_up.quote(_u + "?ref=share-email")}">Email it</a>'
+                '<button type="button" style="background:#7a0f1f;color:#fff;border:0;padding:7px 12px;border-radius:6px;font-weight:700;cursor:pointer" onclick="var u=location.origin+location.pathname;if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u);this.textContent=\'Link copied\'}">Copy link</button>'
+                '</span></div>')
     body.append('<nav class="xsv-jump" aria-label="Jump to your area">' + "".join(f'<a href="#{E(c["id"])}">{E(c["name"])}</a>' for c in cs)
                 + '<a href="#recycling-centres">Recycling centres</a><a href="#libraries">Libraries</a><a href="#trains">Trains</a><a href="#buses">Buses</a><a href="#health">Pharmacies and health</a></nav>')
     body.append('<h2 id="bins">Bin collections and council services by area</h2>')
