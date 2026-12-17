@@ -1228,6 +1228,57 @@ table.tf{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numer
 .brand-text .tag{grid-column:1;grid-row:2;text-align:center}
 @media (max-width:860px){ .brand-text{column-gap:10px} }
 @media (max-width:520px){ .brand-text{column-gap:8px} }
+/* Day and night masthead (owner, 17 Dec 2026: "do it"). The masthead sky follows the sun over Chelmsford: day, dawn, dusk
+   or night, worked out in the browser (no feed, no cost). Only the masthead changes; the page below stays light.
+   Preview any time with ?sky=day|dawn|dusk|night. The skyline SVG is inlined when the sky is not day so its colours can change. */
+.masthead{position:relative;overflow:hidden}
+.masthead .mh-sky{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;pointer-events:none}
+.masthead .mh-sky.dawn{background:linear-gradient(180deg,#27315a 0%,#5d4a86 38%,#c47a8e 68%,#f2a868 100%)}
+.masthead .mh-sky.dusk{background:linear-gradient(180deg,#141c3f 0%,#3b3572 40%,#8d4f86 68%,#ef8a55 100%)}
+.masthead .mh-sky.night{background:linear-gradient(180deg,#050b1c 0%,#0b1430 45%,#1a2147 78%,#30305e 100%)}
+.mh-stars{position:absolute;inset:0;opacity:0;transition:opacity 1.5s ease;pointer-events:none}
+.mh-stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:mhTw 3.5s ease-in-out infinite}
+.mh-stars i.b{width:3px;height:3px;box-shadow:0 0 6px rgba(255,255,255,.8)}
+@keyframes mhTw{0%,100%{opacity:.25}50%{opacity:1}}
+.mh-moon{position:absolute;left:76.5%;top:8px;width:34px;height:34px;border-radius:50%;opacity:0;transition:opacity 1.5s ease;pointer-events:none;
+  background:radial-gradient(circle at 38% 38%,#fffdf3 0%,#f2ecd6 55%,#d9d1b4 100%);box-shadow:0 0 30px 8px rgba(255,248,220,.25),0 0 90px 30px rgba(170,190,255,.12)}
+.mh-moon::after{content:"";position:absolute;left:58%;top:30%;width:7px;height:7px;border-radius:50%;background:rgba(160,150,120,.25)}
+@media (max-width:860px){.mh-moon{left:auto;right:14px;top:8px;width:28px;height:28px}}
+.masthead .skyline{position:relative;z-index:1}
+.skyline.inl{display:flex;justify-content:center;align-items:flex-end;overflow:hidden;background-image:none!important}
+.skyline.inl svg{height:100%;width:auto;display:block;flex:none}
+.skyline svg [fill="#0e1b30"]{transition:fill 1.2s}
+.skyline svg circle[fill="#f2b84b"],.skyline svg circle[fill="#f4cf95"]{transition:fill 1.2s,opacity 1.2s,transform 1.6s ease;transform-box:fill-box;transform-origin:center}
+.sky-dawn .mh-sky.dawn,.sky-dusk .mh-sky.dusk,.sky-night .mh-sky.night{opacity:1}
+.sky-night .mh-stars{opacity:1}.sky-dusk .mh-stars{opacity:.35}.sky-dawn .mh-stars{opacity:.15}
+.sky-night .mh-moon{opacity:1}
+.sky-dawn .brand h1,.sky-dusk .brand h1,.sky-night .brand h1{color:#f7f1e3;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.sky-dawn .brand h1 em,.sky-dusk .brand h1 em,.sky-night .brand h1 em{color:#ff4d64}
+.sky-dawn .brand .tag,.sky-dusk .brand .tag,.sky-night .brand .tag{color:#ecc56c}
+.sky-dawn .mh-left,.sky-dusk .mh-left,.sky-night .mh-left,.sky-dawn .mh-right,.sky-dusk .mh-right,.sky-night .mh-right{color:#c9d2e6}
+.sky-dawn .mh-left strong,.sky-dusk .mh-left strong,.sky-night .mh-left strong,.sky-dawn .mh-right strong,.sky-dusk .mh-right strong,.sky-night .mh-right strong{color:#fff}
+.sky-dawn .brand svg,.sky-dusk .brand svg,.sky-night .brand svg{filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))}
+.sky-dawn .skyline svg [fill="#0e1b30"],.sky-dusk .skyline svg [fill="#0e1b30"]{fill:#111526}
+.sky-night .skyline svg [fill="#0e1b30"]{fill:#03060f}
+.sky-dawn .skyline svg [stroke="#0e1b30"],.sky-dusk .skyline svg [stroke="#0e1b30"]{stroke:#111526}
+.sky-night .skyline svg [stroke="#0e1b30"]{stroke:#03060f}
+.sky-dawn .skyline,.sky-dusk .skyline{border-bottom-color:#111526}.sky-night .skyline{border-bottom-color:#03060f}
+.sky-dawn .skyline svg circle[fill="#f2b84b"],.sky-dusk .skyline svg circle[fill="#f2b84b"]{fill:#ffb24a}
+.sky-dawn .skyline svg circle[fill="#f4cf95"],.sky-dusk .skyline svg circle[fill="#f4cf95"]{fill:#ffc58a;opacity:.55;transform:scale(1.5)}
+.sky-night .skyline svg circle[fill="#f2b84b"],.sky-night .skyline svg circle[fill="#f4cf95"]{opacity:0;transform:translateY(60px)}
+.sky-night .skyline svg [stroke="#5b6478"]{stroke:#2a3350}
+/* Christmas and New Year skylines at dusk and night: drop their pale daytime wash so the dark sky shows, let the lights glow,
+   whiten the snow, and use the Christmas Eve scene's own moon */
+.sky-dusk .skyline svg rect[fill="url(#dusk)"],.sky-night .skyline svg rect[fill="url(#dusk)"],.sky-dawn .skyline svg rect[fill="url(#dusk)"],
+.sky-dusk .skyline svg rect[fill="url(#nyd)"],.sky-night .skyline svg rect[fill="url(#nyd)"],.sky-dawn .skyline svg rect[fill="url(#nyd)"]{opacity:0}
+.sky-night .skyline svg [fill="#f4c542"],.sky-night .skyline svg [fill="#ffe27a"],.sky-night .skyline svg [fill="#fff1b8"]{filter:drop-shadow(0 0 3px #ffd75a)}
+.sky-night .skyline svg [fill="#e8283f"]{filter:drop-shadow(0 0 3px #ff4a5e)}
+.sky-night .skyline svg [fill="#2fa35a"]{filter:drop-shadow(0 0 3px #3fd078)}
+.sky-night .skyline svg [fill="#3d8fe0"],.sky-night .skyline svg [fill="#2f6fd0"]{filter:drop-shadow(0 0 3px #5aa8ff)}
+.sky-dusk .skyline svg [fill="#8fa3c0"],.sky-night .skyline svg [fill="#8fa3c0"]{fill:#e4ecf7}
+.sky-night .skyline svg [fill="#2a3346"]{fill:#56617a}
+.fest-christmas-eve .mh-moon{display:none}
+@media (prefers-reduced-motion:reduce){.mh-stars i{animation:none;opacity:.7}}
 
 /* added: briefing band, footer links, share buttons */
 .nl-band{background:var(--red);color:#fff;margin-top:34px}
@@ -1276,6 +1327,7 @@ footer .flinks a{text-decoration:underline}
 <body>
 
 <header class="masthead">
+  <div class="mh-sky dawn"></div><div class="mh-sky dusk"></div><div class="mh-sky night"></div><div class="mh-stars" id="mhStars"></div><div class="mh-moon"></div>
   <div class="wrap">
     <div class="mh-left" id="mhLeft"></div>
     <a class="brand" href="#" data-home aria-label="The Seax, front page">
@@ -1312,7 +1364,15 @@ footer .flinks a{text-decoration:underline}
 if(/^(snowfall|fairy-lights|christmas-eve|new-year)$/.test(q||'')){f=q}else{/* 28 Nov 2026: plain UTC here, which IS UK time for every date this script acts on (1 Dec to 3 Jan, no summer time). The Intl date formatter it used before held up the first paint of the whole page on phones. */var n=new Date(),m=n.getUTCMonth()+1,d=n.getUTCDate(),h=n.getUTCHours();
 if(m===12){f=d<=20?'fairy-lights':d<=26?'christmas-eve':d<=30?'snowfall':'new-year'}else if(m===1&&d===1){f='new-year'}else if(m===1&&(d===2||(d===3&&h<23))){f='snowfall'}}
 if(!f)return;var L={'snowfall':'The Essex skyline in the snow','fairy-lights':'The Essex skyline strung with Christmas fairy lights','christmas-eve':'The Essex skyline on Christmas Eve: moonlight, a bright star over Chelmsford Cathedral and Santa\'s sleigh','new-year':'The Essex skyline with New Year fireworks'};
-var el=document.querySelector('.masthead .skyline');el.style.backgroundImage='url(/img/festive/skyline-'+f+'.svg?v=4)';el.setAttribute('aria-label',L[f]+': the QEII Bridge, Chelmsford Cathedral, Southend Pier, a Thames sailing barge, Colchester Castle, the Naze Tower and beach huts')}catch(e){}})();</script>
+var el=document.querySelector('.masthead .skyline');el.style.backgroundImage='url(/img/festive/skyline-'+f+'.svg?v=4)';el.setAttribute('aria-label',L[f]+': the QEII Bridge, Chelmsford Cathedral, Southend Pier, a Thames sailing barge, Colchester Castle, the Naze Tower and beach huts');document.querySelector('.masthead').classList.add('fest-'+f)}catch(e){}})();</script>
+<script>/* Day and night masthead (owner, 17 Dec 2026). Sun position over Chelmsford: day above 4 degrees, dawn or dusk from -6 to 4, night below -6. Preview with ?sky=day|dawn|dusk|night */
+(function(){try{var R=Math.PI/180,LAT=51.7356,LON=0.4685,mh=document.querySelector('.masthead'),sk=mh.querySelector('.skyline'),done=false,stars=false;
+function el(d){var n=d.getTime()/864e5+2440587.5-2451545,L=(280.46+.9856474*n)%360,g=((357.528+.9856003*n)%360)*R,l=(L+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=(23.439-4e-7*n)*R,dec=Math.asin(Math.sin(e)*Math.sin(l)),ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),h=((280.46061837+360.98564736629*n)%360+LON)*R-ra;return Math.asin(Math.sin(LAT*R)*Math.sin(dec)+Math.cos(LAT*R)*Math.cos(dec)*Math.cos(h))/R}
+function mode(){var q=(location.search.match(/[?&]sky=(day|dawn|dusk|night)\b/)||[])[1];if(q)return q;var d=new Date(),a=el(d);if(a>=4)return'day';if(a<-6)return'night';return el(new Date(d.getTime()+6e5))>a?'dawn':'dusk'}
+function inline(){if(done)return;done=true;var m=/url\(["']?([^"')]+)["']?\)/.exec(getComputedStyle(sk).backgroundImage||'');if(!m)return;fetch(m[1]).then(function(r){return r.ok?r.text():''}).then(function(s){if(s.indexOf('<svg')<0)return;sk.innerHTML=s;sk.classList.add('inl')}).catch(function(){})}
+function addStars(){if(stars)return;stars=true;var b=document.getElementById('mhStars'),s=7,h='';function r(){s=(s*9301+49297)%233280;return s/233280}for(var i=0;i<80;i++)h+='<i'+(r()>.85?' class="b"':'')+' style="left:'+(r()*100).toFixed(1)+'%;top:'+(r()*70).toFixed(1)+'%;animation-delay:'+(r()*3.5).toFixed(2)+'s;animation-duration:'+(2.5+r()*3).toFixed(2)+'s"></i>';b.innerHTML=h}
+function apply(){var m=mode();mh.classList.remove('sky-day','sky-dawn','sky-dusk','sky-night');mh.classList.add('sky-'+m);if(m!=='day'){addStars();inline()}}
+apply();setInterval(apply,300000)}catch(e){}})();</script>
 </header>
 
 <nav class="main" aria-label="Sections">
