@@ -71,6 +71,11 @@ def candidates(ed, now):
             continue
         if not os.path.exists(os.path.join(ROOT, "story", it["id"], "index.html")):
             continue
+        # owner, 17 Dec 2026 14:50: wait 12 minutes after first publish so the live page and its picture
+        # exist before Facebook reads the link preview (otherwise the post shows no picture).
+        first = parse_t(it.get("time"))
+        if first and now - first < timedelta(minutes=12):
+            continue
         if re.search(r"\b(ends?|ended|lifted|cleared|expired?)\b", str(it.get("headline") or ""), re.I) and \
                 re.search(r"\bwarning\b", str(it.get("headline") or ""), re.I):
             continue  # a warning that is over is not worth a Facebook post

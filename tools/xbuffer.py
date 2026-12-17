@@ -173,6 +173,12 @@ def pick_story(ed, now, posts, stories):
     fresh, later = [], []
     for it in stories:
         t = story_time(it)
+        # owner, 17 Dec 2026 14:50: posts must carry the story's own picture. X and Facebook grab the preview
+        # the moment we post, so never post a story in its first 12 minutes (the site deploy and picture
+        # must be live first, or the card goes out with no picture).
+        first = fbpage.parse_t(it.get("time"))
+        if first and now - first < timedelta(minutes=12):
+            continue
         if not t or t > now + timedelta(minutes=10) or not has_page(it["id"]):
             continue
         head = clean(it["headline"])
