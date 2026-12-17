@@ -2,7 +2,7 @@
 
 **Causeway House closes at 3pm on Christmas Eve. Bin days move, garden waste stops for two weeks and parking is free on some days.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Wednesday 16 December 2026, 20:21 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Wednesday 16 December 2026, 20:21 (UK time). Updated: Thursday 17 December 2026, 07:17. Section: Courts. Topic: Council.
 
 ## Key points
 
@@ -26,7 +26,7 @@ The Christmas and New Year's Day bank holidays mean some bins will be emptied a 
 
 Put your bins out by 7am on the revised day.
 
-Garden waste collections stop after Christmas Eve. The first one of the new year is on Saturday 9 January, and the normal round resumes on 11 January.
+Garden waste collections are suspended from Monday 21 December to Friday 8 January. The normal garden waste service resumes on Monday 11 January.
 
 Farleigh Hospice will again collect real Christmas trees from many homes in the district. You must register by 4pm on 5 January, and collections run from 8 to 11 January. Halstead Young Farmers are running a similar collection on Sunday 10 January.
 
