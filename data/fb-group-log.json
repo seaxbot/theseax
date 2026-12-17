@@ -13210,8 +13210,8 @@
    "s": "christmas-services",
    "t": 1797498748225,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 08:41 run 17 Dec; OWNER PUSH Christmas services; fact: Linford recycling centre closed 24, 25, 26 Dec, usual on Mon 28 Dec, 8am to noon New Year's Eve (xmas-services.json); #thurrock; share ask; illustration in preview; legal check passed x3; submitted for admin approval, in Pending at 09:13"
+   "result": "live",
+   "note": "Scheduled 08:41 run 17 Dec; OWNER PUSH Christmas services; fact: Linford recycling centre closed 24, 25, 26 Dec, usual on Mon 28 Dec, 8am to noon New Year's Eve (xmas-services.json); #thurrock; share ask; illustration in preview; legal check passed x3; submitted for admin approval, in Pending at 09:13; approved by an admin about 13:15 on 17 Dec (notification, seen by the 12:41 run), live"
   },
   {
    "g": "all-things-canvey-4278",
@@ -13682,8 +13682,8 @@
    "s": "christmas-services",
    "t": 1797513300000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 12:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: Thurrock no collections Fri 25 Dec, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json); #thurrock; share ask; illustration in preview; legal check passed x3; in my_pending_content at 13:15"
+   "result": "live",
+   "note": "Scheduled 12:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: Thurrock no collections Fri 25 Dec, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json); #thurrock; share ask; illustration in preview; legal check passed x3; in my_pending_content at 13:15; approved by an admin about 13:15 (notification), live"
   }
  ],
  "joins": [
