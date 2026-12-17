@@ -13026,8 +13026,8 @@
    "s": "christmas-services",
    "t": 1797494011439,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; fact: Epping Forest garden waste off 28 Dec to 10 Jan, restarts Tue 12 Jan (xmas-services.json); #epping-forest; legal check passed; in Pending list at 07:54"
+   "result": "live",
+   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; fact: Epping Forest garden waste off 28 Dec to 10 Jan, restarts Tue 12 Jan (xmas-services.json); #epping-forest; legal check passed; in Pending list at 07:54; admin approved, in Published list at 09:27 (08:41 run check)"
   },
   {
    "g": "frinton-talk",
@@ -13066,8 +13066,8 @@
    "s": "christmas-services",
    "t": 1797494970416,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; Basildon bins not yet published, so led with the Pitsea recycling centre (1pm Christmas Eve, shut 25, 26 Dec and 1 Jan; xmas-services.json); #basildon; legal check passed; in Pending list at 08:10"
+   "result": "live",
+   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; Basildon bins not yet published, so led with the Pitsea recycling centre (1pm Christmas Eve, shut 25, 26 Dec and 1 Jan; xmas-services.json); #basildon; legal check passed; in Pending list at 08:10; admin approved, in Published list at 09:27 (08:41 run check)"
   },
   {
    "g": "brentwood-locals-uk-5482",
@@ -13098,8 +13098,8 @@
    "s": "christmas-services",
    "t": 1797495735958,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; Basildon bins not yet published, so led with First Bus: no services in the Basildon area on Boxing Day or New Year's Day (xmas-services.json); #basildon; first draft adding 'so Wickford trips need planning ahead' cleared before posting; preview showed the owner's illustration; legal check passed; in Pending list at 08:22"
+   "result": "live",
+   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; Basildon bins not yet published, so led with First Bus: no services in the Basildon area on Boxing Day or New Year's Day (xmas-services.json); #basildon; first draft adding 'so Wickford trips need planning ahead' cleared before posting; preview showed the owner's illustration; legal check passed; in Pending list at 08:22; admin approved, in Published list at 09:27 (08:41 run check)"
   },
   {
    "g": "grays-discussion-page",
