@@ -13642,8 +13642,8 @@
    "s": "christmas-services",
    "t": 1797512340000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 12:41 run 17 Dec; OWNER PUSH Christmas services; fact: Maldon free parking all day on Christmas Eve at White Horse Lane, Butt Lane, High Street East and Friary Fields (xmas-services.json); #maldon; share ask; illustration in preview; legal check passed x3; in my_pending_content at 13:00"
+   "result": "live",
+   "note": "Scheduled 12:41 run 17 Dec; OWNER PUSH Christmas services; fact: Maldon free parking all day on Christmas Eve at White Horse Lane, Butt Lane, High Street East and Friary Fields (xmas-services.json); #maldon; share ask; illustration in preview; legal check passed x3; in my_pending_content at 13:00; approved by an admin about 16:18 (notification), now in my_posted_content, live"
   },
   {
    "g": "essex-politics-planning-and-news",
