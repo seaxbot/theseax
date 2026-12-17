@@ -6547,6 +6547,67 @@
    "status": "caution",
    "perWeek": 3,
    "note": "added for 250-a-day rule (17 Dec 2026, 12:41 run). Already joined (groups/joins; was a join request on 9 Dec, now Joined). Created 19 Nov 2013, admins Sian and Fiona, moderator Heather, no Group by banner, not Essex Live; about 243 posts a month. About: 'the original Thurrock Essex group where we share news, events and history'. One rule: Facebook's standard 'No promotions or spam' (self-promotion, spam and irrelevant links). Thurrock stories only, relevant and useful, no hype."
+  },
+  {
+   "id": "southwoodhamferrerscommunitychat",
+   "key": "swf-community-chat-3k",
+   "name": "South Woodham Ferrers Community Chat (3k)",
+   "members": 2997,
+   "postsMonth": 630,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "south woodham ferrers",
+    "woodham ferrers",
+    "swf"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "added for 250-a-day rule (17 Dec 2026, 12:41 run). Already joined (groups/joins). Created 14 Oct 2023, Ian and 3 other admins, no Group by banner, not Essex Live; about 630 posts a month. NOT the 487-member 'South Woodham Ferrers Community Chat' (swfcommunitychat). About: instant-post, team-moderated, for SWF residents. Rules: no hate or bullying, privacy (take care naming people), be kind, business adverts preferred on Fridays and must show SWF relevance, local discussion please ('the more it's about South Woodham Ferrers, the more we love it'). SWF-relevant stories only."
+  },
+  {
+   "id": "1982403368679912",
+   "key": "hockley-discussion-page-essex",
+   "name": "The Hockley Discussion Page (Essex)",
+   "members": 14688,
+   "postsMonth": 58,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "hockley",
+    "hawkwell"
+   ],
+   "status": "hold",
+   "note": "Vetted 17 Dec 2026 (12:41 run): already joined; admin Cassie; rule 1 'No advertisements' (members voted against advertising, 'just discussions'); rule 2 no medical advice. Set hold: a Page news link could read as advertising. Earlier desk runs also skipped it for this rule."
+  },
+  {
+   "id": "473657015775794",
+   "key": "harwich-uk-first-5794",
+   "name": "Harwich (UK) First - Supporting our Local Businesses and Groups",
+   "members": 3154,
+   "postsMonth": 3899,
+   "privacy": "Public",
+   "kind": "business",
+   "match": [
+    "harwich",
+    "dovercourt"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026 (12:41 run): already joined; a local business support group ('Support, Share and Shop'), 119 posts a day, rule 6 posts must be appropriate to the group. Business-advert group: not for news. Off."
+  },
+  {
+   "id": "375232156224034",
+   "key": "hullbridge-new-local-plan-4034",
+   "name": "Hullbridge - The New Local Plan 2017-2037",
+   "members": 335,
+   "postsMonth": 1,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "hullbridge"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026 (12:41 run): single-topic group for Rochford's Local Plan, 1 post a month. Off."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
