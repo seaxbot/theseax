@@ -7069,6 +7069,42 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (17 Dec 2026, 17:41 run). Already joined. Admin Jamie, no rules, no Group by banner, about 8 posts a month. Essex-wide stories."
+  },
+  {
+   "id": "942603675028402",
+   "key": "chelmsford-crime-watch-8402",
+   "name": "Chelmsford Crime Watch",
+   "members": 1600,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "chelmsford",
+    "springfield",
+    "great baddow",
+    "writtle",
+    "broomfield",
+    "galleywood",
+    "moulsham"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 17:41 run). Already joined (groups/joins). Admin Henry, created April 2026, about 16 posts a month, not Essex Live. About: keeping Chelmsford safe, informed and connected. Rules: be kind, no hate, no promotions, spam or irrelevant links, privacy. Chelmsford police, crime and safety stories only. First Seax post (Mark drug line jailing) held for admin approval."
+  },
+  {
+   "id": "892909903484182",
+   "key": "now-thats-what-i-call-essex-community-4182",
+   "name": "Now that's what I call an Essex community Facebook group",
+   "members": 125,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "chelmsford",
+    "maldon",
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 17:41 run). Already joined. Admins Odd and Alexander, created Feb 2026, about 22 posts a month. About: supports the communities of Chelmsford, Maldon and other areas of Essex. No written rules seen."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
