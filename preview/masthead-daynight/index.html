@@ -8,7 +8,8 @@
 <link rel="stylesheet" href="/assets/fonts.css?v=1">
 <style>
 :root{--paper:#f6f1e6;--paper2:#efe7d6;--ink:#14161a;--ink2:#2b3038;--muted:#5d6470;--line:#ddd3bf;--red:#c8102e;--navy:#0e1b30;--gold:#d0a13a;
-  --serif:"Fraunces", Georgia, serif; --sans:"Inter", system-ui, sans-serif; --mono:"IBM Plex Mono", ui-monospace, monospace}
+  --serif:"Schibsted Grotesk","Inter",system-ui,sans-serif; --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace}
+body{font-feature-settings:"ss01","cv11"}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1280px;margin:0 auto;padding:0 24px}
@@ -48,14 +49,24 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);f
 .brand h1{font-family:var(--serif);font-weight:900;font-size:68px;line-height:.9;margin:0;letter-spacing:-.02em;transition:color 1.2s,text-shadow 1.2s}
 .brand h1 em{font-style:italic;font-weight:500;color:var(--red);transition:color 1.2s}
 .brand .tag{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);margin-top:6px;transition:color 1.2s}
-.title-row{display:flex;align-items:center;gap:12px}
-.live-badge{display:inline-flex;align-items:center;gap:6px;background:var(--red);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;border-radius:6px;padding:4px 8px}
-.live-badge i{width:7px;height:7px;border-radius:50%;background:#fff}
+/* same type as the live masthead */
+.brand h1{letter-spacing:-.022em;white-space:nowrap}
+.brand h1 em{font-style:normal;font-weight:800}
+.brand .tag{font-style:normal;font-family:var(--sans);font-weight:500;letter-spacing:.01em}
+.brand-text{display:grid;grid-template-columns:auto auto;column-gap:16px;align-items:center;justify-content:start}
+.brand-text .title-row{display:contents}
+.brand-text h1{grid-column:1;grid-row:1}
+.brand-text .live-badge{grid-column:2;grid-row:1;justify-self:start}
+.brand-text .tag{grid-column:1;grid-row:2;text-align:center}
+.live-badge{position:relative;display:inline-flex;align-items:center;gap:9px;background:var(--red);color:#fff;font-family:var(--sans);font-weight:900;font-size:19px;letter-spacing:.14em;padding:9px 15px 9px 13px;border-radius:8px;line-height:1;align-self:center;transform:translateY(4px)}
+.live-badge i{width:12px;height:12px;border-radius:50%;background:#fff}
+@media (max-width:860px){.brand-text{column-gap:10px}.live-badge{font-size:14px;padding:7px 10px 7px 9px;gap:7px;transform:translateY(2px)}.live-badge i{width:9px;height:9px}}
+@media (max-width:520px){.brand{gap:10px}.brand svg{width:40px;height:47px}.brand h1{font-size:38px}.brand-text{column-gap:8px}.live-badge{font-size:12px;letter-spacing:.1em;padding:6px 8px 6px 7px;gap:5px;transform:translateY(1px)}.live-badge i{width:8px;height:8px}.brand .tag{font-size:13px}}
 .skyline{position:relative;z-index:1;height:clamp(84px,9.4vw,140px);margin-top:clamp(0px,1vw,14px);border-bottom:3px solid var(--navy);display:flex;justify-content:center;align-items:flex-end}
 .skyline svg{height:100%;width:auto;display:block;overflow:visible}
 .skyline svg [fill="#0e1b30"]{transition:fill 1.2s}
 .skyline svg circle[fill="#f2b84b"],.skyline svg circle[fill="#f4cf95"]{transition:fill 1.2s,opacity 1.2s,transform 1.6s ease;transform-box:fill-box;transform-origin:center}
-@media (max-width:860px){.moon{left:auto;right:14px;top:8px;width:34px;height:34px}.masthead{padding-top:18px}.skyline{margin-top:-6px}.masthead .wrap{grid-template-columns:1fr}.mh-side{display:none}.brand{justify-content:center}.brand h1{font-size:48px}.brand svg{width:46px;height:54px}}
+@media (max-width:860px){.moon{left:auto;right:14px;top:8px;width:34px;height:34px}.masthead{padding-top:18px}.skyline{margin-top:-6px}.masthead .wrap{grid-template-columns:1fr}.mh-side{display:none}.brand{justify-content:center}.brand h1{font-size:50px}.brand svg{width:48px;height:56px}}
 
 /* modes */
 .m-dawn .sky.dawn,.m-dusk .sky.dusk,.m-night .sky.night{opacity:1}
@@ -82,7 +93,7 @@ nav.main .wrap{display:flex;gap:4px;min-height:50px;align-items:center;overflow-
 nav.main a{padding:8px 7px;font-weight:600;font-size:13.6px;color:var(--ink2);white-space:nowrap;text-decoration:none}
 .lead{padding-top:26px;padding-bottom:60px}
 .lead .k{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
-.lead h2{font-family:var(--serif);font-weight:800;font-size:clamp(28px,4vw,46px);line-height:1.05;margin:6px 0 10px;max-width:22ch}
+.lead h2{font-family:var(--serif);font-weight:800;letter-spacing:-.022em;font-size:clamp(28px,4vw,46px);line-height:1.05;margin:6px 0 10px;max-width:22ch}
 .lead p{color:var(--muted);max-width:60ch}
 .note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;max-width:760px;font-size:14px;color:var(--ink2)}
 </style>
@@ -128,7 +139,7 @@ nav.main a{padding:8px 7px;font-weight:600;font-size:13.6px;color:var(--ink2);wh
         <use href="#seax" transform="translate(11 70) scale(.95)"/>
         <use href="#seax" transform="translate(17.5 102) scale(.83)"/>
       </svg>
-      <div>
+      <div class="brand-text">
         <div class="title-row"><h1>The <em>Seax</em></h1><span class="live-badge"><i></i>LIVE</span></div>
         <div class="tag">Essex News, Sport, Life.</div>
       </div>
