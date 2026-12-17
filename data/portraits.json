@@ -3535,6 +3535,21 @@
   "plainCaption": "Credit: family handout - Paul Spearing."
  },
  {
+  "ids": [
+   "ct-inq-pfd-oduleye-202609"
+  ],
+  "name": "Southend University Hospital",
+  "label": "File photo",
+  "wide": "/img/people/southend-hospital-commons-wide.jpg",
+  "og": "/img/people/southend-hospital-commons-og.jpg",
+  "creator": "Glyn Baker",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Southend_University_Hospital_(Geograph_6243875).jpg",
+  "addedBy": "owner, 17 Dec 2026 17:46: use the Southend Hospital Wikipedia/Commons picture for the Tamara Oduleye coroner report story (ahead of the coroner picture)"
+ },
+ {
   "match": "\\b([Ii]nquests?|[Cc]oroners?)\\b|[Cc]oroner['’]s\\b|\\b[Pp]revention of future deaths\\b",
   "name": "HM Coroner's Service",
   "label": "Logo",
