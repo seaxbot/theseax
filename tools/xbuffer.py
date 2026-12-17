@@ -112,6 +112,9 @@ def fixed(ed, now, uk, done_today, stories):
         if len(text) > ROOM:
             text = f"Good morning Essex. {fit(head, ROOM - 20 - len(wx))}.{wx}"
         return "morning", fit(text), link(lead["id"]), lead["id"]
+    if "xmas" not in done_today and fbpage.xmas_due(uk) and 12 * 60 <= hm < 20 * 60:
+        # owner, 17 Dec 2026: Christmas services guide every day, with a share-it ask
+        return "xmas", fit(fbpage.xmas_item(uk, x=True)["text"]), fbpage.XMAS_LINK + "?ref=x", fbpage.XMAS_ID
     weekend = uk.weekday() >= 5
     if "sport" not in done_today and hm >= ((17 * 60 + 30) if weekend else (21 * 60 + 45)):
         res = []

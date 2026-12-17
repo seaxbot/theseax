@@ -115,6 +115,37 @@ def message(it, update):
         lines += ["", tail]
     return "\n".join(lines).replace("—", ",")  # house style: no em dashes
 
+# ---------- Christmas services guide (owner, 17 Dec 2026 07:25 and 07:42: post it every day, "be specific about say
+# share with friends and family ... keep as handy link", "And on Facebook etc") ----------
+XMAS_ID = "christmas-services"
+XMAS_LINK = SITE + "/christmas-services/"
+XMAS_LINES = [
+    ("Bin day moving over Christmas? Tips shut on Christmas Day? Every Essex council area is in our Christmas services guide: bins, tips, libraries, pharmacies and trains.",
+     "Save the link and share it with friends and family so nobody misses a changed bin day."),
+    ("Buses replace trains between Shenfield and Newbury Park from 27 December to 3 January, and bin days are changing across Essex. Our guide has it all.",
+     "Bookmark it as a handy link, and pass it on to family who are hosting."),
+    ("Which pharmacies are open, when the tip reopens, and your new bin day: the Essex Christmas services guide, checked against official sources.",
+     "Share it with neighbours, and keep the link handy on your phone."),
+    ("Hosting over Christmas? Check your bin and recycling dates now so the extra rubbish has somewhere to go. Every Essex area is in our guide.",
+     "Send it to friends and family in Essex so they have it too."),
+    ("From Basildon to Uttlesford: changed bin collections, recycling centre closures, library hours and trains over Christmas and New Year, all in one place.",
+     "Pop it in the family group chat and keep it as a handy link."),
+]
+def xmas_due(uk):
+    """True on days the Christmas services guide is pushed on the Page and X (17 Dec to 2 Jan)."""
+    d = uk.date()
+    return (d.month == 12 and d.day >= 17) or (d.month == 1 and d.day <= 2)
+def xmas_item(uk, x=False):
+    a, b = XMAS_LINES[uk.toordinal() % len(XMAS_LINES)]
+    return {"id": XMAS_ID, "headline": "Essex at Christmas: bins, tips, pharmacies and trains", "text": f"{a} {b}" if x else f"{a}\n\n{b}"}
+def xmas_pick(now, posts):
+    uk = uk_now(now)
+    if not xmas_due(uk) or uk.hour < 11 or uk.hour >= 21:
+        return None
+    if any(p.get("id") == XMAS_ID and uk_now(parse_t(p["at"]) or now).date() == uk.date() for p in posts):
+        return None
+    return xmas_item(uk)
+
 def graph(path, params=None, data=None):
     url = f"{GRAPH}/{path}"
     if params:
@@ -161,6 +192,11 @@ def main():
     if "--choose" in sys.argv:
         now = datetime.now(timezone.utc)
         st = load(STATE, {"posts": []})
+        xm = xmas_pick(now, st.get("posts") or [])
+        last = parse_t(st["posts"][-1]["at"]) if st.get("posts") else None
+        if xm and not (last and now - last < timedelta(minutes=GAP_MIN)):
+            print(json.dumps({"id": XMAS_ID, "headline": xm["headline"], "update": False, "message": xm["text"],
+                              "link": XMAS_LINK + "?ref=fbpage", "commentsOff": False}, ensure_ascii=False)); return
         pick, why = choose(now, st.get("posts") or [], load(os.path.join(ROOT, "edition.json"), {}))
         if not pick:
             print(json.dumps({"none": why})); return
@@ -194,7 +230,10 @@ def main():
     for p in posts:
         done.setdefault(p["id"], []).append(p)
     pick = None
-    for score, it, lead, brk in candidates(ed, now):
+    xm = xmas_pick(now, posts)
+    if xm:
+        pick = (dict(xm, xmas=True), False)
+    for score, it, lead, brk in ([] if pick else candidates(ed, now)):
         prev = done.get(it["id"])
         if not prev:
             pick = (it, False); break
@@ -204,8 +243,8 @@ def main():
     if not pick:
         print("nothing new and significant to post"); return
     it, update = pick
-    link = f"{SITE}/story/{it['id']}/"
-    msg = message(it, update)
+    link = XMAS_LINK + "?ref=fbpage" if it.get("xmas") else f"{SITE}/story/{it['id']}/"
+    msg = it["text"] if it.get("xmas") else message(it, update)
     print(("DRY RUN, would post:\n" if dry else "posting:\n") + msg + "\n" + link)
     if dry:
         return
