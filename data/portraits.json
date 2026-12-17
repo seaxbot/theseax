@@ -16,6 +16,40 @@
  },
  {
   "ids": [
+   "colchester-gavyn-booker-arrested-recall-prison-bladed-article-jailed"
+  ],
+  "match": "(?!x)x",
+  "name": "Essex Police library picture",
+  "label": "Picture",
+  "wide": "/img/people/colchester-gavyn-booker-arrested-jailed-wide.jpg",
+  "og": "/img/people/colchester-gavyn-booker-arrested-jailed-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "Picture: Essex Police",
+  "addedBy": "owner 17 Dec 10:56, Essex Police Colchester Facebook post"
+ },
+ {
+  "ids": [
+   "essex-fire-water-rescue-instructors-swift-water-reaccreditation-north-wales"
+  ],
+  "match": "(?!x)x",
+  "name": "Essex fire service water rescue instructors in North Wales",
+  "label": "Picture",
+  "wide": "/img/people/essex-fire-water-rescue-instructors-north-wales-wide.jpg",
+  "og": "/img/people/essex-fire-water-rescue-instructors-north-wales-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "Essex fire service water rescue instructors during their training in North Wales. Picture: Essex County Fire and Rescue Service",
+  "addedBy": "owner 17 Dec 10:56, ECFRS Facebook post"
+ },
+ {
+  "ids": [
    "tillingham-asylum-house-two-people-move-in-maldon-council-statement"
   ],
   "match": "(?!x)x",
