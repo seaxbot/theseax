@@ -1,3 +1,6 @@
+# OWNER, 16 Dec 2026 23:16 (UNTIL 10 JAN 2027): ESSEX CHRISTMAS SERVICES GUIDE
+The page https://theseax.com/christmas-services/ is built from data/xmas-services.json ("triple check everywhere - make sure Google and AI searchable"). Every run until 10 January: when a council, Essex County Council, Southend, Thurrock, the NHS, Greater Anglia, c2c or a bus company publishes or changes its Christmas or New Year arrangements, update that council's entry in data/xmas-services.json from the official page (checked three times, with the link), set "checked" to now, and rebuild. Still missing on 17 Dec: Basildon bin changes, Thurrock libraries and offices, Brentwood, Rochford, Uttlesford and Maldon office hours. Never guess a date; if a council has not published, say so.
+
 # MORNING NOTE (Thu 3 Dec 2026, 22:16), for the 06:15 newsroom on Fri 4 Dec. Delete once done.
 
 OWNER RULE, 11 Dec 2026: every story, new or updated, goes through the three-pass check in ops/style.md section 0 (writing and construction in plain English; legal and editorial, including balance; accuracy) before it is published. Read that section every run.
