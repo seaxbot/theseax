@@ -6920,6 +6920,73 @@
    "status": "hold",
    "members": 217,
    "note": "Vetted 17 Dec 2026: 217 members, 5 posts a month, general. Hold (low value)."
+  },
+  {
+   "id": "silver.end.community.hub",
+   "key": "silver-end-witham-community",
+   "name": "Silver End & Witham Community Group",
+   "members": 6436,
+   "postsMonth": 1880,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "witham",
+    "silver end",
+    "braintree",
+    "rivenhall",
+    "cressing",
+    "hatfield peverel"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "approval": "instant",
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2016, admin Keiron, not Essex Live, NOT the smaller Silver End News & Events group. About: open to everyone in Silver End, Witham and surrounding area, to help the whole community. Rules: be kind, no hate. Very active. First post published at once."
+  },
+  {
+   "id": "217850576033589",
+   "key": "basildon-and-surrounding-areas-3589",
+   "name": "***Basildon and Surrounding areas***",
+   "members": 1767,
+   "postsMonth": 81,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "basildon",
+    "pitsea",
+    "laindon",
+    "wickford",
+    "billericay"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2020, admin Raymonde, not Essex Live. About: for anyone in and around Basildon to post and chat. Rules: Facebook standard no promotions or spam (irrelevant links), be kind, privacy, no hate."
+  },
+  {
+   "id": "essextrafficandtravel",
+   "key": "essex-traffic-and-travel",
+   "name": "Essex Traffic and Travel",
+   "members": 7777,
+   "postsMonth": 77,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "avoidTags": [
+    "Politics",
+    "Council Watch"
+   ],
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2023, admins Ruth and Jade, not Essex Live. Essex traffic and travel news. Rules: no spamming, posts on topic, Essex-based only, respect. Travel stories only (roads, trains, buses, crashes with no one identified). 17 Dec 14:03: my_pending_content already shows 4 Seax posts pending (not in the log; posted earlier by hand?): skip until they clear."
+  },
+  {
+   "id": "413748745428162",
+   "key": "just-wanted-colchester",
+   "name": "JUST WANTED COLCHESTER & SURROUNDING AREAS",
+   "status": "off",
+   "members": 2956,
+   "note": "Vetted 17 Dec 2026: wanted-items only group. Off."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
