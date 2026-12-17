@@ -6682,6 +6682,27 @@
     "Politics",
     "Council Watch"
    ]
+  },
+  {
+   "id": "2403840906503605",
+   "key": "colchester-support-information-hub",
+   "name": "Colchester Support and Information Hub",
+   "members": 17025,
+   "postsMonth": 204,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "colchester",
+    "stanway",
+    "wivenhoe",
+    "tiptree",
+    "west mersea",
+    "lexden",
+    "highwoods"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined (groups/joins). Created May 2019, admins Luke and Trudy, 3 moderators, no Group by banner, not Essex Live, no written rules. About: Colchester crime watch and community hub, a portal for Colchester residents and past residents to keep up on news and issues. Colchester news and public-service info."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
