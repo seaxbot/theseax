@@ -13508,6 +13508,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 11:41 run 17 Dec; OWNER PUSH Christmas services; fact: parking free in Southend council car parks on Christmas Day (xmas-services.json); a first draft adding 'open as usual over the holidays' and 'seafront' was cleared (University Square has revised hours) and reworded before posting; #southend; share ask; illustration in preview; legal check passed x3; in Published list at 11:50"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "christmas-services",
+   "t": 1797508380000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:41 run 17 Dec; OWNER PUSH Christmas services; fact: Colchester garden waste paused Tue 29 Dec to Fri 8 Jan (xmas-services.json); a first draft calling them 'green bin' collections was cleared (source says garden waste only) and reworded; West Mersea tip NOT used (closed Wed, Thu, Sun, so shut on Christmas Eve and New Year's Eve); #colchester; share ask; illustration in preview; legal check passed x3; in Published list at 11:53"
   }
  ],
  "joins": [
