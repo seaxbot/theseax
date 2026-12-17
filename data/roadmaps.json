@@ -1974,6 +1974,25 @@
   "none": "no road named",
   "sig": "[[], \"Great Wakering\", null]"
  },
+ "rochford-council-keeps-climate-emergency-declaration-vote-16-14": {
+  "none": "no road named",
+  "sig": "[[], \"Rochford\", null]"
+ },
+ "rochford-council-money-legal-challenge-local-plan-direction-11783-homes": {
+  "none": "no road named",
+  "sig": "[[], \"Rochford\", null]"
+ },
+ "rochford-early-voting-pilot-saturday-1-may-2027-mill-rayleigh": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-17T07:17:35Z",
+  "road": "Bellingham Lane",
+  "sig": "[[\"Bellingham Lane\"], \"Rayleigh\", null]",
+  "src": "/img/maps/rochford-early-voting-pilot-saturday-1-may-2027-mill-rayleigh.svg",
+  "town": "Rayleigh",
+  "w": 1200
+ },
  "rochford-energy-saving-grants-businesses-community-groups-2027": {
   "none": "no road named",
   "sig": "[[], \"Rochford\", null]"
