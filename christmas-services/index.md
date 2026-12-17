@@ -39,6 +39,8 @@ Covers: Basildon, Billericay, Wickford, Laindon, Pitsea
 - Garden waste: no collections for three weeks from Friday 25 December to Friday 15 January. Collections resume on Monday 18 January.
 - Barleylands recycling centre: normal hours on 19 and 20 December; 9am to 4pm on 21 to 23 December and 29 to 30 December; 9am to 2.30pm on Christmas Eve and New Year's Eve; closed 25 to 28 December and on New Year's Day.
 - Check your own dates on the council's online collection checker, or the Our Streets Basildon app.
+- Council offices open 9am to 1pm on Christmas Eve, with phone lines open until 5pm. Closed on Christmas Day and on Monday 28 December (bank holiday). Open 9am to 5pm on New Year's Eve, and closed on New Year's Day.
+- Emergency repairs when the council is closed: 0800 011 3241. Other out-of-hours services: 01268 533 333.
 
 Source: [Basildon Council: check your Christmas collection dates](https://mybasildon.powerappsportals.com/check/where_i_live/?)
 Source: [Basildon Borough Council on Facebook: Christmas and New Year collections](https://www.facebook.com/basildonboroughcouncil/posts/pfbid0MswLNCmRmy1UxN783Tbh3TabtAMu9DDU94YtViEG1xQnzV33fnCQkeMk82uttbjhl)
