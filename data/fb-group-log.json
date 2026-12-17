@@ -13028,6 +13028,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "pending",
    "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; fact: Epping Forest garden waste off 28 Dec to 10 Jan, restarts Tue 12 Jan (xmas-services.json); #epping-forest; legal check passed; in Pending list at 07:54"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "christmas-services",
+   "t": 1797494201993,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; fact: Tendring Christmas Day bins move to Tue 29 Dec (xmas-services.json); #tendring; legal check passed; in Published list at 07:57"
   }
  ],
  "joins": [
