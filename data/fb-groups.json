@@ -7618,6 +7618,54 @@
    ],
    "status": "off",
    "note": "Vetted 17 Dec 2026 (21:41 run): already joined; admins Robert and Craig; rule 1: any posts MUST coincide with the group title (speed camera alerts only). News stories do not fit. OFF."
+  },
+  {
+   "id": "1525628231100393",
+   "key": "c2c-customers",
+   "name": "C2C Customers",
+   "members": 41871,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "c2c",
+    "southend",
+    "basildon",
+    "grays",
+    "thurrock",
+    "shoeburyness",
+    "leigh-on-sea"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Vetted 17 Dec 2026 (21:41 run): already joined; c2c rail customers in Essex and beyond, admins Jenna and 3 others, about 518 posts a month; no written rules seen. Shows Pending admin approval: 1 post (not in the log), so skipped. Only c2c rail stories fit: the Christmas services guide (Essex-wide, no #) with the c2c fact from data/xmas-services.json (Fenchurch Street via West Ham all period; no trains London to Grays via Rainham 27 to 29 Dec) once the pending post clears."
+  },
+  {
+   "id": "1648372618741585",
+   "key": "billericay-wickford-basildon-drivers-blame-shame",
+   "name": "Billericay Wickford Basildon drivers blame and shame",
+   "members": 12702,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "billericay",
+    "wickford",
+    "basildon"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026 (21:41 run): already joined; admin Clare; About: purely a bad-driving blame and shame board (reg and what happened; no car descriptions, no names). News links do not fit its purpose. OFF."
+  },
+  {
+   "id": "2265055035",
+   "key": "broomfield-hospital-staff",
+   "name": "Broomfield hospital",
+   "members": 529,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "broomfield"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026 (21:41 run): already joined; a reunion group for people who worked at Broomfield Hospital; no posts in the last month. OFF (dead, not a news audience)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
