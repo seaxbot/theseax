@@ -5153,7 +5153,7 @@ function renderMeta(){
   $("#mhRight").innerHTML = `<strong>All of Essex, in one place</strong><br><span class="nw">${SOURCE_COUNT} sources watched 24/7</span>`;
   const srcs = Array.from(new Set(allStories().flatMap(s => [s.source, ...(s.also||[]).map(a=>a.name)]).filter(Boolean)));
   $("#sourcesList").textContent = srcs.join(" · ");
-  $("#howUpdates").textContent = "The page checks for a fresh edition every minute and the newsroom publishes new editions through the day, drawing on national and local outlets, police, councils and official bodies. Sunrise, sunset, moon phase and countdowns are calculated live in your browser. The Seax carries no photos: every story links straight to the original reporting.";
+  $("#howUpdates").textContent = "The page checks for a fresh edition every minute and the newsroom publishes new editions through the day, drawing on national and local outlets, police, councils and official bodies. Sunrise, sunset, moon phase and countdowns are calculated live in your browser.";
   $("#fine").textContent = `© ${now.getFullYear()} The Seax. Headlines and summaries are written by The Seax; full reporting belongs to the original publishers and is linked from every story. Maps contain National Statistics and OS data © Crown copyright and database right, used under the Open Government Licence.`;
 }
 
