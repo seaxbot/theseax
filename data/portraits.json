@@ -6223,5 +6223,22 @@
   "source": "https://www.mynewsdesk.com/uk/hm-revenue-customs-hmrc/pressreleases/criminals-using-social-media-to-recruit-cigarette-smugglers-3483771",
   "addedBy": "owner, 16 Dec 2026 20:14 (\"Put live\" Stansted cigarettes)",
   "licenseUrl": "https://www.mynewsdesk.com/uk/hm-revenue-customs-hmrc/pressreleases/criminals-using-social-media-to-recruit-cigarette-smugglers-3483771"
+ },
+ {
+  "ids": [
+   "rochford-council-keeps-climate-emergency-declaration-vote-16-14",
+   "rochford-council-money-legal-challenge-local-plan-direction-11783-homes",
+   "rochford-early-voting-pilot-saturday-1-may-2027-mill-rayleigh"
+  ],
+  "match": "(?!x)x",
+  "name": "The Civic Suite in Hockley Road, Rayleigh, where Rochford District Council meets",
+  "wide": "/img/people/rochford-civic-suite-rayleigh-wide.jpg",
+  "og": "/img/people/rochford-civic-suite-rayleigh-og.jpg",
+  "creator": "Richard Kelly",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Civic_Suite,_2_Hockley_Road,_Rayleigh,_Essex.jpg",
+  "addedBy": "council video desk 17 Dec 2026 (owner rule 16 Dec 23:21)"
  }
 ]
