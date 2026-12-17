@@ -7105,6 +7105,51 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (17 Dec 2026, 17:41 run). Already joined. Admins Odd and Alexander, created Feb 2026, about 22 posts a month. About: supports the communities of Chelmsford, Maldon and other areas of Essex. No written rules seen."
+  },
+  {
+   "id": "136115964473171",
+   "key": "good-news-essex-3171",
+   "name": "Good News Essex",
+   "members": 1300,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Vetted 17 Dec 2026, 17:41 run. Already joined. Group by Your Southend (not Essex Live); positive news and events from around Essex only; quiet (no posts in the last month). Shows 1 Seax post Pending admin approval (not in the log): skip until it clears. Good-news stories only."
+  },
+  {
+   "id": "GoodNewsEssex",
+   "key": "good-news-essex-inyourarea",
+   "name": "Good News Essex!",
+   "members": 561,
+   "privacy": "Public",
+   "kind": "county",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Vetted 17 Dec 2026, 17:41 run. Already joined. Admins InYourArea.co.uk and 4 others. Rules: good news only (achievements, fundraising, positive stories), no selling, no promotions or irrelevant links, no advertising clubs or events. Shows 1 Seax post Pending admin approval (not in the log): skip until it clears. Good-news stories only."
+  },
+  {
+   "id": "148888968587936",
+   "key": "buckhurst-hill-chigwell-loughton-promote2u",
+   "name": "Buckhurst Hill*Chigwell* Loughton* Woodford* Wans* Ching* Epping",
+   "members": 17500,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "buckhurst hill",
+    "chigwell",
+    "loughton",
+    "epping"
+   ],
+   "status": "off",
+   "perWeek": 0,
+   "note": "Vetted 17 Dec 2026, 17:41 run. Group by Promote2u: Pages may post only as paid Promote2u members (advertising rules); off."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
