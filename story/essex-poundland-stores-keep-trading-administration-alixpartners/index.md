@@ -1,30 +1,24 @@
-# Essex Poundland stores stay open for now as chain falls into administration
+# Essex Poundland stores stay open for now as buyer signs rescue deal
 
-**Poundland's shops across Essex are still trading after the chain collapsed. Administrators are now looking for a buyer.**
+**Poundland's Essex shops keep trading. Lancashire property firm Adhan Group has signed a binding deal to buy the chain.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Wednesday 25 November 2026, 16:31 (UK time). Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Wednesday 25 November 2026, 16:31 (UK time). Updated: Thursday 17 December 2026, 09:16. Section: News. Topic: Business.
 
 ## Key points
 
-- AlixPartners appointed as administrators
-- Gordon Brothers bought the chain for £1
-- No store closures announced yet
+- Buyer: Adhan Group, led by Salim Patel
+- About 600 shops and 10,500 staff across the UK and Ireland
+- Usdaw to hold talks on staff transfers
 
 ## The story
 
-Poundland went into administration on Wednesday 25 November, putting its shops in Essex towns including Southend, Chelmsford and Colchester at risk. The Press Association reported that specialists from the corporate finance firm AlixPartners have been appointed as administrators.
+Poundland's administrators have agreed a binding deal to sell the discount chain to Adhan Group, SussexWorld reported on Thursday 17 December. The sale is not yet complete.
 
-For now nothing changes for shoppers. The retailer will keep trading from its stores while the administrators search for a buyer, and no closures have been announced. Around 600 stores and some 11,000 jobs across the UK are at risk.
+Adhan Group is a Lancashire property business led by Blackburn businessman Salim Patel. The deal offers hope to about 10,500 staff across about 600 shops in the UK and Ireland, including the chain's Essex branches. No figure has yet been given for how many shops or jobs will be kept.
 
-## How it got here
+AlixPartners was appointed on 25 November, with Clare Kennedy, Daniel Imison and Kevin Wall as joint administrators of Poundland Limited and Poundland Elgin Limited. The chain, which also trades as Dealz, was previously owned by Gordon Brothers. A notice of intention to appoint administrators had been filed on 29 October.
 
-Gordon Brothers bought Poundland for £1 last year and began a sale process in September. Poundland first filed a notice of intention to appoint administrators on 29 October, which gave it 10 working days of protection from creditors. It filed a second notice on 12 November after the first expired, ITV News reported. MPs had accused the owner of cutting off funding.
-
-Several bids fell through, including offers from Martin Property Group, Xyra Holdings and Zachert Private Equity. Tesco, Iceland and Lidl had been in talks over some of the shops. More than 100 Poundland stores had already shut during the owner's turnaround.
-
-## What happens next
-
-AlixPartners said it was "a deeply concerning time for all involved". The administrators will now try to sell all or part of the business. The Seax will report any decisions on individual Essex stores when they are announced.
+The shopworkers' union Usdaw welcomed the deal and will now hold talks with Adhan Group on terms for staff moving to the new owner. Bally Auluk, Usdaw national officer, called it "the best Christmas present" members could have hoped for.
 
 ## Sources
 
@@ -32,6 +26,8 @@ AlixPartners said it was "a deeply concerning time for all involved". The admini
 - [ITV News](https://www.itv.com/news/2026-11-12/poundland-secures-more-time-to-find-buyer-as-rescue-talks-continue)
 - [LBC](https://www.lbc.co.uk/article/poundland-files-for-administration-leaving-hundreds-of-stores-and-12-000-jobs-at-5Hjdkd5_2/)
 - [Chelmsford City News](https://www.chelmsfordcitynews.co.uk/news/26762954.poundland-enters-administration-putting-10-500-jobs-risk/)
+- [SussexWorld](https://www.sussexexpress.co.uk/business/consumer/poundland-rescue-deal-brings-hope-for-sussex-stores-and-thousands-of-jobs-9511847)
+- [Your Harlow](https://www.yourharlow.com/2026/12/17/poundland-saved-in-last-minute-rescue-deal/)
 
 ---
 Story page: https://theseax.com/story/essex-poundland-stores-keep-trading-administration-alixpartners/
