@@ -13356,6 +13356,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "pending",
    "note": "Scheduled 09:41 run 17 Dec; OWNER PUSH Christmas services; fact: Thurrock Thursday rounds on Sat 2 Jan then Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json); #thurrock; share ask; illustration in preview; legal check passed x3; 'submitted to group admins for approval', in Pending (1) at 10:25"
+  },
+  {
+   "g": "spotted-in-harlow-1919",
+   "s": "christmas-services",
+   "t": 1797503272231,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 09:41 run 17 Dec; OWNER PUSH Christmas services; first Harlow group today; fact: one extra bag of non-recycling on first collection after Christmas, extra recycling as normal; contact centre closes noon Wed 23 Dec, reopens Mon 4 Jan (xmas-services.json); #harlow; share ask; illustration in preview; legal check passed x3; in Published list at 10:28"
   }
  ],
  "joins": [
