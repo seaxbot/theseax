@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "chelmsford-new-crematorium-cemetery-galleywood-stock-road-planning-application"
+  ],
+  "name": "Picture supplied by Chelmsford City Council",
+  "label": "Picture",
+  "wide": "/img/people/chelmsford-new-crematorium-cemetery-galleywood-stock-road-planning-application-wide.jpg",
+  "og": "/img/people/chelmsford-new-crematorium-cemetery-galleywood-stock-road-planning-application-og.jpg",
+  "creator": "Chelmsford City Council",
+  "provider": "Chelmsford City Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://citylife.chelmsford.gov.uk/posts/planning-application-being-prepared-for-proposed-chelmsford-cemetery-and-crematorium",
+  "addedBy": "photo desk 17 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "thurrock-draft-budget-2027-council-tax-4-99-savings-14-7m-cabinet"
   ],
   "match": "(?i)\\bcouncil tax\\b.*\\b(ris(e|es|ing)|up|increase[sd]?|hike[sd]?|go(es)? up|\\d+(\\.\\d+)?%)|\\b(ris(e|es|ing)|increase[sd]?|hike[sd]?)\\b.*\\bcouncil tax\\b",
