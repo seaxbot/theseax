@@ -7491,6 +7491,23 @@
    "status": "caution",
    "perWeek": 2,
    "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2016, Group by Essex Great Buy Sell Wanted & Free FB Groups (a group network, not Essex Live, not a news outlet), about 35 posts a month. About: response to burglaries and thefts in Colchester and surrounding areas. Rules: no hate speech or bullying, be kind. Crime and policing stories for Colchester and county-wide only."
+  },
+  {
+   "id": "Crimewatch.Stanford.Corringham.EssexUK",
+   "key": "crimewatch-stanford-corringham",
+   "name": "Crimewatch Stanford-le-Hope & Corringham Areas, Essex UK",
+   "members": 1682,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "stanford-le-hope",
+    "stanford le hope",
+    "corringham",
+    "thurrock"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2016, admin Veronica, no Group by banner, not Essex Live, about 23 posts a month. About: response to burglaries and thefts in and around Stanford-le-Hope and Corringham. No written rules shown. Crime, policing and safety stories for Thurrock only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
