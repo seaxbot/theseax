@@ -13116,6 +13116,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; fact: no Thurrock bins on Christmas Day, Monday rounds move to Tue 29 Dec then Tue 5 Jan (xmas-services.json); #thurrock; share ask added; owner's illustration in preview; legal check passed; in Published list at 08:29"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "christmas-services",
+   "t": 1797496307555,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 07:41 run 17 Dec; OWNER PUSH Christmas services; fact: Uttlesford Christmas week is food caddy and grey bin, New Year week food caddy and green recycling (xmas-services.json); #uttlesford; share ask added; owner's illustration in preview; legal check passed; in Published list at 08:32"
   }
  ],
  "joins": [
