@@ -14,8 +14,34 @@ Bin days, council office closures, recycling centres, libraries, pharmacies, tra
 
 Covers: Basildon, Billericay, Wickford, Laindon, Pitsea
 
-- Basildon Borough Council had not published its Christmas bin changes on its website when we checked. We will add them here when it does. In the meantime, check the council's bins page.
+| Normal day | Black bin, food waste and recycling bags |
+|---|---|
+| Mon 21 to Thu 24 Dec | Normal day |
+| Fri 25 Dec | Tue 29 Dec |
+| Mon 28 Dec | Wed 30 Dec |
+| Tue 29 Dec | Thu 31 Dec |
+| Wed 30 Dec | Sat 2 Jan |
+| Thu 31 Dec | Mon 4 Jan |
+| Fri 1 Jan | Tue 5 Jan |
+| Mon 4 Jan | Wed 6 Jan |
+| Tue 5 Jan | Thu 7 Jan |
+| Wed 6 Jan | Fri 8 Jan |
+| Thu 7 Jan | Sat 9 Jan |
+| Fri 8 Jan | Mon 11 Jan |
+| Mon 11 Jan | Tue 12 Jan |
+| Tue 12 Jan | Wed 13 Jan |
+| Wed 13 Jan | Thu 14 Jan |
+| Thu 14 Jan | Fri 15 Jan |
+| Fri 15 Jan | Sat 16 Jan |
 
+- Normal collections return on Monday 18 January. Put bins and recycling out by 7.30am on collection day.
+- Orange glass boxes: the week of 21 December and the week of 4 January are non-glass weeks. In glass weeks, boxes move to the same revised day as your black bin (for example, Monday 28 December moves to Wednesday 30 December, and Monday 11 January moves to Tuesday 12 January).
+- Garden waste: no collections for three weeks from Friday 25 December to Friday 15 January. Collections resume on Monday 18 January.
+- Barleylands recycling centre: normal hours on 19 and 20 December; 9am to 4pm on 21 to 23 December and 29 to 30 December; 9am to 2.30pm on Christmas Eve and New Year's Eve; closed 25 to 28 December and on New Year's Day.
+- Check your own dates on the council's online collection checker, or the Our Streets Basildon app.
+
+Source: [Basildon Council: check your Christmas collection dates](https://mybasildon.powerappsportals.com/check/where_i_live/?)
+Source: [Basildon Borough Council on Facebook: Christmas and New Year collections](https://www.facebook.com/basildonboroughcouncil/posts/pfbid0MswLNCmRmy1UxN783Tbh3TabtAMu9DDU94YtViEG1xQnzV33fnCQkeMk82uttbjhl)
 Source: [Basildon Council: rubbish, bins and recycling](https://www.basildon.gov.uk/article/5888/Rubbish-bins-and-recycling-information)
 
 ## Braintree (Braintree District Council)
