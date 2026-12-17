@@ -6722,6 +6722,203 @@
    "status": "caution",
    "perWeek": 3,
    "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined (groups/joins). Created 2014, admin Alex, moderator Hannah, no Group by banner, not Essex Live. About: your local Walton-on-the-Naze group. Rules: no hate or bullying, privacy, be kind, Facebook standard no promotions or spam (irrelevant links). Walton and Tendring stories only, useful, no hype."
+  },
+  {
+   "id": "2852392878479850",
+   "key": "frinton-on-sea-9850",
+   "name": "Frinton-on-Sea",
+   "members": 2558,
+   "postsMonth": 93,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "frinton",
+    "walton",
+    "kirby",
+    "tendring"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "days": [
+    5
+   ],
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined (groups/joins). Group by Kay Stewart, created July 2026, admin Kay, 3 moderators, not Essex Live. About: for those living in Frinton and surrounding areas to chat and share information. No politics. Adverts only on Fridays 8am to 8pm: post Fridays only, non-political Tendring info."
+  },
+  {
+   "id": "Southendchat",
+   "key": "southend-chat",
+   "name": "Southend Chat",
+   "members": 437,
+   "postsMonth": 15,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend",
+    "leigh",
+    "westcliff",
+    "shoeburyness"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2013, admin Jamie, no rules, not Essex Live. General chat for people in and around Southend."
+  },
+  {
+   "id": "2220367476",
+   "key": "we-love-southend-7476",
+   "name": "WE LOVE SOUTHEND!",
+   "members": 1122,
+   "postsMonth": 5,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend",
+    "leigh",
+    "westcliff",
+    "shoeburyness"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2006, admin George, no rules, not Essex Live, quiet. NOT the We Love Southend-on-Sea group (welovesouthendonsea)."
+  },
+  {
+   "id": "1411347206857589",
+   "key": "southend-discussion-group-7589",
+   "name": "Southend discussion group",
+   "members": 2336,
+   "postsMonth": 556,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend",
+    "leigh",
+    "westcliff",
+    "shoeburyness"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created June 2025, admins Southend and RM Waste and Clearances Southend, not Essex Live. About: share the news, all things Southend. Rule 1: NO AI generated content. Only post stories whose preview is a real photo; NOT the Christmas services illustration."
+  },
+  {
+   "id": "ThurrockCoronavirusCommunitySupport",
+   "key": "our-road-thurrock",
+   "name": "Our Road Thurrock",
+   "members": 1958,
+   "postsMonth": 45,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "thurrock",
+    "grays",
+    "tilbury",
+    "stanford-le-hope",
+    "corringham",
+    "south ockendon",
+    "purfleet"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Group by Thurrock Coronavirus Community Action - Stronger Together, not Essex Live. Rules: positive comments and helpful suggestions, NO political statements, standard no promotions/irrelevant links, be kind, not for complaining. Helpful public-service info only, never council politics.",
+   "avoidTags": [
+    "Politics",
+    "Council Watch"
+   ]
+  },
+  {
+   "id": "5156516324373707",
+   "key": "real-all-things-colchester",
+   "name": "The Real All Things Colchester",
+   "members": 1265,
+   "postsMonth": 31,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "colchester",
+    "stanway",
+    "wivenhoe",
+    "west mersea",
+    "tiptree"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Admin Jason, not Essex Live. About: everything Colchester minus national politics. Rules: no hate, business promotion needs full info, be kind."
+  },
+  {
+   "id": "1881093495641517",
+   "key": "beaulieu-springfield-community-1517",
+   "name": "Beaulieu & Springfield Community Group",
+   "members": 2770,
+   "postsMonth": 845,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chelmsford",
+    "beaulieu",
+    "springfield",
+    "boreham"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created March 2024, admin Johnathan, no rules, not Essex Live. Busy feed with many trade adverts (gas engineers, events). Posts publish at once.",
+   "approval": "instant"
+  },
+  {
+   "id": "307226700139616",
+   "key": "dovercourt-harwich-clacton-colchester-no-rules",
+   "name": "DOVERCOURT/HARWICH/CLACTON/COLCHESTER -- NO RULES",
+   "members": 484,
+   "postsMonth": 208,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "harwich",
+    "dovercourt",
+    "clacton",
+    "colchester",
+    "tendring"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Admin Daniel, rules: be nice, privacy. Small, busy."
+  },
+  {
+   "id": "colchesterwhatsup",
+   "key": "colchester-whats-up",
+   "name": "Colchester What's Up",
+   "status": "off",
+   "members": 759,
+   "note": "Vetted 17 Dec 2026 (13:41 run): Group by World Whats Up, admins include a CIC network; local business promotion group. Off."
+  },
+  {
+   "id": "BillericayLifeandTimes",
+   "key": "billericay-life-and-times",
+   "name": "Billericay Life & Times",
+   "status": "off",
+   "members": 1915,
+   "note": "Vetted 17 Dec 2026: Billericay Community Archive group, rule: memories and photos of Billericay only. Off."
+  },
+  {
+   "id": "975347709305748",
+   "key": "swf-facebook-23",
+   "name": "South Woodham Ferrers Facebook",
+   "status": "off",
+   "members": 23,
+   "note": "Vetted 17 Dec 2026: 23 members, dead. Off."
+  },
+  {
+   "id": "310932269052921",
+   "key": "spotted-southend-westcliff-leigh-shoebury",
+   "name": "Spotted : Southend, Westcliff, Leigh And Shoebury",
+   "status": "hold",
+   "members": 416,
+   "note": "Vetted 17 Dec 2026: 416 members, crude spotted/gossip group. Hold (poor fit)."
+  },
+  {
+   "id": "LivinginEssex",
+   "key": "living-in-essex-uk",
+   "name": "Living in ESSEX-UK",
+   "status": "hold",
+   "members": 217,
+   "note": "Vetted 17 Dec 2026: 217 members, 5 posts a month, general. Hold (low value)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
