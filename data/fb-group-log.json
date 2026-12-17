@@ -14338,8 +14338,16 @@
    "s": "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
    "t": 1797538451000,
    "h": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
+   "result": "pending",
+   "note": "Scheduled 19:41 run 17 Dec; 19th group for Operation Limit (Essex-wide, w6); its 2nd Seax post today; newest post not ours, none pending before posting; breath-test preview (story's own og:image); composer read The Seax; no one named, figures as the story; legal check x3; Post clicked 20:14:11; still in my_pending_content at 20:17 (Published count includes it, but the group holds it for admin approval): pending"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
+   "t": 1797538633000,
+   "h": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
    "result": "live",
-   "note": "Scheduled 19:41 run 17 Dec; 19th group for Operation Limit (Essex-wide, w6); its 2nd Seax post today; newest post not ours, none pending before posting; breath-test preview (story's own og:image); composer read The Seax; no one named, figures as the story; legal check x3; Post clicked 20:14:11; listed in Published (8) at 20:14:20 but also still showing in my_pending_content seconds later: recheck next run, if it stays pending set result pending"
+   "note": "Scheduled 19:41 run 17 Dec; 20th group for Operation Limit (Essex-wide, w6); its 2nd Seax post today; newest post not ours, none pending; breath-test preview (story's own og:image); composer read The Seax; 'on suspicion of' kept, no one named; legal check x3; Post clicked 20:17:13, live (my_posted_content)"
   }
  ],
  "joins": [
