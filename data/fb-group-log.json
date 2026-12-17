@@ -14130,8 +14130,8 @@
    "s": "chelmsford-pedro-noba-mark-drug-line-jailed-heroin-crack-cocaine",
    "t": 1797530790000,
    "h": "Chelmsford drug dealer jailed after police raid on 'Mark' drug line",
-   "result": "pending",
-   "note": "Scheduled 17:41 run 17 Dec; NEW group vetted this run (Chelmsford crime and safety group); 4th group for the lead (convicted and sentenced); hook from the story only (Raptor raid, wraps found, jail term), does not name him; police custody photo in preview; composer read The Seax; legal check x3; in my_pending_content"
+   "result": "live",
+   "note": "Scheduled 17:41 run 17 Dec; NEW group vetted this run (Chelmsford crime and safety group); 4th group for the lead (convicted and sentenced); hook from the story only (Raptor raid, wraps found, jail term), does not name him; police custody photo in preview; composer read The Seax; legal check x3; in my_pending_content; approved (notification about 20:55, 17 Dec 20:41 run): live"
   },
   {
    "g": "now-thats-what-i-call-essex-community-4182",
@@ -14388,6 +14388,14 @@
    "h": "Rochford missing man Robbie Ellis may have gone to Epping, police say",
    "result": "pending",
    "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; 10th group for Robbie Ellis missing (w7, 18:27 update: may have gone to Epping); story page checked in Chrome, still a live missing appeal (updated 2 hours ago); newest post not ours (admin), none pending; his police photo in preview; composer read The Seax; description and incident number as the story; legal check x3; Post clicked 20:54:40; 'submitted to group admins for approval': pending"
+  },
+  {
+   "g": "loco-harwich-dovercourt",
+   "s": "christmas-services",
+   "t": 1797541035000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 20:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push, once per group per day), its 1st Seax post; newest post not ours, none pending; owner's illustration in the preview (not the bauble); composer read The Seax; Tendring fact from data/xmas-services.json (Christmas Day bins to Tue 29 Dec, normal service Mon 18 Jan); share ask; link #tendring; legal check x3; Post clicked 20:57:15; 'submitted to group admins for approval': pending"
   }
  ],
  "joins": [

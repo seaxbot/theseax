@@ -7232,6 +7232,54 @@
    ],
    "status": "off",
    "note": "Vetted 17 Dec 2026, 20:41 run: already joined; dead (no posts in the last month, 260 members). Set off."
+  },
+  {
+   "id": "835567887113995",
+   "key": "loco-harwich-dovercourt",
+   "name": "LoCo - Harwich & Dovercourt",
+   "members": 1548,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "harwich",
+    "dovercourt",
+    "parkeston",
+    "ramsey"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "approval": "admin approval",
+   "owner": "Local Connections",
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2021, Group by Local Connections (not a news outlet, not Essex Live), admins Local Connections and Jay plus 7 moderators; about 267 posts a month. About: a friendly space for everyone in Harwich and Dovercourt to connect, share and discover what's happening. Rules: be kind, no hate, no promotions or spam (self-promotion and irrelevant links), privacy. Harwich and Tendring stories only, useful and relevant. First Seax post (Christmas services) submitted for admin approval."
+  },
+  {
+   "id": "1398333773528736",
+   "key": "dovercourt-harwich-surrounding-8736",
+   "name": "Dovercourt, Harwich and Surrrounding areas",
+   "members": 868,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "harwich",
+    "dovercourt"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026, 20:41 run: already joined; dead (no posts in the last month). Set off."
+  },
+  {
+   "id": "1265736521335566",
+   "key": "kirby-cross-frinton-walton-5566",
+   "name": "Kirby cross frinton walton Thrope essex",
+   "members": 319,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "kirby",
+    "frinton",
+    "walton"
+   ],
+   "status": "off",
+   "note": "Vetted 17 Dec 2026, 20:41 run: already joined; About: 'group to sell and see whats going on', a selling group. Set off."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
