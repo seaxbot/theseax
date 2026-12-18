@@ -3606,6 +3606,21 @@
   "addedBy": "owner, 18 Dec 2026 01:01: 'Rented home Southend story - use this no credit'"
  },
  {
+  "ids": [
+   "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance"
+  ],
+  "name": "Paul and Marie outside their home on Kings Road, Chelmsford",
+  "plainCaption": "Paul and Marie outside their Christmas lights display on Kings Road, Chelmsford. Picture: Essex & Herts Air Ambulance",
+  "wide": "/img/people/chelmsford-kings-road-christmas-lights-house-wide.jpg",
+  "og": "/img/people/chelmsford-kings-road-christmas-lights-house-og.jpg",
+  "creator": "Essex & Herts Air Ambulance",
+  "provider": "Essex & Herts Air Ambulance",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 18 Dec 2026 08:00: from Essex & Herts Air Ambulance's Facebook post, 'Put live... put very high up and smash it on socials'"
+ },
+ {
   "match": "\\b([Ii]nquests?|[Cc]oroners?)\\b|[Cc]oroner['’]s\\b|\\b[Pp]revention of future deaths\\b",
   "name": "HM Coroner's Service",
   "label": "Logo",
