@@ -1,6 +1,6 @@
 # Essex Christmas 2026: bin collections, tips, pharmacies and trains
 
-Last checked: 17 December 2026. Published by The Seax (theseax.com). Every entry links to the official source.
+Last checked: 18 December 2026. Published by The Seax (theseax.com). Every entry links to the official source.
 
 Bin days, council office closures, recycling centres, libraries, pharmacies, trains and buses across Essex over Christmas and New Year 2026. Every entry is taken from the council's or operator's own website and links to it, so you can check the latest before you go.
 
@@ -117,9 +117,28 @@ Source: [Castle Point Borough Council: Christmas closure information 2026](https
 
 Covers: Chelmsford, South Woodham Ferrers, Great Baddow, Writtle
 
-- Chelmsford's Christmas bin days are on the collection calendar for your round (Tuesday to Friday, A or B). Look up your round by address on the council's collection day page. Bins team: 01245 615800.
+| Usual collection (A and B rounds) | New date |
+|---|---|
+| Fri 25 Dec | Tue 29 Dec |
+| Tue 29 Dec | Wed 30 Dec |
+| Wed 30 Dec | Thu 31 Dec |
+| Thu 31 Dec | Tue 5 Jan |
+| Fri 1 Jan | Wed 6 Jan |
+| Tue 5 Jan | Thu 7 Jan |
+| Wed 6 Jan | Fri 8 Jan |
+| Thu 7 Jan | Sat 9 Jan |
+| Fri 8 Jan | Tue 12 Jan |
+| Tue 12 Jan | Wed 13 Jan |
+| Wed 13 Jan | Thu 14 Jan |
+| Thu 14 Jan | Fri 15 Jan |
+| Fri 15 Jan | Sat 16 Jan |
+
+- No waste or recycling collections on Christmas Day, Boxing Day or New Year's Day. Some collections move to Saturdays. Rounds are back to normal from Tuesday 19 January.
+- Check your dates at chelmsford.gov.uk/checkbinday or get reminders on the free Loci app. Bins team: 01245 615800.
+- New printed calendars arrive from the second half of January. About one in ten homes will change collection day or pattern, and those homes will get a letter.
 - The council's main offices close at 2pm on Thursday 24 December and reopen on Monday 4 January.
 
+Source: [Chelmsford City Council: Christmas bin collection date changes](https://citylife.chelmsford.gov.uk/posts/don-t-get-caught-out-by-christmas-bin-collection-date-changes)
 Source: [Chelmsford City Council: Christmas in Chelmsford and opening hours](https://www.chelmsford.gov.uk/leisure-theatres-and-museums/christmas-in-chelmsford/)
 Source: [Chelmsford City Council: check your kerbside collection day](https://www.chelmsford.gov.uk/bins-and-recycling/check-your-kerbside-collection-day/)
 

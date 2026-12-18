@@ -1,7 +1,7 @@
 {
  "_note": "Essex Christmas and New Year services guide (owner, 16 Dec 2026 23:16: 'Do it - triple check everywhere - make sure Google and AI searchable'). Every line comes from the linked official page. Update 'checked' when re-checked. Built to /christmas-services/ by tools/build.py.",
  "year": "2026",
- "checked": "2026-12-17T12:56:00Z",
+ "checked": "2026-12-18T10:18:14Z",
  "intro": "Bin days, council office closures, recycling centres, libraries, pharmacies, trains and buses across Essex over Christmas and New Year 2026. Every entry is taken from the council's or operator's own website and links to it, so you can check the latest before you go.",
  "keyDates": [
   "Christmas Day: Friday 25 December",
@@ -295,12 +295,18 @@
    "council": "Chelmsford City Council",
    "places": "Chelmsford, South Woodham Ferrers, Great Baddow, Writtle",
    "bins": [
-    "Chelmsford's Christmas bin days are on the collection calendar for your round (Tuesday to Friday, A or B). Look up your round by address on the council's collection day page. Bins team: 01245 615800."
+    "No waste or recycling collections on Christmas Day, Boxing Day or New Year's Day. Some collections move to Saturdays. Rounds are back to normal from Tuesday 19 January.",
+    "Check your dates at chelmsford.gov.uk/checkbinday or get reminders on the free Loci app. Bins team: 01245 615800.",
+    "New printed calendars arrive from the second half of January. About one in ten homes will change collection day or pattern, and those homes will get a letter."
    ],
    "offices": [
     "The council's main offices close at 2pm on Thursday 24 December and reopen on Monday 4 January."
    ],
    "links": [
+    {
+     "name": "Chelmsford City Council: Christmas bin collection date changes",
+     "url": "https://citylife.chelmsford.gov.uk/posts/don-t-get-caught-out-by-christmas-bin-collection-date-changes"
+    },
     {
      "name": "Chelmsford City Council: Christmas in Chelmsford and opening hours",
      "url": "https://www.chelmsford.gov.uk/leisure-theatres-and-museums/christmas-in-chelmsford/"
@@ -309,6 +315,64 @@
      "name": "Chelmsford City Council: check your kerbside collection day",
      "url": "https://www.chelmsford.gov.uk/bins-and-recycling/check-your-kerbside-collection-day/"
     }
+   ],
+   "binTableHead": [
+    "Usual collection (A and B rounds)",
+    "New date"
+   ],
+   "binTable": [
+    [
+     "Fri 25 Dec",
+     "Tue 29 Dec"
+    ],
+    [
+     "Tue 29 Dec",
+     "Wed 30 Dec"
+    ],
+    [
+     "Wed 30 Dec",
+     "Thu 31 Dec"
+    ],
+    [
+     "Thu 31 Dec",
+     "Tue 5 Jan"
+    ],
+    [
+     "Fri 1 Jan",
+     "Wed 6 Jan"
+    ],
+    [
+     "Tue 5 Jan",
+     "Thu 7 Jan"
+    ],
+    [
+     "Wed 6 Jan",
+     "Fri 8 Jan"
+    ],
+    [
+     "Thu 7 Jan",
+     "Sat 9 Jan"
+    ],
+    [
+     "Fri 8 Jan",
+     "Tue 12 Jan"
+    ],
+    [
+     "Tue 12 Jan",
+     "Wed 13 Jan"
+    ],
+    [
+     "Wed 13 Jan",
+     "Thu 14 Jan"
+    ],
+    [
+     "Thu 14 Jan",
+     "Fri 15 Jan"
+    ],
+    [
+     "Fri 15 Jan",
+     "Sat 16 Jan"
+    ]
    ]
   },
   {
