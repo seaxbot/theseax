@@ -1085,8 +1085,48 @@ def portrait_credit(p):
     return (f'<li>{E(p["name"])} (file photo): photo by {E(p["creator"])}, <a href="{E(p["licenseUrl"])}" rel="license noopener">{E(p["license"])}</a>, '
             f'via <a href="{E(p["source"])}" rel="noopener">{E(p.get("provider") or "source")}</a>; set on a blurred background and shared under the same licence</li>')
 
+def _is_cc(p):
+    return "CC" in str(p.get("license") or "") or "creativecommons" in str(p.get("licenseUrl") or "")
+
+def cc_credit_html(p, text=None):
+    """Full Creative Commons credit (owner, 18 Dec 2026: "On Creative Commons pics you must do full credit"):
+    the author, where the picture came from (linked) and the licence (linked). With text (an owner caption), the caption
+    is kept and the missing parts are added, with the licence and the source turned into links."""
+    lic_name = str(p.get("license") or "").strip()
+    lic = f'<a href="{E(p["licenseUrl"])}" target="_blank" rel="noopener license">{E(lic_name)}</a>' if safe_url(p.get("licenseUrl")) and lic_name else E(lic_name)
+    prov = str(p.get("provider") or "").strip()
+    if not prov:
+        s = str(p.get("source") or "")
+        prov = "Wikimedia Commons" if "wikimedia" in s else "Geograph" if "geograph" in s else "Flickr" if "flickr" in s else "UK Parliament" if "parliament" in s else "source"
+    src = f'<a href="{E(p["source"])}" target="_blank" rel="noopener">{E(prov)}</a>' if safe_url(p.get("source")) else E(prov)
+    creator = re.split(r",\s*CC\b", str(p.get("creator") or ""))[0].strip()
+    if text is None:
+        return f'Photo: {E(creator)}, via {src}, {lic}' if creator else f'Photo via {src}, {lic}'
+    out = E(text).rstrip()
+    if lic_name and lic_name in text:
+        out = out.replace(E(lic_name), lic, 1)
+    elif lic_name:
+        out = out.rstrip(".") + ", " + lic
+    if prov != "source" and prov in text and safe_url(p.get("source")):
+        out = out.replace(E(prov), src, 1)
+    elif safe_url(p.get("source")):
+        out = out.rstrip(".") + ", via " + src
+    if creator and creator not in text:
+        out = out.rstrip(".") + ". Photo: " + E(creator)
+    return out
+
 def portrait_figure(p):
     lab = p.get("label") or "File photo"  # e.g. "Mock-up" for an artist's impression (owner's choice, 11 Nov 2026)
+    if _is_cc(p):  # Creative Commons: always the full credit, whatever caption setting the entry has (owner, 18 Dec 2026)
+        tall = p.get("tall")
+        img = (f'<img src="{E(p["wide"])}?v=1" width="{E(p.get("w") or 1200) if tall else 1200}" height="{E(p.get("h") or 655) if tall else 655}" '
+               f'alt="{E(p.get("name") or "")}" loading="eager" fetchpriority="high">')
+        if p.get("plainCaption"):
+            cap = cc_credit_html(p, p["plainCaption"])
+        else:
+            cap = (f'<b>{E(p["name"])}</b>. ' if p.get("name") and not p.get("label") else (f'{E(p["caption"])}. ' if p.get("caption") else "")) + cc_credit_html(p)
+        return f'<figure class="stock{" tall" if tall else ""}">{img}<figcaption>{cap}</figcaption></figure>'
+
     lic = f'<a href="{E(p["licenseUrl"])}" target="_blank" rel="noopener license">{E(p["license"])}</a>' if safe_url(p.get("licenseUrl")) else E(p.get("license"))
     src = f' via <a href="{E(p["source"])}" target="_blank" rel="noopener">{E(p.get("provider") or "source")}</a>' if safe_url(p.get("source")) else ""
     if p.get("plainCaption"):  # exactly this caption, shown once (owner, 23 Nov 2026: "Credit: family handout - Paul Spearing.")
@@ -1109,7 +1149,7 @@ def stock_figure(it, sec):
     who = f'<a href="{E(p["creatorUrl"])}" target="_blank" rel="noopener">{E(p["creator"])}</a>' if safe_url(p.get("creatorUrl")) else E(p.get("creator"))
     lic = f'<a href="{E(p["licenseUrl"])}" target="_blank" rel="noopener">{E(p["license"])}</a>' if safe_url(p.get("licenseUrl")) else E(p.get("license"))
     src = f' via <a href="{E(p["source"])}" target="_blank" rel="noopener">{E(p.get("provider") or "source")}</a>' if safe_url(p.get("source")) else ""
-    if p.get("kind") == "owner" and not p.get("creator") and p.get("noCaption") is True:  # owner's choice (15 Nov 2026): no label, caption or credit at all
+    if p.get("kind") == "owner" and not p.get("creator") and (p.get("noCaption") is True or "llustration" in str(p.get("label") or "")):  # never "Illustration" (owner, 18 Dec 2026)  # owner's choice (15 Nov 2026): no label, caption or credit at all
         return (f'<figure class="stock"><img src="{E(p["file"])}" width="{E(p.get("w") or 1200)}" height="{E(p.get("h") or 800)}" alt="{E(p.get("title") or "")}" loading="eager" fetchpriority="high"></figure>')
     if p.get("kind") == "owner" and not p.get("creator"):  # owner's picture with no credit: caption is its "label" in small type (e.g. "AI illustration"), else just "File photo"
         return (f'<figure class="stock"><img src="{E(p["file"])}" width="{E(p.get("w") or 1200)}" height="{E(p.get("h") or 800)}" alt="{E((p.get("label") or "File photo") + (": " + p["title"] if p.get("title") else ""))}" loading="eager" fetchpriority="high">'
