@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 - Arrested in a dawn raid on his Chelmsford home in March
 - Convicted by a jury at Chelmsford Crown Court
-- Jailed before in 2019 for dealing Class A drugs
+- Given two years before, after a 2019 drugs investigation
 
 ## The story
 
@@ -26,7 +26,7 @@ Noba was charged with being concerned in the supply of crack cocaine and heroin,
 
 He denied the charges, telling his trial he had been forced to sell drugs against his will. A jury at Chelmsford Crown Court rejected his account and convicted him of all charges on Tuesday 8 December.
 
-He had already served two years in a young offender institution after a separate Essex Police investigation in 2019 into Class A drug dealing in Chelmsford.
+He had been sentenced before, to two years in a young offender institution. That followed a separate Essex Police investigation in 2019 into Class A drug dealing in Chelmsford.
 
 ## A week of raids
 
