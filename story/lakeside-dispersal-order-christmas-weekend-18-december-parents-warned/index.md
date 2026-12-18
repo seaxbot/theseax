@@ -1,20 +1,20 @@
-# Lakeside dispersal order from Friday as police warn parents before Christmas
+# Lakeside dispersal order in force today as police warn parents
 
-**Police get extra powers to move people on around Lakeside Shopping Centre for 48 hours from Friday 18 December.**
+**Police have extra powers to move people on around Lakeside Shopping Centre for 48 hours from today, Friday 18 December.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Lakeside, Essex, England. Published: Thursday 17 December 2026, 12:39 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Lakeside, Essex, England. Published: Friday 18 December 2026, 08:10 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- 48-hour order starts on Friday 18 December
+- The order runs for 48 hours
 - Extra police and Lakeside security patrols
 - Face coverings not allowed inside the centre
 
 ## The story
 
-Police will have extra powers to move people on around Lakeside Shopping Centre from Friday 18 December, as schools break up for Christmas.
+A dispersal order comes into force around Lakeside Shopping Centre today, Friday 18 December, as schools break up for Christmas.
 
-Essex Police in Thurrock said a dispersal order will come into effect around the shopping centre on Friday. It is due to last 48 hours.
+Essex Police in Thurrock said the order gives officers extra powers to move people on around the centre. It is due to last 48 hours.
 
 The order lets officers move on anyone harassing, alarming or distressing other people while it is in place, and anyone they believe is, or plans to be, involved in anti-social behaviour. Anyone told to leave the area must not return while the order runs.
 
