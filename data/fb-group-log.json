@@ -15180,6 +15180,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact: buses replace Greater Anglia trains from Shenfield towards London Sun 27 Dec to Sun 3 Jan (xmas-services.json trains); #basildon; share ask; owner's illustration in preview; none pending, newest post not ours; composer read The Seax; legal check x3; in Published list 10:49"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "christmas-services",
+   "t": 1797591075000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact: Chelmsford Christmas Day bins move to Tue 29 Dec (xmas-services.json binTable); #chelmsford; share ask; owner's illustration in preview; none pending, newest post not ours; composer read The Seax; legal check x3; result checked in Published list"
   }
  ],
  "joins": [
