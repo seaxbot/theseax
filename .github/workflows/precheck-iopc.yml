@@ -1,0 +1,18 @@
+name: IOPC pre-check (free, before the Claude IOPC desk)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "5 11 * * 1,3,5"
+permissions:
+  contents: write
+concurrency: precheck-iopc
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          python3 tools/precheck_iopc.py
+          git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
+          git add data/precheck-iopc.json && git commit -qm "IOPC pre-check" && (git push -q || (git pull -q --rebase && git push -q)) || true
