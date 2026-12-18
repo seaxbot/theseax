@@ -1,0 +1,21 @@
+name: Scheduled lead - Canvey at 05:54 Sat 19 Dec
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "54 5 19 12 *"
+    - cron: "2 6 19 12 *"
+permissions:
+  contents: write
+concurrency: morning-lead
+jobs:
+  lead:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          [ "$(date -u +%Y%m%d%H%M)" -ge 202612190550 ] || { echo "too early"; exit 0; }
+          git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
+          python3 data/scheduled/2026-12-19-canvey-lead.py
