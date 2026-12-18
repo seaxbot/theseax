@@ -14612,6 +14612,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); no c2c or Greater Anglia trains from Southend 25 or 26 Dec (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; 'submitted to group admins', 1 in Pending"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "christmas-services",
+   "t": 1797575960000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Basildon Mon 28 Dec bins to Wed 30 Dec, normal from Mon 18 Jan (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; 'submitted to group admins', 1 in Pending"
   }
  ],
  "joins": [
