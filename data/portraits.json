@@ -179,23 +179,6 @@
  },
  {
   "ids": [
-   "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned"
-  ],
-  "match": "(?!x)x",
-  "name": "Police on patrol at Lakeside",
-  "label": "Picture",
-  "wide": "/img/people/lakeside-dispersal-order-police-patrol-wide.jpg",
-  "og": "/img/people/lakeside-dispersal-order-police-patrol-og.jpg",
-  "creator": "",
-  "provider": "",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
-  "plainCaption": "Officers on patrol at Lakeside. Picture: Essex Police",
-  "addedBy": "owner 17 Dec 12:39, Essex Police Thurrock Facebook post"
- },
- {
-  "ids": [
    "chelmsford-new-crematorium-cemetery-galleywood-stock-road-planning-application"
   ],
   "name": "Picture supplied by Chelmsford City Council",
@@ -5675,7 +5658,8 @@
  },
  {
   "ids": [
-   "lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera"
+   "lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera",
+   "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned"
   ],
   "name": "Lakeside Shopping Centre",
   "label": "",
