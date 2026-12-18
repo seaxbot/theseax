@@ -1,0 +1,33 @@
+name: Street names GB check
+# One-off: OS Open Names, OS Open Roads and Land Registry street names, for the weekend street names analysis (weekend desk, 18 Dec 2026).
+# Saves to the branch "streetnames-gbcheck". Runs by hand or when the script changes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/streetnames-gbcheck.yml", "tools/datadesk/streetnames_gbcheck.py"]
+permissions:
+  contents: write
+concurrency: streetnames-gbcheck
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          set -o pipefail
+          pip -q install geopandas pyogrio shapely pandas
+          df -h / /mnt || true
+          python3 -u tools/datadesk/streetnames_gbcheck.py /tmp/sngb 2>&1 | tee /tmp/sngb-run.log
+      - name: Save to the data branch
+        if: always()
+        run: |
+          mkdir -p /tmp/sngb; cp /tmp/sngb-run.log /tmp/sngb/run.log 2>/dev/null || true
+          cd /tmp/sngb && rm -rf .git
+          git init -q -b streetnames-gbcheck
+          git config user.name "The Seax data desk"
+          git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "Street names GB check $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" streetnames-gbcheck
