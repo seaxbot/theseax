@@ -15116,6 +15116,14 @@
    "h": "A12 southbound to shut between Chelmsford and Brentwood from Friday night",
    "result": "live",
    "note": "Scheduled 10:02 run 18 Dec; THE LEAD; Hatfield Peverel J20a exit angle; no Seax post pending, newest post not ours; composer read The Seax; map preview; legal check x3; in Published list"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "christmas-services",
+   "t": 1797589552000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact: Epping Forest council car parks free every weekend in December and on bank holidays (xmas-services.json); #epping-forest; share ask; owner's illustration in preview; no Seax post pending before, newest post not ours; composer read The Seax; legal check x3; held for admin approval"
   }
  ],
  "joins": [
