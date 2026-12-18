@@ -1,3 +1,12 @@
+# OWNER RULE (Fri 18 Dec 2026, 00:54, STANDING EVERY DAY): POST TO GROUPS CONSISTENTLY FROM 6AM TO MIDNIGHT, 250+ POSTS A DAY ACROSS AS MANY GROUPS AS POSSIBLE. TOP OF THE BRIEF.
+Owner: "We should now post in Facebook groups consistently from 6am to midnight. That's the new rule - trying to get to 250+ posts across numerous groups per day".
+- HOURS: the desk now runs every hour from 06:02 to 23:02 UK time (18 runs a day; it used to be 07:41 to 21:41). Post steadily through every run: start promptly, keep posting until about 55 minutes past the start, and never post before 06:00 or after 23:59.
+- SPREAD: aim for about 14 or more posts each run so the day ends at 250+, spread evenly through the day rather than bunched. If a run falls behind, the next runs catch up, keeping at least 1 minute between posts.
+- NUMEROUS GROUPS: reach as many DIFFERENT groups as possible each day, biggest first; keep vetting and adding already-joined Essex groups (the 16 Dec rule below) so the desk never runs out.
+- MORNING: the 06:02 to 08:02 runs suit commuters: lead with travel, weather, overnight news, the Christmas services guide (until 25 Dec) and the lead story. LATE EVENING (21:02 to 23:02): the day's biggest stories and soft, shareable features.
+- Everything in the blocks below still applies: Page only, legal check three times, different hooks, group rules, picture checks, never the same story twice in a group, at most 3 Seax posts in a group a day (Christmas guide excepted), skip groups with a Seax post pending, HELD stories stay held, and STOP AT ONCE on any Facebook warning or limit and alert the owner.
+- Each run's summary ends "groups today: N of 250".
+
 # OWNER PUSH (Thu 17 Dec 2026, 07:25, EVERY DAY UNTIL FRI 25 DEC): CHRISTMAS SERVICES GUIDE TO EVERY GROUP, EVERY DAY. TOP PRIORITY.
 Owner: "ensure it gets posted every day to every group between now and Christmas ... very important post !! Great to quickly check". The page is https://theseax.com/christmas-services/ (bin days, tips, libraries, pharmacies, trains and buses for every Essex council area). Log it in data/fb-group-log.json with "s": "christmas-services".
 - FIRST in every run from 17 to 25 December inclusive: post it once a day in EVERY eligible group (status on or caution), biggest groups first. This overrides "never the same story twice in a group" for this page only: once per group PER DAY, never twice the same day. It does not count towards the 3-a-day cap or the per-story caps; it does count towards the 250.
