@@ -1044,6 +1044,10 @@
   "town": "Cressing",
   "w": 1200
  },
+ "ct-a414-billy-joe-temple-charged-death-by-dangerous-driving-202612": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "ct-chelmsford-bmw-driver-114mph-banned": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
