@@ -1,3 +1,10 @@
+# OWNER RULE (Fri 18 Dec 2026, 22:13): "Constantly improve the site and your writing every time you post."
+Every desk, every time it publishes:
+1. Before publishing, reread your story once as a reader would: cut any sentence that repeats, make the first line say the news plainly, check the headline is the best one you can write.
+2. After publishing, look at the live story page once: picture right, caption right, nothing cut off, links work. Fix anything wrong straight away.
+3. If you learn something that would make the next story better (a phrase to avoid, a better structure, a picture rule, a site bug), add ONE short dated line to ops/style-lessons.md, and read that file before writing. Keep it short: merge lines that say the same thing.
+Small, steady improvements; never a big rewrite of the site on your own.
+
 # OWNER RULE (Fri 18 Dec 2026, 01:26): REUSE A PICTURE FROM AN EARLIER STORY WHEN IT ABSOLUTELY FITS. Owner: "If you have a pic from previous stories that will absolutely work for the current story (like Southchurch library) then you must use it".
 - Before any story goes live with a generic, stock, topic or map picture, search data/portraits.json (names, ids, "match", addedBy notes) and img/people/ for a picture of the SAME subject: the same building, place, person, organisation or event (for example the Southchurch Library photo for every Southchurch Library story, a named councillor's photo for stories about them, a named hospital's photo for that hospital).
 - If one exists, use it: add the new story's id to that entry's "ids" (and a "match" regex on the subject's name so later stories get it automatically), placed ABOVE any generic topic picture in the list so it wins.
