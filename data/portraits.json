@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "southend-airport-vulcan-xl426-40-years-hangar-open-day"
+  ],
+  "name": "Vulcan XL426 at London Southend Airport",
+  "label": "Picture",
+  "wide": "/img/people/southend-airport-vulcan-xl426-40-years-hangar-open-day-wide.jpg",
+  "og": "/img/people/southend-airport-vulcan-xl426-40-years-hangar-open-day-og.jpg",
+  "creator": "Vincent Hopper",
+  "provider": "Vincent Hopper",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner 18 Dec 2026 10:24: use this pic for Vulcan at Southend airport stories, credit Vincent Hopper",
+  "match": "\\b(Vulcan|XL426)\\b"
+ },
+ {
+  "ids": [
    "harlow-gilston-garden-town-annual-review-23000-homes-ken-williamson"
   ],
   "name": "Harlow and Gilston Garden Town",
