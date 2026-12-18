@@ -1,6 +1,6 @@
 # Clacton missing girl Hannah Steer, 15, may have been seen in Wellesley Road
 
-**She was reported missing on 24 November. Police are now asking the public for help to find her.**
+**She has been missing for more than three weeks. Police are now asking the public for help to find her.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Friday 18 December 2026, 13:00 (UK time). Section: News. Topic: Missing.
 
