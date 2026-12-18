@@ -12178,8 +12178,8 @@
    "s": "wickford-232000-developers-health-money-unspent-runwell-road-gp-surgeries",
    "t": 1797432285000,
    "h": "Wickford: £232,000 from developers for health care still unspent",
-   "result": "pending",
-   "note": "Scheduled 14:41 run 16 Dec; Wickford's own story; council and questioner facts only, attributed; GP picture; composer read The Seax; legal check passed x3; first Seax post here today; in my_pending_content"
+   "result": "live",
+   "note": "Scheduled 14:41 run 16 Dec; Wickford's own story; council and questioner facts only, attributed; GP picture; composer read The Seax; legal check passed x3; first Seax post here today; in my_pending_content; no longer pending, none declined, 18 Dec 10:31"
   },
   {
    "g": "braintree-hub-community-group-9690",
@@ -12906,8 +12906,8 @@
    "s": "essex-county-council-shock-five-unitary-plan-legal-challenge-option",
    "t": 1797457870532,
    "h": "Essex County Council keeps legal challenge open over five-council plan",
-   "result": "pending",
-   "note": "Scheduled 21:41 run 16 Dec; Braintree angle (district council abolished under the plan), leader's words attributed; a draft saying ministers 'want to' bring it back was cleared before posting (story says 'minded to'); legal check passed; 'submitted to group admins for approval' at 21:51"
+   "result": "live",
+   "note": "Scheduled 21:41 run 16 Dec; Braintree angle (district council abolished under the plan), leader's words attributed; a draft saying ministers 'want to' bring it back was cleared before posting (story says 'minded to'); legal check passed; 'submitted to group admins for approval' at 21:51; no longer pending, none declined, 18 Dec 10:36"
   },
   {
    "g": "essex-kids",
@@ -13162,8 +13162,8 @@
    "s": "christmas-services",
    "t": 1797497628797,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 08:41 run 17 Dec; OWNER PUSH Christmas services; fact: real tree collections, Halstead Young Farmers Sun 10 Jan, Farleigh Hospice register by 4pm Tue 5 Jan (xmas-services.json); #braintree; share ask; illustration in preview; legal check passed x3; submitted for admin approval, in Pending at 08:54"
+   "result": "live",
+   "note": "Scheduled 08:41 run 17 Dec; OWNER PUSH Christmas services; fact: real tree collections, Halstead Young Farmers Sun 10 Jan, Farleigh Hospice register by 4pm Tue 5 Jan (xmas-services.json); #braintree; share ask; illustration in preview; legal check passed x3; submitted for admin approval, in Pending at 08:54; approved, in Published list 10:36 18 Dec"
   },
   {
    "g": "whats-up-maldon-group-ldon",
@@ -13706,8 +13706,8 @@
    "s": "christmas-services",
    "t": 1797515573000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: Naze, Holland Haven and Martello car parks open 8am to 4pm on Christmas Day and New Year's Day, other gated Tendring car parks closed (xmas-services.json offices); #tendring; share ask; illustration in preview; legal check passed x3; in my_pending_content"
+   "result": "declined",
+   "note": "Scheduled 13:41 run 17 Dec; first Seax post in this newly vetted group; OWNER PUSH Christmas services; fact: Naze, Holland Haven and Martello car parks open 8am to 4pm on Christmas Day and New Year's Day, other gated Tendring car parks closed (xmas-services.json offices); #tendring; share ask; illustration in preview; legal check passed x3; in my_pending_content; in Declined list 10:26 18 Dec, no reason given"
   },
   {
    "g": "beaulieu-springfield-community-1517",
@@ -14074,8 +14074,8 @@
    "s": "rochford-alan-wigington-65-missing-police-appeal-southend",
    "t": 1797529416436,
    "h": "Rochford police appeal to find missing man Alan Wigington, 65",
-   "result": "pending",
-   "note": "Trial 2 Dec; 250-a-day; police appeal, Southend angle"
+   "result": "declined",
+   "note": "Trial 2 Dec; 250-a-day; police appeal, Southend angle; in Declined list 10:26 18 Dec, no reason given"
   },
   {
    "g": "our-southend-3387",
@@ -14290,8 +14290,8 @@
    "s": "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
    "t": 1797537354000,
    "h": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
-   "result": "pending",
-   "note": "Scheduled 19:41 run 17 Dec; 14th group for Operation Limit (Essex-wide, w6; county police public-safety news fits this Colchester crime watch and community hub); its 2nd Seax post today; newest post not ours, none pending; breath-test preview (story's own og:image); composer read The Seax; arrest and ban figures as the story gives them, no one named; legal check x3; Post clicked 19:55:54, submitted to group admins for approval (my_pending_content)"
+   "result": "declined",
+   "note": "Scheduled 19:41 run 17 Dec; 14th group for Operation Limit (Essex-wide, w6; county police public-safety news fits this Colchester crime watch and community hub); its 2nd Seax post today; newest post not ours, none pending; breath-test preview (story's own og:image); composer read The Seax; arrest and ban figures as the story gives them, no one named; legal check x3; Post clicked 19:55:54, submitted to group admins for approval (my_pending_content); in Declined list 10:26 18 Dec, no reason given"
   },
   {
    "g": "loughton-community-2998",
@@ -14330,8 +14330,8 @@
    "s": "essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
    "t": 1797538269000,
    "h": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
-   "result": "pending",
-   "note": "Scheduled 19:41 run 17 Dec; 18th group for Operation Limit (Essex-wide, w6); its 2nd Seax post today; newest post not ours, none pending before posting; breath-test preview (story's own og:image); composer read The Seax; weekly arrest figures 'on suspicion of' as the story gives them, no one named; legal check x3; Post clicked 20:11:09, held for admin approval (my_pending_content)"
+   "result": "live",
+   "note": "Scheduled 19:41 run 17 Dec; 18th group for Operation Limit (Essex-wide, w6); its 2nd Seax post today; newest post not ours, none pending before posting; breath-test preview (story's own og:image); composer read The Seax; weekly arrest figures 'on suspicion of' as the story gives them, no one named; legal check x3; Post clicked 20:11:09, held for admin approval (my_pending_content); approved, in Published list 10:39 18 Dec"
   },
   {
    "g": "earls-colne-community-9521",
@@ -15074,8 +15074,8 @@
    "s": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
    "t": 1797588309294,
    "h": "A12 southbound to shut between Chelmsford and Brentwood from Friday night",
-   "result": "pending",
-   "note": "Scheduled 10:02 run 18 Dec; THE LEAD; held for admin approval; its 3rd today with the guide; no Seax post pending, newest post not ours; composer read The Seax; map preview; legal check x3"
+   "result": "live",
+   "note": "Scheduled 10:02 run 18 Dec; THE LEAD; held for admin approval; its 3rd today with the guide; no Seax post pending, newest post not ours; composer read The Seax; map preview; legal check x3; admin approved (notification about 10:05)"
   },
   {
    "g": "brentwood-locals-uk-5482",
@@ -15147,7 +15147,7 @@
    "t": 1797590096000,
    "h": "christmas-services",
    "result": "live",
-   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services (its first guide; last Seax post 15 Dec, group asks for posts only every few days: next no earlier than 21 Dec); fact: Burnham Springfield Road recycling centre closes 1pm Christmas Eve, book a slot (xmas-services.json); #maldon; share ask; owner's illustration in preview; none pending, newest post not ours; composer read The Seax; legal check x3; in Published list"
+   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services (its first guide; last Seax post 15 Dec, group asks for posts only every few days: next no earlier than 21 Dec); fact: Burnham Springfield Road recycling centre closes 1pm Christmas Eve, book a slot (xmas-services.json); #maldon; share ask; owner's illustration in preview; none pending, newest post not ours; composer read The Seax; legal check x3; in Published list; WRONG FACT, CORRECTED BY EDIT about 10:44: that centre is closed every Tue, Wed and Thu, so shut on Christmas Eve (a Thursday); the edited post says so and that an earlier version was wrong"
   },
   {
    "g": "what-s-going-on-in-and-aroun-3633",
@@ -15163,7 +15163,7 @@
    "t": 1797590424000,
    "h": "christmas-services",
    "result": "pending",
-   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact used: Chigwell Luxborough Lane recycling centre closes 1pm Christmas Eve; #epping-forest; share ask; owner's illustration in preview; none pending before (Robbie Ellis post approved), newest post not ours; composer read The Seax; held for admin approval; UNDER CHECK: centre's listed closed days"
+   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact used: Chigwell Luxborough Lane recycling centre closes 1pm Christmas Eve; #epping-forest; share ask; owner's illustration in preview; none pending before (Robbie Ellis post approved), newest post not ours; composer read The Seax; held for admin approval; WRONG FACT, CORRECTED BY EDIT about 10:43 while still pending (no member saw it): that centre is closed every Wed and Thu, so shut on Christmas Eve"
   }
  ],
  "joins": [
