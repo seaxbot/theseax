@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T11:35:22.982271+00:00",
+ "at": "2026-12-18T20:01:00.243761+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -113,7 +113,7 @@
    "name": "Chelmsford City Council",
    "system": "chelmsford",
    "base": "https://www.chelmsford.gov.uk",
-   "meetings": 4,
+   "meetings": 3,
    "changed": 0,
    "state": "ok",
    "note": ""
@@ -148,6 +148,6 @@
   "brentwood": 3,
   "uttlesford": 3,
   "rochford": 1,
-  "chelmsford": 5
+  "chelmsford": 4
  }
 }
