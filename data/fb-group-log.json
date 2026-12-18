@@ -14700,6 +14700,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 07:02 run 18 Dec; Christmas services guide (owner push); Boxing Day limited Stansted Express via Bishop's Stortford, Harlow Town, Cheshunt (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #uttlesford; legal check x3; top of feed, not in Pending: live"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "christmas-services",
+   "t": 1797578409000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 07:02 run 18 Dec; Christmas services guide (owner push); buses replace Greater Anglia trains Shenfield/Ingatestone to Newbury Park 27 Dec to 3 Jan (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #chelmsford; legal check x3; top of feed, not in Pending: live"
   }
  ],
  "joins": [
