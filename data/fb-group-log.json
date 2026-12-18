@@ -14724,6 +14724,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 07:02 run 18 Dec; Christmas services guide (owner push); no c2c trains London to Grays via Rainham 27 to 29 Dec, buses Upminster, Rainham, Purfleet, Grays (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #thurrock; legal check x3; in Pending list"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "christmas-services",
+   "t": 1797578955000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 07:02 run 18 Dec; Christmas services guide (owner push); Canvey Road tip 1pm close 24 and 31 Dec, shut 25, 26 Dec and 1 Jan (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #castle-point; legal check x3; top of feed, not in Pending: live"
   }
  ],
  "joins": [
