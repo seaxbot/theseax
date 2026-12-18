@@ -38,7 +38,7 @@ He said the county would send in its objections and its own alternative plan. He
 
 He said putting the five councils in place would cost more than £100m. He said the county would not spend "a single penny or a single officer hour" on it beyond what the law requires, and called the planned April 2029 start "wholly unrealistic".
 
-He said the county's goodwill would depend on the government's reply to his letter, which he said must come before the mayor's authority is set up.
+The county's goodwill now hangs on how ministers answer his letter. Mr Harris wants that answer before the mayor's authority is set up.
 
 Local Government Chronicle reported that the government has until 4 January to reply, before formal work to set up the mayor's authority begins. Mr Quirk told the meeting "today is not end game day", the magazine reported, and chief executive Nicole Wood said time was very short.
 
