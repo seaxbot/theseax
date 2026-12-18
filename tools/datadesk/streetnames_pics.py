@@ -21,6 +21,8 @@ for q in Q:
 json.dump(list(seen.values()),open("/tmp/p/list.json","w"),indent=1); print(len(seen))
 
 # originals of the two pictures chosen
-for t in ("Sign_for_Stock_Chase%2C_Heybridge_-_geograph.org.uk_-_6865693.jpg","On_The_Chase%2C_Osea_Island_-_geograph.org.uk_-_7393001.jpg"):
-    try: open("/tmp/p/orig-"+t.split("%")[0]+".jpg","wb").write(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/wiki/Special:FilePath/"+t,headers=H),timeout=90).read())
-    except Exception as e: print("orig",t,e)
+for x in seen.values():
+    if x["t"].endswith(("6865693.jpg","7393001.jpg")):
+        try:
+            b=urllib.request.urlopen(urllib.request.Request(x["url"].split("?")[0],headers=H),timeout=90).read(); open("/tmp/p/orig-"+x["t"][-11:],"wb").write(b); print(x["t"],len(b))
+        except Exception as e: print("orig",x["t"],e)
