@@ -14636,6 +14636,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); buses replace Greater Anglia trains Shenfield/Ingatestone to Newbury Park 27 Dec to 3 Jan (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #chelmsford; legal check x3; 'submitted to group admins', 1 in Pending"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "christmas-services",
+   "t": 1797576528000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Farleigh Hospice real tree collection in parts of the district, register by 4pm Tue 5 Jan (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #braintree; legal check x3; Published list: live"
   }
  ],
  "joins": [
