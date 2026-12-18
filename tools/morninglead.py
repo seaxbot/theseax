@@ -13,6 +13,8 @@ ed = json.load(open("edition.json"))
 now = datetime.now(timezone.utc)
 P = lambda s: datetime.fromisoformat(str(s).replace("Z", "+00:00"))
 lead = ed.get("lead") or {}
+if str(lead.get("since", ""))[:10] == now.strftime("%Y-%m-%d") and str(lead.get("since", ""))[11:13] in ("05", "06"):
+    sys.exit("fresh lead already set this morning")
 recent = {h["id"] for h in (lead.get("history") or []) if P(h["at"]) > now - timedelta(hours=12)}
 recent.add(lead.get("id"))
 SOFT = re.compile(r"christmas lights|festive|grotto|panto|what's on|light trail|sponsored", re.I)
