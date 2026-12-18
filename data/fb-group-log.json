@@ -15076,6 +15076,14 @@
    "h": "A12 southbound to shut between Chelmsford and Brentwood from Friday night",
    "result": "pending",
    "note": "Scheduled 10:02 run 18 Dec; THE LEAD; held for admin approval; its 3rd today with the guide; no Seax post pending, newest post not ours; composer read The Seax; map preview; legal check x3"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "t": 1797588507949,
+   "h": "A12 southbound to shut between Chelmsford and Brentwood from Friday night",
+   "result": "live",
+   "note": "Scheduled 10:02 run 18 Dec; THE LEAD; no Seax post pending, newest post not ours; composer read The Seax; map preview; legal check x3; in Published list"
   }
  ],
  "joins": [
