@@ -1,4 +1,4 @@
-# Essex mayor and five new councils: where we are and what happens next
+# Essex mayor and council shake-up explained: where we are now
 
 **Two huge changes are coming to how Essex is run. Here is what they are, how we got here and what comes next.**
 
