@@ -1,20 +1,22 @@
-# Vanguard security patrols to continue for 6 more months
+# Operation Vanguard patrols confirmed until July 2027
 
-**Essex County Council's leader says the Chelmsford, Colchester and Braintree patrols reassure residents. The extension will cost about £300,000.**
+**Essex County Council's leader signed off the six-month extension on Friday. The patrols cover Chelmsford, Colchester and Braintree town centres.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Wednesday 2 December 2026, 09:25 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
-- Patrols began over concerns about Wethersfield asylum centre
-- Opposition groups will not block the extension
-- Protest planned in Colchester on Saturday
+- The extension will cost about £300,000
+- Six security staff patrol the three centres, 10am to 6pm, seven days a week
+- The scheme will go before a scrutiny committee in the new year
 
 ## The story
 
-Private security patrols in Chelmsford, Colchester and Braintree town centres are set to carry on for up to six more months, Essex County Council's leader has announced.
+Private security patrols in Chelmsford, Colchester and Braintree town centres will carry on until at least July 2027, after Essex County Council's leader signed off a six-month extension.
 
-Councillor Peter Harris told a full council meeting on Tuesday that the Operation Vanguard patrols were providing "reassurance and helping keep residents safe". He said the extension would cost about £300,000, but did not say how it would be paid for, the BBC reported.
+Councillor Peter Harris confirmed on Facebook that he approved the decision on Friday 18 December, following a review of Operation Vanguard's first three months. The council has also published its third monthly report on the patrols' work.
+
+Mr Harris had first announced the plan to extend the patrols at a full council meeting earlier this month. He told councillors they were providing "reassurance and helping keep residents safe", and that the extension would cost about £300,000, the BBC reported.
 
 ## What is Vanguard?
 
