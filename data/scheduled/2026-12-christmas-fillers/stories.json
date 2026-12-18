@@ -265,5 +265,50 @@
    }
   ],
   "researchNote": "Date and rule confirmed by GOV.UK guidance, NHS Better Health, legislation.gov.uk and ASH; Royal Assent 29 April 2026 per ASH. Essex Working Well line from Basildon for Business newsletter 17 Dec. Triple-checked."
+ },
+ {
+  "section": "stories",
+  "official": false,
+  "researched": false,
+  "weight": 4,
+  "slot": "2026-12-25T10:05:00Z",
+  "id": "christmas-carols-for-animals-cellos-wildlife-rescue-orangutans",
+  "tag": "Community",
+  "icon": "charity",
+  "areas": [
+   "essex"
+  ],
+  "place": "Christmas",
+  "headline": "Cellos and carols raise festive funds for rescued orangutans and bears",
+  "summary": "Two well-known actors joined the annual Carols for Animals service. They explained why wildlife matters to them.",
+  "points": [
+   "The Massive Violins provided the music at the church service",
+   "International Animal Rescue says supporters make emergency rescues possible"
+  ],
+  "body": [
+   "Animal lovers gathered in a church in the run-up to Christmas for an evening of music with a wild cause at its heart.",
+   "The service is held each year by the charity International Animal Rescue. It is a chance to raise money for animals in need and to thank the people who support the work.",
+   "## An evening of music",
+   "The Massive Violins blended cello melodies with singing. Between the music, actors Peter Egan and Steven Cree, who are both patrons of the charity, shared personal stories about why they back it.",
+   "Mr Cree has visited one of the sanctuaries abroad where bears saved from captivity now live. He said it was \"incredibly moving\" to see them in a more natural environment after years of suffering.",
+   "## Where the money goes",
+   "The charity rescues and treats injured and displaced animals, with the aim of returning them to the wild. Those that can never go back are given a home for life, and the charity also works to protect the places where wild animals live.",
+   "Its teams have had plenty to do. After fires drove orangutans from their forest homes, more than 70 were rescued in a short space of time.",
+   "The service also recognised the keepers, vets and release teams who look after the animals every day.",
+   "## 'A chance to come together'",
+   "Alan Knight, the charity's president, said the event was \"a chance to come together, enjoy some wonderful music and thank the people who make this work possible\".",
+   "He said supporters also helped to provide food and veterinary care, and gave animals a safer future.",
+   "More about the charity's work is on the International Animal Rescue website."
+  ],
+  "source": "International Animal Rescue",
+  "url": "https://www.internationalanimalrescue.org",
+  "also": [
+   {
+    "name": "Pressat: International Animal Rescue release",
+    "url": "https://pressat.co.uk/releases/festive-and-fluffy-carols-for-animals-brought-christmas-cheer-to-london-6a8efb556fa9e40cdf8ca3ca7ff15247/"
+   }
+  ],
+  "picture": "https://pressat.co.uk/media/uploads/094e4b971fb78f08b71598257a9e4157.jpg",
+  "researchNote": "Christmas filler for Christmas Day morning (owner 15 Dec 17:49). From International Animal Rescue release via Pressat, 26 Nov 2026 (service held 25 Nov). Left out by owner's rule: the church and city, and the countries where the animals are. Also left out: exact date and press contacts. Different story from the Bruno and Bella bears filler (23 Dec), same charity. Picture: release photo 'Carols for Animals Service' (alternative: f4fb28fb41420d697d8d5d72b268c14f.jpg)."
  }
 ]
