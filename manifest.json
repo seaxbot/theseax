@@ -1,0 +1,125 @@
+{
+ "_at": "2026-12-18T10:10:36Z",
+ "files": [
+  {
+   "url": "https://api.os.uk/downloads/v1/products/OpenNames/downloads?area=GB&format=CSV&redirect",
+   "bytes": 103312081,
+   "sha256": "81ee5ba2c96d8fe5ddbf83fb4f9928e8740563618c6c5eb9376280b399a74532",
+   "lastModified": "Tue, 20 Oct 2026 11:15:17 GMT"
+  },
+  {
+   "url": "https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=GeoPackage&redirect",
+   "bytes": 807667201,
+   "sha256": "151b027b621ac4cdac3f7a6635cd26dd65fb3b5bf1cb8eb392cc00e1687e3bd4",
+   "lastModified": "Thu, 01 Oct 2026 09:47:18 GMT"
+  },
+  {
+   "url": "https://api.os.uk/downloads/v1/products/OpenRoads/downloads?area=GB&format=GeoPackage&redirect",
+   "bytes": 1010630367,
+   "sha256": "677cf4bad76c5cecfa30814fb901396ff52be6aa9f344e402f03d430b0964c42",
+   "lastModified": "Mon, 26 Oct 2026 09:58:46 GMT"
+  },
+  {
+   "url": "https://price-paid-data.publicdata.landregistry.gov.uk/pp-complete.csv",
+   "bytes": "5557070694",
+   "lastModified": "Fri, 27 Nov 2026 06:26:56 GMT"
+  }
+ ],
+ "notes": {
+  "OpenNames": {
+   "version": "2026-10",
+   "name": "OS Open Names"
+  },
+  "types": {
+   "other|Postcode": 1743934,
+   "transportNetwork|Named Road": 884116,
+   "transportNetwork|Section Of Named Road": 101435,
+   "landcover|Woodland Or Forest": 98551,
+   "landform|Hill Or Mountain": 37025,
+   "other|Primary Education": 20715,
+   "landcover|Other Landcover": 17693,
+   "hydrography|Inland Water": 17603,
+   "landform|Other Coastal Landform": 17292,
+   "populatedPlace|Village": 15155,
+   "populatedPlace|Hamlet": 12900,
+   "populatedPlace|Suburban Area": 10876,
+   "landform|Valley": 10851,
+   "transportNetwork|Section Of Numbered Road": 5944,
+   "transportNetwork|Numbered Road": 5161,
+   "other|Medical Care Accommodation": 3857,
+   "hydrography|Bay": 3787,
+   "other|Secondary Education": 3527,
+   "hydrography|Tidal Water": 3416,
+   "transportNetwork|Railway Station": 3328,
+   "landform|Island": 2939,
+   "populatedPlace|Other Settlement": 2917,
+   "landcover|Wetland": 2899,
+   "landform|Coastal Headland": 2838,
+   "landform|Cirque Or Hollow": 2161,
+   "other|Special Needs Education": 1962,
+   "landcover|Beach": 1848,
+   "landform|Cliff Or Slope": 1526,
+   "populatedPlace|Town": 1355,
+   "other|Hospital": 1267,
+   "other|Electricity Production": 1225,
+   "landform|Other Landform": 1208,
+   "hydrography|Channel": 970,
+   "other|Non State Primary Education": 936,
+   "other|Further Education": 928,
+   "other|Higher or University Education": 752,
+   "hydrography|Waterfall": 737,
+   "other|Further Education,Secondary Education": 441,
+   "other|Non State Secondary Education": 378,
+   "transportNetwork|Bus Station": 323,
+   "hydrography|Sea": 307,
+   "landform|Spot Height": 300,
+   "other|Non State Primary Education,Non State Secondary Education": 279,
+   "other|Hospice": 271,
+   "transportNetwork|Airfield": 257,
+   "landform|Hill Or Mountain Ranges": 257,
+   "transportNetwork|Harbour": 202,
+   "transportNetwork|Road User Services": 196,
+   "landcover|Urban Greenspace": 162,
+   "transportNetwork|Vehicular Ferry Terminal": 145,
+   "other|Primary Education,Secondary Education": 135,
+   "transportNetwork|Railway": 129,
+   "other|Electricity Distribution": 102,
+   "transportNetwork|Port Consisting of Docks and Nautical Berthing": 100,
+   "other|Further Education,Non State Primary Education,Non State Secondary Education": 90,
+   "transportNetwork|Passenger Ferry Terminal": 88,
+   "transportNetwork|Airport": 79,
+   "populatedPlace|City": 71,
+   "other|Further Education,Higher or University Education": 66,
+   "other|Further Education,Non State Secondary Education": 65,
+   "hydrography|Estuary": 54,
+   "other|Gas Distribution or Storage": 51,
+   "transportNetwork|Bus Station,Coach Station": 51,
+   "landform|Group Of Islands": 46,
+   "other|Further Education,Primary Education,Secondary Education": 24,
+   "transportNetwork|Coach Station": 19,
+   "transportNetwork|Tramway": 15,
+   "transportNetwork|Helicopter Station": 14,
+   "other|Oil Distribution or Storage": 10,
+   "transportNetwork|Heliport": 10,
+   "other|Oil Refining": 8,
+   "other|Oil Terminal": 7,
+   "other|Chemical Works": 6,
+   "other|Primary Education,Secondary Education,Special Needs Education": 3,
+   "transportNetwork|Vehicular Rail Terminal": 1
+  },
+  "essexRows": 78271,
+  "BoundaryLine": {
+   "version": "2026-10",
+   "name": "Boundary-Line\u2122"
+  },
+  "OpenRoads": {
+   "version": "2026-10",
+   "name": "OS Open Roads"
+  },
+  "ppd": {
+   "rows": 31791593,
+   "essexStreets": 38169,
+   "latestSale": "2026-10-30"
+  }
+ }
+}

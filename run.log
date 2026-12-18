@@ -1,0 +1,57 @@
+OpenNames 2026-10 [('GB', 'CSV', None, 103312081), ('GB', 'GML', '3', 278284863), ('GB', 'GeoPackage', None, 209544222)]
+got https://api.os.uk/downloads/v1/products/OpenNames/downloads?area=GB&format=CSV&redirect 103312081
+doc Doc/licence.txt
+doc Doc/OS_Open_Names_Header.csv
+doc readme.txt
+header ['ID', 'NAMES_URI', 'NAME1', 'NAME1_LANG', 'NAME2', 'NAME2_LANG', 'TYPE', 'LOCAL_TYPE', 'GEOMETRY_X', 'GEOMETRY_Y', 'MOST_DETAIL_VIEW_RES', 'LEAST_DETAIL_VIEW_RES', 'MBR_XMIN', 'MBR_YMIN', 'MBR_XMAX', 'MBR_YMAX', 'POSTCODE_DISTRICT', 'POSTCODE_DISTRICT_URI', 'POPULATED_PLACE', 'POPULATED_PLACE_URI', 'POPULATED_PLACE_TYPE', 'DISTRICT_BOROUGH', 'DISTRICT_BOROUGH_URI', 'DISTRICT_BOROUGH_TYPE', 'COUNTY_UNITARY', 'COUNTY_UNITARY_URI', 'COUNTY_UNITARY_TYPE', 'REGION', 'REGION_URI', 'COUNTRY', 'COUNTRY_URI', 'RELATED_SPATIAL_OBJECT', 'SAME_AS_DBPEDIA', 'SAME_AS_GEONAMES']
+BoundaryLine 2026-10 [('GB', 'ESRI® Shapefile', None, 737044434), ('GB', 'GML', '3', 167780282), ('GB', 'GeoPackage', None, 807667201), ('GB', 'MapInfo® TAB', None, 695464498), ('GB', 'Vector Tiles', '(MBTiles)', 369057009)]
+got https://api.os.uk/downloads/v1/products/BoundaryLine/downloads?area=GB&format=GeoPackage&redirect 807667201
+[['boundary_line_ceremonial_counties' 'MultiPolygon']
+ ['boundary_line_historic_counties' 'MultiPolygon']
+ ['community_ward' 'MultiPolygon']
+ ['country_region' 'MultiPolygon']
+ ['county' 'MultiPolygon']
+ ['county_electoral_division' 'MultiPolygon']
+ ['district_borough_unitary' 'MultiPolygon']
+ ['district_borough_unitary_ward' 'MultiPolygon']
+ ['english_region' 'MultiPolygon']
+ ['greater_london_const' 'MultiPolygon']
+ ['high_water' 'MultiLineString']
+ ['historic_european_region' 'MultiPolygon']
+ ['parish' 'MultiPolygon']
+ ['polling_districts_england' 'MultiPolygon']
+ ['scotland_and_wales_const' 'MultiPolygon']
+ ['scotland_and_wales_region' 'MultiPolygon']
+ ['unitary_electoral_division' 'MultiPolygon']
+ ['westminster_const' 'MultiPolygon']]
+['Name', 'Area_Code', 'Area_Description', 'File_Name', 'Feature_Serial_Number', 'Collection_Serial_Number', 'Global_Polygon_ID', 'Admin_Unit_ID', 'Census_Code', 'Hectares', 'Non_Inland_Area', 'Area_Type_Code', 'Area_Type_Description', 'Non_Area_Type_Code', 'Non_Area_Type_Description', 'geometry']
+                area                       Name
+65          Thurrock               Thurrock (B)
+120  Southend-on-Sea        Southend-on-Sea (B)
+159    Epping Forest     Epping Forest District
+160        Brentwood     Brentwood District (B)
+163           Harlow            Harlow District
+173         Tendring          Tendring District
+175       Colchester    Colchester District (B)
+178         Basildon      Basildon District (B)
+230         Rochford          Rochford District
+231       Uttlesford        Uttlesford District
+232       Chelmsford    Chelmsford District (B)
+233        Braintree         Braintree District
+339           Maldon        Maldon District (B)
+342     Castle Point  Castle Point District (B)
+(np.float64(536935.5001), np.float64(174783.0982), np.float64(626792.271), np.float64(246582.2959))
+OpenRoads 2026-10 [('GB', 'ESRI® Shapefile', None, 585789648), ('GB', 'GML', '3', 611788942), ('GB', 'GeoPackage', None, 1010630367), ('GB', 'Vector Tiles', '(MBTiles)', 1352985511)]
+got https://api.os.uk/downloads/v1/products/OpenRoads/downloads?area=GB&format=GeoPackage&redirect 1010630367
+[['motorway_junction' 'Point']
+ ['road_link' 'LineString']
+ ['road_node' 'Point']]
+165595 ['id', 'fictitious', 'road_classification', 'road_function', 'form_of_way', 'road_classification_number', 'name_1', 'name_1_lang', 'name_2', 'name_2_lang', 'road_structure', 'length', 'length_uom', 'loop', 'primary_route', 'trunk_road', 'start_node', 'end_node', 'road_number_toid', 'road_name_toid', 'geometry']
+70447
+{'rows': 31791593, 'essexStreets': 38169, 'latestSale': '2026-10-30'}
+essex_boundaries_27700.geojson 4659689
+manifest.json 4570
+opennames_essex_rows.csv.gz 2757788
+opennames_gb_roads.csv.gz 20732382
+openroads_essex_named_links.csv.gz 5140847
+ppd_essex_streets.csv.gz 540147
