@@ -14652,6 +14652,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Witham Perry Road tip closed Thursdays, so shut 24 and 31 Dec (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #braintree; legal check x3; Published list: live"
+  },
+  {
+   "g": "wickford-local",
+   "s": "christmas-services",
+   "t": 1797576900000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Basildon Wed 30 Dec bins to Sat 2 Jan (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; in Pending list"
   }
  ],
  "joins": [
