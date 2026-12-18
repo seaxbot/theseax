@@ -1,0 +1,24 @@
+name: Scheduled story - 10:00 Sat 19 Dec (NHS Essex Steps to Safety)
+# Owner's scheduled story (18 Dec 2026). The publish script does nothing if the story is already live.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "1 10 19 12 *"
+    - cron: "20 10 19 12 *"
+    - cron: "45 10 19 12 *"
+permissions:
+  contents: write
+concurrency: scheduled-nhs-essex-steps-to-safety
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          [ "$(date -u +%Y%m%d%H%M)" -ge 202612191000 ] || { echo "too early"; exit 0; }
+          git config user.name "The Seax scheduler"
+          git config user.email "seaxbot@users.noreply.github.com"
+          python3 data/scheduled/2026-12-19-nhs-essex-steps-to-safety-publish.py

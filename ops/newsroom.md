@@ -1,3 +1,5 @@
+# OWNER (Fri 18 Dec 2026, 16:56): the NHS Essex Steps to Safety story "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse" goes live at 10:00 on Sat 19 Dec (GitHub scheduled workflow, placed third in "front"). Keep it "quite high up", in the top five of "front", for the rest of Saturday. Do not publish your own version.
+
 # OWNER LEAD (Fri 18 Dec 2026, 16:37): "Put a414 charge as lead". The A414 charge story "ct-a414-billy-joe-temple-charged-death-by-dangerous-driving-202612" is the lead from 16:37, held by ownerUntil 19:30 UK (the 18:35 run must leave it). The Essex mayor story it replaced goes into the front row straight after the two pinned stories.
 
 # OWNER PIN (Fri 18 Dec 2026, 08:00): the Kings Road Christmas lights story "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance" stays "very high up": keep it FIRST in "front" (directly under the lead) all day today. It is a soft story, so it does not lead. The Lakeside dispersal order story "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned" stays SECOND in "front" today (owner, 08:09: "Move lakeside dispersal order back up").
