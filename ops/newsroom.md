@@ -1,3 +1,5 @@
+# OWNER (Fri 18 Dec 2026, 17:24): "Put it second": the Vanguard story "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree" stays SECOND in "front" (straight after Kings Road) for the rest of today; Lakeside moves to third. This replaces the 08:09 Lakeside-second pin.
+
 # OWNER (Fri 18 Dec 2026, 16:56): the NHS Essex Steps to Safety story "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse" goes live at 10:00 on Sat 19 Dec (GitHub scheduled workflow, placed third in "front"). Keep it "quite high up", in the top five of "front", for the rest of Saturday. Do not publish your own version.
 
 # OWNER LEAD (Fri 18 Dec 2026, 16:37): "Put a414 charge as lead". The A414 charge story "ct-a414-billy-joe-temple-charged-death-by-dangerous-driving-202612" is the lead from 16:37, held by ownerUntil 19:30 UK (the 18:35 run must leave it). The Essex mayor story it replaced goes into the front row straight after the two pinned stories.
