@@ -1,6 +1,6 @@
 # Leading Essex landscaping firm CED Stone closes, around 40 jobs lost
 
-**The paving supplier, founded 48 years ago and based for decades in West Thurrock, is in administration.**
+**The paving supplier, based for decades in West Thurrock, is in administration.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Rochford, Essex, England. Published: Saturday 12 December 2026, 08:49 (UK time). Section: News. Topic: Business.
 
@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Roc
 
 - FRP Advisory was appointed administrator in November
 - The family firm was founded in 1975
-- About 40 jobs are thought to have gone
+- The group employed 79 people in 2023
 
 ## The story
 

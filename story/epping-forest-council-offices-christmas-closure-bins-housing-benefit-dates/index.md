@@ -1,14 +1,14 @@
 # Epping Forest District Council offices to shut from Christmas Eve
 
-**The Civic Offices in Epping close at noon on Christmas Eve until 4 January. Bin days and benefit payment dates change too.**
+**The Civic Offices in Epping close at noon on Christmas Eve until the new year. Bin days and benefit payment dates change too.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Essex, England. Published: Tuesday 15 December 2026, 20:22 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
-- Civic Offices closed from noon on 24 December to 9am on 4 January
-- No garden waste collections from 28 December to 10 January
-- Housing Benefit due on 24 and 31 December is paid early
+- Staff are back at 9am on 4 January
+- Garden waste collections stop for two weeks
+- Housing Benefit will be paid early
 
 ## The story
 

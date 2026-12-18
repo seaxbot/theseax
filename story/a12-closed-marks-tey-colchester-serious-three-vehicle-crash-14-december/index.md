@@ -1,4 +1,4 @@
-# A12 near Marks Tey: man dies after van, lorry and car collide
+# Man dies after three-vehicle crash on A12 near Marks Tey
 
 **He was treated for serious injuries but died at the scene. Detectives want witnesses and dashcam footage.**
 

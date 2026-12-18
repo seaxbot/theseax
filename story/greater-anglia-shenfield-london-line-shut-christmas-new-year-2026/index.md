@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: She
 
 ## The story
 
-Greater Anglia will run no trains between Shenfield and London Liverpool Street from 27 December to 3 January while essential engineering work takes place, according to the travel advice published on National Rail. Trains from Southend Victoria, Clacton-on-Sea, Ipswich and Norwich will still run as far as Shenfield.
+Greater Anglia will run no trains between Shenfield and London Liverpool Street from 27 December to 3 January, while engineering work takes place. The dates are in travel advice published on National Rail. Trains from Southend Victoria, Clacton-on-Sea, Ipswich and Norwich will still run as far as Shenfield.
 
 Passengers heading into London will need a rail replacement bus from Shenfield or Ingatestone to Newbury Park. From there they can take the Central line to Stratford or Liverpool Street at no extra cost.
 

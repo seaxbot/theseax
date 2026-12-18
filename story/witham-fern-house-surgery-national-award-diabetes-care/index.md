@@ -28,7 +28,7 @@ A prescribing pharmacist service started in March 2023 to review people's medici
 
 Fern House worked with other practices in the Maldon and Witham and Colne Valley primary care networks, which are groups of neighbouring GP surgeries.
 
-Dr Ahmed Mayet, a GP partner at the surgery, said: "It has been a seven-year journey with hard work and dedication from all our practice staff to achieve gold standard care for our diabetic and pre-diabetic patients."
+Dr Ahmed Mayet, a GP partner at the surgery, called it "a seven-year journey". He praised the "hard work and dedication" of all the staff.
 
 He said patients now felt able to tackle the disease, and the practice's hospital admission rate for diabetic patients was one of the lowest in Essex.
 
