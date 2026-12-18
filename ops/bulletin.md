@@ -1,3 +1,5 @@
+# GITHUB FIRST (owner, 18 Dec 2026: lean use of usage). A free GitHub job (.github/workflows/bulletin.yml, tools/bulletin_auto.py) now makes the bulletin 15 minutes before this desk runs. Step 1's check (data/bulletin.json already has today's date and this slot) will normally be true: then STOP at once, with no other reading. Only make the bulletin yourself if the GitHub one is missing.
+
 # The Seax audio bulletin desk (07:00, 12:30, 17:00 and 23:00 UK time, every day)
 
 HOUSE STYLE (owner, 23 Nov 2026): read ops/style.md at the start of every run and write every word readers see to it. It wins over older rules in this file on how to write (length, insight, sources, sentences, attribution, dates, quotes), never over the legal, copyright or accuracy rules.

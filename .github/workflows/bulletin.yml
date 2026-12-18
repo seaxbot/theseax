@@ -1,0 +1,40 @@
+name: Audio bulletin (template, no Claude usage)
+# Owner, 18 Dec 2026: lean use of usage. Writes the bulletin script from edition.json (tools/bulletin_auto.py) and
+# voices it (tools/bulletin.py). The Claude bulletin desks still run 15 minutes later as a backstop: they stop at once
+# when data/bulletin.json already has this slot. Times are UTC (UK winter time).
+on:
+  workflow_dispatch:
+    inputs:
+      slot: { description: "am, mid, pm or night", default: "am" }
+  schedule:
+    - cron: "44 6 * * *"      # morning, 06:44
+    - cron: "44 16 * * 0-5"   # evening Sun to Fri, 16:44
+    - cron: "24 18 * * 6"     # Saturday evening after the 3pm scores, 18:24
+permissions:
+  contents: write
+concurrency: bulletin
+jobs:
+  bulletin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/seax-tts
+          key: seax-tts-kokoro-v1
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q kokoro-onnx soundfile
+      - run: |
+          H=$(TZ=Europe/London date +%H)
+          SLOT="${{ github.event.inputs.slot }}"
+          if [ -z "$SLOT" ]; then if [ "$H" -lt 11 ]; then SLOT=am; else SLOT=pm; fi; fi
+          python3 -c "import json,sys,datetime;d=json.load(open('data/bulletin.json'));t=datetime.datetime.now(__import__('zoneinfo').ZoneInfo('Europe/London')).strftime('%Y-%m-%d');sys.exit(1 if (d.get('date')==t and d.get('slot')=='$SLOT') else 0)" || { echo "already made"; exit 0; }
+          python3 tools/bulletin_auto.py --slot $SLOT --out /tmp/bulletin.txt > /tmp/auto.log
+          IDS=$(grep '^STORIES ' /tmp/auto.log | cut -d' ' -f2)
+          python3 tools/bulletin.py --script /tmp/bulletin.txt --slot $SLOT --stories "$IDS"
+          git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
+          git add -A audio data/bulletin.json data/podcast.json podcast.xml 2>/dev/null || true
+          git commit -qm "Audio bulletin $SLOT (template)" && (git push -q || (git pull -q --rebase && git push -q))
