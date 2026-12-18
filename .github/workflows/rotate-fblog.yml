@@ -1,0 +1,20 @@
+name: Rotate Facebook groups log (daily)
+# Owner, 18 Dec 2026: lean use of usage. Keeps data/fb-group-log.json to the last 4 days so desks read less.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+permissions:
+  contents: write
+concurrency: rotate-fblog
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          python3 tools/rotate_fblog.py
+          git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
+          git add data/fb-group-log.json data/fb-group-log-archive.json
+          git diff --cached --quiet || (git commit -qm "Rotate Facebook groups log" && (git push -q || (git pull -q --rebase && git push -q)))
