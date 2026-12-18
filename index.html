@@ -1245,8 +1245,8 @@ table.tf{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numer
 .mh-moon::after{content:"";position:absolute;left:58%;top:30%;width:7px;height:7px;border-radius:50%;background:rgba(160,150,120,.25)}
 @media (max-width:860px){.mh-moon{left:auto;right:14px;top:8px;width:28px;height:28px}}
 .masthead .skyline{position:relative;z-index:1}
-.skyline.inl{display:flex;justify-content:center;align-items:flex-end;overflow:hidden;background-image:none!important}
-.skyline.inl svg{height:100%;width:auto;display:block;flex:none}
+.skyline.inl{display:flex;justify-content:center;align-items:flex-end;overflow:visible;background-image:none!important}
+.skyline.inl svg{height:100%;width:auto;display:block;flex:none;overflow:visible} /* overflow visible: the glow round the fairy-light stars on the poles was chopped flat at the top of the picture (owner screenshot, 18 Dec 2026) */
 .skyline svg [fill="#0e1b30"]{transition:fill 1.2s}
 .skyline svg circle[fill="#f2b84b"],.skyline svg circle[fill="#f4cf95"]{transition:fill 1.2s,opacity 1.2s,transform 1.6s ease;transform-box:fill-box;transform-origin:center}
 .sky-dawn .mh-sky.dawn,.sky-dusk .mh-sky.dusk,.sky-night .mh-sky.night{opacity:1}
