@@ -14540,6 +14540,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); last direct Liverpool Street to Southend Victoria train 21.50 Christmas Eve (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; Published list: live"
+  },
+  {
+   "g": "langdon-hills-official-group-5388",
+   "s": "christmas-services",
+   "t": 1797574253000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Basildon 25 Dec bins to Tue 29 Dec (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; 'submitted to group admins', in Pending list"
   }
  ],
  "joins": [
