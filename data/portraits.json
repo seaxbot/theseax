@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "southend-coastguard-historic-ordnance-foreshore-eod-removed-18-december"
+  ],
+  "name": "The suspected ordnance on the foreshore",
+  "label": "Picture",
+  "wide": "/img/people/southend-coastguard-historic-ordnance-foreshore-eod-removed-18-december-wide.jpg",
+  "og": "/img/people/southend-coastguard-historic-ordnance-foreshore-eod-removed-18-december-og.jpg",
+  "creator": "HM Coastguard Southend",
+  "provider": "HM Coastguard Southend",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "inbox desk 18 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
+  "ids": [
    "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree"
   ],
   "match": "(?i)\\b(operation )?vanguard\\b",
