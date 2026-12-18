@@ -7,7 +7,6 @@
   "notMatch": "(?i)\\b(protest\\w*|rally|demonstrat\\w*|charged|court|jailed|died|death|injur\\w*|assault\\w*)\\b",
   "name": "Security patrol",
   "label": "",
-  "plainCaption": "Security patrol. Library image, not the scene of this story.",
   "wide": "/img/people/operation-vanguard-security-patrol-wide.jpg",
   "og": "/img/people/operation-vanguard-security-patrol-og.jpg",
   "creator": "",
@@ -15,7 +14,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner 18 Dec 2026 17:34: 'Vanguard needs the vanguard guards pic' (owner's security patrol photo, 22 Nov rule) for Operation Vanguard stories, protests excepted"
+  "addedBy": "owner 18 Dec 2026 17:34: 'Vanguard needs the vanguard guards pic' (owner's security patrol photo, 22 Nov rule) for Operation Vanguard stories, protests excepted | 17:47 owner: no caption, no credit",
+  "noCaption": true
  },
  {
   "ids": [
