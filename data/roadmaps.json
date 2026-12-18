@@ -584,6 +584,17 @@
   "town": "Chelmsford",
   "w": 1200
  },
+ "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-18T08:02:45Z",
+  "road": "Kings Road",
+  "sig": "[[\"Kings Road\"], \"Chelmsford\", null]",
+  "src": "/img/maps/chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance.svg",
+  "town": "Chelmsford",
+  "w": 1200
+ },
  "chelmsford-local-plan-hearings-finish-inspectors-report-next": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
