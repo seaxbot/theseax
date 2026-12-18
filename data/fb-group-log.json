@@ -14660,6 +14660,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Basildon Wed 30 Dec bins to Sat 2 Jan (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; in Pending list"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "christmas-services",
+   "t": 1797577454000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 07:02 run 18 Dec; Christmas services guide (owner push); Linford recycling centre closed 24, 25, 26 Dec, usual Mon 28 Dec (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #thurrock; legal check x3; Published list: live"
   }
  ],
  "joins": [
