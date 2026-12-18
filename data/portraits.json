@@ -1,6 +1,24 @@
 [
  {
   "ids": [
+   "southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw"
+  ],
+  "name": "Essex mayor",
+  "label": "Illustration",
+  "match": "(?i)(\\b(greater )?essex\\b[^.]{0,40}\\bmayor(al)?\\b|\\bmayor(al)?\\b[^.]{0,30}\\b(greater )?essex\\b|\\bmayoral strategic authority\\b|\\bdevolution\\b[^.]{0,30}\\bessex\\b)",
+  "notMatch": "(?i)(mayor'?s award|former mayor|town mayor|deputy mayor|lord mayor|mayor of (southend|colchester|chelmsford|basildon|harlow|maldon|brentwood|castle point|thurrock|rochford|braintree|tendring|epping|uttlesford|witham|halstead|clacton|saffron walden)|mayor'?s (charity|ball|appeal|christmas))",
+  "wide": "/img/people/essex-mayor-chain-wide.jpg",
+  "og": "/img/people/essex-mayor-chain-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 18 Dec 2026 01:04: 'Use this pic for the Essex mayor story and stories' (owner's AI image of a mayoral chain on a cushion; replaces the Greater Essex map). Applies to every Essex / Greater Essex mayor and devolution story, not town mayors.",
+  "plainCaption": "Illustration"
+ },
+ {
+  "ids": [
    "thurrock-dartford-crossing-tunnel-closures-weekend-19-20-december-christmas-pause"
   ],
   "name": "Picture supplied by National Highways",
@@ -3564,22 +3582,6 @@
   "licenseUrl": "",
   "source": "https://www.itv.com/news/granada/2026-12-17/fraudster-jailed-after-murdering-friend-and-keeping-her-in-his-freezer",
   "addedBy": "owner, 17 Dec 2026 17:53: use the widely distributed family picture of Delia (released through Merseyside Police/PA)"
- },
- {
-  "ids": [
-   "southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw"
-  ],
-  "name": "The Greater Essex area: Essex County Council's 12 districts, with Southend and Thurrock",
-  "label": "Map",
-  "plainCaption": "Map: the proposed Greater Essex mayoral area covers Essex, Southend and Thurrock. The Seax",
-  "wide": "/img/people/greater-essex-mayor-area-map-wide.jpg",
-  "og": "/img/people/greater-essex-mayor-area-map-og.jpg",
-  "creator": "The Seax",
-  "provider": "The Seax",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
-  "addedBy": "owner, 18 Dec 2026 00:59: 'Make Essex mayor top story from 5.50am - show Essex map' (drawn by The Seax from the site's district map)"
  },
  {
   "ids": [
