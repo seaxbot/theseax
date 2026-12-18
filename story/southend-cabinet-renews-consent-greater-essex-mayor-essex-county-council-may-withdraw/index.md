@@ -1,8 +1,8 @@
-# Essex mayor plan hangs on county council vote after Southend says yes
+# Essex will get an elected mayor as county council confirms its backing
 
-**Southend has backed plans for a mayor for Essex. But the deal needs all three councils, and Essex County Council could pull out on Friday.**
+**Essex County Council has stuck with the plan after doubts it would pull out. Parliament is expected to start work on it in January.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Thursday 17 December 2026, 23:44 (UK time). Updated: Friday 18 December 2026, 01:17. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Thursday 17 December 2026, 23:44 (UK time). Section: News. Topic: Politics.
 
 ## Key points
 
@@ -12,11 +12,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
-Plans for an elected mayor covering the whole of Essex could fall apart this week.
+An elected mayor for the whole of Essex is going ahead after Essex County Council confirmed its backing on Friday 18 December.
 
-Southend City Council said yes to the plan on Thursday 17 December. But the deal only works if all three councils involved agree: Southend, Thurrock and Essex County Council.
+There had been doubts that the county would pull out. Instead its cabinet said it would give consent to the new body, although it raised serious concerns about separate plans to reorganise Essex's councils.
 
-Essex County Council has already said yes once, in October. Now its cabinet is due to look again on Friday 18 December, and could withdraw its backing, Your Harlow reports.
+The government is expected to start the process in Parliament in January 2027, the county council said. The full statement by its leader, Councillor Peter Harris, is on the council's website.
+
+Southend City Council said yes to the plan on Thursday 17 December. The deal needed all three councils involved to agree: Southend, Thurrock and Essex County Council.
 
 ## What is the plan?
 
@@ -28,19 +30,13 @@ The deal is worth £41.5m a year for 30 years, according to Southend's draft min
 
 Everyday services would not move to the mayor. Southend's leader said bins, potholes and school admissions would stay with local councils.
 
-## Why it could fall
-
-Southend's draft minutes say the deal cannot go to Parliament unless all three councils agree. If Essex County Council pulls out, the plan cannot go ahead in its current form.
-
-Essex County Council is run by Reform UK, led by Councillor Peter Harris. The Seax has not been able to find any comment from him on whether the county will withdraw.
-
 ## What Southend's leader said
 
 Southend council leader Daniel Cowan called his council's decision "the biggest step forward in this city's devolution journey in the best part of a decade".
 
 He said the county's leader had pressed him for weeks to get the decision made before Christmas. "I find this sudden change of position quite extraordinary," he said.
 
-He said he had written to Mr Harris offering to meet before the county's cabinet sits on Friday.
+He said he had written to Mr Harris offering to meet before the county's cabinet met on Friday.
 
 Mr Cowan said the deal would give Southend a stronger say over roads outside the city, such as the Fairglen junction where the A127 meets the A130.
 
@@ -60,13 +56,13 @@ Councillor Matt Dent, a member of Southend's cabinet, said he was still wary of 
 
 ## What happens next
 
-If all three councils agree, the plan goes to Parliament. MPs and peers can approve or reject it, but cannot change it. That could take up to eight sitting weeks, and the new body would be expected to start in early 2027.
-
-If Essex County Council withdraws on Friday, the plan stalls. The Seax will report the county's decision.
+The plan now goes to Parliament. MPs and peers can approve or reject it, but cannot change it. That could take up to eight sitting weeks, and the new body would be expected to start in early 2027.
 
 ## Sources
 
-- [Southend-on-Sea City Council](https://southend.public-i.tv/core/portal/webcast_interactive/1152520)
+- [Essex County Council](https://www.essex.gov.uk/news/2026/cabinet-confirms-consent-mayoral-strategic-authority-0)
+- [Essex County Council: leader's statement, 18 December 2026 (PDF)](https://cms.essex.gov.uk/sites/default/files/2026-12/ECC%20Leader%20Speech%20-%20Cabinet%2018%20December%202026.pdf)
+- [Southend-on-Sea City Council cabinet webcast, 17 December 2026](https://southend.public-i.tv/core/portal/webcast_interactive/1152520)
 - [Cabinet agenda and draft minutes, 17 December 2026](https://democracy.southend.gov.uk/ieListDocuments.aspx?CId=130&MId=5194&Ver=4)
 - [Essex County Council: consent given, 19 October 2026](https://www.essex.gov.uk/news/2026/essex-gives-formal-consent-creation-mayoral-strategic-authority)
 - [Your Harlow: county cabinet to consider revoking consent](https://www.yourharlow.com/2026/12/15/reform-run-essex-county-council-putting-future-of-devolution-at-risk-say-labour/)
