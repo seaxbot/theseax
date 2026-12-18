@@ -1,0 +1,23 @@
+name: Fresh morning lead (05:55 daily, free)
+# Owner, 18 Dec 2026 22:28: "Make a fresh lead based on what we have on site at 0555 every day". UTC = UK in winter;
+# in summer time (BST) this runs at 06:55 UK unless the cron is moved to 4:55.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "55 5 * * *"
+    - cron: "8 6 * * *"
+permissions:
+  contents: write
+concurrency: morning-lead
+jobs:
+  lead:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
+          python3 -c "import json,sys,datetime as d;l=json.load(open('edition.json')).get('lead',{});s=l.get('since','');sys.exit(1 if s[:10]==d.datetime.utcnow().strftime('%Y-%m-%d') and s[11:13] in ('05','06') else 0)" || { echo "fresh lead already set this morning"; exit 0; }
+          python3 tools/morninglead.py || true
