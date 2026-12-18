@@ -1,3 +1,5 @@
+# OWNER RULE (Fri 18 Dec 2026, 01:05): NEVER CAPTION A PICTURE "ILLUSTRATION". Owner: "Don't say illustration on any caption or indeed any pic credit - leave blank". For the owner's own pictures and any picture without a required credit, set "noCaption": true and leave "label" empty in data/portraits.json (no "Illustration", "Mock-up" or similar label, and no credit). Pictures whose licence requires a credit (Wikimedia Commons, Geograph, Flickr CC BY) keep that credit.
+
 # The Seax house style: write like a person, report like a newsroom
 
 Owner's rule, 23 November 2026: "the writing sometimes feels a bit mechanical and not human ... style is so important

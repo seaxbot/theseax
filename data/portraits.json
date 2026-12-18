@@ -438,7 +438,7 @@
   ],
   "match": "(?!x)x",
   "name": "Illustration: a warm home and an electric car on charge",
-  "label": "Illustration",
+  "label": "",
   "wide": "/img/people/essex-green-schemes-warm-homes-ev-illustration-wide.jpg",
   "og": "/img/people/essex-green-schemes-warm-homes-ev-illustration-og.jpg",
   "creator": "The Seax",
@@ -446,7 +446,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 16 Dec 2026 07:27 (\"For green homes Braintree story use\")"
+  "addedBy": "owner, 16 Dec 2026 07:27 (\"For green homes Braintree story use\")",
+  "noCaption": true
  },
  {
   "ids": [
@@ -487,7 +488,7 @@
   ],
   "match": "(?!x)x",
   "name": "Illustration: a calendar deadline and £2m",
-  "label": "Illustration",
+  "label": "",
   "wide": "/img/people/thurrock-s106-2m-deadline-illustration-wide.jpg",
   "og": "/img/people/thurrock-s106-2m-deadline-illustration-og.jpg",
   "creator": "The Seax",
@@ -495,7 +496,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 16 Dec 2026 07:22 (\"Use this pic for that story\")"
+  "addedBy": "owner, 16 Dec 2026 07:22 (\"Use this pic for that story\")",
+  "noCaption": true
  },
  {
   "ids": [
@@ -1132,7 +1134,7 @@
   ],
   "match": "(?!x)x",
   "name": "Illustration: a council officer reads a long complaint written with AI",
-  "label": "Illustration",
+  "label": "",
   "wide": "/img/people/ai-complaints-illustration-wide.jpg",
   "og": "/img/people/ai-complaints-illustration-og.jpg",
   "creator": "The Seax",
@@ -1140,7 +1142,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 12 Dec 2026 08:41 (\"use this pic\") for the Colchester AI complaints story"
+  "addedBy": "owner, 12 Dec 2026 08:41 (\"use this pic\") for the Colchester AI complaints story",
+  "noCaption": true
  },
  {
   "ids": [
@@ -3015,7 +3018,7 @@
    "essex-nhs-online-gp-consultations-204-surgeries-procurement"
   ],
   "name": "A patient on a video call with a nurse at home",
-  "label": "Illustration",
+  "label": "",
   "wide": "/img/people/online-gp-consultation-wide.jpg",
   "og": "/img/people/online-gp-consultation-og.jpg",
   "creator": "The Seax",
@@ -3023,7 +3026,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 20 Nov 2026 (NHS Essex online consultations story)"
+  "addedBy": "owner, 20 Nov 2026 (NHS Essex online consultations story)",
+  "noCaption": true
  },
  {
   "ids": [
@@ -3107,7 +3111,7 @@
    "loughton-nscale-ai-data-centre-deadline-no-power-microsoft-gone"
   ],
   "name": "A cartoon of an engineer working among server racks in a data centre",
-  "label": "Illustration",
+  "label": "",
   "wide": "/img/people/nscale-loughton-illustration-wide.jpg",
   "og": "/img/people/nscale-loughton-illustration-og.jpg",
   "creator": "",
@@ -3115,7 +3119,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 18 Nov 2026 (owner's own illustration for the Loughton Nscale data centre feature only, because it is a feature and he wanted something more fun; every other data centre story keeps the server racks photo)"
+  "addedBy": "owner, 18 Nov 2026 (owner's own illustration for the Loughton Nscale data centre feature only, because it is a feature and he wanted something more fun; every other data centre story keeps the server racks photo)",
+  "noCaption": true
  },
  {
   "ids": [
@@ -3421,7 +3426,7 @@
  {
   "match": "^Frost|\\bfrosty?\\b|^Frosty",
   "name": "Frosty morning",
-  "label": "Illustration",
+  "label": "",
   "wide": "/img/people/frost-morning-wide.jpg",
   "og": "/img/people/frost-morning-og.jpg",
   "creator": "The Seax",
@@ -3436,7 +3441,8 @@
     "og": "/img/people/frost-scraper-og.jpg",
     "name": "Scraping a frosty windscreen"
    }
-  ]
+  ],
+  "noCaption": true
  },
  {
   "match": "\\bRSPCA\\b",
@@ -3483,7 +3489,7 @@
  {
   "match": "\\b[Ss]afer?[ -][Ss]leep\\w*\\b",
   "name": "Safe sleep for babies",
-  "label": "Illustration",
+  "label": "",
   "wide": "/img/people/safersleep-wide.jpg",
   "og": "/img/people/safersleep-og.jpg",
   "creator": "The Seax",
@@ -3491,7 +3497,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 12 Nov 2026 (safer sleep stories; shows the NHS safe sleep position)"
+  "addedBy": "owner, 12 Nov 2026 (safer sleep stories; shows the NHS safe sleep position)",
+  "noCaption": true
  },
  {
   "match": "[Mm]en['’]s mental health",
@@ -6636,7 +6643,7 @@
   ],
   "match": "(?!x)x",
   "name": "Rochford's climate emergency vote",
-  "label": "Illustration",
+  "label": "",
   "wide": "/img/people/rochford-climate-emergency-vote-illustration-wide.jpg",
   "og": "/img/people/rochford-climate-emergency-vote-illustration-og.jpg",
   "creator": "",
@@ -6644,7 +6651,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 17 Dec 2026 07:24"
+  "addedBy": "owner, 17 Dec 2026 07:24",
+  "noCaption": true
  },
  {
   "ids": [
