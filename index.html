@@ -1240,9 +1240,9 @@ table.tf{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numer
 .mh-stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:mhTw 3.5s ease-in-out infinite}
 .mh-stars i.b{width:3px;height:3px;box-shadow:0 0 6px rgba(255,255,255,.8)}
 @keyframes mhTw{0%,100%{opacity:.25}50%{opacity:1}}
-.mh-moon{position:absolute;left:76.5%;top:8px;width:34px;height:34px;border-radius:50%;opacity:0;transition:opacity 1.5s ease;pointer-events:none;
-  background:radial-gradient(circle at 38% 38%,#fffdf3 0%,#f2ecd6 55%,#d9d1b4 100%);box-shadow:0 0 30px 8px rgba(255,248,220,.25),0 0 90px 30px rgba(170,190,255,.12)}
-.mh-moon::after{content:"";position:absolute;left:58%;top:30%;width:7px;height:7px;border-radius:50%;background:rgba(160,150,120,.25)}
+.mh-moon{position:absolute;left:76.5%;top:8px;width:34px;height:34px;opacity:0;transition:opacity 1.5s ease;pointer-events:none}
+.mh-moon svg{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 0 10px rgba(255,248,220,.35)) drop-shadow(0 0 28px rgba(170,190,255,.18))}
+.mh-moon.down{display:none} /* real moon phase and position over Chelmsford (owner, 18 Dec 2026): hidden when the moon is below the horizon or new */
 @media (max-width:860px){.mh-moon{left:auto;right:14px;top:8px;width:28px;height:28px}}
 .masthead .skyline{position:relative;z-index:1}
 .skyline.inl{display:flex;justify-content:center;align-items:flex-end;overflow:visible;background-image:none!important}
@@ -1251,7 +1251,7 @@ table.tf{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numer
 .skyline svg circle[fill="#f2b84b"],.skyline svg circle[fill="#f4cf95"]{transition:fill 1.2s,opacity 1.2s,transform 1.6s ease;transform-box:fill-box;transform-origin:center}
 .sky-dawn .mh-sky.dawn,.sky-dusk .mh-sky.dusk,.sky-night .mh-sky.night{opacity:1}
 .sky-night .mh-stars{opacity:1}.sky-dusk .mh-stars{opacity:.35}.sky-dawn .mh-stars{opacity:.15}
-.sky-night .mh-moon{opacity:1}
+.sky-night .mh-moon{opacity:1}.sky-dusk .mh-moon,.sky-dawn .mh-moon{opacity:.85}
 .sky-dawn .brand h1,.sky-dusk .brand h1,.sky-night .brand h1{color:#f7f1e3;text-shadow:0 2px 18px rgba(0,0,0,.35)}
 .sky-dawn .brand h1 em,.sky-dusk .brand h1 em,.sky-night .brand h1 em{color:#ff4d64}
 .sky-dawn .brand .tag,.sky-dusk .brand .tag,.sky-night .brand .tag{color:#ecc56c}
@@ -1373,7 +1373,20 @@ function inline(){if(done)return;done=true;var m=/url\(["']?([^"')]+)["']?\)/.ex
 function addStars(){if(stars)return;stars=true;var b=document.getElementById('mhStars'),s=7,h='';function r(){s=(s*9301+49297)%233280;return s/233280}for(var i=0;i<110;i++)h+='<i'+(r()>.85?' class="b"':'')+' style="left:'+(r()*100).toFixed(1)+'%;top:'+(3+r()*64).toFixed(1)+'%;animation-delay:'+(r()*3.5).toFixed(2)+'s;animation-duration:'+(2.5+r()*3).toFixed(2)+'s"></i>';b.innerHTML=h}
 var TC={day:null,dawn:'#27315a',dusk:'#141c3f',night:'#050b1c'},tm=document.querySelector('meta[name="theme-color"]'),tc0=tm?tm.getAttribute('content'):'';
 /* iPhone: Safari tints the strip above the page from theme-color and shows the html background when the page is pulled down; match both to the sky so the stars do not stop dead at the top (owner, 17 Dec 2026) */
-function apply(){var m=mode();mh.classList.remove('sky-day','sky-dawn','sky-dusk','sky-night');mh.classList.add('sky-'+m);if(m!=='day'){addStars();inline()}if(tm)tm.setAttribute('content',TC[m]||tc0);document.documentElement.style.backgroundColor=TC[m]||''}
+/* Moon: real phase and altitude over Chelmsford (SunCalc formulas). Lit side as seen from Essex: waxing on the right. */
+function moon(){var d=Date.now()/864e5-0.5+2440588-2451545,e=23.4397*R,ra=function(l,b){return Math.atan2(Math.sin(l)*Math.cos(e)-Math.tan(b)*Math.sin(e),Math.cos(l))},de=function(l,b){return Math.asin(Math.sin(b)*Math.cos(e)+Math.cos(b)*Math.sin(e)*Math.sin(l))};
+var L=R*(218.316+13.176396*d),M=R*(134.963+13.064993*d),F=R*(93.272+13.22935*d),l=L+R*6.289*Math.sin(M),b=R*5.128*Math.sin(F),mr=ra(l,b),md=de(l,b),dist=385001-20905*Math.cos(M);
+var H=R*(280.16+360.9856235*d)+LON*R-mr,alt=Math.asin(Math.sin(LAT*R)*Math.sin(md)+Math.cos(LAT*R)*Math.cos(md)*Math.cos(H))/R;
+var SM=R*(357.5291+.98560028*d),SL=SM+R*(1.9148*Math.sin(SM)+.02*Math.sin(2*SM)+.0003*Math.sin(3*SM))+R*102.9372+Math.PI,sr=ra(SL,0),sd=de(SL,0),sdist=149598000;
+var ph=Math.acos(Math.sin(sd)*Math.sin(md)+Math.cos(sd)*Math.cos(md)*Math.cos(sr-mr)),inc=Math.atan2(sdist*Math.sin(ph),dist-sdist*Math.cos(ph)),ang=Math.atan2(Math.cos(sd)*Math.sin(sr-mr),Math.sin(sd)*Math.cos(md)-Math.cos(sd)*Math.sin(md)*Math.cos(sr-mr));
+return{alt:alt,frac:(1+Math.cos(inc))/2,phase:.5+.5*inc*(ang<0?-1:1)/Math.PI}}
+function drawMoon(){var el=mh.querySelector('.mh-moon');if(!el)return;var q=(location.search.match(/[?&]moon=([0-9.]+)/)||[])[1],m=moon(),p=q!=null?parseFloat(q)%1:m.phase,fr=q!=null?(1-Math.cos(2*Math.PI*p))/2:m.frac;
+el.classList.toggle('down',q==null&&(m.alt<0||fr<.03));if(el.classList.contains('down'))return;
+var r=16,k=Math.cos(2*Math.PI*p),rx=Math.abs(k)*r,wax=p<.5,lit;
+if(wax)lit='M0 -16A16 16 0 0 1 0 16A'+rx.toFixed(2)+' 16 0 0 '+(k>0?0:1)+' 0 -16Z';else lit='M0 -16A16 16 0 0 0 0 16A'+rx.toFixed(2)+' 16 0 0 '+(k>0?1:0)+' 0 -16Z';
+el.innerHTML='<svg viewBox="-17 -17 34 34" aria-hidden="true"><defs><radialGradient id="mhMg" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#fffdf3"/><stop offset=".6" stop-color="#f2ecd6"/><stop offset="1" stop-color="#d4cbab"/></radialGradient></defs><circle r="16" fill="#1c2340" opacity=".55"/>'+(fr>.97?'<circle r="16" fill="url(#mhMg)"/>':'<path d="'+lit+'" fill="url(#mhMg)"/>')+'<circle cx="4" cy="-4" r="2.6" fill="#a99f7e" opacity=".22"/><circle cx="-5" cy="5" r="1.8" fill="#a99f7e" opacity=".18"/></svg>';
+el.setAttribute('title',(q!=null?'Preview moon':'The moon tonight')+': '+Math.round(fr*100)+'% lit')}
+function apply(){var m=mode();if(m!=='day')drawMoon();mh.classList.remove('sky-day','sky-dawn','sky-dusk','sky-night');mh.classList.add('sky-'+m);if(m!=='day'){addStars();inline()}if(tm)tm.setAttribute('content',TC[m]||tc0);document.documentElement.style.backgroundColor=TC[m]||''}
 apply();setInterval(apply,300000)}catch(e){}})();</script>
 </header>
 
