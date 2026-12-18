@@ -3566,6 +3566,22 @@
   "addedBy": "owner, 17 Dec 2026 17:53: use the widely distributed family picture of Delia (released through Merseyside Police/PA)"
  },
  {
+  "ids": [
+   "southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw"
+  ],
+  "name": "The Greater Essex area: Essex County Council's 12 districts, with Southend and Thurrock",
+  "label": "Map",
+  "plainCaption": "Map: the proposed Greater Essex mayoral area covers Essex, Southend and Thurrock. The Seax",
+  "wide": "/img/people/greater-essex-mayor-area-map-wide.jpg",
+  "og": "/img/people/greater-essex-mayor-area-map-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 18 Dec 2026 00:59: 'Make Essex mayor top story from 5.50am - show Essex map' (drawn by The Seax from the site's district map)"
+ },
+ {
   "match": "\\b([Ii]nquests?|[Cc]oroners?)\\b|[Cc]oroner['’]s\\b|\\b[Pp]revention of future deaths\\b",
   "name": "HM Coroner's Service",
   "label": "Logo",
