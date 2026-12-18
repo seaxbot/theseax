@@ -1,4 +1,4 @@
-# Southend bomb disposal team removes suspected old shell from foreshore
+# Southend bomb disposal team removes suspected old ordnance from foreshore
 
 **Coastguards were called to the rusty object on Friday afternoon. Experts could not tell at the scene whether it still held explosives.**
 
