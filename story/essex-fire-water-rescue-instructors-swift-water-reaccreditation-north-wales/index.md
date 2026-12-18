@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 Essex County Fire and Rescue Service's water rescue instructors have been to North Wales this week to renew their specialist qualifications.
 
-The instructors completed their swift water rescue reaccreditation and their instructor assessments, the fire service said on Thursday 17 December.
+On Thursday 17 December the fire service said they had passed both their swift water rescue tests and their instructor assessments.
 
 Pictures shared by the service show the team in fast-flowing white water beneath footbridges and among rocks, practising how to reach and move people caught in a strong current.
 
@@ -22,7 +22,7 @@ Pictures shared by the service show the team in fast-flowing white water beneath
 
 The service says the skills are vital for rescuing people caught in fast-flowing water and for responding to flooding, helping firefighters keep communities safe.
 
-The instructors pass what they learn on to crews across Essex. "Regular training means our crews are ready to respond when every second counts," the service said.
+Back home, the instructors pass what they learn on to crews across Essex. "Regular training means our crews are ready to respond when every second counts," the service said.
 
 ## Sources
 

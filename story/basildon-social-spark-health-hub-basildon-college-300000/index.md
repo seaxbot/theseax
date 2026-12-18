@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bas
 
 ## The story
 
-Work has started on a £300,000 hub at Basildon College where residents will be able to take part in health research and help find ways to tackle the town's health problems.
+Work has started on a £300,000 hub at Basildon College. Residents will be able to take part in health research there and help tackle the town's health problems.
 
 The Social Spark hub is led by Mid and South Essex NHS Foundation Trust, which runs Basildon, Southend and Broomfield hospitals. It is part of the trust's work on health inequalities, the gap in health between better-off and poorer communities.
 
@@ -30,7 +30,7 @@ Kevin Garrod, who leads the trust's Anchor Programme, said: "We know that not ev
 
 ## Partners
 
-Denise Brown, group chief executive of South Essex Colleges Group, said having the space in the heart of the community would bring people together and help turn good ideas into practical projects.
+Denise Brown, group chief executive of South Essex Colleges Group, said having the space in the community would bring people together and help turn good ideas into practical projects.
 
 Cllr Terri Sargent, Basildon Council's cabinet member for health and inclusion, said: "Good health starts in our communities, not just in clinics and hospitals."
 

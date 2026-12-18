@@ -1,6 +1,6 @@
 # Tillingham asylum house: two people move in without notice to council
 
-**Maldon District Council says the Home Office did not tell it before two people moved into the Tillingham property on Monday.**
+**Maldon District Council says the Home Office did not tell it directly before the property was occupied on Monday.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Tillingham, Essex, England. Published: Thursday 17 December 2026, 10:44 (UK time). Section: News. Topic: Politics.
 
@@ -14,13 +14,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Til
 
 Two people have moved into the Tillingham house the Home Office approved for asylum accommodation, Maldon District Council has said.
 
-In a statement on Thursday 17 December, the council said it was told on Monday 14 December that the two had moved in. It said the Home Office did not contact it directly before the property was occupied.
+In a statement on Thursday 17 December, the council said it was told on the Monday of that week that the two had moved in. It said the Home Office did not contact it directly before the property was occupied.
 
 Councils normally receive this information through a Home Office online portal. Maldon District Council says it is working to get access so it can keep track of such arrangements in good time.
 
 ## Inspection and licence
 
-Council officers visited the property on Tuesday 15 December as part of their work on a licence application for it to be a house in multiple occupation (HMO).
+Council officers visited the property the next day as part of their work on a licence application for it to be a house in multiple occupation (HMO).
 
 That application has not been decided and is still being looked into. The council said two independent people sharing a home does not count as an HMO, so no licence is needed at the moment. A mandatory licence would be needed if five or more people from more than one household lived there.
 
@@ -28,7 +28,7 @@ Officers will carry out further inspections as part of the licence application.
 
 ## No other homes planned
 
-Council officers and the council leader met the Home Office on Wednesday 16 December. The council said it was told at that meeting that Clearsprings Ready Homes, the Home Office's accommodation provider, is not currently looking for any other accommodation in the Maldon district.
+Council officers and the council leader met the Home Office on the Wednesday. The council said it was told at that meeting that Clearsprings Ready Homes, the Home Office's accommodation provider, is not currently looking for any other accommodation in the Maldon district.
 
 The council said it still has concerns about whether Tillingham is a suitable place for asylum accommodation, because of its limited local services and public transport. It said it had raised those concerns with the Home Office before and repeated them at the meeting.
 

@@ -28,7 +28,7 @@ The plans include electric cremators and energy-efficient technology to cut emis
 
 The council held a pre-planning consultation earlier this year with nearby residents, funeral directors and bereavement professionals, and says the final plans take that feedback into account.
 
-Cllr Rose Moore is the council's cabinet member for a Greener Chelmsford. She said: "Our aim is to provide high-quality, sustainable bereavement services that continue to support local families, while ensuring a new facility sits sensitively within its environment and remains fit for purpose for many years to come."
+Cllr Rose Moore is the council's cabinet member for a Greener Chelmsford. She said: "Our aim is to provide high-quality, sustainable bereavement services that continue to support local families, while ensuring a new facility sits sensitively within its environment."
 
 ## What happens next
 

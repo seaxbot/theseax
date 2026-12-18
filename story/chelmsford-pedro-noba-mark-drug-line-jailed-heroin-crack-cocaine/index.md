@@ -16,7 +16,7 @@ A Chelmsford drug dealer who went back to selling heroin and crack cocaine after
 
 Pedro Noba, 25, was arrested when officers from Operation Raptor, Essex Police's specialist drugs team, forced their way into his Chelmsford home in an early-morning raid on Thursday 5 March.
 
-Detectives had linked him to the 'Mark' drug line, which supplied crack cocaine and heroin in the Chelmsford area. Officers found him in a bedroom, and a large bundle of wraps of crack cocaine and heroin was found at the top of the stairs.
+Detectives had linked him to the 'Mark' drug line, which supplied crack cocaine and heroin in the Chelmsford area. Officers found him in a bedroom. A large bundle of wraps of crack cocaine and heroin was found at the top of the stairs.
 
 They also seized the phone used to run the 'Mark' line, designer clothing and hundreds of pounds in cash.
 
@@ -30,7 +30,7 @@ He had already served two years in a young offender institution after a separate
 
 ## A week of raids
 
-The raid on his home was part of a week of action in March against county lines gangs and Class A drug networks across Essex. Raptor officers made 24 arrests that week and seized 1.5kg of cocaine, 50g of crack cocaine and heroin, and more than £108,000 in suspected criminal cash, along with high-value clothing and vehicles.
+The raid on his home was part of a week of action in March against county lines gangs and Class A drug networks across Essex. Raptor officers made 24 arrests that week. They seized 1.5kg of cocaine, 50g of crack cocaine and heroin, and more than £108,000 in suspected criminal cash. High-value clothing and vehicles were also taken.
 
 An Operation Raptor spokesperson said: "Noba had already served time for similar offending, but chose to return to dealing Class A drugs. He now faces another lengthy period behind bars."
 

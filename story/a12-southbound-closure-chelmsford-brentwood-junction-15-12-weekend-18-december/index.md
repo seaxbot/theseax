@@ -1,13 +1,13 @@
-# A12 southbound to shut between Chelmsford and Brentwood from tonight
+# A12 southbound to shut between Chelmsford and Brentwood from Friday night
 
-**The London-bound road is due to close on Friday night for rebuilding work. Check before you drive on Saturday too.**
+**The London-bound road is due to close at 9pm for rebuilding work. Check before you drive on Saturday too.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Margaretting, Ingatestone, Essex, England. Published: Friday 18 December 2026, 06:20 (UK time). Section: News. Topic: Transport.
 
 ## Key points
 
-- Listed from 9pm on Friday 18 December to 5am on Sunday
-- Hatfield Peverel northbound exit also shut on Friday night
+- Listed as shut until 5am on Sunday 20 December
+- Hatfield Peverel northbound exit also shut overnight
 - A signed diversion will be in place
 
 ## The story

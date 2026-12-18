@@ -22,6 +22,8 @@ In the second week alone, from 8 to 14 December, officers arrested 85 people on 
 
 On Friday 11 December, 27 drivers were arrested on suspicion of drug driving, the highest number in a single day so far in the campaign.
 
+Separately, the Safer Essex Roads Partnership said police had recorded 172 drug-driving offences in two weeks, against 58 linked to alcohol. It did not give the dates.
+
 ## Running all Christmas
 
 Roads policing officers will carry on targeting drink and drug drivers across the county throughout the Christmas period.
@@ -31,6 +33,7 @@ Roads policing officers will carry on targeting drink and drug drivers across th
 ## Sources
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/swift-justice-safer-roads-six-more-drivers-banned-in-christmas-crackdown/)
+- [Safer Essex Roads Partnership: drug-driving figures](https://saferessexroads.org/drug-driving-offences-outnumber-drink-driving-offences-in-latest-essex-enforcement-figures/)
 
 ---
 Story page: https://theseax.com/story/essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas/
