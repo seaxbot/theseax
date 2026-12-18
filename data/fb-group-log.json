@@ -14804,6 +14804,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 08:02 run 18 Dec; FIRST Seax post here, Friday 8am to 8pm adverts window; Christmas services guide (owner push); ECC recycling centres shut 1pm Christmas Eve, closed 25 and 26 Dec (xmas-services.json); no Seax post pending before; composer read The Seax; owner's illustration in preview; share ask; link #tendring; legal check x3; 'submitted to group admins for approval', in Pending list"
+  },
+  {
+   "g": "radwinter-saffron-walden-7353",
+   "s": "christmas-services",
+   "t": 1797581335330,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 08:02 run 18 Dec; Christmas services guide (owner push); Uttlesford Christmas week bins a day earlier, Tue 22 to Mon 21 Dec, Fri 25 to Thu 24 Dec (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #uttlesford; legal check x3; in Published list: live"
   }
  ],
  "joins": [
