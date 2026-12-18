@@ -15172,6 +15172,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact: Halstead Young Farmers collect real trees Sun 10 Jan (xmas-services.json); #braintree; share ask; owner's illustration in preview; none pending before, newest post not ours; composer read The Seax; legal check x3; held for admin approval"
+  },
+  {
+   "g": "billericay-discussion",
+   "s": "christmas-services",
+   "t": 1797590885000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact: buses replace Greater Anglia trains from Shenfield towards London Sun 27 Dec to Sun 3 Jan (xmas-services.json trains); #basildon; share ask; owner's illustration in preview; none pending, newest post not ours; composer read The Seax; legal check x3; in Published list 10:49"
   }
  ],
  "joins": [
