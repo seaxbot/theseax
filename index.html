@@ -1375,7 +1375,9 @@ function el(d){var n=d.getTime()/864e5+2440587.5-2451545,L=(280.46+.9856474*n)%3
 function mode(){var q=(location.search.match(/[?&]sky=(day|dawn|dusk|night)\b/)||[])[1];if(q)return q;var d=new Date(),a=el(d);if(a>=4)return'day';if(a<-6)return'night';return el(new Date(d.getTime()+6e5))>a?'dawn':'dusk'}
 function inline(){if(done)return;done=true;var m=/url\(["']?([^"')]+)["']?\)/.exec(getComputedStyle(sk).backgroundImage||'');if(!m)return;fetch(m[1]).then(function(r){return r.ok?r.text():''}).then(function(s){if(s.indexOf('<svg')<0)return;sk.innerHTML=s;sk.classList.add('inl')}).catch(function(){})}
 function addStars(){if(stars)return;stars=true;var b=document.getElementById('mhStars'),s=7,h='';function r(){s=(s*9301+49297)%233280;return s/233280}for(var i=0;i<80;i++)h+='<i'+(r()>.85?' class="b"':'')+' style="left:'+(r()*100).toFixed(1)+'%;top:'+(r()*70).toFixed(1)+'%;animation-delay:'+(r()*3.5).toFixed(2)+'s;animation-duration:'+(2.5+r()*3).toFixed(2)+'s"></i>';b.innerHTML=h}
-function apply(){var m=mode();mh.classList.remove('sky-day','sky-dawn','sky-dusk','sky-night');mh.classList.add('sky-'+m);if(m!=='day'){addStars();inline()}}
+var TC={day:null,dawn:'#27315a',dusk:'#141c3f',night:'#050b1c'},tm=document.querySelector('meta[name="theme-color"]'),tc0=tm?tm.getAttribute('content'):'';
+/* iPhone: Safari tints the strip above the page from theme-color and shows the html background when the page is pulled down; match both to the sky so the stars do not stop dead at the top (owner, 17 Dec 2026) */
+function apply(){var m=mode();mh.classList.remove('sky-day','sky-dawn','sky-dusk','sky-night');mh.classList.add('sky-'+m);if(m!=='day'){addStars();inline()}if(tm)tm.setAttribute('content',TC[m]||tc0);document.documentElement.style.backgroundColor=TC[m]||''}
 apply();setInterval(apply,300000)}catch(e){}})();</script>
 </header>
 
