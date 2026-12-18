@@ -14564,6 +14564,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); its one post today; Leigh Marshes recycling centre closed 25, 26 Dec and 1 Jan (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; Published list: live"
+  },
+  {
+   "g": "the-clacton-on-sea-community-page-0627",
+   "s": "christmas-services",
+   "t": 1797574820000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); last direct Liverpool Street to Clacton train 21.18 Christmas Eve, no trains Christmas Day (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #tendring; legal check x3; 'submitted to group admins', 1 in Pending"
   }
  ],
  "joins": [
