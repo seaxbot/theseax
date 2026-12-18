@@ -1,0 +1,27 @@
+name: Street names documents
+# One-off: two public documents quoted in the weekend street names analysis (weekend desk, 18 Dec 2026), saved as text to the branch "streetnames-docs".
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/streetnames-docs.yml"]
+permissions:
+  contents: write
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils catdoc
+          mkdir -p /tmp/d && cd /tmp/d
+          A="TheSeax-datadesk/1.0 (theseax.com)"
+          curl -sSL -A "$A" -o chelmsford.pdf "https://www.chelmsford.gov.uk/media/vd2ehxnr/street-naming-and-numbering-policy-and-guidelines.pdf" || true
+          curl -sSL -A "$A" -o gepp.pdf "https://gredos.usal.es/bitstream/handle/10366/125272/SC_EdwardGepp_EssexDialectDictionary_1920.pdf" || true
+          curl -sSL -A "$A" -o gepp.doc "https://gredos.usal.es/bitstream/handle/10366/125272/SC_EdwardGepp_EssexDialectDictionary_1920.doc?sequence=1&isAllowed=y" || true
+          for f in *.pdf; do pdftotext -layout $f || true; done
+          catdoc -d utf-8 gepp.doc > gepp-doc.txt || true
+          ls -la; rm -f *.pdf *.doc
+          git init -q -b streetnames-docs
+          git config user.name "The Seax data desk"; git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "Street names documents" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" streetnames-docs
