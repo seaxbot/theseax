@@ -1,6 +1,6 @@
 # Essex will get an elected mayor as county council confirms its backing
 
-**Essex County Council has stuck with the plan after doubts it would pull out. Parliament is expected to start work on it in January.**
+**Essex County Council has backed the plan after threatening to pull out. Its leader still opposes the government's plan for five new councils.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Thursday 17 December 2026, 23:44 (UK time). Section: News. Topic: Politics.
 
@@ -14,11 +14,31 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 An elected mayor for the whole of Essex is going ahead after Essex County Council confirmed its backing on Friday 18 December.
 
-There had been doubts that the county would pull out. Instead its cabinet said it would give consent to the new body, although it raised serious concerns about separate plans to reorganise Essex's councils.
+There had been doubts that the county would pull out. Instead its leader, Councillor Peter Harris, asked for a plan to withdraw consent to be taken off the cabinet's agenda, as what he called "a gesture of goodwill".
 
-The government is expected to start the process in Parliament in January 2027, the county council said. The full statement by its leader, Councillor Peter Harris, is on the council's website.
+The government is expected to start the process in Parliament in January 2027, the county council said.
 
-Southend City Council said yes to the plan on Thursday 17 December. The deal needed all three councils involved to agree: Southend, Thurrock and Essex County Council.
+The deal needed all three councils involved to agree. Mr Harris said the county and Thurrock had already given consent, and Southend City Council said yes on Thursday 17 December.
+
+## What the county leader said
+
+Mr Harris was ill and could not chair Friday's meeting, so his deputy, Councillor Russell Quirk, stood in. Mr Harris's statement was published by the council.
+
+He said he had met the local government minister, Jim McMahon, at Westminster on Wednesday. He said he wanted to "press ahead at pace" with the mayor, which he said could unlock up to £50m for Essex, with millions available this financial year.
+
+But he said his backing for a mayor did not mean he supported the government's separate plan to replace Essex's councils with five new unitary councils. The government said on 10 December it was minded to go ahead with that plan.
+
+"Let nobody mistake goodwill for weakness, or cooperation for capitulation," he said.
+
+## Fight over five new councils
+
+Mr Harris said the plan would set up two of the new councils to fail. He said joining Basildon and Thurrock, two councils in financial trouble, could be described as a "basket case decision".
+
+He said the county would send in its objections and its own alternative plan. He has asked the government to move the 12 January deadline to the end of January, because of Christmas, and said a refusal could lead to another legal challenge.
+
+He said putting the five councils in place would cost more than £100m. He said the county would not spend "a single penny or a single officer hour" on it beyond what the law requires, and called the planned April 2029 start "wholly unrealistic".
+
+He said the county's goodwill would depend on the government's reply to his letter, which he said must come before the mayor's authority is set up.
 
 ## What is the plan?
 
