@@ -1,4 +1,4 @@
-# Essex will get an elected mayor as county council confirms its backing
+# Essex mayor back on track as county council drops threat to pull out
 
 **Essex County Council has backed the plan after threatening to pull out. Its leader still opposes the government's plan for five new councils.**
 
@@ -12,9 +12,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## The story
 
-An elected mayor for the whole of Essex is going ahead after Essex County Council confirmed its backing on Friday 18 December.
+Plans for an elected mayor for the whole of Essex are back on track after Essex County Council dropped a threat to withdraw its consent on Friday 18 December.
 
-There had been doubts that the county would pull out. Instead its leader, Councillor Peter Harris, asked for a plan to withdraw consent to be taken off the cabinet's agenda, as what he called "a gesture of goodwill".
+The county's cabinet had been due to vote on pulling out, pending a review of the risks and whether Essex was ready, Local Government Chronicle reported. Instead its leader, Councillor Peter Harris, asked for the item to be taken off the agenda, as what he called "a gesture of goodwill".
 
 The government is expected to start the process in Parliament in January 2027, the county council said.
 
@@ -40,7 +40,11 @@ He said putting the five councils in place would cost more than £100m. He said 
 
 He said the county's goodwill would depend on the government's reply to his letter, which he said must come before the mayor's authority is set up.
 
-## What is the plan?
+Local Government Chronicle reported that the government has until 4 January to reply, before formal work to set up the mayor's authority begins. Mr Quirk told the meeting "today is not end game day", the magazine reported, and chief executive Nicole Wood said time was very short.
+
+## What it means for you
+
+If Parliament approves the plan, voters in Essex, Southend and Thurrock will elect the first mayor in May 2028.
 
 A new body would be set up for Essex, Southend and Thurrock, led by a mayor chosen by voters. Its official name is the Greater Essex Mayoral Strategic Authority.
 
@@ -87,6 +91,7 @@ The plan now goes to Parliament. MPs and peers can approve or reject it, but can
 - [Essex County Council: consent given, 19 October 2026](https://www.essex.gov.uk/news/2026/essex-gives-formal-consent-creation-mayoral-strategic-authority)
 - [Your Harlow: county cabinet to consider revoking consent](https://www.yourharlow.com/2026/12/15/reform-run-essex-county-council-putting-future-of-devolution-at-risk-say-labour/)
 - [Southend-on-Sea City Council: devolution deal](https://www.southend.gov.uk/news/article/3603/southend-cabinet-set-to-consider-the-creation-of-a-greater-essex-mayoral-strategic-authority-to-unlock-1-2bn-in-devolution-benefits)
+- [Local Government Chronicle: county cancels vote on blocking devolution](https://www.lgcplus.com/politics/devolution-and-economic-growth/county-cancels-vote-on-blocking-devo-18-12-2026/)
 
 ---
 Story page: https://theseax.com/story/southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw/
