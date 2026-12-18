@@ -34,5 +34,14 @@
   "data": "MHCLG Council Taxbase 2023 to 2026 (published 18 Nov 2026) and Live Table 615; MHCLG homelessness tables April to June 2026 for context",
   "from": "2026-12-11T17:00:00Z",
   "until": "2026-12-14T07:00:00Z"
+ },
+ {
+  "weekend": "2026-12-19",
+  "id": "essex-street-names-chase-christmas-analysis-2026",
+  "headline": "Essex has more than a quarter of Britain's roads named 'Chase'",
+  "topic": "street names: roads named Chase, commonest names, one-off and festive names by council area",
+  "data": "OS Open Names October 2026; OS Open Roads October 2026 and HM Land Registry Price Paid Data as checks",
+  "from": "2026-12-18T17:00:00Z",
+  "until": "2026-12-21T07:00:00Z"
  }
 ]

@@ -1,66 +1,56 @@
 {
  "_note": "The Weekend (owner's section, 21 Nov 2026): a prominent weekend feature shown on the front page just below the lead, between 'from' and 'until' (UTC), then it hides itself. The feature story is not repeated in the lead slots, News grid or the Only on The Seax row while the section is up. 'tiles' must not repeat facts in the headline. 'checker' mounts the neighbourhood crime checker beside the feature. The newsroom never edits this file. A 'more' card with \"keepOut\": true keeps that story out of the News lists while the section is up (owner, 12 Dec 2026). 'more' (owner, 27 Nov 2026: 'we need 3 bits'): two further pieces shown beside the feature, each {id or href, kicker, headline, image, alt, dek, cta}.",
- "from": "2026-12-11T17:00:00Z",
- "until": "2026-12-14T07:00:00Z",
+ "from": "2026-12-18T17:00:00Z",
+ "until": "2026-12-21T07:00:00Z",
  "title": "The Weekend Read",
  "feature": {
-  "id": "essex-long-term-empty-homes-october-2026-analysis",
+  "id": "essex-street-names-chase-christmas-analysis-2026",
   "kicker": "The big read",
-  "headline": "Essex long-term empty homes top 10,000 for first time on record",
-  "image": "/img/people/essex-empty-homes-terrace-wide.jpg",
-  "alt": "A row of Victorian terraced houses with bay windows and parked cars",
-  "dek": "Our analysis of council tax records shows how many homes are standing empty in every part of Essex, and for how long. Check your area below.",
+  "headline": "Essex has more than a quarter of Britain's roads named 'Chase'",
+  "image": "/img/people/essex-street-names-stock-chase-heybridge-wide.jpg",
+  "alt": "The street sign for Stock Chase in Heybridge. Photo: David Howard, CC BY-SA 2.0, via Wikimedia Commons",
+  "dek": "What is a chase, and which name turns up most on our street signs? We counted Britain's named streets to find out, and mapped 12 in Essex with a festive ring.",
   "tiles": [
    {
-    "n": "19.7",
-    "t": "long-term empty homes for every 1,000 in Brentwood",
-    "c": "The highest rate in Essex",
-    "dir": "up"
+    "n": "48",
+    "t": "chases in the Maldon district",
+    "c": "One in every 25 streets, the highest share in Britain",
+    "dir": "flat"
    },
    {
-    "n": "+34%",
-    "t": "in Southend in a year",
-    "c": "From 715 to 956, the biggest rise",
-    "dir": "up"
+    "n": "72",
+    "t": "Church Roads in Essex",
+    "c": "The most common name, ahead of High Street",
+    "dir": "flat"
    },
    {
-    "n": "241",
-    "t": "homes empty for more than ten years",
-    "c": "Paying extra council tax; 73 in Braintree",
+    "n": "7,350",
+    "t": "Essex street names that appear only once in Britain",
+    "c": "Is yours one of them?",
     "dir": "flat"
    }
   ],
   "cta": "Read the full analysis",
-  "checker": "/data/emptyhomes/essex-2026.json",
-  "checkerType": "emptyhomes"
+  "checker": "/data/streetnames/lookup-2026-12.json",
+  "checkerType": "streetnames"
  },
  "more": [
   {
-   "id": "circus-tavern-purfleet-world-darts-championship-history",
-   "kicker": "Darts special",
-   "headline": "How Purfleet became the home of world darts",
-   "image": "/img/stock/circus-tavern-purfleet-world-darts-championship-history.jpg",
-   "alt": "The Circus Tavern on the Arterial Road, Purfleet. Photo: David Anstiss, CC BY-SA 2.0, via Wikimedia Commons",
-   "dek": "Ally Pally is back. We look at the 14 years the World Championship spent at the Circus Tavern, and that 2007 final.",
-   "cta": "Read the story",
-   "keepOut": true
-  },
-  {
-   "href": "/news/basildon-council-takeover/",
-   "kicker": "Special report",
-   "headline": "Basildon Council in crisis: what it means for you",
-   "image": "/img/people/weekend-basildon-centre-council-offices-wide.jpg",
-   "alt": "The Basildon Centre, Basildon Council's offices. Photo: Richard Kelly, CC BY-SA 4.0, via Wikimedia Commons",
-   "dek": "Ministers want to send commissioners in. Our special report explains the money, what changes for residents and how Basildon compares.",
-   "cta": "Read the special report"
+   "id": "essex-rents-house-prices-november-2026-thurrock-epping-forest-council-areas",
+   "kicker": "Check your area",
+   "headline": "What has happened to rents where you live?",
+   "image": "/img/people/colchester-layer-road-new-homes-wide.jpg",
+   "alt": "New homes on Layer Road, Colchester. Photo: David Howard, CC BY-SA 2.0, via Geograph",
+   "dek": "Rents rose faster than England's in eight Essex areas and fell in just one. Our table shows every council area.",
+   "cta": "Read the story"
   },
   {
    "href": "/whats-on/christmas/",
    "kicker": "Out and about",
-   "headline": "Christmas in Essex: light trails, markets and grottos",
+   "headline": "What's on this last weekend before Christmas",
    "image": "/img/people/christmas-in-essex-guide-wide.jpg",
    "alt": "Christmas lights",
-   "dek": "Search for festive events near you this weekend and right through December.",
+   "dek": "Find light trails, markets, pantos and grottos near you.",
    "cta": "Find an event"
   }
  ]
