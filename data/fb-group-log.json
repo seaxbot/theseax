@@ -14524,6 +14524,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 21:41 run 17 Dec; NEW GROUP vetted this run; Christmas services guide (owner push), its 1st Seax post; community help and local business group, guide fits; no Seax post pending, newest post not ours (admin welcome post); owner's illustration in the preview; composer read The Seax; Colchester fact from data/xmas-services.json (only two bin days move: 25 Dec to Mon 28 Dec, 1 Jan to Sat 2 Jan; garden waste paused 29 Dec to 8 Jan); share ask; link #colchester; legal check x3; Post clicked 22:08:44 (shell clock gate); 'submitted to group admins for approval': pending"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "christmas-services",
+   "t": 1797573873000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Park Drive tip closes 1pm Christmas Eve, shut 25, 26 Dec and 1 Jan (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #maldon; legal check x3; Published list: live"
   }
  ],
  "joins": [
