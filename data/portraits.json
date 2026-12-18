@@ -4,7 +4,7 @@
    "southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw"
   ],
   "name": "Essex mayor",
-  "label": "Illustration",
+  "label": "",
   "match": "(?i)(\\b(greater )?essex\\b[^.]{0,40}\\bmayor(al)?\\b|\\bmayor(al)?\\b[^.]{0,30}\\b(greater )?essex\\b|\\bmayoral strategic authority\\b|\\bdevolution\\b[^.]{0,30}\\bessex\\b)",
   "notMatch": "(?i)(mayor'?s award|former mayor|town mayor|deputy mayor|lord mayor|mayor of (southend|colchester|chelmsford|basildon|harlow|maldon|brentwood|castle point|thurrock|rochford|braintree|tendring|epping|uttlesford|witham|halstead|clacton|saffron walden)|mayor'?s (charity|ball|appeal|christmas))",
   "wide": "/img/people/essex-mayor-chain-wide.jpg",
@@ -14,8 +14,8 @@
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner, 18 Dec 2026 01:04: 'Use this pic for the Essex mayor story and stories' (owner's AI image of a mayoral chain on a cushion; replaces the Greater Essex map). Applies to every Essex / Greater Essex mayor and devolution story, not town mayors.",
-  "plainCaption": "Illustration"
+  "addedBy": "owner, 18 Dec 2026 01:04: 'Use this pic for the Essex mayor story and stories' (owner's AI image of a mayoral chain on a cushion; replaces the Greater Essex map). Applies to every Essex / Greater Essex mayor and devolution story, not town mayors. | 01:05 owner: no caption or credit at all ('leave blank').",
+  "noCaption": true
  },
  {
   "ids": [
