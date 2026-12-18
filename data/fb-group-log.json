@@ -14548,6 +14548,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Basildon 25 Dec bins to Tue 29 Dec (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; 'submitted to group admins', in Pending list"
+  },
+  {
+   "g": "official-spotted-brightlingsea-4774",
+   "s": "christmas-services",
+   "t": 1797574441000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Tendring 25 Dec bins to Tue 29 Dec, Mon 28 to Wed 30 Dec (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #tendring; legal check x3; 'submitted to group admins', 1 in Pending"
   }
  ],
  "joins": [
