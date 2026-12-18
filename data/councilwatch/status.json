@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T19:57:10.178488+00:00",
+ "at": "2026-12-18T11:35:22.982271+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -32,8 +32,8 @@
    "name": "Maldon District Council",
    "system": "mg",
    "base": "https://democracy.maldon.gov.uk",
-   "meetings": 7,
-   "changed": 1,
+   "meetings": 6,
+   "changed": 0,
    "state": "ok",
    "note": ""
   },
@@ -44,7 +44,7 @@
    "meetings": 0,
    "changed": 0,
    "state": "unreachable",
-   "note": "calendar 502 HTTP Error 502: Bad Gateway"
+   "note": "calendar 0 TimeoutError('The read operation timed out')"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -141,7 +141,7 @@
   "thurrock": 3,
   "southend": 3,
   "epping": 3,
-  "maldon": 10,
+  "maldon": 9,
   "tendring": 3,
   "harlow": 3,
   "basildon": 3,
