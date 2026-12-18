@@ -1,6 +1,36 @@
-{"jobs": [
- {"id": "police-overnight-2026-12-19", "at": "2026-12-18T23:30:00Z", "until": "2026-12-19T09:00:00Z", "repeat_until": "ALL LIVE", "cmd": "python3 data/scheduled/2026-12-19-police-overnight-publish.py", "done": "", "result": ""},
- {"id": "canvey-lead-2026-12-19", "at": "2026-12-19T05:54:00Z", "until": "2026-12-19T07:30:00Z", "cmd": "python3 data/scheduled/2026-12-19-canvey-lead.py", "done": "", "result": ""},
- {"id": "nhs-steps-to-safety-2026-12-19", "at": "2026-12-19T10:00:00Z", "until": "2026-12-19T18:00:00Z", "cmd": "python3 data/scheduled/2026-12-19-nhs-essex-steps-to-safety-publish.py", "done": "", "result": ""},
- {"id": "morning-lead-daily", "daily": "05:56", "cmd": "python3 tools/morninglead.py", "done": "", "result": ""}
-]}
+{
+ "jobs": [
+  {
+   "id": "police-overnight-2026-12-19",
+   "at": "2026-12-18T23:30:00Z",
+   "until": "2026-12-19T09:00:00Z",
+   "repeat_until": "ALL LIVE",
+   "cmd": "python3 data/scheduled/2026-12-19-police-overnight-publish.py",
+   "done": "",
+   "result": "s from this edition, 1498 in archive, 14 briefings, 768 files changed\nPUSHED 12018dc (attempt 1, remote was c1594f9)\n\nPUBLISHED ct-stansted-hgv-driver-nicolae-paraschiv-drink-driving-banned-m11-202612"
+  },
+  {
+   "id": "canvey-lead-2026-12-19",
+   "at": "2026-12-19T05:54:00Z",
+   "until": "2026-12-19T07:30:00Z",
+   "cmd": "python3 data/scheduled/2026-12-19-canvey-lead.py",
+   "done": "",
+   "result": ""
+  },
+  {
+   "id": "nhs-steps-to-safety-2026-12-19",
+   "at": "2026-12-19T10:00:00Z",
+   "until": "2026-12-19T18:00:00Z",
+   "cmd": "python3 data/scheduled/2026-12-19-nhs-essex-steps-to-safety-publish.py",
+   "done": "",
+   "result": ""
+  },
+  {
+   "id": "morning-lead-daily",
+   "daily": "05:56",
+   "cmd": "python3 tools/morninglead.py",
+   "done": "",
+   "result": ""
+  }
+ ]
+}
