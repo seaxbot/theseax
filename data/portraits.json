@@ -3582,6 +3582,21 @@
   "addedBy": "owner, 18 Dec 2026 00:59: 'Make Essex mayor top story from 5.50am - show Essex map' (drawn by The Seax from the site's district map)"
  },
  {
+  "ids": [
+   "southend-selective-licensing-new-scheme-5685-rented-homes-consultation-4-january"
+  ],
+  "name": "Terraced homes in Southend",
+  "noCaption": true,
+  "wide": "/img/people/southend-rented-homes-terrace-wide.jpg",
+  "og": "/img/people/southend-rented-homes-terrace-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 18 Dec 2026 01:01: 'Rented home Southend story - use this no credit'"
+ },
+ {
   "match": "\\b([Ii]nquests?|[Cc]oroners?)\\b|[Cc]oroner['’]s\\b|\\b[Pp]revention of future deaths\\b",
   "name": "HM Coroner's Service",
   "label": "Logo",
