@@ -15188,6 +15188,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact: Chelmsford Christmas Day bins move to Tue 29 Dec (xmas-services.json binTable); #chelmsford; share ask; owner's illustration in preview; none pending, newest post not ours; composer read The Seax; legal check x3; result checked in Published list"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "christmas-services",
+   "t": 1797591260000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact: Basildon borough Christmas Day bins to Tue 29 Dec, normal from Mon 18 Jan (xmas-services.json binTable); #basildon; share ask; owner's illustration in preview; none pending, newest post not ours; composer read The Seax; legal check x3; in Published list"
   }
  ],
  "joins": [
