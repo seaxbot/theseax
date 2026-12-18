@@ -14796,6 +14796,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 07:02 run 18 Dec; Christmas services guide (owner push); Drovers Way tip 1pm close Christmas Eve, shut 25 and 26 Dec, slot needed for most drivers (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #chelmsford; legal check x3; top of feed, not in Pending: live"
+  },
+  {
+   "g": "frinton-on-sea-9850",
+   "s": "christmas-services",
+   "t": 1797581103573,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 08:02 run 18 Dec; FIRST Seax post here, Friday 8am to 8pm adverts window; Christmas services guide (owner push); ECC recycling centres shut 1pm Christmas Eve, closed 25 and 26 Dec (xmas-services.json); no Seax post pending before; composer read The Seax; owner's illustration in preview; share ask; link #tendring; legal check x3; 'submitted to group admins for approval', in Pending list"
   }
  ],
  "joins": [
