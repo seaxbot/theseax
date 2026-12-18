@@ -14684,6 +14684,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 07:02 run 18 Dec; Christmas services guide (owner push); county libraries 5pm Christmas Eve (Basildon 1pm), Southend 2pm, both shut to Tue 29 Dec (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; county-wide (no #); legal check x3; top of feed, not in Pending: live"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "christmas-services",
+   "t": 1797578045000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 07:02 run 18 Dec; Christmas services guide (owner push); Thurrock Friday rounds (none 25 Dec) Mon 28 Dec then Sat 9 Jan (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #thurrock; legal check x3; top of feed, not in Pending: live"
   }
  ],
  "joins": [
