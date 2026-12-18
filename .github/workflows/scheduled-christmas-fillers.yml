@@ -1,0 +1,25 @@
+name: Scheduled stories - Christmas fillers 23 to 26 Dec
+# Owner, 15 Dec 2026: queued Christmas fillers at 10:05 and 15:05 UK on 23-26 Dec. Moved from a Claude task to GitHub
+# on 18 Dec 2026 (owner: "stick with the free GitHub jobs"). publish.py only publishes slots due and not yet live.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "6 10 23-26 12 *"
+    - cron: "6 15 23-26 12 *"
+    - cron: "40 10 23-26 12 *"
+    - cron: "40 15 23-26 12 *"
+permissions:
+  contents: write
+concurrency: scheduled-christmas-fillers
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          git config user.name "The Seax scheduler"
+          git config user.email "seaxbot@users.noreply.github.com"
+          python3 data/scheduled/2026-12-christmas-fillers/publish.py
