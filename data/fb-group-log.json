@@ -14588,6 +14588,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); its one post today; Southend libraries close 2pm Christmas Eve, closed 25 to 28 Dec (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; Published list: live"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "christmas-services",
+   "t": 1797575391000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); free council pay and display parking in Braintree and Witham on December weekends (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #braintree; legal check x3; 'submitted to group admins', 1 in Pending"
   }
  ],
  "joins": [
