@@ -1278,6 +1278,15 @@ table.tf{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numer
 .sky-dusk .skyline svg [fill="#8fa3c0"],.sky-night .skyline svg [fill="#8fa3c0"]{fill:#e4ecf7}
 .sky-night .skyline svg [fill="#2a3346"]{fill:#56617a}
 .fest-christmas-eve .mh-moon{display:none}
+/* Cloud from the live Essex weather (owner, 18 Dec 2026: "black when cloudy, starry when clear"). Clear: full stars. Partly cloudy: fewer stars, hazy moon.
+   Cloudy, fog, rain or snow: a flat black sky, no stars or moon, and no low sun at dusk or dawn. Preview with ?clouds=0-100 */
+.masthead .mh-sky.cloud{background:linear-gradient(180deg,#050608 0%,#0b0d12 50%,#161820 85%,#221f25 100%)}
+.masthead .mh-sky.cloudd{background:linear-gradient(180deg,#1f222c 0%,#33343f 50%,#4f4850 82%,#6d5d5c 100%)}
+.wx-cloudy.sky-night .mh-sky.cloud,.wx-cloudy.sky-dusk .mh-sky.cloudd,.wx-cloudy.sky-dawn .mh-sky.cloudd{opacity:1}
+.wx-part.sky-night .mh-stars{opacity:.4}.wx-part.sky-dusk .mh-stars,.wx-part.sky-dawn .mh-stars{opacity:.1}
+.wx-part .mh-moon svg{filter:blur(.6px) drop-shadow(0 0 14px rgba(220,220,230,.3))}
+.wx-cloudy .mh-stars{opacity:0}.wx-cloudy .mh-moon{opacity:0}
+.wx-cloudy.sky-dusk .skyline svg circle[fill="#f2b84b"],.wx-cloudy.sky-dusk .skyline svg circle[fill="#f4cf95"],.wx-cloudy.sky-dawn .skyline svg circle[fill="#f2b84b"],.wx-cloudy.sky-dawn .skyline svg circle[fill="#f4cf95"]{opacity:0}
 @media (prefers-reduced-motion:reduce){.mh-stars i{animation:none;opacity:.7}}
 
 /* added: briefing band, footer links, share buttons */
@@ -1327,7 +1336,7 @@ footer .flinks a{text-decoration:underline}
 <body>
 
 <header class="masthead">
-  <div class="mh-sky dawn"></div><div class="mh-sky dusk"></div><div class="mh-sky night"></div><div class="mh-stars" id="mhStars"></div><div class="mh-moon"></div>
+  <div class="mh-sky dawn"></div><div class="mh-sky dusk"></div><div class="mh-sky night"></div><div class="mh-sky cloudd"></div><div class="mh-sky cloud"></div><div class="mh-stars" id="mhStars"></div><div class="mh-moon"></div>
   <div class="wrap">
     <div class="mh-left" id="mhLeft"></div>
     <a class="brand" href="#" data-home aria-label="The Seax, front page">
@@ -1387,6 +1396,8 @@ if(wax)lit='M0 -16A16 16 0 0 1 0 16A'+rx.toFixed(2)+' 16 0 0 '+(k>0?0:1)+' 0 -16
 el.innerHTML='<svg viewBox="-17 -17 34 34" aria-hidden="true"><defs><radialGradient id="mhMg" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#fffdf3"/><stop offset=".6" stop-color="#f2ecd6"/><stop offset="1" stop-color="#d4cbab"/></radialGradient></defs><circle r="16" fill="#1c2340" opacity=".55"/>'+(fr>.97?'<circle r="16" fill="url(#mhMg)"/>':'<path d="'+lit+'" fill="url(#mhMg)"/>')+'<circle cx="4" cy="-4" r="2.6" fill="#a99f7e" opacity=".22"/><circle cx="-5" cy="5" r="1.8" fill="#a99f7e" opacity=".18"/></svg>';
 el.setAttribute('title',(q!=null?'Preview moon':'The moon tonight')+': '+Math.round(fr*100)+'% lit')}
 function apply(){var m=mode();if(m!=='day')drawMoon();mh.classList.remove('sky-day','sky-dawn','sky-dusk','sky-night');mh.classList.add('sky-'+m);if(m!=='day'){addStars();inline()}if(tm)tm.setAttribute('content',TC[m]||tc0);document.documentElement.style.backgroundColor=TC[m]||''}
+window.seaxSkyWx=function(cc,code){var q=(location.search.match(/[?&]clouds=([0-9]+)/)||[])[1],c=q!=null?+q:(+code>=45?100:+cc);if(!isFinite(c))return;mh.classList.remove('wx-clear','wx-part','wx-cloudy');mh.classList.add(c>=75?'wx-cloudy':c>=35?'wx-part':'wx-clear')};
+if(/[?&]clouds=/.test(location.search))window.seaxSkyWx(0,0);
 apply();setInterval(apply,300000)}catch(e){}})();</script>
 </header>
 
@@ -4744,7 +4755,7 @@ let LIVEWX = null;
 /* small gusting-wind badge for the weather bar icon (owner's choice, 16 Nov 2026) */
 const WINDTAG = '<span class="windtag"><svg viewBox="0 0 24 16" width="17" height="12"><path class="g1" d="M2 5h12a3 3 0 1 0-3-3"/><path class="g2" d="M2 9h17a3 3 0 1 1-3 3"/><path class="g3" d="M4 13h7"/></svg></span>';
 const LIVEWX_URL = "https://api.open-meteo.com/v1/forecast?latitude=51.7356&longitude=0.4685" +
-  "&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_gusts_10m,wind_direction_10m,is_day" +
+  "&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_gusts_10m,wind_direction_10m,is_day,cloud_cover" +
   "&hourly=precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max" +
   "&timezone=Europe%2FLondon&wind_speed_unit=mph&forecast_days=7";
 function wmoWx(code, day){
@@ -4786,7 +4797,7 @@ function parseLiveWx(j){
   if(hi >= 0 && Number.isFinite(+(h.precipitation_probability || [])[hi])) rain = +h.precipitation_probability[hi];
   const r0 = v => { const n = Math.round(+v); return n === 0 ? 0 : n; };
   const now = { temp: r0(c.temperature_2m), feels: r0(c.apparent_temperature), desc, icon,
-    speed: Math.round(+c.wind_speed_10m || 0), gust, wind: `Gusts ${gust}mph ${compass16(c.wind_direction_10m)}`, rain: rain === null ? "" : rain < 5 ? "Under 5%" : rain + "%" };
+    cloud: Number.isFinite(+c.cloud_cover) ? +c.cloud_cover : null, code: +c.weather_code, speed: Math.round(+c.wind_speed_10m || 0), gust, wind: `Gusts ${gust}mph ${compass16(c.wind_direction_10m)}`, rain: rain === null ? "" : rain < 5 ? "Under 5%" : rain + "%" };
   const d = j.daily || {}, days = (d.time || []).map((t, i) => {
     const [dd, di] = wmoWx(d.weather_code[i], true);
     return { date: t, hi: r0(d.temperature_2m_max[i]), lo: r0(d.temperature_2m_min[i]), desc: dd, icon: di, rain: +d.precipitation_probability_max[i] || 0,
@@ -4820,6 +4831,7 @@ async function pullLiveWx(){
     const p = parseLiveWx(await r.json());
     if(!p) return;
     LIVEWX = p;
+    if(typeof window.seaxSkyWx === "function") window.seaxSkyWx(p.now.cloud, p.now.code); /* cloudy nights hide the stars (owner, 18 Dec 2026) */
     /* 10 Dec 2026: not before today's edition has arrived, or the ticker briefly shows the old 31 Oct sample (Halloween flicker) */
     if(ED && ED.weather && window.SEAX_ED_READY !== false){ applyLiveWx(ED.weather); renderWeather(); renderToday(); renderTicker(); }
   }catch(_){}
