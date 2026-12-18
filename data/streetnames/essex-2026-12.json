@@ -1,0 +1,727 @@
+{
+ "source": "The Seax analysis of OS Open Names, October 2026. Contains OS data © Crown copyright and database right 2026, Open Government Licence",
+ "facts": {
+  "gbStreets": 882350,
+  "essexStreets": 23440,
+  "essexNames": 17802,
+  "rawGB": 884116,
+  "chaseGB": 1116,
+  "chaseEssex": 297,
+  "chaseShare": 26.6,
+  "chaseByCounty": {
+   "Essex": 297,
+   "West Yorkshire": 109,
+   "Greater Manchester": 36,
+   "Norfolk": 36,
+   "Greater London": 36,
+   "South Yorkshire": 32,
+   "Lincolnshire": 32,
+   "Surrey": 29
+  },
+  "theChaseEssex": 44,
+  "theChaseGB": 189,
+  "essexShareOfAll": 2.7,
+  "top": [
+   {
+    "name": "Church Road",
+    "essex": 72,
+    "gb": 1239,
+    "gbRank": 7
+   },
+   {
+    "name": "High Street",
+    "essex": 64,
+    "gb": 2467,
+    "gbRank": 1
+   },
+   {
+    "name": "Station Road",
+    "essex": 61,
+    "gb": 2026,
+    "gbRank": 2
+   },
+   {
+    "name": "The Street",
+    "essex": 52,
+    "gb": 603,
+    "gbRank": 18
+   },
+   {
+    "name": "Mill Lane",
+    "essex": 52,
+    "gb": 1398,
+    "gbRank": 5
+   },
+   {
+    "name": "Church Lane",
+    "essex": 47,
+    "gb": 1983,
+    "gbRank": 3
+   },
+   {
+    "name": "The Chase",
+    "essex": 44,
+    "gb": 189,
+    "gbRank": 135
+   },
+   {
+    "name": "Green Lane",
+    "essex": 37,
+    "gb": 1276,
+    "gbRank": 6
+   },
+   {
+    "name": "Church Street",
+    "essex": 30,
+    "gb": 1525,
+    "gbRank": 4
+   },
+   {
+    "name": "Manor Road",
+    "essex": 27,
+    "gb": 545,
+    "gbRank": 22
+   },
+   {
+    "name": "New Road",
+    "essex": 27,
+    "gb": 932,
+    "gbRank": 10
+   },
+   {
+    "name": "Rectory Road",
+    "essex": 27,
+    "gb": 206,
+    "gbRank": 118
+   },
+   {
+    "name": "The Avenue",
+    "essex": 26,
+    "gb": 612,
+    "gbRank": 16
+   },
+   {
+    "name": "London Road",
+    "essex": 26,
+    "gb": 305,
+    "gbRank": 58
+   },
+   {
+    "name": "Park Road",
+    "essex": 26,
+    "gb": 771,
+    "gbRank": 12
+   }
+  ],
+  "gbTop": [
+   [
+    "high street",
+    2467
+   ],
+   [
+    "station road",
+    2026
+   ],
+   [
+    "church lane",
+    1983
+   ],
+   [
+    "church street",
+    1525
+   ],
+   [
+    "mill lane",
+    1398
+   ],
+   [
+    "green lane",
+    1276
+   ],
+   [
+    "church road",
+    1239
+   ],
+   [
+    "main street",
+    1202
+   ]
+  ],
+  "uniqueNames": 7350,
+  "uniquePct": 41.3,
+  "theStreetEssex": 52,
+  "councilAreasGB": 353,
+  "topRates": [
+   [
+    "Maldon",
+    40.2,
+    48
+   ],
+   [
+    "Brentwood",
+    17.3,
+    17
+   ],
+   [
+    "Rochford",
+    17.1,
+    19
+   ],
+   [
+    "Colchester",
+    16.9,
+    47
+   ],
+   [
+    "Chelmsford",
+    16.1,
+    35
+   ],
+   [
+    "Braintree",
+    13.7,
+    33
+   ],
+   [
+    "Bracknell Forest",
+    13.6,
+    23
+   ],
+   [
+    "Southend-on-Sea",
+    12.9,
+    18
+   ]
+  ],
+  "topCounts": [
+   [
+    "Leeds",
+    72
+   ],
+   [
+    "Maldon",
+    48
+   ],
+   [
+    "Colchester",
+    47
+   ],
+   [
+    "Chelmsford",
+    35
+   ]
+  ],
+  "chasePer1000Essex": 12.7,
+  "chasePer1000RestGB": 1.0,
+  "festive": {
+   "^holly(?:tree)?\\b": 22,
+   "^ivy\\b": 11,
+   "\\brobins?\\b(?! hood)": 8,
+   "\\bpartridge\\b": 9,
+   "\\bpear ?trees?\\b": 18,
+   "^star lane$": 4
+  },
+  "openNamesAlsoInOpenRoads": 96.3,
+  "chaseNames": 241
+ },
+ "checks": {
+  "check_openroads": {
+   "chaseGB": 1044,
+   "chaseEssex": 287,
+   "share": 27.5,
+   "byArea": {
+    "Maldon": 48,
+    "Colchester": 43,
+    "Chelmsford": 34,
+    "Braintree": 33,
+    "Basildon": 27,
+    "Southend-on-Sea": 19,
+    "Rochford": 17,
+    "Tendring": 16,
+    "Brentwood": 16,
+    "Uttlesford": 10,
+    "Thurrock": 9,
+    "Epping Forest": 8,
+    "Castle Point": 5,
+    "Harlow": 2
+   }
+  },
+  "check_unique": {
+   "alsoOneInOpenRoads": 6746,
+   "notInOpenRoads": 602,
+   "moreThanOne": 2
+  },
+  "check_gbtop": {
+   "high street": 2435,
+   "station road": 2004,
+   "church lane": 1896,
+   "church street": 1510,
+   "mill lane": 1330,
+   "church road": 1230
+  },
+  "check_top": {
+   "Church Road": 72,
+   "High Street": 64,
+   "Station Road": 62,
+   "The Street": 53,
+   "Mill Lane": 53,
+   "Church Lane": 46,
+   "The Chase": 42,
+   "Green Lane": 32,
+   "Church Street": 30,
+   "Manor Road": 27,
+   "New Road": 26,
+   "Rectory Road": 27,
+   "The Avenue": 24,
+   "London Road": 26,
+   "Park Road": 25
+  },
+  "check_landregistry": {
+   "englandWales": 1211,
+   "essex": 267,
+   "byCounty": {
+    "ESSEX": 235,
+    "WEST YORKSHIRE": 104,
+    "NORTH YORKSHIRE": 42,
+    "GREATER LONDON": 39,
+    "SURREY": 38
+   }
+  }
+ },
+ "areas": {
+  "Basildon": {
+   "streets": 2283,
+   "names": 2220,
+   "chase": 28,
+   "per1000": 12.3,
+   "oneIn": 82,
+   "top": [
+    [
+     "Church Road",
+     5
+    ],
+    [
+     "The Chase",
+     5
+    ],
+    [
+     "London Road",
+     4
+    ],
+    [
+     "First Avenue",
+     3
+    ],
+    [
+     "Green Lane",
+     3
+    ]
+   ],
+   "unique": 853,
+   "rank": 8
+  },
+  "Braintree": {
+   "streets": 2414,
+   "names": 2156,
+   "chase": 33,
+   "per1000": 13.7,
+   "oneIn": 73,
+   "top": [
+    [
+     "The Street",
+     19
+    ],
+    [
+     "Church Road",
+     15
+    ],
+    [
+     "Church Street",
+     10
+    ],
+    [
+     "Mill Lane",
+     10
+    ],
+    [
+     "Station Road",
+     10
+    ]
+   ],
+   "unique": 732,
+   "rank": 6
+  },
+  "Brentwood": {
+   "streets": 981,
+   "names": 947,
+   "chase": 17,
+   "per1000": 17.3,
+   "oneIn": 58,
+   "top": [
+    [
+     "Green Lane",
+     4
+    ],
+    [
+     "Mill Lane",
+     4
+    ],
+    [
+     "The Chase",
+     4
+    ],
+    [
+     "Church Lane",
+     3
+    ],
+    [
+     "Church Road",
+     3
+    ]
+   ],
+   "unique": 300,
+   "rank": 2
+  },
+  "Castle Point": {
+   "streets": 1166,
+   "names": 1127,
+   "chase": 5,
+   "per1000": 4.3,
+   "oneIn": 233,
+   "top": [
+    [
+     "High Street",
+     3
+    ],
+    [
+     "Ash Road",
+     2
+    ],
+    [
+     "Birch Close",
+     2
+    ],
+    [
+     "Bradley Close",
+     2
+    ],
+    [
+     "Bramble Road",
+     2
+    ]
+   ],
+   "unique": 391,
+   "rank": 13
+  },
+  "Chelmsford": {
+   "streets": 2176,
+   "names": 2057,
+   "chase": 35,
+   "per1000": 16.1,
+   "oneIn": 62,
+   "top": [
+    [
+     "Church Lane",
+     8
+    ],
+    [
+     "Main Road",
+     8
+    ],
+    [
+     "Mill Lane",
+     6
+    ],
+    [
+     "Back Lane",
+     5
+    ],
+    [
+     "The Chase",
+     5
+    ]
+   ],
+   "unique": 816,
+   "rank": 5
+  },
+  "Colchester": {
+   "streets": 2774,
+   "names": 2600,
+   "chase": 47,
+   "per1000": 16.9,
+   "oneIn": 59,
+   "top": [
+    [
+     "Church Road",
+     9
+    ],
+    [
+     "Colchester Road",
+     9
+    ],
+    [
+     "Chapel Road",
+     7
+    ],
+    [
+     "Church Lane",
+     7
+    ],
+    [
+     "High Street",
+     6
+    ]
+   ],
+   "unique": 928,
+   "rank": 4
+  },
+  "Epping Forest": {
+   "streets": 1596,
+   "names": 1468,
+   "chase": 9,
+   "per1000": 5.6,
+   "oneIn": 177,
+   "top": [
+    [
+     "Church Lane",
+     7
+    ],
+    [
+     "Epping Road",
+     5
+    ],
+    [
+     "Green Lane",
+     5
+    ],
+    [
+     "High Road",
+     5
+    ],
+    [
+     "Manor Road",
+     5
+    ]
+   ],
+   "unique": 483,
+   "rank": 12
+  },
+  "Harlow": {
+   "streets": 630,
+   "names": 628,
+   "chase": 2,
+   "per1000": 3.2,
+   "oneIn": 315,
+   "top": [
+    [
+     "First Avenue",
+     2
+    ],
+    [
+     "Latton Street",
+     2
+    ],
+    [
+     "Abbey Dale Close",
+     1
+    ],
+    [
+     "Abbotsweld",
+     1
+    ],
+    [
+     "Abercrombie Way",
+     1
+    ]
+   ],
+   "unique": 280,
+   "rank": 14
+  },
+  "Maldon": {
+   "streets": 1193,
+   "names": 1051,
+   "chase": 48,
+   "per1000": 40.2,
+   "oneIn": 25,
+   "top": [
+    [
+     "Station Road",
+     8
+    ],
+    [
+     "The Street",
+     8
+    ],
+    [
+     "Maldon Road",
+     7
+    ],
+    [
+     "Church Road",
+     6
+    ],
+    [
+     "Hall Road",
+     5
+    ]
+   ],
+   "unique": 316,
+   "rank": 1
+  },
+  "Rochford": {
+   "streets": 1114,
+   "names": 1072,
+   "chase": 19,
+   "per1000": 17.1,
+   "oneIn": 59,
+   "top": [
+    [
+     "Church Road",
+     5
+    ],
+    [
+     "Alexandra Road",
+     3
+    ],
+    [
+     "Central Avenue",
+     3
+    ],
+    [
+     "High Street",
+     3
+    ],
+    [
+     "Southend Road",
+     3
+    ]
+   ],
+   "unique": 303,
+   "rank": 3
+  },
+  "Southend": {
+   "streets": 1395,
+   "names": 1366,
+   "chase": 18,
+   "per1000": 12.9,
+   "oneIn": 78,
+   "top": [
+    [
+     "Richmond Avenue",
+     3
+    ],
+    [
+     "Station Road",
+     3
+    ],
+    [
+     "Albert Road",
+     2
+    ],
+    [
+     "Alexandra Road",
+     2
+    ],
+    [
+     "Avenue Road",
+     2
+    ]
+   ],
+   "unique": 380,
+   "rank": 7
+  },
+  "Tendring": {
+   "streets": 2497,
+   "names": 2180,
+   "chase": 16,
+   "per1000": 6.4,
+   "oneIn": 156,
+   "top": [
+    [
+     "Station Road",
+     15
+    ],
+    [
+     "Church Road",
+     10
+    ],
+    [
+     "Clacton Road",
+     9
+    ],
+    [
+     "Colchester Road",
+     8
+    ],
+    [
+     "Harwich Road",
+     8
+    ]
+   ],
+   "unique": 599,
+   "rank": 9
+  },
+  "Thurrock": {
+   "streets": 1642,
+   "names": 1561,
+   "chase": 10,
+   "per1000": 6.1,
+   "oneIn": 164,
+   "top": [
+    [
+     "High Road",
+     5
+    ],
+    [
+     "London Road",
+     5
+    ],
+    [
+     "Mill Lane",
+     5
+    ],
+    [
+     "Central Avenue",
+     4
+    ],
+    [
+     "Church Road",
+     4
+    ]
+   ],
+   "unique": 461,
+   "rank": 11
+  },
+  "Uttlesford": {
+   "streets": 1579,
+   "names": 1410,
+   "chase": 10,
+   "per1000": 6.3,
+   "oneIn": 158,
+   "top": [
+    [
+     "High Street",
+     15
+    ],
+    [
+     "Station Road",
+     8
+    ],
+    [
+     "Walden Road",
+     8
+    ],
+    [
+     "Church Lane",
+     6
+    ],
+    [
+     "Mill Lane",
+     6
+    ]
+   ],
+   "unique": 508,
+   "rank": 10
+  }
+ }
+}

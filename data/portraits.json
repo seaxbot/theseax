@@ -1,6 +1,34 @@
 [
  {
   "ids": [
+   "essex-street-names-chase-christmas-analysis-2026"
+  ],
+  "name": "Street sign for Stock Chase in Heybridge",
+  "wide": "/img/people/essex-street-names-stock-chase-heybridge-wide.jpg",
+  "og": "/img/people/essex-street-names-stock-chase-heybridge-og.jpg",
+  "creator": "David Howard",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sign_for_Stock_Chase,_Heybridge_-_geograph.org.uk_-_6865693.jpg",
+  "plainCaption": "The sign for Stock Chase in Heybridge, one of 48 chases in the Maldon district. Photo: David Howard, via Wikimedia Commons, CC BY-SA 2.0 (cropped)",
+  "more": [
+   {
+    "name": "A muddy lane called The Chase, with farm buildings at the end, on Osea Island",
+    "wide": "/img/people/essex-street-names-chase-osea-island-wide.jpg",
+    "og": "/img/people/essex-street-names-chase-osea-island-og.jpg",
+    "creator": "Trevor Harris",
+    "provider": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:On_The_Chase,_Osea_Island_-_geograph.org.uk_-_7393001.jpg",
+    "plainCaption": "The Chase on Osea Island, in the Blackwater Estuary. Photo: Trevor Harris, via Wikimedia Commons, CC BY-SA 2.0 (cropped)"
+   }
+  ],
+  "addedBy": "Weekend desk, 18 Dec 2026: street names analysis"
+ },
+ {
+  "ids": [
    "southend-airport-vulcan-xl426-40-years-hangar-open-day"
   ],
   "name": "Vulcan XL426 at London Southend Airport",
