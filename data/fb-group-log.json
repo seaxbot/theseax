@@ -14820,6 +14820,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 08:02 run 18 Dec; Christmas services guide (owner push); Linford recycling centre shut 24, 25 and 26 Dec, open Mon 28 Dec (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #thurrock; legal check x3; in Published list: live"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "christmas-services",
+   "t": 1797581708728,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 08:02 run 18 Dec; Christmas services guide (owner push); Braintree garden waste stops 21 Dec, restarts 11 Jan (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #braintree; legal check x3; in Published list: live"
   }
  ],
  "joins": [
