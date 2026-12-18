@@ -1,3 +1,5 @@
+# OWNER (Fri 18 Dec 2026, 15:27): "Move up" the A414 charge story "ct-a414-billy-joe-temple-charged-death-by-dangerous-driving-202612": keep it THIRD in "front" (straight after the two pinned stories) for the rest of today.
+
 # OWNER PIN (Fri 18 Dec 2026, 08:00): the Kings Road Christmas lights story "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance" stays "very high up": keep it FIRST in "front" (directly under the lead) all day today. It is a soft story, so it does not lead. The Lakeside dispersal order story "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned" stays SECOND in "front" today (owner, 08:09: "Move lakeside dispersal order back up").
 
 # OWNER LEAD (Fri 18 Dec 2026, 00:59): "Make Essex mayor top story from 5.50am - show Essex map". The story "southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw" becomes the lead at 05:50 (a scheduled task sets it, ownerUntil 09:00 UK) with the Greater Essex map picture. The 06:15 run must leave it in place; if Essex County Council decides on Friday, update that story (same id) rather than writing a new one.
