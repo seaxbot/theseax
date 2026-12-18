@@ -15020,6 +15020,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 09:02 run 18 Dec; OWNER PUSH Christmas services; fact: Castle Point 25 Dec bins to Tue 29 Dec, normal from Mon 18 Jan (xmas-services.json); #castle-point; share ask; owner's illustration in preview; no Seax post pending, newest post not ours; composer read The Seax; legal check x3; in Published list"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "christmas-services",
+   "t": 1797586690767,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 09:02 run 18 Dec; OWNER PUSH Christmas services; fact: Braintree customer services close 3pm 24 Dec, open 30 Dec, reopen Mon 4 Jan (xmas-services.json); #braintree; share ask; owner's illustration in preview; no Seax post pending, newest post not ours; composer read The Seax; legal check x3; in Published list"
   }
  ],
  "joins": [
