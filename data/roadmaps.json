@@ -920,6 +920,17 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "colchester-east-hill-cycle-route-works-christmas-break-north-side": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-18T18:46:55Z",
+  "road": "East Hill",
+  "sig": "[[\"East Hill\"], \"Colchester\", null]",
+  "src": "/img/maps/colchester-east-hill-cycle-route-works-christmas-break-north-side.svg",
+  "town": "Colchester",
+  "w": 1200
+ },
  "colchester-edward-mortimer-atlantic-row-oardinary-crew": {
   "none": "no road called Toughest Row near Colchester",
   "sig": "[[\"Toughest Row\"], \"Colchester\", null]"
