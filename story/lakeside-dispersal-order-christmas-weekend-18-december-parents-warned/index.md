@@ -12,13 +12,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Lak
 
 ## The story
 
-A dispersal order comes into force around Lakeside Shopping Centre at 12pm today, Friday 18 December, as schools break up for Christmas.
+A dispersal order is in force around Lakeside Shopping Centre. It began at 12pm on Friday 18 December, as schools broke up for Christmas.
 
 It runs until 1am on Sunday 20 December, Essex Police said. It covers the shopping centre, the retail park and nearby roads as far as Chafford Hundred station, as shown on the police map below.
 
-The order lets officers move on anyone harassing, alarming or distressing other people while it is in place, and anyone they believe is, or plans to be, involved in anti-social behaviour. Anyone told to leave the area must not return while the order runs.
+The order lets officers move on anyone who is harassing, alarming or distressing other people. They can also move on anyone they believe is, or plans to be, involved in anti-social behaviour. Anyone told to leave must not return while the order runs.
 
-Neighbourhood Inspector Daniel Selby, who authorised the order, said: "Our message is a simple one: if you come to Lakeside to behave in an antisocial manner, you will be asked to leave and failure to comply may result in further action."
+Neighbourhood Inspector Daniel Selby authorised the order. "Our message is a simple one: if you come to Lakeside to behave in an antisocial manner, you will be asked to leave and failure to comply may result in further action," he said.
 
 He said the aim was to keep shoppers safe at one of the busiest times of the year.
 
@@ -36,7 +36,7 @@ Inspector Selby also asked parents to make sure they know where their children a
 
 ## Not the first time
 
-Police used a similar order at Lakeside on the last Friday before Christmas a year ago, from 11am on 19 December until 3am on 21 December 2025, after schools warned of a social media group chat planning trouble at the centre.
+Police used a similar order at Lakeside on the last Friday before Christmas a year ago. It ran from 11am on 19 December until 3am on 21 December 2025. Schools had warned of a social media group chat planning trouble at the centre.
 
 ## Sources
 
