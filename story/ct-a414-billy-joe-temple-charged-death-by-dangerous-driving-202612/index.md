@@ -13,7 +13,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 A man has been charged after a woman died in a crash between a car and a van on the A414 near Chelmsford.
 
-Billy-Joe Temple, 22, of Springfield Park Road, Chelmsford, is charged with causing death by dangerous driving, causing death while driving uninsured, failing to stop at the scene of a collision, and possession of a Class B drug and a Class C drug, Essex Police said.
+Billy-Joe Temple, 22, of Springfield Park Road, Chelmsford, is charged with causing death by dangerous driving and causing death while driving uninsured, Essex Police said. He is also charged with failing to stop at the scene of a collision, and with possessing a Class B drug and a Class C drug.
 
 He appeared at Chelmsford Magistrates' Court on Friday 18 December. He was remanded in custody and is due to appear at Chelmsford Crown Court on Friday 15 January.
 
