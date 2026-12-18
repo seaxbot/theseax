@@ -426,6 +426,10 @@
   "none": "no road named",
   "sig": "[[], \"Leigh-on-Sea\", null]"
  },
+ "canvey-castle-point-earniversity-enterprise-360-young-people-cohort-2": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "canvey-furtherwick-road-sexual-assault-man-arrested": {
   "after": 1,
   "h": 750,
@@ -436,6 +440,10 @@
   "src": "/img/maps/canvey-furtherwick-road-sexual-assault-man-arrested.svg",
   "town": "Canvey Island",
   "w": 1200
+ },
+ "canvey-yellow-door-youth-work-volunteers-paid-intern-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Canvey Island\", null]"
  },
  "castle-point-green-belt-commons-debate-preview": {
   "none": "no road named",
