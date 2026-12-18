@@ -10,7 +10,7 @@ now = datetime.now(timezone.utc)
 P = lambda s: datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
 iso = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
 live = {s["id"] for s in json.load(open("edition.json")).get("stories", [])}
-due = [s for s in S if -600 <= (now - P(s["slot"])).total_seconds() <= 5400 and s["id"] not in live]
+due = [s for s in S if -600 <= (now - P(s["slot"])).total_seconds() <= 43200 and s["id"] not in live]
 if not due: print("nothing due now"); sys.exit(0)
 for s in due:
     s = dict(s); s.pop("slot")

@@ -31,6 +31,8 @@ jobs:
           H=$(TZ=Europe/London date +%H)
           SLOT="${{ github.event.inputs.slot }}"
           if [ -z "$SLOT" ]; then if [ "$H" -lt 11 ]; then SLOT=am; else SLOT=pm; fi; fi
+          M=$((10#$(TZ=Europe/London date +%H)*60 + 10#$(TZ=Europe/London date +%M)))
+          if [ -z "${{ github.event.inputs.slot }}" ] && ! { [ $M -ge 400 ] && [ $M -le 500 ] || [ $M -ge 1000 ] && [ $M -le 1140 ]; }; then echo "GitHub ran this too late, skipping (the Claude desk is the backstop)"; exit 0; fi
           python3 -c "import json,sys,datetime;d=json.load(open('data/bulletin.json'));t=datetime.datetime.now(__import__('zoneinfo').ZoneInfo('Europe/London')).strftime('%Y-%m-%d');sys.exit(1 if (d.get('date')==t and d.get('slot')=='$SLOT') else 0)" || { echo "already made"; exit 0; }
           python3 tools/bulletin_auto.py --slot $SLOT --out /tmp/bulletin.txt > /tmp/auto.log
           IDS=$(grep '^STORIES ' /tmp/auto.log | cut -d' ' -f2)

@@ -16,6 +16,6 @@ jobs:
         with: { fetch-depth: 1 }
       - run: pip install -q pillow cairosvg 2>/dev/null || true
       - run: |
-          [ "$(date -u +%Y%m%d%H%M)" -ge 202612190550 ] || { echo "too early"; exit 0; }
+          N=$(date -u +%Y%m%d%H%M); [ "$N" -ge 202612190550 ] && [ "$N" -le 202612190715 ] || { echo "outside 05:50-07:15 window, skipping (GitHub ran late)"; exit 0; }
           git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
           python3 data/scheduled/2026-12-19-canvey-lead.py

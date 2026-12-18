@@ -2,6 +2,9 @@
 republishes the Canvey story with a refreshed headline (so it shows updated 05:54) and makes it the lead until 07:30."""
 import json, os, subprocess, sys, datetime
 ID = "ct-canvey-eight-charged-drugs-investigation-romford-202612"
+n = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d%H%M")
+if not ("202612190550" <= n <= "202612190715"):
+    sys.exit("outside 05:50-07:15 window, skipping")
 ed = json.load(open("edition.json"))
 if (ed.get("lead") or {}).get("id") == ID and str(ed["lead"].get("since", "")).startswith("2026-12-19"):
     sys.exit("already lead")

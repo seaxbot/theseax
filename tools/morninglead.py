@@ -13,6 +13,9 @@ ed = json.load(open("edition.json"))
 now = datetime.now(timezone.utc)
 P = lambda s: datetime.fromisoformat(str(s).replace("Z", "+00:00"))
 lead = ed.get("lead") or {}
+_m = now.hour * 60 + now.minute
+if not (350 <= _m <= 435) and not os.environ.get("DRY"):
+    sys.exit("outside 05:50-07:15, skipping (GitHub ran late)")
 if str(lead.get("since", ""))[:10] == now.strftime("%Y-%m-%d") and str(lead.get("since", ""))[11:13] in ("05", "06"):
     sys.exit("fresh lead already set this morning")
 recent = {h["id"] for h in (lead.get("history") or []) if P(h["at"]) > now - timedelta(hours=12)}
