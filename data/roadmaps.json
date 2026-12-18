@@ -2350,6 +2350,10 @@
   "town": "Southend",
   "w": 1200
  },
+ "southend-coastguard-historic-ordnance-foreshore-eod-removed-18-december": {
+  "none": "no road named",
+  "sig": "[[], \"Southend-on-Sea\", null]"
+ },
  "southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday": {
   "after": 0,
   "h": 750,
