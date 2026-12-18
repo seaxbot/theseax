@@ -15156,6 +15156,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; yesterday's guide and 16 Dec post now approved (34 Published, none declined); fact: Braintree garden waste off Mon 21 Dec, restarts Mon 11 Jan (xmas-services.json); #braintree; share ask; owner's illustration in preview; newest post not ours; composer read The Seax; legal check x3; held for admin approval"
+  },
+  {
+   "g": "everything-loughton-chigwell-epping-2403",
+   "s": "christmas-services",
+   "t": 1797590424000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact used: Chigwell Luxborough Lane recycling centre closes 1pm Christmas Eve; #epping-forest; share ask; owner's illustration in preview; none pending before (Robbie Ellis post approved), newest post not ours; composer read The Seax; held for admin approval; UNDER CHECK: centre's listed closed days"
   }
  ],
  "joins": [
