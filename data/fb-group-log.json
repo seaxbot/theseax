@@ -15060,6 +15060,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 09:02 run 18 Dec; OWNER PUSH Christmas services; fact: Harlow green waste subscription off 21 Dec to 4 Jan, real trees out on January collection day (xmas-services.json); #harlow; share ask; owner's illustration in preview; no Seax post pending, newest post not ours; composer read The Seax; legal check x3; in Published list"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "christmas-services",
+   "t": 1797587606693,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 09:02 run 18 Dec; OWNER PUSH Christmas services; fact: Basildon offices 9am to 1pm 24 Dec, emergency repairs 0800 011 3241 (xmas-services.json); #basildon; share ask; owner's illustration in preview; no Seax post pending, newest post not ours; composer read The Seax; legal check x3; in Published list"
   }
  ],
  "joins": [
