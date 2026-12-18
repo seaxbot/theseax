@@ -1267,6 +1267,10 @@ table.tf{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numer
 .sky-dawn .skyline svg circle[fill="#f4cf95"],.sky-dusk .skyline svg circle[fill="#f4cf95"]{fill:#ffc58a;opacity:.55;transform:scale(1.5)}
 .sky-night .skyline svg circle[fill="#f2b84b"],.sky-night .skyline svg circle[fill="#f4cf95"]{opacity:0;transform:translateY(60px)}
 .sky-night .skyline svg [stroke="#5b6478"]{stroke:#2a3350}
+/* Owner, 18 Dec 2026 23:24: buildings "really difficult to see" at night. A soft moonlit outline round every dark shape at dusk and night. */
+.sky-night .skyline svg [fill="#0e1b30"],.sky-dusk .skyline svg [fill="#0e1b30"]{stroke:#7d8db3;stroke-width:1.4px;stroke-opacity:.75;paint-order:stroke;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.sky-night .skyline svg [stroke="#0e1b30"],.sky-dusk .skyline svg [stroke="#0e1b30"]{filter:drop-shadow(0 0 .8px #7d8db3)}
+.sky-night .skyline svg [fill="#0e1b30"]{fill:#0a1020}
 /* Christmas and New Year skylines at dusk and night: drop their pale daytime wash so the dark sky shows, let the lights glow,
    whiten the snow, and use the Christmas Eve scene's own moon */
 .sky-dusk .skyline svg rect[fill="url(#dusk)"],.sky-night .skyline svg rect[fill="url(#dusk)"],.sky-dawn .skyline svg rect[fill="url(#dusk)"],
