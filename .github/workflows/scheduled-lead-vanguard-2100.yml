@@ -1,0 +1,24 @@
+name: Scheduled lead - 21:00 Fri 18 Dec (Operation Vanguard)
+# Owner, 18 Dec 2026 17:25: "vanguard ... goes top from 2100". Held until 07:00 Sat (the 06:15 newsroom leaves it).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "1 21 18 12 *"
+    - cron: "25 21 18 12 *"
+permissions:
+  contents: write
+concurrency: scheduled-lead-vanguard
+jobs:
+  lead:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          [ "$(date -u +%Y%m%d%H%M)" -ge 202612182100 ] || { echo "too early"; exit 0; }
+          python3 -c "import json,sys; sys.exit(0 if json.load(open('edition.json'))['lead'].get('id')!='operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree' else 1)" || { echo "already lead"; exit 0; }
+          git config user.name "The Seax scheduler"
+          git config user.email "seaxbot@users.noreply.github.com"
+          python3 tools/setlead.py operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree 2026-12-19T07:00:00Z
