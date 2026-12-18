@@ -1,0 +1,27 @@
+name: Scheduled stories - Essex Police overnight batch (18-19 Dec)
+# Owner, 18 Dec 2026 22:11: one uncovered Essex Police story an hour, all live by 05:45. No Claude usage.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "31 23 18 12 *"
+    - cron: "31 0 19 12 *"
+    - cron: "31 1 19 12 *"
+    - cron: "31 2 19 12 *"
+    - cron: "31 3 19 12 *"
+    - cron: "31 4 19 12 *"
+    - cron: "31 5 19 12 *"
+permissions:
+  contents: write
+concurrency: scheduled-police-overnight
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          git config user.name "The Seax scheduler"
+          git config user.email "seaxbot@users.noreply.github.com"
+          python3 data/scheduled/2026-12-19-police-overnight-publish.py || true
