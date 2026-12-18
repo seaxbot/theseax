@@ -15164,6 +15164,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact used: Chigwell Luxborough Lane recycling centre closes 1pm Christmas Eve; #epping-forest; share ask; owner's illustration in preview; none pending before (Robbie Ellis post approved), newest post not ours; composer read The Seax; held for admin approval; WRONG FACT, CORRECTED BY EDIT about 10:43 while still pending (no member saw it): that centre is closed every Wed and Thu, so shut on Christmas Eve"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "christmas-services",
+   "t": 1797590655000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 10:02 run 18 Dec; OWNER PUSH Christmas services; fact: Halstead Young Farmers collect real trees Sun 10 Jan (xmas-services.json); #braintree; share ask; owner's illustration in preview; none pending before, newest post not ours; composer read The Seax; legal check x3; held for admin approval"
   }
  ],
  "joins": [
