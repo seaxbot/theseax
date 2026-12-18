@@ -1,6 +1,6 @@
 # Stansted to get direct flights to Cairo with EgyptAir from June
 
-**Four flights a week will link the airport with Egypt's capital, giving Essex travellers a new route to the pyramids.**
+**Four flights a week will link the airport with Egypt's capital. They start on 1 June.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Stansted, Essex, England. Published: Friday 18 December 2026, 12:48 (UK time). Section: News. Topic: Transport.
 
@@ -11,7 +11,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sta
 
 ## The story
 
-EgyptAir will start flying between London Stansted and Cairo on 1 June 2027.
+EgyptAir will start flying between London Stansted and Cairo next summer, with the first flight due in June 2027.
 
 It will be the airline's first scheduled service from the airport. Passengers will also be able to change in Cairo for other cities in Africa and the Middle East, the Bishop's Stortford Independent reported.
 

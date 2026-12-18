@@ -1,6 +1,6 @@
 # Binderella and Count Trashula join Castle Point Council's bin lorries
 
-**Children have named six new recycling trucks, and two South Benfleet pupils drew the pictures that go on them.**
+**Children have named the council's six new recycling trucks. Two South Benfleet pupils drew the winning designs.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: South Benfleet, Essex, England. Published: Friday 18 December 2026, 16:16 (UK time). Section: News. Topic: Community.
 

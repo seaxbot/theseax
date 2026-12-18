@@ -1,6 +1,6 @@
 # Tilbury Family Hub to run free art sessions with Young V&A
 
-**Children aged two to five can join in with a parent or carer, and there is a free museum trip too.**
+**Thurrock children aged two to five can join in with a parent or carer. A museum trip is included.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Tilbury, Essex, England. Published: Friday 18 December 2026, 14:53 (UK time). Section: Community. Topic: Community.
 

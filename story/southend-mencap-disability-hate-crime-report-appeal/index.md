@@ -11,7 +11,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
-Sharon Paxman, director of Southend Mencap since September, told BBC Essex presenter Ian Puckey that disabled people in and around Southend-on-Sea have been intimidated, spat at and pushed to take money out of cash machines. In one case a woman was pushed out of her wheelchair, which she called "absolutely heartbreaking and completely unacceptable".
+Disabled people in and around Southend-on-Sea have been intimidated, spat at and pushed to take money out of cash machines. Sharon Paxman, director of Southend Mencap since September, described the abuse to BBC Essex presenter Ian Puckey. In one case a woman was pushed out of her wheelchair, which she called "absolutely heartbreaking and completely unacceptable".
 
 Her charity already takes hate crime referrals from Essex Police and wants to build on that link. Essex Police said it solved 560 hate crimes across the county last year, 25% more than five years earlier, and urged victims to come forward.
 

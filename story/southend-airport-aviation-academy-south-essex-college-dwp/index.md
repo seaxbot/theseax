@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
-A new Aviation Academy aims to train local people for jobs at London Southend Airport, run jointly by South Essex Colleges Group, the airport and the Department for Work and Pensions.
+A new Aviation Academy aims to train local people for jobs at London Southend Airport. South Essex Colleges Group runs it with the airport and the Department for Work and Pensions.
 
 Participants spend a first day touring the airport, then eight days at the college covering workplace skills, communication, counter-terrorism awareness and interview practice, before returning to the airport to be interviewed for current vacancies. Three courses will run this academic year, timed to the airport's recruitment ahead of summer. The college group says it is the seventh such academy in the country and follows a model used at Stansted.
 
