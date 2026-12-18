@@ -1539,6 +1539,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "farleigh-hospice-christmas-tree-recycling-january-2027-half-million-target": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "felsted-health-centre-building-complete-keys-handed-over-gp-patients-2027": {
   "none": "no town to search near",
   "sig": "[[\"Station Road\", \"Braintree Road\"], null, null]"
@@ -2049,6 +2053,10 @@
  "nhs-essex-health-roadshow-150-residents-southend-harlow-clacton": {
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
+ },
+ "nhs-essex-steps-to-safety-4-4m-gp-domestic-abuse-support-downing-street": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "nick-charrington-new-lord-lieutenant-of-essex": {
   "none": "no road named",
