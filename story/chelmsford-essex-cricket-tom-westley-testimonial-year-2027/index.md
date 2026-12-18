@@ -12,9 +12,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 ## The story
 
-Tom Westley, Essex's longest-serving player, will have a testimonial year in 2027, the club announced on Friday 18 December.
+Essex will honour Tom Westley, its longest-serving player, with a testimonial in 2027, the club announced on Friday 18 December.
 
-A testimonial is a year of fundraising events that a county club grants to a long-serving player in recognition of what they have given the club. Essex said Westley's would mark more than two decades of service on and off the field, and that money raised would also go to charities close to his heart.
+County clubs grant a testimonial to players who have given them long service: a year of fundraising events in the player's name. The club said Westley had served it on and off the field for more than 20 years, and that some of the money raised would go to charities close to his heart.
 
 ## Launch night
 
