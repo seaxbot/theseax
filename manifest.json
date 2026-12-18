@@ -1,0 +1,17 @@
+{
+ "_at": "2026-12-18T10:16:28Z",
+ "files": [
+  {
+   "url": "https://api.os.uk/downloads/v1/products/OpenRoads/downloads?area=GB&format=GeoPackage&redirect",
+   "bytes": 1010630367,
+   "sha256": "677cf4bad76c5cecfa30814fb901396ff52be6aa9f344e402f03d430b0964c42",
+   "lastModified": "Mon, 26 Oct 2026 09:58:46 GMT"
+  }
+ ],
+ "notes": {
+  "OpenRoads": {
+   "version": "2026-10",
+   "name": "OS Open Roads"
+  }
+ }
+}

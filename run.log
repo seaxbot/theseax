@@ -1,0 +1,10 @@
+OpenRoads 2026-10 [('GB', 'ESRI® Shapefile', None, 585789648), ('GB', 'GML', '3', 611788942), ('GB', 'GeoPackage', None, 1010630367), ('GB', 'Vector Tiles', '(MBTiles)', 1352985511)]
+got https://api.os.uk/downloads/v1/products/OpenRoads/downloads?area=GB&format=GeoPackage&redirect 1010630367
+2592204 3
+chase links 2542 roads 1047
+ppd chase 1654
+manifest.json 411
+openroads_gb_chase_links.csv 335656
+openroads_gb_name_counts.csv.gz 1347205
+ppd_ew_chase.csv 95215
+ppd_ew_name_counts.csv.gz 1352057
