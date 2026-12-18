@@ -19,6 +19,10 @@
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
  },
+ "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december": {
+  "none": "no road named",
+  "sig": "[[], \"Ingatestone\", null]"
+ },
  "a12-widening-chelmsford-marks-tey-consent-revocation-consultation": {
   "none": "no road named",
   "sig": "[[], \"Kelvedon\", null]"
@@ -695,6 +699,10 @@
   "town": "Chelmsford",
   "w": 1200
  },
+ "chelmsford-solohaus-eight-homes-homeless-sece-mind-hill-group-planning": {
+  "none": "no road called Housebuilder The Hill near Chelmsford",
+  "sig": "[[\"Housebuilder The Hill\"], \"Chelmsford\", null]"
+ },
  "chelmsford-test-match-ireland-bangladesh-10000-ticket-requests-ballot": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -744,6 +752,10 @@
  "clacton-drug-network-car-wash-seven-men-jailed": {
   "none": "no road named",
   "sig": "[[], \"Clacton\", null]"
+ },
+ "clacton-dura-composites-kings-award-sustainability-st-osyth-priory": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton-on-Sea\", null]"
  },
  "clacton-gary-spooner-jailed-21-years-rape-sexual-assault-harwich": {
   "none": "no road named",
@@ -994,6 +1006,21 @@
   "none": "no road named",
   "sig": "[[], \"Cold Norton\", null]"
  },
+ "crays-hill-ramsden-bellhouse-post-offices-gita-kishori-raval-30-years": {
+  "none": "no town to search near",
+  "sig": "[[\"Crays Hill\"], null, null]"
+ },
+ "cressing-120-homes-witham-road-appeal-allowed-braintree-second-estate": {
+  "after": 2,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-18T09:45:06Z",
+  "road": "Braintree Road",
+  "sig": "[[\"Braintree Road\"], \"Cressing\", null]",
+  "src": "/img/maps/cressing-120-homes-witham-road-appeal-allowed-braintree-second-estate.svg",
+  "town": "Cressing",
+  "w": 1200
+ },
  "ct-chelmsford-bmw-driver-114mph-banned": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -1182,6 +1209,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-bus-survey-routes-matter-most-county-council-10-february-2027": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "essex-children-temporary-accommodation-june-2026": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -1195,6 +1226,10 @@
   "sig": "[[], \"Southend\", null]"
  },
  "essex-commissioner-roger-hirst-e-scooter-sales-should-be-banned": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
+ "essex-community-initiative-fund-2027-grants-10000-open": {
   "none": "no road named",
   "sig": "[[], null, null]"
  },
@@ -1382,6 +1417,10 @@
   "sig": "[[], null, null]"
  },
  "essex-police-county-lines-week-17-arrests-zombie-knife": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
+ "essex-police-former-pc-jack-partridge-gross-misconduct-investigation-failings": {
   "none": "no road named",
   "sig": "[[], null, null]"
  },
@@ -1796,6 +1835,10 @@
   "none": "no road named",
   "sig": "[[], \"Lakeside\", null]"
  },
+ "lakeside-flip-out-adventure-park-rescue-deal-35-jobs-administration": {
+  "none": "no road named",
+  "sig": "[[], \"Thurrock\", null]"
+ },
  "lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
@@ -2106,6 +2149,10 @@
   "none": "no road named",
   "sig": "[[], \"Rochford\", null]"
  },
+ "roxwell-bridge-stonehill-road-closed-until-march-2027-christmas-break": {
+  "none": "no town to search near",
+  "sig": "[[\"Stonehill Road\"], null, null]"
+ },
  "russell-brand-lodges-appeal-conviction-sentence-grays": {
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
@@ -2125,6 +2172,10 @@
  "s-preview-colchester-mansfield-2026-12-05": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
+ },
+ "saffron-walden-68-high-street-boutique-hotel-seven-suites-application": {
+  "none": "roads called High Street far apart near Saffron Walden: not sure which",
+  "sig": "[[\"High Street\"], \"Saffron Walden\", null]"
  },
  "saffron-walden-free-christmas-shopper-buses-27-november-4-december": {
   "none": "no road called Market Square near Saffron Walden",
@@ -2213,6 +2264,10 @@
  "southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
+ },
+ "southend-christmas-toy-drive-6544-toys-2026-thirteenth-year": {
+  "none": "no road called Christmas Toy Drive near Southend-on-Sea",
+  "sig": "[[\"Christmas Toy Drive\"], \"Southend-on-Sea\", null]"
  },
  "southend-cliffs-pavilion-new-foyer-restaurant-cafe-bar-opens": {
   "none": "no road named",
@@ -2720,11 +2775,19 @@
   "none": "no road named",
   "sig": "[[], \"Tolleshunt D'Arcy\", null]"
  },
+ "tube-strikes-called-off-19-december-central-line-epping-loughton-essex": {
+  "none": "no road named",
+  "sig": "[[], \"Loughton\", null]"
+ },
  "ucse-southend-thurrock-540000-health-digital-innovation-centres": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
  "university-of-essex-chris-nicholson-childrens-homes-review-therapeutic-care": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
+ "university-of-essex-irradiator-cancer-research-166000": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
