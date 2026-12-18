@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 Southend United play AFC Fylde at Mill Farm in the National League on Friday 18 December, with kick-off at 7.45pm. Southend are second with 42 points from 22 games, 13 behind leaders Boreham Wood. Fylde are eighth on 36 points from 21 games, outside the play-off places only on goal difference.
 
-Dyer's side won 3-1 when the teams met at Roots Hall in October. Darren Oldaker, Ryan Colclough and Ben Goodliffe scored, after a Goodliffe own goal had put Fylde level. Southend have since beaten Boston United 3-2 on 8 December and Dartford 1-0 in the FA Trophy four days later. Fylde lost 4-0 at home to FC Halifax Town in the Trophy and have won one of their last six games.
+Dyer's side won 3-1 when the teams met at Roots Hall in October. Darren Oldaker put Southend ahead before a Ben Goodliffe own goal drew Fylde level. Ryan Colclough and then Goodliffe himself scored to win it. Southend have since beaten Boston United 3-2 on 8 December and Dartford 1-0 in the FA Trophy four days later. Fylde lost 4-0 at home to FC Halifax Town in the Trophy and have won one of their last six games.
 
 Fylde head coach Craig Mahon is without Zac Jones and Pat Boyes, the Blackpool Gazette reported. Chesterfield have also recalled midfielder Luke Butterfield from his loan. "We had five injuries before the game and seven after it," Mahon said after the Halifax defeat. Southend's own preview gives no injury news. Zavier Massiah-Edwards has left the club after 13 appearances, and midfielder Tommy Backwell is on loan at Dorking Wanderers.
 
