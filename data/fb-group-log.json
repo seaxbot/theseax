@@ -14628,6 +14628,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); Brentwood route schedules 1 to 11 and free text reminders (xmas-services.json); no Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #brentwood; legal check x3; Published list: live"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "christmas-services",
+   "t": 1797576338000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 06:02 run 18 Dec; Christmas services guide (owner push); buses replace Greater Anglia trains Shenfield/Ingatestone to Newbury Park 27 Dec to 3 Jan (xmas-services.json); no earlier Seax post pending, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #chelmsford; legal check x3; 'submitted to group admins', 1 in Pending"
   }
  ],
  "joins": [
