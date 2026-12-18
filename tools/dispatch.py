@@ -3,7 +3,7 @@ vanguard stuff didn't work"). GitHub's one-off timed jobs can be skipped, so eve
 data/schedule.json and this runs every 10 minutes: anything due and not yet done runs, and is marked done.
 A job missed by 10 minutes is picked up on the next pass, so nothing is lost.
 
-data/schedule.json: {"jobs": [{"id", "at": "YYYY-MM-DDTHH:MM:SSZ" (UTC), "cmd": "shell command", "done": "" or time,
+data/schedule.json: {"jobs": [{"id", "at": "YYYY-MM-DDTHH:MM:SSZ" (UTC), "cmd": "shell command", "done": "" or time, "repeat_until": text (optional: keep running every pass until the output contains it),
 "result": "", "daily": "HH:MM" (optional, UTC; repeats every day), "until": "YYYY-MM-DDTHH:MM:SSZ" (optional,
 stop trying after this)}]}. Commands must be safe to run twice (each scheduled script checks whether its work is
 already live)."""
@@ -27,7 +27,7 @@ for j in d["jobs"]:
     r = subprocess.run(j["cmd"], shell=True, capture_output=True, text=True, timeout=1500)
     out = (r.stdout + r.stderr).strip()
     print(f"== {j['id']} (exit {r.returncode})\n{out[-1500:]}")
-    if j.get("repeat_until_nothing") and "nothing due now" not in out and r.returncode == 0:
+    if j.get("repeat_until") and j["repeat_until"] not in out:
         j["result"] = out[-200:]  # stays not done: runs again next pass
     else:
         j["done"], j["result"] = iso(now), out[-200:]

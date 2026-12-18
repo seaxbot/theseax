@@ -7,6 +7,8 @@ ed = json.load(open("edition.json"))
 live = {s.get("id") for s in ed.get("stories", [])}
 now = datetime.datetime.now(datetime.timezone.utc)
 due = [i for i in items if i["id"] not in live and datetime.datetime.fromisoformat(i["slot"].replace("Z", "+00:00")) <= now]
+if all(i["id"] in live for i in items):
+    sys.exit("ALL LIVE")
 if not due:
     sys.exit("nothing due now")
 it = dict(due[0]); it.pop("slot", None)
