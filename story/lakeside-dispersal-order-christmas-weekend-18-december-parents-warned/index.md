@@ -1,6 +1,6 @@
-# Lakeside dispersal order in force from midday today as police warn parents
+# Lakeside dispersal order runs until 1am Sunday as police warn parents
 
-**Police have extra powers to move people on around Lakeside Shopping Centre from 12pm today until 1am on Sunday.**
+**Police have extra powers to move people on around Lakeside Shopping Centre this weekend.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Lakeside, Essex, England. Published: Friday 18 December 2026, 08:10 (UK time). Updated: Friday 18 December 2026, 08:17. Section: News. Topic: Police.
 

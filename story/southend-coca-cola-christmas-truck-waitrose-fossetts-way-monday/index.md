@@ -1,24 +1,24 @@
-# Southend welcomes the Coca-Cola Christmas truck today from 11am
+# Coca-Cola Christmas truck's Southend stop on Monday 14 December
 
-**Festive games, photos and sample cans at Waitrose on Fossetts Way until 8pm. Entry costs nothing.**
+**Festive games, photos and sample cans were planned at Waitrose on Fossetts Way. Entry was free.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Saturday 12 December 2026, 10:33 (UK time). Updated: Monday 14 December 2026, 06:00. Section: News. Topic: What's On.
 
 ## Key points
 
-- Cans on offer include the new Holiday Creamy Vanilla
+- Cans on the list included the new Holiday Creamy Vanilla
 - Coca-Cola is giving food charity Felix the equivalent of one million meals
 - The truck last came to Southend in 2017
 
 ## The story
 
-Holidays are coming to Southend today. The Coca-Cola Christmas truck is parked at Waitrose on Fossetts Way, next to Eastern Avenue, until 8pm.
+The Coca-Cola Christmas truck was booked to stop in Southend on Monday 14 December. It was due at Waitrose on Fossetts Way, next to Eastern Avenue, from 11am to 8pm.
 
-## What to expect
+## What was planned
 
-Families can drop in at any time, and it is free to get in. There are photo opportunities with the illuminated truck, festive games and merchandise giveaways.
+Families could drop in at any time, free of charge. The plans included photos with the illuminated truck, festive games and merchandise giveaways.
 
-Free sample cans are being handed out, including Coca-Cola Original Taste, Coca-Cola Zero Sugar, Diet Coke and Holiday Creamy Vanilla.
+Free sample cans were on the list too, including Coca-Cola Original Taste, Coca-Cola Zero Sugar, Diet Coke and Holiday Creamy Vanilla.
 
 ## A million meals
 
@@ -34,11 +34,9 @@ He warned that winter would be especially hard, with some people forced to choos
 
 ## Back in Southend
 
-It is not the truck's first trip to the city. It stopped on the High Street, outside the Victoria shopping centre, on 29 November 2017, and it has also called at Lakeside and Basildon in past years.
+It was not the truck's first trip to the city. It stopped on the High Street, outside the Victoria shopping centre, on 29 November 2017, and it has also called at Lakeside and Basildon in past years.
 
 This year, for the first time, the public voted on where the truck should stop. The tour began in Bristol.
-
-Expect the car park to be busy, especially after school and into the evening, so allow extra time if you are driving.
 
 ## Sources
 

@@ -1,22 +1,21 @@
-# Leigh votes today: eight candidates in Southend council by-election
+# Leigh by-election: the eight candidates who stood on 10 December
 
-**Polls are open from 7am to 10pm today (Thursday 10 December) to fill the Leigh ward seat left by Green councillor Stuart Allen.**
+**Simon Gittus won the Leigh ward seat for the Green Party. These were the names on the ballot paper.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Thursday 10 December 2026, 00:01 (UK time). Section: News. Topic: Elections.
 
 ## Key points
 
 - Five polling stations across the ward
-- Vacancy follows Green councillor Stuart Allen's resignation
-- Accepted photo ID needed to vote
+- Vacancy followed Green councillor Stuart Allen's resignation
 
 ## The story
 
-Voters in Leigh choose a new Southend-on-Sea City councillor today (Thursday 10 December), with eight candidates standing for one seat.
+Voters in Leigh chose a new Southend-on-Sea City councillor on Thursday 10 December, with eight candidates standing for one seat. The Greens held it: [read the full result](https://theseax.com/story/leigh-ward-by-election-result-greens-hold-simon-gittus/).
 
-The by-election follows the resignation of Green councillor Stuart Allen. The South East Essex Green Party said in October that he was stepping down for health reasons, having represented Leigh since May 2024.
+The by-election followed the resignation of Green councillor Stuart Allen. The South East Essex Green Party said in October that he was stepping down for health reasons, having represented Leigh since May 2024.
 
-The candidates, as listed on the council's notice of poll, are:
+The candidates, as listed on the council's notice of poll, were:
 
 Frank Thomas Bird (ReformUK - Changing Politics for Good); Stephen Joseph Cummins (Liberal Democrats); Paul David Gilson (The Conservative Party Candidate); Simon Gittus (Green Party).
 
@@ -24,13 +23,9 @@ Rio Holder (Restore Britain); Lydia Ann Hyde (Labour and Cooperative Party); Jas
 
 The Green Party's candidate, Simon Gittus, is Stuart Allen's husband, the party said when it selected him.
 
-Polling stations are open from 7am to 10pm. There are five: Our Lady of Lourdes Centre in Marguerite Drive and two booths at Leigh Wesley Church Hall in Elm Road.
+Polling stations were open from 7am to 10pm. There were five: Our Lady of Lourdes Centre in Marguerite Drive and two booths at Leigh Wesley Church Hall in Elm Road.
 
-The others are Leigh Library in Broadway West and the Glendale Room at West Leigh Baptist Church, 1150 London Road.
-
-Voters should check their poll card for which station to use, and must bring an accepted form of photo ID.
-
-The Seax will report the result.
+The others were Leigh Library in Broadway West and the Glendale Room at West Leigh Baptist Church, 1150 London Road.
 
 ## Sources
 

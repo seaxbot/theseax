@@ -1,14 +1,14 @@
-# A12 southbound to shut between Chelmsford and Brentwood from Friday night
+# A12 southbound between Chelmsford and Brentwood listed as shut until 5am Sunday
 
-**The London-bound road is due to close at 9pm for rebuilding work. Check before you drive on Saturday too.**
+**The London-bound road is being rebuilt. Check the live listing before you drive on Saturday.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Margaretting, Ingatestone, Essex, England. Published: Friday 18 December 2026, 06:20 (UK time). Section: News. Topic: Transport.
 
 ## Key points
 
-- Listed as shut until 5am on Sunday 20 December
-- Hatfield Peverel northbound exit also shut overnight
-- A signed diversion will be in place
+- Listed as shut from 9pm on Friday 18 December
+- The official listing gives no diversion route
+- Closures can change at short notice
 
 ## The story
 
@@ -16,19 +16,19 @@ Drivers heading towards London on the last weekend before Christmas face a closu
 
 National Highways data lists the southbound carriageway as shut from junction 15, on the edge of Chelmsford, to junction 12, near Brentwood. The closure is listed from 9pm on Friday 18 December until 5am on Sunday.
 
-The reason given is reconstruction or renewal of the road. Traffic will be sent along a signed diversion, but the listing does not describe the route.
+The reason given is reconstruction or renewal of the road. Traffic is due to be sent along a signed diversion, but the listing does not describe the route.
 
-## Will it be shut on Saturday daytime?
+## Is it shut on Saturday daytime?
 
-That is the part to check. National Highways' data, looked at again on Friday morning, lists one full closure running straight through from Friday night to 5am on Sunday.
+The listing says yes. National Highways' data, looked at again on Friday morning, showed one full closure running straight through from Friday night to 5am on Sunday.
 
-But an earlier listing showed Friday's work as overnight only, ending at 5am. Closures can also change at short notice, so look at National Highways' road closure report before you set off.
+An earlier listing had shown Friday's work as overnight only, ending at 5am. Closures can also change at short notice, so look at National Highways' road closure report before you set off.
 
 ## Other A12 works
 
-The northbound exit at junction 20a, for Hatfield Peverel, is listed as shut from 9pm on Friday to 5am on Saturday.
+The northbound exit at junction 20a, for Hatfield Peverel, was listed as shut from 9pm on Friday to 5am on Saturday.
 
-A northbound lane is also due to be closed overnight on Friday between junctions 13 and 14.
+A northbound lane was also due to close overnight on Friday between junctions 13 and 14.
 
 ## A stretch that has already caused trouble
 
