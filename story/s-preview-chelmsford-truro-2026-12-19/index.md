@@ -1,27 +1,24 @@
-# Chelmsford City travel to second-placed Truro City on Saturday
+# Chelmsford City fightback falls short in 3-2 defeat at Truro
 
-**The Clarets have lost only one league game all season. They now face a title contender in Cornwall.**
+**The Clarets were three goals down before Rhys Browne and Jack Barham struck. It is only their second league loss this season.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 18 December 2026, 18:24 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Saturday 19 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- August's meeting in Essex finished goalless
-- Jack Barham has scored six times in his last five league matches
-- City host Braintree Town on Boxing Day
+- The crowd was 1,886, including 67 from Chelmsford
+- Jack Roles came off after 61 minutes
+- Braintree Town visit on Boxing Day, kick-off 3pm
 
 ## The story
 
-Chelmsford City play Truro City at the Truro City Stadium on Saturday 19 December, with kick-off at 3pm. Truro are second in National League South with 41 points from 20 games. Chelmsford are seventh on 36 points from 21, two points behind fifth place.
+Chelmsford City lost to second-placed Truro City in National League South on Saturday 19 December. The Clarets stay seventh with 36 points.
 
-City have not played since 7 December, when they beat Hemel Hempstead Town 3-0 at home. Two days before that they beat Slough Town 4-1. Truro won 6-1 at Maidenhead United on 8 December, then needed penalties to get past Walton & Hersham in the FA Trophy.
-
-New signing Jack Roles has four goals in three games for Chelmsford. Kamani McFarlane will not be there, as he has joined Maidenhead on a short-term loan. "We're going into Saturday's game on a good run of form," manager Mark Cooper told the club website. Truro's own preview says Zac Bell is back from injury.
+Truro's opener was a stroke of luck. Goalkeeper Marriott's clearance hit Tom Dean and bounced in. Tyler Harvey added the second just before the break and later diverted in a Riley-Lowe pass. City then scored twice in the next six minutes. Substitute Browne's shot went in off a deflection and Barham flicked home at the near post, but there was no equaliser.
 
 ## Sources
 
-- [Chelmsford City FC](https://chelmsfordcityfc.com/fixture/2026-2027-truro-city-vs-chelmsford-city-19-12-2026/)
-- [Truro City: match preview](https://trurocity.co.uk/2026/12/truro-city-vs-chelmsford-city-match-preview/)
+- [Truro City FC](https://trurocity.co.uk/2026/12/truro-city-3-chelmsford-city-2-match-report/)
 - [Football Web Pages: National League South table](https://www.footballwebpages.co.uk/national-league-south/league-table)
 
 ---

@@ -1,30 +1,27 @@
-# Isthmian North: Little Oakley host Bowers & Pitsea in Essex derby
+# Witham Town win nine-goal thriller 5-4 at bottom club Lowestoft
 
-**All ten Essex clubs in the division play on Saturday. Takeley have the hardest trip, to leaders Cambridge City.**
+**Four up at half-time, Witham had to hang on. Canvey Island and Buckhurst Hill also won in Isthmian North.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Friday 18 December 2026, 18:24 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Saturday 19 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Brightlingsea kick off at 1pm, and the other games at 3pm
-- No postponements were listed on Friday evening
-- Ben Allen and Sam Bantick have each scored in Canvey's last three games
+- Lowestoft have let in 93 goals in 23 league games
+- Da Costa scored both Concord goals
+- The Essex clubs play next on 28 December
 
 ## The story
 
-Little Oakley against Bowers & Pitsea is the only all-Essex game in the Isthmian North Division on Saturday 19 December. The two sit next to each other in eighth and ninth. Bowers beat Mulbarton Wanderers 3-0 last Saturday, with two goals from Lo Seye. Oakley drew 2-2 at Takeley.
+Witham Town beat Lowestoft Town in the Isthmian North Division on Saturday 19 December to stay fifth with 41 points. Smith scored twice in the first 14 minutes, and Haysom and Whipps added two more before the break. Lowestoft then hit three in 13 minutes. Elongo got Witham's fifth in the 87th minute, and they needed it, as Pollock scored again deep into stoppage time.
 
-Takeley, 13th with 28 points, go to Cambridge City, who are six points clear on 48. Witham Town are fifth with 38 points. They visit bottom club Lowestoft Town, who have seven points and have let in 88 goals. Witham won 3-0 against Walthamstow last Saturday, then lost 4-2 at Wingate & Finchley in the Velocity Cup on Tuesday.
+Canvey Island beat AFC Sudbury 4-2, with two Cutbush penalties. Buckhurst Hill won 1-0 against Wroxham through Fernandez. Takeley drew 1-1 at leaders Cambridge City thanks to Dorling's goal two minutes from time. Tilbury were 2-0 down at Mulbarton Wanderers but drew 2-2, with Hayrettin levelling in the fifth minute of stoppage time.
 
-Canvey Island, 12th with 28 points, are at home to AFC Sudbury, who are 18th with 21. Canvey are unbeaten in three league games. Concord Rangers, 14th with 27, go to fourth-placed Hashtag United, who beat Mulbarton 4-0 on Tuesday. Tilbury, tenth with 29, travel to Mulbarton after a 3-2 home defeat by Fakenham Town.
-
-Buckhurst Hill, 11th with 29 points, host Wroxham, who have 27. Brightlingsea Regent and Grays Athletic are both in the bottom four. Brightlingsea have 21 points and are at home to third-placed Gorleston, after winning 4-1 at Sudbury last week. Grays host seventh-placed Felixstowe & Walton United. They drew 1-1 at second-placed Redbridge last time out.
+The Essex derby between Little Oakley and Bowers & Pitsea ended 1-1. Sidibe put Bowers in front and Hipkin equalised nine minutes from the end. Concord Rangers lost 5-2 at Hashtag United, and Brightlingsea Regent went down 1-0 at home to Gorleston. Grays Athletic's game with Felixstowe & Walton United was called off after a pitch inspection.
 
 ## Sources
 
-- [Non League Matters](https://www.nonleaguematters.co.uk/divisions/11/)
-- [Football Web Pages: Isthmian North results](https://www.footballwebpages.co.uk/isthmian-football-league-north-division/fixtures-results)
-- [Isthmian League: Witham depart the Velocity Cup](https://www.isthmian.co.uk/articles/four-for-the-fourth-place-tags-and-witham-depart-the-velocity-cup)
+- [Football Web Pages](https://www.footballwebpages.co.uk/isthmian-football-league-north-division/fixtures-results)
+- [Non League Matters: Isthmian North](https://www.nonleaguematters.co.uk/divisions/11/)
 
 ---
 Story page: https://theseax.com/story/s-preview-isthmian-north-essex-2026-12-19/
