@@ -1,4 +1,4 @@
-# Harlow Council's Christmas film Harlow Alone takes a festive nod from Home Alone
+# Harlow Alone: council gives Home Alone a Harlow twist for Christmas
 
 **The five-and-a-half-minute film was shared by council leader Dan Swords on Friday evening. Nearly 6,000 people had watched it by Saturday morning.**
 
