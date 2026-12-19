@@ -1,0 +1,23 @@
+name: Scheduled stories - Southend at Fylde report (19 Dec 05:00)
+# Owner, 19 Dec 2026 00:55: Southend 2-1 loss story for 05:00 UK. No Claude usage.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "2 5 19 12 *"
+    - cron: "17 5 19 12 *"
+    - cron: "41 5 19 12 *"
+permissions:
+  contents: write
+concurrency: scheduled-southend-fylde
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          git config user.name "The Seax scheduler"
+          git config user.email "seaxbot@users.noreply.github.com"
+          python3 data/scheduled/2026-12-19-southend-fylde-publish.py || true
