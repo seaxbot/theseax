@@ -39,7 +39,7 @@
    "repeat_until": "ALL LIVE",
    "cmd": "python3 data/scheduled/2026-12-19-police-appeals-publish.py",
    "done": "",
-   "result": ""
+   "result": "2 story pages from this edition, 1511 in archive, 14 briefings, 32 files changed\nPUSHED dcc374a (attempt 1, remote was 2871ee4)\n\nPUBLISHED uttlesford-wally-smith-wanted-recall-prison-chelmsford-dunmow"
   }
  ]
 }
