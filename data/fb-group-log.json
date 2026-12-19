@@ -5738,6 +5738,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); its one post today; Southend Victoria trains only to Shenfield 27 Dec to 3 Jan, buses on to Newbury Park (xmas-services.json trains); none pending before, newest post not ours; composer read The Seax; owner's illustration in published post; share ask; link #southend; legal check x3; in Published list"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "christmas-services",
+   "t": 1797669497000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Braintree garden waste stops Mon 21 Dec, back Mon 11 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #braintree; legal check x3; held, then approved within a minute (notification)"
   }
  ],
  "joins": [
