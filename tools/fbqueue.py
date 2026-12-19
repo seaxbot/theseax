@@ -163,6 +163,7 @@ j = text[text.find("["): text.rfind("]") + 1]
 res = {r["pair"]: r for r in json.loads(j)}
 queue, dropped = [], []
 seen_hooks = set()
+SIGN_OFF = "Follow The Seax for Essex news"   # owner, 19 Dec 2026 19:10: every group post ends with this line
 for n, (sid, g) in enumerate(final):
     r = res.get(n) or {}
     hook = re.sub(r"\s*[\u2014\u2013]\s*", ", ", (r.get("hook") or "").strip())
@@ -178,7 +179,7 @@ json.dump(out, open(os.path.join(sys.argv[1], "queue.json"), "w"), ensure_ascii=
 with open(os.path.join(sys.argv[1], "queue.txt"), "w") as f:
     f.write(f"FB GROUPS QUEUE built {out['built']} by {MODEL} ({len(queue)} posts ready, {len(dropped)} dropped)\n")
     for q in queue:
-        f.write(f"{q['n']:>3}. {q['groupName']} ({q['members']}) | {q['story']}\n     {q['hook']}\n     {q['url']}\n")
+        f.write(f"{q['n']:>3}. {q['groupName']} ({q['members']}) | {q['story']}\n     {q['hook']}\n     {q['url']}\n     {SIGN_OFF}\n")
     for d in dropped: f.write(f"DROPPED {d['story']} in {d['group']}: {d['why']}\n")
 with open(os.path.join(sys.argv[1], "usage.jsonl"), "a") as f:
     f.write(json.dumps({"t": out["built"], **usage, "ready": len(queue)}) + "\n")
