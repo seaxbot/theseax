@@ -68,8 +68,14 @@ def call(prompt):
     or with ANTHROPIC_API_KEY if that is set instead."""
     import anthropic
     client = anthropic.Anthropic(max_retries=3)
-    m = client.messages.create(model=MODEL, max_tokens=4000, messages=[{"role": "user", "content": prompt}])
-    text = "".join(getattr(b, "text", "") for b in m.content)
+    kw = dict(model=MODEL, max_tokens=12000, messages=[{"role": "user", "content": prompt}])
+    try:
+        m = client.messages.create(thinking={"type": "disabled"}, **kw)
+    except Exception as e:
+        print("thinking off not accepted, retrying plain:", str(e)[:200])
+        m = client.messages.create(**kw)
+    print("stop:", m.stop_reason, "blocks:", [b.type for b in m.content])
+    text = "".join(b.text for b in m.content if b.type == "text")
     u = m.usage
     return text, {"input_tokens": u.input_tokens, "output_tokens": u.output_tokens}
 
