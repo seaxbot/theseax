@@ -696,6 +696,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "chelmsford-missing-man-bing-bunham-30-pump-lane-police-search": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-19T22:43:54Z",
+  "road": "Pump Lane",
+  "sig": "[[\"Pump Lane\"], \"Chelmsford\", null]",
+  "src": "/img/maps/chelmsford-missing-man-bing-bunham-30-pump-lane-police-search.svg",
+  "town": "Chelmsford",
+  "w": 1200
+ },
  "chelmsford-moulsham-street-e-scooters-police-mp-warning": {
   "after": 1,
   "h": 750,
