@@ -7,7 +7,7 @@
    "repeat_until": "ALL LIVE",
    "cmd": "python3 data/scheduled/2026-12-19-police-overnight-publish.py",
    "done": "",
-   "result": "nothing due now"
+   "result": "y pages from this edition, 1499 in archive, 14 briefings, 767 files changed\nPUSHED 936709a (attempt 1, remote was 778a68c)\n\nPUBLISHED essex-police-shoplifting-arrests-charges-up-christmas-warning-2026"
   },
   {
    "id": "canvey-lead-2026-12-19",
