@@ -77,6 +77,9 @@ for sid in pick:
         k = g["key"]
         if (k, sid) in done or per_group_24h.get(k, 0) >= 3 or k in pending: continue
         if g.get("kind") in ("sport", "politics") and "sport" not in w: continue
+        tag = s.get("tag") or ""
+        if g.get("onlyTags") and tag not in g["onlyTags"]: continue
+        if g.get("avoidTags") and tag in g["avoidTags"]: continue
         m = [x.lower() for x in (g.get("match") or [])]
         local = any(x and x in w for x in m)
         county = g.get("kind") == "county" or "essex" in m
@@ -119,7 +122,7 @@ Today is {day} (UK time). For EACH pair below, write the hook for that story in 
 
 HOOK RULES (the owner's): at most TWO short sentences, ideally under 25 words, written for that group's town (use that town's own figure, street or detail if the story has one), the most striking fact first, plain friendly British English, no clickbait, no hashtags, no emoji strings, NO em dashes or en dashes, and never the same wording twice across the whole list. Facts ONLY from the story; never add or imply anything it does not say.
 
-GROUP RULES: read each group's rules, kind, posting days and tags. A Seax story is LOCAL NEWS, not a business advert or promotion: rules that limit business, advertising or promotion posts to certain days do NOT apply to it, unless the rules say in so many words that Seax or news-link posts count as business posts. "seax_posts_live_here_last_4_days" above 0 means the group has accepted Seax news posts recently, so treat it as allowed. Mark ok=false ONLY for a clear reason: the rules ban news links, links or Pages; the group is limited to a topic the story is not about (for example a travel-only group and a non-travel story, a nostalgia-only group and hard news); the story is about a different town from the group's; or posting days that apply to ALL posts exclude today. When in doubt about rules (not law), allow it: the desk reads the rules again before posting.
+GROUP RULES: read each group's rules, kind, posting days and tags. A Seax story is LOCAL NEWS, not a business advert or promotion: rules that limit business, advertising or promotion posts to certain days do NOT apply to it, unless the rules say in so many words that Seax or news-link posts count as business posts. "seax_posts_live_here_last_4_days" above 0 means the group has accepted Seax news posts recently, so treat it as allowed. Mark ok=false ONLY for a clear reason: the rules ban news links, links or Pages; the group is limited to a topic the story is not about (for example a travel-only group and a non-travel story, a nostalgia-only group and hard news); the story is about a different town from the group's; or posting days that apply to ALL posts exclude today. TOPIC LIMITS ARE STRICT: if the rules or kind say the group is for one subject only (rail or c2c, nostalgia or heritage, events or what's on, travel or traffic, crime watch), any story outside that subject is ok=false, however big the story. onlyTags and avoidTags are strict too. Only DAY limits aimed at business or advertising posts are relaxed. When in doubt about day rules alone, allow it: the desk reads the rules again before posting.
 
 LEGAL CHECK, do it twice for every hook: (1) nothing beyond the story; (2) crime and courts: nobody named or identifiable before charge unless police named them; charged cases are active, so no comment, speculation, guilt, previous convictions or linking anyone to footage; "alleged" stays alleged; (3) no child identified, no victim of a sexual offence identified, inquests only as the facts heard; (4) nothing defamatory about a named person or business beyond what the story attributes. If ANY doubt, ok=false with the reason.
 
