@@ -1,3 +1,6 @@
+# OWNER STORY WATCH (Sat 19 Dec 2026, 20:51): MISSING AVELEY MAN DANIEL ROSS, 63
+Story "aveley-missing-man-daniel-ross-63-love-lane-fields-police-search" (owner pick, from the Essex Police Facebook post; pinned top of the front until 12:00 Sun 20 Dec, owner: "keep in morning top stories"). EVERY RUN: check Essex Police (Facebook, website news via the built-in browser, never WebFetch essex.police.uk) for an update. If he is found: update the story at once (headline "Aveley man Daniel Ross found" or the police wording, say he has been found, thank-you line if police give one), REMOVE his picture from data/portraits.json, unpin him, and email the owner. Never speculate about why he is missing or about his health. If police give new details (sightings, clothing), add them with the time.
+
 # OWNER STORIES VIA --items (19 Dec 2026): publish.py --items puts an item in "courts" unless it has "section": "stories". Set section "stories" for every non-court owner story.
 
 # FRONT DROP (owner, 19 Dec 2026 00:15): edition.frontDrop [{id, until}] keeps a story off the front. The A12 closure story is off the front until Tue 22 Dec 06:00; do not put it back.
