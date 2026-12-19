@@ -2,14 +2,14 @@
 "I've claimed it - make the most of it").
 
 Runs inside .github/workflows/feeds-collect.yml after the collector, only when the repository secret
-ANTHROPIC_API_KEY is set. Reads the new items in latest.txt plus what the site already has (edition.json and the
+data/anthropic-wif.env holds the keyless (Workload Identity Federation) sign-in IDs. Reads the new items in latest.txt plus what the site already has (edition.json and the
 last 60 days of data/archive.json), asks a small fast Claude model to sort them, and writes triage.txt to the
 feed-data branch for the newsroom and the 5.30pm gap check.
 
 It never publishes anything and never fetches a lead's link: it only ranks the headlines the collector already saved.
 Usage: python3 tools/feeds/triage.py <feeds dir> <repo dir>
 """
-import json, os, sys, time, urllib.request, urllib.error
+import json, os, sys
 from datetime import datetime, timedelta, timezone
 
 MODEL = os.environ.get("SEAX_TRIAGE_MODEL", "claude-haiku-5-5")
@@ -62,36 +62,27 @@ Then a final line: SUMMARY: <n> P1, <n> P2, <n> P3, <n> already covered.
 {site}
 """
 
-def call(prompt, key):
-    body = json.dumps({"model": MODEL, "max_tokens": 4000,
-                       "messages": [{"role": "user", "content": prompt}]}).encode()
-    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, method="POST", headers={
-        "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=120) as r:
-                d = json.load(r)
-            text = "".join(b.get("text", "") for b in d.get("content", []) if b.get("type") == "text")
-            return text, d.get("usage", {})
-        except urllib.error.HTTPError as e:
-            msg = e.read().decode(errors="replace")[:400]
-            print(f"API error {e.code}: {msg}")
-            if e.code in (429, 500, 502, 503, 529) and attempt < 2:
-                time.sleep(20 * (attempt + 1)); continue
-            raise
-    raise RuntimeError("API unavailable")
+def call(prompt):
+    """Uses the official SDK, which signs in with Workload Identity Federation (no stored key) from the
+    ANTHROPIC_FEDERATION_RULE_ID / ORGANIZATION_ID / SERVICE_ACCOUNT_ID / IDENTITY_TOKEN_FILE environment,
+    or with ANTHROPIC_API_KEY if that is set instead."""
+    import anthropic
+    client = anthropic.Anthropic(max_retries=3)
+    m = client.messages.create(model=MODEL, max_tokens=4000, messages=[{"role": "user", "content": prompt}])
+    text = "".join(getattr(b, "text", "") for b in m.content)
+    u = m.usage
+    return text, {"input_tokens": u.input_tokens, "output_tokens": u.output_tokens}
 
 def main():
     feeds, repo = sys.argv[1], sys.argv[2]
-    key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
-    if not key:
-        print("no ANTHROPIC_API_KEY secret: triage skipped"); return
+    if not (os.environ.get("ANTHROPIC_FEDERATION_RULE_ID") or os.environ.get("ANTHROPIC_API_KEY")):
+        print("no Claude API sign-in configured: triage skipped"); return
     src = os.path.join(feeds, "latest.txt")
     if not os.path.exists(src):
         print("no latest.txt: triage skipped"); return
     feed = open(src, encoding="utf-8", errors="replace").read()[:MAX_FEED_CHARS]
     site = "\n".join(site_headlines(repo))
-    text, usage = call(PROMPT.format(feed=feed, site=site), key)
+    text, usage = call(PROMPT.format(feed=feed, site=site))
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     head = (f"AI TRIAGE of latest.txt, {now} (model {MODEL}, paid from the owner's monthly Claude API credits).\n"
             "A sorting aid only: every fact must still be verified from the named source before anything is written.\n"

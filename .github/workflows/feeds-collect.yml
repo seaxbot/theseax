@@ -12,9 +12,10 @@ on:
     branches: [main]
     # edition.json is here because GitHub skipped most of the scheduled starts on the first night (15 to 16 Nov): every
     # edition any desk publishes now also starts a collection, so the next newsroom run always has a fresh list.
-    paths: [".github/workflows/feeds-collect.yml", "tools/feeds/collect.py", "tools/feeds/triage.py", "tools/feeds/weather.py", "tools/feeds/feeds.json", "edition.json"]
+    paths: [".github/workflows/feeds-collect.yml", "tools/feeds/collect.py", "tools/feeds/triage.py", "data/anthropic-wif.env", "tools/feeds/weather.py", "tools/feeds/feeds.json", "edition.json"]
 permissions:
   contents: write
+  id-token: write
 concurrency: feeds
 jobs:
   collect:
@@ -31,12 +32,28 @@ jobs:
         run: |
           set -o pipefail
           python3 -u tools/feeds/collect.py /tmp/feeds 2>&1 | tee /tmp/feeds/run.log
-      - name: AI triage of the new items (owner's monthly Claude API credits, 19 Dec 2026)
+      - name: AI triage, keyless sign-in to the Claude API (owner's monthly API credits, 19 Dec 2026)
+        id: wif
         continue-on-error: true
-        timeout-minutes: 4
+        run: |
+          if [ -s data/anthropic-wif.env ]; then cat data/anthropic-wif.env >> "$GITHUB_ENV"; echo "on=1" >> "$GITHUB_OUTPUT"; else echo "no data/anthropic-wif.env: triage skipped"; fi
+      - name: Fetch GitHub identity token for Claude
+        if: steps.wif.outputs.on == '1'
+        continue-on-error: true
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            fs.writeFileSync('/tmp/gha-jwt', await core.getIDToken('https://api.anthropic.com'));
+      - name: AI triage of the new items
+        if: steps.wif.outputs.on == '1'
+        continue-on-error: true
+        timeout-minutes: 5
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python3 -u tools/feeds/triage.py /tmp/feeds .
+          ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-jwt
+        run: |
+          pip install -q anthropic
+          python3 -u tools/feeds/triage.py /tmp/feeds .
       - name: Chelmsford weather (Open-Meteo), for edition.weather and the audio bulletin
         continue-on-error: true
         run: python3 tools/feeds/weather.py /tmp/feeds/weather.json
