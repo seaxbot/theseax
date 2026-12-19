@@ -5674,6 +5674,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Barleylands closes 2.30pm Christmas Eve, shut 25 to 28 Dec (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; 'submitted to group admins for approval'"
+  },
+  {
+   "g": "official-spotted-brightlingsea-4774",
+   "s": "christmas-services",
+   "t": 1797668004000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Tendring New Year's Day bins to Tue 5 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #tendring; legal check x3; 'submitted to group admins for approval'"
   }
  ],
  "joins": [
