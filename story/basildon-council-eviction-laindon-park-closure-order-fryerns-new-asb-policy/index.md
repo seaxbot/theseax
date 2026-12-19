@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Lai
 
 - The Laindon Park eviction was on 26 November
 - The Fryerns home had already been under a ban on visitors
-- Hate crime will have its own council policy for the first time
+- Hate crime will have its own separate council policy
 
 ## The story
 

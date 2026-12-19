@@ -3,4 +3,4 @@
 - 18 Dec 2026: if a headline stops matching a picture rule (e.g. "security patrols"), add a portraits.json match so the story keeps its picture.
 - 18 Dec 2026: a single-source story is cut short by the site; add background sources so it shows in full.
 - 18 Dec 2026: say "historic" or "old" when a source does not say "wartime"; never add detail the source does not give.
-- 19 Dec 2026: publish.py overwrites edits made directly to edition.json, so add What's On listings after the stories are published.
+- 19 Dec 2026: publish.py overwrites edits made directly to edition.json and data/source-photos.json, so add What's On listings and photo requests after the stories are published.
