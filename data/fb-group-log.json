@@ -5762,6 +5762,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Basildon Friday rounds 25 Dec to Tue 29 Dec, 1 Jan to Tue 5 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; 'submitted to group admins for approval'"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "christmas-services",
+   "t": 1797670095000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Coxtie Green Road tip 1pm Christmas Eve, shut 25 and 26 Dec, booking needed (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in published post; share ask; link #brentwood; legal check x3; in Published list"
   }
  ],
  "joins": [
