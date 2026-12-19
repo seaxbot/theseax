@@ -85,6 +85,17 @@
   "none": "no road named",
   "sig": "[[], \"Rochford\", null]"
  },
+ "aveley-missing-man-daniel-ross-63-love-lane-fields-police-search": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-19T20:52:11Z",
+  "road": "Love Lane",
+  "sig": "[[\"Love Lane\"], \"Aveley\", null]",
+  "src": "/img/maps/aveley-missing-man-daniel-ross-63-love-lane-fields-police-search.svg",
+  "town": "Aveley",
+  "w": 1200
+ },
  "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
