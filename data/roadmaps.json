@@ -1763,6 +1763,10 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-council-christmas-film-harlow-alone-home-alone-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Harlow\", null]"
+ },
  "harlow-council-fourth-budget-surplus-forecast-2026-27": {
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
@@ -2613,6 +2617,10 @@
   "src": "/img/maps/southend-tunbridge-road-residents-parking-zone-tr-consultation.svg",
   "town": "Southend-on-Sea",
   "w": 1200
+ },
+ "southend-united-beaten-2-1-afc-fylde-oyebade-red-card-18-december": {
+  "none": "no road named",
+  "sig": "[[], \"Southend-on-Sea\", null]"
  },
  "southend-united-fossetts-training-ground-community-hub-planning-application-rochford": {
   "after": 2,
