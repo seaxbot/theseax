@@ -1,3 +1,5 @@
+# FRONT DROP (owner, 19 Dec 2026 00:15): edition.frontDrop [{id, until}] keeps a story off the front. The A12 closure story is off the front until Tue 22 Dec 06:00; do not put it back.
+
 # OWNER RULE (19 Dec 2026 00:11, STANDING): "have a good mix of stories in front picker". publish.py now picks the front with at most 2 of one kind (crime and courts, politics and councils, transport, health, community, money, emergency, sport, schools) and at most 2 from one area, counting the lead and pins. When you pin stories by hand, keep the same mix: not three courts or three council stories in a row, and spread the places.
 
 # OUTSIDE TIMER LIVE (18 Dec 2026 23:41): cron-job.org ("The Seax dispatcher", owner's account) starts .github/workflows/dispatcher.yml every 10 minutes using a GitHub key the owner made (Actions read and write, this repo only, set to run out after about a year, so around Dec 2027). If dispatcher runs stop appearing, the key may have run out: tell the owner to make a new one and paste it into the cron-job.org header. Never ask for the key itself.
