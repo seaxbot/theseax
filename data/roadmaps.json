@@ -576,6 +576,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-19T22:38:38Z",
+  "road": "Boswells Drive",
+  "sig": "[[\"Boswells Drive\"], \"Chelmsford\", null]",
+  "src": "/img/maps/chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song.svg",
+  "town": "Chelmsford",
+  "w": 1200
+ },
  "chelmsford-braintree-shops-prosecuted-vapes-16-year-olds": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
