@@ -997,6 +997,17 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "colchester-joanna-reynolds-wanted-thefts-criminal-behaviour-order": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-19T17:22:11Z",
+  "road": "Hythe Hill",
+  "sig": "[[\"Hythe Hill\"], \"Colchester\", null]",
+  "src": "/img/maps/colchester-joanna-reynolds-wanted-thefts-criminal-behaviour-order.svg",
+  "town": "Colchester",
+  "w": 1200
+ },
  "colchester-jumbo-water-tower-restoration-works-under-way-14m": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
