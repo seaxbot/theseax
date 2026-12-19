@@ -21,7 +21,7 @@ The crash was reported at about 4.45am on Saturday 12 December, and the road was
 
 ## Sources
 
-- [Essex Police](https://www.essex.police.uk/news/essex/news/news/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/chelmsford-charged-death-dangerous-driving/)
 - [The Seax: earlier report of the crash](https://theseax.com/story/a414-westbound-serious-crash-van-car-chelmsford-road-closed-12-december/)
 
 ---
