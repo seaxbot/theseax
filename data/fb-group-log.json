@@ -5746,6 +5746,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Braintree garden waste stops Mon 21 Dec, back Mon 11 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #braintree; legal check x3; held, then approved within a minute (notification)"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "christmas-services",
+   "t": 1797669696000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Southend wheelie bins and sacks 31 Dec to Sat 2 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; 'submitted to group admins for approval'"
   }
  ],
  "joins": [
