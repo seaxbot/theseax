@@ -703,6 +703,10 @@
   "town": "Galleywood",
   "w": 1200
  },
+ "chelmsford-night-of-action-saturday-before-christmas-walk-away": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "chelmsford-operation-limit-four-arrests-drink-drug-driving": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -1013,6 +1017,10 @@
   "w": 1200
  },
  "colchester-local-plan-committee-23-november-preview": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
+ "colchester-museums-christmas-2026-juliasaurus-dolls-house-opening-days": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
@@ -1704,6 +1712,10 @@
   "town": "Billericay",
   "w": 1200
  },
+ "great-dunmow-mayor-carole-sullivan-dies-town-council-tribute": {
+  "none": "no road named",
+  "sig": "[[], \"Great Dunmow\", null]"
+ },
  "great-dunmow-pedestrian-dies-chelmsford-road-collision-4-december": {
   "none": "2 different roads called Chelmsford Road near Great Dunmow: not sure which",
   "sig": "[[\"Chelmsford Road\"], \"Great Dunmow\", null]"
@@ -1750,6 +1762,10 @@
   "src": "/img/maps/hadleigh-solby-wood-farm-160-homes-appeal-allowed-grey-belt.svg",
   "town": "Hadleigh",
   "w": 1200
+ },
+ "halstead-alexander-smith-wanted-recall-prison": {
+  "none": "no road named",
+  "sig": "[[], \"Halstead\", null]"
  },
  "halstead-banking-hub-permanent-bridge-street-home": {
   "after": 0,
@@ -1911,6 +1927,10 @@
   "src": "/img/maps/harlow-under-18s-nights-return-playhouse-february-2027.svg",
   "town": "Harlow",
   "w": 1200
+ },
+ "harwich-dovercourt-coat-of-arms-maria-10-library-competition-winner": {
+  "none": "no road named",
+  "sig": "[[], \"Harwich\", null]"
  },
  "harwich-port-cocaine-network-boss-bradley-stainer-jailed-18-years": {
   "none": "no road named",
@@ -3006,6 +3026,10 @@
   "sig": "[[], \"Waltham Abbey\", null]"
  },
  "waltham-abbey-jack-sullivan-murder-second-man-charged-aaron-morris": {
+  "none": "no road named",
+  "sig": "[[], \"Waltham Abbey\", null]"
+ },
+ "waltham-abbey-museum-roman-panther-fitting-permanent-display": {
   "none": "no road named",
   "sig": "[[], \"Waltham Abbey\", null]"
  },
