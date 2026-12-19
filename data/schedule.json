@@ -38,8 +38,8 @@
    "until": "2026-12-19T22:00:00Z",
    "repeat_until": "ALL LIVE",
    "cmd": "python3 data/scheduled/2026-12-19-police-appeals-publish.py",
-   "done": "",
-   "result": "ry pages from this edition, 1521 in archive, 14 briefings, 787 files changed\nPUSHED 9549364 (attempt 1, remote was 0435073)\n\nPUBLISHED colchester-joanna-reynolds-wanted-thefts-criminal-behaviour-order"
+   "done": "2026-12-19T17:10:48Z",
+   "result": "ALL LIVE"
   }
  ]
 }
