@@ -32,7 +32,7 @@ Book at my.blood.co.uk, on the NHS Give Blood app or by calling 0300 123 23 23. 
 
 Allow about an hour. Sessions run through the holidays on every day except Christmas Day and New Year's Day.
 
-The alert covers the whole of England. NHS Blood and Transplant has not published separate figures for Essex.
+The alert covers the whole of England. The announcement does not give separate figures for Essex.
 
 ## Sources
 

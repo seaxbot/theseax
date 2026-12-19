@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Can
 
 ## Key points
 
-- Next court date: Basildon Crown Court, 8 January
+- Police arrested him on 29 November
 - Call 101 or Crimestoppers on 0800 555 111
 
 ## The story

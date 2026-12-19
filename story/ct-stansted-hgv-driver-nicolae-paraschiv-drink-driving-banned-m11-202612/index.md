@@ -11,7 +11,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sta
 
 ## The story
 
-A lorry driver who was more than twice the drink-drive limit has been banned from the roads, the day after a member of the public called 999 to report his HGV swerving on the M11.
+A lorry driver who was more than twice the drink-drive limit has been banned after a 999 caller saw his HGV swerving on the M11.
 
 Stansted Airport officers stopped the lorry on the A120 eastbound on Wednesday 16 December, after it was reported swerving across the M11 near the airport, Essex Police said. The driver appeared drunk, and a roadside breath test showed he was two and a half times the legal limit.
 

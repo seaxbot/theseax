@@ -13,7 +13,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 Police are appealing for witnesses after a woman was seriously injured in a collision with a car in South Woodham Ferrers.
 
-The pedestrian, a woman in her 60s, and a silver Ford Focus were involved in a collision in Inchbonnie Road, at the junction with Leighlands Road, at about 9.45am on Monday 14 December, Essex Police said.
+It happened at about 9.45am on Monday 14 December in Inchbonnie Road, at the junction with Leighlands Road. Essex Police said the pedestrian, a woman in her 60s, and a silver Ford Focus were involved.
 
 She suffered a serious leg injury.
 

@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Lak
 
 ## Key points
 
-- The order runs until 1am on Sunday 20 December
+- It covers the retail park and roads as far as Chafford Hundred station
 - Extra police and Lakeside security patrols
 - Face coverings not allowed inside the centre
 

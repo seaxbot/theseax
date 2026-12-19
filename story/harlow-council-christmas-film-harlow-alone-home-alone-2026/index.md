@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Har
 
 ## Key points
 
-- Runs for five and a half minutes
+- More than 240 reactions by Saturday morning
 - Shared on Friday 18 December
 - Last year's film was in the style of Love Actually
 
@@ -14,9 +14,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Har
 
 Harlow Council has made a Christmas film, and its title will be familiar to anyone who has watched Kevin defend his house against burglars.
 
-Harlow Alone, "our 2026 Christmas film", was shared by council leader Cllr Dan Swords on his Facebook page at 6.21pm on Friday 18 December. It runs for five and a half minutes.
+Harlow Alone, "our 2026 Christmas film", was shared by council leader Cllr Dan Swords on his Facebook page at 6.21pm on Friday 18 December.
 
-[Watch Harlow Alone on Facebook](https://www.facebook.com/CllrDanSwords/videos/harlow-council-presents-harlow-alone-our-2026-christmas-film/3085897995082667/)
+[Press play here](https://www.facebook.com/CllrDanSwords/videos/harlow-council-presents-harlow-alone-our-2026-christmas-film/3085897995082667/)
 
 It moves from a festive night out in a bar to the council's offices, an art gallery and a dark, empty office at night, with workers in hi-vis jackets along the way. It ends with a night-time view of the town and the council's Building Harlow's Future logo.
 

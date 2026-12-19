@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bro
 
 There are no plans to build more car parking spaces at Broomfield Hospital, councillors have been told.
 
-A senior programme manager for Mid and South Essex NHS Foundation Trust, which runs Broomfield, Basildon and Southend hospitals, told Essex County Council's Health Overview Policy and Scrutiny Committee on Thursday 17 December: "There aren't any specific plans at the moment to increase car parking capacity on the individual sites through building new car parking spaces."
+Mid and South Essex NHS Foundation Trust, which runs the hospital, was questioned by Essex County Council's health scrutiny committee on Thursday 17 December. A senior programme manager said there were no "specific plans at the moment" for new spaces at any of its sites. The trust also runs Basildon and Southend hospitals.
 
 He said the trust is reviewing each site for long-term master plans, and access will be considered as part of that.
 
@@ -38,7 +38,7 @@ Park and ride is also being looked at for Basildon and Southend hospitals.
 
 The committee chair pressed the trust on how it will cope as thousands of new homes are built nearby. "As a frequent user of Broomfield lately, there simply is not enough space," he said.
 
-Julie Smith, the trust's chief executive for the Broomfield site, said the trust is looking at a range of options so it does not need to build extra car parks when there are alternatives such as buses and park and ride. Having enough capacity for all patients and staff at all times of day is "going to be really challenging", she said.
+Julie Smith, the trust's chief executive for the Broomfield site, said it was looking at a range of options. It did not want to build extra car parks when there were alternatives such as buses and park and ride. Having enough capacity for all patients and staff at all times of day is "going to be really challenging", she said.
 
 Councillors asked the trust to send its data on future demand and how new housing will affect it. The trust also promised answers on disabled parking and on whether a northern access road to the hospital could come back.
 

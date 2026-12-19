@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 Fewer staff have had a flu jab at Essex's mental health and community services trust than at any other NHS trust in England, new figures show.
 
-Just 27.4% of frontline healthcare workers at Essex Partnership University NHS Foundation Trust (EPUT) had been vaccinated by 13 December, NHS England figures show. That is 1,528 of its 5,581 frontline staff, and the lowest rate of any NHS trust in England. Across England, the figure is 48.3%.
+Just 27.4% of frontline healthcare workers at Essex Partnership University NHS Foundation Trust (EPUT) had been vaccinated by 13 December, NHS England figures show. That is 1,528 of 5,581 people. The national figure is 48.3%.
 
 Uptake varies widely between trusts. In London, North London NHS Foundation Trust is at 34.6% and West London NHS Trust at 33.4%.
 
