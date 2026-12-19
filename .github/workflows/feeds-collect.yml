@@ -12,7 +12,7 @@ on:
     branches: [main]
     # edition.json is here because GitHub skipped most of the scheduled starts on the first night (15 to 16 Nov): every
     # edition any desk publishes now also starts a collection, so the next newsroom run always has a fresh list.
-    paths: [".github/workflows/feeds-collect.yml", "tools/feeds/collect.py", "tools/feeds/weather.py", "tools/feeds/feeds.json", "edition.json"]
+    paths: [".github/workflows/feeds-collect.yml", "tools/feeds/collect.py", "tools/feeds/triage.py", "tools/feeds/weather.py", "tools/feeds/feeds.json", "edition.json"]
 permissions:
   contents: write
 concurrency: feeds
@@ -31,6 +31,12 @@ jobs:
         run: |
           set -o pipefail
           python3 -u tools/feeds/collect.py /tmp/feeds 2>&1 | tee /tmp/feeds/run.log
+      - name: AI triage of the new items (owner's monthly Claude API credits, 19 Dec 2026)
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 -u tools/feeds/triage.py /tmp/feeds .
       - name: Chelmsford weather (Open-Meteo), for edition.weather and the audio bulletin
         continue-on-error: true
         run: python3 tools/feeds/weather.py /tmp/feeds/weather.json
