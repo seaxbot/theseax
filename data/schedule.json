@@ -7,7 +7,7 @@
    "repeat_until": "ALL LIVE",
    "cmd": "python3 data/scheduled/2026-12-19-police-overnight-publish.py",
    "done": "",
-   "result": "nothing due now"
+   "result": "1 story pages from this edition, 1500 in archive, 14 briefings, 26 files changed\nPUSHED 646139a (attempt 1, remote was d31cc1c)\n\nPUBLISHED ct-stanway-riley-purves-18-charged-knife-weapon-e-bike-202612"
   },
   {
    "id": "canvey-lead-2026-12-19",
