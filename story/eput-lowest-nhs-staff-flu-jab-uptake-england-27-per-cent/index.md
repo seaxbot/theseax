@@ -22,7 +22,7 @@ Uptake varies widely between trusts. Two London trusts were also near the bottom
 
 EPUT runs mental health and community health services across Essex.
 
-The Academy of Medical Royal Colleges warned the figures mean vulnerable patients are at risk of catching flu from staff on wards over Christmas, the Evening Standard reported. The Office of Health Economics, a health research group, said the jab should be the "default" for all NHS staff.
+The Academy of Medical Royal Colleges said the "shocking" data meant vulnerable patients were at risk of catching flu from infectious staff on hospital wards over Christmas, The Times reported. The Office of Health Economics, a health research group, said the jab should be the "default" for all NHS staff.
 
 NHS England's national medical director, Frankie Swords, warned against complacency as families mix over the holidays.
 
