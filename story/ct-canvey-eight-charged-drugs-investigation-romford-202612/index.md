@@ -1,4 +1,4 @@
-# Canvey Island drugs raids: eight charged after year-long investigation
+# Canvey Island: eight face drug charges after police raids on homes
 
 **More than 40 officers searched homes on Canvey Island and in Romford. All eight are due at Chelmsford Crown Court in January.**
 
