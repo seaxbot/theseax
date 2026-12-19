@@ -1,0 +1,787 @@
+{
+ "built": "2026-12-19T19:17:21Z",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 49745,
+  "output_tokens": 8420
+ },
+ "queue": [
+  {
+   "n": 1,
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "headline": "Essex mental health trust has England's lowest staff flu jab rate",
+   "group": "young-essex-mums",
+   "groupId": "essexmums",
+   "groupName": "Young Essex mums",
+   "members": 5360,
+   "url": "https://theseax.com/story/eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent/?ref=fbg-young-essex-mums",
+   "hook": "Just 27.4% of frontline staff at EPUT have had a flu jab, the lowest rate of any NHS trust in England. The national figure is 48.3%.",
+   "pushed": true
+  },
+  {
+   "n": 2,
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "headline": "Chelmsford's 95,000-light Christmas house: the most festive in Essex?",
+   "group": "chelmsford-community-uk-3332",
+   "groupId": "675762093643332",
+   "groupName": "Chelmsford Community (UK)",
+   "members": 21100,
+   "url": "https://theseax.com/story/chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance/?ref=fbg-chelmsford-community-uk-3332",
+   "hook": "Paul Bibby's Kings Road display in Chelmsford has about 95,000 lights, and visitors are asked to help the air ambulance. Last Christmas it raised £2,500.",
+   "pushed": true
+  },
+  {
+   "n": 3,
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "headline": "A12 southbound between Chelmsford and Brentwood listed as shut until 5am Sunday",
+   "group": "chelmsford-community-uk-3332",
+   "groupId": "675762093643332",
+   "groupName": "Chelmsford Community (UK)",
+   "members": 21100,
+   "url": "https://theseax.com/story/a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december/?ref=fbg-chelmsford-community-uk-3332",
+   "hook": "The A12 southbound is listed as shut between Chelmsford and Brentwood from 9pm on Friday until 5am on Sunday. Check the live listing before you drive.",
+   "pushed": false
+  },
+  {
+   "n": 4,
+   "story": "great-dunmow-mayor-carole-sullivan-dies-town-council-tribute",
+   "headline": "Great Dunmow mourns mayor Carole Sullivan, who died in office",
+   "group": "bishops-stortford-sawbridgew-8575",
+   "groupId": "4473095489388575",
+   "groupName": "Bishops Stortford - Sawbridgeworth - Stanstead - Great Dunmow",
+   "members": 4900,
+   "url": "https://theseax.com/story/great-dunmow-mayor-carole-sullivan-dies-town-council-tribute/?ref=fbg-bishops-stortford-sawbridgew-8575",
+   "hook": "Great Dunmow's mayor, Councillor Carole Sullivan, died in office on 16 December. The town council has paid tribute to her.",
+   "pushed": false
+  },
+  {
+   "n": 5,
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "headline": "Chelmsford: CCTV image released after man's jaw broken in Baddow Road attack",
+   "group": "chelmsford-community-uk-3332",
+   "groupId": "675762093643332",
+   "groupName": "Chelmsford Community (UK)",
+   "members": 21100,
+   "url": "https://theseax.com/story/chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal/?ref=fbg-chelmsford-community-uk-3332",
+   "hook": "Police want to speak to a man after a man in his 40s was headbutted at The Courtyard, Baddow Road, on 14 November. Anyone who recognises him is asked to get in touch.",
+   "pushed": false
+  },
+  {
+   "n": 6,
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "headline": "Leigh by-election: the eight candidates who stood on 10 December",
+   "group": "the-original-city-of-southen-9185",
+   "groupId": "247965605609185",
+   "groupName": "The original City of Southend On Sea Group (UK)",
+   "members": 47300,
+   "url": "https://theseax.com/story/leigh-ward-by-election-southend-10-december-eight-candidates-preview/?ref=fbg-the-original-city-of-southen-9185",
+   "hook": "Simon Gittus has won the Leigh ward seat for the Green Party. Eight candidates stood on 10 December.",
+   "pushed": false
+  },
+  {
+   "n": 7,
+   "story": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+   "headline": "Lakeside dispersal order runs until 1am Sunday as police warn parents",
+   "group": "thurrock-essex-2344",
+   "groupId": "568704116552344",
+   "groupName": "Thurrock- Essex",
+   "members": 9441,
+   "url": "https://theseax.com/story/lakeside-dispersal-order-christmas-weekend-18-december-parents-warned/?ref=fbg-thurrock-essex-2344",
+   "hook": "A dispersal order is in force around Lakeside from 12pm on Friday until 1am on Sunday. Police can move on anyone behaving antisocially.",
+   "pushed": false
+  },
+  {
+   "n": 8,
+   "story": "essex-blood-donors-nhs-amber-alert-christmas-o-negative-b-negative-ro",
+   "headline": "Essex blood donors needed as NHS stocks run critically low",
+   "group": "billericay-community-support",
+   "groupId": "BillericayCommunityWatch",
+   "groupName": "Billericay Community Support",
+   "members": 1713,
+   "url": "https://theseax.com/story/essex-blood-donors-nhs-amber-alert-christmas-o-negative-b-negative-ro/?ref=fbg-billericay-community-support",
+   "hook": "NHS blood stocks are critically low, and three blood types are in very short supply across England. People in Essex are asked to book a donation over Christmas.",
+   "pushed": false
+  },
+  {
+   "n": 9,
+   "story": "ct-canvey-eight-charged-drugs-investigation-romford-202612",
+   "headline": "Canvey Island: eight face drug charges after police raids on homes",
+   "group": "all-things-canvey-4278",
+   "groupId": "715217157424378",
+   "groupName": "All Things Canvey",
+   "members": 3834,
+   "url": "https://theseax.com/story/ct-canvey-eight-charged-drugs-investigation-romford-202612/?ref=fbg-all-things-canvey-4278",
+   "hook": "Eight people have been charged after police raids on Canvey Island and in Romford. All eight are due at court in January.",
+   "pushed": false
+  },
+  {
+   "n": 10,
+   "story": "great-dunmow-mayor-carole-sullivan-dies-town-council-tribute",
+   "headline": "Great Dunmow mourns mayor Carole Sullivan, who died in office",
+   "group": "saffron-walden-community-1044",
+   "groupId": "2049929609291044",
+   "groupName": "Saffron Walden Community",
+   "members": 2500,
+   "url": "https://theseax.com/story/great-dunmow-mayor-carole-sullivan-dies-town-council-tribute/?ref=fbg-saffron-walden-community-1044",
+   "hook": "Essex County Council has a claimant count for Uttlesford. Our story shows the local figure for the district.",
+   "pushed": false
+  }
+ ],
+ "dropped": [
+  {
+   "story": "harlow-council-christmas-film-harlow-alone-home-alone-2026",
+   "group": "epping-community-group-essex-1187",
+   "why": "Group rules are strict and the group has not accepted Seax posts recently (pending admin approval, no live posts in the last 4 days); also the story is about council PR with no Epping link beyond the Harlow council."
+  },
+  {
+   "story": "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+   "group": "southend-basildon-and-canvey-rime",
+   "why": "Group is a crime and court watch group, so a council budget story is outside its topic; also the story is about Basildon and the group has not yet been vetted with no Seax posts live."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "young-essex-mums",
+   "why": "Young Essex mums group is for family, schools and child-safety stories only; a street-name analysis is outside that topic."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "young-essex-mums",
+   "why": "Young Essex mums group is for family, schools and child-safety stories only; a health and domestic abuse referral story is outside that topic."
+  },
+  {
+   "story": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+   "group": "south-ockendon-news-8206",
+   "why": "The group has not accepted Seax posts recently and the story is about Lakeside, a Thurrock event; this group serves South Ockendon, and the story does not concern South Ockendon itself."
+  },
+  {
+   "story": "ct-canvey-eight-charged-drugs-investigation-romford-202612",
+   "group": "canvey-island-friendly-page-2762",
+   "why": "The group's rules ban self-promotion and irrelevant links, and it has not accepted Seax posts recently."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "essex-parents",
+   "why": "Essex Parents group is for parents and carers only; a flu jab uptake story is outside its topic."
+  },
+  {
+   "story": "harlow-council-christmas-film-harlow-alone-home-alone-2026",
+   "group": "crimewatch-harlow-local-area-asuk",
+   "why": "Crime group is for crime in Harlow; a council Christmas film is not crime news and the group is not yet vetted with no Seax posts accepted."
+  },
+  {
+   "story": "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+   "group": "news-around-basildon",
+   "why": "A Seax post is still pending admin approval in this group, so it should not be posted to yet."
+  },
+  {
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "group": "events-in-chelmsford-3520",
+   "why": "Events group only covers events and what's on; the Kings Road Christmas lights display is an event-type story, but the Seax story is a feature about a house and charity and the group has pending Seax posts awaiting approval."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "essex-parents",
+   "why": "Essex Parents group is for parents and carers only; a street-name analysis is outside its topic."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "essex-parents",
+   "why": "Essex Parents group is for parents and carers only; a health and domestic abuse referral story is outside its topic."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "chelmsford-gossip-5115",
+   "why": "The group already shows three Seax posts pending admin approval."
+  },
+  {
+   "story": "great-dunmow-mayor-carole-sullivan-dies-town-council-tribute",
+   "group": "lovegreatdunmow-0134",
+   "why": "The group is for positive vibes only and this story is a death announcement, which does not suit its upbeat remit."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-gossip-5115",
+   "why": "The group already shows three Seax posts pending admin approval."
+  },
+  {
+   "story": "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride",
+   "group": "chelmsford-gossip-5115",
+   "why": "The group already shows three Seax posts pending admin approval."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "we-love-leigh-on-sea-nsea",
+   "why": "The group's rules allow one Seax post a day and the group is for Leigh-on-Sea businesses; the desk has already posted to this group today."
+  },
+  {
+   "story": "ct-canvey-eight-charged-drugs-investigation-romford-202612",
+   "group": "canvey-island-crime-neighbourhood-watch",
+   "why": "The group has not yet been posted to and its rules require plain police appeals only; this court story has charged people, and a drug supply charge story is not a police appeal, so it is not suitable here."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "essex-breaking-news-9464",
+   "why": "The Seax post is held for admin approval, and the group is quiet with no recent posts."
+  },
+  {
+   "story": "harlow-council-christmas-film-harlow-alone-home-alone-2026",
+   "group": "epping-forest-life",
+   "why": "Two posts are pending admin approval, so skip until they clear."
+  },
+  {
+   "story": "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+   "group": "basildon-and-surrounding-areas-3589",
+   "why": "A council budget story about Basildon street lights is not on the group's topic remit as a general chat group only, and the group has not accepted Seax posts recently."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "essex-breaking-news-9464",
+   "why": "The Seax post is held for admin approval, and the group is quiet with no recent posts."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "essex-breaking-news-9464",
+   "why": "The Seax post is held for admin approval, and the group is quiet with no recent posts."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "the-hutton-brentwood-discuss-7770",
+   "why": "The group is for local news only, one a week, and the desk has already posted here recently in this window; the story is about Chelmsford rather than Brentwood's local news remit."
+  },
+  {
+   "story": "great-dunmow-mayor-carole-sullivan-dies-town-council-tribute",
+   "group": "takeley-and-canfield-matters-3082",
+   "why": "The story is about Great Dunmow, which is not Takeley, Stansted or Uttlesford in the group's remit; the group is for Takeley and Canfield."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-community-uk-3645",
+   "why": "The group has a Seax post held for admin approval and overlaps a sister group that already has this story."
+  },
+  {
+   "story": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+   "group": "grays-discussion-page",
+   "why": "The Lakeside story is for Thurrock areas and this group's rules are about local issues only; the group has accepted Seax posts recently, but a shopping centre dispersal order is more a police story than a local discussion point."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "essex-4539",
+   "why": "Pending review and the group has not accepted Seax posts recently."
+  },
+  {
+   "story": "ct-canvey-eight-charged-drugs-investigation-romford-202612",
+   "group": "southend-basildon-and-canvey-rime",
+   "why": "The group has not accepted Seax posts recently and has not been vetted; it also overlaps the same crime story already placed in a sister group."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "good-news-essex-3171",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "harlow-council-christmas-film-harlow-alone-home-alone-2026",
+   "group": "local-support-north-weald-epping",
+   "why": "The group is for practical help only, and a Harlow council Christmas film is not a support story."
+  },
+  {
+   "story": "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+   "group": "chelmsford-maldon-wickford-localsconnect-0934",
+   "why": "The story is about Basildon council budget and is not a Chelmsford-district piece; the group is a general local group but overlaps sister groups."
+  },
+  {
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "group": "chelmsford-community-group-e-8655",
+   "why": "Two Seax posts are pending admin approval."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "good-news-essex-3171",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "good-news-essex-3171",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "chelmsford-community-group-e-8655",
+   "why": "Two Seax posts are pending admin approval."
+  },
+  {
+   "story": "great-dunmow-mayor-carole-sullivan-dies-town-council-tribute",
+   "group": "radwinter-saffron-walden-7353",
+   "why": "Great Dunmow is not Radwinter or Saffron Walden, and the group's remit is for Uttlesford stories sparingly."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-community-group-e-8655",
+   "why": "Two Seax posts are pending admin approval."
+  },
+  {
+   "story": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+   "group": "east-tilbury-tilbury-chadwell-grays-0540",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "we-love-westcliff-on-sea-nsea",
+   "why": "The group requires admin approval and The Seax is not approved, and the group has not accepted Seax posts recently."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "good-news-essex-inyourarea",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "harlow-council-christmas-film-harlow-alone-home-alone-2026",
+   "group": "epping-newbies",
+   "why": "The group is for people new to Epping and the Harlow council film is not practical Epping news."
+  },
+  {
+   "story": "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+   "group": "peoples-of-basildon-3155",
+   "why": "A council budget story about possibly switching off street lights does not suit this light-hearted chat group."
+  },
+  {
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "group": "chelmsford-and-maldon-community-9666",
+   "why": "The group is quiet and the Chelmsford light display story is a local business feature; no rules block it, but the group is quiet with no recent posts, so skip for now."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "good-news-essex-inyourarea",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "good-news-essex-inyourarea",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "chelmsford-and-maldon-community-9666",
+   "why": "The group is quiet and the A12 closure is a road listing, so skip for now."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-and-maldon-community-9666",
+   "why": "The group is quiet and the Chelmsford assault appeal is a police appeal from Chelmsford; the group is for Chelmsford and Maldon, but it is quiet so skip for now."
+  },
+  {
+   "story": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+   "group": "stanford-corringham-families",
+   "why": "The Lakeside dispersal order is a Thurrock police story with a shopping centre setting, and the group is for family and child-safety stories; the story does not concern children directly."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "we-love-southendonsea-nsea",
+   "why": "The group's rule is one post a day per business and a Seax post has already gone in today."
+  },
+  {
+   "story": "ct-canvey-eight-charged-drugs-investigation-romford-202612",
+   "group": "canvey-island-chat",
+   "why": "The story is about Canvey criminal charges and the group is a general chat room; no rules block it, but a court story about charged people is not suited to general chat and the desk has posted here recently."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "essex-locals-connected",
+   "why": "The group is for anything and everything and the flu jab story is county-wide, but the group has posted recently and the story is a health statistic; skip to avoid overposting."
+  },
+  {
+   "story": "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+   "group": "wickford-and-basildon-update-8797",
+   "why": "The group has no written rules or About and is quiet; the Basildon council budget story is political and not checked for the group's remit."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "essex-locals-connected",
+   "why": "The group has posted recently and the street-name analysis is a light feature, so skip for now."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "essex-locals-connected",
+   "why": "The group has posted recently and the Basildon-area health story is a county-wide item; skip for now."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "brentwood-and-billericay-com-4009",
+   "why": "The group is quiet and the A12 closure is a road listing, so skip for now."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-community-hub-7158",
+   "why": "The group has been posted to recently and the Chelmsford police appeal is a crime item, which is better placed in crime groups."
+  },
+  {
+   "story": "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride",
+   "group": "chelmsford-community-hub-7158",
+   "why": "The group has been posted to recently and the Broomfield parking story is better suited to a local health discussion."
+  },
+  {
+   "story": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+   "group": "aveley-village",
+   "why": "The Lakeside story is in Thurrock, but the group is a community group and the order is a police matter for a shopping centre; the desk has posted here recently."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "your-southend-3912",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "ct-canvey-eight-charged-drugs-investigation-romford-202612",
+   "group": "rayleigh-rochford-castlepoint-streetlife",
+   "why": "The group has posted recently and the Canvey court story is about charged people, which is not suited to general chat."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "now-thats-what-i-call-essex-community-4182",
+   "why": "The group is small and the NHS staff flu jab story is not suited to this community group's remit as the group has a Seax post pending."
+  },
+  {
+   "story": "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+   "group": "basildon-news-2648",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "now-thats-what-i-call-essex-community-4182",
+   "why": "The group is small and the street-name analysis is a light feature; the group has posted recently."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "now-thats-what-i-call-essex-community-4182",
+   "why": "The group is small and the Ines Paris story is an NHS feature; the group has posted recently."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "crimewatch-chelmsford-local-areas",
+   "why": "The A12 closure is a road listing, which is outside the crime-watch topic."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "new-beaulieu-residents-group-0734",
+   "why": "no hook / duplicate"
+  },
+  {
+   "story": "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride",
+   "group": "new-beaulieu-residents-group-0734",
+   "why": "The Broomfield hospital parking story is not a Beaulieu or Springfield local story, and the group has posted recently."
+  },
+  {
+   "story": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+   "group": "our-road-thurrock",
+   "why": "The group is a positive, community group with a rule against political statements; a Lakeside police dispersal order is not a positive community story."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "westcliff-on-sea-1764",
+   "why": "A Seax post has been pending admin approval since about 9 December, so skip until it clears."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "our-essex-8000",
+   "why": "The group is small and the flu jab story is not suited to a quiet Essex-wide group; a recent post has gone in."
+  },
+  {
+   "story": "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+   "group": "basildon-laindon-3863",
+   "why": "The group is small and the council budget story is political; no rules shown."
+  },
+  {
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "group": "crimewatch-chelmsford-local-areas",
+   "why": "The Kings Road Christmas lights feature is not crime or safety news, and the group is for crime and safety stories only."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "our-essex-8000",
+   "why": "The group is small and the street-name analysis is a light feature; the group has posted recently."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "our-essex-8000",
+   "why": "The group is small and the Ines Paris story is an NHS feature; the group has posted recently."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "beaulieu-springfield-community-1517",
+   "why": "The A12 closure is a road listing, and the group's busy feed of trade adverts makes it a poor fit for a closure notice; a recent post has gone in."
+  },
+  {
+   "story": "essex-blood-donors-nhs-amber-alert-christmas-o-negative-b-negative-ro",
+   "group": "stock-essex-0302",
+   "why": "The group is for Stock village stories only, and the blood donor story is county-wide health news."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "crimewatch-chelmsford-local-areas",
+   "why": "The group is quiet and has had recent posts; the Chelmsford assault appeal is a crime-watch item, so a recent post has gone in."
+  },
+  {
+   "story": "lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+   "group": "east-tilbury-linford-parents-3047",
+   "why": "The Lakeside dispersal order is a shopping-centre police story rather than a family-useful Thurrock story, though it touches on parents' warnings; the group's remit is family-useful stories only."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "our-southend-3387",
+   "why": "The first Seax post is held for admin approval, so skip until it clears."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "essex-is-united-community",
+   "why": "A Seax post is pending in this group, so skip until it clears."
+  },
+  {
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "group": "chelmsford-crime-watch-8402",
+   "why": "A Seax post is held for admin approval."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "essex-is-united-community",
+   "why": "A Seax post is pending in this group, so skip until it clears."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "maldon-roup",
+   "why": "The group has not accepted the Seax post yet (account age rule) and the caution note says to hold."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "kelvedon-hatch-and-the-brent-6209",
+   "why": "The A12 closure is a road listing, and the group has not accepted Seax posts recently; no written rules have been checked."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "beaulieu-springfield-community-1517",
+   "why": "The group is busy with trade adverts and the Chelmsford assault appeal is a crime item, so a recent post has gone in."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "southend-basildon-and-canvey-rime",
+   "why": "The group has not accepted Seax posts recently and has not been vetted; the story is a court story about charged people, and the group's remit is crime and court watch."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "epping-community-group-essex-1187",
+   "why": "Two posts are pending admin approval, so skip until they clear."
+  },
+  {
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "group": "maldon-burnham-chelmsford-7393",
+   "why": "The group is about 45 posts a day and busy, and a recent post has gone in; a Chelmsford light display is a feature for a community group, but the desk has posted here recently."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "epping-community-group-essex-1187",
+   "why": "Two posts are pending admin approval, so skip until they clear."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "chelmsford-maldon-wickford-localsconnect-0934",
+   "why": "The sister group already had this story and the desk has posted here recently."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-maldon-wickford-localsconnect-0934",
+   "why": "The sister group already had this story and the desk has posted here recently."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "we-are-southend-3072",
+   "why": "Two Seax posts are pending admin approval, so skip until they clear."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "maldon-essex-local-4675",
+   "why": "A Seax post is held for admin approval."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "maldon-essex-local-4675",
+   "why": "A Seax post is held for admin approval."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "essex-is-united-community",
+   "why": "A Seax post is pending in this group, so skip until it clears."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "chelmsford-crime-watch-8402",
+   "why": "The first Seax post is held for admin approval."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-crime-watch-8402",
+   "why": "The first Seax post is held for admin approval."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "we-love-shoeburyness-thorpe-bay",
+   "why": "The group bars political and council stories, and this story is about council budget cuts."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "we-love-leigh-on-sea-nsea",
+   "why": "The group has already had two Seax posts on 3 December and the desk has posted here recently."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "maldon-burnham-chelmsford-7393",
+   "why": "The group is busy with business posts and the A12 closure is outside its Maldon focus; a recent post has gone in."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "maldon-burnham-chelmsford-7393",
+   "why": "The group is busy with business posts and a recent post has gone in."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "my-southend-on-sea-1291",
+   "why": "One Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "official-spotted-in-clacton-7531",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "group": "chelmsford-community-page-0684",
+   "why": "The Chelmsford light display is a feature and the group is small and has had recent posts."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "official-spotted-in-clacton-7531",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "maldon-essex-local-4675",
+   "why": "A Seax post is held for admin approval."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "brentwood-residents-6627",
+   "why": "The group is for Brentwood stories only, sparingly, and the A12 closure is a road listing with a recent post."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-social",
+   "why": "The group has had recent posts and the Chelmsford assault appeal is a crime item better suited to crime groups."
+  },
+  {
+   "story": "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride",
+   "group": "chelmsford-social",
+   "why": "The group has had recent posts and the Broomfield parking story is a local health item; a recent post has gone in."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "southend-discussion-group-7589",
+   "why": "The group bars AI-generated content and the desk has posted here recently; the preview for this story is not a real photo, so it cannot be posted."
+  },
+  {
+   "story": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "group": "chelmsford-community-group-uk-165",
+   "why": "The group is small and the Chelmsford light display is a feature story; no rules block it, but the group has no recent posts so a feature adds little."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "chelmsford-social",
+   "why": "The group has had recent posts and the A12 closure is a road listing."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "swf-locals-connected-2508",
+   "why": "The Chelmsford assault appeal is a crime item, and the group has had recent posts."
+  },
+  {
+   "story": "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride",
+   "group": "swf-locals-connected-2508",
+   "why": "The group has had recent posts and the Broomfield parking story is a local health item."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "southend-community-9026",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "the-clacton-on-sea-community-page-0627",
+   "why": "The group is for advertising events and services in Clacton, and the flu jab story is a county health statistic outside that remit; the desk has posted here recently."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "colchester-support-information-hub",
+   "why": "The group has had recent posts and the street-name analysis is a light feature; the Colchester hub is for Colchester news and public-service information."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "official-spotted-in-clacton-7531",
+   "why": "A Seax post is pending admin approval, so skip until it clears."
+  },
+  {
+   "story": "a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+   "group": "swf-locals-connected-2508",
+   "why": "The group has had recent posts and the A12 closure is a road listing."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-community-page-0684",
+   "why": "The group is small and has had recent posts; the Chelmsford assault appeal is a crime item."
+  },
+  {
+   "story": "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride",
+   "group": "chelmsford-community-page-0684",
+   "why": "The group is small and has had recent posts; the Broomfield parking story is a local health item."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "shoeburyness-questions-answers-9047",
+   "why": "The group is quiet, but the Leigh by-election is Leigh-on-Sea, outside Shoeburyness, and the group's remit is everyday Shoeburyness questions."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "south-ockendon-news-8206",
+   "why": "The group has had recent posts and the flu jab story is a county health statistic, not a South Ockendon story."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "south-ockendon-news-8206",
+   "why": "The group has had recent posts and the street-name analysis is a light feature, not South Ockendon news."
+  },
+  {
+   "story": "chelmsford-baddow-road-courtyard-assault-broken-jaw-cctv-appeal",
+   "group": "chelmsford-community-group-uk-165",
+   "why": "The group is small and has had no recent posts; the Chelmsford assault appeal is a crime item, not chat."
+  },
+  {
+   "story": "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride",
+   "group": "chelmsford-community-group-uk-165",
+   "why": "The group is small and has had no recent posts; the Broomfield parking story is a local health item."
+  },
+  {
+   "story": "leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+   "group": "southend-notice-board",
+   "why": "The Leigh by-election is a political story and the notice board is for events, offers and public notices; the group's remit does not suit it."
+  },
+  {
+   "story": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "group": "colchester-community-notice-board",
+   "why": "A Seax post is held for approval."
+  },
+  {
+   "story": "essex-street-names-chase-christmas-analysis-2026",
+   "group": "colchester-community-notice-board",
+   "why": "A Seax post is held for approval."
+  },
+  {
+   "story": "essex-nhs-ines-paris-downing-street-steps-to-safety-domestic-abuse",
+   "group": "the-clacton-on-sea-community-page-0627",
+   "why": "The group is for advertising events and services in Clacton, and the Ines Paris story is an NHS feature outside that remit; the desk has posted here recently."
+  }
+ ]
+}
