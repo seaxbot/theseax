@@ -47,7 +47,8 @@ for p in posts:
 
 brief = open("ops/fbgroups.md", encoding="utf-8").read()
 top = brief.split("# ARCHIVE NOTE")[0][:14000]
-pushed = [i for i in re.findall(r'"([a-z0-9][a-z0-9-]{20,})"', top) if i in stories]
+pushed = [i for i in re.findall(r'"([a-z0-9][a-z0-9-]{20,})"', top) + re.findall(r'theseax\.com/story/([a-z0-9][a-z0-9-]{20,})', top) if i in stories]
+pushed = list(dict.fromkeys(pushed))
 held = set(re.findall(r"HOLD[^\n]{0,200}?\"([a-z0-9-]{20,})\"", brief))
 
 def fresh(s):
