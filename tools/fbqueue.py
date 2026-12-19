@@ -17,7 +17,7 @@ import json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 
 MODEL = os.environ.get("SEAX_QUEUE_MODEL", "claude-haiku-5-5")
-PAIRS_PER_RUN = 70          # one desk run posts about 14 to 25; 70 leaves room for declines and rules
+PAIRS_PER_RUN = 100         # one desk run posts about 14 to 25; 70 leaves room for declines and rules
 SITE = "https://theseax.com/story/"
 now = datetime.now(timezone.utc)
 
@@ -36,7 +36,10 @@ since = (now - timedelta(hours=24)).timestamp() * 1000
 done = {(p.get("g"), p.get("s")) for p in posts}
 per_group_24h = {}
 pending = set()
+live_before = {}
 for p in posts:
+    if str(p.get("result", "")).lower().startswith("live"):
+        live_before[p.get("g")] = live_before.get(p.get("g"), 0) + 1
     if p.get("t", 0) >= since:
         per_group_24h[p.get("g")] = per_group_24h.get(p.get("g"), 0) + 1
     if "pending" in str(p.get("result", "")).lower() and p.get("t", 0) >= since:
@@ -107,7 +110,8 @@ def brief_story(s):
 S = [brief_story(stories[i]) for i in dict.fromkeys(sid for sid, _ in final)]
 G = [{"pair": n, "story": sid, "group_key": g["key"], "group": g["name"], "members": g.get("members"),
       "towns": g.get("match"), "kind": g.get("kind"), "rules": (g.get("note") or "")[:400],
-      "onlyTags": g.get("onlyTags"), "avoidTags": g.get("avoidTags"), "days": g.get("days")}
+      "onlyTags": g.get("onlyTags"), "avoidTags": g.get("avoidTags"), "days": g.get("days"),
+      "seax_posts_live_here_last_4_days": live_before.get(g["key"], 0)}
      for n, (sid, g) in enumerate(final)]
 
 PROMPT = """You prepare Facebook group posts for The Seax, an independent Essex news website, posted as The Seax Page.
@@ -115,7 +119,7 @@ Today is {day} (UK time). For EACH pair below, write the hook for that story in 
 
 HOOK RULES (the owner's): at most TWO short sentences, ideally under 25 words, written for that group's town (use that town's own figure, street or detail if the story has one), the most striking fact first, plain friendly British English, no clickbait, no hashtags, no emoji strings, NO em dashes or en dashes, and never the same wording twice across the whole list. Facts ONLY from the story; never add or imply anything it does not say.
 
-GROUP RULES: read each group's rules, kind, posting days and tags. Mark ok=false if the rules forbid this kind of post today (for example no news links, no Pages, business posts only on certain days, a topic the group avoids, or a town the story is not about).
+GROUP RULES: read each group's rules, kind, posting days and tags. A Seax story is LOCAL NEWS, not a business advert or promotion: rules that limit business, advertising or promotion posts to certain days do NOT apply to it, unless the rules say in so many words that Seax or news-link posts count as business posts. "seax_posts_live_here_last_4_days" above 0 means the group has accepted Seax news posts recently, so treat it as allowed. Mark ok=false ONLY for a clear reason: the rules ban news links, links or Pages; the group is limited to a topic the story is not about (for example a travel-only group and a non-travel story, a nostalgia-only group and hard news); the story is about a different town from the group's; or posting days that apply to ALL posts exclude today. When in doubt about rules (not law), allow it: the desk reads the rules again before posting.
 
 LEGAL CHECK, do it twice for every hook: (1) nothing beyond the story; (2) crime and courts: nobody named or identifiable before charge unless police named them; charged cases are active, so no comment, speculation, guilt, previous convictions or linking anyone to footage; "alleged" stays alleged; (3) no child identified, no victim of a sexual offence identified, inquests only as the facts heard; (4) nothing defamatory about a named person or business beyond what the story attributes. If ANY doubt, ok=false with the reason.
 
