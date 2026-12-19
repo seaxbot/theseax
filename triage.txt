@@ -1,0 +1,87 @@
+AI TRIAGE of latest.txt, 2026-12-19T19:32Z (model claude-haiku-5-5, paid from the owner's monthly Claude API credits).
+A sorting aid only: every fact must still be verified from the named source before anything is written.
+Lines from Newsquest and Reach titles are tips only.
+
+I'll work through each item, checking B for coverage and applying the rules. Several Newsquest/Reach items are tips only and need a non-Newsquest/Reach verify source.
+
+Note on the A12 Marks Tey and similar items: B has many matches. Below is the classification.
+
+P1 | COVERED: ct-canvey-eight-charged-drugs-investigation-romford-202612 | VERIFY: Essex Police | Eight people charged after police drug investigation (Canvey Island/Romford) | 18:37 yesterday, Canvey items (B covers this)
+
+Correction: I should not mark items as covered unless B clearly matches the same event. Going strictly from the lists:
+
+P1 | COVERED: no | VERIFY: Essex Police | Woman in her 60s seriously injured after being hit by car (Braintree & Witham Times) | 12:08 today, Braintree & Witham Times. (B has South Woodham Ferrers pedestrian, a different event.)
+
+P1 | COVERED: no | VERIFY: Essex Police | Police appeal for wanted Essex woman, "Have you seen her?" | 12:19 today, Braintree & Witham Times
+
+P1 | COVERED: no | VERIFY: Essex Police | Serious crash closes busy Essex road both directions (Halstead) | 10:42 today, Halstead Gazette (tip only; B has no matching item)
+
+P1 | COVERED: no | VERIFY: National Highways | Police "incident" shuts major motorway both directions | 10:11 today, Saffron Walden Reporter (tip only)
+
+P1 | COVERED: no | VERIFY: Essex Highways | Fallen tree causing miles of delays on major route | 08:57 today, Clacton & Frinton Gazette (tip only)
+
+P1 | COVERED: no | VERIFY: Essex Police | Crash causing traffic chaos on A13 stretch | 15:27 today, Thurrock Gazette (tip only)
+
+P1 | COVERED: no | VERIFY: Essex Highways | Crash causing traffic chaos on major Essex route (Halstead) | 16:12 yesterday, Halstead Gazette (tip only)
+
+P1 | COVERED: no | VERIFY: Essex Police | Man denies murder of dad-of-four found dead at holiday park | 17:03 yesterday, Halstead Gazette (tip only; B has Clacton holiday park case, Lee Jackson, which is likely the same event: COVERED: clacton-holiday-park-lee-jackson-murder-daniel-fox-denies-trial-july)
+
+P1 | COVERED: no | VERIFY: Essex Police | Woman attacked outside Southend bar, police search for group | 15:21 yesterday, Essex Live (tip only; B has southend-popworld-warrior-square-serious-assault-cctv-appeal, likely same event: COVERED: southend-popworld-warrior-square-serious-assault-cctv-appeal)
+
+P1 | COVERED: no | VERIFY: Essex Police | Missing/wanted man, police hunt for wanted Essex man recalled to prison | 12:01 today, Harwich & Manningtree Standard (B covers Halstead Alexander Smith, likely same: COVERED: halstead-alexander-smith-wanted-recall-prison)
+
+P1 | COVERED: no | VERIFY: Essex Police | Police name man charged after woman dies in crash on major Essex road | 15:40 yesterday, Harwich & Manningtree Standard (B likely covers: COVERED: ct-a414-billy-joe-temple-charged-death-by-dangerous-driving-202612)
+
+P1 | COVERED: no | VERIFY: Essex Police | Former Essex Police/regional crash deaths (see above) | ignore
+
+P1 | COVERED: no | VERIFY: Essex County Council | Thousands of Essex children face homeless Christmas (hotspots) | 06:06 today, Essex Live (tip only)
+
+P1 | COVERED: no | VERIFY: Essex County Council | Essex hospital urgent changes after patient death, coroner warning | 08:40 today, Halstead Gazette (tip only; B has Southend Hospital sepsis, likely different)
+
+P1 | COVERED: no | VERIFY: Essex Police | Emergency response after suspected explosive found on Essex beach | 08:23 today, Chelmsford City News (B has Southend ordnance, likely same: COVERED: southend-coastguard-historic-ordnance-foreshore-eod-removed-18-december)
+
+P1 | COVERED: no | VERIFY: Essex Police | Man with broken jaw after headbutt, police appeal | 11:46 today, Dunmow Broadcast (B has Chelmsford jaw case; different event)
+
+P1 | COVERED: no | VERIFY: Essex Police | Police hunt for wanted man with links to two Essex towns | 11:35 today, Braintree & Witham Times
+
+P1 | COVERED: no | VERIFY: Essex Police | Police appeal after home burglary | 12:29 today, Braintree & Witham Times
+
+P1 | COVERED: no | VERIFY: Essex Police | Man charged after 13-minute police response to Essex burglary | 18:28 yesterday, Thurrock Gazette (B covers as COVERED: ct-south-ockendon-cheelson-road-burglary-john-connors-charged-202612)
+
+P1 | COVERED: no | VERIFY: Essex Police | Eight charged after more than 40 officers in raids | 17:56 yesterday, Dunmow Broadcast (COVERED: ct-canvey-eight-charged-drugs-investigation-romford-202612)
+
+P1 | COVERED: no | VERIFY: Essex Police | Woman rushed to hospital as emergency services descend on major road | 18:09 yesterday, Braintree & Witham Times
+
+P1 | COVERED: no | VERIFY: Essex Police | Misery as separate incidents cause severe delays on major Essex route | 17:31 yesterday, Maldon Standard (tip only)
+
+P1 | COVERED: no | VERIFY: c2c | Person arrested as multiple incidents disrupt c2c trains | 20:20 yesterday, Thurrock Gazette (tip only)
+
+P1 | COVERED: no | VERIFY: Essex County Council | Man dies / "much beloved" Essex mum died after prescribed medication | 16:12 yesterday, Essex Live (tip only)
+
+P1 | COVERED: no | VERIFY: Essex Police | Family's home fire, Ashingdon passer-by | 15:45 today, Maldon Standard (COVERED: ashingdon-garage-fire-tumble-dryer-passer-by-family-unaware)
+
+P2 | COVERED: no | VERIFY: Thurrock Council | Thurrock Council leader urges government to reject pylons plan | 15:54 yesterday (COVERED: thurrock-leader-bingley-letter-reject-norwich-tilbury-pylons-fahnbulleh)
+
+P2 | COVERED: no | VERIFY: National Highways | Major Christmas travel update as Essex road closures confirmed | 14:49 today, Braintree & Witham Times (tip only)
+
+P2 | COVERED: no | VERIFY: Met Office | Will Essex see a white Christmas? | 14:34 today, Maldon Standard
+
+P2 | COVERED: no | VERIFY: Essex Police | Police crackdown at Essex beauty spot, man charged with drug offences | 11:07 today, Braintree & Witham Times
+
+P2 | COVERED: no | VERIFY: Essex Police | Woman hurt, Essex Police appeal | covered by B item chelmsford-baddow-road (different)
+
+P2 | COVERED: no | VERIFY: Essex Police | Essex road safety: drink-driver banned, HGV driver banned | COVERED: ct-stansted-hgv-driver-nicolae-paraschiv-drink-driving-banned-m11-202612
+
+P2 | COVERED: no | VERIFY: Basildon Council | Council tenant evicted over noise, Basildon | COVERED: basildon-council-eviction-laindon-park-closure-order-fryerns-new-asb-policy
+
+P2 | COVERED: no | VERIFY: Essex County Council | Essex council decisions (dementia plan etc.) | COVERED: essex-dementia-strategy-2027-2032-cabinet-approves-32300-by-2030
+
+P2 | COVERED: no | VERIFY: NHS Essex | Essex GP appointments and flu jab items | COVERED: essex-half-million-yet-to-have-flu-jab-nhs-essex-11-december (B has flu items)
+
+P2 | COVERED: no | VERIFY: Thurrock Council | Thurrock council tax and budget items | COVERED: thurrock-draft-budget-2027-council-tax-4-99-savings-14-7m-cabinet
+
+P2 | COVERED: no | VERIFY: Essex Police | Police appeal for wanted Essex man, Maldon Standard | COVERED: colchester-tendring-dean-ersser-45-wanted-recall-to-prison-appeal (likely)
+
+P3 | COVERED: no | VERIFY: Essex County Council | Clacton Gazette tips and small council items | various, covered by B where listed
+
+SUMMARY: see the P1 and P2 lines above. Many entries are marked COVERED on the basis of matching B headlines; treat any "COVERED: no" item with a tip-only source as needing a check against the named VERIFY source before writing.

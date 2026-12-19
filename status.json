@@ -1,0 +1,107 @@
+{
+ "at": "2026-12-19T19:29:47Z",
+ "newsnow": {
+  "lastOk": "2026-12-19T19:29:47Z",
+  "ok": true,
+  "error": "",
+  "items": 115,
+  "new": 5
+ },
+ "feeds": {
+  "total": 435,
+  "read": 415,
+  "unchanged": 274,
+  "failed": [
+   {
+    "name": "CommunityAd magazines",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Bedrock Radio (community and health radio)",
+    "error": "HTTP 503"
+   },
+   {
+    "name": "Lakeside shopping centre",
+    "error": "robots.txt does not allow this feed"
+   },
+   {
+    "name": "Community 360 (Braintree & Colchester)",
+    "error": "ParseError: not well-formed (invalid token): line 88, column 407"
+   },
+   {
+    "name": "Havens Hospices",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Third Sector",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Sanctus, Chelmsford",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Local Government Ombudsman",
+    "error": "URLError: <urlopen error timed out>"
+   },
+   {
+    "name": "Hertfordshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Suffolk Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Kent Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Bedfordshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Thames Valley Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Surrey Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "City of London Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Cambridgeshire Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Norfolk Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "British Transport Police (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Hampshire and Isle of Wight Constabulary (Essex mentions only)",
+    "error": "HTTP 403"
+   },
+   {
+    "name": "Sussex Police (Essex mentions only)",
+    "error": "HTTP 403"
+   }
+  ],
+  "new4h": {
+   "O": 1,
+   "M": 2,
+   "L": 7
+  },
+  "new24h": {
+   "O": 29,
+   "M": 63,
+   "L": 71
+  }
+ }
+}

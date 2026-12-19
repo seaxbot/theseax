@@ -1,0 +1,21 @@
+newsnow ok 115 items; feeds 415/435 read (274 unchanged), 20 failed; new in 4h {'O': 1, 'M': 2, 'L': 7}; in 24h {'O': 29, 'M': 63, 'L': 71}
+  failed: CommunityAd magazines | HTTP 403
+  failed: Bedrock Radio (community and health radio) | HTTP 503
+  failed: Lakeside shopping centre | robots.txt does not allow this feed
+  failed: Community 360 (Braintree & Colchester) | ParseError: not well-formed (invalid token): line 88, column 407
+  failed: Havens Hospices | HTTP 403
+  failed: Third Sector | HTTP 403
+  failed: Sanctus, Chelmsford | HTTP 403
+  failed: Local Government Ombudsman | URLError: <urlopen error timed out>
+  failed: Hertfordshire Police (Essex mentions only) | HTTP 403
+  failed: Suffolk Police (Essex mentions only) | HTTP 403
+  failed: Kent Police (Essex mentions only) | HTTP 403
+  failed: Bedfordshire Police (Essex mentions only) | HTTP 403
+  failed: Thames Valley Police (Essex mentions only) | HTTP 403
+  failed: Surrey Police (Essex mentions only) | HTTP 403
+  failed: City of London Police (Essex mentions only) | HTTP 403
+  failed: Cambridgeshire Police (Essex mentions only) | HTTP 403
+  failed: Norfolk Police (Essex mentions only) | HTTP 403
+  failed: British Transport Police (Essex mentions only) | HTTP 403
+  failed: Hampshire and Isle of Wight Constabulary (Essex mentions only) | HTTP 403
+  failed: Sussex Police (Essex mentions only) | HTTP 403
