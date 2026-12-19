@@ -225,6 +225,10 @@ FRONT_N = 6
 FRONT_MIN_WEIGHT = 5   # owner, 8 Dec 2026 18:20: more recency on the front page (was 6, 24h)
 FRONT_HOURS = 24
 FRONT_DECAY_H = 4
+FRONT_FAMILIES = {"crime": {"police", "crime", "court", "courts", "missing"}, "politics": {"politics", "council", "elections", "planning", "housing", "property"},
+                  "transport": {"transport", "travel", "crash"}, "sport": {"football", "cricket", "sport", "boxing", "rugby"},
+                  "community": {"community", "charity", "people", "what's on", "christmas", "history", "heritage"},
+                  "money": {"business", "money", "jobs"}, "emergency": {"fire", "coastguard", "weather"}, "schools": {"education", "schools"}}
 
 def refresh_front(out):
     """Owner, 2 Dec 2026: keep the front slots fresh. Fill them with the newest stories of weight 6 or more from the
@@ -247,7 +251,34 @@ def refresh_front(out):
     # list of {"id", "until"}; live pins go first, in that order, until their time passes.
     pins = [p.get("id") for p in out.get("frontPin") or [] if isinstance(p, dict) and p.get("id") in have and p.get("id") != lead
             and (parse_t(p.get("until")) or now) > now]
-    front = (pins + [s["id"] for s in fresh if s["id"] not in pins])[:FRONT_N]
+    # owner, 19 Dec 2026 00:11: "have a good mix of stories in front picker". Pins stay as the owner set them; the
+    # rest are picked best-score first but at most 2 of one kind (crime and courts, politics and councils, health,
+    # transport, ...) and at most 2 from one area, counting the lead and the pins. Gaps are then filled by score.
+    by = {s["id"]: s for s in stories}
+    def fam(s):
+        g = str(s.get("tag") or "").lower()
+        for f, tags in FRONT_FAMILIES.items():
+            if g in tags:
+                return f
+        return g or "other"
+    def area(s):
+        a = [x for x in (s.get("areas") or []) if x not in ("all", "south", "north", "mid", "east", "west")]
+        return a[0] if a else None
+    taken = [by[i] for i in ([lead] if lead in by else []) + pins]
+    fc = {}; ac = {}
+    for s in taken:
+        fc[fam(s)] = fc.get(fam(s), 0) + 1
+        if area(s): ac[area(s)] = ac.get(area(s), 0) + 1
+    mix = []
+    for s in fresh:
+        if len(pins) + len(mix) >= FRONT_N:
+            break
+        if s["id"] in pins or fc.get(fam(s), 0) >= 2 or (area(s) and ac.get(area(s), 0) >= 2):
+            continue
+        mix.append(s["id"]); fc[fam(s)] = fc.get(fam(s), 0) + 1
+        if area(s): ac[area(s)] = ac.get(area(s), 0) + 1
+    mix += [s["id"] for s in fresh if s["id"] not in pins and s["id"] not in mix]
+    front = (pins + mix)[:FRONT_N]
     for i in out.get("front") or []:
         if len(front) >= FRONT_N:
             break
