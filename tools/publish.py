@@ -237,8 +237,13 @@ def refresh_front(out):
     lead = (out.get("lead") or {}).get("id")
     cutoff = datetime.now(timezone.utc) - timedelta(hours=FRONT_HOURS)
     def t(s):
-        ts = [x for x in (parse_t(s.get("headlineAt")), story_t(s)) if x]
-        return max(ts) if ts else None
+        # owner, 19 Dec 2026 08:31 ("Why is the Leigh election candidates story on the front page? Not news!"):
+        # a reworded headline only counts as fresh if the story itself is from the last 36 hours. Fixing a stale
+        # "today" headline on an old story must never send it back to the front.
+        st = story_t(s); ha = parse_t(s.get("headlineAt"))
+        if st and ha and (ha - st) <= timedelta(hours=36):
+            return max(st, ha)
+        return st or ha
     # owner, 19 Dec 2026 00:15 ("move a12 story off"): edition.frontDrop is a list of {"id", "until"} kept off the front.
     _n = datetime.now(timezone.utc)
     drop = {p.get("id") for p in out.get("frontDrop") or [] if isinstance(p, dict) and (parse_t(p.get("until")) or _n) > _n}
