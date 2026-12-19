@@ -7038,5 +7038,37 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/canvey-risk-arrest/",
   "addedBy": "Essex Police news sweep, 17 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "uttlesford-wally-smith-wanted-recall-prison-chelmsford-dunmow"
+  ],
+  "name": "Wally Smith",
+  "label": "Picture",
+  "wide": "/img/people/uttlesford-wally-smith-wanted-recall-prison-chelmsford-dunmow-wide.jpg",
+  "og": "/img/people/uttlesford-wally-smith-wanted-recall-prison-chelmsford-dunmow-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "Wally Smith. Picture: Essex Police",
+  "addedBy": "owner 19 Dec 11:23"
+ },
+ {
+  "ids": [
+   "halstead-alexander-smith-wanted-recall-prison"
+  ],
+  "name": "Alexander Smith",
+  "label": "Picture",
+  "wide": "/img/people/halstead-alexander-smith-wanted-recall-prison-wide.jpg",
+  "og": "/img/people/halstead-alexander-smith-wanted-recall-prison-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "plainCaption": "Alexander Smith. Picture: Essex Police",
+  "addedBy": "owner 19 Dec 11:23"
  }
 ]

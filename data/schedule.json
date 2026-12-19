@@ -31,6 +31,15 @@
    "cmd": "python3 tools/morninglead.py",
    "done": "2026-12-19T06:01:18Z",
    "result": "fresh lead already set this morning"
+  },
+  {
+   "id": "police-appeals-2026-12-19",
+   "at": "2026-12-19T11:35:00Z",
+   "until": "2026-12-19T18:00:00Z",
+   "repeat_until": "ALL LIVE",
+   "cmd": "python3 data/scheduled/2026-12-19-police-appeals-publish.py",
+   "done": "",
+   "result": ""
   }
  ]
 }

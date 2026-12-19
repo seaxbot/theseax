@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "police",
+  "tag": "Police",
+  "icon": "police",
+  "official": true,
+  "section": "stories",
+  "source": "Essex Police, Facebook",
+  "url": "https://www.essex.police.uk/",
+  "also": [],
+  "id": "uttlesford-wally-smith-wanted-recall-prison-chelmsford-dunmow",
+  "areas": [
+   "uttlesford",
+   "chelmsford"
+  ],
+  "place": "Dunmow",
+  "weight": 5,
+  "headline": "Dunmow: police appeal to find Wally Smith, 40, wanted on prison recall",
+  "summary": "The 40-year-old has links to Chelmsford, Dunmow and Bedfordshire. Police want to speak to him about a recall to prison.",
+  "body": [
+   "Police are trying to find a 40-year-old man who is wanted on recall to prison.",
+   "Essex Police said Wally Smith has links to Chelmsford and Dunmow, as well as Bedfordshire. He is 5ft 9in tall.",
+   "A recall means someone released from prison on licence has been ordered back to custody.",
+   "## How to help",
+   "Anyone with information is asked to contact Essex Police, quoting crime reference 42/197100/26. You can report it on the Essex Police website or through its online Live Chat, which runs 24 hours a day.",
+   "To stay anonymous, contact the independent charity Crimestoppers on 0800 555 111 or through its website."
+  ],
+  "points": [
+   "Crime reference: 42/197100/26",
+   "Crimestoppers: 0800 555 111"
+  ],
+  "slot": "2026-12-19T11:35:00Z",
+  "researchNote": "Owner pick 19 Dec 11:23 from Essex Police - Uttlesford District Facebook post (screenshot). All facts from the post. Recall explainer is general. Custody image credited Essex Police. Triple-checked."
+ },
+ {
+  "kind": "police",
+  "tag": "Police",
+  "icon": "police",
+  "official": true,
+  "section": "stories",
+  "source": "Essex Police, Facebook",
+  "url": "https://www.essex.police.uk/",
+  "also": [],
+  "id": "halstead-alexander-smith-wanted-recall-prison",
+  "areas": [
+   "braintree"
+  ],
+  "place": "Halstead",
+  "weight": 5,
+  "headline": "Halstead man Alexander Smith, 36, wanted on prison recall, police say",
+  "summary": "The 36-year-old is 5ft 10in, of medium build, with light brown hair and blue eyes.",
+  "body": [
+   "Police want to find a Halstead man who is wanted on recall to prison.",
+   "Essex Police said Alexander Smith, 36, is 5ft 10in tall and of medium build, with light brown hair and blue eyes.",
+   "A recall means someone released from prison on licence has been ordered back to custody.",
+   "## How to help",
+   "Anyone with information is asked to contact Essex Police, quoting crime reference 42/186431/26. You can report it on the Essex Police website or through its online Live Chat, which runs 24 hours a day.",
+   "To stay anonymous, contact the independent charity Crimestoppers on 0800 555 111 or through its website."
+  ],
+  "points": [
+   "Crime reference: 42/186431/26",
+   "Crimestoppers: 0800 555 111"
+  ],
+  "slot": "2026-12-19T12:35:00Z",
+  "researchNote": "Owner pick 19 Dec 11:23 from Essex Police - Braintree District Facebook post (screenshot). All facts from the post. Custody image credited Essex Police. Triple-checked."
+ },
+ {
+  "kind": "police",
+  "tag": "Police",
+  "icon": "police",
+  "official": true,
+  "section": "stories",
+  "source": "Essex Police, Facebook",
+  "url": "https://www.essex.police.uk/",
+  "also": [],
+  "id": "south-woodham-ferrers-inchbonnie-road-pedestrian-hurt-ford-focus-appeal",
+  "areas": [
+   "chelmsford"
+  ],
+  "place": "South Woodham Ferrers",
+  "weight": 5,
+  "headline": "South Woodham Ferrers: woman, 60s, seriously hurt by car in Inchbonnie Road",
+  "summary": "A pedestrian in her 60s suffered a serious leg injury in a collision with a silver Ford Focus on Monday morning. Police want witnesses.",
+  "body": [
+   "Police are appealing for witnesses after a woman was seriously injured in a collision with a car in South Woodham Ferrers.",
+   "The pedestrian, a woman in her 60s, and a silver Ford Focus were involved in a collision in Inchbonnie Road, at the junction with Leighlands Road, at about 9.45am on Monday 14 December, Essex Police said.",
+   "She suffered a serious leg injury.",
+   "## How to help",
+   "Anyone with information is asked to contact Essex Police, quoting incident 273 of 14 December. You can report it on the Essex Police website or through its online Live Chat, which runs 24 hours a day.",
+   "Police are especially keen to hear from anyone with CCTV, dash cam or other footage. To stay anonymous, contact the independent charity Crimestoppers on 0800 555 111."
+  ],
+  "points": [
+   "Quote incident 273 of 14 December",
+   "Crimestoppers: 0800 555 111"
+  ],
+  "slot": "2026-12-19T13:35:00Z",
+  "researchNote": "Owner pick 19 Dec 11:23 from Essex Police - Chelmsford District Facebook post (screenshot). All facts from the post; 14 December 2026 was a Monday. Triple-checked."
+ }
+]
