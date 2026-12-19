@@ -1,11 +1,5 @@
 {
  "handled": {
-  "1a1ede5b37589852": "2026-11-18 rejected",
-  "1a1ed3ffab0d99df": "2026-11-18 rejected",
-  "1a1ec24940612ea8": "2026-11-18 flagged",
-  "1a1ebbfcd34d2add": "2026-11-18 service",
-  "1a1eba28943782d5": "2026-11-18 service",
-  "1a1eba0aa6be05d0": "2026-11-18 service",
   "1a1f2ef935e24047": "2026-11-19 service",
   "1a1f2d98142ac0b9": "2026-11-19 flagged",
   "1a1f2d962f9d5ced": "2026-11-19 flagged",
@@ -643,6 +637,20 @@
   "1a288dd44846459d": "2026-12-18 rejected",
   "1a288dbbab5c37f0": "2026-12-18 rejected",
   "1a288b400ed6312b": "2026-12-18 rejected",
-  "1a288928b2d4c599": "2026-12-18 rejected"
+  "1a288928b2d4c599": "2026-12-18 rejected",
+  "1a28d88403454278": "2026-12-19 service",
+  "1a28d2180b0e1177": "2026-12-19 service",
+  "1a28ce373bb64c50": "2026-12-19 rejected",
+  "1a28b7f7036ee987": "2026-12-19 service",
+  "1a28b651bfb608d6": "2026-12-19 service",
+  "1a28a942adf91b50": "2026-12-19 event",
+  "1a28a5f79f0c0a62": "2026-12-19 rejected",
+  "1a28a52bfa23211c": "2026-12-19 rejected",
+  "1a28a35e78f3f15e": "2026-12-19 published",
+  "1a28a2d5637e3bf8": "2026-12-19 published",
+  "1a28a1ec4e2f3ef1": "2026-12-19 rejected",
+  "1a2894db656c416d": "2026-12-19 rejected",
+  "1a288a55e23b268f": "2026-12-19 rejected",
+  "1a283d096c9677c7": "2026-12-19 rejected"
  }
 }
