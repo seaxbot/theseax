@@ -17,7 +17,7 @@ import json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 
 MODEL = os.environ.get("SEAX_QUEUE_MODEL", "claude-haiku-5-5")
-PAIRS_PER_RUN = 120         # one desk run posts about 14 to 25; 70 leaves room for declines and rules
+PAIRS_PER_RUN = 180         # one desk run posts about 14 to 25; 70 leaves room for declines and rules
 SITE = "https://theseax.com/story/"
 now = datetime.now(timezone.utc)
 
@@ -61,7 +61,7 @@ rest = [s for s in stories.values() if (s.get("weight") or 0) >= 6 and fresh(s) 
 rest.sort(key=lambda s: str(s.get("headlineAt") or s.get("time")), reverse=True)
 rest.sort(key=lambda s: -(s.get("weight") or 0))
 pick += [s["id"] for s in rest]
-pick = [i for i in pick if i not in held and not stories[i].get("sponsored")][:14]
+pick = [i for i in pick if i not in held and not stories[i].get("sponsored")][:20]
 
 def words(s):
     w = " ".join([str(s.get("place", "")), " ".join(s.get("areas") or []), s.get("headline", "")]).lower()
@@ -95,7 +95,7 @@ for sid in pick:
         if local or (wide and (county or g.get("kind") in ("town", "events", "parents"))) or (county and not local and (s.get("weight") or 0) >= 7):
             cands.append((0 if local else 1, -(g.get("members") or 0), g))
     cands.sort(key=lambda x: (x[0], x[1]))
-    for _, _, g in cands[: (80 if sid in pushed else 40)]:
+    for _, _, g in cands[: (100 if sid in pushed else 50)]:
         pairs.append((sid, g))
 # interleave so every story gets its best groups before any story gets its 15th
 by = {}
@@ -147,7 +147,7 @@ PAIRS
 def call(prompt):
     import anthropic
     c = anthropic.Anthropic(max_retries=3)
-    kw = dict(model=MODEL, max_tokens=16000, messages=[{"role": "user", "content": prompt}])
+    kw = dict(model=MODEL, max_tokens=24000, messages=[{"role": "user", "content": prompt}])
     try: m = c.messages.create(thinking={"type": "disabled"}, **kw)
     except Exception as e:
         print("plain retry:", str(e)[:150]); m = c.messages.create(**kw)

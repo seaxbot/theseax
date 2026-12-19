@@ -4,7 +4,8 @@
 Owner, 19 Dec 2026 01:03: "stay under $99.50 worth... it resets on 6th of every month".
 Every job that calls the Claude API runs `python3 tools/apispend.py check LOG...` first and skips its call if this
 exits non-zero. LOG files are the jobs' usage logs (one JSON line per call with t, input_tokens, output_tokens):
-feed-data:triage-usage.jsonl and fb-queue:usage.jsonl. Prices: Claude Haiku 5.5, platform.claude.com pricing,
+feed-data:triage-usage.jsonl and fb-queue:usage.jsonl. Spend is also paced: each UTC day may use only an even
+share of what is left until the next reset on the 6th (owner, 19 Dec 2026 01:10: "plan that out"). Prices: Claude Haiku 5.5, platform.claude.com pricing,
 19 Dec 2026 (USD per million tokens; prompts over 100k tokens cost five times as much).
 """
 import json, sys, datetime as dt
@@ -44,9 +45,25 @@ def spent(paths, now=None):
                 t = dt.datetime.fromisoformat(str(u["t"]).replace("Z", "+00:00"))
             except Exception:
                 continue
-            if t >= start:
+            if start <= t <= now:
                 total += cost(u)
     return total, start
+
+
+def next_reset(now):
+    s = month_start(now)
+    return dt.datetime(s.year + (s.month == 12), 1 if s.month == 12 else s.month + 1, 6, tzinfo=dt.timezone.utc)
+
+
+def today_allowance(paths, now=None):
+    """Pace the credit evenly to the next reset on the 6th: today may use what is left, shared over the days left."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    midnight = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    before, _ = spent(paths, midnight - dt.timedelta(microseconds=1)) if midnight > month_start(now) else (0.0, None)
+    total, _ = spent(paths, now)
+    days_left = max(1, (next_reset(now) - midnight).days)
+    allow = max(0.0, CAP - HEADROOM - before) / days_left
+    return total - before, allow, days_left
 
 
 if __name__ == "__main__":
@@ -58,3 +75,8 @@ if __name__ == "__main__":
     if left <= HEADROOM:
         print("SPEND STOP: monthly API credit limit reached, skipping the Claude call until the 6th")
         sys.exit(3)
+    today, allow, days = today_allowance(sys.argv[2:])
+    print(f"Today: about ${today:.2f} of a ${allow:.2f} daily share ({days} days to the reset on the 6th)")
+    if today >= allow:
+        print("SPEND PACE: today's even share of the credit is used, skipping the Claude call until midnight UTC")
+        sys.exit(4)
