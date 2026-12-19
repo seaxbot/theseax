@@ -1,0 +1,60 @@
+food ok
+contracts ok
+petitions ok
+prices ok
+crime ok
+insolvency: total 132 first entry keys ['author', 'category', 'content', 'f:familyName', 'f:name', 'f:notice-code', 'f:status', 'geo:Point', 'id', 'link', 'published', 'title', 'updated']
+{"id": "https://www.thegazette.co.uk/id/notice/5277213", "f:status": "published", "f:notice-code": "2443", "f:name": "apiReynell", "f:familyName": "REYNELLAPI", "title": "REDDING AND REDDING LIMITED", "link": [{"@href": "https://www.thegazette.co.uk/id/notice/5277213", "@rel": "self"}, {"@href": "https://www.thegazette.co.uk/notice/5277213"}, {"@href": "https://www.thegazette.co.uk/notice/5277213/data.ttl", "@rel": "alternate", "@title": "TURTLE", "@type": "text/turtle"}, {"@href": "https://www.thegazette.co.uk/notice/5277213/data.jsonld", "@rel": "alternate", "@title": "JSON-LD", "@type": "application/json"}, {"@href": "https://www.thegazette.co.uk/notice/5277213/data.rdf", "@rel": "alternate", "@title": "RDF/XML", "@type": "application/rdf+xml"}, {"@href": "https://www.thegazette.co.uk/notice/5277213/data.ttl?view=linked-data", "@rel": "alternate", "@title": "TURTLE", "@type": "text/turtle"}, {"@href": "https://www.thegazette.co.uk/notice/5277213/data.json?view=linked-data", "@rel": "alternate", "@title": "JSON-SIMPLE", "@type": "application/json"}, {"@href": "https://www.thegazette.co.uk/notice/5277213/data.rdfjson?view=linked-data", "@rel": "alternate", "@title": "JSON-RDF", "@type": "application/rdf+json"}, {"@href": "https://www.thegazette.co.uk/notice/5277213/data.rdf?view=linked-data", "@rel": "alternate", "@title": "RDF/XML", "@type": "application/rdf+xml"}, {"@href": "https://www.thegazette.co.uk/notice/5277213/data.xml?view=linked-data", "@rel": "alternate", "@titl
+insolvency ok
+elections: count 5921 first item keys ['by_election_reason', 'cancellation_reason', 'cancelled', 'children', 'created', 'current', 'division', 'elected_role', 'election_id', 'election_subtype', 'election_title', 'election_type', 'group', 'identifier_type', 'metadata', 'modified', 'organisation', 'poll_open_date', 'replaced_by', 'replaces', 'requires_voter_id', 'seats_contested', 'tags', 'timetable', 'voting_system']
+elections: sample {"election_id": "local.aberdeen-city.airyhallbroomhillgarthdee.2027-05-06", "election_title": "Aberdeen City local election Airyhall/Broomhill/Garthdee", "poll_open_date": "2027-05-06", "timetable": {"notice_of_election_deadline": "2027-03-24", "close_of_nominations": "2027-04-02", "sopn_publish_deadline": "2027-04-05", "registration_deadline": "2027-04-19", "postal_vote_application_deadline": "2027-04-20", "proxy_vote_application_deadline": "2027-04-27", "vac_application_deadline": null, "replacement_pack_start_date": "2027-04-29"}, "election_type": {"name": "Local elections", "election_type": "local"}, "election_subtype": null, "organisation": {"official_identifier": "ABE", "organisation_t
+elections ok
+THE SEAX DATA DESK  |  collected Saturday 19 December 2026, 10:17 UTC
+Official open data, worked out for Essex. Leads for the newsroom: read ops/newsroom.md (DATA DESK) before writing.
+
+== FOOD HYGIENE (Food Standards Agency) ==
+  Ratings of 0 or 1 first seen by the desk in the last 40 hours (inspected in the last 45 days): 0
+  Share of rated premises with a rating of 0, 1 or 2, by council (highest first):
+  - Rochford: 5.0% | zero-rated 4, one-rated 15, two-rated 9 of 561 rated | rated 5: 83.6%
+  - Tendring: 4.0% | zero-rated 4, one-rated 20, two-rated 24 of 1197 rated | rated 5: 66.4%
+  - Southend-On-Sea: 3.1% | zero-rated 2, one-rated 11, two-rated 30 of 1389 rated | rated 5: 71.3%
+  - Basildon: 2.7% | zero-rated 2, one-rated 18, two-rated 13 of 1225 rated | rated 5: 81.4%
+  - Epping Forest: 2.6% | zero-rated 0, one-rated 17, two-rated 7 of 939 rated | rated 5: 84.9%
+  - Thurrock: 2.5% | zero-rated 0, one-rated 15, two-rated 15 of 1186 rated | rated 5: 72.9%
+  - Braintree: 1.7% (was 1.6% on 18 December 2026) | zero-rated 0, one-rated 11, two-rated 9 of 1184 rated | rated 5: 85.1%
+  - Uttlesford: 1.4% | zero-rated 0, one-rated 5, two-rated 4 of 655 rated | rated 5: 89.3%
+  - Brentwood: 1.1% | zero-rated 0, one-rated 7, two-rated 1 of 696 rated | rated 5: 82.6%
+  - Harlow: 1.0% | zero-rated 0, one-rated 4, two-rated 2 of 622 rated | rated 5: 81.8%
+  - Maldon: 1.0% | zero-rated 2, one-rated 2, two-rated 2 of 599 rated | rated 5: 88.8%
+  - Chelmsford: 0.9% | zero-rated 0, one-rated 8, two-rated 5 of 1465 rated | rated 5: 91.9%
+  - Castle Point: 0.8% | zero-rated 0, one-rated 3, two-rated 1 of 501 rated | rated 5: 92.6%
+  - Colchester: 0.7% | zero-rated 3, one-rated 5, two-rated 2 of 1459 rated | rated 5: 91.4%
+
+== CONTRACT AWARDS (Find a Tender and Contracts Finder, last 8 days) ==
+  New awards by Essex public bodies or for work in Essex: 1 (from 1002 UK award notices scanned)
+  - £47,070 | Chelmsford City Council | Mobile and Voice Data | to Virgin Media Business Limited | awarded 2 November 2026 | runs 2026-12-11 to 2029-12-10 | Contracts Finder | https://www.contractsfinder.service.gov.uk/Notice/6e849000-2642-4b41-93e3-a284dd9dc666-925035
+
+== PARLIAMENT PETITIONS (the 25 biggest open petitions) ==
+  Essex signs these far MORE than the typical UK constituency (ratio = median Essex seat / median UK seat):
+  - x3.28 | Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations | Essex 4,162 of 68,114 signatures | top: Clacton 541 (UK rank 8 of 650) | https://petition.parliament.uk/petitions/781048
+  - x2.11 | Permanent driving ban on intoxicated drivers guilty of causing death | Essex 2,331 of 91,598 signatures | top: Chelmsford 303 (UK rank 78 of 650) | https://petition.parliament.uk/petitions/771401
+  - x1.78 | Launch a public inquiry into the regulation of animal experimentation | Essex 2,788 of 63,381 signatures | top: Clacton 248 (UK rank 5 of 650) | https://petition.parliament.uk/petitions/778680
+  - x1.56 | Require all restaurants to provide non-religiously slaughtered meat options | Essex 1,315 of 32,507 signatures | top: Epping Forest 153 (UK rank 3 of 650) | https://petition.parliament.uk/petitions/785354
+  - x1.34 | Require public bodies to achieve unqualified audit opinion before raising taxes | Essex 1,206 of 31,867 signatures | top: Brentwood and Ongar 95 (UK rank 5 of 650) | https://petition.parliament.uk/petitions/776833
+  - x1.32 | Require asylum seekers & foreign criminals to be detained on remote UK islands | Essex 1,516 of 37,603 signatures | top: Braintree 170 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/778453
+  - x1.3 | General election now – and always call one if a PM is replaced | Essex 1,369 of 35,761 signatures | top: Clacton 137 (UK rank 1 of 650) | https://petition.parliament.uk/petitions/771833
+  - x1.28 | Launch a public inquiry into illegal migration in the UK | Essex 3,773 of 100,898 signatures | top: Clacton 306 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/773633
+  Essex signs these far LESS:
+  Most new Essex signatures since the last run:
+  - +436 | Abolish the BBC TV Licence and Introduce a Subscription-Only BBC | https://petition.parliament.uk/petitions/782764
+  - +68 | End the religious slaughter exemption and require irreversible stunning | https://petition.parliament.uk/petitions/783423
+  - +43 | Reduce the state pension age to 65 for all | https://petition.parliament.uk/petitions/780269
+  - +29 | General election now – and always call one if a PM is replaced | https://petition.parliament.uk/petitions/771833
+  - +17 | Permanent driving ban on intoxicated drivers guilty of causing death | https://petition.parliament.uk/petitions/771401
+== COMPANY INSOLVENCY NOTICES MENTIONING ESSEX (The Gazette, last 8 days; companies only) ==
+  New notices: 22. LEADS ONLY: read ops/newsroom.md 2k vi before using any of them.
+  - Petition to wind up a company | NEST FINANCE LIMITED | published 17 December 2026 | …ustin Moore , STANLEY TEE LLP (T/A TEES) , Tees , Parkview House, Victoria Road South , Chelmsford , … | https://www.thegazette.co.uk/notice/5275956
+  - Appointment of liquidators | REDDING AND REDDING LIMITED | published 18 December 2026 | …number 11910 ) of Carter Clark , Recovery House, 15-17 Roebuck Road, Hainault Business Park, Ilford, Essex , IG6 3TU … | https://www.thegazette.co.uk/notice/5277213
+  - Appointment of liquidators | TIP TOP SKIPS LTD | published 18 December 2026 | …Office Holder/s: Zain Iqbal , of COOPER YOUNG & PARTNERS LTD and, 109 Snakes Lane , Woodford Green , … | https://www.thegazette.co.uk/notice/5276774
+  - Appointment of liquidators | BAS 1 EMBROIDERY & PRINTING LIMITED | published 18 December 2026 | …vities not elsewhere classified Registered office: Unit 7 Marsh Way, Manor Business Centre, Rainham, Essex RM13 8UG and it is in the process of being changed to 18a Capricorn Centre, Cranes Farm Road | https://www.thegazette.co.uk/notice/5275926
+  - Appointment of liquidators | DA
