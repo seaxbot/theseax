@@ -1103,9 +1103,31 @@
   "none": "no road named",
   "sig": "[[], \"Harwich\", null]"
  },
+ "ct-south-ockendon-cheelson-road-burglary-john-connors-charged-202612": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-19T06:36:18Z",
+  "road": "Cheelson Road",
+  "sig": "[[\"Cheelson Road\"], \"South Ockendon\", null]",
+  "src": "/img/maps/ct-south-ockendon-cheelson-road-burglary-john-connors-charged-202612.svg",
+  "town": "South Ockendon",
+  "w": 1200
+ },
  "ct-stansted-hgv-driver-nicolae-paraschiv-drink-driving-banned-m11-202612": {
   "none": "no road named",
   "sig": "[[], \"Stansted\", null]"
+ },
+ "ct-stanway-riley-purves-18-charged-knife-weapon-e-bike-202612": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-19T06:36:23Z",
+  "road": "Martin Hunt Drive",
+  "sig": "[[\"Martin Hunt Drive\"], \"Stanway\", null]",
+  "src": "/img/maps/ct-stanway-riley-purves-18-charged-knife-weapon-e-bike-202612.svg",
+  "town": "Stanway",
+  "w": 1200
  },
  "dartford-crossing-east-tunnel-shut-expansion-joint-23-november": {
   "none": "no road named",
@@ -1495,6 +1517,10 @@
   "sig": "[[], null, null]"
  },
  "essex-police-responsible-retailer-knife-scheme-test-purchases": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
+ "essex-police-shoplifting-arrests-charges-up-christmas-warning-2026": {
   "none": "no road named",
   "sig": "[[], null, null]"
  },
