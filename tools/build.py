@@ -2394,7 +2394,9 @@ def story_page(sec, it, more):
         meta.append(f'<span>First published <time datetime="{iso(t)}">{E(uk_long(t))}</time></span>')
     elif t:
         meta.append(f'<time datetime="{iso(t)}">{E(uk_long(t))}</time>')
-    if it.get("hideSource") is True:
+    if True:
+        pass  # owner, 19 Dec 2026 09:12: no source credit line at the top of stories; the source box at the bottom stays.
+    elif it.get("hideSource") is True:
         pass  # owner, 22 Nov 2026: no "Reported by"/"First reported by" line on stories like reader-sent appeals
     elif src and sec != "councilwatch" and it.get("original") in ("report", "data", "full"):
         # owner, 29 Nov 2026: our own investigations and analysis are credited to The Seax, with the source of the
