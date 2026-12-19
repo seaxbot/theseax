@@ -5666,6 +5666,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Stock Road and Leigh Marshes tips shut 25, 26 Dec and 1 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in published post; share ask; link #southend; legal check x3; in Published list"
+  },
+  {
+   "g": "langdon-hills-official-group-5388",
+   "s": "christmas-services",
+   "t": 1797667848000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Barleylands closes 2.30pm Christmas Eve, shut 25 to 28 Dec (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; 'submitted to group admins for approval'"
   }
  ],
  "joins": [
