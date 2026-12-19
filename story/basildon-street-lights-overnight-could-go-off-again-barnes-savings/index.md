@@ -32,6 +32,8 @@ Essex County Council began switching most Essex street lights off between midnig
 
 The council's cabinet agreed in June 2025 to pay for overnight lighting again, and the lights came back on across the borough from Monday 15 September 2025. Council papers put the cost at about £120,000 a year, or £480,000 over four years.
 
+Read more: [Basildon Council in crisis: ministers move to seize control](https://theseax.com/story/basildon-council-government-proposes-statutory-intervention/)
+
 ## Sources
 
 - [Your Thurrock](https://www.yourthurrock.com/2026/12/18/basildon-nobody-wants-street-lights-switched-off/)
