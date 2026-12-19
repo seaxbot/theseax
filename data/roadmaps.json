@@ -2392,6 +2392,17 @@
   "none": "3 different roads called Burnham Road near South Woodham Ferrers: not sure which",
   "sig": "[[\"Burnham Road\"], \"South Woodham Ferrers\", null]"
  },
+ "south-woodham-ferrers-inchbonnie-road-pedestrian-hurt-ford-focus-appeal": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-19T13:44:12Z",
+  "road": "Inchbonnie Road",
+  "sig": "[[\"Inchbonnie Road\", \"Leighlands Road\"], \"South Woodham Ferrers\", null]",
+  "src": "/img/maps/south-woodham-ferrers-inchbonnie-road-pedestrian-hurt-ford-focus-appeal.svg",
+  "town": "South Woodham Ferrers",
+  "w": 1200
+ },
  "south-woodham-ferrers-marsh-farm-lumina-competition-winner": {
   "none": "no road named",
   "sig": "[[], \"South Woodham Ferrers\", null]"
