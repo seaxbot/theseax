@@ -40,6 +40,12 @@
    "cmd": "python3 data/scheduled/2026-12-19-police-appeals-publish.py",
    "done": "2026-12-19T17:10:48Z",
    "result": "ALL LIVE"
+  },
+  {
+   "id": "evening-front-2026-12-19",
+   "at": "2026-12-19T19:00:00Z",
+   "until": "2026-12-19T20:30:00Z",
+   "cmd": "python3 data/scheduled/2026-12-19-evening-front.py"
   }
  ]
 }
