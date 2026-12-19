@@ -148,9 +148,12 @@ def call(prompt):
     import anthropic
     c = anthropic.Anthropic(max_retries=3)
     kw = dict(model=MODEL, max_tokens=24000, messages=[{"role": "user", "content": prompt}])
-    try: m = c.messages.create(thinking={"type": "disabled"}, **kw)
+    def run(**k):   # streamed: large replies need it
+        with c.messages.stream(**k) as s:
+            return s.get_final_message()
+    try: m = run(thinking={"type": "disabled"}, **kw)
     except Exception as e:
-        print("plain retry:", str(e)[:150]); m = c.messages.create(**kw)
+        print("plain retry:", str(e)[:150]); m = run(**kw)
     text = "".join(b.text for b in m.content if b.type == "text")
     return text, {"input_tokens": m.usage.input_tokens, "output_tokens": m.usage.output_tokens}
 
