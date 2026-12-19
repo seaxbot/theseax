@@ -1,0 +1,2701 @@
+{
+ "at": "2026-12-19T12:36:20Z",
+ "day": {
+  "start": "2026-12-18T13:00:00Z",
+  "end": "2026-12-19T13:00:00Z",
+  "total": {
+   "total": 470,
+   "total_events": 0,
+   "total_utc": 470,
+   "stats": [
+    {
+     "day": "2026-12-18",
+     "hourly": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      26,
+      20,
+      35,
+      32,
+      25,
+      15,
+      28,
+      35,
+      13,
+      36,
+      15
+     ],
+     "daily": 280,
+     "weekly": 470,
+     "monthly": 470
+    },
+    {
+     "day": "2026-12-19",
+     "hourly": [
+      13,
+      7,
+      2,
+      0,
+      3,
+      9,
+      13,
+      13,
+      33,
+      18,
+      30,
+      24,
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "daily": 190
+    }
+   ]
+  },
+  "pages": [
+   {
+    "path": "/christmas-services",
+    "title": "Essex Christmas 2026: bin collections, tips, pharmacies and trains · The Seax",
+    "count": 111
+   },
+   {
+    "path": "/story/essex-street-names-chase-christmas-analysis-2026",
+    "title": "Essex has more than a quarter of Britain's roads named 'Chase'",
+    "count": 50
+   },
+   {
+    "path": "/story/a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+    "title": "A12 southbound to shut between Chelmsford and Brentwood from Friday night",
+    "count": 29
+   },
+   {
+    "path": "/story/radio-essex-to-be-replaced-new-station-january-2027",
+    "title": "Radio Essex to be replaced by a new station in January · The Seax",
+    "count": 28
+   },
+   {
+    "path": "/story/chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+    "title": "Chelmsford's 95,000-light Christmas house: the most festive in Essex? · The Seax",
+    "count": 27
+   },
+   {
+    "path": "/",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 25
+   },
+   {
+    "path": "/story/harlow-council-christmas-film-harlow-alone-home-alone-2026",
+    "title": "Harlow Alone: council gives Home Alone a Harlow twist for Christmas · The Seax",
+    "count": 10
+   },
+   {
+    "path": "/story/basildon-street-lights-overnight-could-go-off-again-barnes-savings",
+    "title": "Basildon street lights could go dark again at night as council hunts savings · The Seax",
+    "count": 9
+   },
+   {
+    "path": "/story/ct-canvey-eight-charged-drugs-investigation-romford-202612",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 6
+   },
+   {
+    "path": "/story/essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
+    "title": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
+    "count": 6
+   },
+   {
+    "path": "/story/basildon-jason-harvey-absconded-hmp-sudbury-derbyshire-police-appeal",
+    "title": "Basildon link as police hunt prisoner who absconded from open jail",
+    "count": 6
+   },
+   {
+    "path": "/story/elsenham-primary-wormies-world-book-club-magazine-darcy-katie-kirby",
+    "title": "Elsenham girl, 9, launches school book club magazine · The Seax",
+    "count": 6
+   },
+   {
+    "path": "/story/chelmsford-pedro-noba-mark-drug-line-jailed-heroin-crack-cocaine",
+    "title": "Chelmsford drug dealer jailed after police raid on 'Mark' drug line · The Seax",
+    "count": 5
+   },
+   {
+    "path": "/story/lakeside-dispersal-order-christmas-weekend-18-december-parents-warned",
+    "title": "Lakeside dispersal order from Friday as police warn parents before Christmas",
+    "count": 5
+   },
+   {
+    "path": "/story/south-woodham-ferrers-special-school-approved-former-chetwood-primary-site",
+    "title": "South Woodham Ferrers special school approved on old Chetwood site",
+    "count": 5
+   },
+   {
+    "path": "/story/ct-a414-billy-joe-temple-charged-death-by-dangerous-driving-202612",
+    "title": "Chelmsford man, 22, charged after woman dies in A414 crash",
+    "count": 4
+   },
+   {
+    "path": "/story/essex-anti-social-behaviour-up-80-percent-two-years-commissioner-hirst",
+    "title": "Essex anti-social behaviour up 80% in two years, figures show · The Seax",
+    "count": 4
+   },
+   {
+    "path": "/story/thurrock-council-rents-rise-4-5-percent-april-2027-draft-housing-budget",
+    "title": "Thurrock council rents set to rise by £6.18 a week on average from April",
+    "count": 4
+   },
+   {
+    "path": "/story/southend-hospital-neonatal-unit-3000-crocheted-gingerbread-men-christmas-tree",
+    "title": "Southend Hospital baby unit gets 3,000 crocheted gingerbread men",
+    "count": 4
+   },
+   {
+    "path": "/story/rochford-robbie-ellis-missing-police-appeal-14-december",
+    "title": "Rochford police appeal for help to find missing Robbie Ellis",
+    "count": 4
+   },
+   {
+    "path": "/story/a12-closed-marks-tey-colchester-serious-three-vehicle-crash-14-december",
+    "title": "A12 crash near Marks Tey kills man as northbound road stays shut",
+    "count": 4
+   },
+   {
+    "path": "/whats-on/christmas",
+    "title": "Christmas in Essex 2026: lights switch-ons, markets, light trails and pantos · The Seax",
+    "count": 4
+   },
+   {
+    "path": "/story/essex-mayor-devolution-five-councils-explained-december-2026",
+    "title": "Essex mayor and council shake-up explained: where we are now",
+    "count": 3
+   },
+   {
+    "path": "/story/clacton-hannah-steer-15-missing-since-24-november-police-appeal",
+    "title": "Clacton missing girl Hannah Steer, 15, may have been seen in Wellesley Road · The Seax",
+    "count": 3
+   },
+   {
+    "path": "/story/essex-community-initiative-fund-2027-grants-10000-open",
+    "title": "Essex community groups can apply for grants of up to £10,000 · The Seax",
+    "count": 3
+   },
+   {
+    "path": "/story/rochford-alan-wigington-65-missing-police-appeal-southend",
+    "title": "Rochford police appeal to find missing man Alan Wigington, 65",
+    "count": 3
+   },
+   {
+    "path": "/story/essex-county-council-shock-five-unitary-plan-legal-challenge-option",
+    "title": "Essex County Council keeps legal challenge open over five-council plan",
+    "count": 3
+   },
+   {
+    "path": "/story/colchester-hospital-trust-corridor-care-nearly-triples-mid-south-essex-november",
+    "title": "Colchester's hospital trust sees A&E corridor care almost triple since May",
+    "count": 3
+   },
+   {
+    "path": "/story/essex-police-shoplifting-arrests-charges-up-christmas-warning-2026",
+    "title": "Essex shoplifting arrests up 11% as police warn thieves before Christmas · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/southend-coastguard-historic-ordnance-foreshore-eod-removed-18-december",
+    "title": "Southend bomb disposal team removes suspected old ordnance from foreshore",
+    "count": 2
+   },
+   {
+    "path": "/story/southend-cabinet-renews-consent-greater-essex-mayor-essex-county-council-may-withdraw",
+    "title": "Southend backs Essex mayor deal as county council weighs pulling out · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/chalkwell-ramp-permanent-replacement-standard-design-chosen-southend-cabinet",
+    "title": "Chalkwell ramp: Southend picks standard design for permanent replacement · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/basildon-council-julian-ellerby-apology-staff-culture-report",
+    "title": "Basildon Council chief apologises to staff over 'toxic' culture report",
+    "count": 2
+   },
+   {
+    "path": "/story/harlow-rita-mcinerney-sister-delia-freezer-murder-george-gordon-jailed",
+    "title": "Harlow woman feared she was next as sister's freezer killer jailed · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/tillingham-asylum-house-two-people-move-in-maldon-council-statement",
+    "title": "Tillingham asylum house: two people move in without notice to council · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/braintree-town-george-borg-returns-director-of-football",
+    "title": "Braintree Town bring back George Borg as director of football",
+    "count": 2
+   },
+   {
+    "path": "/story/southend-little-legs-nursery-ofsted-needs-attention-rochford-road",
+    "title": "Southend nursery Little Legs told teaching needs attention by Ofsted",
+    "count": 2
+   },
+   {
+    "path": "/story/ardleigh-asphalt-plant-crown-quarry-approved-66-objections",
+    "title": "Ardleigh asphalt plant approved despite 66 objections · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/heybridge-westcombe-park-medical-centre-delayed-no-full-time-gp",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 2
+   },
+   {
+    "path": "/story/colchester-city-council-ai-written-complaints-fake-court-cases",
+    "title": "AI complaints quoting fake court cases swamp Colchester City Council",
+    "count": 2
+   },
+   {
+    "path": "/story/essex-long-term-empty-homes-october-2026-analysis",
+    "title": "Essex long-term empty homes top 10,000 for first time on record",
+    "count": 2
+   },
+   {
+    "path": "/story/ct-inq-lawrence-20250214",
+    "title": "Five-day Chelmsford inquest follows coroner's ambulance warning · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/essex-police-57-arrests-two-day-wanted-suspects-operation",
+    "title": "Essex Police arrest 57 wanted suspects in two-day crackdown",
+    "count": 2
+   },
+   {
+    "path": "/story/operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+    "title": "Vanguard security patrols to carry on for six more months · The Seax",
+    "count": 2
+   },
+   {
+    "path": "/story/uttlesford-wally-smith-wanted-recall-prison-chelmsford-dunmow",
+    "title": "Dunmow: police appeal to find Wally Smith, 40, wanted on prison recall · The Seax",
+    "count": 1
+   },
+   {
+    "path": "/story/ct-stanway-riley-purves-18-charged-knife-weapon-e-bike-202612",
+    "title": "Stanway man, 18, charged with knife and weapon offences after e-bike stop · The Seax",
+    "count": 1
+   },
+   {
+    "path": "/story/ct-canvey-kyle-hayes-charged-drink-dangerous-driving-harvest-road",
+    "title": "Man charged with drink driving and dangerous driving after Canvey Island crash",
+    "count": 1
+   },
+   {
+    "path": "/story/colchester-east-hill-cycle-route-works-christmas-break-north-side",
+    "title": "Colchester's East Hill roadworks to stop for Christmas, then switch sides · The Seax",
+    "count": 1
+   },
+   {
+    "path": "/story/ct-stansted-hgv-driver-nicolae-paraschiv-drink-driving-banned-m11-202612",
+    "title": "Stansted HGV driver banned after 999 caller reports lorry swerving on M11 · The Seax",
+    "count": 1
+   },
+   {
+    "path": "/story/canvey-castle-point-earniversity-enterprise-360-young-people-cohort-2",
+    "title": "Castle Point young people offered free places on business skills course",
+    "count": 1
+   }
+  ],
+  "referrers": [
+   {
+    "name": "(direct or unknown)",
+    "count": 57
+   },
+   {
+    "name": "fbg-official-spotted-brightlingsea-4774",
+    "count": 28
+   },
+   {
+    "name": "fbg-brentwood-locals-uk-5482",
+    "count": 23
+   },
+   {
+    "name": "fbg-maldon-roup",
+    "count": 22
+   },
+   {
+    "name": "Google",
+    "count": 18
+   },
+   {
+    "name": "fbg-thurrock-essex-2344",
+    "count": 18
+   },
+   {
+    "name": "x",
+    "count": 17
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 16
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 16
+   },
+   {
+    "name": "fbg-langdon-hills-official-group-5388",
+    "count": 12
+   },
+   {
+    "name": "fbg-wickford-local",
+    "count": 11
+   },
+   {
+    "name": "www.bing.com",
+    "count": 9
+   },
+   {
+    "name": "fbg-the-original-city-of-southen-9185",
+    "count": 9
+   },
+   {
+    "name": "fbg-wickford-chat-group-9041",
+    "count": 8
+   },
+   {
+    "name": "fbg-south-woodham-ferrers-information-page",
+    "count": 7
+   },
+   {
+    "name": "fbg-new-beaulieu-residents-group-0734",
+    "count": 5
+   },
+   {
+    "name": "fbg-tiptree-network-6614",
+    "count": 5
+   },
+   {
+    "name": "fbg-laindon-residents-community",
+    "count": 5
+   },
+   {
+    "name": "fbg-spotted-in-harlow-1919",
+    "count": 5
+   },
+   {
+    "name": "fbg-silver-end-witham-community",
+    "count": 5
+   },
+   {
+    "name": "fbg-harwich-dovercourt-crime-group",
+    "count": 5
+   },
+   {
+    "name": "share-fb",
+    "count": 5
+   },
+   {
+    "name": "facebook.com",
+    "count": 4
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 4
+   },
+   {
+    "name": "fbg-ongar-community-group-essex-roup",
+    "count": 4
+   },
+   {
+    "name": "fbg-what-s-going-on-in-and-aroun-3633",
+    "count": 4
+   },
+   {
+    "name": "fbg-braintree-essex-community",
+    "count": 4
+   },
+   {
+    "name": "fbg-little-thurrock-news-6966",
+    "count": 4
+   },
+   {
+    "name": "fbg-essex-locals-connected",
+    "count": 4
+   },
+   {
+    "name": "fbg-radwinter-saffron-walden-7353",
+    "count": 4
+   }
+  ]
+ },
+ "week": {
+  "start": "2026-12-12T13:00:00Z",
+  "end": "2026-12-19T13:00:00Z",
+  "total": {
+   "total": 4241,
+   "total_events": 8,
+   "total_utc": 4241,
+   "stats": [
+    {
+     "day": "2026-12-12",
+     "hourly": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      19,
+      12,
+      11,
+      15,
+      9,
+      19,
+      9,
+      18,
+      19,
+      10,
+      11
+     ],
+     "daily": 152,
+     "weekly": 4051,
+     "monthly": 4241
+    },
+    {
+     "day": "2026-12-13",
+     "hourly": [
+      3,
+      0,
+      2,
+      1,
+      2,
+      2,
+      5,
+      6,
+      24,
+      12,
+      9,
+      20,
+      14,
+      21,
+      18,
+      17,
+      32,
+      19,
+      24,
+      36,
+      21,
+      27,
+      42,
+      14
+     ],
+     "daily": 371
+    },
+    {
+     "day": "2026-12-14",
+     "hourly": [
+      4,
+      7,
+      0,
+      1,
+      3,
+      4,
+      12,
+      30,
+      54,
+      37,
+      42,
+      42,
+      40,
+      58,
+      41,
+      30,
+      35,
+      32,
+      43,
+      25,
+      16,
+      24,
+      20,
+      8
+     ],
+     "daily": 608
+    },
+    {
+     "day": "2026-12-15",
+     "hourly": [
+      10,
+      5,
+      1,
+      6,
+      2,
+      2,
+      7,
+      16,
+      32,
+      30,
+      33,
+      19,
+      31,
+      37,
+      38,
+      26,
+      37,
+      28,
+      31,
+      37,
+      26,
+      35,
+      35,
+      11
+     ],
+     "daily": 535
+    },
+    {
+     "day": "2026-12-16",
+     "hourly": [
+      8,
+      5,
+      1,
+      3,
+      4,
+      2,
+      6,
+      22,
+      60,
+      79,
+      71,
+      78,
+      62,
+      54,
+      91,
+      94,
+      53,
+      60,
+      60,
+      42,
+      44,
+      50,
+      28,
+      22
+     ],
+     "daily": 999
+    },
+    {
+     "day": "2026-12-17",
+     "hourly": [
+      16,
+      6,
+      3,
+      3,
+      3,
+      6,
+      12,
+      39,
+      71,
+      55,
+      35,
+      60,
+      30,
+      31,
+      61,
+      58,
+      66,
+      53,
+      54,
+      46,
+      40,
+      46,
+      30,
+      12
+     ],
+     "daily": 836
+    },
+    {
+     "day": "2026-12-18",
+     "hourly": [
+      10,
+      11,
+      2,
+      8,
+      0,
+      5,
+      18,
+      26,
+      45,
+      22,
+      46,
+      32,
+      45,
+      26,
+      20,
+      35,
+      32,
+      25,
+      15,
+      28,
+      35,
+      13,
+      36,
+      15
+     ],
+     "daily": 550
+    },
+    {
+     "day": "2026-12-19",
+     "hourly": [
+      13,
+      7,
+      2,
+      0,
+      3,
+      9,
+      13,
+      13,
+      33,
+      18,
+      30,
+      24,
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "daily": 190,
+     "weekly": 190
+    }
+   ]
+  },
+  "pages": [
+   {
+    "path": "/christmas-services",
+    "title": "Essex Christmas 2026: bin collections, tips, pharmacies and trains · The Seax",
+    "count": 403
+   },
+   {
+    "path": "/",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 265
+   },
+   {
+    "path": "/story/a12-closed-marks-tey-colchester-serious-three-vehicle-crash-14-december",
+    "title": "A12 crash near Marks Tey kills man as northbound road stays shut",
+    "count": 226
+   },
+   {
+    "path": "/story/south-woodham-ferrers-special-school-approved-former-chetwood-primary-site",
+    "title": "South Woodham Ferrers special school approved on old Chetwood site",
+    "count": 150
+   },
+   {
+    "path": "/story/colchester-united-former-defender-scott-daniels-slams-cowley-brothers",
+    "title": "Former Colchester defender brands Cowleys 'Chuckle Brothers' with the Us 22nd",
+    "count": 133
+   },
+   {
+    "path": "/story/essex-county-council-supplier-data-breach-cyber-chief-audit-committee",
+    "title": "Essex County Council data hit by breach at one of its suppliers · The Seax",
+    "count": 129
+   },
+   {
+    "path": "/story/essex-claimant-count-november-2026-council-areas",
+    "title": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
+    "count": 111
+   },
+   {
+    "path": "/story/essex-rents-house-prices-november-2026-thurrock-epping-forest-council-areas",
+    "title": "Thurrock rents rise fastest in Essex, up 5.5% in a year",
+    "count": 86
+   },
+   {
+    "path": "/story/southend-little-legs-nursery-ofsted-needs-attention-rochford-road",
+    "title": "Southend nursery Little Legs told teaching needs attention by Ofsted",
+    "count": 66
+   },
+   {
+    "path": "/story/braintree-council-backs-north-east-essex-unitary-five-council-plan",
+    "title": "Braintree drops call for three councils and backs north east Essex plan",
+    "count": 62
+   },
+   {
+    "path": "/story/essex-street-names-chase-christmas-analysis-2026",
+    "title": "Essex has more than a quarter of Britain's roads named 'Chase'",
+    "count": 59
+   },
+   {
+    "path": "/story/basildon-jason-harvey-absconded-hmp-sudbury-derbyshire-police-appeal",
+    "title": "Basildon link as police hunt prisoner who absconded from open jail",
+    "count": 57
+   },
+   {
+    "path": "/story/southend-hospital-neonatal-unit-3000-crocheted-gingerbread-men-christmas-tree",
+    "title": "Southend Hospital baby unit gets 3,000 crocheted gingerbread men",
+    "count": 56
+   },
+   {
+    "path": "/story/heybridge-westcombe-park-medical-centre-delayed-no-full-time-gp",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 54
+   },
+   {
+    "path": "/story/chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+    "title": "Chelmsford's 95,000-light Christmas house: the most festive in Essex? · The Seax",
+    "count": 53
+   },
+   {
+    "path": "/story/s-halstead-town-kane-gilbert-goal-from-restart-soul-tower-hamlets",
+    "title": "Halstead Town's Kane Gilbert scores 'goal of the season contender'",
+    "count": 53
+   },
+   {
+    "path": "/story/east-hanningfield-highlands-farm-explosion-21-firefighters-hurt-six-still-off-work",
+    "title": "Six firefighters still off work months after Highlands Farm explosion",
+    "count": 52
+   },
+   {
+    "path": "/story/essex-school-vapes-etomidate-spice-police-tests",
+    "title": "Essex police tests find rare anaesthetic in vape seized at school",
+    "count": 51
+   },
+   {
+    "path": "/story/thurrock-council-leavers-laptops-security-passes-audit-limited-assurance",
+    "title": "Thurrock council took up to a year to get equipment back from leavers",
+    "count": 50
+   },
+   {
+    "path": "/story/rochford-robbie-ellis-missing-police-appeal-14-december",
+    "title": "Rochford police appeal for help to find missing Robbie Ellis",
+    "count": 50
+   },
+   {
+    "path": "/story/essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas",
+    "title": "Essex drink and drug driving: 16 drivers banned in Christmas crackdown",
+    "count": 47
+   },
+   {
+    "path": "/story/southend-sir-david-amess-statue-westcliff-man-35-charged-criminal-damage",
+    "title": "Westcliff man charged after allegedly spitting at David Amess statue · The Seax",
+    "count": 45
+   },
+   {
+    "path": "/story/a12-southbound-closure-chelmsford-brentwood-junction-15-12-weekend-18-december",
+    "title": "A12 southbound to shut between Chelmsford and Brentwood from Friday night",
+    "count": 43
+   },
+   {
+    "path": "/story/southend-coca-cola-christmas-truck-waitrose-fossetts-way-monday",
+    "title": "Coca-Cola Christmas truck returns to Southend on Monday · The Seax",
+    "count": 41
+   },
+   {
+    "path": "/story/wickford-232000-developers-health-money-unspent-runwell-road-gp-surgeries",
+    "title": "Wickford: £232,000 from developers for health care still unspent",
+    "count": 40
+   },
+   {
+    "path": "/story/lower-thames-crossing-highways-financing-bill-passes-commons-tolls-14-december",
+    "title": "Thurrock: Lower Thames Crossing toll law clears the Commons · The Seax",
+    "count": 39
+   },
+   {
+    "path": "/story/basildon-hospital-stillbirths-urgent-review",
+    "title": "Basildon Hospital reviews stillbirths after rate doubles in two years",
+    "count": 39
+   },
+   {
+    "path": "/story/southend-university-square-homes-30m-conversion-forum-bluebell-place-cabinet",
+    "title": "Southend's University Square homes plan could cost £30m on top of purchase · The Seax",
+    "count": 36
+   },
+   {
+    "path": "/story/essex-long-term-empty-homes-october-2026-analysis",
+    "title": "Essex long-term empty homes top 10,000 for first time on record",
+    "count": 35
+   },
+   {
+    "path": "/story/essex-county-council-amazon-account-former-staff-audit-review-bo-davis",
+    "title": "Essex County Council's Amazon account still open to some former staff · The Seax",
+    "count": 34
+   },
+   {
+    "path": "/story/essex-county-council-shock-five-unitary-plan-legal-challenge-option",
+    "title": "Essex County Council keeps legal challenge open over five-council plan",
+    "count": 33
+   },
+   {
+    "path": "/story/colchester-tendring-a1331-link-road-a120-phase-two-2028-2030",
+    "title": "Colchester's A1331 link to the A120 to start in 2028 and open by 2030 · The Seax",
+    "count": 33
+   },
+   {
+    "path": "/whats-on/christmas",
+    "title": "Christmas in Essex 2026: lights switch-ons, markets, light trails and pantos · The Seax",
+    "count": 33
+   },
+   {
+    "path": "/story/a414-westbound-serious-crash-van-car-chelmsford-road-closed-12-december",
+    "title": "A414 shut near Chelmsford after serious crash between van and car",
+    "count": 31
+   },
+   {
+    "path": "/story/basildon-council-leader-andy-barnes-apologises-best-value-motion-passed",
+    "title": "Basildon Council leader apologises as councillors back recovery motion",
+    "count": 30
+   },
+   {
+    "path": "/story/beaulieu-exchange-data-centres-decision-delayed-chelmsford-planning",
+    "title": "Decision on two Beaulieu data centres put off after 405 letters from residents",
+    "count": 30
+   },
+   {
+    "path": "/story/radio-essex-to-be-replaced-new-station-january-2027",
+    "title": "Radio Essex to be replaced by a new station in January · The Seax",
+    "count": 28
+   },
+   {
+    "path": "/story/colchester-hospital-trust-corridor-care-nearly-triples-mid-south-essex-november",
+    "title": "Colchester's hospital trust sees A&E corridor care almost triple since May",
+    "count": 25
+   },
+   {
+    "path": "/story/dengie-peninsula-solar-farm-4200-acres-seven-sites",
+    "title": "Dengie solar farm plan spans 4,200 acres from Bradwell to Burnham · The Seax",
+    "count": 25
+   },
+   {
+    "path": "/about",
+    "title": "About The Seax · The Seax",
+    "count": 25
+   },
+   {
+    "path": "/story/essex-county-council-reforming-essex-2026-30-strategy-consultation",
+    "title": "Essex County Council asks residents to shape its four-year plan",
+    "count": 24
+   },
+   {
+    "path": "/story/southend-united-fossetts-training-ground-community-hub-planning-application-rochford",
+    "title": "Southend United submit plans for community hub at Fossetts training ground",
+    "count": 24
+   },
+   {
+    "path": "/story/harlow-rita-mcinerney-sister-delia-freezer-murder-george-gordon-jailed",
+    "title": "Harlow woman feared she was next as sister's freezer killer jailed · The Seax",
+    "count": 23
+   },
+   {
+    "path": "/story/braintree-town-steve-pitt-departs-national-league-south-tom-austin-interim",
+    "title": "Braintree Town in turmoil as manager Steve Pitt quits for rivals · The Seax",
+    "count": 23
+   },
+   {
+    "path": "/story/chafford-hundred-henry-nowak-killer-mother-kiran-kaur-legal-aid-deportation",
+    "title": "Henry Nowak killer's mother seeks legal aid to fight deportation · The Seax",
+    "count": 23
+   },
+   {
+    "path": "/story/ced-stone-rochford-west-thurrock-ceases-trading-administration",
+    "title": "Rochford stone firm CED Stone stops trading after 48 years · The Seax",
+    "count": 23
+   },
+   {
+    "path": "/story/chelmsford-pedro-noba-mark-drug-line-jailed-heroin-crack-cocaine",
+    "title": "Chelmsford drug dealer jailed after police raid on 'Mark' drug line · The Seax",
+    "count": 21
+   },
+   {
+    "path": "/story/braintree-town-george-borg-returns-director-of-football",
+    "title": "Braintree Town bring back George Borg as director of football",
+    "count": 21
+   },
+   {
+    "path": "/story/ardleigh-asphalt-plant-crown-quarry-approved-66-objections",
+    "title": "Ardleigh asphalt plant approved despite 66 objections · The Seax",
+    "count": 21
+   },
+   {
+    "path": "/story/thurrock-council-section-106-2m-expired-14m-developer-money-audit",
+    "title": "Thurrock has £2m from developers past its spend-by date, audit finds · The Seax",
+    "count": 21
+   }
+  ],
+  "referrers": [
+   {
+    "name": "(direct or unknown)",
+    "count": 519
+   },
+   {
+    "name": "fbg-the-original-city-of-southen-9185",
+    "count": 205
+   },
+   {
+    "name": "Google",
+    "count": 183
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 143
+   },
+   {
+    "name": "fbg-south-woodham-ferrers-information-page",
+    "count": 131
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 115
+   },
+   {
+    "name": "fbg-colchester-united-fc-supporters-6033",
+    "count": 113
+   },
+   {
+    "name": "fbg-brentwood-locals-uk-5482",
+    "count": 98
+   },
+   {
+    "name": "fbg-silver-end-news-and-events",
+    "count": 98
+   },
+   {
+    "name": "fbg-little-thurrock-news-6966",
+    "count": 83
+   },
+   {
+    "name": "fbg-wickford-local",
+    "count": 78
+   },
+   {
+    "name": "fbg-wickford-chat-group-9041",
+    "count": 77
+   },
+   {
+    "name": "fbg-tiptree-network-6614",
+    "count": 68
+   },
+   {
+    "name": "fbg-official-spotted-brightlingsea-4774",
+    "count": 66
+   },
+   {
+    "name": "facebook.com",
+    "count": 62
+   },
+   {
+    "name": "x",
+    "count": 60
+   },
+   {
+    "name": "fbg-new-beaulieu-residents-group-0734",
+    "count": 59
+   },
+   {
+    "name": "fbg-braintree-essex-community",
+    "count": 58
+   },
+   {
+    "name": "fbg-maldon-essex-local-4675",
+    "count": 54
+   },
+   {
+    "name": "fbg-what-s-going-on-in-and-aroun-3633",
+    "count": 52
+   },
+   {
+    "name": "fbg-grays-discussion-page",
+    "count": 52
+   },
+   {
+    "name": "teams.public.onecdn.static.microsoft",
+    "count": 48
+   },
+   {
+    "name": "fbg-little-thurrock-community-fo-2316",
+    "count": 47
+   },
+   {
+    "name": "fbg-chelmsford-community-uk-3332",
+    "count": 45
+   },
+   {
+    "name": "fbg-essex-politics-planning-and-news",
+    "count": 42
+   },
+   {
+    "name": "fbg-laindon-residents-community",
+    "count": 42
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 41
+   },
+   {
+    "name": "fbg-maldon-roup",
+    "count": 38
+   },
+   {
+    "name": "fbg-braintree-hub-2264",
+    "count": 38
+   },
+   {
+    "name": "fbg-coggeshall-essex-4914",
+    "count": 37
+   }
+  ]
+ },
+ "sinceLaunch": {
+  "start": "2026-11-09T00:00:00Z",
+  "end": "2026-12-19T13:00:00Z",
+  "total": {
+   "total": 14986,
+   "total_events": 65,
+   "total_utc": 14986,
+   "stats": [
+    {
+     "day": "2026-11-09",
+     "hourly": [
+      4,
+      0,
+      8,
+      0,
+      2,
+      0,
+      0,
+      2,
+      1,
+      4,
+      4,
+      5,
+      10,
+      1,
+      1,
+      7,
+      4,
+      4,
+      5,
+      10,
+      13,
+      4,
+      6,
+      3
+     ],
+     "daily": 98,
+     "weekly": 637,
+     "monthly": 3810
+    },
+    {
+     "day": "2026-11-10",
+     "hourly": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      7,
+      15,
+      13,
+      3,
+      4,
+      3,
+      3,
+      10,
+      2,
+      1,
+      12,
+      7,
+      6,
+      4,
+      2,
+      19,
+      0,
+      3
+     ],
+     "daily": 117
+    },
+    {
+     "day": "2026-11-11",
+     "hourly": [
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      1,
+      1,
+      4,
+      6,
+      8,
+      1,
+      1,
+      12,
+      0,
+      5,
+      16,
+      3,
+      17,
+      20,
+      0,
+      35,
+      4,
+      1
+     ],
+     "daily": 143
+    },
+    {
+     "day": "2026-11-12",
+     "hourly": [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      4,
+      8,
+      4,
+      2,
+      8,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      8,
+      7,
+      2,
+      11,
+      2,
+      3,
+      0
+     ],
+     "daily": 72
+    },
+    {
+     "day": "2026-11-13",
+     "hourly": [
+      11,
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      7,
+      3,
+      6,
+      3,
+      0,
+      2,
+      9,
+      3,
+      4,
+      1,
+      8,
+      0,
+      1,
+      6,
+      3,
+      2,
+      1
+     ],
+     "daily": 74
+    },
+    {
+     "day": "2026-11-14",
+     "hourly": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      5,
+      5,
+      1,
+      2,
+      2,
+      0,
+      3,
+      4,
+      6,
+      22,
+      6,
+      3,
+      3,
+      2,
+      2,
+      2
+     ],
+     "daily": 73
+    },
+    {
+     "day": "2026-11-15",
+     "hourly": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      0,
+      5,
+      5,
+      1,
+      1,
+      4,
+      3,
+      1,
+      5,
+      7,
+      1,
+      4,
+      8,
+      5,
+      1
+     ],
+     "daily": 60
+    },
+    {
+     "day": "2026-11-16",
+     "hourly": [
+      8,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      5,
+      6,
+      5,
+      3,
+      6,
+      4,
+      2,
+      8,
+      0,
+      5,
+      14,
+      1,
+      1,
+      11,
+      20,
+      2,
+      2
+     ],
+     "daily": 105,
+     "weekly": 787
+    },
+    {
+     "day": "2026-11-17",
+     "hourly": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      7,
+      5,
+      6,
+      2,
+      6,
+      5,
+      1,
+      16,
+      1,
+      12,
+      7,
+      2,
+      3,
+      3,
+      6,
+      2
+     ],
+     "daily": 88
+    },
+    {
+     "day": "2026-11-18",
+     "hourly": [
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      8,
+      4,
+      4,
+      2,
+      4,
+      2,
+      0,
+      1,
+      1,
+      14,
+      2,
+      2,
+      0,
+      5,
+      3,
+      1
+     ],
+     "daily": 63
+    },
+    {
+     "day": "2026-11-19",
+     "hourly": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      2,
+      12,
+      6,
+      0,
+      5,
+      3,
+      0,
+      2,
+      5,
+      7,
+      8,
+      13,
+      7
+     ],
+     "daily": 77
+    },
+    {
+     "day": "2026-11-20",
+     "hourly": [
+      3,
+      2,
+      3,
+      2,
+      0,
+      0,
+      0,
+      1,
+      3,
+      2,
+      7,
+      19,
+      8,
+      3,
+      4,
+      9,
+      2,
+      1,
+      1,
+      25,
+      12,
+      9,
+      10,
+      12
+     ],
+     "daily": 138
+    },
+    {
+     "day": "2026-11-21",
+     "hourly": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      3,
+      5,
+      12,
+      8,
+      10,
+      0,
+      5,
+      5,
+      6,
+      18,
+      1,
+      7,
+      16,
+      4,
+      7,
+      4,
+      2,
+      6
+     ],
+     "daily": 122
+    },
+    {
+     "day": "2026-11-22",
+     "hourly": [
+      7,
+      2,
+      4,
+      1,
+      0,
+      2,
+      1,
+      2,
+      10,
+      12,
+      27,
+      9,
+      5,
+      6,
+      11,
+      3,
+      2,
+      23,
+      6,
+      4,
+      13,
+      37,
+      3,
+      4
+     ],
+     "daily": 194
+    },
+    {
+     "day": "2026-11-23",
+     "hourly": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      10,
+      13,
+      15,
+      42,
+      13,
+      14,
+      7,
+      15,
+      5,
+      9,
+      11,
+      12,
+      18,
+      9,
+      20,
+      6,
+      9
+     ],
+     "daily": 231,
+     "weekly": 1767
+    },
+    {
+     "day": "2026-11-24",
+     "hourly": [
+      1,
+      1,
+      2,
+      1,
+      0,
+      0,
+      6,
+      5,
+      11,
+      7,
+      13,
+      1,
+      4,
+      15,
+      1,
+      2,
+      6,
+      15,
+      19,
+      4,
+      7,
+      21,
+      1,
+      4
+     ],
+     "daily": 147
+    },
+    {
+     "day": "2026-11-25",
+     "hourly": [
+      4,
+      7,
+      0,
+      2,
+      1,
+      0,
+      1,
+      9,
+      7,
+      6,
+      5,
+      3,
+      15,
+      3,
+      3,
+      32,
+      21,
+      24,
+      21,
+      20,
+      33,
+      39,
+      15,
+      21
+     ],
+     "daily": 292
+    },
+    {
+     "day": "2026-11-26",
+     "hourly": [
+      7,
+      1,
+      2,
+      0,
+      1,
+      8,
+      15,
+      18,
+      14,
+      9,
+      10,
+      11,
+      8,
+      5,
+      7,
+      6,
+      7,
+      26,
+      14,
+      13,
+      18,
+      40,
+      17,
+      11
+     ],
+     "daily": 268
+    },
+    {
+     "day": "2026-11-27",
+     "hourly": [
+      16,
+      3,
+      2,
+      0,
+      0,
+      6,
+      18,
+      59,
+      58,
+      36,
+      22,
+      27,
+      26,
+      18,
+      8,
+      26,
+      9,
+      29,
+      7,
+      19,
+      16,
+      16,
+      6,
+      7
+     ],
+     "daily": 434
+    },
+    {
+     "day": "2026-11-28",
+     "hourly": [
+      8,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2,
+      4,
+      12,
+      26,
+      14,
+      14,
+      7,
+      8,
+      9,
+      9,
+      4,
+      6,
+      8,
+      3,
+      8,
+      32,
+      15,
+      7
+     ],
+     "daily": 202
+    },
+    {
+     "day": "2026-11-29",
+     "hourly": [
+      16,
+      4,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      4,
+      8,
+      3,
+      13,
+      11,
+      16,
+      12,
+      31,
+      16,
+      10,
+      5,
+      9,
+      17,
+      6,
+      9
+     ],
+     "daily": 193
+    },
+    {
+     "day": "2026-11-30",
+     "hourly": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      7,
+      11,
+      7,
+      28,
+      21,
+      40,
+      93,
+      53,
+      44,
+      23,
+      31,
+      49,
+      48,
+      57,
+      55,
+      27,
+      18
+     ],
+     "daily": 619,
+     "weekly": 4534
+    },
+    {
+     "day": "2026-12-01",
+     "hourly": [
+      9,
+      5,
+      2,
+      3,
+      1,
+      2,
+      14,
+      27,
+      16,
+      19,
+      34,
+      31,
+      18,
+      12,
+      12,
+      7,
+      25,
+      25,
+      17,
+      21,
+      16,
+      13,
+      5,
+      13
+     ],
+     "daily": 347,
+     "monthly": 11176
+    },
+    {
+     "day": "2026-12-02",
+     "hourly": [
+      20,
+      4,
+      1,
+      3,
+      10,
+      1,
+      6,
+      13,
+      22,
+      22,
+      22,
+      30,
+      32,
+      46,
+      38,
+      49,
+      54,
+      45,
+      38,
+      48,
+      92,
+      98,
+      33,
+      30
+     ],
+     "daily": 757
+    },
+    {
+     "day": "2026-12-03",
+     "hourly": [
+      14,
+      3,
+      3,
+      4,
+      1,
+      7,
+      13,
+      22,
+      28,
+      28,
+      40,
+      46,
+      27,
+      48,
+      26,
+      27,
+      58,
+      44,
+      62,
+      101,
+      201,
+      154,
+      108,
+      46
+     ],
+     "daily": 1111
+    },
+    {
+     "day": "2026-12-04",
+     "hourly": [
+      22,
+      10,
+      11,
+      5,
+      6,
+      8,
+      24,
+      32,
+      56,
+      58,
+      45,
+      44,
+      44,
+      28,
+      33,
+      62,
+      43,
+      30,
+      41,
+      62,
+      43,
+      32,
+      21,
+      25
+     ],
+     "daily": 785
+    },
+    {
+     "day": "2026-12-05",
+     "hourly": [
+      8,
+      7,
+      4,
+      8,
+      5,
+      13,
+      11,
+      20,
+      29,
+      33,
+      21,
+      28,
+      23,
+      31,
+      24,
+      19,
+      18,
+      32,
+      24,
+      21,
+      22,
+      24,
+      19,
+      9
+     ],
+     "daily": 453
+    },
+    {
+     "day": "2026-12-06",
+     "hourly": [
+      17,
+      6,
+      2,
+      1,
+      2,
+      2,
+      4,
+      17,
+      35,
+      19,
+      11,
+      17,
+      11,
+      11,
+      21,
+      38,
+      46,
+      43,
+      29,
+      31,
+      33,
+      35,
+      17,
+      14
+     ],
+     "daily": 462
+    },
+    {
+     "day": "2026-12-07",
+     "hourly": [
+      6,
+      3,
+      7,
+      4,
+      1,
+      1,
+      8,
+      9,
+      42,
+      31,
+      27,
+      7,
+      18,
+      20,
+      20,
+      19,
+      29,
+      12,
+      23,
+      47,
+      58,
+      31,
+      19,
+      16
+     ],
+     "daily": 458,
+     "weekly": 3543
+    },
+    {
+     "day": "2026-12-08",
+     "hourly": [
+      5,
+      4,
+      5,
+      3,
+      2,
+      9,
+      10,
+      24,
+      32,
+      19,
+      20,
+      20,
+      7,
+      21,
+      14,
+      26,
+      19,
+      23,
+      37,
+      46,
+      54,
+      43,
+      34,
+      18
+     ],
+     "daily": 495
+    },
+    {
+     "day": "2026-12-09",
+     "hourly": [
+      8,
+      5,
+      4,
+      2,
+      6,
+      6,
+      16,
+      30,
+      40,
+      43,
+      39,
+      35,
+      41,
+      28,
+      24,
+      38,
+      43,
+      21,
+      25,
+      45,
+      29,
+      42,
+      54,
+      42
+     ],
+     "daily": 666
+    },
+    {
+     "day": "2026-12-10",
+     "hourly": [
+      17,
+      5,
+      3,
+      3,
+      4,
+      3,
+      7,
+      43,
+      50,
+      25,
+      33,
+      23,
+      16,
+      15,
+      17,
+      23,
+      18,
+      22,
+      19,
+      23,
+      18,
+      6,
+      29,
+      13
+     ],
+     "daily": 435
+    },
+    {
+     "day": "2026-12-11",
+     "hourly": [
+      7,
+      11,
+      2,
+      5,
+      11,
+      10,
+      23,
+      30,
+      61,
+      37,
+      73,
+      49,
+      67,
+      54,
+      34,
+      30,
+      35,
+      43,
+      21,
+      25,
+      23,
+      36,
+      18,
+      29
+     ],
+     "daily": 734
+    },
+    {
+     "day": "2026-12-12",
+     "hourly": [
+      9,
+      21,
+      1,
+      5,
+      1,
+      1,
+      3,
+      31,
+      37,
+      30,
+      38,
+      23,
+      32,
+      19,
+      12,
+      11,
+      15,
+      9,
+      19,
+      9,
+      18,
+      19,
+      10,
+      11
+     ],
+     "daily": 384
+    },
+    {
+     "day": "2026-12-13",
+     "hourly": [
+      3,
+      0,
+      2,
+      1,
+      2,
+      2,
+      5,
+      6,
+      24,
+      12,
+      9,
+      20,
+      14,
+      21,
+      18,
+      17,
+      32,
+      19,
+      24,
+      36,
+      21,
+      27,
+      42,
+      14
+     ],
+     "daily": 371
+    },
+    {
+     "day": "2026-12-14",
+     "hourly": [
+      4,
+      7,
+      0,
+      1,
+      3,
+      4,
+      12,
+      30,
+      54,
+      37,
+      42,
+      42,
+      40,
+      58,
+      41,
+      30,
+      35,
+      32,
+      43,
+      25,
+      16,
+      24,
+      20,
+      8
+     ],
+     "daily": 608,
+     "weekly": 3718
+    },
+    {
+     "day": "2026-12-15",
+     "hourly": [
+      10,
+      5,
+      1,
+      6,
+      2,
+      2,
+      7,
+      16,
+      32,
+      30,
+      33,
+      19,
+      31,
+      37,
+      38,
+      26,
+      37,
+      28,
+      31,
+      37,
+      26,
+      35,
+      35,
+      11
+     ],
+     "daily": 535
+    },
+    {
+     "day": "2026-12-16",
+     "hourly": [
+      8,
+      5,
+      1,
+      3,
+      4,
+      2,
+      6,
+      22,
+      60,
+      79,
+      71,
+      78,
+      62,
+      54,
+      91,
+      94,
+      53,
+      60,
+      60,
+      42,
+      44,
+      50,
+      28,
+      22
+     ],
+     "daily": 999
+    },
+    {
+     "day": "2026-12-17",
+     "hourly": [
+      16,
+      6,
+      3,
+      3,
+      3,
+      6,
+      12,
+      39,
+      71,
+      55,
+      35,
+      60,
+      30,
+      31,
+      61,
+      58,
+      66,
+      53,
+      54,
+      46,
+      40,
+      46,
+      30,
+      12
+     ],
+     "daily": 836
+    },
+    {
+     "day": "2026-12-18",
+     "hourly": [
+      10,
+      11,
+      2,
+      8,
+      0,
+      5,
+      18,
+      26,
+      45,
+      22,
+      46,
+      32,
+      45,
+      26,
+      20,
+      35,
+      32,
+      25,
+      15,
+      28,
+      35,
+      13,
+      36,
+      15
+     ],
+     "daily": 550
+    },
+    {
+     "day": "2026-12-19",
+     "hourly": [
+      13,
+      7,
+      2,
+      0,
+      3,
+      9,
+      13,
+      13,
+      33,
+      18,
+      30,
+      24,
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "daily": 190
+    }
+   ]
+  },
+  "pages": [
+   {
+    "path": "/",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 1046
+   },
+   {
+    "path": "/story/rayleigh-serious-incident-hockley-road-high-street-closed",
+    "title": "Police closed top of Rayleigh High Street after serious incident",
+    "count": 588
+   },
+   {
+    "path": "/christmas-services",
+    "title": "Essex Christmas 2026: bin collections, tips, pharmacies and trains · The Seax",
+    "count": 403
+   },
+   {
+    "path": "/story/chelmsford-high-street-tunde-lighthouse-family-big-sing-flash-mob",
+    "title": "Chelmsford gets Lifted as Lighthouse Family's Tunde hits the High Street · The Seax",
+    "count": 339
+   },
+   {
+    "path": "/story/broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis",
+    "title": "Broomfield trust in court this week over care of two girls who died of sepsis",
+    "count": 324
+   },
+   {
+    "path": "/story/witham-speed-checks-61-offences-one-day-viola-road-hatfield-road",
+    "title": "Witham police speed checks catch 61 offences in a single day",
+    "count": 305
+   },
+   {
+    "path": "/story/c2c-best-in-britain-to-not-good-enough-investigation",
+    "title": "From best in Britain to below standard: what's going wrong at c2c · The Seax",
+    "count": 278
+   },
+   {
+    "path": "/story/east-of-england-ambulance-service-significant-pressure-999-emergencies-only",
+    "title": "Ambulance service covering Essex declares critical incident as 999 calls soar",
+    "count": 260
+   },
+   {
+    "path": "/story/essex-hospitals-flu-patients-nhs-england-sitrep-23-29-november",
+    "title": "Mid and South Essex hospitals have the region's most flu patients",
+    "count": 239
+   },
+   {
+    "path": "/story/beaulieu-exchange-data-centres-decision-delayed-chelmsford-planning",
+    "title": "Decision on two Beaulieu data centres put off after 405 letters from residents",
+    "count": 238
+   },
+   {
+    "path": "/story/a12-closed-marks-tey-colchester-serious-three-vehicle-crash-14-december",
+    "title": "A12 crash near Marks Tey kills man as northbound road stays shut",
+    "count": 226
+   },
+   {
+    "path": "/story/tilbury-eviction-notices-thurrock-council-leader-support",
+    "title": "Tilbury families get eviction notices from new landlord of ex-council homes",
+    "count": 202
+   },
+   {
+    "path": "/whats-on/christmas",
+    "title": "Christmas in Essex 2026: lights switch-ons, markets, light trails and pantos · The Seax",
+    "count": 202
+   },
+   {
+    "path": "/story/east-tilbury-shed-fire-tumble-dryer-family-cannot-return-home",
+    "title": "Family can't return home after tumble dryer fire in East Tilbury",
+    "count": 181
+   },
+   {
+    "path": "/story/thurrock-minor-injuries-unit-gp-winter-pressure",
+    "title": "Thurrock Minor Injuries Unit adds walk-in GP for winter",
+    "count": 170
+   },
+   {
+    "path": "/story/essex-schools-sunday-times-parent-power-2027-east-anglia",
+    "title": "Essex has 8 of East Anglia's 10 best state schools · The Seax",
+    "count": 170
+   },
+   {
+    "path": "/story/south-woodham-ferrers-special-school-approved-former-chetwood-primary-site",
+    "title": "South Woodham Ferrers special school approved on old Chetwood site",
+    "count": 150
+   },
+   {
+    "path": "/story/colchester-united-former-defender-scott-daniels-slams-cowley-brothers",
+    "title": "Former Colchester defender brands Cowleys 'Chuckle Brothers' with the Us 22nd",
+    "count": 133
+   },
+   {
+    "path": "/story/m11-southbound-epping-j7-j6-multiple-vehicle-collision-2-december",
+    "title": "M11 traffic released near Epping after crash, but long delays remain",
+    "count": 132
+   },
+   {
+    "path": "/story/essex-county-council-supplier-data-breach-cyber-chief-audit-committee",
+    "title": "Essex County Council data hit by breach at one of its suppliers · The Seax",
+    "count": 129
+   },
+   {
+    "path": "/story/essex-gcse-results-2026-every-school-analysis",
+    "title": "Half of Essex's areas lag England for GCSE results · The Seax",
+    "count": 128
+   },
+   {
+    "path": "/story/leigh-ward-by-election-southend-10-december-eight-candidates-preview",
+    "title": "Leigh votes tomorrow: eight candidates in Southend council by-election",
+    "count": 127
+   },
+   {
+    "path": "/story/brentwood-school-safeguarding-review-british-fencing-own-review",
+    "title": "Brentwood School coach Gareth Stafford Bull likely abused pupils, review finds · The Seax",
+    "count": 126
+   },
+   {
+    "path": "/story/essex-claimant-count-november-2026-council-areas",
+    "title": "Essex: 1,400 more people claiming unemployment benefits than a year ago",
+    "count": 111
+   },
+   {
+    "path": "/story/greater-essex-confirmed-spatial-development-strategy-34-areas-2029",
+    "title": "Greater Essex confirmed as one of 34 areas that must plan growth together",
+    "count": 110
+   },
+   {
+    "path": "/story/chelmsford-shire-hall-150800-heritage-lottery-grant-study",
+    "title": "Chelmsford's Shire Hall gets £150,000 lottery boost towards reopening",
+    "count": 100
+   },
+   {
+    "path": "/story/essex-long-term-empty-homes-october-2026-analysis",
+    "title": "Essex long-term empty homes top 10,000 for first time on record",
+    "count": 93
+   },
+   {
+    "path": "/story/chelmsford-nelson-grove-assault-appeal",
+    "title": "Chelmsford assault: police release picture of woman they want to trace",
+    "count": 89
+   },
+   {
+    "path": "/story/nick-charrington-new-lord-lieutenant-of-essex",
+    "title": "Layer Marney Tower owner Nick Charrington is the King's new man in Essex",
+    "count": 87
+   },
+   {
+    "path": "/story/essex-rents-house-prices-november-2026-thurrock-epping-forest-council-areas",
+    "title": "Thurrock rents rise fastest in Essex, up 5.5% in a year",
+    "count": 86
+   },
+   {
+    "path": "/story/essex-illuminated-christmas-tractor-run-writtle-5-december",
+    "title": "Lit-up tractors roll out from Writtle for Christmas charity run tomorrow",
+    "count": 85
+   },
+   {
+    "path": "/story/essex-police-57-arrests-two-day-wanted-suspects-operation",
+    "title": "Essex Police arrest 57 wanted suspects in two-day crackdown",
+    "count": 82
+   },
+   {
+    "path": "/story/rochford-brays-lane-300-homes-approved-appeal-bellway",
+    "title": "Up to 300 homes approved on Rochford green belt after council missed deadline",
+    "count": 82
+   },
+   {
+    "path": "/story/chelmsford-driver-passenger-die-car-hits-wall",
+    "title": "Chelmsford crash deaths: police ask for doorbell and dashcam footage after two die on Copperfield Road · The Seax",
+    "count": 76
+   },
+   {
+    "path": "/story/operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+    "title": "Vanguard security patrols to carry on for six more months · The Seax",
+    "count": 74
+   },
+   {
+    "path": "/story/south-woodham-ferrers-marsh-farm-lumina-light-trail-competition-family-ticket",
+    "title": "COMPETITION: Win a family ticket to Marsh Farm's Lumina light trail",
+    "count": 70
+   },
+   {
+    "path": "/story/lakeside-shopping-centre-sold-norway-oil-fund-nbim-pradera",
+    "title": "Norway's oil fund agrees to buy Lakeside in £1bn deal · The Seax",
+    "count": 69
+   },
+   {
+    "path": "/story/broomfield-phoenix-ward-pokemon-christmas-appeal-harry-fusedale",
+    "title": "Broomfield children's ward Pokémon appeal seeks Christmas gifts · The Seax",
+    "count": 68
+   },
+   {
+    "path": "/story/essex-five-unitary-councils-minded-to-southend-thurrock-april-2029",
+    "title": "Southend and Thurrock councils would be scrapped under revived plan",
+    "count": 67
+   },
+   {
+    "path": "/story/southend-little-legs-nursery-ofsted-needs-attention-rochford-road",
+    "title": "Southend nursery Little Legs told teaching needs attention by Ofsted",
+    "count": 66
+   },
+   {
+    "path": "/story/essex-police-live-facial-recognition-cameras-christmas-16-dates-grays",
+    "title": "Police facial recognition cameras coming to 8 Essex towns before Christmas",
+    "count": 65
+   },
+   {
+    "path": "bulletin-play",
+    "title": "Audio bulletin played",
+    "count": 65
+   },
+   {
+    "path": "/whats-on",
+    "title": "What's on in Essex this weekend and beyond · The Seax",
+    "count": 64
+   },
+   {
+    "path": "/story/heybridge-westcombe-park-medical-centre-delayed-no-full-time-gp",
+    "title": "The Seax · Essex news, sport and life, live",
+    "count": 63
+   },
+   {
+    "path": "/story/braintree-council-backs-north-east-essex-unitary-five-council-plan",
+    "title": "Braintree drops call for three councils and backs north east Essex plan",
+    "count": 62
+   },
+   {
+    "path": "/story/east-hanningfield-highlands-farm-explosion-21-firefighters-hurt-six-still-off-work",
+    "title": "Six firefighters still off work months after Highlands Farm explosion",
+    "count": 62
+   },
+   {
+    "path": "/about",
+    "title": "About The Seax · The Seax",
+    "count": 62
+   },
+   {
+    "path": "/story/basildon-council-government-proposes-statutory-intervention",
+    "title": "Government moves to take over 'broken' Basildon Council with £727m of debt",
+    "count": 60
+   },
+   {
+    "path": "/story/essex-street-names-chase-christmas-analysis-2026",
+    "title": "Essex has more than a quarter of Britain's roads named 'Chase'",
+    "count": 59
+   },
+   {
+    "path": "/story/great-warley-scrap-yard-fire-30-firefighters-a127-smoke",
+    "title": "30 firefighters tackle scrap yard fire in Great Warley as smoke drifts over A127",
+    "count": 59
+   }
+  ],
+  "referrers": [
+   {
+    "name": "(direct or unknown)",
+    "count": 2384
+   },
+   {
+    "name": "facebook.com",
+    "count": 1094
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 728
+   },
+   {
+    "name": "www.facebook.com",
+    "count": 674
+   },
+   {
+    "name": "fbg-brentwood-locals-uk-5482",
+    "count": 589
+   },
+   {
+    "name": "Google",
+    "count": 549
+   },
+   {
+    "name": "chatgpt.com",
+    "count": 494
+   },
+   {
+    "name": "fbg-langdon-hills-official-group-5388",
+    "count": 348
+   },
+   {
+    "name": "fbg-eastwood-and-st-laurence-ess-1118",
+    "count": 318
+   },
+   {
+    "name": "fbg-the-original-city-of-southen-9185",
+    "count": 309
+   },
+   {
+    "name": "fbg-essex-uk-community-2437",
+    "count": 295
+   },
+   {
+    "name": "fbg-little-thurrock-community-fo-2316",
+    "count": 280
+   },
+   {
+    "name": "fbg-new-beaulieu-residents-group-0734",
+    "count": 274
+   },
+   {
+    "name": "fbg-grays-discussion-page",
+    "count": 227
+   },
+   {
+    "name": "x",
+    "count": 214
+   },
+   {
+    "name": "fbg-caring-about-hockley-9741",
+    "count": 205
+   },
+   {
+    "name": "fbg-tiptree-network-6614",
+    "count": 198
+   },
+   {
+    "name": "fbg-we-love-leigh-on-sea-nsea",
+    "count": 184
+   },
+   {
+    "name": "fbg-essex-politics-planning-and-news",
+    "count": 172
+   },
+   {
+    "name": "fbg-saffron-walden-residents-1720",
+    "count": 165
+   },
+   {
+    "name": "fbg-chelmsford-community-uk-3332",
+    "count": 155
+   },
+   {
+    "name": "fbg-east-tilbury-community-group-2197",
+    "count": 148
+   },
+   {
+    "name": "fbg-wickford-chat-group-9041",
+    "count": 133
+   },
+   {
+    "name": "fbg-south-woodham-ferrers-information-page",
+    "count": 132
+   },
+   {
+    "name": "fbg-chelmsford-community-uk-3645",
+    "count": 118
+   },
+   {
+    "name": "fbg-what-s-going-on-in-and-aroun-3633",
+    "count": 113
+   },
+   {
+    "name": "fbg-colchester-united-fc-supporters-6033",
+    "count": 113
+   },
+   {
+    "name": "fbg-coggeshall-essex-4914",
+    "count": 112
+   },
+   {
+    "name": "fbg-silver-end-news-and-events",
+    "count": 112
+   },
+   {
+    "name": "fbg-ongar-community-group-essex-roup",
+    "count": 111
+   }
+  ]
+ }
+}
