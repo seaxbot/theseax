@@ -1,4 +1,4 @@
-# Essex blood donors needed as NHS Christmas stocks run critically low
+# Essex blood donors needed as NHS stocks run critically low
 
 **Some planned operations could be put off. The NHS most needs people with O negative, B negative and Ro blood.**
 
