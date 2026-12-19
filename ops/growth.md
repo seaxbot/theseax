@@ -88,3 +88,6 @@ End every run with this, as the last log entry and as your final message, and no
 - **Needs you:** decisions only the owner can make
 
 Say plainly what you could not verify. If a number went down, lead with it.
+
+## Facebook rivals to watch (owner, 19 Dec 2026)
+Meta Business Suite > Insights > Benchmarking > Businesses to watch now lists Echo Essex, Colchester Gazette and BBC Essex beside The Seax (Essex Live and Your Thurrock could not be found there). In each weekly look, record The Seax's followers and 30-day follows and posts against theirs. Baseline 19 Dec 2026 (30 days): The Seax 138 followers, 36 follows, 148 posts; Echo Essex 172.5K, 2.5K, 500; Colchester Gazette 101.3K, 3.8K, 500; BBC Essex 117.7K, 2.5K, 144. Every group post now ends "Follow The Seax for Essex news": judge it on 30-day follows (36 at the start).
