@@ -5722,6 +5722,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Chigwell tip shut Wed and Thu, so closed 23 to 26 Dec (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #epping-forest; legal check x3; 'submitted to group admins for approval'"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "christmas-services",
+   "t": 1797669123000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Kirby le Soken tip 1pm Christmas Eve, shut 25, 26 Dec and 1 Jan, also every Tue and Wed (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in published post; share ask; link #tendring; legal check x3; in Published list"
   }
  ],
  "joins": [
