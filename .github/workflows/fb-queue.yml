@@ -1,0 +1,46 @@
+name: Facebook groups queue (Claude API credits)
+# Owner, 19 Dec 2026: "do what you think to maximise this resource - facebook groups would be where most of our
+# traffic comes from". Before each hourly groups desk run (06:02 to 23:02 UK), tools/fbqueue.py picks the stories and
+# groups and writes a legally checked hook for every post, paid from the owner's monthly Claude API credits, so the
+# desk (on the Max plan) only has to post. Output: branch "fb-queue" (queue.json, queue.txt). Keyless sign-in:
+# data/anthropic-wif.env (Workload Identity Federation rule theseax-main).
+on:
+  schedule:
+    - cron: "40,52 5-22 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/fb-queue.yml", "tools/fbqueue.py"]
+permissions:
+  contents: write
+  id-token: write
+concurrency: fbqueue
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Sign-in IDs
+        run: cat data/anthropic-wif.env >> "$GITHUB_ENV"
+      - name: GitHub identity token for Claude
+        uses: actions/github-script@v7
+        with:
+          script: |
+            require('fs').writeFileSync('/tmp/gha-jwt', await core.getIDToken('https://api.anthropic.com'));
+      - name: Build the queue
+        env:
+          ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-jwt
+        run: |
+          pip install -q anthropic
+          mkdir -p /tmp/q
+          if git fetch -q --depth 1 origin fb-queue; then git show FETCH_HEAD:usage.jsonl > /tmp/q/usage.jsonl 2>/dev/null || true; fi
+          python3 -u tools/fbqueue.py /tmp/q
+      - name: Save to the fb-queue branch
+        run: |
+          cd /tmp/q && [ -f queue.json ] || exit 0
+          tail -n 500 usage.jsonl > u && mv u usage.jsonl
+          git init -q -b fb-queue && git config user.name "The Seax queue builder" && git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "Queue $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fb-queue
