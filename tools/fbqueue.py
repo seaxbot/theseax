@@ -17,7 +17,7 @@ import json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 
 MODEL = os.environ.get("SEAX_QUEUE_MODEL", "claude-haiku-5-5")
-PAIRS_PER_RUN = 100         # one desk run posts about 14 to 25; 70 leaves room for declines and rules
+PAIRS_PER_RUN = 120         # one desk run posts about 14 to 25; 70 leaves room for declines and rules
 SITE = "https://theseax.com/story/"
 now = datetime.now(timezone.utc)
 
@@ -81,6 +81,11 @@ for sid in pick:
         if g.get("kind") in ("sport", "politics") and "sport" not in w: continue
         if g.get("days") and TODAY_ISO not in g["days"]: continue
         tag = s.get("tag") or ""
+        nm = (g.get("name", "") + " " + (g.get("note") or "")[:300]).lower()
+        if re.search(r"\bc2c\b|rail customers", nm) and tag not in ("Transport", "Travel"): continue
+        if re.search(r"nostalgia|heritage|history only|memories", nm) and tag not in ("History", "Heritage"): continue
+        if re.search(r"traffic|travel", g.get("name", "").lower()) and tag not in ("Transport", "Travel", "Roads", "Crash"): continue
+        if re.search(r"events|what'?s on|fetes|days out", g.get("name", "").lower()) and tag not in ("What's On", "Christmas", "Community"): continue
         if g.get("onlyTags") and tag not in g["onlyTags"]: continue
         if g.get("avoidTags") and tag in g["avoidTags"]: continue
         m = [x.lower() for x in (g.get("match") or [])]
@@ -89,7 +94,7 @@ for sid in pick:
         if local or (wide and (county or g.get("kind") in ("town", "events", "parents"))) or (county and not local and (s.get("weight") or 0) >= 7):
             cands.append((0 if local else 1, -(g.get("members") or 0), g))
     cands.sort(key=lambda x: (x[0], x[1]))
-    for _, _, g in cands[: (60 if sid in pushed else 20)]:
+    for _, _, g in cands[: (80 if sid in pushed else 40)]:
         pairs.append((sid, g))
 # interleave so every story gets its best groups before any story gets its 15th
 by = {}
@@ -125,9 +130,9 @@ Today is {day} (UK time). For EACH pair below, write the hook for that story in 
 
 HOOK RULES (the owner's): at most TWO short sentences, ideally under 25 words, written for that group's town (use that town's own figure, street or detail if the story has one), the most striking fact first, plain friendly British English, no clickbait, no hashtags, no emoji strings, NO em dashes or en dashes, and never the same wording twice across the whole list. Facts ONLY from the story; never add or imply anything it does not say.
 
-GROUP RULES: read each group's rules, kind and tags (posting days have already been checked in code, so ignore day limits). "seax_posts_live_here_last_4_days" above 0 means the group has accepted Seax news posts recently. Mark ok=false for a clear reason: the rules ban news links, links or Pages; crime stories where the rules bar them; the story is about a different town from the group's; or anything else the rules forbid. TOPIC LIMITS ARE STRICT: if the rules or kind say the group is for one subject only (rail or c2c, nostalgia or heritage, events or what's on, travel or traffic, crime watch), any story outside that subject is ok=false, however big the story. onlyTags and avoidTags are strict too. When in doubt, drop it.
+GROUP RULES: read each group's rules, kind and tags (posting days have already been checked in code, so ignore day limits). "seax_posts_live_here_last_4_days" above 0 means the group has accepted Seax news posts recently. Mark ok=false for a clear reason: the rules ban news links, links or Pages; crime stories where the rules bar them; the story is about a different town from the group's; or anything else the rules forbid. TOPIC LIMITS ARE STRICT: if the rules or kind say the group is for one subject only (rail or c2c, nostalgia or heritage, events or what's on, travel or traffic, crime watch, family), any story outside that subject is ok=false, however big the story. onlyTags and avoidTags are strict too. When in doubt, drop it.
 
-LEGAL CHECK, do it twice for every hook: (1) nothing beyond the story; (2) crime and courts: nobody named or identifiable before charge unless police named them; charged cases are active, so no comment, speculation, guilt, previous convictions or linking anyone to footage; "alleged" stays alleged; (3) no child identified, no victim of a sexual offence identified, inquests only as the facts heard; (4) nothing defamatory about a named person or business beyond what the story attributes. If ANY doubt, ok=false with the reason.
+LEGAL CHECK, do it twice for every hook: (1) nothing beyond the story; (2) crime and courts: nobody named or identifiable before charge unless police named them; charged cases are active, so no comment, speculation, guilt, previous convictions or linking anyone to footage; "alleged" stays alleged; (3) police missing-person and wanted appeals, and people police have named as charged, ARE fine to share as the story reports them (that is the point of an appeal); otherwise no child identified, no victim of a sexual offence identified, inquests only as the facts heard; (4) nothing defamatory about a named person or business beyond what the story attributes. If a real legal doubt remains, ok=false with the reason.
 
 Reply with JSON only: a list of objects {{"pair": <number>, "ok": true|false, "hook": "<text>", "why": "<short reason if ok is false, else empty>"}}, one per pair, in order.
 
