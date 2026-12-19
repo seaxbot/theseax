@@ -5698,6 +5698,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Naze, Holland Haven and Martello car parks 8am to 4pm Christmas Day (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #tendring; legal check x3; held, then approved within a minute (notification)"
+  },
+  {
+   "g": "friends-of-southend",
+   "s": "christmas-services",
+   "t": 1797668585000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Southend libraries close 2pm Christmas Eve, shut 25 to 28 Dec (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; 'submitted to group admins for approval'"
   }
  ],
  "joins": [
