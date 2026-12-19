@@ -1,0 +1,39 @@
+{
+ "_note": "Christmas in Essex box (owner, 19 Dec 2026 22:55: 'Make a special Christmas in Essex box on front page and put this as main feature with three others below it'). Shown on the front page just below The Weekend between 'from' and 'until' (UTC). 'feature' is the big piece; 'more' are the three below it, each a story id or a page address (href). Headlines come from the live story when it is in the edition. The newsroom never edits this file.",
+ "from": "2026-12-19T22:55:00Z",
+ "until": "2027-01-01T00:00:00Z",
+ "title": "Christmas in Essex",
+ "strap": "Festive stories from across the county",
+ "feature": {
+  "id": "chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song",
+  "kicker": "Christmas history",
+  "image": "/img/people/chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song-wide.jpg",
+  "alt": "Eric Boswell at the piano",
+  "dek": "He worked at Marconi, lived on Boswells Drive and wrote the nation's favourite nativity song. Listen to Vera Lynn's version in the story.",
+  "cta": "Read the story",
+  "headline": "Chelmsford street gave Little Donkey writer Eric Boswell his name"
+ },
+ "more": [
+  {
+   "id": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "kicker": "Lights",
+   "image": "/img/people/chelmsford-kings-road-christmas-lights-house-wide.jpg",
+   "alt": "The Kings Road Christmas lights house in Chelmsford",
+   "headline": "Chelmsford's 95,000-light Christmas house: the most festive in Essex?"
+  },
+  {
+   "id": "harlow-council-christmas-film-harlow-alone-home-alone-2026",
+   "kicker": "Watch",
+   "image": "/img/people/harlow-council-christmas-film-harlow-alone-home-alone-2026-wide.jpg",
+   "alt": "The title card from Harlow Alone",
+   "headline": "Giving Home Alone a Harlow twist - fun PR film borrows from Xmas classic"
+  },
+  {
+   "href": "/christmas-services/",
+   "kicker": "Plan ahead",
+   "headline": "Essex Christmas: bin collections, tips, pharmacies and trains",
+   "image": "/img/og/christmas-services.jpg",
+   "alt": "Essex Christmas services guide"
+  }
+ ]
+}
