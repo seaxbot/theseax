@@ -5754,6 +5754,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Southend wheelie bins and sacks 31 Dec to Sat 2 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; 'submitted to group admins for approval'; admin approved (notification seen 08:42 on 19 Dec)"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "christmas-services",
+   "t": 1797669885000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Basildon Friday rounds 25 Dec to Tue 29 Dec, 1 Jan to Tue 5 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #basildon; legal check x3; 'submitted to group admins for approval'"
   }
  ],
  "joins": [
