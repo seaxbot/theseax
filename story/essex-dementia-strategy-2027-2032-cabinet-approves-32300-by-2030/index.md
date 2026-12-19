@@ -2,7 +2,7 @@
 
 **About 24,300 people in Greater Essex live with dementia, the county's cabinet heard. The new strategy has nine priorities and needs no extra money.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Saturday 19 December 2026, 08:52 (UK time). Section: Courts. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Saturday 19 December 2026, 08:52 (UK time). Section: News. Topic: Health.
 
 ## Key points
 

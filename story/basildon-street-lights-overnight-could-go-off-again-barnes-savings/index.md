@@ -2,7 +2,7 @@
 
 **Council leader Andy Barnes warned overnight lighting and weekly bin collections could both be cut. No decision has been made.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 19 December 2026, 08:49 (UK time). Section: Courts. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 19 December 2026, 08:49 (UK time). Section: News. Topic: Council.
 
 ## Key points
 

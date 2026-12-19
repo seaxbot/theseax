@@ -2,7 +2,7 @@
 
 **The trust is relying on a bigger park and ride bus, bus discounts and nearby car parks. Councillors said there is not enough space.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Saturday 19 December 2026, 08:52 (UK time). Section: Courts. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Broomfield, Chelmsford, Essex, England. Published: Saturday 19 December 2026, 08:52 (UK time). Section: News. Topic: Health.
 
 ## Key points
 
