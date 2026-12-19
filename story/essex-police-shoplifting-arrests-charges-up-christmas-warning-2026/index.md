@@ -1,6 +1,6 @@
-# Essex shoplifting arrests up 11% as police warn thieves before Christmas
+# Essex shoplifting arrests up 11% as police give Christmas warning
 
-**Essex Police charged shoplifters 4,248 times in a year. Officers are urging anyone tempted to steal to think of their family.**
+**Essex Police brought 4,248 shop theft charges in a year. Officers are urging anyone tempted to steal to think of their family.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Saturday 19 December 2026, 00:31 (UK time). Section: News. Topic: Police.
 
