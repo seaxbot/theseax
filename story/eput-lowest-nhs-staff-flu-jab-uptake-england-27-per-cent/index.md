@@ -6,9 +6,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## Key points
 
-- EPUT: 27.4%, lowest in England
-- Mid and South Essex: 40.4%
-- England: 48.3%
+- Figures cover 1 September to 13 December
+- East of England average: 50.5%
+- Check if you can get a free jab: NHS website or app
 
 ## The story
 
