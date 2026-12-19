@@ -131,7 +131,7 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
 {STYLE}
 <div class="kick"><span><a href="/whats-on/christmas/">Christmas in Essex</a></span><span>Service guide</span></div>
 <h1>Essex at Christmas {E(yr)}: bins, tips, pharmacies and trains</h1>
-<figure style="margin:10px 0 14px"><img src="/img/xmas-services-front.jpg" width="1200" height="675" alt="Illustration: wheelie bins, a recycling centre, a pharmacy, a train and a bus by a Christmas tree" style="width:100%;height:auto;border-radius:10px;display:block"><figcaption style="font-size:12px;opacity:.75;margin-top:4px">Illustration</figcaption></figure>
+<figure style="margin:10px 0 14px"><img src="/img/xmas-services-front.jpg" width="1200" height="675" alt="Illustration: wheelie bins, a recycling centre, a pharmacy, a train and a bus by a Christmas tree" style="width:100%;height:auto;border-radius:10px;display:block"></figure>
 <p class="standfirst">{E(d["intro"])}</p>
 <p class="xsv-src"><b>Last checked: {E(chk)}.</b> Councils are still publishing their plans; we add them as they appear. Spotted a change? Email {'<a href="mailto:news@theseax.com?subject=Christmas%20services%20guide">news@theseax.com</a>'}.</p>
 {"".join(body)}
