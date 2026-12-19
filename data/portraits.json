@@ -1,6 +1,24 @@
 [
  {
   "ids": [
+   "essex-dementia-strategy-2027-2032-cabinet-approves-32300-by-2030"
+  ],
+  "name": "An older man with a woman beside him",
+  "label": "Picture",
+  "wide": "/img/people/essex-dementia-strategy-2027-2032-cabinet-approves-32300-by-2030-wide.jpg",
+  "og": "/img/people/essex-dementia-strategy-2027-2032-cabinet-approves-32300-by-2030-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner 19 Dec 09:10: use for all dementia stories",
+  "noCaption": true,
+  "match": "(?i)\\bdementia\\b",
+  "notMatch": "(?i)\\b(court|jailed|sentenced|charged|inquest)\\b"
+ },
+ {
+  "ids": [
    "basildon-street-lights-overnight-could-go-off-again-barnes-savings"
   ],
   "name": "A street light at night",
