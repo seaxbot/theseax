@@ -5712,8 +5712,8 @@
    "s": "christmas-services",
    "t": 1797668756000,
    "h": "christmas-services",
-   "result": "pending",
-   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Colchester only two days move, 25 Dec to Mon 28, 1 Jan to Sat 2 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #colchester; legal check x3; 'submitted to group admins for approval'"
+   "result": "live",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Colchester only two days move, 25 Dec to Mon 28, 1 Jan to Sat 2 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #colchester; legal check x3; 'submitted to group admins for approval'; admin approved (notification seen 08:42 on 19 Dec)"
   },
   {
    "g": "loughton-essex-mums-and-dads",
@@ -5752,8 +5752,8 @@
    "s": "christmas-services",
    "t": 1797669696000,
    "h": "christmas-services",
-   "result": "pending",
-   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Southend wheelie bins and sacks 31 Dec to Sat 2 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; 'submitted to group admins for approval'"
+   "result": "live",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Southend wheelie bins and sacks 31 Dec to Sat 2 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; 'submitted to group admins for approval'; admin approved (notification seen 08:42 on 19 Dec)"
   }
  ],
  "joins": [
