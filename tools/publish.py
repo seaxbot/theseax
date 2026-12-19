@@ -239,7 +239,10 @@ def refresh_front(out):
     def t(s):
         ts = [x for x in (parse_t(s.get("headlineAt")), story_t(s)) if x]
         return max(ts) if ts else None
-    fresh = [s for s in stories if s["id"] != lead and (s.get("weight") or 0) >= FRONT_MIN_WEIGHT and (t(s) or cutoff) > cutoff]
+    # owner, 19 Dec 2026 00:15 ("move a12 story off"): edition.frontDrop is a list of {"id", "until"} kept off the front.
+    _n = datetime.now(timezone.utc)
+    drop = {p.get("id") for p in out.get("frontDrop") or [] if isinstance(p, dict) and (parse_t(p.get("until")) or _n) > _n}
+    fresh = [s for s in stories if s["id"] != lead and s["id"] not in drop and (s.get("weight") or 0) >= FRONT_MIN_WEIGHT and (t(s) or cutoff) > cutoff]
     # owner, 8 Dec 2026 18:25: "balance recency with news judgment". Score = weight, less one point for every
     # FRONT_DECAY_H hours since the headline, so a strong story holds a while and a fresh one still gets in.
     now = datetime.now(timezone.utc)
@@ -282,7 +285,7 @@ def refresh_front(out):
     for i in out.get("front") or []:
         if len(front) >= FRONT_N:
             break
-        if i in have and i not in front and i != lead:
+        if i in have and i not in front and i != lead and i not in drop:
             front.append(i)
     out["front"] = front
 
