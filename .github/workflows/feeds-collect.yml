@@ -52,6 +52,9 @@ jobs:
         env:
           ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-jwt
         run: |
+          if git fetch -q --depth 1 origin fb-queue; then git show FETCH_HEAD:usage.jsonl > /tmp/fbq-usage.jsonl 2>/dev/null || true; fi
+          # Hard stop under the owner's $99.50 monthly API credit (resets on the 6th)
+          python3 tools/apispend.py check /tmp/feeds/triage-usage.jsonl /tmp/fbq-usage.jsonl || exit 0
           pip install -q anthropic
           python3 -u tools/feeds/triage.py /tmp/feeds .
       - name: Chelmsford weather (Open-Meteo), for edition.weather and the audio bulletin

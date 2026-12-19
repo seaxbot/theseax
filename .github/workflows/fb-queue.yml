@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/fb-queue.yml", "tools/fbqueue.py"]
+    paths: [".github/workflows/fb-queue.yml", "tools/fbqueue.py", "tools/apispend.py"]
 permissions:
   contents: write
   id-token: write
@@ -36,11 +36,14 @@ jobs:
           pip install -q anthropic
           mkdir -p /tmp/q
           if git fetch -q --depth 1 origin fb-queue; then git show FETCH_HEAD:usage.jsonl > /tmp/q/usage.jsonl 2>/dev/null || true; fi
+          if git fetch -q --depth 1 origin feed-data; then git show FETCH_HEAD:triage-usage.jsonl > /tmp/triage-usage.jsonl 2>/dev/null || true; fi
+          # Hard stop under the owner's $99.50 monthly API credit (resets on the 6th)
+          python3 tools/apispend.py check /tmp/q/usage.jsonl /tmp/triage-usage.jsonl || exit 0
           python3 -u tools/fbqueue.py /tmp/q
       - name: Save to the fb-queue branch
         run: |
           cd /tmp/q && [ -f queue.json ] || exit 0
-          tail -n 500 usage.jsonl > u && mv u usage.jsonl
+          tail -n 3000 usage.jsonl > u && mv u usage.jsonl
           git init -q -b fb-queue && git config user.name "The Seax queue builder" && git config user.email "seaxbot@users.noreply.github.com"
           git add -A && git commit -qm "Queue $(date -u +%FT%TZ)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fb-queue
