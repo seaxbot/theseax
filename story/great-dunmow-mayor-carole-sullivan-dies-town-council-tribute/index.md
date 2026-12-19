@@ -1,4 +1,4 @@
-# Great Dunmow mayor Carole Sullivan dies, town council announces
+# Great Dunmow mourns mayor Carole Sullivan, who died in office
 
 **The town council has paid tribute to Councillor Sullivan. It called her kind, compassionate and dedicated.**
 
