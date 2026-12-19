@@ -5682,6 +5682,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Tendring New Year's Day bins to Tue 5 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #tendring; legal check x3; 'submitted to group admins for approval'"
+  },
+  {
+   "g": "we-love-leigh-on-sea-nsea",
+   "s": "christmas-services",
+   "t": 1797668200000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); its one post today; real tree drop-off Belfairs and Chalkwell 29 Dec to 15 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in published post; share ask; link #southend; legal check x3; in Published list"
   }
  ],
  "joins": [
