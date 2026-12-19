@@ -81,6 +81,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "ashingdon-garage-fire-tumble-dryer-passer-by-family-unaware": {
+  "none": "no road named",
+  "sig": "[[], \"Rochford\", null]"
+ },
  "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
@@ -264,6 +268,10 @@
   "src": "/img/maps/bishop-timothy-menezes-installed-brentwood-cathedral.svg",
   "town": "Brentwood",
   "w": 1200
+ },
+ "bowers-gifford-st-margarets-church-repaired-donations-vandalism-cctv": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "boxted-bridge-closure-three-years-calls-for-action": {
   "none": "roads called Wick Road far apart near Colchester: not sure which",
@@ -1340,6 +1348,10 @@
   "sig": "[[], null, null]"
  },
  "essex-bathing-waters-2026-all-good-or-excellent": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
+ "essex-blood-donors-nhs-amber-alert-christmas-o-negative-b-negative-ro": {
   "none": "no road named",
   "sig": "[[], null, null]"
  },
