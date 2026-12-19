@@ -39,7 +39,7 @@
    "repeat_until": "ALL LIVE",
    "cmd": "python3 data/scheduled/2026-12-19-police-appeals-publish.py",
    "done": "",
-   "result": "nothing due now"
+   "result": "es from this edition, 1520 in archive, 14 briefings, 787 files changed\nPUSHED 3d717a8 (attempt 1, remote was 735e0da)\n\nPUBLISHED south-woodham-ferrers-inchbonnie-road-pedestrian-hurt-ford-focus-appeal"
   }
  ]
 }
