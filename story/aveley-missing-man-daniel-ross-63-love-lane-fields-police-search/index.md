@@ -1,29 +1,22 @@
-# Aveley: police search for missing man Daniel Ross, 63, last seen in fields
+# Aveley: missing man Daniel Ross, 63, found after police search
 
-**He was last seen walking through fields near Love Lane at about midday on Saturday. Police say they are worried about him.**
+**Police had appealed for help to find the 63-year-old, who went missing while walking through fields near Love Lane.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Aveley, Essex, England. Published: Saturday 19 December 2026, 20:51 (UK time). Section: News. Topic: Missing.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Aveley, Essex, England. Published: Saturday 19 December 2026, 20:51 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- Seen him? Call 999
-- Quote incident 950 of 19 December
+- Last seen around midday on Saturday 19 December
 
 ## The story
 
-Police are searching for a 63-year-old man who has gone missing in Aveley.
+Daniel Ross, the 63-year-old man who went missing in Aveley on Saturday, has been found.
 
-Essex Police said Daniel Ross was last seen walking through fields in the Love Lane area at around midday on Saturday 19 December.
+Essex Police had appealed for help to find him after he was last seen walking through fields in the Love Lane area at around midday on Saturday 19 December.
 
-Officers do not think he has a phone or money with him, and they are worried about him.
+Officers had said they were worried about him because they did not think he had a phone or money with him.
 
-## What he looks like
-
-He is 5ft 11in and of medium build. He was last seen wearing a grey jacket, a black T-shirt, jogging bottoms or jeans, and brown boots.
-
-## How to help
-
-If you have seen him, are with him, or know where he is, call 999 and quote incident 950 of 19 December.
+Thank you to everyone who shared the appeal.
 
 ## Sources
 
