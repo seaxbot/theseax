@@ -6020,14 +6020,6 @@
    "note": "Scheduled 16:02 run 19 Dec; OWNER PUSH flu jab; no Seax post pending; right picture in the preview; composer read The Seax; legal check x3; in Published list"
   },
   {
-   "g": "wickford-local",
-   "s": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
-   "t": 1797710660000,
-   "h": "Essex mental health trust has England's lowest staff flu jab rate",
-   "result": "pending",
-   "note": "Scheduled 20:02 run 19 Dec; OWNER PUSH flu jab; right picture in the preview; composer read The Seax; legal check x3; 1 in Pending"
-  },
-  {
    "g": "silver-end-news-and-events",
    "s": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
    "t": 1797710848000,
@@ -6042,6 +6034,14 @@
    "h": "Essex mental health trust has England's lowest staff flu jab rate",
    "result": "live",
    "note": "Scheduled 20:02 run 19 Dec; OWNER PUSH flu jab; no Seax post pending; right picture in the preview; composer read The Seax; legal check x3; in Published list"
+  },
+  {
+   "g": "wickford-local",
+   "s": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
+   "t": 1797710660000,
+   "h": "Essex mental health trust has England's lowest staff flu jab rate",
+   "result": "live",
+   "note": "Scheduled 20:02 run 19 Dec; OWNER PUSH flu jab; no Seax post pending; right picture in the preview; composer read The Seax; legal check x3; approved by an admin within minutes"
   }
  ],
  "joins": [
