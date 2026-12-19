@@ -45,7 +45,9 @@
    "id": "evening-front-2026-12-19",
    "at": "2026-12-19T19:00:00Z",
    "until": "2026-12-19T20:30:00Z",
-   "cmd": "python3 data/scheduled/2026-12-19-evening-front.py"
+   "cmd": "python3 data/scheduled/2026-12-19-evening-front.py",
+   "done": "2026-12-19T19:01:18Z",
+   "result": " 32 words: say what happened in 30 words or fewer, detail later\nbuild: 827 story pages from this edition, 1526 in archive, 14 briefings, 17 files changed\nPUSHED c1f689a (attempt 1, remote was bddac7e)"
   }
  ]
 }
