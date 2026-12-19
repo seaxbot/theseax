@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "basildon-street-lights-overnight-could-go-off-again-barnes-savings"
+  ],
+  "name": "A street light at night",
+  "label": "Picture",
+  "wide": "/img/people/basildon-street-lights-overnight-could-go-off-again-barnes-savings-wide.jpg",
+  "og": "/img/people/basildon-street-lights-overnight-could-go-off-again-barnes-savings-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner 19 Dec 08:58",
+  "noCaption": true
+ },
+ {
+  "ids": [
    "colchester-east-hill-cycle-route-works-christmas-break-north-side"
   ],
   "name": "Picture supplied by Essex Highways",
@@ -1001,24 +1017,6 @@
   "creator": "",
   "provider": "owner",
   "addedBy": "owner, 15 Dec 2026 07:23 (AI-generated, owner supplied; no credit needed)"
- },
- {
-  "ids": [
-   "basildon-local-plan-deadline-extended-30-april-2027-pennycook-legal-threat",
-   "basildon-council-leader-andy-barnes-apologises-best-value-motion-passed",
-   "basildon-street-lights-overnight-could-go-off-again-barnes-savings"
-  ],
-  "match": "(?!x)x",
-  "name": "The Basildon Centre, Basildon Council's offices",
-  "plainCaption": "The Basildon Centre. Photo: Richard Kelly, CC BY-SA 4.0, via Wikimedia Commons",
-  "wide": "/img/people/basildon-centre-council-offices-local-plan-wide.jpg",
-  "og": "/img/people/basildon-centre-council-offices-local-plan-og.jpg",
-  "creator": "Richard Kelly",
-  "provider": "Wikimedia Commons",
-  "addedBy": "owner, 15 Dec 2026 06:53 (swap letter for Basildon Centre)",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "label": "Picture"
  },
  {
   "ids": [
