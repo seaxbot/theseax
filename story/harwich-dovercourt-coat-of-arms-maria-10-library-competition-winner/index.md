@@ -1,4 +1,4 @@
-# 10 year old Harwich girl wins contest to design town's coat of arms
+# Harwich girl, 10, wins contest to design town's coat of arms
 
 **Maria's entry won a public vote at the library. An artist will now turn it into a landmark outside the building.**
 
