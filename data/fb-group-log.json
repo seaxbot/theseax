@@ -5714,6 +5714,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Colchester only two days move, 25 Dec to Mon 28, 1 Jan to Sat 2 Jan (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #colchester; legal check x3; 'submitted to group admins for approval'"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "christmas-services",
+   "t": 1797668942000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Chigwell tip shut Wed and Thu, so closed 23 to 26 Dec (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #epping-forest; legal check x3; 'submitted to group admins for approval'"
   }
  ],
  "joins": [
