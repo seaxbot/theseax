@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "waltham-abbey-museum-roman-panther-fitting-permanent-display"
+  ],
+  "name": "Roman panther fitting",
+  "label": "Picture",
+  "wide": "/img/people/waltham-abbey-museum-roman-panther-fitting-permanent-display-wide.jpg",
+  "og": "/img/people/waltham-abbey-museum-roman-panther-fitting-permanent-display-og.jpg",
+  "creator": "Archi: Archaeological Sites and Historical Maps",
+  "provider": "Archi: Archaeological Sites and Historical Maps",
+  "license": "",
+  "licenseUrl": "",
+  "source": "Facebook, Archi, 10 Dec 2026",
+  "addedBy": "owner request 19 Dec 2026: panther photo from Facebook"
+ },
+ {
+  "ids": [
    "great-dunmow-mayor-carole-sullivan-dies-town-council-tribute"
   ],
   "name": "Carole Sullivan",
