@@ -1098,6 +1098,10 @@
   "none": "no road named",
   "sig": "[[], \"Canvey Island\", null]"
  },
+ "ct-canvey-lewis-slater-charged-drugs-canvey-lakes-ebike-202612": {
+  "none": "no road named",
+  "sig": "[[], \"Canvey Island\", null]"
+ },
  "ct-chelmsford-bmw-driver-114mph-banned": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -2977,6 +2981,10 @@
  "uttlesford-hare-coursing-friday-warning": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "uttlesford-wally-smith-wanted-recall-prison-chelmsford-dunmow": {
+  "none": "no road named",
+  "sig": "[[], \"Dunmow\", null]"
  },
  "video-essex-illuminated-tractor-run-ongar-high-street": {
   "after": 0,
