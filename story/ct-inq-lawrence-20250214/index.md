@@ -26,7 +26,7 @@ She raised it in July, in a formal warning that coroners send when they think a 
 
 ## What happens now
 
-It cannot make ambulance services follow the guide.
+The Association of Ambulance Chief Executives, which writes the guide, accepted the problem in September. It said it will change the advice and is reviewing all its guidance on low blood sugar, aiming to finish "over the next few months".
 
 It has also written to every UK ambulance service, suggesting they remind crews of the risk of not taking these patients to hospital. It cannot make them follow the guide.
 
