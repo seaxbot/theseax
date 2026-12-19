@@ -1503,34 +1503,8 @@ apply();setInterval(apply,300000)}catch(e){}})();</script>
     <div class="fp-grid">
       <article class="lead-pkg" id="leadPkg"><!--seax-s:leadPkg--><div class="lp-text" style="--c:#1d7448"><span class="lp-kick">Health<em>Essex</em></span><h2><a href="/story/eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent/">Essex mental health trust has England&#x27;s lowest staff flu jab rate</a></h2><p class="lp-stand">Only 27.4% of frontline staff at EPUT have had the jab, the lowest in England. Mid and South Essex is at 40.4%.</p><ul class="lp-pts"><li>Figures cover 1 September to 13 December</li><li>East of England average: 50.5%</li><li>Check if you can get a free jab: NHS website or app</li></ul><div class="lp-meta"><a class="lp-read" href="/story/eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent/">Read the story</a></div></div><a class="lp-map" data-static="eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent" href="/story/eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent/" style="--c:#1d7448" aria-label="Photo: Essex mental health trust has England&#x27;s lowest staff flu jab rate"><svg class="emap wxart townphoto" width="100%" height="100%" role="img" aria-label="Picture of A flu jab being given" style="background:#222"><image href="/img/people/eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent-wide.jpg?v=1" x="0" y="0" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"/></svg></a><!--/seax-s:leadPkg--></article>
     </div>
-    <!-- Christmas services feature (owner, 17 Dec 2026 07:29: "Make the Christmas services into a featured box prominent on front page"); hides itself after 10 Jan 2027 -->
-    <section class="xsvf" id="xsvBox" aria-labelledby="xsvH">
-      <a class="xsvf-img" href="/christmas-services/"><img src="/img/xmas-services-front.jpg" alt="Illustration: wheelie bins, a pharmacy, a train and a bus by a Christmas tree" width="1200" height="675" loading="eager"></a>
-      <div class="xsvf-txt">
-        <span class="xsvf-k">Christmas in Essex · Service guide</span>
-        <h2 id="xsvH"><a href="/christmas-services/">Bins, tips, pharmacies and trains: what's open over Christmas</a></h2>
-        <p>Every Essex council area in one place: changed bin days, recycling centre closures, libraries, where to find an open pharmacy, and the Shenfield rail closure from 27 December. Checked against official sources.</p>
-        <a class="xsvf-go" href="/christmas-services/">Check your area →</a>
-        <p style="margin:12px 0 0;font-size:14px;color:#f6e7e9">Keep it as a handy link over Christmas, and share it with friends and family.</p>
-      </div>
-    </section>
-    <style>
-    .xsvf{margin-top:26px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;background:#7a0f1f;color:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px -18px rgba(0,0,0,.5)}
-    .xsvf-img{position:relative;display:block;min-height:220px}
-    .xsvf-img img{width:100%;height:100%;object-fit:cover;display:block}
-    .xsvf-cap{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font:600 10.5px var(--sans,sans-serif);padding:3px 7px;border-radius:4px}
-    .xsvf-txt{padding:20px 24px 22px}
-    .xsvf-k{display:inline-block;background:#f3d27a;color:#3a0a12;font:900 11px var(--sans,sans-serif);letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
-    .xsvf h2{margin:10px 0 8px;font-size:clamp(21px,2.6vw,28px);line-height:1.15}
-    .xsvf h2 a{color:#fff;text-decoration:none}
-    .xsvf p{margin:0 0 12px;font-size:15.5px;line-height:1.45;color:#f6e7e9}
-    .xsvf-chips{display:flex;flex-wrap:wrap;gap:6px}
-    .xsvf-chips a{color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 10px;font:600 13px var(--sans,sans-serif);text-decoration:none}
-    .xsvf-chips a:hover{background:#fff;color:#7a0f1f}
-    .xsvf-go{display:inline-block;margin-top:4px;background:#fff;color:#7a0f1f;font:800 15px var(--sans,sans-serif);padding:10px 16px;border-radius:8px;text-decoration:none}
-    @media(max-width:760px){.xsvf{grid-template-columns:1fr}.xsvf-img{min-height:0;aspect-ratio:16/9}}
-    </style>
-    <script>(function(){if(Date.now()>Date.parse("2027-01-10T23:59:00Z")){var b=document.getElementById("xsvBox");if(b)b.remove();}})();</script>
+    <!-- Christmas in Essex box (owner, 19 Dec 2026 23:02: "Remove the service guide box and bring up the Xmas box"): the old Christmas services box is gone (the guide stays in the Xmas box as "Plan ahead"); data/christmas-box.json -->
+    <section id="xmas" hidden aria-label="Christmas in Essex" style="margin-top:26px"></section>
     <section class="pkg" id="pkgBox" hidden></section>
     <div class="seconds" id="seconds"></div>
   </div>
@@ -1538,9 +1512,6 @@ apply();setInterval(apply,300000)}catch(e){}})();</script>
 
 <!-- The Weekend (owner's section, 21 Nov 2026): data/weekend.json, shown only between its from and until times -->
 <section class="block" id="weekend" hidden aria-label="The Weekend"></section>
-
-<!-- Christmas in Essex (owner, 19 Dec 2026): data/christmas-box.json, shown only between its from and until times -->
-<section class="block" id="xmas" hidden aria-label="Christmas in Essex"></section>
 
 <!-- Competition box (owner, 30 Nov 2026): data/competition.json, shown only between its from and until times -->
 <section class="block" id="comp" hidden aria-label="Competition"></section>
@@ -5526,11 +5497,11 @@ function renderXmas(){
   const key = fh + "|" + more.length + "|" + (fs ? 1 : 0);
   if(!el.hidden && el.dataset.k === key) return;
   el.dataset.k = key; el.hidden = false;
-  el.innerHTML = `<div class="wrap"><div class="xm-band">
+  el.innerHTML = `<div class="xm-band">
     <div class="xm-head"><h2><svg class="xm-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffd666" d="M12 1.8l2.9 6.6 7.2.6-5.5 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7L1.9 9l7.2-.6z"/></svg>${esc(x.title||"Christmas in Essex")}</h2>${x.strap ? `<small>${esc(x.strap)}</small>` : ""}</div>
     <a class="xm-feat" href="${esc(fhref)}">${f.image ? `<img src="${esc(f.image)}" alt="${esc(f.alt||"")}" width="1200" height="655" loading="lazy">` : ""}
       <div class="xm-ftext"><span class="xm-kick">${esc(f.kicker||"Christmas")}</span><h3>${esc(fh)}</h3>${f.dek ? `<p>${esc(f.dek)}</p>` : ""}<span class="xm-go">${esc(f.cta||"Read the story")} →</span></div></a>
-    ${more ? `<div class="xm-more">${more}</div>` : ""}</div></div>`;
+    ${more ? `<div class="xm-more">${more}</div>` : ""}</div>`;
 }
 fetch("/data/christmas-box.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(x => { XM = x; renderXmas(); }).catch(() => {});
 setInterval(() => { try{ renderXmas(); }catch(_){} }, 60000);
