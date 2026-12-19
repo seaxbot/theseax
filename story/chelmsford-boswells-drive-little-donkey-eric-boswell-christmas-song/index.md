@@ -11,33 +11,49 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 ## The story
 
-Every December, children across the country sing Little Donkey at nativity plays and carol concerts. Few will know that the name of the man who wrote it comes from a street in Chelmsford.
+Every December, children across the country sing Little Donkey at nativity plays and carol concerts. Few will know that the man who wrote it took his name from a street in Chelmsford.
 
-The songwriter was born Eric Simpson in Millfield, Sunderland, on 18 July 1921. He started piano lessons at seven, and went on to study electrical engineering in Sunderland and physics at Birkbeck College in London.
+## A Sunderland childhood
 
-He joined Marconi as a scientist working on radar, and lived on Boswells Drive in Chelmsford.
+He was born Eric Simpson in Millfield, Sunderland, on 18 July 1921. He began piano lessons at seven and later learned the organ with Clifford Hartley, organist at Bishopwearmouth Church.
 
-## Why he used another name
+He studied electrical engineering at Sunderland Technical College and then physics at Birkbeck College in London.
 
-He worried that his academic employers would not approve of his songwriting, so he wrote under a pen name taken from his street: Eric Boswell.
+## Chelmsford and a new name
 
-Years later, just before he remarried in 1976, he changed his name to Eric Boswell by deed poll.
+He joined Marconi in Chelmsford as a scientist working on radar, and lived on Boswells Drive, near the city centre.
 
-## The song
+He was also writing music. Worried that his academic employers would not approve, he wrote under a pen name taken from his street: Eric Boswell.
 
-In 1959 he offered Little Donkey, his telling of Mary and Joseph's journey to Bethlehem, to the singer Gracie Fields. Her recording and one by the Beverley Sisters made it the Christmas hit of that year. Nina and Frederik had a hit with it in 1960.
+His serious music did well. A piece he entered in the Brighton Music Festival won first prize in 1950, and several of his classical works were performed at Wigmore Hall in London during the 1950s.
 
-Since then it has been recorded by Vera Lynn, Aled Jones, Patti Page and St Winifred's School Choir, among many others.
+## Little Donkey, 1959
 
-## More than one song
+In 1959 he was trying to sell his more commercial songs in London. He offered Little Donkey, his telling of Mary and Joseph's journey to Bethlehem, to the singer Gracie Fields.
 
-Boswell became a physics lecturer, later at Sunderland Polytechnic. Several of his classical pieces were performed at Wigmore Hall in London in the 1950s, and one won first prize at the Brighton Music Festival in 1950.
+Her recording, and another by the Beverley Sisters, made it the Christmas hit of 1959. It was number one in the UK sheet music chart from mid-November until the New Year. A year later, Nina and Frederik had a hit with it too.
 
-In the North East he was best known for comic songs such as I've Got A Little Whippet and Supermarket Blues, and the ballad Tyneside's Where I Come From. He wrote songs for the Sunderland comedian Bobby Thompson and a stage musical of Catherine Cookson's novel Katie Mulholland.
+Boswell signed a publishing deal with Chappell and wrote songs for them through the 1960s.
 
-He had mixed feelings about Little Donkey and was prouder of his funny songs.
+## Back to the North East
 
-Eric Boswell died on 29 November 2009, aged 88, days before the song's 50th Christmas.
+He went on to teach physics, later at Sunderland Polytechnic, and became known across the North East for funny songs about everyday life, such as I've Got A Little Whippet and Supermarket Blues.
+
+In the 1970s he was musical director of Geordierama, which began on local radio and became a yearly show at Newcastle City Hall during the Newcastle Festival. He also wrote the ballad Tyneside's Where I Come From.
+
+When Tyne Tees Television wanted a song to welcome US President Jimmy Carter to the North East, it asked Boswell, and he wrote Welcome To Geordieland.
+
+In 1976, just before he remarried, he made the Chelmsford pen name official, changing his name to Eric Boswell by deed poll.
+
+In the early 1980s he wrote comic songs for the Sunderland comedian Bobby Thompson. In 1983 his stage musical of Catherine Cookson's novel Katie Mulholland ran for five weeks at the Newcastle Playhouse.
+
+## The song lives on
+
+Little Donkey kept being recorded, by Vera Lynn, Don Estelle, St Winifred's School Choir, Aled Jones, Patti Page and Cerys Matthews, among many others.
+
+Boswell himself had mixed feelings about it. He was prouder of his funny songs.
+
+He died in Northumberland on 29 November 2009, aged 88, days before the song's 50th Christmas.
 
 ## Sources
 
