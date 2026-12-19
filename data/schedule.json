@@ -39,7 +39,7 @@
    "repeat_until": "ALL LIVE",
    "cmd": "python3 data/scheduled/2026-12-19-police-appeals-publish.py",
    "done": "",
-   "result": "nothing due now"
+   "result": " words\nbuild: 814 story pages from this edition, 1513 in archive, 14 briefings, 49 files changed\nPUSHED 13f7c43 (attempt 1, remote was a177406)\n\nPUBLISHED halstead-alexander-smith-wanted-recall-prison"
   }
  ]
 }
