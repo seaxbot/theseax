@@ -5483,6 +5483,10 @@ setInterval(() => { try{ renderSpon(); }catch(_){} }, 60000);
 /* Christmas in Essex (owner, 19 Dec 2026 22:55: "Make a special Christmas in Essex box on front page and put this as main
    feature with three others below it"): from data/christmas-box.json between its from and until times (UTC). */
 let XM = null;
+/* owner, 20 Dec 2026 ("move eric boswell off the news section and keep in christmas in essex"): the box's main feature is
+   not repeated in the top slots or the News lists while the box is up, unless the owner has made it the lead */
+function xmasSkipId(){ const x = XM, n = Date.now(), id = x && x.feature && x.feature.id; if(!id || !(n >= +new Date(x.from) && n < +new Date(x.until))) return null;
+  const L = (typeof ED !== "undefined" && ED && ED.lead) || null; return (L && L.id === id && L.ownerUntil && n < +new Date(L.ownerUntil)) ? null : id; }
 function renderXmas(){
   const el = document.getElementById("xmas"); if(!el) return;
   const now = Date.now(), x = XM;
@@ -5503,7 +5507,7 @@ function renderXmas(){
       <div class="xm-ftext"><span class="xm-kick">${esc(f.kicker||"Christmas")}</span><h3>${esc(fh)}</h3>${f.dek ? `<p>${esc(f.dek)}</p>` : ""}<span class="xm-go">${esc(f.cta||"Read the story")} →</span></div></a>
     ${more ? `<div class="xm-more">${more}</div>` : ""}</div>`;
 }
-fetch("/data/christmas-box.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(x => { XM = x; renderXmas(); }).catch(() => {});
+fetch("/data/christmas-box.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(x => { XM = x; renderXmas(); if(xmasSkipId()){ try{ seaxRenderSoon(); }catch(_){} } }).catch(() => {});
 setInterval(() => { try{ renderXmas(); }catch(_){} }, 60000);
 /* Competition box (owner, 30 Nov 2026: "should be it's own box"): a reader competition shown just below The Weekend,
    from data/competition.json between its from and until times (UTC). Hidden at all other times. */
@@ -5778,7 +5782,7 @@ function rankStories(list, now){ return list.slice().sort((a,b) => frontScore(b,
 function frontPicks(){
   const now = Date.now();
   const pid = pinnedId();
-  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId());
+  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId());
   const ranked = rankStories(list, now);
   let lead = null;
   const L = ED.lead || {};
@@ -6112,7 +6116,7 @@ function renderToday(){
 /* ---------- news: tiered ---------- */
 function renderNews(){
   const pid = pinnedId();
-  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId()).slice().sort(byTime);
+  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId()).slice().sort(byTime);
   /* stories in the special report box are not repeated in the grid or More Essex news (owner, 9 Dec 2026) */
   const used = new Set([...heroList.map(s => s && s.id), ...pkgIds()]);
   const ranked = rankStories(all.filter(s => !used.has(s.id)), Date.now());
