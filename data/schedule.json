@@ -54,8 +54,8 @@
    "at": "2026-12-20T21:10:00Z",
    "until": "2026-12-20T21:35:00Z",
    "cmd": "python3 data/scheduled/2026-12-20-hatfield-peverel-update.py",
-   "done": "",
-   "result": ""
+   "done": "2026-12-20T21:20:53Z",
+   "result": "he headline or summary: \"The suggested donation is £20 a tree\"\nbuild: 846 story pages from this edition, 1548 in archive, 14 briefings, 800 files changed\nPUSHED c73aff5 (attempt 1, remote was 52d0da1)"
   }
  ]
 }
