@@ -1,6 +1,3 @@
-{"at":"2026-12-02T13:21:11Z","stage":"started"}
-{"at": "2026-12-02T13:21:44Z", "stage": "inbox", "unhandled": 24}
-{"at":"2026-12-02T13:22:35Z","stage":"done","handled":5,"stories":[],"events":7,"flags":2,"left":19}
 {"at":"2026-12-02T17:21:44Z","stage":"started"}
 {"at":"2026-12-02T17:22:26Z","stage":"inbox","unhandled":24}
 {"at": "2026-12-02T17:28:03Z", "stage": "done", "handled": 7, "stories": [], "events": 0, "flags": 4, "left": 17}
@@ -200,3 +197,4 @@
 {"at": "2026-12-19T17:21:45Z", "stage": "done", "handled": 3, "stories": [], "events": 1, "flags": 1, "left": 0}
 {"at":"2026-12-20T09:20:45Z","stage":"started"}
 {"at":"2026-12-20T09:21:00Z","stage":"inbox","unhandled":3}
+{"at": "2026-12-20T09:22:48Z", "stage": "done", "handled": 3, "stories": ["greater-anglia-shenfield-london-line-shut-christmas-new-year-2026"], "events": 0, "flags": 0, "left": 0}

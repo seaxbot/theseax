@@ -1,13 +1,5 @@
 {
  "handled": {
-  "1a1f2ef935e24047": "2026-11-19 service",
-  "1a1f2d98142ac0b9": "2026-11-19 flagged",
-  "1a1f2d962f9d5ced": "2026-11-19 flagged",
-  "1a1f265729bc9667": "2026-11-19 rejected",
-  "1a1f0e5dc8bccb40": "2026-11-19 service",
-  "1a1f3b7ef9323e9c": "2026-11-19 rejected",
-  "1a1f396ebae88120": "2026-11-19 service",
-  "1a1f4ee2298fc7cf": "2026-11-19 event",
   "1a1f838cdb4320d1": "2026-11-20 rejected",
   "1a1f78b08144e7b8": "2026-11-20 rejected",
   "1a1f68ac220f322a": "2026-11-20 service",
@@ -654,6 +646,9 @@
   "1a283d096c9677c7": "2026-12-19 rejected",
   "1a28dc10a0ee9d25": "2026-12-19 event",
   "1a28f41cee47c630": "2026-12-19 rejected",
-  "1a28e10dd9089be6": "2026-12-19 flagged"
+  "1a28e10dd9089be6": "2026-12-19 flagged",
+  "1a292099f0c6af13": "2026-12-20 published",
+  "1a291fd8264782c3": "2026-12-20 service",
+  "1a2908adfaa7c7d5": "2026-12-20 service"
  }
 }
