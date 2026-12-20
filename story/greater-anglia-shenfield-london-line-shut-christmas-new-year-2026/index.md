@@ -2,13 +2,13 @@
 
 **Essex rail passengers face buses to the Tube for a week over New Year. Trains also finish early on Christmas Eve.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Shenfield, Essex, England. Published: Friday 27 November 2026, 13:40 (UK time). Updated: Tuesday 15 December 2026, 18:20. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Shenfield, Essex, England. Published: Friday 27 November 2026, 13:40 (UK time). Updated: Sunday 20 December 2026, 09:22. Section: News. Topic: Transport.
 
 ## Key points
 
 - Christmas Day: no Greater Anglia trains at all
 - Buses run from Shenfield and Ingatestone to Newbury Park
-- Last Stansted Express from Liverpool Street on Christmas Eve: 11.21pm
+- Last direct London to Colchester train on Christmas Eve: 10.02pm
 
 ## The story
 
@@ -18,7 +18,13 @@ Passengers heading into London will need a rail replacement bus from Shenfield o
 
 ## Christmas Eve, Christmas Day and Boxing Day
 
-On Christmas Eve, services start thinning out from 7pm and stop by 10pm. The Stansted Express runs later: the last train to the airport leaves Liverpool Street at 11.21pm, and the last from the airport leaves at 11.58pm.
+On Christmas Eve, services start thinning out from 7pm and most routes have stopped by about 10pm. Greater Anglia has published its last direct trains, and some later journeys may be possible by changing trains.
+
+From London Liverpool Street, the last train to Colchester Town leaves at 9.02pm, to Clacton-on-Sea at 9.18pm, to Southend Victoria at 9.50pm and to Colchester at 10.02pm. The last Stansted Express to the airport leaves at 11.21pm.
+
+Heading into London, the last train from Southend Victoria leaves at 8.57pm and from Colchester at 9.38pm. The last from Stansted Airport goes at 11.58pm.
+
+From Colchester, the last train to Walton-on-the-Naze leaves at 8.56pm and to Clacton-on-Sea at 10.15pm. The list does not give separate times for Chelmsford, Braintree, Harwich or Southminster, so check the Greater Anglia app or website for those.
 
 Rob Mullen, GBR Anglia's chief customer and commercial officer, said: "Our trains will finish earlier than usual on Christmas Eve." There are no trains on Christmas Day. On Boxing Day the only service is a limited Stansted Express between the airport and Tottenham Hale, calling at Harlow Town and Bishop's Stortford. Tickets can be used on the Underground between Tottenham Hale and Liverpool Street at no extra cost.
 
@@ -37,6 +43,7 @@ The festive closure comes before the weekend cancellations planned on lines into
 ## Sources
 
 - [National Rail](https://www.nationalrail.co.uk/travel-information/bank-holiday-information-greater-anglia/)
+- [Greater Anglia: last trains on Christmas Eve and New Year's Eve](https://www.greateranglia.co.uk/about-us/news-desk/news-articles/when-are-last-greater-anglia-trains-christmas-eve-and-new-years)
 - [Bishop's Stortford Independent](https://www.bishopsstortfordindependent.co.uk/news/plan-ahead-for-greater-anglia-timetable-changes-this-christm-9493244/)
 - [Greater Anglia](https://www.greateranglia.co.uk/about-us/news-desk/news-articles/reminder-greater-anglia-issues-travel-advice-christmas-and-new-1)
 - [National Rail: amended c2c services 27 to 29 December](https://www.nationalrail.co.uk/engineering-works/c-2-c-services-sunday-27-to-tuesday-29-december-20261227/)
