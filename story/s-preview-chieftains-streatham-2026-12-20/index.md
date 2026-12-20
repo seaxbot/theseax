@@ -1,25 +1,25 @@
-# Chelmsford Chieftains host Streatham in battle for second place
+# Chelmsford Chieftains beat Streatham 6-5 in overtime at Riverside
 
-**One point separates the two sides in the NIHL table. Sunday's game is the Chieftains' last of the year.**
+**Rio Grinell-Parke scored a hat-trick as the Chelmsford ice hockey side won their last game of 2026.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 18 December 2026, 18:24 (UK time). Section: Sport. Topic: Ice Hockey.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Sunday 20 December 2026, 22:17 (UK time). Section: Sport. Topic: Ice Hockey.
 
 ## Key points
 
-- Entry tickets were listed as sold out on Friday
-- There is no Chieftains game on Saturday
-- They are next in action on 3 January, against Romford Buccaneers
+- Grinell-Parke was named man of the match
+- It was 3-3 after a busy first period
+- The Chieftains are next in action on Sunday 3 January
 
 ## The story
 
-Chelmsford Chieftains play Streatham Redhawks at Riverside Ice and Leisure on Sunday 20 December, with face-off at 6pm. The Chieftains are second with 33 points and Streatham are third with 32. Both have played 14 league games, the club's table shows. Slough Jets lead with 40.
+Chelmsford Chieftains beat Streatham Redhawks 6-5 in overtime at Riverside Ice and Leisure on Sunday 20 December, in the NIHL National.
 
-Chelmsford come into it on the back of two big away wins last weekend, 9-2 at Solent Devils and 9-4 at Cardiff Fire. They won 3-2 at Streatham in the league in October, but lost 5-3 there in the Challenge Cup on 22 November. The club has not published any team news for the game.
+Josh Batch scored the winner two and a half minutes into overtime. The sides had been level at 5-5 through a goalless third period. Grant Bartlett got the other two Chelmsford goals, the club's website shows.
 
 ## Sources
 
-- [Chelmsford Chieftains](https://www.chelmsfordchieftains.com/fixtures)
-- [Chelmsford Chieftains tickets](https://chelmsfordchieftains.ticketco.events/uk/en/e/chelmsford_chieftains_vs_streatham_redhawks_20_december_2026)
+- [Chelmsford Chieftains](https://www.chelmsfordchieftains.com/MatchResults/MatchReport/1387)
+- [Chelmsford Chieftains match reports](https://www.chelmsfordchieftains.com/MatchReports)
 
 ---
 Story page: https://theseax.com/story/s-preview-chieftains-streatham-2026-12-20/
