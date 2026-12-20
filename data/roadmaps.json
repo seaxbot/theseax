@@ -1555,6 +1555,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-last-trains-christmas-eve-2026-greater-anglia-c2c-elizabeth-line": {
+  "none": "no town to search near",
+  "sig": "[[\"Leaving London Liverpool Street\"], null, null]"
+ },
  "essex-local-highways-panels-disband-april-2027-20mph-no-route": {
   "none": "roads called Church Street far apart near Braintree: not sure which",
   "sig": "[[\"Church Street\"], \"Braintree\", null]"
@@ -1688,6 +1692,10 @@
   "sig": "[[], \"Buckhurst Hill\", null]"
  },
  "essex-urgent-treatment-centres-review-nhs-survey-4-january": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
+ "essex-viewers-bbc-look-east-susie-fowler-watt-final-programme": {
   "none": "no road named",
   "sig": "[[], null, null]"
  },
@@ -2222,6 +2230,10 @@
   "none": "no road named",
   "sig": "[[], \"West Mersea\", null]"
  },
+ "mid-south-essex-nhs-trust-27m-missed-late-wrong-diagnoses-compensation": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "navestock-crash-billericay-epping-firefighters-sunday": {
   "none": "no road named",
   "sig": "[[], \"Billericay\", null]"
@@ -2615,6 +2627,10 @@
   "town": "Southend",
   "w": 1200
  },
+ "southend-local-plan-last-day-comment-5pm-21-december-preview": {
+  "none": "no road named",
+  "sig": "[[], \"Southend-on-Sea\", null]"
+ },
  "southend-mencap-disability-hate-crime-report-appeal": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
@@ -2718,6 +2734,17 @@
   "road": "Sutton Road",
   "sig": "[[\"Sutton Road\", \"Cromwell Road\"], \"Southend-on-Sea\", null]",
   "src": "/img/maps/southend-sutton-road-crash-pedestrian-seriously-hurt-dashcam-appeal.svg",
+  "town": "Southend-on-Sea",
+  "w": 1200
+ },
+ "southend-thorpe-esplanade-foxes-dead-air-rifle-rspca-appeal": {
+  "after": 3,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-20T12:45:08Z",
+  "road": "Thorpe Esplanade",
+  "sig": "[[\"Thorpe Esplanade\"], \"Southend-on-Sea\", null]",
+  "src": "/img/maps/southend-thorpe-esplanade-foxes-dead-air-rifle-rspca-appeal.svg",
   "town": "Southend-on-Sea",
   "w": 1200
  },
