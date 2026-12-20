@@ -1,6 +1,6 @@
-# Chelmsford Night of Action planned for busiest night before Christmas
+# Chelmsford Night of Action was set for busiest night before Christmas
 
-**Police, firefighters and council teams will be out across the city centre. They want friends to stop rows turning violent.**
+**Police, firefighters and council teams planned to be out across the city centre. They want friends to stop rows turning violent.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Saturday 19 December 2026, 12:43 (UK time). Section: News. Topic: Police.
 
@@ -12,13 +12,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 ## The story
 
-Police, fire and council staff are due to work side by side in Chelmsford city centre on Saturday 19 December, when the city is expected to be at its busiest.
+Police, fire and council staff planned to work side by side in Chelmsford city centre on Saturday 19 December, when the city was expected to be at its busiest.
 
-Chelmsford City Council calls it a Night of Action. Its community safety, environmental health, CCTV and city centre teams will join Essex Police and the fire service to meet businesses and people on a night out.
+Chelmsford City Council calls it a Night of Action. Its community safety, environmental health, CCTV and city centre teams were to join Essex Police and the fire service to meet businesses and people on a night out.
 
 ## Why this weekend
 
-The council picked the Saturday before Christmas because it expects the biggest crowds then. The night is part of Walk Away, a campaign [launched earlier this month](https://theseax.com/story/chelmsford-walk-away-campaign-nights-out/) and aimed at men aged 18 to 30.
+The council picked the Saturday before Christmas because it expected the biggest crowds then. The night was part of Walk Away, a campaign [launched earlier this month](https://theseax.com/story/chelmsford-walk-away-campaign-nights-out/) and aimed at men aged 18 to 30.
 
 That group is more likely to be involved in serious violence at night, the council says. Its message is to spot trouble early and step back, rather than to shame anyone.
 

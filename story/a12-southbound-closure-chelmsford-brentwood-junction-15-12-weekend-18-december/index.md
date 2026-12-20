@@ -1,28 +1,28 @@
-# A12 southbound between Chelmsford and Brentwood listed as shut until 5am Sunday
+# A12 southbound closure near Chelmsford was due to end at 5am on Sunday
 
-**The London-bound road is being rebuilt. Check the live listing before you drive on Saturday.**
+**The London-bound road was listed as shut from Friday night. Check the live listing before you set off.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Margaretting, Ingatestone, Essex, England. Published: Friday 18 December 2026, 06:20 (UK time). Section: News. Topic: Transport.
 
 ## Key points
 
 - Listed as shut from 9pm on Friday 18 December
-- The official listing gives no diversion route
+- We have not confirmed that it has reopened
 - Closures can change at short notice
 
 ## The story
 
-Drivers heading towards London on the last weekend before Christmas face a closure on the A12 between Chelmsford and Brentwood.
+Drivers heading towards London on the last weekend before Christmas faced a closure on the A12 between Chelmsford and Brentwood.
 
-National Highways data lists the southbound carriageway as shut from junction 15, on the edge of Chelmsford, to junction 12, near Brentwood. The closure is listed from 9pm on Friday 18 December until 5am on Sunday.
+National Highways data listed the southbound carriageway as shut from junction 15, on the edge of Chelmsford, to junction 12, near Brentwood. The closure was listed from 9pm on Friday 18 December until 5am on Sunday.
 
-The reason given is reconstruction or renewal of the road. Traffic is due to be sent along a signed diversion, but the listing does not describe the route.
+The reason given was reconstruction or renewal of the road. Traffic was due to be sent along a signed diversion, but the listing did not describe the route.
 
-## Is it shut on Saturday daytime?
+## Has it reopened?
 
-The listing says yes. National Highways' data, looked at again on Friday morning, showed one full closure running straight through from Friday night to 5am on Sunday.
+The listing said it should. We have not been able to confirm it, so look at National Highways' road closure report before you set off.
 
-An earlier listing had shown Friday's work as overnight only, ending at 5am. Closures can also change at short notice, so look at National Highways' road closure report before you set off.
+National Highways' data, looked at again on Friday morning, showed one full closure running straight through from Friday night to 5am on Sunday. An earlier listing had shown Friday's work as overnight only, ending at 5am.
 
 ## Other A12 works
 
@@ -34,7 +34,7 @@ A northbound lane was also due to close overnight on Friday between junctions 13
 
 Part of this same stretch [shut for almost a day in November](https://theseax.com/story/a12-southbound-closed-margaretting-ingatestone-road-surface-breaking-up/) when the road surface broke up near Margaretting. Anglian Water said a blockage in one of its assets had caused the damage.
 
-The closure listing does not say whether this weekend's work is linked to that.
+The closure listing did not say whether the weekend's work was linked to that.
 
 ## Sources
 

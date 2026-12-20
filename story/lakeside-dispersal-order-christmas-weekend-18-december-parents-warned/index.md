@@ -1,28 +1,28 @@
-# Lakeside dispersal order runs until 1am Sunday as police warn parents
+# Lakeside dispersal order ends after police warning to parents
 
-**Police have extra powers to move people on around Lakeside Shopping Centre this weekend.**
+**Police had extra powers to move people on around Lakeside Shopping Centre until 1am on Sunday.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Lakeside, Essex, England. Published: Friday 18 December 2026, 08:10 (UK time). Updated: Friday 18 December 2026, 08:17. Section: News. Topic: Police.
 
 ## Key points
 
-- It covers the retail park and roads as far as Chafford Hundred station
+- It covered the retail park and roads as far as Chafford Hundred station
 - Extra police and Lakeside security patrols
 - Face coverings not allowed inside the centre
 
 ## The story
 
-A dispersal order is in force around Lakeside Shopping Centre. It began at 12pm on Friday 18 December, as schools broke up for Christmas.
+A dispersal order around Lakeside Shopping Centre has ended. It began at 12pm on Friday 18 December, as schools broke up for Christmas.
 
-It runs until 1am on Sunday 20 December, Essex Police said. It covers the shopping centre, the retail park and nearby roads as far as Chafford Hundred station, as shown on the police map below.
+It was due to run until 1am on Sunday 20 December, Essex Police said. It covered the shopping centre, the retail park and nearby roads as far as Chafford Hundred station, as shown on the police map below.
 
-The order lets officers move on anyone who is harassing, alarming or distressing other people. They can also move on anyone they believe is, or plans to be, involved in anti-social behaviour. Anyone told to leave must not return while the order runs.
+The order let officers move on anyone who was harassing, alarming or distressing other people. They could also move on anyone they believed was, or planned to be, involved in anti-social behaviour. Anyone told to leave could not return while the order ran.
 
 Neighbourhood Inspector Daniel Selby authorised the order. "Our message is a simple one: if you come to Lakeside to behave in an antisocial manner, you will be asked to leave and failure to comply may result in further action," he said.
 
 He said the aim was to keep shoppers safe at one of the busiest times of the year.
 
-There will be extra patrols by police and by Lakeside's own security officers. Police are also due to use live facial recognition cameras at Lakeside on Sunday 20 December.
+Extra patrols were planned by police and by Lakeside's own security officers. Police were also due to use live facial recognition cameras at Lakeside on Sunday 20 December.
 
 ## Face coverings
 
