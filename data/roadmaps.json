@@ -520,6 +520,17 @@
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
  },
+ "chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-20T16:59:23Z",
+  "road": "Three Mile Hill",
+  "sig": "[[\"Three Mile Hill\"], \"Chelmsford\", null]",
+  "src": "/img/maps/chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed.svg",
+  "town": "Chelmsford",
+  "w": 1200
+ },
  "chelmsford-alfie-aldridge-27-missing-appeal-grey-mini": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
