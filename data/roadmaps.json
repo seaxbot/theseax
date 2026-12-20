@@ -2460,6 +2460,17 @@
   "none": "no road named",
   "sig": "[[], \"Shoeburyness\", null]"
  },
+ "shoeburyness-motorbike-thefts-gang-of-five-balaclavas-police-appeal": {
+  "after": 2,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-20T15:58:03Z",
+  "road": "Osprey Close",
+  "sig": "[[\"Osprey Close\", \"Elm Road\", \"Wakering Avenue\", \"Eagle Way\", \"Fraser Close\"], \"Shoeburyness\", null]",
+  "src": "/img/maps/shoeburyness-motorbike-thefts-gang-of-five-balaclavas-police-appeal.svg",
+  "town": "Shoeburyness",
+  "w": 1200
+ },
  "silver-end-daniel-doe-jailed-49-months-drug-supply-braintree": {
   "none": "no road named",
   "sig": "[[], \"Silver End\", null]"
