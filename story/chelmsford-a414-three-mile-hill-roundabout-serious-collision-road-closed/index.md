@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 ## Key points
 
 - Police called: about 3.15pm
-- Avoid the area: road closed for the investigation
+- Closed at 5pm: A414 Greenbury Way near Writtle
 
 ## The story
 
@@ -16,6 +16,8 @@ A road is closed after a serious collision at the roundabout where Three Mile Hi
 Essex Police said officers were called at about 3.15pm on Sunday 20 December. The roundabout is by the church and the Indian Nights restaurant.
 
 The road will stay closed while police deal with the crash and investigate. Officers are advising people to avoid the area.
+
+Google Maps showed the A414 Greenbury Way closed near Writtle at about 5pm.
 
 Police have not yet said how many vehicles were involved or whether anyone was hurt.
 
