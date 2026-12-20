@@ -1,3 +1,6 @@
+# OWNER STORY WATCH (Sun 20 Dec 2026, 20:15): THATCHED HOUSE FIRE, SPORTSMAN LANE, HATFIELD PEVEREL
+Story "hatfield-peverel-thatched-house-fire-sportsman-lane-closed". EVERY RUN until it is over: check Essex County Fire and Rescue Service (website incidents and Facebook) for updates: fire out, damage to the roof, anyone hurt, the cause, road reopened. Add each with its time at the top of the body and keep to what the fire service says.
+
 # DONE 20 Dec 2026 17:55 (owner): HANNAH STEER, 15, CLACTON, FOUND. Both stories updated to "found", appeal details and pictures removed. Never re-add her picture, description or appeal wording, and never post the appeal anywhere again.
 
 # OWNER STORY WATCH (Sun 20 Dec 2026, 16:58, updated 17:25): SERIOUS TWO-VEHICLE CRASH, A414 AT WIDFORD (Widford Church roundabout to Margaretting Road roundabout closed), incident 735 of 20 Dec

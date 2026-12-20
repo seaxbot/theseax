@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "hatfield-peverel-thatched-house-fire-sportsman-lane-closed"
+  ],
+  "name": "Fire service tape",
+  "label": "Picture",
+  "wide": "/img/people/hatfield-peverel-thatched-house-fire-sportsman-lane-closed-wide.jpg",
+  "og": "/img/people/hatfield-peverel-thatched-house-fire-sportsman-lane-closed-og.jpg",
+  "creator": "Essex County Fire and Rescue Service",
+  "provider": "Essex County Fire and Rescue Service",
+  "license": "",
+  "licenseUrl": "",
+  "source": "ECFRS Facebook, 20 Dec 2026",
+  "addedBy": "owner request 20 Dec 2026: picture from ECFRS post",
+  "plainCaption": "Picture: Essex County Fire and Rescue Service"
+ },
+ {
+  "ids": [
    "chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed"
   ],
   "name": "A police car at the scene at night",
