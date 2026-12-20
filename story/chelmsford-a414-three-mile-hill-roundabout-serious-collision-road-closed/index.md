@@ -2,7 +2,7 @@
 
 **The A414 at Widford reopened after being closed for more than six hours following a serious two-vehicle crash. Police appealed for witnesses.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Widford, Chelmsford, Essex, England. Published: Sunday 20 December 2026, 16:58 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Widford, Chelmsford, Essex, England. Published: Sunday 20 December 2026, 16:58 (UK time). Updated: Sunday 20 December 2026. Section: News. Topic: Police.
 
 ## Key points
 
