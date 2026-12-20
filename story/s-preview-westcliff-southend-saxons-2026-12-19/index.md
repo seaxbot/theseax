@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## Key points
 
-- The Saxons scored five tries to Westcliff's three
+- One of Westcliff's two penalties had cut the lead to 19-18
 - Sam Littles kicked the Saxons' first conversion
 - The November meeting finished 24-22 to Westcliff
 
