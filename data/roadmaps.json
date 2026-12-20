@@ -673,6 +673,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "chelmsford-mace-playce-city-centre-soft-play-water-leak-closed": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-20T12:41:48Z",
+  "road": "Springfield Road",
+  "sig": "[[\"Springfield Road\"], \"Springfield\", null]",
+  "src": "/img/maps/chelmsford-mace-playce-city-centre-soft-play-water-leak-closed.svg",
+  "town": "Springfield",
+  "w": 1200
+ },
  "chelmsford-marie-goldman-health-minister-meeting-intensive-recovery-programme": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
