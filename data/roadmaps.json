@@ -2028,6 +2028,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "hatfield-peverel-thatched-house-fire-sportsman-lane-closed": {
+  "none": "no town to search near",
+  "sig": "[[\"Sportsman Lane\"], null, null]"
+ },
  "henry-nowak-killer-vickrum-digwa-loses-supreme-court-bid": {
   "none": "no road named",
   "sig": "[[], \"Chafford Hundred\", null]"
