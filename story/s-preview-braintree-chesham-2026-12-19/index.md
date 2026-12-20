@@ -1,6 +1,6 @@
 # Braintree Town lose 1-0 at Chesham in first game since Pitt left
 
-**A second-half goal from Oliyide settled it. Their next game is an Essex derby on Boxing Day.**
+**A second-half goal from Oliyide settled the National League South football match. The Iron face another away game next, against Essex rivals.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Sunday 20 December 2026, 18:16 (UK time). Section: Sport. Topic: Football.
 
