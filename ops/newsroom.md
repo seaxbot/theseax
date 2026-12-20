@@ -1,3 +1,6 @@
+# OWNER STORY WATCH (Sun 20 Dec 2026, 16:58): SERIOUS CRASH, A414 / THREE MILE HILL ROUNDABOUT, CHELMSFORD
+Story "chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed" (owner BREAKING, lead until 22:00 Sun 20 Dec). EVERY RUN: check Essex Police (Facebook, website via the built-in browser, never WebFetch essex.police.uk) and the road status for updates: road reopened, casualties, a witness or dash cam appeal. Add each update with its time at the top of the body, refresh the headline if the news changes (for example a death or the road reopening), and keep to what police say. Never name anyone involved unless police do.
+
 # OWNER STORY WATCH (Sat 19 Dec 2026, 22:42): MISSING CHELMSFORD MAN BING BUNHAM, 30
 Story "chelmsford-missing-man-bing-bunham-30-pump-lane-police-search" (owner pick, from the Essex Police Chelmsford District Facebook post; pinned top of the front until 12:00 Sun 20 Dec). EVERY RUN: check Essex Police (Facebook, website via the built-in browser, never WebFetch essex.police.uk) for an update. If he is found: update the story at once (headline "found", say he has been found, thank-you line), REMOVE his picture from data/portraits.json and img/people, unpin him, and email the owner. Never speculate about why he is missing or about his health. New details (sightings, clothing) go in with the time.
 
