@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
-Blatella Films, run by Ben and Natalie Scarsbrook, won in the Children and Welfare category at the Big Syn International Film Festival, according to a release published on Wednesday 9 December. Their short fundraising film for The Lightyear Foundation was then shown on the big screens at Piccadilly Circus in London.
+Blatella Films, run by Ben and Natalie Scarsbrook, won in the Children and Welfare category at the Big Syn International Film Festival. The win was announced on Wednesday 9 December. Their short fundraising film for The Lightyear Foundation was then shown on the big screens at Piccadilly Circus in London.
 
 The Lightyear Foundation works to open up science and technology careers to neurodivergent young people, and commissioned the advert to promote that work.
 

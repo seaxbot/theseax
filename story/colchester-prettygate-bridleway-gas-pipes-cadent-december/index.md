@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Pre
 
 ## The story
 
-Cadent will close the bridleway that runs from Prettygate Road to Norman Way in Colchester from Monday 7 December, while its engineers replace more than 950 metres of gas pipes laid in the 1950s. The gas network company says its permits for the work run until Monday 4 January 2027.
+Cadent will close the bridleway that runs from Prettygate Road to Norman Way in Colchester from Monday 7 December. Its engineers are replacing more than 950 metres of gas pipes laid in the 1950s. The gas network company says its permits for the work run until Monday 4 January 2027.
 
 Cadent said the path will stay closed for the whole job to keep engineers and the public safe, and that it planned the work with Essex County Council to keep disruption down. Gas stays on throughout.
 

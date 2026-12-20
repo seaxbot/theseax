@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 Construction of a new link road between Springwood Drive and Panfield Lane in Braintree is now under way, Braintree District Council said on Friday 27 November. The council said the start followed its work with developers to unlock the scheme.
 
-Around 1,400 homes are being built on land west of Panfield Lane by Mersea Homes, Grange Marsh Properties and Dandara. Their original planning agreements said the road had to be in place before the 50th home on each site was occupied. In February the council said delivery had stalled for a number of years because the developers could not agree when it would be built.
+Around 1,400 homes are being built on land west of Panfield Lane by Mersea Homes, Grange Marsh Properties and Dandara. Their original planning agreements said the road had to be in place before the 50th home on each site was occupied. In February the council said delivery had stalled for years because the developers could not agree when it would be built.
 
 Braintree District Council's planning committee approved a revised agreement on Tuesday 17 February. Mersea Homes and Grange Marsh, which are responsible for building the road, were given a new deadline. They must finish it before more than 50 homes are occupied on their site, or within 12 months of the deal being signed, whichever comes first. Dandara's tie to the road was removed.
 

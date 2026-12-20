@@ -11,7 +11,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Gra
 
 ## The story
 
-c2c trains were cancelled and delayed on every route on the afternoon of Friday 27 November, after a fire on property next to the railway at Grays forced trains to slow down on all lines.
+c2c trains were cancelled and delayed on every route on the afternoon of Friday 27 November. A fire on property next to the railway at Grays had forced trains to slow down.
 
 By 4.08pm c2c said all lines had reopened, but warned trains could still be cancelled or changed while services recover. It said disruption was expected to last until about 6pm. The operator has not said what caught fire. The line's troubles follow [an extra £2m reliability plan](https://theseax.com/story/c2c-gbr-anglia-2m-reliability-plan-december-works/) announced on Thursday.
 

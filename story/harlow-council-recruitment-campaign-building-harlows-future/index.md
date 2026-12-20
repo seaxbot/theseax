@@ -12,11 +12,11 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Har
 
 ## The story
 
-Harlow Council launched a recruitment campaign on Wednesday 9 December called 'Play your part in Building Harlow's Future'. It is aimed at residents who may never have thought about working in local government, whether they want a first job, a change of career or a role that uses years of professional experience.
+Harlow Council launched a recruitment campaign on Wednesday 9 December called 'Play your part in Building Harlow's Future'. It is aimed at residents who may never have thought about working in local government. They might want a first job, a change of career or a role that uses years of experience.
 
-Hundreds of Harlow people already work for the council, which runs more than 100 services. Its staff look after the parks, repair council homes and put on major events, while accountants, lawyers and other professionals turn plans into projects. Councillor Dan Swords, the council's executive leader, said the town needed 'all sorts of people with all sorts of skills' as it rebuilds the town centre, delivers new council homes and renews neighbourhoods.
+Hundreds of Harlow people already work for the council, which runs more than 100 services. Its staff look after the parks, repair council homes and put on major events. Accountants, lawyers and other professionals turn plans into projects. Councillor Dan Swords, the council's executive leader, said the town needed 'all sorts of people with all sorts of skills' as it rebuilds. That means a new town centre, new council homes and renewed neighbourhoods.
 
-Councillor Swords said the campaign was only the start. The council plans to launch an apprenticeship programme for local residents soon, along with work experience placements. He said the council wanted people from every part of Harlow to have the chance of a career there, and wanted its workforce to reflect the town it serves.
+Councillor Swords said the campaign was only the start. The council plans to launch an apprenticeship programme for local residents soon, along with work experience placements. He said the council wanted people from every part of Harlow to have the chance of a career there. Its workforce should reflect the town it serves, he said.
 
 ## Sources
 

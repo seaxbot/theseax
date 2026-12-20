@@ -20,7 +20,7 @@ Across Essex, the estimate has climbed from 72 in 2021 to 157 in 2026.
 
 ## The prime minister's promise
 
-Andy Burnham pledged to offer every rough sleeper in England a route off the streets by Christmas. Last week he said it had been done. "We've delivered on the promise," he said, the Big Issue reported.
+Andy Burnham pledged to offer every rough sleeper in England a route off the streets by Christmas. The Big Issue reported on 17 December that he now says it has been done. "We've delivered on the promise," he said.
 
 That cannot be checked yet. Figures published so far only run to the end of October, when 3,276 people had been offered support. The rest are due in January.
 

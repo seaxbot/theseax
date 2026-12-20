@@ -16,7 +16,7 @@ Epping Forest District Council has received three consultations on proposals to 
 
 He said buying or renting such homes is a matter for the Home Office and its contractors. Councils have no general power to stop it. But officers assess each proposal, looking at the property, its location, community safety and the effect on local services. Where they have concerns they object with evidence, working closely with Essex Police, who have often backed the council's view.
 
-The council says those objections have already led the Home Office's contractor to withdraw a number of properties from consideration. Cllr Sunger said the council cannot dictate the Home Office's decisions but will keep challenging proposals it thinks unsuitable. The statement follows Harlow Council's recent move to oppose similar proposals in its own area.
+The council says those objections have already led the Home Office's contractor to withdraw some properties from consideration. Cllr Sunger said the council cannot dictate the Home Office's decisions but will keep challenging proposals it thinks unsuitable. The statement follows Harlow Council's recent move to oppose similar proposals in its own area.
 
 ## Sources
 

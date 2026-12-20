@@ -11,7 +11,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bil
 
 ## The story
 
-Every classified A and B road into Billericay is rated at medium to high risk of being cut off by river flooding, according to Ordnance Survey analysis seen by BBC Essex. Haverhill, Huntingdon, Melton Mowbray and Whitstable are the other largest places in England on the list. The BBC notes that a "high" rating can apply where the yearly risk is about 1%.
+Every A and B road into Billericay is rated at medium to high risk of being cut off by river flooding. The finding comes from Ordnance Survey analysis seen by BBC Essex. Haverhill, Huntingdon, Melton Mowbray and Whitstable are the other largest places in England on the list. The BBC notes that a "high" rating can apply where the yearly risk is about 1%.
 
 Alex Brown, of Remus Horse Sanctuary near Buttsbury Wash on the B1007, told the BBC that flooding is a worry every winter. Staff sometimes cannot get to work, vets cannot get in for critical procedures and horse treatments have been postponed. Nicole Gibson, who lives nearby, said she is regularly cut off from the town between November and February. She had a second drive built and believes the river should be dredged more often.
 

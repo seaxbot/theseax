@@ -1,6 +1,6 @@
 # Latton Priory inquiry to decide fate of 1,340 homes near Harlow
 
-**Land promoters are appealing after Epping Forest District Council refused the scheme on Harlow's border. A planning inspector hears the case from 1 December.**
+**Land promoters are appealing after Epping Forest District Council refused the scheme on Harlow's border. A planning inspector will decide.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Latton Priory, Essex, England. Published: Monday 30 November 2026, 09:08 (UK time). Section: News. Topic: Property.
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Har
 
 ## The story
 
-A three-day public inquiry into plans for Latton Priory, a new neighbourhood on the border of Harlow and Epping Forest district, opens on Tuesday 1 December at Epping Forest District Council's offices in Epping. Your Harlow reported that the hearing is due to run until Thursday 3 December.
+A public inquiry into plans for a new neighbourhood at Latton Priory, on the border of Harlow and Epping Forest district, was listed to open on Tuesday 1 December. The venue was Epping Forest District Council's offices in Epping. Your Harlow reported that the hearing was due to run until Thursday 3 December.
 
 The land promoters Hallam Land Management and Commercial Estates Group (CEG) want outline permission for up to 1,340 homes. Their plans also include a secondary school, a primary school with a nursery, and a local centre. Playing fields, green spaces, new roads, cycle and walking routes, and homes with care and support are part of the scheme too.
 

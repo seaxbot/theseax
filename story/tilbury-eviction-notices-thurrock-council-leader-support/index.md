@@ -12,11 +12,11 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Til
 
 ## The story
 
-Families living in Tilbury homes once owned by Thurrock Council have been served eviction notices by the private landlord that bought the properties, the council said on Monday 7 December.
+Families in Tilbury homes once owned by Thurrock Council have been served eviction notices. The council said on Monday 7 December that they came from the private landlord that bought the properties.
 
-Thurrock Council leader Richard Bingley said he was appalled to hear of the notices, which he said had caused fear and uncertainty in the run-up to Christmas. He confirmed the council sold the homes to a private owner in 2024 and said he had asked officers to gather all the facts so councillors can consider their next steps.
+Thurrock Council leader Richard Bingley said he was appalled to hear of the notices, which he said had caused fear and uncertainty in the run-up to Christmas. He confirmed the council sold the homes to a private owner in 2024. Officers have been asked to gather all the facts so councillors can consider their next steps.
 
-Mr Bingley said the council would do everything it could to support the families. Thurrock Nub News first reported the notices, describing the homes as part of an award-winning development whose tenants believed they had found long-term homes.
+Mr Bingley said the council would do everything it could to support the families. Thurrock Nub News first reported the notices. It described the homes as part of an award-winning development. Tenants there believed they had found long-term homes.
 
 The council has not said how many households are affected, when the notices take effect or what support it can offer. Thurrock Council sold many assets after it effectively went bust in 2022. Tenants worried about losing their home can contact the council's housing options team or a charity such as Shelter for advice.
 

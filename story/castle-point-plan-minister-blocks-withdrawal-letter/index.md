@@ -13,7 +13,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ben
 
 ## The story
 
-Castle Point Borough Council said on Friday 11 December that a report setting out three options for the Castle Point Plan is ready for a special council meeting on Monday 14 December. One of the three is recommended by officers.
+Castle Point Borough Council published a report on Friday 11 December setting out three options for the Castle Point Plan. It was written for a special council meeting on Monday 14 December. One of the three is recommended by officers.
 
 The plan offers 6,196 homes over 17 years and allocates no Green Belt land. The government's standard method asks for 11,662 homes in the borough over the same period. After hearings in September 2026, the planning inspectors said the plan was unsound unless more sites were found in the Green Belt. The council told them about its flood risk, roads, landscape and heritage limits.
 
