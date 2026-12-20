@@ -610,21 +610,6 @@
  },
  {
   "ids": [
-   "clacton-hannah-steer-15-missing-since-24-november-police-appeal"
-  ],
-  "name": "Hannah Steer",
-  "label": "Picture",
-  "wide": "/img/people/clacton-hannah-steer-15-missing-since-24-november-police-appeal-v2-wide.jpg",
-  "og": "/img/people/clacton-hannah-steer-15-missing-since-24-november-police-appeal-v2-og.jpg",
-  "creator": "Essex Police",
-  "provider": "Essex Police",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
-  "addedBy": "owner 18 Dec 2026 12:59: Essex Police Tendring District Facebook appeal picture. Remove when she is found."
- },
- {
-  "ids": [
    "witham-lodge-farm-primary-school-section-106-revived"
   ],
   "name": "Picture supplied by Essex County Council",
@@ -3923,19 +3908,6 @@
   "licenseUrl": "",
   "source": "https://www.facebook.com/EPChelmsford",
   "addedBy": "owner, 21 Nov 2026 (Essex Police Chelmsford District Facebook missing person appeal; owner supplied screenshots; remove it once he is found)"
- },
- {
-  "match": "^(?!.*\\b([Ff]ound|[Ll]ocated|[Tt]raced)\\b).*\\bHannah Steer\\b",
-  "name": "Hannah Steer, 15, missing from Clacton since Sunday night",
-  "label": "Picture",
-  "wide": "/img/people/hannah-steer-wide.jpg",
-  "og": "/img/people/hannah-steer-og.jpg",
-  "creator": "Essex Police",
-  "provider": "Essex Police",
-  "license": "",
-  "licenseUrl": "",
-  "source": "https://www.facebook.com/EssexPoliceUK",
-  "addedBy": "owner, 16 Nov 2026 (Essex Police Facebook missing person appeal; owner approved the picture; remove it once she is found)"
  },
  {
   "ids": [
