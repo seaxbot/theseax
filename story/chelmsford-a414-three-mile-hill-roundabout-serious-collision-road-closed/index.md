@@ -1,6 +1,6 @@
-# Chelmsford: A414 shut at Widford after serious two-vehicle crash
+# A414 reopened at Widford after more than six hours following crash
 
-**Police are appealing for witnesses and dash cam footage. The road is closed between Widford and the Margaretting Road roundabout.**
+**The A414 at Widford reopened after being closed for more than six hours following a serious two-vehicle crash. Police appealed for witnesses.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Widford, Chelmsford, Essex, England. Published: Sunday 20 December 2026, 16:58 (UK time). Section: News. Topic: Police.
 
@@ -11,13 +11,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wid
 
 ## The story
 
-UPDATE 5.25pm: Police have appealed for witnesses after a serious crash between two vehicles on the A414 in Chelmsford.
+The A414 at Widford reopened after being closed for more than six hours following a serious two-vehicle crash. Essex Police appealed for witnesses after the collision.
 
 Essex Police said the vehicles collided near the roundabout by Widford Church at about 3.10pm on Sunday 20 December. The roundabout is where Three Mile Hill meets the A414.
 
-The A414 is closed between that roundabout and the roundabout at Margaretting Road, and police expect it to stay shut for some time while they investigate. Drivers are asked to plan their journeys and avoid the area.
+The road had been closed between the roundabout by Widford Church and the roundabout at Margaretting Road while emergency services dealt with the incident and police investigated.
 
-Police have not said whether anyone was hurt.
+Police had not said whether anyone was hurt.
 
 ## Can you help?
 
@@ -25,7 +25,7 @@ Officers want to hear from anyone who saw the crash or the moments before it, or
 
 You can report online at essex.police.uk or use the force's Live Chat, which runs 24 hours a day. To stay anonymous, contact the independent charity Crimestoppers on 0800 555 111 or through its website.
 
-The Seax will update this story when more is known.
+Police appealed for anyone who saw the collision, or who has CCTV, dash cam or other footage, to come forward. Quote incident 735 of 20 December.
 
 ## Sources
 
