@@ -1,24 +1,27 @@
-# Westcliff and Southend Saxons meet again in rugby derby
+# Southend Saxons come back to win rugby derby 29-25 at Westcliff
 
-**Westcliff won by two points when the Southend rivals met three weeks ago. Now they have home advantage.**
+**The visitors scored the last two tries to win it, three weeks after losing to the same side at home.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Friday 18 December 2026, 18:24 (UK time). Section: Sport. Topic: Rugby.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Sunday 20 December 2026, 18:16 (UK time). Section: Sport. Topic: Rugby.
 
 ## Key points
 
-- It is Westcliff's last listed match before 9 January
-- HUEL Tring away is next for them
+- The Saxons scored five tries to Westcliff's three
+- Sam Littles kicked the Saxons' first conversion
+- The November meeting finished 24-22 to Westcliff
 
 ## The story
 
-Westcliff host Southend Saxons on Saturday 19 December, with kick-off listed as 2pm on Westcliff's website. Both clubs play in rugby union's Regional 1 South East.
+Southend Saxons beat Westcliff in Regional 1 South East on Saturday 19 December. The Saxons say the win puts them within touching distance of the play-offs, although they have not moved up the table.
 
-The reverse fixture on 28 November finished 24-22 to Westcliff. They have won both games since, 42-36 at home to Old Colfeians and 18-14 at Sidcup. The Saxons' own report on the first derby blamed penalties and yellow cards for their defeat.
+Westcliff led 15-12 at half-time. The Saxons went in front at 19-15 with a converted try, but a penalty and a converted try made it 25-19 to the hosts. Two more Saxons tries followed, both unconverted. The first earned a bonus point and the second won the match. The club's report says the Saxons' tries came from mauls and lineouts.
+
+Both clubs now have three weeks off. On 9 January the Saxons host second-placed North Walsham and Westcliff go to HUEL Tring.
 
 ## Sources
 
-- [Westcliff RFC](https://www.westcliffrfc.co.uk/our-teams/mens/1st-xv/)
-- [Gateway 97.8: local sport fixtures](https://www.gateway978.com/news/local/local-sport/local-sport-fixtures-19th-december-3)
+- [Southend Rugby Club](https://www.southendrugby.com/saxons-tabs/match-reports)
+- [Westcliff RFC: results and fixtures](https://www.westcliffrfc.co.uk/our-teams/mens/1st-xv/)
 
 ---
 Story page: https://theseax.com/story/s-preview-westcliff-southend-saxons-2026-12-19/
