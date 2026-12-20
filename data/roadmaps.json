@@ -521,12 +521,12 @@
   "sig": "[[], \"Southend\", null]"
  },
  "chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed": {
-  "after": 0,
+  "after": 1,
   "h": 750,
   "kicker": "Where it happened",
-  "made": "2026-12-20T17:00:01Z",
+  "made": "2026-12-20T17:26:23Z",
   "road": "Three Mile Hill",
-  "sig": "[[\"Three Mile Hill\"], \"Chelmsford\", null]",
+  "sig": "[[\"Margaretting Road\", \"Three Mile Hill\"], \"Chelmsford\", null]",
   "src": "/img/maps/chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed.svg",
   "town": "Chelmsford",
   "w": 1200
