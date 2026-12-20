@@ -1,25 +1,29 @@
-# Chelmsford: road closed after serious crash at A414 Three Mile Hill roundabout
+# Chelmsford: A414 shut at Widford after serious two-vehicle crash
 
-**Police were called at about 3.15pm on Sunday and are asking drivers to avoid the area while officers investigate.**
+**Police are appealing for witnesses and dash cam footage. The road is closed between Widford and the Margaretting Road roundabout.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Sunday 20 December 2026, 16:58 (UK time). Section: News. Topic: Breaking.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Widford, Chelmsford, Essex, England. Published: Sunday 20 December 2026, 16:58 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- Police called: about 3.15pm
-- Closed at 5pm: A414 Greenbury Way near Writtle
+- Incident: 735 of 20 December
+- Anonymous: Crimestoppers on 0800 555 111
 
 ## The story
 
-A road is closed after a serious collision at the roundabout where Three Mile Hill meets the A414 near Chelmsford.
+UPDATE 5.25pm: Police have appealed for witnesses after a serious crash between two vehicles on the A414 in Chelmsford.
 
-Essex Police said officers were called at about 3.15pm on Sunday 20 December. The roundabout is by the church and the Indian Nights restaurant.
+Essex Police said the vehicles collided near the roundabout by Widford Church at about 3.10pm on Sunday 20 December. The roundabout is where Three Mile Hill meets the A414.
 
-The road will stay closed while police deal with the crash and investigate. Officers are advising people to avoid the area.
+The A414 is closed between that roundabout and the roundabout at Margaretting Road, and police expect it to stay shut for some time while they investigate. Drivers are asked to plan their journeys and avoid the area.
 
-Google Maps showed the A414 Greenbury Way closed near Writtle at about 5pm.
+Police have not said whether anyone was hurt.
 
-Police have not yet said how many vehicles were involved or whether anyone was hurt.
+## Can you help?
+
+Officers want to hear from anyone who saw the crash or the moments before it, or who has CCTV, dash cam or other footage. Quote incident 735 of 20 December.
+
+You can report online at essex.police.uk or use the force's Live Chat, which runs 24 hours a day. To stay anonymous, contact the independent charity Crimestoppers on 0800 555 111 or through its website.
 
 The Seax will update this story when more is known.
 
