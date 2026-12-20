@@ -1,3 +1,5 @@
+# DONE 20 Dec 2026 17:55 (owner): HANNAH STEER, 15, CLACTON, HAS BEEN FOUND. Never post her appeal or her "found" story in any group. Dean Ersser still needs a check before posting.
+
 # USAGE RULE (owner, 18 Dec 2026: "make a more lean use of usage tokens"). Do NOT open data/fb-group-log.json or data/fb-groups.json with the Read tool: they are large. Query them with short python3 one-liners instead (for example: today's post count; posts in the last 20 hours for a group; the 30 biggest eligible groups for an area, with key, id, members and rules only). The log keeps the last 4 days; older posts are in data/fb-group-log-archive.json (never needed for posting). Read this file once per run, then work from it.
 
 # OWNER PUSH (Sat 19 Dec 2026, 22:45, SAT 19 TO MON 21 DEC): LITTLE DONKEY / ERIC BOSWELL / BOSWELLS DRIVE, TOP PRIORITY ABOVE EVERY OTHER PUSH. Owner: "This one will fly on Facebook groups so push it hard". Story "chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song": https://theseax.com/story/chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song/
