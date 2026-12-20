@@ -1,28 +1,26 @@
-# Thurrock drivers face overnight Dartford tunnel shutdowns this weekend
+# Thurrock drivers face one last Dartford tunnel closure before Christmas
 
-**One tunnel at a time closes each night until Sunday. Then the work stops for Christmas and New Year.**
+**The east tunnel shuts on Sunday night. Tall lorries will have to go round the M25.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Dartford Crossing, Thurrock, Essex, England. Published: Thursday 17 December 2026, 18:05 (UK time). Section: News. Topic: Transport.
 
 ## Key points
 
-- West tunnel shut from 9pm to 5.30am on Thursday and Friday nights
-- East tunnel closure on Sunday sends taller vehicles round the M25
+- Closure hours: 10.30pm to 5.30am
+- Southbound traffic on the bridge is not affected
 - No planned overnight closures from 21 December until 4 January
 
 ## The story
 
-Drivers heading north from Kent into Essex face overnight tunnel closures at the Dartford Crossing until early on Monday 21 December, National Highways says.
+Drivers heading north from Kent into Essex face one more overnight tunnel closure at the Dartford Crossing before Christmas.
 
-The west tunnel has been shut each night this week from 9pm to 5.30am for maintenance and renewal work. That pattern carries on through the nights of Thursday and Friday.
-
-On Saturday night the west tunnel closes again, from 10pm until 5.30am, for routine maintenance and inspections. On Sunday night it is the east tunnel's turn, from 10.30pm until 5.30am on Monday.
+The east tunnel is due to shut from 10.30pm on Sunday 20 December until 5.30am on Monday, National Highways says. It follows a week of night closures in the west tunnel for maintenance and renewal work.
 
 ## Diversions
 
-Only one tunnel closes at a time, so northbound traffic keeps moving through whichever bore is open. When the west tunnel is shut, drivers are sent through the east tunnel.
+Only one tunnel closes at a time, so northbound traffic can still use the other one. But Sunday night is harder for lorries and other tall vehicles.
 
-Sunday night is harder for lorries and other tall vehicles. National Highways says vehicles under 4.8 metres, or 15 feet 9 inches, will use the west tunnel. Anything between 4.8 and 5 metres high must go the long way round, on the M25 clockwise.
+National Highways says vehicles under 4.8 metres, or 15 feet 9 inches, will use the west tunnel. Anything between 4.8 and 5 metres high must go the long way round, on the M25 clockwise.
 
 Southbound traffic crosses the Thames on the QEII Bridge, which is not part of this programme of closures.
 
