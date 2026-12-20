@@ -843,9 +843,10 @@
     "little thurrock",
     "grays"
    ],
-   "status": "on",
+   "status": "off",
    "perWeek": 3,
-   "approval": "instant"
+   "approval": "instant",
+   "note": "OFF 20 Dec 2026 (16:02 run): Your content shows 1 Seax post Removed (the Christmas services guide of 17 Dec 09:21), so switched off under the removal rule. Later Seax posts stayed up (50+ published), so the owner may switch it back on."
   },
   {
    "id": "1650013182202197",
