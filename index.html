@@ -5985,7 +5985,7 @@ function renderToday(){
     const tn = (w.tonight && Number.isFinite(+w.tonight.lo)) ? w.tonight : (tmrw && Number.isFinite(+tmrw.lo) ? {lo: Math.min(tmrw.lo, Number.isFinite(+w.now.temp) ? +w.now.temp : tmrw.lo), icon: tmrw.icon, desc: tmrw.desc} : null);
     if(tn && ukHour < 23) parts.push(`<!--opt--><span class="wk">Tonight</span>${ico(tn.icon, true, tn.lo, isWindy(today), tn.desc)}low&nbsp;<b>${esc(tn.lo)}°C</b>`);
     if(tmrw) parts.push(`<span class="wk">Tomorrow</span>${ico(tmrw.icon, false, tmrw.hi, isWindy(tmrw), tmrw.desc)}<b>${esc(tmrw.hi)}°C</b>${rain(tmrw)}`);
-    const dayName = d => esc(new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Europe/London"}).format(new Date(d.date + "T12:00:00Z")));
+    const dayName = d => { const md = String(d.date || "").slice(5); if(md === "12-24") return "Xmas Eve"; if(md === "12-25") return "Xmas Day"; if(md === "12-26") return "Boxing Day"; return esc(new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Europe/London"}).format(new Date(d.date + "T12:00:00Z"))); };
     /* five days in all (owner's choice, Nov 2026): now, tomorrow and the three days after */
     for(let n = 2; n <= 4; n++){
       const dn = days.find(d => d.date === ukDate(new Date(now.getTime()+n*864e5)));
