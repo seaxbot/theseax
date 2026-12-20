@@ -26,7 +26,7 @@ She said she had called a meeting with all the organisations involved to underst
 
 NHS England figures published on Thursday show Mid and South Essex NHS Foundation Trust, which runs Broomfield, Basildon and Southend hospitals, had 648 ambulance handovers that took more than an hour in the week to 13 December.
 
-That was more than any other hospital trust in England. It was 46% of the trust's handovers where the time was recorded, against 12% across England. Only two trusts in England had a higher share.
+That was more than any other hospital trust in England. It was 46% of the trust's handovers where the time was recorded, against 12% across England. Among trusts with more than 200 ambulance arrivals that week, only two had a higher share.
 
 The share has risen for three weeks in a row, from 34% in the week to 29 November and 40% in the week to 6 December.
 
