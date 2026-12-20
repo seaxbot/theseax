@@ -1,6 +1,3 @@
-{"at":"2026-12-02T17:21:44Z","stage":"started"}
-{"at":"2026-12-02T17:22:26Z","stage":"inbox","unhandled":24}
-{"at": "2026-12-02T17:28:03Z", "stage": "done", "handled": 7, "stories": [], "events": 0, "flags": 4, "left": 17}
 {"at":"2026-12-02T20:21:57Z","stage":"started"}
 {"at":"2026-12-02T20:22:21Z","stage":"inbox","unhandled":21}
 {"at": "2026-12-02T20:27:57Z", "stage": "done", "handled": 5, "stories": [], "events": 0, "flags": 2, "left": 17, "error": "web fetch tool blocked, permission not answered"}
@@ -199,3 +196,5 @@
 {"at":"2026-12-20T09:21:00Z","stage":"inbox","unhandled":3}
 {"at": "2026-12-20T09:22:48Z", "stage": "done", "handled": 3, "stories": ["greater-anglia-shenfield-london-line-shut-christmas-new-year-2026"], "events": 0, "flags": 0, "left": 0}
 {"at":"2026-12-20T17:20:56Z","stage":"started"}
+{"at":"2026-12-20T17:21:11Z","stage":"inbox","unhandled":2}
+{"at": "2026-12-20T17:26:54Z", "stage": "done", "handled": 2, "stories": [], "events": 0, "flags": 0, "left": 0}
