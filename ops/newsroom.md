@@ -1,4 +1,4 @@
-# OWNER STORY WATCH (Sun 20 Dec 2026, 16:58): SERIOUS CRASH, A414 / THREE MILE HILL ROUNDABOUT, CHELMSFORD
+# OWNER STORY WATCH (Sun 20 Dec 2026, 16:58, updated 17:25): SERIOUS TWO-VEHICLE CRASH, A414 AT WIDFORD (Widford Church roundabout to Margaretting Road roundabout closed), incident 735 of 20 Dec
 Story "chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed" (owner BREAKING, lead until 22:00 Sun 20 Dec). EVERY RUN: check Essex Police (Facebook, website via the built-in browser, never WebFetch essex.police.uk) and the road status for updates: road reopened, casualties, a witness or dash cam appeal. Add each update with its time at the top of the body, refresh the headline if the news changes (for example a death or the road reopening), and keep to what police say. Never name anyone involved unless police do.
 
 # OWNER STORY WATCH (Sat 19 Dec 2026, 22:42): MISSING CHELMSFORD MAN BING BUNHAM, 30
