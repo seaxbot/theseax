@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "chelmsford-marie-goldman-meeting-broomfield-ambulance-handover-delays"
+  ],
+  "name": "An ambulance with its blue lights on beside a clock",
+  "label": "Picture",
+  "wide": "/img/people/chelmsford-marie-goldman-meeting-broomfield-ambulance-handover-delays-wide.jpg",
+  "og": "/img/people/chelmsford-marie-goldman-meeting-broomfield-ambulance-handover-delays-og.jpg",
+  "creator": "owner",
+  "provider": "owner",
+  "license": "",
+  "licenseUrl": "",
+  "source": "owner supplied illustration 20 Dec 2026",
+  "addedBy": "owner request 20 Dec 2026: illustration for the handover story, no caption",
+  "noCaption": true
+ },
+ {
+  "ids": [
    "southend-local-plan-last-day-comment-5pm-21-december-preview"
   ],
   "name": "Southend Pier and seafront",
@@ -5914,8 +5930,7 @@
  {
   "ids": [
    "broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis",
-   "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride",
-   "chelmsford-marie-goldman-meeting-broomfield-ambulance-handover-delays"
+   "broomfield-hospital-no-plans-more-car-parking-scrutiny-park-and-ride"
   ],
   "name": "The entrance to Broomfield Hospital, Chelmsford",
   "label": "Picture",
