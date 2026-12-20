@@ -1,25 +1,26 @@
-# Hatfield Peverel: firefighters tackle blaze at thatched house
+# Hatfield Peverel fire out as firefighters save thatched roof
 
-**The fire started in an upstairs bedroom. Sportsman Lane is closed and crews expect to be there for some time.**
+**The fire is out and the thatched roof has been saved, although the first floor of the house was damaged.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Sunday 20 December 2026, 20:15 (UK time). Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Hatfield Peverel, Essex, England. Published: Sunday 20 December 2026, 20:15 (UK time). Updated: Sunday 20 December 2026, 20:50. Section: News. Topic: Fire.
 
 ## Key points
 
-- Crews called: 6.40pm
-- Avoid: Sportsman Lane, closed
+- Fire out; thatched roof saved
+- Fire damage to the first floor
+- Cause investigation due on Monday 21 December
 
 ## The story
 
-Firefighters are tackling a fire at a thatched house in Hatfield Peverel.
+Firefighters have put out a fire at a thatched house in Hatfield Peverel.
 
-Essex County Fire and Rescue Service said crews were called at 6.40pm on Sunday 20 December. They arrived to find a fire spreading quickly in an upstairs bedroom.
+Update, 8.50pm: Essex County Fire and Rescue Service said the fire is now out. There is fire damage to the first floor of the house, but the thatched roof has been saved.
 
-Firefighters are working from inside the house to put out the fire and stop it reaching the thatched roof.
+Crews are expected to remain at the scene for about another hour. An investigation into the cause of the fire will take place on Monday 21 December.
 
-Sportsman Lane is closed. The fire service has asked people to avoid the area, as crews expect to be at the scene for some time.
+Sportsman Lane was closed while crews worked at the scene. The fire service has not confirmed that the road has reopened.
 
-The fire service has not said whether anyone was hurt. The Seax will update this story when more is known.
+The fire service has not said whether anyone was hurt.
 
 ## Sources
 
