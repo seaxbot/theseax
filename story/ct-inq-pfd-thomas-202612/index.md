@@ -36,10 +36,25 @@ The report went to the chief executive of Mid and South Essex NHS Foundation Tru
 
 Trusts must reply to a report like this within 56 days. The Courts and Tribunals Judiciary published the report on Wednesday 16 December, with a link to the trust's reply. The Seax has not yet been able to read that reply.
 
+## The trust's response
+
+Mid and South Essex NHS Foundation Trust has replied to the coroner in a response dated 1 December 2026, signed by its Group Chief Executive.
+
+The trust says there is no technology that automatically alerts staff when a patient's oxygen is interrupted. Instead, nurses assess each patient's risk every day. Higher-risk patients can be moved to a monitored bay, where one member of staff covers four patients. The nurse in charge can increase how often a patient is observed on the CareFlow Vitals system.
+
+The trust says staff have had micro-teaching and that ongoing audits are planned. Daily checks of oxygen and suction ports are being introduced, with daily safety huddles.
+
+On records, the ward manager has issued documentation prompt cards and reminders. The trust also checks documentation through its Ward Accreditation programme, which rates wards bronze, silver or gold.
+
+On the fall, the trust says a post-fall assessment was carried out in line with NICE Quality Standard 86. A review of this year's moderate, severe or fatal falls found no lapses in completing the falls risk bundle.
+
+The trust is also developing a new single digital patient record, called NOVA. It is due to go live in June 2027.
+
 ## Sources
 
 - [Courts and Tribunals Judiciary](https://www.judiciary.uk/prevention-of-future-death-reports/ralton-thomas-prevention-of-future-deaths-report/)
 - [Courts and Tribunals Judiciary (report PDF)](https://www.judiciary.uk/wp-content/uploads/2026/12/Ralton-Thomas-Prevention-of-Future-Deaths-Report-2026-0501.pdf)
+- [Mid and South Essex NHS trust response (PDF)](https://www.judiciary.uk/wp-content/uploads/2026/12/2026-0501-Response-from-Mid-and-South-Essex-NHS-Foundation-Trust.pdf)
 
 ---
 Story page: https://theseax.com/story/ct-inq-pfd-thomas-202612/
