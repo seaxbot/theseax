@@ -1,35 +1,31 @@
-# Chelmsford: A414 at Widford closed for hours after serious two-vehicle crash
+# Chelmsford: woman in her 60s dies after A414 Widford collision
 
-**Police are still appealing for witnesses and dash cam footage of the crash near Widford Church on Sunday afternoon.**
+**A woman in her 60s died after a two-vehicle collision on the A414 at Widford on Sunday. Police want footage and quote incident 735.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Widford, Chelmsford, Essex, England. Published: Sunday 20 December 2026, 16:58 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Widford, Chelmsford, Essex, England. Published: Monday 21 December 2026, 10:03 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- Incident: 735 of 20 December
-- Anonymous: Crimestoppers on 0800 555 111
+- Mini driver died at the scene, police say
+- Anonymous reports: Crimestoppers on 0800 555 111
 
 ## The story
 
-The A414 at Widford in Chelmsford was closed for many hours on Sunday after a serious crash between two vehicles.
+A woman in her 60s has died after a collision on the A414 near the Widford roundabout in Chelmsford on Sunday afternoon, Essex Police have confirmed.
 
-Essex Police said the vehicles collided near the roundabout by Widford Church, where Three Mile Hill meets the A414, at about 3.10pm on Sunday 20 December.
+A white Mini Cooper and a black Nissan Navara collided at about 3.10pm on Sunday 20 December. The driver of the Mini died at the scene. Specially trained officers are supporting her family.
 
-The road was shut between that roundabout and the roundabout at Margaretting Road while officers investigated.
+The road was closed between the Widford roundabout and the Margaretting Road roundabout until shortly before 10.30pm while officers investigated.
 
-Police have not said whether anyone was hurt.
+## What police want
 
-## Can you help?
+Police ask people not to speculate about how the collision happened. Anyone with information, CCTV, dash cam or other footage should get in touch, quoting incident 735 of 20 December.
 
-Officers want to hear from anyone who saw the crash or the moments before it, or who has CCTV, dash cam or other footage. Quote incident 735 of 20 December.
-
-You can report online at essex.police.uk or use the force's Live Chat, which runs 24 hours a day. To stay anonymous, contact the independent charity Crimestoppers on 0800 555 111 or through its website.
-
-The Seax will update this story when more is known.
+Reports can be made on the force website or through its Live Chat service, which is open 24 hours a day, seven days a week. Anonymous reports can be made to Crimestoppers on 0800 555 111.
 
 ## Sources
 
-- [Essex Police - Chelmsford District, Facebook](https://www.essex.police.uk/)
+- [Essex Police, Chelmsford District statement](https://www.essex.police.uk/)
 
 ---
 Story page: https://theseax.com/story/chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed/
