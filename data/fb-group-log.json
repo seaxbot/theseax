@@ -5170,6 +5170,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Naze, Holland Haven and Martello car parks 8am to 4pm Christmas Day and New Year's Day, other gated car parks shut (xmas-services.json); none pending; composer The Seax; owner's illustration; keep ask; #tendring; legal check x3; live at once"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "christmas-services",
+   "t": 1797841387000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Farleigh Hospice real tree collections, register by 4pm Tue 5 Jan, collected 8 to 11 Jan (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #braintree; legal check x3; submitted to admins"
   }
  ],
  "joins": [
