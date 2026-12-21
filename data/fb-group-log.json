@@ -5242,6 +5242,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: no c2c trains 25 and 26 Dec, Saturday-level 28 to 31 Dec, Sunday-level New Year's Day (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #thurrock; legal check x3; live at once"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "christmas-services",
+   "t": 1797843099000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Uttlesford normal days from Tue 5 Jan, up to four extra black bags with grey bin (xmas-services.json); none pending; composer The Seax; owner's illustration; keep ask; #uttlesford; legal check x3; live at once"
   }
  ],
  "joins": [
