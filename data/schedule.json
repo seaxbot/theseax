@@ -73,6 +73,15 @@
    "cmd": "python3 data/scheduled/2026-12-21-oxygen-lead.py",
    "done": "2026-12-21T17:01:16Z",
    "result": "raph 8; paragraph 4 uses stock phrasing \"Amid\": say it plainly\nbuild: 845 story pages from this edition, 1561 in archive, 14 briefings, 796 files changed\nPUSHED 746b11e (attempt 1, remote was a083413)"
+  },
+  {
+   "id": "southend-east-street-assault-2026-12-21",
+   "at": "2026-12-21T17:30:00Z",
+   "until": "2026-12-21T19:00:00Z",
+   "cmd": "python3 data/scheduled/2026-12-21-southend-east-street-assault-publish.py",
+   "repeat_until": "PUSHED",
+   "done": "",
+   "result": ""
   }
  ]
 }
