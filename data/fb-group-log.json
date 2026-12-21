@@ -5234,6 +5234,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Braintree district Christmas Day bins to Mon 28 Dec, normal from Mon 11 Jan (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #braintree; legal check x3; live at once"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "christmas-services",
+   "t": 1797842905000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: no c2c trains 25 and 26 Dec, Saturday-level 28 to 31 Dec, Sunday-level New Year's Day (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #thurrock; legal check x3; live at once"
   }
  ],
  "joins": [
