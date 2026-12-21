@@ -2,7 +2,7 @@
 
 **Alan Fitzgerald took up to £740,000 from people in their 70s and 80s. He charged them for building work that was botched or never done.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 21 December 2026, 11:57 (UK time). Updated: Monday 21 December 2026, 12:52. Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 21 December 2026, 11:57 (UK time). Updated: Monday 21 December 2026, 13:57. Section: News. Topic: Court.
 
 ## Key points
 
@@ -13,6 +13,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 ## The story
 
 A man who cheated six elderly people in the Southend area out of hundreds of thousands of pounds has been jailed for nine years.
+
+Alan Fitzgerald was jailed for nine years at Basildon Crown Court. Five charges of fraud by false representation were brought against him.
 
 Essex Police announced the sentence on Monday 21 December. Alan Fitzgerald, 60, of Park Street, Wellingborough, targeted people in their 70s and 80s across the Southend district between March 2025 and March 2026.
 
