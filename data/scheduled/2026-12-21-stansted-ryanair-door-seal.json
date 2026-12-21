@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "id": "stansted-ryanair-glasgow-flight-turns-back-door-seal",
+      "section": "stories",
+      "tag": "Transport",
+      "icon": "transport",
+      "areas": [
+        "uttlesford"
+      ],
+      "place": "Stansted",
+      "weight": 6,
+      "headline": "Stansted: Ryanair Glasgow flight turns back after door seal warning",
+      "summary": "A Glasgow-bound Ryanair flight turned back to Stansted shortly after take-off on Monday morning and landed safely.",
+      "body": [
+        "A Ryanair flight bound for Glasgow turned back to London Stansted soon after leaving the airport on Monday morning, with a door seal problem given as the reason.",
+        "The flight left Stansted at about 6.30am and was back on the ground before 7am. Stansted said the aircraft landed safely and that crews had put the airport on local standby while it came in.",
+        "A Stansted spokesman said there had been a door seal issue and that it was not a full emergency. He added that the airport was operating as normal throughout.",
+        "Ryanair described the problem as a minor technical fault. It said it had put a different aircraft on the Glasgow route so passengers would be disrupted as little as possible.",
+        "The replacement flight left Stansted for Glasgow at 8.35am."
+      ],
+      "points": [
+        "Aircraft landed safely back at Stansted",
+        "Passengers flew on a replacement aircraft"
+      ],
+      "source": "London Stansted Airport and Ryanair statements",
+      "url": "https://mediacentre.stanstedairport.com/",
+      "also": [],
+      "researched": true,
+      "researchNote": "Rewritten from our own notes of the airport and Ryanair statements. Times as given in the statements (6.30am departure, before 7am return, 8.35am replacement). The picture is the Ryanair Boeing 737 image already on the site, credited to Ryanair. Triple-checked for accuracy and legal safety.",
+      "desk": "owner",
+      "time": "2026-12-21T11:05:00Z"
+    }
+  ]
+}
