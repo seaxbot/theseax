@@ -1,37 +1,41 @@
-# Chelmsford woman in battle over cancer discrimination payout
+# Chelmsford woman has received about 5% of £1.22m award, she says
 
-**Andrea Wainwright won a discrimination tribunal case against Cennox. Her family says she has received £59,235 while Cennox appeals.**
+**Andrea Wainwright says she has received about 5% of her tribunal award while Cennox appeals.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Monday 21 December 2026, 09:30 (UK time). Section: News. Topic: Courts.
 
 ## Key points
 
-- Cennox says it cannot comment while the case is ongoing
-- A crowdfunder has been set up to help with legal costs
+- Cennox has appealed, her family says
+- Appeal hearings are set for 26 January 2027
 
 ## The story
 
-A Chelmsford woman has won a tribunal award of £1.22m against her former employer, Cennox Plc. The written remedy judgment was issued in May 2025. The award includes £40,000 for injury to feelings.
+Andrea Wainwright, of Chelmsford, says she has received only a small part of the £1.22m tribunal award she won against her former employer, Cennox Plc. Her family says she has been paid £59,235.02 and has received nothing since the written remedy judgment in May 2025.
 
-Andrea Wainwright, who lives in Chelmsford, says she was treated for breast cancer while she was working for the company. She later resigned and brought her claim in November 2019, her family says.
-
-The tribunal judgments published on GOV.UK show that she succeeded on discriminatory dismissal, constructive unfair dismissal and wrongful dismissal. The first tribunal had also found discrimination arising from disability in 2021.
+The judgment, dated 2 May 2025, gave a total of £1,224,861.94. That includes £40,000 for injury to feelings. The family says the tribunal had found in Andrea's favour on discriminatory dismissal, constructive unfair dismissal and wrongful dismissal.
 
 ## The appeal
 
-Cennox is appealing. Her family says two cases are before the Employment Appeal Tribunal. One asks for enforcement of the award to be paused until the main appeal is heard. The full hearing on that point is set for 26 January 2027.
+Cennox is appealing, and her family says two cases are now before the Employment Appeal Tribunal. The first, EA-2026-000059-PS, asks for enforcement of the award to be paused until the main appeal is heard. The full hearing on that point is set for 26 January 2027.
 
-The main appeal is about how the compensation was calculated. A directions hearing is listed for 26 January 2027, and the full appeal for June 2027, her family says.
+The second, EA-2025-001126-PS, concerns how the compensation was calculated. A directions hearing is listed for 26 January 2027, and the full appeal for June 2027, the family says.
 
-## Payments
+The family says it cannot give the appeal papers or the detailed scope of the appeal at this stage.
 
-Her family says she received £40,000 on 17 December 2024 and £19,235.02 in March 2025. They say much of that money went on legal costs, and that nothing has been paid since the written remedy judgment. They also say the outstanding money is not held in a separate account.
+## The payments
+
+Her family says Andrea received £40,000 on 17 December 2024 and £19,235.02 in March 2025. Both came before the written remedy judgment. Together they make up about 5% of the total award.
+
+They say much of that money went on existing legal costs. They also say the outstanding funds are not held in a separate account or under an order, and that the appeal seeks to pause payment until the main appeal is decided.
 
 ## Cennox's response
 
-The Seax asked Cennox for its response before publishing. A spokesperson said: "As this case is still ongoing, it would not be right to provide any comment."
+The Seax asked Cennox for a response before publishing. A spokesperson said: "As this case is still ongoing, it would not be right to provide any comment."
 
-The family has set up a crowdfunder to help pay for the continuing legal fight. It is at crowdfunder.co.uk, under the title Discrimination during chemo: Andrea's 7-year fight.
+## Crowdfunder
+
+Her family has set up a crowdfunder to help meet the cost of continuing the fight. It is at crowdfunder.co.uk, under the title Discrimination during chemo: Andrea's 7-year fight.
 
 ## Sources
 
