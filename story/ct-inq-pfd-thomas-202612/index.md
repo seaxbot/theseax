@@ -2,7 +2,7 @@
 
 **Ralton Thomas, 86, died after a fall on a ward at the Chelmsford hospital. A coroner wants better checks, records and care after falls.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Monday 21 December 2026, 07:57 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Monday 21 December 2026, 07:57 (UK time). Updated: Monday 21 December 2026, 12:58. Section: News. Topic: Court.
 
 ## Key points
 

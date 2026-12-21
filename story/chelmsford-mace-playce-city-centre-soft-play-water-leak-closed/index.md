@@ -2,7 +2,7 @@
 
 **Mace Playce City Centre says it is closed until further notice after a water leak damaged its ceiling.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Springfield Road, Chelmsford, Essex, England. Published: Sunday 20 December 2026, 12:41 (UK time). Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Springfield Road, Chelmsford, Essex, England. Published: Sunday 20 December 2026, 12:41 (UK time). Updated: Monday 21 December 2026, 13:45. Section: News. Topic: Business.
 
 ## Key points
 

@@ -2,7 +2,7 @@
 
 **Alan Fitzgerald took up to £740,000 from people in their 70s and 80s. He charged them for building work that was botched or never done.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 21 December 2026, 11:57 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 21 December 2026, 11:57 (UK time). Updated: Monday 21 December 2026, 12:52. Section: News. Topic: Court.
 
 ## Key points
 
