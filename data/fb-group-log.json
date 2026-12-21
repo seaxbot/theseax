@@ -5250,6 +5250,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Uttlesford normal days from Tue 5 Jan, up to four extra black bags with grey bin (xmas-services.json); none pending; composer The Seax; owner's illustration; keep ask; #uttlesford; legal check x3; live at once"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "christmas-services",
+   "t": 1797843283000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Linford recycling centre shut 24 to 26 Dec, usual Mon 28 Dec, 8am to noon New Year's Eve (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #thurrock; legal check x3; live at once"
   }
  ],
  "joins": [
