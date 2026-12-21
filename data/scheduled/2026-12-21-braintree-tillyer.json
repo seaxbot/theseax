@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "braintree-man-convicted-assaulting-police-officer-car-door",
+      "section": "stories",
+      "tag": "Courts",
+      "icon": "courts",
+      "official": true,
+      "areas": [
+        "braintree"
+      ],
+      "place": "Braintree",
+      "weight": 5,
+      "headline": "Braintree: man convicted of assaulting police officer",
+      "summary": "Steven Tillyer has been found guilty in his absence of assaulting a police officer in Braintree town centre in November 2025.",
+      "body": [
+        "A man who slammed a car door on a Braintree police officer before trying to knock him over has been convicted of assault, Essex Police says.",
+        "Steven Tillyer, 51, of Braintree, denied one charge of assaulting a police officer in the town centre shortly after midnight on 1 November 2025. He was found guilty in his absence by Chelmsford magistrates on 18 December after a short trial. A warrant has been issued for his arrest.",
+        "The court heard that a neighbourhood policing officer first saw Tillyer, who appeared to have been drinking, walking in the middle of the road. Minutes later he stood in front of the police vehicle. As the officer got out, Tillyer slammed the door on his leg and shouted at him, then charged at him as he was told he was being arrested.",
+        "Fellow officers were called to help with the arrest. Police say Tillyer tried to headbutt them and then headbutted the first officer.",
+        "Inspector Phil Jackson, of Braintree Neighbourhood Policing Team, said assaulting a police officer is completely unacceptable and that those who assault emergency workers will be held accountable."
+      ],
+      "points": [
+        "Found guilty in his absence after a short trial",
+        "A warrant has been issued for his arrest"
+      ],
+      "source": "Essex Police news release",
+      "url": "https://www.essex.police.uk/news/essex/news/news/2026/december/police-officer-assault-man-convicted/",
+      "also": [],
+      "researched": true,
+      "researchNote": "Essex Police news release, published 21 Dec 2026 13:25, read in the built-in browser. Conviction at Chelmsford magistrates on 18 Dec 2026 in absence, offence date 1 Nov 2025, as stated by police. No sentence given, so none stated. Street address left out. Picture: police CCTV still, to be added once supplied. Triple-checked for accuracy and legal safety."
+    }
+  ]
+}
