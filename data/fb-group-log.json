@@ -5218,6 +5218,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Essex recycling centres incl Drovers Way close 1pm Christmas Eve, shut 25 and 26 Dec (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #chelmsford; legal check x3; submitted to admins; admin approved (notification about 08:39)"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "christmas-services",
+   "t": 1797842530000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Freedom Leisure's four centres close 25, 26 Dec and 1 Jan, normal from Sat 2 Jan (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #braintree; legal check x3; live at once"
   }
  ],
  "joins": [
