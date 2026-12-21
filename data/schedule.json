@@ -65,6 +65,12 @@
    "done": "2026-12-21T05:31:04Z",
    "result": " story pages from this edition, 1548 in archive, 14 briefings, 805 files changed\nPUSHED 7675cac (attempt 1, remote was edde36a)\n\nTo https://github.com/seaxbot/theseax\n   d7c5bd2..edde36a  HEAD -> main",
    "repeat_until": "PUSHED"
+  },
+  {
+   "id": "oxygen-lead-2026-12-21",
+   "at": "2026-12-21T17:00:00Z",
+   "until": "2026-12-21T18:30:00Z",
+   "cmd": "python3 data/scheduled/2026-12-21-oxygen-lead.py"
   }
  ]
 }
