@@ -15,28 +15,31 @@ story = next((x for x in ed.get("stories", []) if x.get("id") == lead_id), None)
 if not story:
     sys.exit("STOP: existing Southend Local Plan story is missing from edition")
 old = ed.get("lead") or {}
-history = list(old.get("history") or [])
-history.insert(0, {"at": s["publishAt"], "id": lead_id, "headline": "Southend Local Plan: deadline to have your say is today at 5pm"})
-ed["lead"] = {
-    "id": lead_id,
-    "since": s["publishAt"],
-    "headlineAt": s["publishAt"],
-    "ownerUntil": "2026-12-21T08:00:00Z",
-    "history": history[:30]
-}
-json.dump(ed, open("edition.json", "w", encoding="utf-8"), ensure_ascii=False)
-subprocess.run(["git", "config", "user.name", "The Seax scheduler"], check=True)
-subprocess.run(["git", "config", "user.email", "seaxbot@users.noreply.github.com"], check=True)
-subprocess.run(["git", "add", "edition.json"], check=True)
-subprocess.run(["git", "commit", "-m", "Pin Southend Local Plan deadline as morning lead"], check=True)
-pushed = False
-for _ in range(4):
-    if subprocess.run(["git", "push", "origin", "HEAD:main"]).returncode == 0:
-        pushed = True
-        break
-    subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
-if not pushed:
-    sys.exit("STOP: could not push morning lead pin")
+if old.get("id") != lead_id or old.get("since") != s["publishAt"]:
+    history = list(old.get("history") or [])
+    history.insert(0, {"at": s["publishAt"], "id": lead_id, "headline": "Southend Local Plan: deadline to have your say is today at 5pm"})
+    ed["lead"] = {
+        "id": lead_id,
+        "since": s["publishAt"],
+        "headlineAt": s["publishAt"],
+        "ownerUntil": "2026-12-21T08:00:00Z",
+        "history": history[:30]
+    }
+    json.dump(ed, open("edition.json", "w", encoding="utf-8"), ensure_ascii=False)
+    subprocess.run(["git", "config", "user.name", "The Seax scheduler"], check=True)
+    subprocess.run(["git", "config", "user.email", "seaxbot@users.noreply.github.com"], check=True)
+    subprocess.run(["git", "add", "edition.json"], check=True)
+    subprocess.run(["git", "commit", "-m", "Pin Southend Local Plan deadline as morning lead"], check=True)
+    pushed = False
+    for _ in range(4):
+        if subprocess.run(["git", "push", "origin", "HEAD:main"]).returncode == 0:
+            pushed = True
+            break
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
+    if not pushed:
+        sys.exit("STOP: could not push morning lead pin")
+else:
+    print("Morning lead pin already present; continuing with publication.")
 
 for it in s["items"]:
     it["time"] = s["publishAt"]
