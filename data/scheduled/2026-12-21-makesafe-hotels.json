@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "essex-hotels-spot-checks-child-exploitation-operation-makesafe",
+      "section": "stories",
+      "tag": "Police",
+      "icon": "police",
+      "official": true,
+      "areas": [
+        "all"
+      ],
+      "place": "Essex",
+      "weight": 5,
+      "headline": "Essex hotels tested on child exploitation signs in undercover checks",
+      "summary": "Undercover officers tried to book rooms at around 50 Essex hotels, and several accepted bookings without checking ID or raising concern.",
+      "body": [
+        "Undercover officers tried to book rooms at around 50 hotels across Essex to test whether staff would spot the signs of child exploitation, Essex Police says.",
+        "The visits took place throughout November as part of Operation Makesafe. Officers were accompanied by police cadets.",
+        "Many hotels asked to see ID, raised questions, challenged the booking, refused it and called the police. However, Essex Police says several providers did not do this. They did not ask for identification or raise concern, and accepted the booking.",
+        "## Follow-up",
+        "After each visit, staff were spoken to about child exploitation, the signs to look out for and what to do if something seems wrong.",
+        "Police say accommodation providers that allow their premises to be used to exploit children could face further action, including licence revocation and closure notices.",
+        "## Signs to look out for",
+        "Police list signs including children or young people checking in with an older adult, guests paying in cash, several adults and young people checking into one room, guests arriving with no luggage, and a young person who looks fearful, nervous or withdrawn.",
+        "## What to do",
+        "PC Daemon Haywood said: \"If something doesn't feel right, report it.\" He said some hotels that had not met the standard before had passed this time and were now working to keep young people safe.",
+        "If you have concerns about a child or young person, call 101 quoting Op Makesafe, or contact Crimestoppers on 0800 555 111. If a child is in immediate danger, call 999."
+      ],
+      "points": [
+        "Police advice is to report concerns on 101, quoting Op Makesafe",
+        "Free e-learning on exploitation awareness is available through the Essex Safeguarding Children Board"
+      ],
+      "source": "Essex Police news release",
+      "url": "https://www.essex.police.uk/news/essex/news/news/2026/december/hotel-spot-checks-to-test-child-exploitation-awareness/",
+      "also": [],
+      "researched": true,
+      "researchNote": "Essex Police news release, published 21 Dec 2026 12:38, read in the built-in browser. Quotes from PC Daemon Haywood as given by police. No names of children, cadets or hotels given. No picture supplied. Sensitive topic: no detail of sexual activity repeated, and signs listed in general terms only. Triple-checked for accuracy and legal safety.",
+      "desk": "owner",
+      "time": "2026-12-21T12:40:00Z"
+    }
+  ]
+}
