@@ -3618,6 +3618,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 12:02 run 21 Dec; Christmas services guide (owner push); county-wide (no #); fact: NHS 111 any hour, under fives call 111, Find a pharmacy holiday hours (xmas-services.json health); none pending before; composer read The Seax; owner's illustration in preview; legal check x3; Just now in feed"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "christmas-services",
+   "t": 1797855434919,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 12:02 run 21 Dec; Christmas services guide (owner push); fact: Uttlesford Christmas week bins a day early, Wed to Tue 22, Thu to Wed 23, Fri 25 to Thu 24 (xmas-services.json); none pending before; composer read The Seax; owner's illustration in preview; legal check x3; Just now in feed"
   }
  ],
  "joins": [
