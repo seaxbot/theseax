@@ -5202,6 +5202,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: most GPs shut on bank holidays, many pharmacies close or short hours, order repeat prescriptions early (xmas-services.json health); none pending; composer The Seax; owner's illustration; share ask; #brentwood; legal check x3; live at once"
+  },
+  {
+   "g": "thurrock-essex-2344",
+   "s": "christmas-services",
+   "t": 1797842156000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: no c2c trains London to Grays via Rainham 27 to 29 Dec, buses Upminster, Rainham, Purfleet, Grays (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #thurrock; legal check x3; live at once"
   }
  ],
  "joins": [
