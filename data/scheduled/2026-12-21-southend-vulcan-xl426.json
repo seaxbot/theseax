@@ -3,7 +3,7 @@
   "note": "Owner request, 21 Dec 2026: publish at 05:30 UK time. Source is the full Vulcan Restoration Trust Facebook post supplied by the owner. Credit: Jason Gore Photography.",
   "items": [
     {
-      "id": "southend-vulcan-xl426-40-years-final-flight-anniversary",
+      "id": "southend-airport-vulcan-xl426-40-years-hangar-open-day",
       "tag": "History",
       "icon": "history",
       "areas": [
@@ -11,11 +11,12 @@
       ],
       "place": "Southend-on-Sea",
       "weight": 5,
-      "headline": "Southend's Vulcan XL426 marks 40 years since final flight",
-      "summary": "More than 100 visitors joined the Vulcan Restoration Trust to celebrate 40 years since the bomber's final flight into Southend Airport.",
+      "headline": "Southend Vulcan XL426 celebrates 40 years since final flight",
+      "summary": "More than 100 visitors joined the Vulcan Restoration Trust to mark 40 years since the bomber's final flight into Southend Airport.",
       "points": [
-        "XL426 made its final flight into London Southend Airport in 1986",
-        "More than 100 visitors attended the anniversary celebration on Saturday 19 December"
+        "More than 100 visitors attended the anniversary celebration on Saturday 19 December",
+        "Trust president Kevin Packard shared the history of XL426 at Southend",
+        "Group Captain Bill Burnett cut the anniversary cake"
       ],
       "source": "Vulcan Restoration Trust",
       "url": "https://avrovulcan.com/xl426/xl426-at-southend",
@@ -39,7 +40,9 @@
           "url": "https://avrovulcan.com/xl426/xl426-at-southend"
         }
       ],
-      "researchNote": "Owner supplied the Vulcan Restoration Trust's full Facebook post and two photographs on 21 Dec 2026. Event took place Saturday 19 Dec 2026. Credit for both supplied photographs: Jason Gore Photography."
+      "researchNote": "Owner supplied the Vulcan Restoration Trust's full Facebook post and two photographs on 21 Dec 2026. Event took place Saturday 19 Dec 2026. Credit for both supplied photographs: Jason Gore Photography. This is an on-the-day follow-up to the existing preview story, keeping the same story ID.",
+      "followUp": true,
+      "newAngle": "A follow-up to The Seax's preview of the 40th anniversary open day, reporting what happened at Saturday's celebration using the trust's post supplied by the owner."
     }
   ]
 }
