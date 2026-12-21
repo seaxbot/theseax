@@ -9,9 +9,8 @@ if datetime.now(timezone.utc) < publish_at:
 ed = json.load(open("edition.json", encoding="utf-8"))
 ids = {x.get("id") for k in ("stories","official","community","courts") for x in ed.get(k) or []}
 for it in s["items"]:
-    if it["id"] in ids:
-        sys.exit("ALREADY LIVE")
     it["time"] = s["publishAt"]
+    it["followUp"] = True
     it["headlineAt"] = s["publishAt"]
 json.dump({"items":s["items"]},open("/tmp/vulcan-xl426-items.json","w",encoding="utf-8"),ensure_ascii=False)
 env = dict(os.environ, SEAX_NO_BRIEFING="1")
