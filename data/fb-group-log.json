@@ -5178,6 +5178,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Farleigh Hospice real tree collections, register by 4pm Tue 5 Jan, collected 8 to 11 Jan (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #braintree; legal check x3; submitted to admins; admin approved (notification about 08:20)"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "christmas-services",
+   "t": 1797841580000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Southend libraries 2pm Christmas Eve, shut 25 to 28 Dec (xmas-services.json); none pending before; group already has a Local Plan post from outside this desk, so no Local Plan here; composer The Seax; owner's illustration; bookmark ask; #southend; legal check x3; submitted to admins"
   }
  ],
  "joins": [
