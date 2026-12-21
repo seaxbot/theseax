@@ -1,4 +1,4 @@
-# Southend conman jailed for nine years for cheating six elderly people
+# Conman who tricked elderly in Southend gets 9 years in jail
 
 **Alan Fitzgerald took up to £740,000 from people in their 70s and 80s. He charged them for building work that was botched or never done.**
 
