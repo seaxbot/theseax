@@ -3658,6 +3658,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 12:02 run 21 Dec; Christmas services guide (owner push); fact: Castle Point 25 Dec bins to Tue 29 Dec, normal from Mon 18 Jan (xmas-services.json); none pending before; composer read The Seax; owner's illustration in preview; legal check x3; Just now in feed"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "christmas-services",
+   "t": 1797856359597,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 12:02 run 21 Dec; Christmas services guide (owner push); fact: St Helena Hospice tree collections 9 to 11 Jan for a donation, Colchester garden waste paused 29 Dec to 8 Jan (xmas-services.json); none pending before; composer read The Seax; owner's illustration in preview; legal check x3; Just now in feed"
   }
  ],
  "joins": [
