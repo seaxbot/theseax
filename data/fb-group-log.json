@@ -5192,8 +5192,8 @@
    "s": "christmas-services",
    "t": 1797841778000,
    "h": "christmas-services",
-   "result": "pending",
-   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Basildon garden waste stops three weeks from 25 Dec, resumes Mon 18 Jan (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #basildon; legal check x3; submitted to admins"
+   "result": "live",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Basildon garden waste stops three weeks from 25 Dec, resumes Mon 18 Jan (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #basildon; legal check x3; submitted to admins; admin approved (notification about 08:29)"
   }
  ],
  "joins": [
