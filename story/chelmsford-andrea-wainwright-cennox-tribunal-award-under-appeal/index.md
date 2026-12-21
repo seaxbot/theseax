@@ -1,53 +1,39 @@
-# Chelmsford woman in battle over cancer discrimination payout
+# Chelmsford woman's £1.22m tribunal win is under appeal by Cennox
 
-**Andrea Wainwright says she has received only a small part of her tribunal award while Cennox appeals.**
+**Andrea Wainwright won a discrimination tribunal case against Cennox. Her family says she has received £59,235 while Cennox appeals.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Monday 21 December 2026, 09:30 (UK time). Section: News. Topic: Courts.
 
 ## Key points
 
-- Cennox has appealed, her family says
+- Cennox says it cannot comment while the case is ongoing
 - A crowdfunder has been set up to help with legal costs
 
 ## The story
 
-A tribunal found that Andrea Wainwright, of Chelmsford, was treated unfairly because of her breast cancer treatment. Seven years on, she is still fighting to be paid.
+A Chelmsford woman has won a tribunal award of £1.22m against her former employer, Cennox Plc. The written remedy judgment was issued in May 2025. The award includes £40,000 for injury to feelings.
 
-Her family says she was diagnosed in August 2018 and started chemotherapy that month. She told her employer, Cennox Plc, that she would need time off.
+Andrea Wainwright, who lives in Chelmsford, says she was treated for breast cancer while she was working for the company. She later resigned and brought her claim in November 2019, her family says.
 
-## What happened at work
-
-The tribunal's judgment says that in November 2018, while she was off work, Andrea found a LinkedIn post. It showed that a colleague had started in the role she held as head of installations.
-
-She raised concerns, and she says she was told the role was still hers. Her family says she was not involved in the changes made while she was away, and that she felt pushed into a shared role when she went back.
-
-She left the company in September 2019 and brought her claim that November.
-
-## The tribunal
-
-The first tribunal threw out most of her claims. It did find that giving her job to a permanent replacement was discrimination linked to her cancer treatment.
-
-Later tribunal panels found that she had been dismissed in a discriminatory way and had been constructively dismissed. The panel that sat in East London in 2024 and 2025 awarded her a total of £1.22m. That included £40,000 for injury to feelings. The judgment is dated 2 May 2025.
-
-## The payout
-
-Her family says Andrea has been paid £59,235 so far. That was £40,000 in December 2024 and £19,235.02 in March 2025. Most of that, they say, went on legal costs.
-
-They say nothing has been paid since the written judgment. They also say the rest of the money is not held in a separate account or under a court order.
+The tribunal judgments published on GOV.UK show that she succeeded on discriminatory dismissal, constructive unfair dismissal and wrongful dismissal. The first tribunal had also found discrimination arising from disability in 2021.
 
 ## The appeal
 
-Cennox has appealed. Her family says two cases are before the Employment Appeal Tribunal. One asks for enforcement of the award to be paused until the main appeal is heard. The other concerns how the compensation was worked out.
+She raised a grievance, and the tribunal's judgment says she was reassured that nothing had changed in her role. She left the company in September 2019 and brought her claim that November.
 
-Both have hearings listed for 26 January 2027. The main appeal is due to be heard in June 2027, the family says. They also say the appeal papers cannot yet be shared.
+Cennox is appealing. Her family says two cases are before the Employment Appeal Tribunal. One asks for enforcement of the award to be paused until the main appeal is heard. The full hearing on that point is set for 26 January 2027.
+
+The main appeal is about how the compensation was calculated. A directions hearing is listed for 26 January 2027, and the full appeal for June 2027, her family says.
+
+## Payments
+
+Her family says she received £40,000 on 17 December 2024 and £19,235.02 in March 2025. They say much of that money went on legal costs, and that nothing has been paid since the written remedy judgment. They also say the outstanding money is not held in a separate account.
 
 ## Cennox's response
 
-Cennox was asked for a response before publication. A spokesperson said: "As this case is still ongoing, it would not be right to provide any comment."
+The Seax asked Cennox for its response before publishing. A spokesperson said: "As this case is still ongoing, it would not be right to provide any comment."
 
-## Crowdfunder
-
-The family has set up a crowdfunder to help pay for the cost of continuing the case. It is titled Discrimination during chemo: Andrea's 7-year fight.
+The family has set up a crowdfunder to help pay for the continuing legal fight. It is at crowdfunder.co.uk, under the title Discrimination during chemo: Andrea's 7-year fight.
 
 ## Sources
 
