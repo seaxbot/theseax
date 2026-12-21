@@ -1,6 +1,6 @@
-# Chelmsford soft play centre shut after leak causes significant damage
+# Chelmsford soft play centre closed until further notice after leak
 
-**Water came through the ceiling at Mace Playce City Centre, days before Christmas. It has not said when it will reopen.**
+**Mace Playce City Centre says it is closed until further notice after a water leak damaged its ceiling.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Springfield Road, Chelmsford, Essex, England. Published: Sunday 20 December 2026, 12:41 (UK time). Section: News. Topic: Business.
 
@@ -14,6 +14,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Spr
 A children's soft play centre in Chelmsford has had to close after a water leak from the offices above brought down parts of its ceiling.
 
 Mace Playce City Centre, in Springfield Road, told families on Sunday 20 December that it could not open. It said it was "devastated" and apologised to customers.
+
+The centre posted on Facebook at 1.19pm on Monday 21 December that it is closed until further notice. The post does not give a date for reopening.
 
 Its pictures show holes where ceiling panels have come down, with broken pieces scattered over the cafe tables, chairs and floor.
 
