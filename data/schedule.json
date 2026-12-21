@@ -80,8 +80,8 @@
    "until": "2026-12-21T19:00:00Z",
    "cmd": "python3 data/scheduled/2026-12-21-southend-east-street-assault-publish.py",
    "repeat_until": "PUSHED",
-   "done": "",
-   "result": ""
+   "done": "2026-12-21T17:40:56Z",
+   "result": "uild: 847 story pages from this edition, 1563 in archive, 14 briefings, 804 files changed\nPUSHED e54fd70 (attempt 1, remote was d9c9ec9)\n\nPUBLISHED southend-east-street-assault-witness-appeal-20122026"
   }
  ]
 }
