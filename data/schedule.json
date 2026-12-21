@@ -29,8 +29,8 @@
    "id": "morning-lead-daily",
    "daily": "05:56",
    "cmd": "python3 tools/morninglead.py",
-   "done": "2026-12-20T06:01:13Z",
-   "result": " detail later\ninterested blocks refreshed on older pages: 610\nbuild: 830 story pages from this edition, 1529 in archive, 14 briefings, 1397 files changed\nPUSHED c5d6754 (attempt 1, remote was 11e19e7)"
+   "done": "2026-12-21T05:59:23Z",
+   "result": "fresh lead already set this morning"
   },
   {
    "id": "police-appeals-2026-12-19",
