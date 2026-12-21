@@ -14,17 +14,6 @@
  ],
  "items": [
   {
-   "id": "https://theseax.com/story/southend-conman-alan-fitzgerald-jailed-nine-years/",
-   "url": "https://theseax.com/story/southend-conman-alan-fitzgerald-jailed-nine-years/",
-   "title": "Southend: conman jailed for nine years over £579,000 fraud",
-   "summary": "Alan Fitzgerald has been jailed for nine years after defrauding six people in their 70s and 80s of between £579,000 and £740,000.",
-   "content_text": "Alan Fitzgerald has been jailed for nine years after defrauding six people in their 70s and 80s of between £579,000 and £740,000.",
-   "date_published": "2026-12-21T12:40:00Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
    "id": "https://theseax.com/story/tendring-economic-development-strategy-2032-cabinet-approves/",
    "url": "https://theseax.com/story/tendring-economic-development-strategy-2032-cabinet-approves/",
    "title": "Tendring approves six-year plan for jobs and investment",
@@ -669,6 +658,17 @@
    "summary": "Ines Paris joined talks at Number 10 on violence against women and girls. Essex has £4.4m to help victims through GP practices.",
    "content_text": "Ines Paris joined talks at Number 10 on violence against women and girls. Essex has £4.4m to help victims through GP practices.",
    "date_published": "2026-12-19T10:01:16Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/chelmsford-bin-routes-change-february-2027-new-calendars-one-in-ten-homes/",
+   "url": "https://theseax.com/story/chelmsford-bin-routes-change-february-2027-new-calendars-one-in-ten-homes/",
+   "title": "Chelmsford bin day to change for about one in ten homes",
+   "summary": "New collection routes start in mid-February. Every home will get a new printed calendar first.",
+   "content_text": "New collection routes start in mid-February. Every home will get a new printed calendar first.",
+   "date_published": "2026-12-19T09:27:53Z",
    "tags": [
     "News"
    ]
