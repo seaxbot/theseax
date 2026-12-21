@@ -1,0 +1,145 @@
+{
+  "items": [
+    {
+      "id": "south-essex-mark-francois-mp-housing-infrastructure-challenge-minister",
+      "section": "stories",
+      "kind": "politics",
+      "tag": "Politics",
+      "icon": "politics",
+      "official": false,
+      "areas": [
+        "southend",
+        "chelmsford"
+      ],
+      "place": "South Essex",
+      "weight": 7,
+      "headline": "South Essex: MP challenges minister over housing and infrastructure plans",
+      "summary": "Mark Francois says the government wants more than 100,000 homes in south Essex while infrastructure projects are cut.",
+      "body": [
+        "Rayleigh and Wickford MP Mark Francois has challenged the government over plans for more than 100,000 homes across south Essex, at a time when road and infrastructure projects are being cut, he says.",
+        "He raised the issue with Labour's Housing and Planning Minister, Matthew Pennycook, at Housing Questions in the Commons, just before the Christmas recess.",
+        "Mr Francois said: \"How on earth can we cope with these mandatory top-down housing targets\" if the infrastructure needed to support them is being cancelled.",
+        "He said the widening of the A12 and key junction upgrades on the A127 had been cancelled by the Department for Transport. He also said Basildon Hospital was struggling with the population it serves.",
+        "The minister replied that the need for extra infrastructure would be assessed at the public inquiries held for individual local plans.",
+        "Councils in Basildon, Castle Point, Rochford and Southend are all consulting on local plans. Mr Francois said those plans contain far higher housing numbers than the councils wanted.",
+        "Rochford District Council's new local plan is out for consultation until 25 January 2027, and residents can comment on infrastructure as well. Mr Francois says he will respond as the local MP."
+      ],
+      "points": [
+        "Minister says infrastructure will be assessed at local plan inquiries",
+        "Rochford consultation closes 25 January 2027"
+      ],
+      "source": "Press release from the office of Mark Francois MP",
+      "url": "https://www.parliament.uk/",
+      "also": [],
+      "researched": true,
+      "researchNote": "Office of Mark Francois MP press release, 21 Dec 2026, read in full in PDF. All claims are the MP's own and are attributed to him. Minister's reply as stated in the release. Picture from the release, credited to Mark Francois MP (low resolution, 643x362). Triple-checked: writing, legal and editorial, accuracy.",
+      "desk": "owner",
+      "time": "2026-12-21T11:10:00Z"
+    },
+    {
+      "id": "essex-hospitals-staff-christmas-caring-mid-south-essex-nhs",
+      "section": "stories",
+      "kind": "health",
+      "tag": "Health",
+      "icon": "health",
+      "official": true,
+      "areas": [
+        "southend",
+        "chelmsford"
+      ],
+      "place": "Essex",
+      "weight": 6,
+      "headline": "Essex hospitals: staff step into Christmas caring for patients",
+      "summary": "Staff at Mid and South Essex hospitals are working Christmas Day to care for patients and families.",
+      "body": [
+        "Some hospital staff will spend Christmas Day at work, looking after patients and families, Mid and South Essex NHS Foundation Trust says.",
+        "Gemma May, a community midwife at the WJC Birthing Unit in Braintree, has worked almost every Christmas Day since she qualified in 2008. She says the unit is filled with festive cheer, with staff in Christmas hats, themed scrubs and costumes as elves and angels.",
+        "Gemma says the work is \"business as usual with an added little sparkle\". Maternity services run around the clock, and midwives are on hand over Christmas, including Christmas Day.",
+        "## Cleaning and comfort",
+        "Around 90 domestic staff will be working across the trust's hospitals this Christmas, keeping 302,000 square metres of space clean and safe.",
+        "Kelly Knight, a domestic assistant at Southend Hospital, has worked on Stambridge ward for four years. She will work Christmas Eve and Christmas Day, and makes time to chat to patients who have no visitors.",
+        "## Porters on the wards",
+        "Jeff Perry and Craig Stapleton are porters at Southend Hospital, and between them have decades of NHS service. They will be taking patients for scans and helping clinical teams on Christmas Day.",
+        "Jeff has worked in the NHS for more than 30 years. He and his wife will both be working, so family celebrations will wait until Boxing Day.",
+        "Craig, who has worked at Southend Hospital since 2009, said: \"we can make it a bit more special than a normal day\". He sometimes wears a festive hat and wishes patients a happy Christmas.",
+        "The trust says the four staff members want every patient to feel cared for and included over Christmas and New Year."
+      ],
+      "points": [
+        "Gemma May has worked almost every Christmas Day since 2008",
+        "Porters Jeff Perry and Craig Stapleton on shift on Christmas Day"
+      ],
+      "source": "Mid and South Essex NHS Foundation Trust media release",
+      "url": "https://www.msefthospitals.nhs.uk/",
+      "also": [],
+      "researched": true,
+      "researchNote": "Trust media release, 21 Dec 2026, read in full in the Word copy. Figures (around 90 staff, 302,000 square metres) as stated by the trust. Pictures from the trust, credited. Triple-checked: writing, legal and editorial, accuracy.",
+      "desk": "owner",
+      "time": "2026-12-21T11:12:00Z",
+      "charts": [
+        {
+          "kind": "photo",
+          "src": "/img/people/essex-hospitals-staff-christmas-caring-mid-south-essex-nhs-kelly.jpg",
+          "w": 1200,
+          "h": 900,
+          "after": 5,
+          "alt": "Kelly Knight, domestic assistant at Southend Hospital",
+          "caption": "Kelly Knight, domestic assistant at Southend Hospital. Picture: Mid and South Essex NHS Foundation Trust"
+        },
+        {
+          "kind": "photo",
+          "src": "/img/people/essex-hospitals-staff-christmas-caring-mid-south-essex-nhs-jeff.jpg",
+          "w": 1200,
+          "h": 900,
+          "after": 8,
+          "alt": "Jeff Perry, porter at Southend Hospital",
+          "caption": "Jeff Perry, porter at Southend Hospital. Picture: Mid and South Essex NHS Foundation Trust"
+        },
+        {
+          "kind": "photo",
+          "src": "/img/people/essex-hospitals-staff-christmas-caring-mid-south-essex-nhs-craig.jpg",
+          "w": 1200,
+          "h": 900,
+          "after": 9,
+          "alt": "Craig Stapleton, porter at Southend Hospital",
+          "caption": "Craig Stapleton, porter at Southend Hospital. Picture: Mid and South Essex NHS Foundation Trust"
+        }
+      ]
+    },
+    {
+      "id": "essex-holly-muncey-rnib-eclo-of-the-year-broomfield-orsett",
+      "section": "stories",
+      "kind": "health",
+      "tag": "Health",
+      "icon": "health",
+      "official": true,
+      "areas": [
+        "chelmsford",
+        "southend"
+      ],
+      "place": "Essex",
+      "weight": 5,
+      "headline": "Essex: eye care worker Holly Muncey named RNIB ECLO of the year",
+      "summary": "Holly Muncey, who supports patients at Broomfield and Orsett hospitals, has been named Eye Care Liaison Officer of the Year.",
+      "body": [
+        "An eye care worker from Essex has been named the best Eye Care Liaison Officer in the country, the Royal National Institute of Blind People (RNIB) has announced.",
+        "Holly Muncey works alongside ophthalmology teams at Broomfield and Orsett hospitals. She is employed by the RNIB and received the honour at the charity's first-ever ECLO Awards in London.",
+        "The award recognises her commitment to patients and their families, and her dedication to colleagues and teamwork. Holly says good relationships help people find common ground, so they know what support is available. She said: \"It's wonderful to have been voted for this by my colleagues\".",
+        "## Her role",
+        "Holly is one of three RNIB Eye Care Liaison Officers supporting patients across Mid and South Essex NHS Foundation Trust. They help people understand their diagnosis, find support services and adjust to changes in their vision.",
+        "## Praise from colleagues",
+        "Evelyn Garale, Matron in the Broomfield Ophthalmology Service, said Holly is one of the kindest people you could meet. She said Holly goes the extra mile, whether that means keeping patients company in hospital or helping them access support in the community. \"This award is thoroughly deserved\", Ms Garale said."
+      ],
+      "points": [
+        "One of three RNIB ECLOs across Mid and South Essex",
+        "Award made at the RNIB's first ECLO Awards in London"
+      ],
+      "source": "Mid and South Essex NHS Foundation Trust media release",
+      "url": "https://www.msefthospitals.nhs.uk/",
+      "also": [],
+      "researched": true,
+      "researchNote": "Trust media release, 21 Dec 2026, read in full in the Word copy. Matron's quotes as given in the release. Picture from the trust, credited. Triple-checked: writing, legal and editorial, accuracy.",
+      "desk": "owner",
+      "time": "2026-12-21T11:14:00Z"
+    }
+  ]
+}
