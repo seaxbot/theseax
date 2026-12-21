@@ -521,15 +521,8 @@
   "sig": "[[], \"Southend\", null]"
  },
  "chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed": {
-  "after": 1,
-  "h": 750,
-  "kicker": "Where it happened",
-  "made": "2026-12-21T00:36:51Z",
-  "road": "Three Mile Hill",
-  "sig": "[[\"Three Mile Hill\", \"Margaretting Road\"], \"Chelmsford\", null]",
-  "src": "/img/maps/chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed.svg",
-  "town": "Chelmsford",
-  "w": 1200
+  "none": "roads called Margaretting Road far apart near Chelmsford: not sure which",
+  "sig": "[[\"Margaretting Road\"], \"Chelmsford\", null]"
  },
  "chelmsford-alfie-aldridge-27-missing-appeal-grey-mini": {
   "none": "no road named",
