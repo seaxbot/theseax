@@ -5210,6 +5210,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: no c2c trains London to Grays via Rainham 27 to 29 Dec, buses Upminster, Rainham, Purfleet, Grays (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #thurrock; legal check x3; live at once"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "christmas-services",
+   "t": 1797842343000,
+   "h": "christmas-services",
+   "result": "pending",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Essex recycling centres incl Drovers Way close 1pm Christmas Eve, shut 25 and 26 Dec (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #chelmsford; legal check x3; submitted to admins"
   }
  ],
  "joins": [
