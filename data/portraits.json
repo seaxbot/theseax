@@ -1,6 +1,38 @@
 [
  {
   "ids": [
+   "southend-airport-vulcan-xl426-40-years-hangar-open-day"
+  ],
+  "name": "Volunteers with Vulcan XL426 at Southend",
+  "label": "Picture",
+  "wide": "/img/people/southend-airport-vulcan-xl426-40-years-hangar-open-day-wide.jpg",
+  "og": "/img/people/southend-airport-vulcan-xl426-40-years-hangar-open-day-og.jpg",
+  "creator": "Vulcan Restoration Trust",
+  "provider": "Vulcan Restoration Trust",
+  "license": "",
+  "licenseUrl": "",
+  "source": "Vulcan Restoration Trust Facebook, 20 Dec 2026",
+  "addedBy": "owner request 21 Dec 2026: picture from the trust's Facebook post",
+  "plainCaption": "Volunteers past and present with XL426. Picture: Vulcan Restoration Trust"
+ },
+ {
+  "ids": [
+   "ct-inq-pfd-thomas-202612"
+  ],
+  "name": "Oxygen supply on a hospital ward",
+  "label": "Picture",
+  "wide": "/img/people/ct-inq-pfd-thomas-202612-wide.jpg",
+  "og": "/img/people/ct-inq-pfd-thomas-202612-og.jpg",
+  "creator": "owner",
+  "provider": "owner",
+  "license": "",
+  "licenseUrl": "",
+  "source": "owner supplied illustration 21 Dec 2026",
+  "addedBy": "owner request 21 Dec 2026: illustration, no caption",
+  "noCaption": true
+ },
+ {
+  "ids": [
    "hatfield-peverel-thatched-house-fire-sportsman-lane-closed"
   ],
   "name": "Fire service tape",
@@ -666,22 +698,6 @@
    }
   ],
   "addedBy": "Weekend desk, 18 Dec 2026: street names analysis"
- },
- {
-  "ids": [
-   "southend-airport-vulcan-xl426-40-years-hangar-open-day"
-  ],
-  "name": "Vulcan XL426 at London Southend Airport",
-  "label": "Picture",
-  "wide": "/img/people/southend-airport-vulcan-xl426-40-years-hangar-open-day-wide.jpg",
-  "og": "/img/people/southend-airport-vulcan-xl426-40-years-hangar-open-day-og.jpg",
-  "creator": "Vincent Hopper",
-  "provider": "Vincent Hopper",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
-  "addedBy": "owner 18 Dec 2026 10:24: use this pic for Vulcan at Southend airport stories, credit Vincent Hopper",
-  "match": "\\b(Vulcan|XL426)\\b"
  },
  {
   "ids": [
