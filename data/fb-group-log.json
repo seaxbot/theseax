@@ -3586,6 +3586,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Linford recycling centre shut 24 to 26 Dec, usual Mon 28 Dec, 8am to noon New Year's Eve (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #thurrock; legal check x3; live at once"
+  },
+  {
+   "g": "burnham-on-crouch-community-uncensored",
+   "s": "christmas-services",
+   "t": 1797854702724,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 12:02 run 21 Dec; Christmas services guide (owner push); fact: Maldon garden waste paused over Christmas and New Year, back week starting 11 Jan (xmas-services.json); none pending, composer read The Seax; owner's illustration in preview; legal check x3; Just now in feed"
   }
  ],
  "joins": [
