@@ -5162,6 +5162,14 @@
    "h": "christmas-services",
    "result": "pending",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Pier Avenue offices close 4pm Christmas Eve, reopen Mon 4 Jan, out-of-hours 01255 222022 (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #tendring; legal check x3; submitted to admins"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "christmas-services",
+   "t": 1797841197000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Naze, Holland Haven and Martello car parks 8am to 4pm Christmas Day and New Year's Day, other gated car parks shut (xmas-services.json); none pending; composer The Seax; owner's illustration; keep ask; #tendring; legal check x3; live at once"
   }
  ],
  "joins": [
