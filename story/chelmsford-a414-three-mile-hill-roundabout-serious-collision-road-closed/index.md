@@ -25,7 +25,7 @@ Reports can be made on the force website or through its Live Chat service, which
 
 ## Sources
 
-- [Essex Police, Chelmsford District statement](https://www.essex.police.uk/)
+- [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/chelmsford-fatal-collision/)
 
 ---
 Story page: https://theseax.com/story/chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed/
