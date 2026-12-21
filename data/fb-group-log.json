@@ -5226,6 +5226,14 @@
    "h": "christmas-services",
    "result": "live",
    "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Freedom Leisure's four centres close 25, 26 Dec and 1 Jan, normal from Sat 2 Jan (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #braintree; legal check x3; live at once"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "christmas-services",
+   "t": 1797842715000,
+   "h": "christmas-services",
+   "result": "live",
+   "note": "08:02 run 21 Dec; Christmas services guide (owner push); fact: Braintree district Christmas Day bins to Mon 28 Dec, normal from Mon 11 Jan (xmas-services.json); none pending; composer The Seax; owner's illustration; share ask; #braintree; legal check x3; live at once"
   }
  ],
  "joins": [
