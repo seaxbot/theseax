@@ -1,7 +1,58 @@
 {
   "publishAt": "2026-12-21T05:30:00Z",
-  "note": "Owner request, 21 Dec 2026: publish at 05:30 UK time. Source is the full Vulcan Restoration Trust Facebook post supplied by the owner. Credit: Jason Gore Photography.",
+  "note": "Owner request, 21 Dec 2026: publish at 05:30 UK time. Source is the full Vulcan Restoration Trust Facebook post supplied by the owner. Credit: Jason Gore Photography. Owner follow-up, 21 Dec 2026: the Southend Local Plan deadline story is also updated at 05:30 and takes the lead until 08:00, unless major breaking news intervenes. Keep the Vulcan anniversary item in the same run.",
   "items": [
+    {
+      "id": "southend-local-plan-last-day-comment-5pm-21-december-preview",
+      "section": "stories",
+      "tag": "Politics",
+      "icon": "politics",
+      "areas": [
+        "southend"
+      ],
+      "place": "Southend-on-Sea",
+      "weight": 9,
+      "headline": "Southend Local Plan: deadline to have your say is today at 5pm",
+      "summary": "Southend residents have until 5pm today to comment on a plan for 14,700 homes and development across the city to 2045.",
+      "body": [
+        "People in Southend have until 5pm today, Monday 21 December, to comment on the draft Local Plan that will guide development across the city to 2045.",
+        "This is the final statutory consultation stage, known as Regulation 19, before the plan is submitted for independent examination. The council has published the proposed submission draft after being directed by the Government to do so.",
+        "The plan makes provision for 14,700 net new homes. It includes 4,900 homes in new neighbourhoods on land north of Southend, 3,600 in the central area, 1,350 at Fossetts Farm, 1,850 across other neighbourhoods and 3,000 through smaller sites and windfall development.",
+        "The proposals also set out where employment space, transport improvements, community facilities and other infrastructure may be needed. The council describes its approach as infrastructure-led, with development intended to be supported by services and facilities.",
+        "The amount of development proposed on Green Belt land has been a major point of disagreement. Campaigners have urged residents to object to proposals affecting land around Bournes Green, while the council says an up-to-date plan is needed to guide development and protect the city's interests.",
+        "This is not an open-ended vote on whether Southend should grow. At this final stage, comments must address whether the plan is legally compliant and whether it is sound. The soundness tests include whether it is positively prepared, justified, effective and consistent with national planning policy.",
+        "You do not have to comment on every policy or answer every question. You can focus on the parts of the plan that matter to you, including housing sites, transport, infrastructure, the environment or the future of your neighbourhood.",
+        "To comment online, you need to register or sign in to the council's Local Plan website. The council is required to publish representations, including the name of the person who made them, so anonymous comments are not accepted.",
+        "The council says representations should identify the policy or site they relate to. If you need an editable response form, contact planningpolicy@southend.gov.uk. Paper copies of the plan and supporting documents are available at Southend libraries and the Civic Centre.",
+        "The consultation closes at 5pm today. [Read the draft plan and have your say on the council's consultation website](https://localplan.southend.gov.uk/).",
+        "After the consultation, the plan and the responses will be submitted for examination by an independent planning inspector. The council expects that process to begin in 2027."
+      ],
+      "points": [
+        "Deadline: 5pm on Monday 21 December",
+        "The plan makes provision for 14,700 homes by 2045",
+        "Comments must address legal compliance and whether the plan is sound"
+      ],
+      "source": "Southend-on-Sea City Council",
+      "url": "https://localplan.southend.gov.uk/",
+      "also": [
+        {
+          "name": "Southend Local Plan: read the draft and submit a representation",
+          "url": "https://localplan.southend.gov.uk/"
+        },
+        {
+          "name": "Southend City Council: how to give your views",
+          "url": "https://localplan.southend.gov.uk/how-contact-us-and-how-to-give-your-views"
+        },
+        {
+          "name": "Southend Local Plan: frequently asked questions",
+          "url": "https://localplan.southend.gov.uk/new-local-plan-faq"
+        }
+      ],
+      "researched": true,
+      "researchNote": "Updated for the final day of consultation using Southend-on-Sea City Council's Local Plan portal, its 'How to contact us and give your views' page and its FAQ. The 14,700-home total and neighbourhood breakdown were checked against the published Proposed Submission Draft. The deadline is 5pm Monday 21 December 2026. The name-publication requirement and legal-compliance/soundness tests are stated by the council.",
+      "followUp": true,
+      "newAngle": "Final-day update: the 5pm deadline is today, with a clearer explanation of the 14,700-home proposal and the legal-compliance and soundness tests residents are being asked to address."
+    },
     {
       "id": "southend-airport-vulcan-xl426-40-years-hangar-open-day",
       "tag": "History",
