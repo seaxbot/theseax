@@ -1,0 +1,45 @@
+{
+  "publishAt": "2026-12-21T05:30:00Z",
+  "note": "Owner request, 21 Dec 2026: publish at 05:30 UK time. Source is the full Vulcan Restoration Trust Facebook post supplied by the owner. Credit: Jason Gore Photography.",
+  "items": [
+    {
+      "id": "southend-vulcan-xl426-40-years-final-flight-anniversary",
+      "tag": "History",
+      "icon": "history",
+      "areas": [
+        "southend"
+      ],
+      "place": "Southend-on-Sea",
+      "weight": 5,
+      "headline": "Southend's Vulcan XL426 marks 40 years since final flight",
+      "summary": "More than 100 visitors joined the Vulcan Restoration Trust to celebrate 40 years since the bomber's final flight into Southend Airport.",
+      "points": [
+        "XL426 made its final flight into London Southend Airport in 1986",
+        "More than 100 visitors attended the anniversary celebration on Saturday 19 December"
+      ],
+      "source": "Vulcan Restoration Trust",
+      "url": "https://avrovulcan.com/xl426/xl426-at-southend",
+      "time": "2026-12-21T05:30:00Z",
+      "desk": "owner",
+      "section": "stories",
+      "researched": true,
+      "body": [
+        "More than 100 visitors joined the Vulcan Restoration Trust at London Southend Airport on Saturday for a celebration marking 40 years since Avro Vulcan XL426 made its final flight into the airport.",
+        "The anniversary brought together past and present volunteers to look back on the aircraft's four decades at Southend.",
+        "Trust president Kevin Packard, one of the organisation's original founders, shared the history of XL426 through stories and photographs.",
+        "The event was also attended by the pilots who flew the aircraft on its high-speed taxi runs: Group Captain Bill Burnett and Squadron Leader Kev Rumens.",
+        "Group Captain Burnett cut the anniversary cake to applause from the visitors.",
+        "The trust thanked everyone who attended and paid tribute to London Southend Airport for its support over the years.",
+        "It said that support had helped save XL426 from the scrapyard and made it possible for visitors to see the aircraft run down the runway and hear its distinctive howl.",
+        "The Vulcan Restoration Trust has more information about the aircraft's history at Southend on its website."
+      ],
+      "also": [
+        {
+          "name": "XL426 at Southend: Vulcan Restoration Trust",
+          "url": "https://avrovulcan.com/xl426/xl426-at-southend"
+        }
+      ],
+      "researchNote": "Owner supplied the Vulcan Restoration Trust's full Facebook post and two photographs on 21 Dec 2026. Event took place Saturday 19 Dec 2026. Credit for both supplied photographs: Jason Gore Photography."
+    }
+  ]
+}
