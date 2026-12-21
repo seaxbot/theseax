@@ -5782,7 +5782,7 @@ function rankStories(list, now){ return list.slice().sort((a,b) => frontScore(b,
 function frontPicks(){
   const now = Date.now();
   const pid = pinnedId();
-  const list = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendSkipId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId());
+  const list = ED.stories.filter(inArea).filter(isTodayStory).filter(s => s.id !== pid && s.id !== weekendSkipId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId());
   const ranked = rankStories(list, now);
   let lead = null;
   const L = ED.lead || {};
@@ -6114,9 +6114,10 @@ function renderToday(){
   load(); setInterval(load, 15*60*1000);   /* picks up the 07:00, 12:30 and 17:00 bulletins without a reload */
 }
 /* ---------- news: tiered ---------- */
+function isTodayStory(s){ return dayKey(new Date(newsTime(s))) === dayKey(new Date()); } /* owner, 21 Dec 2026: front page and More Essex news show only today's stories; older ones leave the lists (they stay in the archive) */
 function renderNews(){
   const pid = pinnedId();
-  const all = ED.stories.filter(inArea).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId()).slice().sort(byTime);
+  const all = ED.stories.filter(inArea).filter(isTodayStory).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId()).slice().sort(byTime);
   /* stories in the special report box are not repeated in the grid or More Essex news (owner, 9 Dec 2026) */
   const used = new Set([...heroList.map(s => s && s.id), ...pkgIds()]);
   const ranked = rankStories(all.filter(s => !used.has(s.id)), Date.now());
