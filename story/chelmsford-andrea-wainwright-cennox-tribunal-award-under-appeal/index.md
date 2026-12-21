@@ -1,4 +1,4 @@
-# Chelmsford woman's £1.22m tribunal win is under appeal by Cennox
+# Chelmsford: woman wins £1.22m tribunal award as Cennox appeals
 
 **Andrea Wainwright won a discrimination tribunal case against Cennox. Her family says she has received £59,235 while Cennox appeals.**
 
