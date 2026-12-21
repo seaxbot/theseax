@@ -1545,9 +1545,17 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-holly-muncey-rnib-eclo-of-the-year-broomfield-orsett": {
+  "none": "no road named",
+  "sig": "[[], \"Broomfield\", null]"
+ },
  "essex-hospitals-flu-patients-nhs-england-sitrep-23-29-november": {
   "none": "no road named",
   "sig": "[[], \"Broomfield\", null]"
+ },
+ "essex-hospitals-staff-christmas-caring-mid-south-essex-nhs": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "essex-house-prices-september-2026-maldon-tendring": {
   "none": "no road named",
@@ -2499,6 +2507,10 @@
  "south-essex-father-jailed-child-cruelty-suffocation-mother-neglect": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
+ },
+ "south-essex-mark-francois-mp-housing-infrastructure-challenge-minister": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "south-essex-older-people-mental-health-crisis-charity-kit-home": {
   "none": "no road named",
