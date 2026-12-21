@@ -3602,6 +3602,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "pending",
    "note": "Scheduled 12:02 run 21 Dec; Christmas services guide (owner push); fact: Halstead Young Farmers trees Sun 10 Jan, Farleigh Hospice register by 4pm Tue 5 Jan (xmas-services.json); none pending before; composer read The Seax; owner's illustration in preview; legal check x3; submitted to group admins for approval"
+  },
+  {
+   "g": "wickford-local",
+   "s": "christmas-services",
+   "t": 1797855061737,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "note": "Scheduled 12:02 run 21 Dec; Christmas services guide (owner push); fact: Barleylands 9am to 2.30pm 24 and 31 Dec, closed 25 to 28 Dec and 1 Jan (xmas-services.json); none pending before; composer read The Seax; owner's illustration in preview; legal check x3; submitted to group admins for approval"
   }
  ],
  "joins": [
