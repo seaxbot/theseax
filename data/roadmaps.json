@@ -857,6 +857,10 @@
   "town": "Clacton",
   "w": 1200
  },
+ "clacton-carnarvon-terrace-28-flats-council-homes": {
+  "none": "no road called Carnarvon Terrace near Clacton",
+  "sig": "[[\"Carnarvon Terrace\"], \"Clacton\", null]"
+ },
  "clacton-drug-gang-car-wash-cctv-seven-jailed-50-years": {
   "none": "no road named",
   "sig": "[[], \"Clacton\", null]"
