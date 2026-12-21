@@ -63,7 +63,8 @@
    "until": "2026-12-21T06:00:00Z",
    "cmd": "python3 data/scheduled/2026-12-21-southend-vulcan-xl426-publish.py",
    "done": "",
-   "result": ""
+   "result": "",
+   "repeat_until": "PUSHED"
   }
  ]
 }
