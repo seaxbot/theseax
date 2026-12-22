@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wet
 ## Key points
 
 - Up to 1,700 single men aged 18 to 65, each staying up to nine months
-- Ministers decided to seek two more years; permission is sought for 10
+- Consultation closes just before midnight on 6 January
 - Home Office letter says no current plans to go above 1,245
 - Council leader says the site 'must close at the earliest opportunity'
 
