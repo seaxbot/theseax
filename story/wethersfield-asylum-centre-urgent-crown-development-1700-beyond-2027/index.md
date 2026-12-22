@@ -1,15 +1,15 @@
-# Wethersfield asylum plans: up to 1,700 men until 2037, documents show
+# Wethersfield asylum site 'must close', council leader says as plans go public
 
 **The Home Office's application is now public. The formal consultation, to 6 January, is for official bodies, but the council is urging residents to write in.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 16:59. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 17:03. Section: News. Topic: Council.
 
 ## Key points
 
 - Up to 1,700 single men aged 18 to 65, each staying up to nine months
 - Ministers decided to seek two more years; permission is sought for 10
 - Home Office letter says no current plans to go above 1,245
-- Council leader says the site 'must close at the earliest opportunity'
+- Council says parking on site would more than double
 
 ## The story
 
@@ -19,7 +19,7 @@ The formal consultation is for official bodies such as the council, not the gene
 
 Braintree District Council is still urging residents to send their views to the Ministry of Housing, Communities and Local Government before then. The ministry's page does not ask for public comments or say whether they would be considered.
 
-Its planning statement says ministers have decided to seek two more years. Permission for 10 would also allow a longer stay, it says, should they later wish to use the site beyond 2029.
+The Home Office's planning statement says ministers have decided to seek two more years. Permission for 10 would also allow a longer stay, it says, should they later wish to use the site beyond 2029.
 
 The ministry put the application on GOV.UK at midday, along with 31 documents and plans. It was accepted as valid the same day.
 
@@ -27,7 +27,7 @@ It asks for full planning permission to carry on housing single men aged 18 to 6
 
 After the 10 years, the Home Office would have up to six months, to October 2037, to clear the site.
 
-## Council: Wethersfield 'must close'
+## What the council says
 
 Braintree District Council responded on Tuesday afternoon. Its leader, Cllr Tom Cunningham, said: "For the third time, the Council's powers as the Local Planning Authority in relation to Wethersfield have been bypassed.
 
