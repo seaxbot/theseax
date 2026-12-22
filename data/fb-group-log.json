@@ -2835,9 +2835,9 @@
    "s": "christmas-services",
    "t": 1797934320000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1002-b3",
-   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25)"
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25); LIVE: approved (notification 12:05)"
   },
   {
    "g": "braintree-hub-2264",
@@ -2934,9 +2934,9 @@
    "s": "tendring-council-rents-4-5-percent-rise-council-tax-2-99-percent-2027-28",
    "t": 1797934514000,
    "h": "Tendring council rents set to rise by nearly £5 a week next year",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1002-b4",
-   "note": "Scheduled 10:02 run 22 Dec; crosspost batch from The Clacton On Sea Community Page (Tendring groups); hook: tenants face avg £4.88 a week more, to £113.34; district council tax share set to rise 2.99% (all in story); map preview of Tendring (story's own picture); ?ref=fbg-x-tendring; composer The Seax; legal check x3 (no person named beyond story, council budget facts only); Frinton talk left out (no politics rule); Frinton connect shows 1 pending at 10:17 (not in Published or Declined)"
+   "note": "Scheduled 10:02 run 22 Dec; crosspost batch from The Clacton On Sea Community Page (Tendring groups); hook: tenants face avg £4.88 a week more, to £113.34; district council tax share set to rise 2.99% (all in story); map preview of Tendring (story's own picture); ?ref=fbg-x-tendring; composer The Seax; legal check x3 (no person named beyond story, council budget facts only); Frinton talk left out (no politics rule); Frinton connect shows 1 pending at 10:17 (not in Published or Declined); LIVE: approved (notification 12:05)"
   },
   {
    "g": "spotted-in-colchester-7014",
@@ -3186,9 +3186,9 @@
    "s": "christmas-services",
    "t": 1797937610000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1102-b1",
-   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08"
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08; LIVE: crossposted notification seen 12:05"
   },
   {
    "g": "united-thurrock-forum",
@@ -3294,9 +3294,9 @@
    "s": "north-stifford-31-homes-rare-thames-terrace-grassland-essex-wildlife-trust-objects",
    "t": 1797938176000,
    "h": "North Stifford: 31 homes could destroy rare grassland, trust warns",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1102-b4",
-   "note": "Scheduled 11:02 run 22 Dec; w8 Thurrock planning story, under 24h; crosspost batch from Thurrock- Essex (Thurrock groups without it); hook: up to 31 homes on green belt land off Harrington Crescent, North Stifford; Essex Wildlife Trust says site 'very likely' holds rare Thames Terrace grassland and wants spring/summer surveys before a decision (all attributed, in story; applicant not named); preview Essex Wildlife Trust logo (charity's own logo, same as earlier posts); ?ref=fbg-x-thurrock; none pending before; composer The Seax; legal check x3; in Pending list 11:17"
+   "note": "Scheduled 11:02 run 22 Dec; w8 Thurrock planning story, under 24h; crosspost batch from Thurrock- Essex (Thurrock groups without it); hook: up to 31 homes on green belt land off Harrington Crescent, North Stifford; Essex Wildlife Trust says site 'very likely' holds rare Thames Terrace grassland and wants spring/summer surveys before a decision (all attributed, in story; applicant not named); preview Essex Wildlife Trust logo (charity's own logo, same as earlier posts); ?ref=fbg-x-thurrock; none pending before; composer The Seax; legal check x3; in Pending list 11:17; LIVE: approved (notification 12:05)"
   },
   {
    "g": "corringham-and-stanford-le-hope-together",
@@ -3603,6 +3603,42 @@
    "result": "live",
    "batch": "22dec-1102-b11",
    "note": "Scheduled 11:02 run 22 Dec; w6 Stansted transport story, about 24.5h old (under the 36h rule for weight 5+); crosspost batch from Bishops Stortford - Sawbridgeworth - Stanstead - Great Dunmow to Uttlesford groups; hook: Ryanair Glasgow flight turned back to Stansted soon after take-off Monday with a door seal problem, landed safely, replacement plane 8.35am (all in story); story picture (Ryanair planes at Stansted); ?ref=fbg-x-uttlesford; none pending before; composer The Seax; legal check x3; all three in Published list 11:38"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "southend-riley-bigham-jailed-nine-years-attack-pregnant-woman",
+   "t": 1797941217917,
+   "h": "Man who attacked pregnant woman in Southend jailed for nine years",
+   "result": "pending",
+   "batch": "22dec-1202-b1",
+   "note": "Scheduled 12:02 run 22 Dec; w7 Southend court result (sentenced, so not active), named in 11:43 owner push for Southend groups; crosspost from Our Southend; hook: 19-year-old threw cleaning fluid in pregnant woman's face and kicked her in the stomach in the Southend area, jailed nine years, police praised her courage (all in story; victim not identified, defendant not named in hook); preview Essex Police picture; ?ref=fbg-x-southend; composer The Seax; legal check x3"
+  },
+  {
+   "g": "new-leigh-on-sea-residents",
+   "s": "southend-riley-bigham-jailed-nine-years-attack-pregnant-woman",
+   "t": 1797941217917,
+   "h": "Man who attacked pregnant woman in Southend jailed for nine years",
+   "result": "live",
+   "batch": "22dec-1202-b1",
+   "note": "Scheduled 12:02 run 22 Dec; w7 Southend court result (sentenced, so not active), named in 11:43 owner push for Southend groups; crosspost from Our Southend; hook: 19-year-old threw cleaning fluid in pregnant woman's face and kicked her in the stomach in the Southend area, jailed nine years, police praised her courage (all in story; victim not identified, defendant not named in hook); preview Essex Police picture; ?ref=fbg-x-southend; composer The Seax; legal check x3"
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "southend-riley-bigham-jailed-nine-years-attack-pregnant-woman",
+   "t": 1797941217917,
+   "h": "Man who attacked pregnant woman in Southend jailed for nine years",
+   "result": "live",
+   "batch": "22dec-1202-b1",
+   "note": "Scheduled 12:02 run 22 Dec; w7 Southend court result (sentenced, so not active), named in 11:43 owner push for Southend groups; crosspost from Our Southend; hook: 19-year-old threw cleaning fluid in pregnant woman's face and kicked her in the stomach in the Southend area, jailed nine years, police praised her courage (all in story; victim not identified, defendant not named in hook); preview Essex Police picture; ?ref=fbg-x-southend; composer The Seax; legal check x3"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "southend-riley-bigham-jailed-nine-years-attack-pregnant-woman",
+   "t": 1797941217917,
+   "h": "Man who attacked pregnant woman in Southend jailed for nine years",
+   "result": "live",
+   "batch": "22dec-1202-b1",
+   "note": "Scheduled 12:02 run 22 Dec; w7 Southend court result (sentenced, so not active), named in 11:43 owner push for Southend groups; crosspost from Our Southend; hook: 19-year-old threw cleaning fluid in pregnant woman's face and kicked her in the stomach in the Southend area, jailed nine years, police praised her courage (all in story; victim not identified, defendant not named in hook); preview Essex Police picture; ?ref=fbg-x-southend; composer The Seax; legal check x3"
   }
  ],
  "joins": [
