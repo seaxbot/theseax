@@ -2394,9 +2394,9 @@
    "s": "christmas-services",
    "t": 1797931026165,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-0902-b3",
-   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late"
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late; admin approved (notification about 10:01), logged live 10:08"
   },
   {
    "g": "holland-on-sea-community-news-7337",
@@ -2775,6 +2775,42 @@
    "result": "live",
    "batch": "22dec-0902-b11",
    "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Epping Forest), written in Ongar Community Group with 2 groups added; fact: households without garden waste can book a tree collection through St Clare Hospice (xmas-services.json epping-forest bins); not given to these groups before; my_pending_content empty in all 3 before (Epping Community Group, Epping Forest Life, Loughton Essex Group, Waltham Abbey left out: Seax posts pending; Loughton Mums and Dads and Everyone left out: its sister group had the guide today); composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-epping-forest #epping-forest; legal check x3; Post 09:40:45; all 3 found in my_posted_content"
+  },
+  {
+   "g": "we-love-southendonsea-nsea",
+   "s": "christmas-services",
+   "t": 1797933930000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b1",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from We Love Southend; fact: Southend real tree drop-off points incl Belfairs, Chalkwell, Priory, Southchurch Park East 29 Dec to 15 Jan (xmas-services.json); #southend; save ask; none pending before; composer The Seax; owner's illustration; legal check x3; all four in Published list 10:07"
+  },
+  {
+   "g": "new-leigh-on-sea-residents",
+   "s": "christmas-services",
+   "t": 1797933931000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b1",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from We Love Southend; fact: Southend real tree drop-off points incl Belfairs, Chalkwell, Priory, Southchurch Park East 29 Dec to 15 Jan (xmas-services.json); #southend; save ask; none pending before; composer The Seax; owner's illustration; legal check x3; all four in Published list 10:07"
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "christmas-services",
+   "t": 1797933932000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b1",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from We Love Southend; fact: Southend real tree drop-off points incl Belfairs, Chalkwell, Priory, Southchurch Park East 29 Dec to 15 Jan (xmas-services.json); #southend; save ask; none pending before; composer The Seax; owner's illustration; legal check x3; all four in Published list 10:07"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "christmas-services",
+   "t": 1797933933000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b1",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from We Love Southend; fact: Southend real tree drop-off points incl Belfairs, Chalkwell, Priory, Southchurch Park East 29 Dec to 15 Jan (xmas-services.json); #southend; save ask; none pending before; composer The Seax; owner's illustration; legal check x3; all four in Published list 10:07"
   }
  ],
  "joins": [
