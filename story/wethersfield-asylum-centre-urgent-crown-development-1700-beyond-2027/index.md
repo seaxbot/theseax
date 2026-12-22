@@ -1,54 +1,68 @@
-# Wethersfield asylum site plans published for 10 more years
+# Wethersfield asylum plans: up to 1,700 men until 2037, documents show
 
-**The Home Office's documents for keeping the former RAF base near Braintree as asylum housing are now public.**
+**The Home Office's application for the former RAF base near Braintree was published today. It says it has no current plans to house more than 1,245.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 12:00. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 12:56. Section: News. Topic: Council.
 
 ## Key points
 
-- Documents published on GOV.UK on 22 December
-- Application seeks 10 years' temporary use
-- Braintree District Council says it will object
+- Up to 1,700 single men aged 18 to 65, each staying up to nine months
+- Home Office letter says no current plans to go above 1,245
+- Official bodies have until 6 January to respond; Braintree District Council says it will object
 
 ## The story
 
-On Tuesday 22 December 2026 the Government published the documents behind its bid to keep RAF Wethersfield as asylum accommodation. A GOV.UK page says they support an Urgent Crown Development application for the 10-year temporary use of the former airbase near Braintree as non-detained asylum accommodation.
+The Home Office wants to keep the former RAF Wethersfield airbase as asylum accommodation for up to 1,700 men until April 2037, documents published on Tuesday 22 December show.
 
-Under the plan, the Home Office wants permission to house up to 1,700 asylum seekers at the former RAF Wethersfield airbase after April 2027, when its current planning permission runs out.
+The Ministry of Housing, Communities and Local Government put the application on GOV.UK at midday, along with 31 documents and plans. It was accepted as valid the same day.
 
-Braintree District Council said it learnt of the plan in a letter from the Ministry of Housing, Communities and Local Government on Monday.
+It asks for full planning permission to carry on housing single men aged 18 to 65 at the site near Braintree. Each man would stay for no more than nine months. The use would last 10 years, with up to six months after that, to October 2037, to clear the site.
 
-That letter confirmed the Home Office's application can go ahead under the Urgent Crown Development route, because it has been deemed "Nationally Important and Urgent". The route lets central government seek permission directly from the Secretary of State, rather than through the council.
+## 'No plans' to go above 1,245
 
-## Council considering legal options
+In a letter to the ministry dated 22 December, the Home Office's asylum accommodation team said its paperwork was prepared on the basis of 1,700 people to give it room to change how it runs the site in future.
 
-In a statement, the council said: "The use of urgent powers raises serious questions when the site has been operating since July 2023 and its use has already been extended once."
+It said there were "currently no plans to increase occupancy beyond 1,245".
 
-It added: "While the Secretary of State has yet to determine the application, we will be making our objections known and are considering all available legal options."
+The same letter says about 89 staff would be on site each day if it held 1,700 people. Staffing is lower than that now and would rise only if more people were housed there.
 
-Braintree District Council said it expects to see the submitted plans in the coming weeks. It will go through them "line by line" to make sure the Home Office is doing everything it can to keep the site self-contained and limit the impact on residents.
+## What would be built
 
-## How long could it stay open?
+The application covers existing buildings and modular blocks, the refurbishment of some buildings, and new modular units for a kitchen and dining hall, healthcare and recreation. The Home Office letter says there would be 15 new units in three clusters.
 
-Braintree District Council's statement does not say how long the Home Office wants to use the site. Braintree MP Sir James Cleverly has said the application would keep it open until April 2037, according to the Colchester Gazette.
+## Who decides
 
-Full details of the application are in the documents now on GOV.UK, which The Seax is still reading.
+The decision lies with the Secretary of State, not Braintree District Council. The ministry told the council on 30 November that the plan had been deemed "Nationally Important and Urgent", which lets the Home Office apply to the Government directly under the Urgent Crown Development route.
+
+The GOV.UK page lists a consultation period for statutory consultees, the official bodies that must be asked for their views. It runs from 22 December until 11.59pm on 6 January 2027. The page does not describe a public consultation.
+
+It also says the Secretary of State has directed that some information is sensitive and will not be published. Application documents can be inspected in person at the council's offices at Causeway House, Braintree, and by appointment at the ministry's office in Birmingham.
+
+## Council to object
+
+Braintree District Council has said it will object and is considering all its legal options. It has questioned the use of urgent powers for a site that has been open since July 2023 and has already had its life extended once.
+
+The council said it would go through the plans "line by line" to check the Home Office is doing all it can to keep the site self-contained and limit the effect on residents.
+
+Braintree's Conservative MP, Sir James Cleverly, has called the extension and expansion unacceptable and said it shows a lack of respect for local people, LBC reported.
+
+Essex Police has asked the Home Office to pay for more officers if numbers at the site rise, the county's police, fire and crime panel heard this month.
 
 ## How the site got here
 
 Asylum seekers first arrived at Wethersfield on 12 July 2023, under emergency planning powers. The council challenged the use of those powers, but the High Court ruled in December 2023 that the Home Office had acted lawfully.
 
-A Special Development Order then came into force in April 2024. It extended the site's use for three years, to April 2027, with up to six months to wind it down.
-
-Legally, the site has a legal maximum of 1,700 people and a standard capacity of 800. The Home Office has said it plans to make 1,245 its standard capacity.
+A Special Development Order then came into force in April 2024. It allowed the site to be used for three years, to April 2027, with a legal maximum of 1,700 people.
 
 Villagers have recently set up a campaign to buy the base and turn it into a Cold War museum, in a bid to stop its use as an asylum centre.
 
 ## Sources
 
-- [Braintree District Council](https://www.braintree.gov.uk/wethersfieldairfield)
+- [GOV.UK](https://www.gov.uk/guidance/urgent-crown-development-application-raf-wethersfield)
 - [GOV.UK: Urgent Crown Development application, RAF Wethersfield](https://www.gov.uk/guidance/urgent-crown-development-application-raf-wethersfield)
+- [Home Office letter of 22 December clarifying capacity (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a6323337626e2f3df8ce7/Urgent_Crown_Development__Wethersfield_Clarifications.pdf)
 - [Braintree District Council: Wethersfield updates](https://www.braintree.gov.uk/wethersfieldairfield)
+- [LBC: reaction to the Wethersfield plans](https://www.lbc.co.uk/article/raf-base-asylum-seekers-braintree-5Hjdnzd_2/)
 - [The Telegraph via Yahoo: villagers plan to buy base](https://www.yahoo.com/news/us/articles/villagers-plan-buy-military-t-161239499.html)
 
 ---
