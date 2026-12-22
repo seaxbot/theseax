@@ -4284,9 +4284,9 @@
    "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
    "t": 1797945390000,
    "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
-   "result": "live",
+   "result": "pending",
    "batch": "22dec-1302-b5",
-   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 13:09 Wethersfield, county-wide biggest-first batch; crosspost from MALDON 53k (preview main gate picture; composer allows 9 added groups, 'limit for sharing' message is the composer cap, not a warning); hook: plans published today, planning statement says ministers decided to seek two more years with permission for 10 sought should they later wish to use the base beyond 2029, up to 1,700 men each staying up to nine months, here is what the documents say (all in story); Epping Community Group (5 pending), Friends of Southend (pending), Essex Is United (2 pending) left out; ?ref=fbg-x-essex; composer The Seax; legal check x3; Post clicked about 2 min 30 s after b4 (clock misjudged)"
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 13:09 Wethersfield, county-wide biggest-first batch; crosspost from MALDON 53k (preview main gate picture; composer allows 9 added groups, 'limit for sharing' message is the composer cap, not a warning); hook: plans published today, planning statement says ministers decided to seek two more years with permission for 10 sought should they later wish to use the base beyond 2029, up to 1,700 men each staying up to nine months, here is what the documents say (all in story); Epping Community Group (5 pending), Friends of Southend (pending), Essex Is United (2 pending) left out; ?ref=fbg-x-essex; composer The Seax; legal check x3; Post clicked about 2 min 30 s after b4 (clock misjudged) | 14:02 run: my_pending_content shows it still pending, corrected from live."
   },
   {
    "g": "thurrock-essex-2344",
@@ -4673,6 +4673,15 @@
    "result": "live",
    "batch": "22dec-1402-b3",
    "note": "22 Dec 14:02 run, crosspost ref=fbg-x-maldon"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "north-stifford-31-homes-rare-thames-terrace-grassland-essex-wildlife-trust-objects",
+   "t": 1797949129028,
+   "h": "North Stifford: 31 homes could destroy rare grassland, trust warns",
+   "result": "live",
+   "batch": "22dec-1402-b4",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-thurrock"
   }
  ],
  "joins": [
