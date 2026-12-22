@@ -3171,6 +3171,33 @@
    "result": "live",
    "batch": "22dec-1002-b12",
    "note": "Scheduled 10:02 run 22 Dec; w6, under 24h; crosspost batch from Braintree Essex Community (Braintree groups); hook: community midwife Gemma May has worked almost every Christmas Day since 2008 at WJC Birthing Unit, Braintree; hats, themed scrubs, elves and angels (all in story, named by the trust); story's own picture; ?ref=fbg-x-braintree; none pending before; composer The Seax; legal check x3; all three in Published list 10:41"
+  },
+  {
+   "g": "grays-discussion-page",
+   "s": "christmas-services",
+   "t": 1797937610000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "22dec-1102-b1",
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "christmas-services",
+   "t": 1797937610000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "22dec-1102-b1",
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "christmas-services",
+   "t": 1797937610000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "22dec-1102-b1",
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08"
   }
  ],
  "joins": [
