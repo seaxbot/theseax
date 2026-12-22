@@ -2224,8 +2224,8 @@
    "s": "christmas-services",
    "t": 1797928076967,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Epping Forest no garden waste 28 Dec to 10 Jan, restarts Tue 12 Jan, real tree in green bin (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #epping-forest; legal check x3; Post 08:27:40; submitted to group admins for approval"
+   "result": "live",
+   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Epping Forest no garden waste 28 Dec to 10 Jan, restarts Tue 12 Jan, real tree in green bin (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #epping-forest; legal check x3; Post 08:27:40; submitted to group admins for approval; approved (notification 12:23)"
   },
   {
    "g": "friends-of-southend",
@@ -3186,9 +3186,9 @@
    "s": "christmas-services",
    "t": 1797937610000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "live",
+   "result": "pending",
    "batch": "22dec-1102-b1",
-   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08; LIVE: crossposted notification seen 12:05"
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08; LIVE: crossposted notification seen 12:05; 12:24 check: still in Pending list (the crosspost notification was not approval)"
   },
   {
    "g": "united-thurrock-forum",
@@ -3780,9 +3780,9 @@
    "s": "clacton-thriving-town-centre-vision-adopted-funding-still-to-be-found",
    "t": 1797941774839,
    "h": "Clacton: council adopts town centre vision, with funding still to be found",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b4",
-   "note": "Scheduled 12:02 run 22 Dec; w6 Clacton town centre vision (published 11:58, posted after the 15-minute picture wait), owner's strongest Clacton story in the 11:43 push; crosspost from Spotted in Clacton (UNFILTERED) to Holland on Sea only (Clacton On Sea Community Page bans flooding, Frinton groups no council politics, official spotted and Spotted in Clacton and surrounding blocked by pending posts); hook: plan shaped by more than 1,500 people's views adopted, money for longer-term ideas not yet found; preview mural picture from the story; ?ref=fbg-x-clacton; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; w6 Clacton town centre vision (published 11:58, posted after the 15-minute picture wait), owner's strongest Clacton story in the 11:43 push; crosspost from Spotted in Clacton (UNFILTERED) to Holland on Sea only (Clacton On Sea Community Page bans flooding, Frinton groups no council politics, official spotted and Spotted in Clacton and surrounding blocked by pending posts); hook: plan shaped by more than 1,500 people's views adopted, money for longer-term ideas not yet found; preview mural picture from the story; ?ref=fbg-x-clacton; composer The Seax; legal check x3; crosspost notification 12:23"
   },
   {
    "g": "chelmsford-community-hub-7158",
@@ -3807,9 +3807,9 @@
    "s": "christmas-services",
    "t": 1797941955276,
    "h": "Christmas services guide",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b5",
-   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3; crosspost notification 12:23"
   },
   {
    "g": "chelmsford-maldon-wickford-localsconnect-0934",
@@ -3846,6 +3846,15 @@
    "result": "live",
    "batch": "22dec-1202-b6",
    "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), single post; new fact for this group: Essex libraries in the Maldon district close 5pm Christmas Eve where normally open, shut 25 to 28 Dec (xmas-services.json libraries); #maldon; bookmark ask; owner's illustration in preview; none pending before; composer The Seax; legal check x3"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "north-stifford-31-homes-rare-thames-terrace-grassland-essex-wildlife-trust-objects",
+   "t": 1797942329474,
+   "h": "North Stifford: 31 homes could destroy rare grassland, trust warns",
+   "result": "pending",
+   "batch": "22dec-1202-b7",
+   "note": "Scheduled 12:02 run 22 Dec; w8 Thurrock planning story, single post (Little Thurrock News, South Ockendon News, East Tilbury/Chadwell/Grays and Stanford and Corringham families all show a Seax post pending); hook: up to 31 homes on green belt south of Harrington Crescent, Essex Wildlife Trust warns rare grassland could be lost, applicant says homes are needed (both sides, all in story); preview Essex Wildlife Trust logo (charity logo rule); ?ref=fbg-united-thurrock-forum; composer The Seax; legal check x3"
   }
  ],
  "joins": [
