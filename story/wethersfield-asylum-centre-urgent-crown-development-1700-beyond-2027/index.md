@@ -1,8 +1,8 @@
 # Wethersfield asylum plans: up to 1,700 men until 2037, documents show
 
-**The Home Office's application for the former RAF base near Braintree was published today. Its papers say ministers have decided on two more years, with 10 sought in case they want longer.**
+**The Home Office's application for the former RAF base near Braintree was published today. Its papers say ministers have decided to seek two more years, with 10 sought in case they want longer.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 13:12. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 13:15. Section: News. Topic: Council.
 
 ## Key points
 
