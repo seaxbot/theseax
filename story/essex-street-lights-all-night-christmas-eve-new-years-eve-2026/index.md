@@ -2,7 +2,7 @@
 
 **The county council says it will help people who are out late. Last year the lights stayed on right through the festive period.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 22 December 2026, 16:38 (UK time). Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 22 December 2026, 16:38 (UK time). Updated: Tuesday 22 December 2026, 16:45. Section: News. Topic: Travel.
 
 ## Key points
 

@@ -1,6 +1,24 @@
 [
  {
   "ids": [
+   "essex-street-lights-all-night-christmas-eve-new-years-eve-2026"
+  ],
+  "match": "(?!x)x",
+  "name": "A street light switched on at dusk",
+  "label": "Picture",
+  "wide": "/img/people/essex-street-lights-all-night-christmas-eve-new-years-eve-2026-v2-wide.jpg",
+  "og": "/img/people/essex-street-lights-all-night-christmas-eve-new-years-eve-2026-v2-og.jpg",
+  "creator": "",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "owner supplied",
+  "noCaption": true,
+  "plainCaption": "",
+  "addedBy": "owner, 22 Dec 2026 16:45"
+ },
+ {
+  "ids": [
    "anglia-ruskin-climate-shocks-uk-food-bills-billions-report"
   ],
   "name": "Picture supplied by Anglia Ruskin University",
@@ -687,8 +705,7 @@
  },
  {
   "ids": [
-   "basildon-street-lights-overnight-could-go-off-again-barnes-savings",
-   "essex-street-lights-all-night-christmas-eve-new-years-eve-2026"
+   "basildon-street-lights-overnight-could-go-off-again-barnes-savings"
   ],
   "name": "A street light at night",
   "label": "Picture",
