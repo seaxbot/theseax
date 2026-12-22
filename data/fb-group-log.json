@@ -1024,8 +1024,8 @@
    "s": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
    "t": 1797699196000,
    "h": "Essex mental health trust has England's lowest staff flu jab rate",
-   "result": "pending",
-   "note": "Scheduled 16:02 run 19 Dec; OWNER PUSH flu jab; no Seax post pending before; right picture in the preview; composer read The Seax; legal check x3; submitted to group admins for approval (Pending 1)"
+   "result": "live",
+   "note": "Scheduled 16:02 run 19 Dec; OWNER PUSH flu jab; no Seax post pending before; right picture in the preview; composer read The Seax; legal check x3; submitted to group admins for approval (Pending 1) | approved, live in Published 22 Dec 20:10"
   },
   {
    "g": "braintree-hub-2264",
@@ -3852,9 +3852,9 @@
    "s": "north-stifford-31-homes-rare-thames-terrace-grassland-essex-wildlife-trust-objects",
    "t": 1797942329474,
    "h": "North Stifford: 31 homes could destroy rare grassland, trust warns",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b7",
-   "note": "Scheduled 12:02 run 22 Dec; w8 Thurrock planning story, single post (Little Thurrock News, South Ockendon News, East Tilbury/Chadwell/Grays and Stanford and Corringham families all show a Seax post pending); hook: up to 31 homes on green belt south of Harrington Crescent, Essex Wildlife Trust warns rare grassland could be lost, applicant says homes are needed (both sides, all in story); preview Essex Wildlife Trust logo (charity logo rule); ?ref=fbg-united-thurrock-forum; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; w8 Thurrock planning story, single post (Little Thurrock News, South Ockendon News, East Tilbury/Chadwell/Grays and Stanford and Corringham families all show a Seax post pending); hook: up to 31 homes on green belt south of Harrington Crescent, Essex Wildlife Trust warns rare grassland could be lost, applicant says homes are needed (both sides, all in story); preview Essex Wildlife Trust logo (charity logo rule); ?ref=fbg-united-thurrock-forum; composer The Seax; legal check x3 | approved, live in Published 22 Dec 20:10"
   },
   {
    "g": "spotted-in-colchester-7014",
@@ -5033,6 +5033,14 @@
    "result": "live",
    "batch": "22dec-1802-b4",
    "note": "22 Dec 18:02 run, single with card (street light), ref=fbg-x-braintree; composer read The Seax; legal check x3; fbcheck OK; live in group feed (Just now)"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797969915571,
+   "h": "Wethersfield asylum site could hold up to 1,700 men until 2037, plans show",
+   "result": "pending",
+   "note": "20:02 run, single, picture card shown, ref fbg-united-thurrock-forum; submitted to group admins for approval"
   }
  ],
  "joins": [
