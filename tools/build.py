@@ -2390,7 +2390,7 @@ def story_page(sec, it, more):
     # owner, 21 Nov 2026: an updated story says clearly "Updated 2 hours ago" and then when it was first published;
     # the relative time is filled in by the reader's browser (UPD_AGO_JS), with the full date as the fallback
     if up and t and up > t + timedelta(minutes=5):
-        meta.append(f'<span class="upd" style="font-weight:700;color:#c8102e">Updated <time class="ago" datetime="{iso(up)}">{E(uk_long(up))}</time></span>')
+        meta.append(f'<span class="upd" style="font-weight:700;color:#c8102e">Updated <time datetime="{iso(up)}">{E(uk_long(up))}</time></span>')
         meta.append(f'<span>First published <time datetime="{iso(t)}">{E(uk_long(t))}</time></span>')
     elif t:
         meta.append(f'<time datetime="{iso(t)}">{E(uk_long(t))}</time>')
