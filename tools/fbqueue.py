@@ -5,8 +5,8 @@ Runs hourly in .github/workflows/fb-queue.yml, before each groups desk run. It d
 desk used to do on the owner's Max plan usage:
   1. picks the stories to push (owner push blocks at the top of ops/fbgroups.md first, then weight 6+ from the
      last 24 hours, newest and heaviest first),
-  2. matches each story to eligible groups (status on/caution, right town, not already posted, under 3 Seax posts
-     in 24 hours, most-followed first),
+  2. matches each story to eligible groups (status on/caution, right town, never posted there before,
+     most-followed first),
   3. asks a small Claude model to write a different two-sentence hook for every story-group pair, read each
      group's rules, and run the legal check twice, dropping anything in doubt.
 The result goes to the branch "fb-queue" as queue.json (and queue.txt). The desk then only has to post.
@@ -33,7 +33,10 @@ if log.get("paused"):
     print("groups desk paused:", log.get("pauseReason")); sys.exit(0)
 posts = log.get("posts", [])
 since = (now - timedelta(hours=24)).timestamp() * 1000
-done = {(p.get("g"), p.get("s")) for p in posts}
+# owner, 22 Dec 2026: no cap on numbers, but never repeat a story in a group, so check the older posts too
+try: older = json.load(open("data/fb-group-log-archive.json")).get("posts", [])
+except Exception as e: sys.exit(f"cannot read the post archive, not queueing (would risk repeats): {e}")
+done = {(p.get("g"), p.get("s")) for p in posts + older}
 per_group_24h = {}
 pending = set()
 live_before = {}
@@ -78,7 +81,7 @@ for sid in pick:
     cands = []
     for g in groups:
         k = g["key"]
-        if (k, sid) in done or per_group_24h.get(k, 0) >= 3 or k in pending: continue
+        if (k, sid) in done or k in pending: continue
         if g.get("kind") in ("sport", "politics") and "sport" not in w: continue
         if g.get("days") and TODAY_ISO not in g["days"]: continue
         tag = s.get("tag") or ""
@@ -109,7 +112,6 @@ while len(order) < PAIRS_PER_RUN and any(by.values()):
 used_g = {}
 final = []
 for sid, g in order:
-    if used_g.get(g["key"], 0) + per_group_24h.get(g["key"], 0) >= 3: continue
     used_g[g["key"]] = used_g.get(g["key"], 0) + 1
     final.append((sid, g))
 if not final:
