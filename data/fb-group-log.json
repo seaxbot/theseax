@@ -2973,6 +2973,33 @@
    "result": "live",
    "batch": "22dec-1002-b5",
    "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Spotted in Colchester; fact: St Helena Hospice volunteers collect registered real trees CO1 to CO9 and CO11 to CO16, 9 to 11 Jan, for a donation (xmas-services.json); #colchester; share ask; none pending before; composer The Seax; owner's illustration; legal check x3; all four in Published list 10:20 (Tiptree had the same tree fact on an earlier day, worded differently)"
+  },
+  {
+   "g": "loughton-mums-dads-everyone",
+   "s": "christmas-services",
+   "t": 1797934890000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b6",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Loughton Mums & Dads and Everyone; fact: Epping Forest Civic Offices, contact centre and Limes Centre close noon Christmas Eve, reopen 9am Mon 4 Jan (xmas-services.json); #epping-forest; keep ask; none pending before; composer The Seax; owner's illustration; legal check x3; all three in Published list 10:22"
+  },
+  {
+   "g": "local-support-north-weald-epping",
+   "s": "christmas-services",
+   "t": 1797934891000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b6",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Loughton Mums & Dads and Everyone; fact: Epping Forest Civic Offices, contact centre and Limes Centre close noon Christmas Eve, reopen 9am Mon 4 Jan (xmas-services.json); #epping-forest; keep ask; none pending before; composer The Seax; owner's illustration; legal check x3; all three in Published list 10:22"
+  },
+  {
+   "g": "epping-newbies",
+   "s": "christmas-services",
+   "t": 1797934892000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b6",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Loughton Mums & Dads and Everyone; fact: Epping Forest Civic Offices, contact centre and Limes Centre close noon Christmas Eve, reopen 9am Mon 4 Jan (xmas-services.json); #epping-forest; keep ask; none pending before; composer The Seax; owner's illustration; legal check x3; all three in Published list 10:22"
   }
  ],
  "joins": [
