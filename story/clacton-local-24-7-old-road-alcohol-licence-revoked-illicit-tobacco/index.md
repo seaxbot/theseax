@@ -1,6 +1,6 @@
 # Clacton 24-hour shop loses alcohol licence after illicit tobacco found
 
-**A 24-hour shop in Old Road has had its alcohol licence revoked. Councillors said it was poorly managed.**
+**A shop in Old Road has had its alcohol licence revoked. Councillors said it was poorly managed.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Tuesday 22 December 2026, 23:37 (UK time). Section: News. Topic: Council.
 
