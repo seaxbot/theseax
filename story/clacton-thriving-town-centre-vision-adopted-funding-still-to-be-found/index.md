@@ -2,7 +2,7 @@
 
 **More than 1,500 people had their say on Clacton Thriving. Drawing it up cost £100,000, and its longer-term ideas depend on money not yet secured.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Tuesday 22 December 2026, 11:58 (UK time). Section: News. Topic: Housing.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Tuesday 22 December 2026, 11:58 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
