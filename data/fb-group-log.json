@@ -2811,6 +2811,24 @@
    "result": "live",
    "batch": "22dec-1002-b1",
    "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from We Love Southend; fact: Southend real tree drop-off points incl Belfairs, Chalkwell, Priory, Southchurch Park East 29 Dec to 15 Jan (xmas-services.json); #southend; save ask; none pending before; composer The Seax; owner's illustration; legal check x3; all four in Published list 10:07"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "christmas-services",
+   "t": 1797934130000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b2",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from All Things Canvey; fact: Castle Point offices close 3pm Christmas Eve, reopen 8.45am Tue 29 Dec, holiday emergencies 0800 833 162 (xmas-services.json); #castle-point; share ask; none pending before; composer The Seax; owner's illustration; legal check x3; both in Published list 10:09"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "christmas-services",
+   "t": 1797934131000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b2",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from All Things Canvey; fact: Castle Point offices close 3pm Christmas Eve, reopen 8.45am Tue 29 Dec, holiday emergencies 0800 833 162 (xmas-services.json); #castle-point; share ask; none pending before; composer The Seax; owner's illustration; legal check x3; both in Published list 10:09"
   }
  ],
  "joins": [
