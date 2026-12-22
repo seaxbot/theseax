@@ -2,7 +2,7 @@
 
 **Essex Wildlife Trust wants Thurrock Council to refuse the green belt plan. The applicant says the land is suitable and the homes are needed.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: North Stifford, Essex, England. Published: Tuesday 22 December 2026, 08:20 (UK time). Section: News. Topic: Planning.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: North Stifford, Essex, England. Published: Tuesday 22 December 2026, 08:20 (UK time). Updated: Tuesday 22 December 2026, 08:26. Section: News. Topic: Planning.
 
 ## Key points
 

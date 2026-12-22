@@ -820,11 +820,17 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .xm-feat p{margin:0 0 16px;font-size:16.5px;line-height:1.5;color:var(--ink2)}
 .xm-go{display:inline-block;background:#c8102e;color:#fff;font-weight:800;padding:10px 17px;border-radius:999px}
 .xm-more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px;position:relative}
+.xm-band{position:relative;overflow:hidden}
+.xm-snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.xm-snow i{position:absolute;top:-12px;width:7px;height:7px;border-radius:50%;background:#fff;opacity:.75;animation:xmfall linear infinite}
+@keyframes xmfall{to{transform:translate3d(24px,1500px,0)}}
+@media(prefers-reduced-motion:reduce){.xm-snow{display:none}}
+.xm-more a{transition:transform .18s ease}.xm-more a:hover{transform:translateY(-4px) rotate(-.6deg)}
 .xm-more a{display:block;background:#fff;color:var(--ink);border-radius:10px;overflow:hidden;text-decoration:none;border-bottom:4px solid #d4a72c}
 .xm-more img{display:block;width:100%;height:auto;aspect-ratio:1200/655;object-fit:cover}
 .xm-mtext{padding:12px 14px 14px}
 .xm-more h3{margin:0;font-family:var(--serif);font-weight:800;font-size:18px;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
-@media(max-width:760px){.xm-feat{grid-template-columns:1fr}.xm-feat img{height:auto}.xm-more{grid-template-columns:1fr}.xm-band{padding:16px}.xm-head h2{font-size:30px}}
+@media(max-width:760px){.xm-feat{grid-template-columns:1fr}.xm-feat img{height:auto}.xm-more{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.xm-more h3{font-size:15.5px}.xm-band{padding:16px}.xm-head h2{font-size:30px}}
 @media (prefers-reduced-motion:reduce){.xm-star{animation:none}}
 /* ---------- The Weekend (data/weekend.json, owner's section, 21 Nov 2026) ---------- */
 #weekend{--pillar:#d79f2b}
@@ -5497,13 +5503,14 @@ function renderXmas(){
   const f = x.feature, fs = find(f.id), fh = (fs && fs.headline) || f.headline;
   if(!fh){ el.hidden = true; return; }
   const fhref = fs ? storyHref(fs) : "/story/" + encodeURIComponent(f.id) + "/";
-  const more = (x.more||[]).slice(0,3).map(m => { const ms = find(m.id), mh = (ms && ms.headline) || m.headline; if(!mh) return "";
+  const more = (x.more||[]).slice(0,9).map(m => { const ms = find(m.id), mh = (ms && ms.headline) || m.headline; if(!mh) return "";
     const mhref = m.href || (ms ? storyHref(ms) : "/story/" + encodeURIComponent(m.id) + "/");
     return `<a href="${esc(mhref)}">${m.image ? `<img src="${esc(m.image)}" alt="${esc(m.alt||"")}" width="1200" height="655" loading="lazy">` : ""}<div class="xm-mtext"><span class="xm-kick">${esc(m.kicker||"Christmas")}</span><h3>${esc(mh)}</h3></div></a>`; }).join("");
   const key = fh + "|" + more.length + "|" + (fs ? 1 : 0);
   if(!el.hidden && el.dataset.k === key) return;
   el.dataset.k = key; el.hidden = false;
-  el.innerHTML = `<div class="xm-band">
+  const snow = Array.from({length:22}, (_,i) => `<i style="left:${(i*4.6+1).toFixed(1)}%;animation-duration:${14+(i*7)%11}s;animation-delay:-${(i*5)%19}s;transform-origin:0 0;scale:${(0.5+(i%4)*0.25).toFixed(2)}"></i>`).join("");
+  el.innerHTML = `<div class="xm-band"><div class="xm-snow" aria-hidden="true">${snow}</div>
     <div class="xm-head"><h2><svg class="xm-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffd666" d="M12 1.8l2.9 6.6 7.2.6-5.5 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7L1.9 9l7.2-.6z"/></svg>${esc(x.title||"Christmas in Essex")}</h2>${x.strap ? `<small>${esc(x.strap)}</small>` : ""}</div>
     <a class="xm-feat" href="${esc(fhref)}">${f.image ? `<img src="${esc(f.image)}" alt="${esc(f.alt||"")}" width="1200" height="655" loading="lazy">` : ""}
       <div class="xm-ftext"><span class="xm-kick">${esc(f.kicker||"Christmas")}</span><h3>${esc(fh)}</h3>${f.dek ? `<p>${esc(f.dek)}</p>` : ""}<span class="xm-go">${esc(f.cta||"Read the story")} →</span></div></a>
