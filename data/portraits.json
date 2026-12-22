@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "hockley-greensward-lane-86-homes-care-home-councillors-fight-appeal"
+  ],
+  "name": "Aerial view of the Greensward Lane site in Hockley, outlined in red",
+  "label": "Picture",
+  "wide": "/img/people/hockley-greensward-lane-86-homes-care-home-councillors-fight-appeal-wide.jpg",
+  "og": "/img/people/hockley-greensward-lane-86-homes-care-home-councillors-fight-appeal-og.jpg",
+  "creator": "owner",
+  "provider": "owner",
+  "license": "",
+  "licenseUrl": "",
+  "source": "owner supplied 22 Dec 2026",
+  "addedBy": "owner request 22 Dec 2026 07:23",
+  "plainCaption": "The site off Greensward Lane, outlined in red, between Harrogate Drive and Beckney Wood"
+ },
+ {
+  "ids": [
    "harlow-karol-smosna-43-wanted-shop-theft-ipswich-braintree"
   ],
   "name": "Karol Smosna",
@@ -7447,8 +7463,7 @@
  {
   "ids": [
    "rochford-council-money-legal-challenge-local-plan-direction-11783-homes",
-   "rochford-early-voting-pilot-saturday-1-may-2027-mill-rayleigh",
-   "hockley-greensward-lane-86-homes-care-home-councillors-fight-appeal"
+   "rochford-early-voting-pilot-saturday-1-may-2027-mill-rayleigh"
   ],
   "match": "(?!x)x",
   "name": "The Civic Suite in Hockley Road, Rayleigh, where Rochford District Council meets",
