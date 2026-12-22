@@ -48,6 +48,7 @@ Councillors will look at the plans in January. The full council is due to set th
 - [Housing budget report (PDF)](https://tdcdemocracy.tendringdc.gov.uk/documents/s84843/A7%20Report%20and%20Appendix%20Combined.pdf)
 - [Council budget report (PDF)](https://tdcdemocracy.tendringdc.gov.uk/documents/s84825/A3%20Report%20-%20GF%20Initial%20Budget%20Proposals.pdf)
 - [Watch the meeting on YouTube](https://www.youtube.com/watch?v=383i870H9wU)
+- [Tendring District Council](https://www.tendringdc.gov.uk/news/council-leaders-set-out-initial-budget-proposals-for-2027-8)
 
 ---
 Story page: https://theseax.com/story/tendring-council-rents-4-5-percent-rise-council-tax-2-99-percent-2027-28/
