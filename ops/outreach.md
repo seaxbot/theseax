@@ -103,13 +103,15 @@ LATER ON 22 Dec (owner, 11:22):
 - Published from the new contacts' releases: the Bishop of Chelmsford's Christmas message (rewritten in full, with the
   diocese's picture) and Essex & Suffolk Water's Local Action round-up. The Bishop's New Year message for 2027 has also
   arrived: it is for New Year, so run it on 31 Dec or 1 Jan, not before.
-- PARTIES, still held so all five go on the same day: Labour's regional press address is easternpress@labour.org.uk
-  (read on laboureast.org.uk); Greens press@greenparty.org.uk; Reform UK media@reformparty.uk. The Conservatives' only
-  route is the contact form on conservatives.com (it has a "Press Office" option) and it REQUIRES a postcode, which the
-  owner has to supply. The Liberal Democrats' only route is the Typeform on libdems.org.uk/contact.
+- PARTIES: ALL FIVE DONE on 22 Dec between 11:37 and 11:41, same wording. Labour by email to easternpress@labour.org.uk
+  (read on laboureast.org.uk); Greens press@greenparty.org.uk; Reform UK media@reformparty.uk; Conservatives through the
+  contact form on conservatives.com ("Press Office" option; name The Seax Newsdesk, postcode CM1 1HL supplied by the
+  owner; the first submission was garbled by a typing fault, so a clean copy with an apology was sent straight after);
+  Liberal Democrats through the Typeform on libdems.org.uk/contact (subject "Press and media enquiry", same name and
+  postcode). Do not contact any of the five again about the media list unless all five are contacted together.
 
 STILL TO DO (next wave; check Sent first):
-- The five parties (see above); group leaders at ECC, Southend and Thurrock.
+- Group leaders at ECC, Southend and Thurrock (all parties the same way).
 - Unions still missing: UNISON Eastern, Unite, NEU Eastern, BMA.
 - Business: FSB East of England, Lakeside, town BIDs.
 - Education: the big academy trusts, Essex adult community learning.
