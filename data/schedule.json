@@ -91,6 +91,15 @@
    "cmd": "python3 data/scheduled/2026-12-31-bishop-new-year-publish.py",
    "done": "",
    "result": ""
+  },
+  {
+   "id": "morning-two-2026-12-23",
+   "at": "2026-12-23T05:30:00Z",
+   "until": "2026-12-23T09:00:00Z",
+   "repeat_until": "ALL LIVE AND PINNED",
+   "cmd": "python3 data/scheduled/2026-12-23-morning-two-publish.py",
+   "done": "",
+   "result": ""
   }
  ]
 }

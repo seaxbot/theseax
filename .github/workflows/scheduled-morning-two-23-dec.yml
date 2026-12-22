@@ -1,0 +1,22 @@
+name: Scheduled stories - two for the top six, 05:30 Wed 23 Dec
+# Owner's scheduled stories (22 Dec 2026 23:23). The script does nothing outside its window or if the work is already done.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 5 23 12 *"
+    - cron: "41 5 23 12 *"
+    - cron: "52 5 23 12 *"
+permissions:
+  contents: write
+concurrency: scheduled-morning-two-23-dec
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
+          python3 data/scheduled/2026-12-23-morning-two-publish.py
