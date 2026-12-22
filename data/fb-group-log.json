@@ -4706,9 +4706,9 @@
    "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
    "t": 1797949506656,
    "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1402-b6",
-   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-essex; OWNER PUSH 13:09; single (only eligible group cleared this run); hook: application published on GOV.UK today, up to 1,700 men until April 2037, Secretary of State decides not Braintree DC, here is what the documents say (all on the checked list); main gate card; composer The Seax; submitted for admin approval"
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-essex; OWNER PUSH 13:09; single (only eligible group cleared this run); hook: application published on GOV.UK today, up to 1,700 men until April 2037, Secretary of State decides not Braintree DC, here is what the documents say (all on the checked list); main gate card; composer The Seax; submitted for admin approval Approved by admin (notification seen 15:05)."
   },
   {
    "g": "essex-locals-connected",
@@ -4718,6 +4718,51 @@
    "result": "live",
    "batch": "22dec-1402-b7",
    "note": "22 Dec 14:02 run, crosspost ref=fbg-x-essex; county-wide (no #); fact: no trains Christmas Day; 27 Dec to 3 Jan buses replace Greater Anglia trains between Shenfield or Ingatestone and Newbury Park (xmas-services.json trains); ask: save for the next fortnight if travelling; illustration card shown. PACING SLIP: Post clicked about 70 s after the Wickford Local post (the 3-minute wait ran in parallel with the click by mistake)."
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026",
+   "t": 1797952057758,
+   "h": "Maldon and Uttlesford would swap sides in new Essex council map",
+   "result": "live",
+   "batch": "22dec-1502-b1",
+   "note": "22 Dec 15:02 run, crosspost ref=fbg-x-essex; county-wide angle (Maldon with Colchester, Braintree and Tendring; Uttlesford with Chelmsford; government minded to create five; views by 12 January); County Hall card shown."
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026",
+   "t": 1797952057758,
+   "h": "Maldon and Uttlesford would swap sides in new Essex council map",
+   "result": "live",
+   "batch": "22dec-1502-b1",
+   "note": "22 Dec 15:02 run, crosspost ref=fbg-x-essex; county-wide angle (Maldon with Colchester, Braintree and Tendring; Uttlesford with Chelmsford; government minded to create five; views by 12 January); County Hall card shown."
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026",
+   "t": 1797952057758,
+   "h": "Maldon and Uttlesford would swap sides in new Essex council map",
+   "result": "live",
+   "batch": "22dec-1502-b1",
+   "note": "22 Dec 15:02 run, crosspost ref=fbg-x-essex; county-wide angle (Maldon with Colchester, Braintree and Tendring; Uttlesford with Chelmsford; government minded to create five; views by 12 January); County Hall card shown."
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026",
+   "t": 1797952057758,
+   "h": "Maldon and Uttlesford would swap sides in new Essex council map",
+   "result": "live",
+   "batch": "22dec-1502-b1",
+   "note": "22 Dec 15:02 run, crosspost ref=fbg-x-essex; county-wide angle (Maldon with Colchester, Braintree and Tendring; Uttlesford with Chelmsford; government minded to create five; views by 12 January); County Hall card shown."
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026",
+   "t": 1797952057758,
+   "h": "Maldon and Uttlesford would swap sides in new Essex council map",
+   "result": "live",
+   "batch": "22dec-1502-b1",
+   "note": "22 Dec 15:02 run, crosspost ref=fbg-x-essex; county-wide angle (Maldon with Colchester, Braintree and Tendring; Uttlesford with Chelmsford; government minded to create five; views by 12 January); County Hall card shown."
   }
  ],
  "joins": [
