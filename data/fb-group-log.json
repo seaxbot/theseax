@@ -4131,9 +4131,9 @@
    "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
    "t": 1797944940000,
    "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "22dec-1302-b2",
-   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Chelmsford Community (UK) 3645 (groups ticked before typing, so the link preview kept the main gate picture and new headline); hook: plans published today would let the Home Office house up to 1,700 men there until 2037, residents not detained, free shuttle buses to Chelmsford, Braintree and Colchester, here is what the documents say (all in story); ?ref=fbg-x-chelmsford; composer The Seax; legal check x3"
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Chelmsford Community (UK) 3645 (groups ticked before typing, so the link preview kept the main gate picture and new headline); hook: plans published today would let the Home Office house up to 1,700 men there until 2037, residents not detained, free shuttle buses to Chelmsford, Braintree and Colchester, here is what the documents say (all in story); ?ref=fbg-x-chelmsford; composer The Seax; legal check x3; crosspost notification 13:11"
   },
   {
    "g": "chelmsford-community-group-e-8655",
@@ -4143,6 +4143,42 @@
    "result": "pending",
    "batch": "22dec-1302-b2",
    "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Chelmsford Community (UK) 3645 (groups ticked before typing, so the link preview kept the main gate picture and new headline); hook: plans published today would let the Home Office house up to 1,700 men there until 2037, residents not detained, free shuttle buses to Chelmsford, Braintree and Colchester, here is what the documents say (all in story); ?ref=fbg-x-chelmsford; composer The Seax; legal check x3"
+  },
+  {
+   "g": "spotted-in-colchester-7014",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797945112000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "pending",
+   "batch": "22dec-1302-b3",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Spotted in Colchester (groups ticked before typing, preview main gate picture); hook: application to keep Wethersfield as asylum accommodation for up to 1,700 men until April 2037 on GOV.UK today, free shuttle buses to Colchester, official bodies have until 6 January to respond, here is what the documents say (all in story); every other Colchester group has a Seax post pending (Notice Board, community page, Stanway, Colchester (Essex), Colchester Community group, All about Colchester); ?ref=fbg-x-colchester; composer The Seax; legal check x3"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797945112000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "live",
+   "batch": "22dec-1302-b3",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Spotted in Colchester (groups ticked before typing, preview main gate picture); hook: application to keep Wethersfield as asylum accommodation for up to 1,700 men until April 2037 on GOV.UK today, free shuttle buses to Colchester, official bodies have until 6 January to respond, here is what the documents say (all in story); every other Colchester group has a Seax post pending (Notice Board, community page, Stanway, Colchester (Essex), Colchester Community group, All about Colchester); ?ref=fbg-x-colchester; composer The Seax; legal check x3"
+  },
+  {
+   "g": "wivenhoe-community-group-6509",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797945112000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "live",
+   "batch": "22dec-1302-b3",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Spotted in Colchester (groups ticked before typing, preview main gate picture); hook: application to keep Wethersfield as asylum accommodation for up to 1,700 men until April 2037 on GOV.UK today, free shuttle buses to Colchester, official bodies have until 6 January to respond, here is what the documents say (all in story); every other Colchester group has a Seax post pending (Notice Board, community page, Stanway, Colchester (Essex), Colchester Community group, All about Colchester); ?ref=fbg-x-colchester; composer The Seax; legal check x3"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797945112000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "live",
+   "batch": "22dec-1302-b3",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Spotted in Colchester (groups ticked before typing, preview main gate picture); hook: application to keep Wethersfield as asylum accommodation for up to 1,700 men until April 2037 on GOV.UK today, free shuttle buses to Colchester, official bodies have until 6 January to respond, here is what the documents say (all in story); every other Colchester group has a Seax post pending (Notice Board, community page, Stanway, Colchester (Essex), Colchester Community group, All about Colchester); ?ref=fbg-x-colchester; composer The Seax; legal check x3"
   }
  ],
  "joins": [
