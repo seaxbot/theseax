@@ -2,7 +2,7 @@
 
 **Officers are investigating shop thefts. He has links to Harlow, Braintree and Ipswich.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Tuesday 22 December 2026, 07:12 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Tuesday 22 December 2026, 07:12 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
