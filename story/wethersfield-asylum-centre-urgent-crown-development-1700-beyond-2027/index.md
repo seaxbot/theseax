@@ -2,12 +2,12 @@
 
 **The Home Office's application for the former RAF base near Braintree was published today. Its papers say ministers have decided to seek two more years, with 10 sought in case they want longer.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 16:16. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 16:56. Section: News. Topic: Council.
 
 ## Key points
 
 - Up to 1,700 single men aged 18 to 65, each staying up to nine months
-- Consultation closes just before midnight on 6 January
+- Formal consultation is for official bodies and ends on 6 January
 - Home Office letter says no current plans to go above 1,245
 - Council leader says the site 'must close at the earliest opportunity'
 
@@ -17,7 +17,11 @@ The Home Office wants permission to keep the former RAF Wethersfield airbase as 
 
 Its planning statement says ministers have decided to seek two more years. Permission for 10 would also allow a longer stay, it says, should they later wish to use the site beyond 2029.
 
-The Ministry of Housing, Communities and Local Government put the application on GOV.UK at midday, along with 31 documents and plans. It was accepted as valid the same day.
+The formal consultation is for official bodies such as the council, not the general public, the GOV.UK page indicates. It closes at 11.59pm on 6 January.
+
+Braintree District Council is still urging residents to send their views to the Ministry of Housing, Communities and Local Government before then. The ministry's page does not ask for public comments or say whether they would be considered.
+
+The ministry put the application on GOV.UK at midday, along with 31 documents and plans. It was accepted as valid the same day.
 
 It asks for full planning permission to carry on housing single men aged 18 to 65 at the site near Braintree. Each man would stay for no more than nine months, and the papers put the average stay at 90 days.
 
@@ -87,7 +91,7 @@ It cites police data for the neighbourhoods around the site: 167 recorded public
 
 The decision lies with the Secretary of State, not Braintree District Council. On 30 November the ministry told the council the plan had been deemed "Nationally Important and Urgent". That lets the Home Office apply to the Government directly, under the Urgent Crown Development route.
 
-The council says residents can take part in the consultation, and should write to the ministry before midnight on 6 January. The GOV.UK page lists the period, from 22 December to 11.59pm on 6 January, as being for statutory consultees, the official bodies that must be asked. It does not say whether the public can comment. It gives Crowncasework@communities.gov.uk as the contact for further information.
+By law, the Government must consult the council on an urgent application like this one. It must also consult other official bodies it thinks would be affected. It can choose whether to invite views from the public, and if it does, it must take them into account. The GOV.UK page gives Crowncasework@communities.gov.uk for further information, but no address for public comments.
 
 Some information has been ruled sensitive by the Secretary of State and will not be published, the page adds. Application documents can be inspected in person at the council's offices at Causeway House, Braintree, and by appointment at the ministry's office in Birmingham.
 
@@ -113,6 +117,8 @@ Villagers have recently set up a campaign to buy the base and turn it into a Col
 - [Home Office letter of 22 December clarifying capacity (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a6323337626e2f3df8ce7/Urgent_Crown_Development__Wethersfield_Clarifications.pdf)
 - [Home Office statement of national importance and urgency (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a5b66934ae15314df8cd2/Wethersfield_-_Statement_of_National_Importance_redacted.pdf)
 - [Application documents on Braintree District Council's planning portal](https://publicaccess.braintree.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=TQG97GBF0IJ00)
+- [The rules for urgent Crown applications (legislation.gov.uk)](https://www.legislation.gov.uk/uksi/2025/411/made)
+- [GOV.UK guidance: Urgent Crown Development](https://www.gov.uk/guidance/crown-development)
 - [Braintree District Council statement, 1 December](https://www.braintree.gov.uk/news/article/941/urgent-crown-development-wethersfield-home-office-submits-plans-to-accommodate-1-700-asylum-seekers)
 - [Home Office operational management plan (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a307f79d576f302ed2a76/Wethersfield_UCD_OMP_20260930HOUP19_REDACTED.pdf)
 - [Home Office socio-economic statement (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a2f66963d6bb841d0cbdc/Wethersfield_UCD_Socio-economic_Statement_REDACTED.pdf)
