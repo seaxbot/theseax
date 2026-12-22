@@ -917,6 +917,17 @@
   "none": "no road named",
   "sig": "[[], \"Clacton-on-Sea\", null]"
  },
+ "clacton-local-24-7-old-road-alcohol-licence-revoked-illicit-tobacco": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-22T23:38:50Z",
+  "road": "Old Road",
+  "sig": "[[\"Old Road\"], \"Clacton\", null]",
+  "src": "/img/maps/clacton-local-24-7-old-road-alcohol-licence-revoked-illicit-tobacco.svg",
+  "town": "Clacton",
+  "w": 1200
+ },
  "clacton-nhs-essex-health-checks-flu-jabs-research-event-30-november": {
   "after": 0,
   "h": 750,
