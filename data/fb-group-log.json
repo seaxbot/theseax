@@ -4069,9 +4069,9 @@
    "s": "christmas-services",
    "t": 1797930764874,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-0902-b2",
-   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Thurrock), written in West Thurrock with 3 groups added; fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); new fact for each group today; my_pending_content empty in all 4 before; composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-thurrock #thurrock; legal check x3; Post 09:12:20"
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Thurrock), written in West Thurrock with 3 groups added; fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); new fact for each group today; my_pending_content empty in all 4 before; composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-thurrock #thurrock; legal check x3; Post 09:12:20; admin approved (notification 09:15), logged live"
   },
   {
    "g": "real-stanford-le-hope-2564",
