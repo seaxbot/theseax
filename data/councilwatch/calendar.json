@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T22:44:15.044041+00:00",
+ "at": "2026-12-22T12:56:42.429316+00:00",
  "meetings": [
   {
    "council": "",
@@ -52,6 +52,16 @@
    "url": "https://www.yourharlow.com/2026/11/14/your-money-your-say-essex-county-council-launches-2027-2028-budget-consultation/",
    "items": [],
    "from": "diary"
+  },
+  {
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "Planning committee",
+   "date": "2027-01-19",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/planning-committee-19-january-2027/",
+   "items": []
   }
  ]
 }

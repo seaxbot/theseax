@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T22:44:15.044041+00:00",
+ "at": "2026-12-22T12:56:42.429316+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -33,7 +33,7 @@
    "system": "mg",
    "base": "https://democracy.maldon.gov.uk",
    "meetings": 6,
-   "changed": 0,
+   "changed": 1,
    "state": "ok",
    "note": ""
   },
@@ -113,7 +113,7 @@
    "name": "Chelmsford City Council",
    "system": "chelmsford",
    "base": "https://www.chelmsford.gov.uk",
-   "meetings": 3,
+   "meetings": 4,
    "changed": 1,
    "state": "ok",
    "note": ""
@@ -138,16 +138,16 @@
   }
  },
  "requests": {
-  "thurrock": 3,
-  "southend": 3,
-  "epping": 3,
-  "maldon": 9,
-  "tendring": 3,
-  "harlow": 3,
-  "basildon": 3,
-  "brentwood": 3,
-  "uttlesford": 3,
+  "thurrock": 2,
+  "southend": 2,
+  "epping": 2,
+  "maldon": 8,
+  "tendring": 2,
+  "harlow": 2,
+  "basildon": 2,
+  "brentwood": 2,
+  "uttlesford": 2,
   "rochford": 1,
-  "chelmsford": 4
+  "chelmsford": 5
  }
 }
