@@ -1,5 +1,5 @@
 {
- "note": "Groups found by searching Facebook on 22 Dec 2026 (owner: find and join big Essex groups). Check a group is really in Essex before joining (Braintree, Chelmsford, Harlow and Leigh all have namesakes elsewhere): look at the posts and the location. Update the status here whenever a group is joined, refused or ruled out. Searches done so far: pitsea, crime watch essex, crimewatch, basildon, thurrock, harlow, harlow essex, braintree, chelmsford, colchester, witham, rayleigh, brentwood, canvey, saffron walden, dunmow, waltham abbey, billericay, southend, essex community, wethersfield finchingfield, clacton. Not yet searched: grays, tilbury, stanford le hope, ockendon, wickford, laindon, benfleet, hadleigh, hockley, rochford, maldon, burnham, epping, loughton, ongar, halstead, harwich, frinton, brightlingsea, tiptree, thaxted, leigh on sea, shoeburyness, south woodham ferrers, spotted, essex news.",
+ "note": "Groups found by searching Facebook on 22 Dec 2026 (owner: find and join big Essex groups). Check a group is really in Essex before joining (Braintree, Chelmsford, Harlow and Leigh all have namesakes elsewhere): look at the posts and the location. Update the status here whenever a group is joined, refused or ruled out. Searches done so far: pitsea, crime watch essex, crimewatch, basildon, thurrock, harlow, harlow essex, braintree, chelmsford, colchester, witham, rayleigh, brentwood, canvey, saffron walden, dunmow, waltham abbey, billericay, southend, essex community, wethersfield finchingfield, clacton. Also searched: grays essex, wickford, benfleet, maldon, epping loughton, leigh on sea, essex news, halstead harwich essex. Not yet searched: tilbury, stanford le hope, ockendon, laindon, hadleigh, hockley, burnham, ongar, frinton, brightlingsea, tiptree, thaxted, shoeburyness, south woodham ferrers, spotted. LESSONS 22 Dec: read About and ALL the rules before clicking Join on a private group (clicking Join sends the request at once); \"Braintree is Everything\" is in Massachusetts; 14 joins or requests were made between 20:20 and 20:39 on 22 Dec, so make no more than 5 more tonight.",
  "groups": [
   {
    "id": "980671761957052",
@@ -17,7 +17,7 @@
    "id": "1617265288572658",
    "name": "BASILDON ESSEX CRIMEWATCH",
    "members": "26000",
-   "status": "to vet and join"
+   "status": "RULED OUT: rule 5 says members must be Basildon residents; request cancelled"
   },
   {
    "id": "402628780192220",
@@ -35,7 +35,7 @@
    "id": "1438570713121435",
    "name": "Dunmow Residents Group (local services)",
    "members": "15000",
-   "status": "to vet and join"
+   "status": "not joined: local services group, business posts Fridays only, no promotions or links"
   },
   {
    "id": "2267700667",
@@ -53,13 +53,13 @@
    "id": "529726501238413",
    "name": "Chigwell Row/ Chigwell/ Abridge",
    "members": "10000",
-   "status": "to vet and join"
+   "status": "joined"
   },
   {
    "id": "642517952580222",
    "name": "Spotted: St. Osyth",
    "members": "10000",
-   "status": "to vet and join"
+   "status": "join requested"
   },
   {
    "id": "136052856599112",
@@ -83,7 +83,7 @@
    "id": "CrimeWatch.Thurrock.EssexUK",
    "name": "Crimewatch Grays, Thurrock & Surrounding Areas, Essex, UK",
    "members": "8600",
-   "status": "to vet and join"
+   "status": "low value: 3 posts in the last month"
   },
   {
    "id": "526933468011257",
@@ -101,13 +101,13 @@
    "id": "436781040006454",
    "name": "The Shenfield & Hutton Discussion Page",
    "members": "6600",
-   "status": "to vet and join"
+   "status": "joined (one post a week)"
   },
   {
    "id": "609284469260395",
    "name": "Crimewatch Braintree, Essex. UK",
    "members": "6500",
-   "status": "to vet and join"
+   "status": "not joined: for local people, must answer two questions; owner could join personally"
   },
   {
    "id": "236021963269029",
@@ -131,19 +131,19 @@
    "id": "480787015398125",
    "name": "Finchingfield/Cornish Hall End Online Community",
    "members": "5300",
-   "status": "to vet and join"
+   "status": "RULED OUT: \"to post you need to live in the village\""
   },
   {
    "id": "742815299427041",
    "name": "Newhall, Old Harlow Community Group",
    "members": "5000",
-   "status": "to vet and join"
+   "status": "join requested"
   },
   {
    "id": "NeighbourhoodWatch",
    "name": "Thurrock Neighbourhood Watch ( Official )",
    "members": "4900",
-   "status": "to vet and join"
+   "status": "to vet"
   },
   {
    "id": "1679612725586375",
@@ -167,13 +167,13 @@
    "id": "maldoncrime",
    "name": "Maldon Crimewatch",
    "members": "4100",
-   "status": "to vet and join"
+   "status": "to vet"
   },
   {
    "id": "wethersfieldvillage",
    "name": "Wethersfield village community & neighbourhood watch page",
    "members": "2700",
-   "status": "to vet and join"
+   "status": "join requested"
   },
   {
    "id": "153458008827538",
@@ -198,6 +198,84 @@
    "name": "Stop The Wethersfield Buses Protests",
    "members": "2000",
    "status": "DO NOT JOIN without the owner: campaign group"
+  },
+  {
+   "id": "577721299352982",
+   "name": "Maldon Juicy Gossip Group",
+   "members": "36400",
+   "status": "join requested"
+  },
+  {
+   "id": "983906398307166",
+   "name": "Caring about Rochford",
+   "members": "20100",
+   "status": "join requested"
+  },
+  {
+   "id": "walton.net",
+   "name": "The Walton on the Naze network",
+   "members": "20000",
+   "status": "join requested"
+  },
+  {
+   "id": "400261963391881",
+   "name": "Loughton Residents Group",
+   "members": "18000",
+   "status": "join requested"
+  },
+  {
+   "id": "235739173182585",
+   "name": "Halstead. Things going on.",
+   "members": "15000",
+   "status": "join requested"
+  },
+  {
+   "id": "beaulieu.residents.chelmsford",
+   "name": "Beaulieu Residents Chelmsford",
+   "members": "7600",
+   "status": "to vet and join"
+  },
+  {
+   "id": "harwichessex",
+   "name": "HARWICH",
+   "members": "5700",
+   "status": "to vet and join"
+  },
+  {
+   "id": "307280992321027",
+   "name": "Harwich Updates (UK)",
+   "members": "5100",
+   "status": "to vet and join"
+  },
+  {
+   "id": "2234243755",
+   "name": "Silver End appreciation Society",
+   "members": "5400",
+   "status": "to vet and join"
+  },
+  {
+   "id": "Wickfordessex",
+   "name": "Wickford",
+   "members": "4400",
+   "status": "to vet and join"
+  },
+  {
+   "id": "leighonseacommunityspirit",
+   "name": "Leigh on Sea Community",
+   "members": "4200",
+   "status": "to vet and join"
+  },
+  {
+   "id": "rainhamessexandaveleyandpurfleetcommunitygroup",
+   "name": "Rainham Essex, Aveley & Purfleet Community Group",
+   "members": "4500",
+   "status": "to vet and join"
+  },
+  {
+   "id": "404011856721300",
+   "name": "Gazette Community",
+   "members": "5500",
+   "status": "DO NOT JOIN: looks like a Newsquest Gazette group"
   }
  ]
 }

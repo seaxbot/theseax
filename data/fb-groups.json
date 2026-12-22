@@ -7696,7 +7696,7 @@
     "laindon",
     "vange"
    ],
-   "note": "Joined 22 Dec 2026 20:5x (owner session), instant. One rule: be kind and courteous. Basildon and Billericay Nub News posts here. Crime, police and court stories for Basildon, Pitsea and Laindon only.",
+   "note": "Joined 22 Dec 2026, about 20:20 (owner session), instant. One rule: be kind and courteous. Basildon and Billericay Nub News posts here. Crime, police and court stories for Basildon, Pitsea and Laindon only.",
    "status": "caution",
    "perWeek": 2,
    "approval": "unknown"
@@ -7715,7 +7715,7 @@
     "great bardfield",
     "bardfield"
    ],
-   "note": "Joined 22 Dec 2026 20:5x (owner session), instant. Village group for Great Bardfield, Finchingfield and Wethersfield. Read About and rules in full before the first post. First post: the Wethersfield plans story, a single with the picture card, strictly neutral wording.",
+   "note": "Joined 22 Dec 2026, about 20:20 (owner session), instant. Village group for Great Bardfield, Finchingfield and Wethersfield. Read About and rules in full before the first post. First post: the Wethersfield plans story, a single with the picture card, strictly neutral wording. 20:40: Facebook notification \"Admins have approved your request to join\".",
    "status": "caution",
    "perWeek": 2,
    "approval": "unknown"
@@ -7736,7 +7736,7 @@
     "thaxted",
     "takeley"
    ],
-   "note": "Joined 22 Dec 2026 20:5x (owner session), instant. Read About and rules in full before the first post. Crime, police and court stories for Uttlesford only.",
+   "note": "Joined 22 Dec 2026, about 20:20 (owner session), instant. Read About and rules in full before the first post. Crime, police and court stories for Uttlesford only.",
    "status": "caution",
    "perWeek": 2,
    "approval": "unknown"
@@ -7756,8 +7756,200 @@
     "fobbing",
     "thurrock"
    ],
-   "note": "Joined 22 Dec 2026 20:5x (owner session), instant. About: local events, news, gossip, photos and memories of Corringham. Read rules in full before the first post. Corringham, Stanford-le-Hope and Thurrock stories.",
+   "note": "Joined 22 Dec 2026, about 20:20 (owner session), instant. About: local events, news, gossip, photos and memories of Corringham. Read rules in full before the first post. Corringham, Stanford-le-Hope and Thurrock stories.",
    "status": "caution",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "529726501238413",
+   "key": "chigwell-row-chigwell-abridge",
+   "name": "Chigwell Row/ Chigwell/ Abridge",
+   "members": 10541,
+   "postsMonth": 1203,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "chigwell",
+    "chigwell row",
+    "abridge",
+    "epping forest"
+   ],
+   "status": "caution",
+   "note": "Joined 22 Dec 2026, 20:28 to 20:39 (owner session), instant. No written rules or About text; busy (39 posts a day), many local business posts. Chigwell, Abridge and Epping Forest district stories, and Essex-wide stories.",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "436781040006454",
+   "key": "shenfield-hutton-discussion-page",
+   "name": "The Shenfield & Hutton Discussion Page",
+   "members": 6700,
+   "postsMonth": 600,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "shenfield",
+    "hutton",
+    "brentwood",
+    "billericay"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Joined 22 Dec 2026, 20:28 to 20:39 (owner session) (shows Joined; answers sent to admins). RULE: post ONCE a week only. Told admins: no more than one post a week. Shenfield, Hutton and Brentwood stories.",
+   "approval": "unknown"
+  },
+  {
+   "id": "235739173182585",
+   "key": "halstead-things-going-on",
+   "name": "Halstead. Things going on.",
+   "members": 15000,
+   "postsMonth": 300,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "halstead",
+    "braintree",
+    "wethersfield",
+    "sible hedingham",
+    "earls colne",
+    "gosfield"
+   ],
+   "status": "hold",
+   "note": "JOIN REQUESTED 22 Dec 2026, 20:28 to 20:39 (owner session), waiting for admins. Join questions answered truthfully: The Seax is an Essex news website, not a resident. Rules: adverts must benefit Halstead people; the same post once a day at most; no selling. When approved set to caution. First post: the Wethersfield plans story (Halstead is the nearest town), neutral wording.",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "577721299352982",
+   "key": "maldon-juicy-gossip-group-36k",
+   "name": "Maldon Juicy Gossip Group",
+   "members": 36400,
+   "postsMonth": 1500,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "maldon",
+    "heybridge",
+    "burnham-on-crouch",
+    "dengie"
+   ],
+   "status": "hold",
+   "note": "JOIN REQUESTED 22 Dec 2026, 20:28 to 20:39 (owner session), waiting for admins. Join questions answered truthfully: The Seax is an Essex news website, not a resident. NOT the same group as \"Maldon juicy Gossip\" already in this file. Rules: no advertisements except Sundays; news, information and crime reports welcome. When approved set to caution.",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "983906398307166",
+   "key": "caring-about-rochford",
+   "name": "Caring about Rochford",
+   "members": 20100,
+   "postsMonth": 900,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "rochford",
+    "ashingdon",
+    "hawkwell",
+    "great wakering",
+    "rayleigh",
+    "hockley"
+   ],
+   "status": "hold",
+   "note": "JOIN REQUESTED 22 Dec 2026, 20:28 to 20:39 (owner session), waiting for admins. Join questions answered truthfully: The Seax is an Essex news website, not a resident. Rules: respectful, no swearing; business adverts Mondays only and only Rochford-based businesses; posts need admin approval. When approved set to caution; Rochford district stories only.",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "walton.net",
+   "key": "walton-on-the-naze-network",
+   "name": "The Walton on the Naze network",
+   "members": 20000,
+   "postsMonth": 300,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "walton",
+    "walton-on-the-naze",
+    "frinton",
+    "kirby"
+   ],
+   "status": "hold",
+   "note": "JOIN REQUESTED 22 Dec 2026, 20:28 to 20:39 (owner session), waiting for admins (no questions asked). Local chat, information, news and discussion. Rules: no advertising or selling, no promotions or irrelevant links. When approved set to caution; Walton, Frinton and Tendring stories only.",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "400261963391881",
+   "key": "loughton-residents-group",
+   "name": "Loughton Residents Group",
+   "members": 18000,
+   "postsMonth": 300,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "loughton",
+    "debden",
+    "epping forest"
+   ],
+   "status": "hold",
+   "note": "JOIN REQUESTED 22 Dec 2026, 20:28 to 20:39 (owner session), waiting for admins. Answered No to \"Do you reside in Loughton IG10?\", so they may decline. Rules: business posts Fridays only; every post approved by admin; no cursing. When approved set to caution.",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "642517952580222",
+   "key": "spotted-st-osyth",
+   "name": "Spotted: St. Osyth",
+   "members": 10400,
+   "postsMonth": 1200,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "st osyth",
+    "point clear",
+    "clacton",
+    "jaywick"
+   ],
+   "status": "hold",
+   "note": "JOIN REQUESTED 22 Dec 2026, 20:28 to 20:39 (owner session), waiting for admins. Join questions answered truthfully: The Seax is an Essex news website, not a resident. Group by Helen's Avon Cosmetics (not Essex Live). Rules: be kind, no hate, privacy. When approved set to caution; St Osyth and Tendring stories.",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "742815299427041",
+   "key": "newhall-old-harlow-community",
+   "name": "Newhall, Old Harlow Community Group",
+   "members": 5100,
+   "postsMonth": 1200,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "harlow",
+    "old harlow",
+    "newhall",
+    "church langley"
+   ],
+   "status": "hold",
+   "note": "JOIN REQUESTED 22 Dec 2026, 20:28 to 20:39 (owner session), waiting for admins. Rules: links about local business and community events encouraged; no irrelevant links. When approved set to caution; Harlow stories only.",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "wethersfieldvillage",
+   "key": "wethersfield-village-community",
+   "name": "Wethersfield village community & neighbourhood watch page",
+   "members": 2783,
+   "postsMonth": 95,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "wethersfield",
+    "finchingfield",
+    "shalford"
+   ],
+   "status": "hold",
+   "note": "JOIN REQUESTED 22 Dec 2026, 20:28 to 20:39 (owner session), waiting for admins. Join questions answered truthfully: The Seax is an Essex news website, not a resident. Rule: business adverts only under the pinned post. When approved set to caution. First post: the Wethersfield plans story, a single, strictly neutral, and nothing else that day.",
    "perWeek": 2,
    "approval": "unknown"
   }
