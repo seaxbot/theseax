@@ -1,3 +1,17 @@
+# OWNER RULE (Tue 22 Dec 2026, 08:08, STANDING, EVERY RUN): CROSSPOST EACH STORY TO SEVERAL GROUPS AT ONCE. TOP OF THE BRIEF.
+Owner: "when putting facebook stories live - you can crosspost to other groups at the same time --- if essex wide, use the most followed essex groups, if town or city specific post to the most followed groups from that town or city - this is much more efficient than posting 1 by 1".
+This OVERRIDES posting one group at a time, "different hook in every group" (one hook per batch is fine) and the per-group ?ref= tag, here and in the scheduled task's prompt. All other rules still apply.
+- HOW: write the post in the biggest suitable group as The Seax, then use the composer's own option to add more groups ("Add groups", "Post to more groups" or similar wording) before clicking Post. Use only Facebook's own option, never a script or a third-party tool.
+- WHICH GROUPS: Essex-wide story: the most-followed eligible Essex-wide groups. Town or city story: the most-followed eligible groups for that town or city, then its nearest villages. Biggest first, sorted by members in data/fb-groups.json. Never add a group from another town just to fill the batch.
+- CHECK EVERY GROUP BEFORE TICKING IT (one python3 one-liner for the whole batch): status on or caution, its own rules and posting days allow this post today, story not already logged there, under 3 Seax posts today, no Seax post pending. Leave out any group that fails. Groups needing special wording (for example "Business Monday") are posted on their own.
+- FIRST RUN IS A TEST: one batch of up to 5 groups. Check it appeared in each group, under The Seax, with the right picture. If it worked, use up to 10 groups a batch, or Facebook's own maximum if lower. Never tick the same group in two batches of the same story.
+- PACING: leave at least 3 minutes between batches. Vary the hook from batch to batch. The same text landing in many groups is what Facebook's spam checks look for, so STOP AT ONCE on any warning, limit or run of declined posts, and email the owner as set out below.
+- CHRISTMAS SERVICES GUIDE: batch it by council area so the fact and the # link are right for every group in the batch.
+- LINK TAG: ?ref=fbg-x-<area> (for example fbg-x-chelmsford, fbg-x-essex). The last line is still "Follow The Seax for Essex news".
+- PREBUILT QUEUE: gather the ready pairs for the same story and area into one batch and use the best single hook.
+- LOG one line per group in data/fb-group-log.json as now (live or pending), all with the same "batch" value. Each group counts towards the 250. End the summary with "batches: N, groups today: N of 250".
+- IF THE OPTION IS NOT THERE for the Page or a group, post one by one as before and say so in the summary.
+
 # DONE 20 Dec 2026 17:55 (owner): HANNAH STEER, 15, CLACTON, HAS BEEN FOUND. Never post her appeal or her "found" story in any group. Dean Ersser still needs a check before posting.
 
 # USAGE RULE (owner, 18 Dec 2026: "make a more lean use of usage tokens"). Do NOT open data/fb-group-log.json or data/fb-groups.json with the Read tool: they are large. Query them with short python3 one-liners instead (for example: today's post count; posts in the last 20 hours for a group; the 30 biggest eligible groups for an area, with key, id, members and rules only). The log keeps the last 4 days; older posts are in data/fb-group-log-archive.json (never needed for posting). Read this file once per run, then work from it.
