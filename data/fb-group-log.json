@@ -2466,9 +2466,9 @@
    "s": "christmas-services",
    "t": 1797931388685,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-0902-b5",
-   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Basildon), written in Wickford Chat group with 7 groups added; fact: Basildon orange glass boxes, weeks of 21 Dec and 4 Jan are non-glass weeks, in glass weeks the box goes out on the revised black bin day (xmas-services.json bins); not given to these groups before; my_pending_content empty in all 8 before (Wickford Chit Chat, News Around Basildon left out: Seax posts pending; Wickford Chinwag left out: participation review); composer The Seax; owner's illustration in preview; share ask; ref fbg-x-basildon #basildon; legal check x3; Post 09:21:55; Wickford Local held for admins; Wickford Village admin-approved by 09:24; Billericay Community Support crosspost notification (not yet in Published list at 09:23)"
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Basildon), written in Wickford Chat group with 7 groups added; fact: Basildon orange glass boxes, weeks of 21 Dec and 4 Jan are non-glass weeks, in glass weeks the box goes out on the revised black bin day (xmas-services.json bins); not given to these groups before; my_pending_content empty in all 8 before (Wickford Chit Chat, News Around Basildon left out: Seax posts pending; Wickford Chinwag left out: participation review); composer The Seax; owner's illustration in preview; share ask; ref fbg-x-basildon #basildon; legal check x3; Post 09:21:55; Wickford Local held for admins; Wickford Village admin-approved by 09:24; Billericay Community Support crosspost notification (not yet in Published list at 09:23) | approved by admin, notification seen 14:21 on 22 Dec"
   },
   {
    "g": "basildon-localsconnect-7987",
@@ -4682,6 +4682,24 @@
    "result": "live",
    "batch": "22dec-1402-b4",
    "note": "22 Dec 14:02 run, crosspost ref=fbg-x-thurrock"
+  },
+  {
+   "g": "south-woodham-ferrers-community-chat",
+   "s": "christmas-services",
+   "t": 1797949330601,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and travel",
+   "result": "live",
+   "batch": "22dec-1402-b5",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-chelmsford; fact: Christmas Day bins collected Tue 29 Dec, rounds normal from Tue 19 Jan (xmas-services.json binTable and bins); ask: pass on to anyone in SWF hosting family; illustration card shown"
+  },
+  {
+   "g": "swf-locals-connected-2508",
+   "s": "christmas-services",
+   "t": 1797949330601,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and travel",
+   "result": "live",
+   "batch": "22dec-1402-b5",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-chelmsford; fact: Christmas Day bins collected Tue 29 Dec, rounds normal from Tue 19 Jan (xmas-services.json binTable and bins); ask: pass on to anyone in SWF hosting family; illustration card shown"
   }
  ],
  "joins": [
