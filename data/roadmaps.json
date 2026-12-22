@@ -1744,6 +1744,10 @@
   "none": "no town to search near",
   "sig": "[[\"Stock Chase\", \"Bacons Chase\"], null, null]"
  },
+ "essex-suffolk-water-local-action-community-events-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Wickford\", null]"
+ },
  "essex-suffolk-water-reservoirs-39-percent-drought-continues-winter": {
   "none": "no road named",
   "sig": "[[], \"Hanningfield\", null]"
