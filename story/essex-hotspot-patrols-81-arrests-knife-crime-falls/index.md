@@ -1,6 +1,6 @@
 # Essex hotspot patrols lead to 81 arrests as knife crime falls
 
-**Extra patrols in six town and city centres have led to 81 arrests since May. Knife crime there is down by 12%.**
+**Extra police patrols began in six town and city centres in May. Knife crime in those areas is down by 12%.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 22 December 2026, 13:00 (UK time). Section: News. Topic: Crime.
 
