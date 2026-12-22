@@ -5024,6 +5024,15 @@
    "result": "live",
    "batch": "22dec-1802-b3",
    "note": "22 Dec 18:02 run, single with card (main gate picture), ref=fbg-x-essex, 1,245 letter hook; composer read The Seax; legal check x3; fbcheck OK; live in Published"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797963365414,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "22dec-1802-b4",
+   "note": "22 Dec 18:02 run, single with card (street light), ref=fbg-x-braintree; composer read The Seax; legal check x3; fbcheck OK; live in group feed (Just now)"
   }
  ],
  "joins": [
