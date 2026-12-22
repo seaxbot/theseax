@@ -3195,9 +3195,9 @@
    "s": "christmas-services",
    "t": 1797937610000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1102-b1",
-   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08"
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08; admin approved (notification 11:33)"
   },
   {
    "g": "wickford-chinwag-6275",
@@ -3567,6 +3567,15 @@
    "result": "live",
    "batch": "22dec-1102-b9",
    "note": "Scheduled 11:02 run 22 Dec; w7 politics story, under 36h; crosspost batch from Wickford Chat group to the MP's Rayleigh and Wickford constituency groups (none bans politics); hook: Rayleigh and Wickford MP Mark Francois asked the housing minister how south Essex can cope with 100,000+ homes when, he says, A12 widening and A127 junction upgrades were cancelled; minister's reply (infrastructure assessed at each local plan inquiry) included for balance (all in story, claims attributed); story picture (MP in the Commons); ?ref=fbg-x-rayleigh-wickford; Wickford Discussion Group left out (two groups of that name in the picker, could not tell which), Wickford Village left out (rotates with Wickford Local and Discussion); none pending before; composer The Seax; legal check x3; all six in Published list or group feed 11:34"
+  },
+  {
+   "g": "south-woodham-ferrers-information-page",
+   "s": "christmas-services",
+   "t": 1797939263000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "22dec-1102-b10",
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), single post (other Chelmsford-area groups already have it today or show a Seax post pending); fact: no Chelmsford collections Christmas Day, Boxing Day or New Year's Day, some rounds move to Saturdays, normal from Tue 19 Jan (xmas-services.json, different from its 17 and 19 Dec facts); #chelmsford; save/pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; PACING SLIP: Post clicked about 2 minutes after the b9 batch (11:32:23), under the 3-minute batch gap; in Pending list 11:35"
   }
  ],
  "joins": [
