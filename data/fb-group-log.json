@@ -3186,9 +3186,9 @@
    "s": "christmas-services",
    "t": 1797937610000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1102-b1",
-   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08; LIVE: crossposted notification seen 12:05; 12:24 check: still in Pending list (the crosspost notification was not approval)"
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Grays Discussion Page (Thurrock groups); fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); #thurrock; ?ref=fbg-x-thurrock; pass-on ask; none pending before; composer The Seax; owner's illustration; legal check x3; in Pending list 11:08; LIVE: crossposted notification seen 12:05; 12:24 check: still in Pending list (the crosspost notification was not approval); approved (notification seen 13:04)"
   },
   {
    "g": "united-thurrock-forum",
@@ -3978,9 +3978,9 @@
    "s": "chelmsford-bishop-guli-christmas-message-2026",
    "t": 1797942893391,
    "h": "Bishop of Chelmsford's Christmas message turns to forgotten places",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b10",
-   "note": "Scheduled 12:02 run 22 Dec; w4 Bishop of Chelmsford Christmas message as today's Essex-wide story for Loughton and Saffron Walden groups (diocese covers Essex); crosspost from Loughton Essex Mums and Dads; new hook: the people left behind when the headlines move on, still living with conflict, poverty and grief; asks us to notice those who are forgotten (all in story); preview bishop's photo; ?ref=fbg-x-epping; none pending before; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; w4 Bishop of Chelmsford Christmas message as today's Essex-wide story for Loughton and Saffron Walden groups (diocese covers Essex); crosspost from Loughton Essex Mums and Dads; new hook: the people left behind when the headlines move on, still living with conflict, poverty and grief; asks us to notice those who are forgotten (all in story); preview bishop's photo; ?ref=fbg-x-epping; none pending before; composer The Seax; legal check x3; approved (notification seen 13:04)"
   },
   {
    "g": "loughton-mums-dads-everyone",
@@ -4017,6 +4017,60 @@
    "result": "live",
    "batch": "22dec-1202-b10",
    "note": "Scheduled 12:02 run 22 Dec; w4 Bishop of Chelmsford Christmas message as today's Essex-wide story for Loughton and Saffron Walden groups (diocese covers Essex); crosspost from Loughton Essex Mums and Dads; new hook: the people left behind when the headlines move on, still living with conflict, poverty and grief; asks us to notice those who are forgotten (all in story); preview bishop's photo; ?ref=fbg-x-epping; none pending before; composer The Seax; legal check x3; crosspost notification 12:36"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797944765000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "pending",
+   "batch": "22dec-1302-b1",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Braintree Essex Community; hook: application published on GOV.UK today, up to 1,700 single men aged 18 to 65 until April 2037, decision for the Secretary of State not Braintree District Council, here is what the documents say (all in story); ?ref=fbg-x-braintree; composer The Seax; legal check x3; NOTE crosspost rendered as a text link without the picture card (the multi-group composer drops the preview)"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797944765000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "live",
+   "batch": "22dec-1302-b1",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Braintree Essex Community; hook: application published on GOV.UK today, up to 1,700 single men aged 18 to 65 until April 2037, decision for the Secretary of State not Braintree District Council, here is what the documents say (all in story); ?ref=fbg-x-braintree; composer The Seax; legal check x3; NOTE crosspost rendered as a text link without the picture card (the multi-group composer drops the preview)"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797944765000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "live",
+   "batch": "22dec-1302-b1",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Braintree Essex Community; hook: application published on GOV.UK today, up to 1,700 single men aged 18 to 65 until April 2037, decision for the Secretary of State not Braintree District Council, here is what the documents say (all in story); ?ref=fbg-x-braintree; composer The Seax; legal check x3; NOTE crosspost rendered as a text link without the picture card (the multi-group composer drops the preview)"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797944765000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "live",
+   "batch": "22dec-1302-b1",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Braintree Essex Community; hook: application published on GOV.UK today, up to 1,700 single men aged 18 to 65 until April 2037, decision for the Secretary of State not Braintree District Council, here is what the documents say (all in story); ?ref=fbg-x-braintree; composer The Seax; legal check x3; NOTE crosspost rendered as a text link without the picture card (the multi-group composer drops the preview)"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797944765000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "live",
+   "batch": "22dec-1302-b1",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Braintree Essex Community; hook: application published on GOV.UK today, up to 1,700 single men aged 18 to 65 until April 2037, decision for the Secretary of State not Braintree District Council, here is what the documents say (all in story); ?ref=fbg-x-braintree; composer The Seax; legal check x3; NOTE crosspost rendered as a text link without the picture card (the multi-group composer drops the preview)"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797944765000,
+   "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
+   "result": "live",
+   "batch": "22dec-1302-b1",
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Braintree Essex Community; hook: application published on GOV.UK today, up to 1,700 single men aged 18 to 65 until April 2037, decision for the Secretary of State not Braintree District Council, here is what the documents say (all in story); ?ref=fbg-x-braintree; composer The Seax; legal check x3; NOTE crosspost rendered as a text link without the picture card (the multi-group composer drops the preview)"
   }
  ],
  "joins": [
