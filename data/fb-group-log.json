@@ -4420,9 +4420,9 @@
    "s": "christmas-services",
    "t": 1797932101283,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "22dec-0902-b9",
-   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), Essex-wide crosspost batch, written in Essex UK Community with 4 groups added; fact: most GP surgeries close on the bank holidays, many pharmacies close or open short hours, order repeat prescriptions early (xmas-services.json health); not given to these groups before; my_pending_content empty in all 5 before (Essex Is United left out: Seax post pending); composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-essex, no # (Essex-wide); legal check x3; Post 09:34:20; Our Essex not yet in Published or Pending at 09:36 (crossposts have shown up a minute or two late)"
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), Essex-wide crosspost batch, written in Essex UK Community with 4 groups added; fact: most GP surgeries close on the bank holidays, many pharmacies close or open short hours, order repeat prescriptions early (xmas-services.json health); not given to these groups before; my_pending_content empty in all 5 before (Essex Is United left out: Seax post pending); composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-essex, no # (Essex-wide); legal check x3; Post 09:34:20; Our Essex not yet in Published or Pending at 09:36 (crossposts have shown up a minute or two late); found in my_posted_content at 09:38, logged live"
   }
  ],
  "joins": [
