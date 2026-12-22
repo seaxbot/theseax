@@ -3882,6 +3882,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "pending",
    "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Braintree Christmas Day bins to Mon 28 Dec, normal from Mon 11 Jan (xmas-services.json); none pending before; composer The Seax; owner's illustration; save ask; #braintree; legal check x3; Post 08:11:01; submitted to group admins for approval"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "christmas-services",
+   "t": 1797927202537,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Southend wheelie bins and sacks Christmas Day to Tue 29 Dec, normal from Tue 5 Jan (xmas-services.json); none pending before; composer The Seax; owner's illustration; share ask; #southend; legal check x3; Post 08:13:07; submitted to group admins for approval"
   }
  ],
  "joins": [
