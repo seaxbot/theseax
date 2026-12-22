@@ -2628,9 +2628,9 @@
    "s": "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026",
    "t": 1797931939197,
    "h": "Maldon and Uttlesford would swap sides in new Essex council map",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-0902-b8",
-   "note": "Scheduled 09:02 run 22 Dec; crosspost batch (Chelmsford and Maldon), written in Chelmsford Community (UK) 3645 with 7 groups added; my_pending_content empty in all 8 before; SWF Locals Connected left out (sister of the LocalsConnect group in the batch); composer The Seax; County Hall preview (ECC story); ref fbg-x-chelmsford; hook only story facts (Maldon with Colchester, Uttlesford with Chelmsford, government minded to create five, views by 12 January); legal check x3; Post 09:31:10; Chelmsford Community (UK) admin-approved within minutes; Maldon Burnham Chelmsford held for admins; others in my_posted_content"
+   "note": "Scheduled 09:02 run 22 Dec; crosspost batch (Chelmsford and Maldon), written in Chelmsford Community (UK) 3645 with 7 groups added; my_pending_content empty in all 8 before; SWF Locals Connected left out (sister of the LocalsConnect group in the batch); composer The Seax; County Hall preview (ECC story); ref fbg-x-chelmsford; hook only story facts (Maldon with Colchester, Uttlesford with Chelmsford, government minded to create five, views by 12 January); legal check x3; Post 09:31:10; Chelmsford Community (UK) admin-approved within minutes; Maldon Burnham Chelmsford held for admins; others in my_posted_content; approved by admin (notification 17:10)"
   },
   {
    "g": "maldon-juicy-gossip",
@@ -4790,6 +4790,96 @@
    "result": "live",
    "batch": "22dec-1702-b1",
    "note": "22 Dec 17:02 run, single (Add groups option vanished once the link card loaded), ref=fbg-x-essex; composer read The Seax; street light card shown; legal check x3; fbcheck OK; live in my_posted_content"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334867,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; live"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334867,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; live"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334867,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; live"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334867,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; live"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334903,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "unconfirmed",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; crosspost notice not yet seen"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334903,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "unconfirmed",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; crosspost notice not yet seen"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334903,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "unconfirmed",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; crosspost notice not yet seen"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334903,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "unconfirmed",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; crosspost notice not yet seen"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334903,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "unconfirmed",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; crosspost notice not yet seen"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959334903,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "unconfirmed",
+   "batch": "22dec-1702-b2",
+   "note": "22 Dec 17:02 run, crosspost from Frinton talk (+9 groups), ref=fbg-x-essex; composer read The Seax; card had to be removed to keep the 9 groups (card or groups, not both); legal check x3; fbcheck OK; crosspost notice not yet seen"
   }
  ],
  "joins": [
