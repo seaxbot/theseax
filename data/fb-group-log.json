@@ -3960,8 +3960,8 @@
    "s": "christmas-services",
    "t": 1797928328269,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Basildon orange glass boxes, weeks of 21 Dec and 4 Jan are non-glass weeks (xmas-services.json); my_pending_content empty before; composer The Seax; owner's illustration; share ask; #basildon; legal check x3; Post 08:31:52; submitted to group admins for approval"
+   "result": "live",
+   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Basildon orange glass boxes, weeks of 21 Dec and 4 Jan are non-glass weeks (xmas-services.json); my_pending_content empty before; composer The Seax; owner's illustration; share ask; #basildon; legal check x3; Post 08:31:52; submitted to group admins for approval; admin approved (notification about 09:00), logged live 09:10"
   },
   {
    "g": "we-love-leigh-on-sea-nsea",
