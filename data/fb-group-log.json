@@ -4988,6 +4988,15 @@
    "result": "live",
    "batch": "22dec-1702-b5",
    "note": "22 Dec 17:02 run, single with card, ref=fbg-x-uttlesford; composer read The Seax; street light card shown; legal check x3; fbcheck OK; live in Published"
+  },
+  {
+   "g": "loughton-mums-dads-everyone",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797960099758,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "22dec-1702-b6",
+   "note": "22 Dec 17:02 run, single with card, ref=fbg-x-epping-forest; composer read The Seax; street light card shown; legal check x3; fbcheck OK; live in Published"
   }
  ],
  "joins": [
