@@ -3986,6 +3986,14 @@
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
    "result": "live",
    "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Causeway House closes 3pm Christmas Eve, shut to 29 Dec, open 30 Dec, back Mon 4 Jan, 01376 552525 (xmas-services.json); none pending before; composer The Seax; owner's illustration; save ask; #braintree; legal check x3; Post 08:38:06; live at once (top of feed)"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "christmas-services",
+   "t": 1797928827283,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Braintree garden waste suspended to Fri 8 Jan, restarts Mon 11 Jan (xmas-services.json); none pending before; composer The Seax; owner's illustration; pass-on ask; #braintree; legal check x3; Post 08:40:12; live at once (top of feed)"
   }
  ],
  "joins": [
