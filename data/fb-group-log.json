@@ -2871,9 +2871,9 @@
    "s": "christmas-services",
    "t": 1797934324000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1002-b3",
-   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25)"
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25); admin approved (notification about 10:14), logged live 10:26"
   },
   {
    "g": "the-clacton-on-sea-community-page-0627",
@@ -3042,18 +3042,18 @@
    "s": "chelmsford-mace-playce-city-centre-soft-play-water-leak-closed",
    "t": 1797935080000,
    "h": "Chelmsford soft play centre closed until further notice after leak",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "22dec-1002-b7",
-   "note": "Scheduled 10:02 run 22 Dec; crosspost batch from Chelmsford Community (UK) 3645 (Chelmsford groups); hook: Mace Playce City Centre, Springfield Road, closed until further notice after water leak brought down parts of ceiling (all in story); story's own picture in preview; ?ref=fbg-x-chelmsford; composer The Seax; legal check x3 (business named only as the story names it, no blame); Chelmsford Community Group (64k) left out: its once-every-24h business rule already used by the approved outside-desk prison crosspost; Chelmsford Gossip 3 pending"
+   "note": "Scheduled 10:02 run 22 Dec; crosspost batch from Chelmsford Community (UK) 3645 (Chelmsford groups); hook: Mace Playce City Centre, Springfield Road, closed until further notice after water leak brought down parts of ceiling (all in story); story's own picture in preview; ?ref=fbg-x-chelmsford; composer The Seax; legal check x3 (business named only as the story names it, no blame); Chelmsford Community Group (64k) left out: its once-every-24h business rule already used by the approved outside-desk prison crosspost; Chelmsford Gossip 3 pending; Facebook notified crossposted to this group 10:25"
   },
   {
    "g": "beaulieu-springfield-community-1517",
    "s": "chelmsford-mace-playce-city-centre-soft-play-water-leak-closed",
    "t": 1797935081000,
    "h": "Chelmsford soft play centre closed until further notice after leak",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "22dec-1002-b7",
-   "note": "Scheduled 10:02 run 22 Dec; crosspost batch from Chelmsford Community (UK) 3645 (Chelmsford groups); hook: Mace Playce City Centre, Springfield Road, closed until further notice after water leak brought down parts of ceiling (all in story); story's own picture in preview; ?ref=fbg-x-chelmsford; composer The Seax; legal check x3 (business named only as the story names it, no blame); Chelmsford Community Group (64k) left out: its once-every-24h business rule already used by the approved outside-desk prison crosspost; Chelmsford Gossip 3 pending"
+   "note": "Scheduled 10:02 run 22 Dec; crosspost batch from Chelmsford Community (UK) 3645 (Chelmsford groups); hook: Mace Playce City Centre, Springfield Road, closed until further notice after water leak brought down parts of ceiling (all in story); story's own picture in preview; ?ref=fbg-x-chelmsford; composer The Seax; legal check x3 (business named only as the story names it, no blame); Chelmsford Community Group (64k) left out: its once-every-24h business rule already used by the approved outside-desk prison crosspost; Chelmsford Gossip 3 pending; Facebook notified crossposted to this group 10:25"
   }
  ],
  "joins": [
