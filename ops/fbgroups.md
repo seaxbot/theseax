@@ -1,3 +1,11 @@
+# FINDING NEW STORIES (22 Dec 2026, 20:15, STANDING, EVERY RUN)
+The 19:02 run reported "no new story since 16:38", but three police stories had gone live at 17:06. Police stories carry the force's own publishing time in "time", so to find what is new use the "first" time in data/archive.json (when The Seax posted it), not "time". A story counts as today's if "first" or "time" is today (UK).
+TONIGHT, 21:02, 22:02 AND 23:02 RUNS: Wethersfield has run out of groups that can take it (most of the rest have a Seax post pending), so do these three in the first run, then carry on as usual:
+- colchester-joseph-knox-jailed-vicious-knife-attack: Colchester town and Colchester crime groups.
+- harlow-jack-sullivan-kidnapper-jailed-ten-years: Harlow groups.
+- essex-hotspot-patrols-81-arrests-knife-crime-falls: the crime groups for Basildon, Chelmsford, Clacton, Colchester, Grays and Southend (each has its own zone; figures for Chelmsford, Grays, Colchester and Southend are in the story), then general county groups.
+Every rule below still applies: each group's own rules, no post where one is pending, tools/fbcheck.py before every Post click, the legal check three times (sentenced cases: only what the story says), 3 minutes between batches, and the STOP rule.
+
 # REPEAT CHECK BEFORE EVERY POST CLICK (22 Dec 2026, 15:22, STANDING, EVERY RUN)
 North Stifford went into West Thurrock twice today (09:07 and 14:18). The owner's rule is that nothing is repeated. Straight after git pull and before every Post click, run: python3 tools/fbcheck.py <story id> <group key> [<group key> ...] with every group ticked in that batch. Untick any group marked REPEAT. Only post when all are OK. The owner said at 15:21 "just keep going": carry on with the pushes below, keeping the 3-minute gap and the STOP rule.
 
