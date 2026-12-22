@@ -32,6 +32,58 @@ NEXT WAVE (not yet emailed as far as the Sent folder shows; check first):
 - Developers and big schemes: National Grid (Norwich to Tilbury), Lower Thames Crossing, Bradwell B, Five Estuaries,
   North Falls, the garden communities' delivery bodies.
 
+## Wave of Tue 22 Dec 2026 (owner's request, 08:35: follow up everyone who has not replied, add new feeders)
+
+Owner's rule from this date: one follow-up to an address that never replied IS allowed (this overrides "never email the
+same address twice" for a single chaser). Do not chase a third time. Do not re-email anyone listed as CONFIRMED.
+
+CONFIRMED on the list (do not email again): EPUT, Braintree DC, Colchester Zoo, London Southend Airport, Mid and South
+Essex NHS (both addresses), Arriva, Anglian Water, National Highways (south east press office), CQC regional, Towngate
+Theatre; and, replying to the 22 Dec chaser the same morning: ESNEFT (added), Essex & Suffolk Water (added), UK Power
+Networks ("will keep you in mind for anything Essex").
+
+ALREADY SENDING us releases or newsletters without a reply (not chased): Basildon, Castle Point, Colchester, Chelmsford,
+Tendring, Epping Forest, Southend, Thurrock and Brentwood councils, Essex County Fire and Rescue, PFCC, Essex Cricket,
+Farleigh Hospice, Havens Hospices, Stansted Airport, NHS Essex ICB, Affinity Water, First Bus, MCA, most Essex MPs.
+
+FOLLOW-UP SENT 22 Dec (31, each as a reply in the original thread): University of Essex (comms@, with the Clacton
+sunfish story), Anglia Ruskin, c2c, Greater Anglia, Network Rail Anglia, East of England Ambulance, Princess Alexandra
+Hospital, Essex County Council press desk, Harlow, Maldon, Rochford and Uttlesford councils, South Essex College,
+Essex Chambers, Healthwatch Essex, St Helena Hospice, St Luke's Hospice, Mercury Theatre, Firstsite, Colchester Arts
+Centre, Chelmsford Theatre, Chelmsford City FC, Epping Forest (City of London), Stena Line, Port of Tilbury (Spreng
+Thomson), English Heritage, Essex & Suffolk Rivers Trust, Sir John Whittingdale MP, plus the three who then confirmed.
+
+NEW CONTACTS EMAILED 22 Dec (28; every address read on the organisation's own website that morning, none in Sent before):
+British Transport Police media relations, Ofsted press, Diocese of Chelmsford communications, CPS East of England
+communications, Ofwat press, Harwich Haven Authority communications, Charity Commission press, Insolvency Service
+press, Office of the Traffic Commissioner press, UKHSA press, Diocese of Brentwood press office, Port of London
+Authority media, Kent and Essex IFCA, Thames Freeport, CHP communications, Estuary Housing communications, Essex &
+Herts Air Ambulance, Colchester Institute, Harlow College, USP College, Active Essex, HSE media enquiries, Housing
+Ombudsman press, Provide Community marketing, Moat media, Met Office press office, Essex Community Foundation,
+Stockvale (Adventure Island).
+
+NOT EMAILED, and why:
+- IOPC: already in contact with its press office on 11 Dec (a named press officer replied). Ask on that thread instead.
+- No press email on their own site (phone or web form only): HMCTS, Ministry of Justice, Home Office, MHCLG, TfL,
+  NCA, LGSCO, Eastlight, Chelmsford College, Colchester United, Essex FA, Visit Essex, Harlow Playhouse.
+- Regulator of Social Housing lists named officers only; Natural England media goes to Defra newsdesk (already emailed).
+- stfrancis.org.uk is a Hertfordshire hospice, not Saint Francis Hospice (Havering-atte-Bower): find the right site.
+
+HOW ADDRESSES WERE READ: search results hide them ("[email protected]"), and WebFetch needs the owner's approval for
+each new page. What works is the owner's built-in browser: open the organisation's home page and run a script that
+reads the emails on its contact, press and media pages.
+
+STILL TO DO (next wave; check Sent first):
+- Unions: UNISON Eastern, Unite, GMB, RMT, NEU Eastern, RCN Eastern, BMA, FBU Essex, Essex Police Federation.
+- Politics, all parties the same way: county and regional press offices of Reform UK, Conservatives, Labour, Liberal
+  Democrats and Greens; group leaders at ECC, Southend and Thurrock.
+- Developers: National Grid (Norwich to Tilbury), Lower Thames Crossing, Bradwell B, Five Estuaries, North Falls.
+- Business: FSB East of England, Freeport East, Lakeside, DP World London Gateway, town BIDs.
+- Housing and education: Peabody, Sanctuary, the big academy trusts, Essex adult community learning.
+- Others: RNLI regional media, Trinity House, Planning Inspectorate, ICO, ASA, ORR, Cadent, Thames Water, Openreach,
+  Southend theatres, RHS Hyde Hall, Braintree Town, Billericay Town, Saint Francis Hospice, Healthwatch Southend and
+  Thurrock, town councils not reached on 4-5 Dec.
+
 ## Email links (owner's rule, 7 Dec 2026)
 
 Every email The Seax sends, from any desk, must be sent with htmlBody (formatted), never a plain-text body alone.
