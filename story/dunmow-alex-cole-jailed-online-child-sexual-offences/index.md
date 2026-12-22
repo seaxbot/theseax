@@ -2,7 +2,7 @@
 
 **Alex Cole, 30, admitted seven offences and was sentenced to six years and nine months in prison, Essex Police say.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Great Dunmow, Essex, England. Published: Tuesday 22 December 2026, 06:44 (UK time). Section: News. Topic: Courts.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Great Dunmow, Essex, England. Published: Tuesday 22 December 2026, 06:44 (UK time). Updated: Tuesday 22 December 2026, 06:51. Section: News. Topic: Courts.
 
 ## Key points
 
