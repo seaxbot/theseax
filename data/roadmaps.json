@@ -1094,6 +1094,10 @@
   "town": "Colchester",
   "w": 1200
  },
+ "colchester-joseph-knox-jailed-vicious-knife-attack": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
  "colchester-jumbo-water-tower-restoration-works-under-way-14m": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
@@ -1609,6 +1613,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-hotspot-patrols-81-arrests-knife-crime-falls": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "essex-house-prices-september-2026-maldon-tendring": {
   "none": "no road named",
   "sig": "[[], \"Maldon\", null]"
@@ -2007,6 +2015,10 @@
   "sig": "[[\"Eastwick Hall Lane\"], \"Harlow\", null]"
  },
  "harlow-hector-labradoodle-river-rescue-sled": {
+  "none": "no road named",
+  "sig": "[[], \"Harlow\", null]"
+ },
+ "harlow-jack-sullivan-kidnapper-jailed-ten-years": {
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
