@@ -8,6 +8,7 @@
 <url><loc>https://theseax.com/corrections/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://theseax.com/briefing/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://theseax.com/story/the-seax-launches/</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://theseax.com/story/southend-local-plan-last-day-comment-5pm-21-december-preview/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://theseax.com/story/chelmsford-prison-fredrick-munro-death-ombudsman-missed-chances-inquest/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://theseax.com/story/southend-east-street-assault-witness-appeal-20122026/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://theseax.com/story/clacton-carnarvon-terrace-28-flats-council-homes/</loc><lastmod>2026-12-21</lastmod></url>
@@ -26,7 +27,6 @@
 <url><loc>https://theseax.com/story/ct-inq-pfd-thomas-202612/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://theseax.com/story/cw-brentwood-free-graffiti-removal-pilot-april/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://theseax.com/story/southend-airport-vulcan-xl426-40-years-hangar-open-day/</loc><lastmod>2026-12-18</lastmod></url>
-<url><loc>https://theseax.com/story/southend-local-plan-last-day-comment-5pm-21-december-preview/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://theseax.com/story/s-preview-chieftains-streatham-2026-12-20/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://theseax.com/story/hatfield-peverel-thatched-house-fire-sportsman-lane-closed/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://theseax.com/story/s-preview-braintree-chesham-2026-12-19/</loc><lastmod>2026-12-20</lastmod></url>
@@ -1527,7 +1527,7 @@
 <url><loc>https://theseax.com/news/</loc><lastmod>2026-12-22</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/chelmsford/</loc><lastmod>2026-12-22</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/colchester/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/southend/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/southend/</loc><lastmod>2026-12-22</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/basildon-thurrock/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/brentwood/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/braintree-witham/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
@@ -1586,7 +1586,7 @@
 <url><loc>https://theseax.com/news/data-centres/</loc><lastmod>2026-12-09</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/army-and-navy/</loc><lastmod>2026-11-23</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/water-and-reservoirs/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/new-homes/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/new-homes/</loc><lastmod>2026-12-22</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/southend-airport/</loc><lastmod>2026-12-08</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/asylum-accommodation/</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/university-of-essex/</loc><lastmod>2026-12-18</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
