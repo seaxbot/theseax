@@ -3,6 +3,6 @@
 - 18 Dec 2026: if a headline stops matching a picture rule (e.g. "security patrols"), add a portraits.json match so the story keeps its picture.
 - 18 Dec 2026: a single-source story is cut short by the site; add background sources so it shows in full.
 - 18 Dec 2026: say "historic" or "old" when a source does not say "wartime"; never add detail the source does not give.
-- 19 Dec 2026: publish.py overwrites edits made directly to edition.json and data/source-photos.json, so add What's On listings and photo requests after the stories are published.
+- 19 Dec 2026: publish.py overwrites uncommitted edits to edition.json, data/source-photos.json and data/portraits.json, so commit and push picture entries before publishing (22 Dec: sweep pictures were lost this way), and add What's On listings and photo requests after.
 
 - 19 Dec 2026 (owner: "repetition here"): the points box must never repeat figures already in the summary. Use it for facts the summary does not give (dates covered, comparisons, what to do).
