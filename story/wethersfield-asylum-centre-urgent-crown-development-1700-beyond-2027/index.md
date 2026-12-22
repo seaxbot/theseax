@@ -1,13 +1,13 @@
 # Wethersfield asylum plans: up to 1,700 men until 2037, documents show
 
-**The Home Office's application for the former RAF base near Braintree was published today. Its papers say ministers have decided to seek two more years, with 10 sought in case they want longer.**
+**The Home Office's application is now public. The formal consultation, to 6 January, is for official bodies, but the council is urging residents to write in.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 16:56. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 16:59. Section: News. Topic: Council.
 
 ## Key points
 
 - Up to 1,700 single men aged 18 to 65, each staying up to nine months
-- Formal consultation is for official bodies and ends on 6 January
+- Ministers decided to seek two more years; permission is sought for 10
 - Home Office letter says no current plans to go above 1,245
 - Council leader says the site 'must close at the earliest opportunity'
 
@@ -15,11 +15,11 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wet
 
 The Home Office wants permission to keep the former RAF Wethersfield airbase as asylum accommodation for up to 1,700 men until April 2037, documents published on Tuesday 22 December show.
 
-Its planning statement says ministers have decided to seek two more years. Permission for 10 would also allow a longer stay, it says, should they later wish to use the site beyond 2029.
-
 The formal consultation is for official bodies such as the council, not the general public, the GOV.UK page indicates. It closes at 11.59pm on 6 January.
 
 Braintree District Council is still urging residents to send their views to the Ministry of Housing, Communities and Local Government before then. The ministry's page does not ask for public comments or say whether they would be considered.
+
+Its planning statement says ministers have decided to seek two more years. Permission for 10 would also allow a longer stay, it says, should they later wish to use the site beyond 2029.
 
 The ministry put the application on GOV.UK at midday, along with 31 documents and plans. It was accepted as valid the same day.
 
