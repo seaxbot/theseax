@@ -1752,6 +1752,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "essex-street-lights-all-night-christmas-eve-new-years-eve-2026": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "essex-street-names-chase-christmas-analysis-2026": {
   "none": "no town to search near",
   "sig": "[[\"Stock Chase\", \"Bacons Chase\"], null, null]"
