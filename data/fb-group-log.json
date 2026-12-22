@@ -4709,6 +4709,15 @@
    "result": "pending",
    "batch": "22dec-1402-b6",
    "note": "22 Dec 14:02 run, crosspost ref=fbg-x-essex; OWNER PUSH 13:09; single (only eligible group cleared this run); hook: application published on GOV.UK today, up to 1,700 men until April 2037, Secretary of State decides not Braintree DC, here is what the documents say (all on the checked list); main gate card; composer The Seax; submitted for admin approval"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "christmas-services",
+   "t": 1797949702564,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and travel",
+   "result": "live",
+   "batch": "22dec-1402-b7",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-essex; county-wide (no #); fact: no trains Christmas Day; 27 Dec to 3 Jan buses replace Greater Anglia trains between Shenfield or Ingatestone and Newbury Park (xmas-services.json trains); ask: save for the next fortnight if travelling; illustration card shown. PACING SLIP: Post clicked about 70 s after the Wickford Local post (the 3-minute wait ran in parallel with the click by mistake)."
   }
  ],
  "joins": [
