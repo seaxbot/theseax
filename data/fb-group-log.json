@@ -2192,8 +2192,8 @@
    "s": "christmas-services",
    "t": 1797927578464,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Thurrock Tuesday rounds 22 Dec normal, then Wed 30 Dec, Wed 6 Jan, normal from Tue 12 Jan (xmas-services.json binTable); none pending before; composer The Seax; owner's illustration; share ask; #thurrock; legal check x3; Post 08:19:22; submitted to group admins for approval"
+   "result": "live",
+   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Thurrock Tuesday rounds 22 Dec normal, then Wed 30 Dec, Wed 6 Jan, normal from Tue 12 Jan (xmas-services.json binTable); none pending before; composer The Seax; owner's illustration; share ask; #thurrock; legal check x3; Post 08:19:22; submitted to group admins for approval; admin approved (notification 11:04)"
   },
   {
    "g": "chelmsford-community-uk-3645",
@@ -3288,6 +3288,33 @@
    "result": "live",
    "batch": "22dec-1102-b3",
    "note": "Scheduled 11:02 run 22 Dec; w7 Tendring council story, under 24h; crosspost batch from The Clacton On Sea Community Page (Tendring groups); hook: Tendring plan to swap yearly beach hut licences for leases under review after pushback from hut owners' groups, full review 2027/28 (all in story; no councillor named); story's own beach huts picture; ?ref=fbg-x-tendring; none pending before; Frinton talk and Frinton connect left out (no politics/council rows); composer The Seax; legal check x3; all six in Published list 11:14"
+  },
+  {
+   "g": "thurrock-essex-2344",
+   "s": "north-stifford-31-homes-rare-thames-terrace-grassland-essex-wildlife-trust-objects",
+   "t": 1797938176000,
+   "h": "North Stifford: 31 homes could destroy rare grassland, trust warns",
+   "result": "pending",
+   "batch": "22dec-1102-b4",
+   "note": "Scheduled 11:02 run 22 Dec; w8 Thurrock planning story, under 24h; crosspost batch from Thurrock- Essex (Thurrock groups without it); hook: up to 31 homes on green belt land off Harrington Crescent, North Stifford; Essex Wildlife Trust says site 'very likely' holds rare Thames Terrace grassland and wants spring/summer surveys before a decision (all attributed, in story; applicant not named); preview Essex Wildlife Trust logo (charity's own logo, same as earlier posts); ?ref=fbg-x-thurrock; none pending before; composer The Seax; legal check x3; in Pending list 11:17"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "north-stifford-31-homes-rare-thames-terrace-grassland-essex-wildlife-trust-objects",
+   "t": 1797938176000,
+   "h": "North Stifford: 31 homes could destroy rare grassland, trust warns",
+   "result": "live",
+   "batch": "22dec-1102-b4",
+   "note": "Scheduled 11:02 run 22 Dec; w8 Thurrock planning story, under 24h; crosspost batch from Thurrock- Essex (Thurrock groups without it); hook: up to 31 homes on green belt land off Harrington Crescent, North Stifford; Essex Wildlife Trust says site 'very likely' holds rare Thames Terrace grassland and wants spring/summer surveys before a decision (all attributed, in story; applicant not named); preview Essex Wildlife Trust logo (charity's own logo, same as earlier posts); ?ref=fbg-x-thurrock; none pending before; composer The Seax; legal check x3; in Published list 11:17"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "north-stifford-31-homes-rare-thames-terrace-grassland-essex-wildlife-trust-objects",
+   "t": 1797938176000,
+   "h": "North Stifford: 31 homes could destroy rare grassland, trust warns",
+   "result": "live",
+   "batch": "22dec-1102-b4",
+   "note": "Scheduled 11:02 run 22 Dec; w8 Thurrock planning story, under 24h; crosspost batch from Thurrock- Essex (Thurrock groups without it); hook: up to 31 homes on green belt land off Harrington Crescent, North Stifford; Essex Wildlife Trust says site 'very likely' holds rare Thames Terrace grassland and wants spring/summer surveys before a decision (all attributed, in story; applicant not named); preview Essex Wildlife Trust logo (charity's own logo, same as earlier posts); ?ref=fbg-x-thurrock; none pending before; composer The Seax; legal check x3; in Published list 11:17"
   }
  ],
  "joins": [
