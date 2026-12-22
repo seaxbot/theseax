@@ -784,6 +784,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "chelmsford-prison-fredrick-munro-death-ombudsman-missed-chances-inquest": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "chelmsford-prison-tutor-oksana-antanaitiene-sentenced": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -2659,6 +2663,10 @@
  "southend-domestic-abuse-suspects-arrested-december-ali-yousefi-charged": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
+ },
+ "southend-east-street-assault-witness-appeal-20122026": {
+  "none": "roads called East Street far apart near Southend-on-Sea: not sure which",
+  "sig": "[[\"East Street\"], \"Southend-on-Sea\", null]"
  },
  "southend-extra-evening-buses-christmas-arriva-routes-7-9": {
   "none": "no road named",
