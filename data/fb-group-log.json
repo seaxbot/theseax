@@ -4081,6 +4081,69 @@
    "result": "live",
    "batch": "22dec-0902-b2",
    "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Thurrock), written in West Thurrock with 3 groups added; fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); new fact for each group today; my_pending_content empty in all 4 before; composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-thurrock #thurrock; legal check x3; Post 09:12:20"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "christmas-services",
+   "t": 1797931026165,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b3",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "christmas-services",
+   "t": 1797931026165,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b3",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "christmas-services",
+   "t": 1797931026165,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b3",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late"
+  },
+  {
+   "g": "frinton-connect-0016",
+   "s": "christmas-services",
+   "t": 1797931026165,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "22dec-0902-b3",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "christmas-services",
+   "t": 1797931026165,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b3",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "christmas-services",
+   "t": 1797931026165,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b3",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "christmas-services",
+   "t": 1797931026165,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b3",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Tendring), written in Frinton talk with 6 groups added; fact: Tendring Wed 30 Dec round to Sat 2 Jan, normal service returns Mon 18 Jan (xmas-services.json binTable and bins); not given to these groups before; my_pending_content empty in all 7 before (spotted in clacton and surrounding left out, 4 Seax posts pending); composer The Seax; owner's illustration in preview; save-the-link ask; ref fbg-x-tendring #tendring; legal check x3; Post 09:15:30; crossposts to Harwich Local Community and DOVERCOURT appeared about a minute late"
   }
  ],
  "joins": [
