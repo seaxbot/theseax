@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "id": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "section": "stories",
+   "tag": "Travel",
+   "icon": "council",
+   "official": false,
+   "areas": [
+    "all"
+   ],
+   "place": "Essex",
+   "weight": 7,
+   "headline": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "summary": "The county council says it will help people who are out late. Last year the lights stayed on right through the festive period.",
+   "body": [
+    "Street lights that normally go off overnight will stay on until morning on Christmas Eve and New Year's Eve, Essex County Council has said.",
+    "That covers the early hours of Christmas Day and of New Year's Day, when more people are likely to be travelling home late.",
+    "Most of the council's lights usually go off between 1am and 5am. District councils can pay to keep them on for longer.",
+    "Mark Webster, the council's cabinet member for highways and infrastructure, said: \"We want residents to enjoy the festive season safely.\"",
+    "## Fewer nights than last year",
+    "This year's announcement names two nights. In December 2025 the council said its lights would stay on all night over the whole Christmas and New Year period. The usual switch-off returned on 1 January.",
+    "## Where it makes a difference",
+    "More than 70% of the council's 128,000-plus street lights are on the part-night system, the Essex Highways website says. On Sunday nights they go off earlier, at midnight.",
+    "Some places will not notice a change. Harlow, Basildon and Castle Point have agreements to keep the council's lights on all night, and so does Buckhurst Hill.",
+    "Main junctions, some town centres and places with a higher risk of crime can also be lit all night.",
+    "The announcement does not cover Southend or Thurrock, where the city and borough councils look after their own street lights.",
+    "Read more: [Basildon street lights could go dark again at night as council hunts savings](/story/basildon-street-lights-overnight-could-go-off-again-barnes-savings/)"
+   ],
+   "points": [
+    "Usual switch-off is 1am to 5am, or midnight on Sundays",
+    "Harlow, Basildon and Castle Point are already lit all night",
+    "Southend and Thurrock are not covered"
+   ],
+   "source": "BBC News Essex",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22lxeqj4ro",
+   "also": [
+    {
+     "name": "Essex Highways: part-night lighting",
+     "url": "https://www.essexhighways.org/roads-and-pavements/street-lighting/part-night-lighting"
+    },
+    {
+     "name": "Essex County Council: last year's announcement, December 2025",
+     "url": "https://www.essex.gov.uk/news/2025/essex-streetlights-stay-christmas-and-new-year"
+    }
+   ],
+   "researched": true,
+   "researchNote": "Owner 22 Dec 16:31 and 16:38. BBC Essex 15:41 (headline and standfirst seen in the feed; article text supplied by the owner, BBC page not readable here). No council release on essex.gov.uk or essexhighways.org at 16:39. Part-night figures, Sunday midnight, exceptions and local agreements read on Essex Highways page. 2025 scope read on essex.gov.uk release of 22 Dec 2025. Webster title checked in Essex Highways releases.",
+   "desk": "owner",
+   "time": "2026-12-22T16:38:33Z",
+   "headlineAt": "2026-12-22T16:38:33Z"
+  }
+ ]
+}
