@@ -3519,9 +3519,9 @@
    "s": "south-essex-mark-francois-mp-housing-infrastructure-challenge-minister",
    "t": 1797939143000,
    "h": "South Essex: MP challenges minister over housing and infrastructure plans",
-   "result": "live",
+   "result": "pending",
    "batch": "22dec-1102-b9",
-   "note": "Scheduled 11:02 run 22 Dec; w7 politics story, under 36h; crosspost batch from Wickford Chat group to the MP's Rayleigh and Wickford constituency groups (none bans politics); hook: Rayleigh and Wickford MP Mark Francois asked the housing minister how south Essex can cope with 100,000+ homes when, he says, A12 widening and A127 junction upgrades were cancelled; minister's reply (infrastructure assessed at each local plan inquiry) included for balance (all in story, claims attributed); story picture (MP in the Commons); ?ref=fbg-x-rayleigh-wickford; Wickford Discussion Group left out (two groups of that name in the picker, could not tell which), Wickford Village left out (rotates with Wickford Local and Discussion); none pending before; composer The Seax; legal check x3; all six in Published list or group feed 11:34"
+   "note": "Scheduled 11:02 run 22 Dec; w7 politics story, under 36h; crosspost batch from Wickford Chat group to the MP's Rayleigh and Wickford constituency groups (none bans politics); hook: Rayleigh and Wickford MP Mark Francois asked the housing minister how south Essex can cope with 100,000+ homes when, he says, A12 widening and A127 junction upgrades were cancelled; minister's reply (infrastructure assessed at each local plan inquiry) included for balance (all in story, claims attributed); story picture (MP in the Commons); ?ref=fbg-x-rayleigh-wickford; Wickford Discussion Group left out (two groups of that name in the picker, could not tell which), Wickford Village left out (rotates with Wickford Local and Discussion); none pending before; composer The Seax; legal check x3; all six in Published list or group feed 11:34; 12:13 check: shows in Pending, not live"
   },
   {
    "g": "wickford-chinwag-6275",
@@ -3708,9 +3708,63 @@
    "s": "chelmsford-bishop-guli-christmas-message-2026",
    "t": 1797941408823,
    "h": "Bishop of Chelmsford's Christmas message turns to forgotten places",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b2",
-   "note": "Scheduled 12:02 run 22 Dec; w4 Bishop of Chelmsford Christmas message, named in 11:43 owner push (Chelmsford and Essex-wide); crosspost from Chelmsford Community (UK) 3645; hook: bishop asks people to look out for those living in the space between the headlines; churches across the country will open their doors (first draft said Essex, corrected to the story's wording before posting); preview the bishop's photo; ?ref=fbg-x-chelmsford; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; w4 Bishop of Chelmsford Christmas message, named in 11:43 owner push (Chelmsford and Essex-wide); crosspost from Chelmsford Community (UK) 3645; hook: bishop asks people to look out for those living in the space between the headlines; churches across the country will open their doors (first draft said Essex, corrected to the story's wording before posting); preview the bishop's photo; ?ref=fbg-x-chelmsford; composer The Seax; legal check x3; crosspost notification 12:12"
+  },
+  {
+   "g": "wickford-chinwag-6275",
+   "s": "wickford-mark-francois-felix-food-collection-tesco-shotgate-christmas",
+   "t": 1797941575457,
+   "h": "Wickford: MP backs Christmas food collection at Tesco in Shotgate",
+   "result": "pending",
+   "batch": "22dec-1202-b3",
+   "note": "Scheduled 12:02 run 22 Dec; w3 Wickford Christmas food collection, named in 11:43 owner push (Wickford, Rayleigh, Shotgate); crosspost from Wickford Chinwag (Wickford Chat group skipped: its Mark Francois housing post is still pending); hook: MP Mark Francois backs the food collection at the Shotgate Tesco, long-life items such as pasta and tins especially useful (all in story); preview story photo (MP with Felix volunteer); ?ref=fbg-x-wickford; composer The Seax; legal check x3"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "wickford-mark-francois-felix-food-collection-tesco-shotgate-christmas",
+   "t": 1797941575457,
+   "h": "Wickford: MP backs Christmas food collection at Tesco in Shotgate",
+   "result": "pending",
+   "batch": "22dec-1202-b3",
+   "note": "Scheduled 12:02 run 22 Dec; w3 Wickford Christmas food collection, named in 11:43 owner push (Wickford, Rayleigh, Shotgate); crosspost from Wickford Chinwag (Wickford Chat group skipped: its Mark Francois housing post is still pending); hook: MP Mark Francois backs the food collection at the Shotgate Tesco, long-life items such as pasta and tins especially useful (all in story); preview story photo (MP with Felix volunteer); ?ref=fbg-x-wickford; composer The Seax; legal check x3"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "wickford-mark-francois-felix-food-collection-tesco-shotgate-christmas",
+   "t": 1797941575457,
+   "h": "Wickford: MP backs Christmas food collection at Tesco in Shotgate",
+   "result": "pending",
+   "batch": "22dec-1202-b3",
+   "note": "Scheduled 12:02 run 22 Dec; w3 Wickford Christmas food collection, named in 11:43 owner push (Wickford, Rayleigh, Shotgate); crosspost from Wickford Chinwag (Wickford Chat group skipped: its Mark Francois housing post is still pending); hook: MP Mark Francois backs the food collection at the Shotgate Tesco, long-life items such as pasta and tins especially useful (all in story); preview story photo (MP with Felix volunteer); ?ref=fbg-x-wickford; composer The Seax; legal check x3"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "wickford-mark-francois-felix-food-collection-tesco-shotgate-christmas",
+   "t": 1797941575457,
+   "h": "Wickford: MP backs Christmas food collection at Tesco in Shotgate",
+   "result": "pending",
+   "batch": "22dec-1202-b3",
+   "note": "Scheduled 12:02 run 22 Dec; w3 Wickford Christmas food collection, named in 11:43 owner push (Wickford, Rayleigh, Shotgate); crosspost from Wickford Chinwag (Wickford Chat group skipped: its Mark Francois housing post is still pending); hook: MP Mark Francois backs the food collection at the Shotgate Tesco, long-life items such as pasta and tins especially useful (all in story); preview story photo (MP with Felix volunteer); ?ref=fbg-x-wickford; composer The Seax; legal check x3"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "wickford-mark-francois-felix-food-collection-tesco-shotgate-christmas",
+   "t": 1797941575457,
+   "h": "Wickford: MP backs Christmas food collection at Tesco in Shotgate",
+   "result": "pending",
+   "batch": "22dec-1202-b3",
+   "note": "Scheduled 12:02 run 22 Dec; w3 Wickford Christmas food collection, named in 11:43 owner push (Wickford, Rayleigh, Shotgate); crosspost from Wickford Chinwag (Wickford Chat group skipped: its Mark Francois housing post is still pending); hook: MP Mark Francois backs the food collection at the Shotgate Tesco, long-life items such as pasta and tins especially useful (all in story); preview story photo (MP with Felix volunteer); ?ref=fbg-x-wickford; composer The Seax; legal check x3"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "wickford-mark-francois-felix-food-collection-tesco-shotgate-christmas",
+   "t": 1797941575457,
+   "h": "Wickford: MP backs Christmas food collection at Tesco in Shotgate",
+   "result": "pending",
+   "batch": "22dec-1202-b3",
+   "note": "Scheduled 12:02 run 22 Dec; w3 Wickford Christmas food collection, named in 11:43 owner push (Wickford, Rayleigh, Shotgate); crosspost from Wickford Chinwag (Wickford Chat group skipped: its Mark Francois housing post is still pending); hook: MP Mark Francois backs the food collection at the Shotgate Tesco, long-life items such as pasta and tins especially useful (all in story); preview story photo (MP with Felix volunteer); ?ref=fbg-x-wickford; composer The Seax; legal check x3"
   }
  ],
  "joins": [
