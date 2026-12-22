@@ -3798,9 +3798,9 @@
    "s": "christmas-services",
    "t": 1797941955276,
    "h": "Christmas services guide",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b5",
-   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3; crosspost notification 12:20"
   },
   {
    "g": "chelmsford-community-page-0684",
@@ -3816,27 +3816,36 @@
    "s": "christmas-services",
    "t": 1797941955276,
    "h": "Christmas services guide",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b5",
-   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3; crosspost notification 12:20"
   },
   {
    "g": "new-beaulieu-residents-group-0734",
    "s": "christmas-services",
    "t": 1797941955276,
    "h": "Christmas services guide",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b5",
-   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3; crosspost notification 12:20"
   },
   {
    "g": "beaulieu-springfield-community-1517",
    "s": "christmas-services",
    "t": 1797941955276,
    "h": "Christmas services guide",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1202-b5",
-   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3"
+   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), Chelmsford batch for groups without it today; new fact: about one in ten Chelmsford homes will change bin day or pattern with the new calendars, which arrive from the second half of January, affected homes get a letter (xmas-services.json councils.chelmsford.bins); #chelmsford; neighbours share ask; owner's illustration in preview; crosspost from Chelmsford community hub; composer The Seax; legal check x3; crosspost notification 12:20"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "christmas-services",
+   "t": 1797942145391,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "22dec-1202-b6",
+   "note": "Scheduled 12:02 run 22 Dec; Christmas services guide (owner push), single post; new fact for this group: Essex libraries in the Maldon district close 5pm Christmas Eve where normally open, shut 25 to 28 Dec (xmas-services.json libraries); #maldon; bookmark ask; owner's illustration in preview; none pending before; composer The Seax; legal check x3"
   }
  ],
  "joins": [
