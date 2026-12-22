@@ -1,4 +1,4 @@
-# 'Electric pancreas in his pocket': diabetes device changes life for Essex boy, 12
+# Essex boy, 12, has 'electric pancreas in his pocket' for diabetes
 
 **Elwood was rushed to A&E at three and a half before type 1 diabetes was found. His mum says a pump fitted since means they both sleep all night.**
 
@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## Key points
 
-- About 80% of under-19s with type 1 diabetes in Essex now use the system
+- About 80% of under-19s with the condition in Essex now use the system
 - It links a glucose sensor to an insulin pump and adjusts some doses automatically
 - Signs to look for are the 4 Ts: toilet, thirsty, tired, thinner
 
