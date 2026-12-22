@@ -6116,7 +6116,7 @@ function renderToday(){
   load(); setInterval(load, 15*60*1000);   /* picks up the 07:00, 12:30 and 17:00 bulletins without a reload */
 }
 /* ---------- news: tiered ---------- */
-function isTodayStory(s){ return dayKey(new Date(newsTime(s))) === dayKey(new Date()); } /* owner, 21 Dec 2026: front page and More Essex news show only today's stories; older ones leave the lists (they stay in the archive) */
+function isTodayStory(s){ const age = Date.now() - newsTime(s); return age >= 0 && age < 24*60*60*1000; } /* owner, 22 Dec 2026: keep the latest 24 hours of news visible across midnight; older stories remain in the archive */
 function renderNews(){
   const pid = pinnedId();
   const all = ED.stories.filter(inArea).filter(isTodayStory).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId()).slice().sort(byTime);
