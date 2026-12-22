@@ -1,0 +1,22 @@
+name: Scheduled lead - Bishop of Chelmsford New Year message, 00:01 Thu 31 Dec
+# Owner's scheduled story (22 Dec 2026 11:31). The script does nothing outside its window or if the work is already done.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "1 0 31 12 *"
+    - cron: "12 0 31 12 *"
+    - cron: "32 0 31 12 *"
+permissions:
+  contents: write
+concurrency: scheduled-bishop-new-year
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: pip install -q pillow cairosvg 2>/dev/null || true
+      - run: |
+          git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
+          python3 data/scheduled/2026-12-31-bishop-new-year-publish.py
