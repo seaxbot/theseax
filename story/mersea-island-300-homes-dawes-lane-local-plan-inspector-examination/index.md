@@ -2,7 +2,7 @@
 
 **A government planning inspector will decide whether Colchester's housing plan is sound. West Mersea Town Council says the island cannot safely take the homes proposed.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: West Mersea, Essex, England. Published: Tuesday 22 December 2026, 06:29 (UK time). Section: News. Topic: Planning.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: West Mersea, Essex, England. Published: Tuesday 22 December 2026, 06:29 (UK time). Updated: Tuesday 22 December 2026, 06:34. Section: News. Topic: Planning.
 
 ## Key points
 
