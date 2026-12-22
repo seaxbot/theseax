@@ -850,6 +850,10 @@
   "none": "no road called Arterial Road near Purfleet",
   "sig": "[[\"Arterial Road\"], \"Purfleet\", null]"
  },
+ "clacton-beach-rare-ocean-sunfish-university-of-essex-investigation": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton-on-Sea\", null]"
+ },
  "clacton-carnarvon-road-car-park-closes-january-carnarvon-terrace": {
   "after": 0,
   "h": 750,
