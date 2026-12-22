@@ -1,3 +1,5 @@
+# OWNER (Tue 22 Dec 2026, 18:07, TONIGHT): "Refresh site for recency - stories posted most recent go to top 6. Wethersfield stays lead". Wethersfield is held as the lead until 05:50 on Wed 23 Dec: do not change it. The top six under it are the most recently POSTED stories, newest first (use "first" in data/archive.json, not the story's "time", because police stories carry the police's own publishing time). Whenever you publish new stories tonight, put them first in "front" and "frontPin" and let the oldest drop out, so the six stay the newest. The pins run to 21:30; the 21:35 run renews them the same way. Delete this note on Wed 23 Dec.
+
 # OWNER STORY WATCH (Sun 20 Dec 2026, 20:15): THATCHED HOUSE FIRE, SPORTSMAN LANE, HATFIELD PEVEREL
 Story "hatfield-peverel-thatched-house-fire-sportsman-lane-closed". EVERY RUN until it is over: check Essex County Fire and Rescue Service (website incidents and Facebook) for updates: fire out, damage to the roof, anyone hurt, the cause, road reopened. Add each with its time at the top of the body and keep to what the fire service says.
 
