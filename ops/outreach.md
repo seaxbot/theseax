@@ -73,16 +73,35 @@ HOW ADDRESSES WERE READ: search results hide them ("[email protected]"), and Web
 each new page. What works is the owner's built-in browser: open the organisation's home page and run a script that
 reads the emails on its contact, press and media pages.
 
+SECOND BATCH 22 Dec, late morning (17 more new contacts, same method, none in Sent before): GMB press office, RCN
+media team, RMT (general address, for the press office), FBU communications manager, Essex Police Federation, RNLI
+press office (asked for the six Essex stations), National Grid Norwich to Tilbury, Bradwell B media enquiries, Five
+Estuaries, North Falls, Freeport East, Cadent (press officer for the north London network, which covers south Essex),
+Sanctuary press office, Saint Francis Hospice marketing and communications, Healthwatch Thurrock, Healthwatch
+Southend, DP World London Gateway communications (with our Singapore Express story).
+
+CONFIRMED during 22 Dec (do not email again): ESNEFT, Essex & Suffolk Water, UK Power Networks, East of England
+Ambulance, British Transport Police (on its Essex list), Diocese of Chelmsford, Moat, Essex & Herts Air Ambulance (will
+ask for us to be added; also suggests its newsletter sign-up), CHP. CHP says CHP and Estuary merged in April 2026 and
+are now Delta Housing: treat the two as one organisation from now on.
+OPEN QUESTION for the inbox desk or the owner: Moat's media team asked who at The Seax leads on housing stories.
+
+POLITICAL PARTIES: HELD, none emailed. Press addresses were found on their own sites for the Greens and Reform UK only;
+Labour, the Conservatives and the Liberal Democrats show no press email (web forms only). All five go together or not
+at all, so nothing was sent. Next step: find the three missing addresses (or use each party's press web form), then
+email all five the same day with the same wording.
+
+NOT FOUND on their own sites this batch (no email shown): UNISON Eastern, Unite, NEU, Thames Water, Peabody, Braintree
+Town, ACL Essex.
+
 STILL TO DO (next wave; check Sent first):
-- Unions: UNISON Eastern, Unite, GMB, RMT, NEU Eastern, RCN Eastern, BMA, FBU Essex, Essex Police Federation.
-- Politics, all parties the same way: county and regional press offices of Reform UK, Conservatives, Labour, Liberal
-  Democrats and Greens; group leaders at ECC, Southend and Thurrock.
-- Developers: National Grid (Norwich to Tilbury), Lower Thames Crossing, Bradwell B, Five Estuaries, North Falls.
-- Business: FSB East of England, Freeport East, Lakeside, DP World London Gateway, town BIDs.
-- Housing and education: Peabody, Sanctuary, the big academy trusts, Essex adult community learning.
-- Others: RNLI regional media, Trinity House, Planning Inspectorate, ICO, ASA, ORR, Cadent, Thames Water, Openreach,
-  Southend theatres, RHS Hyde Hall, Braintree Town, Billericay Town, Saint Francis Hospice, Healthwatch Southend and
-  Thurrock, town councils not reached on 4-5 Dec.
+- The five parties (see above); group leaders at ECC, Southend and Thurrock.
+- Unions still missing: UNISON Eastern, Unite, NEU Eastern, BMA.
+- Business: FSB East of England, Lakeside, town BIDs.
+- Education: the big academy trusts, Essex adult community learning.
+- Others: Trinity House, Planning Inspectorate, ICO, ASA, ORR, Openreach, Thames Water, Southend theatres, RHS Hyde
+  Hall, Billericay Town, Braintree Town and other non-league clubs, town councils not reached on 4-5 Dec.
+- Do not chase the 22 Dec recipients before mid January: many offices are shut until 4 Jan.
 
 ## Email links (owner's rule, 7 Dec 2026)
 
