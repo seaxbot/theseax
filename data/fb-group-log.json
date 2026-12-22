@@ -1160,8 +1160,8 @@
    "s": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
    "t": 1797713404000,
    "h": "Essex mental health trust has England's lowest staff flu jab rate",
-   "result": "pending",
-   "note": "Scheduled 20:02 run 19 Dec; OWNER PUSH flu jab; no earlier Seax post pending; right picture in the preview; composer read The Seax; legal check x3; submitted for admin approval"
+   "result": "live",
+   "note": "Scheduled 20:02 run 19 Dec; OWNER PUSH flu jab; no earlier Seax post pending; right picture in the preview; composer read The Seax; legal check x3; submitted for admin approval | approved (notification 22:04, 22 Dec)"
   },
   {
    "g": "rayleigh-group-for-action",
@@ -5199,8 +5199,16 @@
    "s": "basildon-hospital-10m-acute-kidney-unit-opens",
    "t": 1797975742014,
    "h": "Basildon Hospital opens £10.3m unit for kidney patients",
+   "result": "live",
+   "note": "21:02 run, single, Basildon Hospital picture card shown, ref fbg-laindon-residents-community | approved (notification 22:04)"
+  },
+  {
+   "g": "chelmsford-community-group-ccg",
+   "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
+   "t": 1797977104336,
+   "h": "Wethersfield asylum site could hold up to 1,700 men until 2037, plans show",
    "result": "pending",
-   "note": "21:02 run, single, Basildon Hospital picture card shown, ref fbg-laindon-residents-community"
+   "note": "22:02 run, single, main gate picture card, Tuesday business day, pending admin approval"
   }
  ],
  "joins": [
