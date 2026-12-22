@@ -885,6 +885,10 @@
   "none": "no road called Carnarvon Terrace near Clacton",
   "sig": "[[\"Carnarvon Terrace\"], \"Clacton\", null]"
  },
+ "clacton-count-binface-tour-skips-town-southend-palace-theatre-may-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton\", null]"
+ },
  "clacton-drug-gang-car-wash-cctv-seven-jailed-50-years": {
   "none": "no road named",
   "sig": "[[], \"Clacton\", null]"
