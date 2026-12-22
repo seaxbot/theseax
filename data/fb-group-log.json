@@ -4045,6 +4045,42 @@
    "result": "live",
    "batch": "22dec-0902-b1",
    "note": "Scheduled 09:02 run 22 Dec; CROSSPOST TEST batch (Add groups chosen BEFORE typing; the chip hides once the link preview attaches but the crosspost still went to all 3); written in Spotted in Colchester, added Tiptree Network and Wivenhoe Community Group; my_pending_content empty in all 3 before; composer The Seax; Colchester Town Hall preview (council story); ref fbg-x-colchester; legal check passed x3; Post 09:09; Just now in Spotted, found in my_posted_content of Tiptree and Wivenhoe with picture; Facebook notification 'Your post was crossposted to Tiptree Network'"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "christmas-services",
+   "t": 1797930764874,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b2",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Thurrock), written in West Thurrock with 3 groups added; fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); new fact for each group today; my_pending_content empty in all 4 before; composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-thurrock #thurrock; legal check x3; Post 09:12:20"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "christmas-services",
+   "t": 1797930764874,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b2",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Thurrock), written in West Thurrock with 3 groups added; fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); new fact for each group today; my_pending_content empty in all 4 before; composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-thurrock #thurrock; legal check x3; Post 09:12:20"
+  },
+  {
+   "g": "east-tilbury-linford-parents-3047",
+   "s": "christmas-services",
+   "t": 1797930764874,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "22dec-0902-b2",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Thurrock), written in West Thurrock with 3 groups added; fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); new fact for each group today; my_pending_content empty in all 4 before; composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-thurrock #thurrock; legal check x3; Post 09:12:20"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "christmas-services",
+   "t": 1797930764874,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-0902-b2",
+   "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), crosspost batch by council area (Thurrock), written in West Thurrock with 3 groups added; fact: no Thurrock bins Christmas Day, Friday rounds Mon 28 Dec then Sat 9 Jan, normal from Fri 15 Jan (xmas-services.json binTable); new fact for each group today; my_pending_content empty in all 4 before; composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-thurrock #thurrock; legal check x3; Post 09:12:20"
   }
  ],
  "joins": [
