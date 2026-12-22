@@ -2,7 +2,7 @@
 
 **The comedian who came second to Nigel Farage in August's by-election plays Southend's Palace Theatre in May. No Clacton date is listed.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Tuesday 22 December 2026, 21:50 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Tuesday 22 December 2026, 21:50 (UK time). Updated: Tuesday 22 December 2026, 21:51. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -21,7 +21,7 @@ There is no date in Clacton or anywhere else in Tendring. The tour announcement 
 
 ## Why Clacton matters
 
-The Clacton by-election on Thursday 13 August was like no other. Mr Farage, the Reform UK leader, had been the town's MP since 2024. In July he gave up the seat and said he would stand again.
+The Clacton by-election on 13 August was like no other. Mr Farage, the Reform UK leader, had been the town's MP since 2024. In July he gave up the seat and said he would stand again.
 
 At the time Parliament's standards commissioner was investigating whether he should have declared a £5m gift from Christopher Harborne, a cryptocurrency investor and Reform donor. The money was given before the 2024 general election. Mr Farage said he had done nothing wrong and that the voters of Clacton, not the media, should judge him.
 
@@ -41,7 +41,7 @@ Mr Farage did not go to the declaration. Count Binface did, and called himself "
 
 ## What has happened since
 
-The standards investigation was paused while the seat was empty and started again after the by-election. The Commons Committee on Standards, which decides such cases, had not published a report on it by Tuesday 22 December.
+The standards investigation was paused while the seat was empty and started again after the by-election. The Commons Committee on Standards, which decides such cases, had not published a report on it by 22 December.
 
 The tour keeps the argument going. The show is called Face Of The Establishment, after a label his publicity says Mr Farage gave him. The Southend listing mentions the Clacton by-election and promises "absolutely no unconditional five-million-pound gifts from crypto billionaires".
 
@@ -51,7 +51,7 @@ The character is played by Jon Harvey, a comedy writer and producer whose credit
 
 ## The Southend date
 
-The show is at the Palace Theatre, London Road, Westcliff, on Sunday 16 May 2027 at 7.30pm. Southend Theatres lists tickets from £32.50 and recommends it for ages 16 and over.
+The show starts at 7.30pm at the Palace Theatre in London Road, Westcliff. Southend Theatres lists tickets from £32.50 and recommends it for ages 16 and over.
 
 ## Sources
 
