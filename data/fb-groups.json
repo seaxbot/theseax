@@ -7681,6 +7681,85 @@
    "status": "off",
    "perWeek": 1,
    "note": "OFF 22 Dec 2026 (11:02 run): Your content shows 1 Seax post Declined and none published, so switched off under the decline rule. added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2022, admin Bernadine and 7 moderators, no Group by banner, not Essex Live, about 13 posts a month. About: to help people in the Colchester community and promote Colchester businesses. No written rules shown. Not the same group as Colchester City Community, News & Events (off). Practical Colchester stories, sparingly."
+  },
+  {
+   "id": "1747052928863568",
+   "key": "crime-watch-pitsea-bas-laindon",
+   "name": "Crime Watch Pitsea Bas Laindon",
+   "members": 9527,
+   "postsMonth": 22,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "pitsea",
+    "basildon",
+    "laindon",
+    "vange"
+   ],
+   "note": "Joined 22 Dec 2026 20:5x (owner session), instant. One rule: be kind and courteous. Basildon and Billericay Nub News posts here. Crime, police and court stories for Basildon, Pitsea and Laindon only.",
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "1439637146436458",
+   "key": "bard-finch-wethersfield-community",
+   "name": "Bard, Finch & Wethersfield community page.",
+   "members": 4400,
+   "postsMonth": 240,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "wethersfield",
+    "finchingfield",
+    "great bardfield",
+    "bardfield"
+   ],
+   "note": "Joined 22 Dec 2026 20:5x (owner session), instant. Village group for Great Bardfield, Finchingfield and Wethersfield. Read About and rules in full before the first post. First post: the Wethersfield plans story, a single with the picture card, strictly neutral wording.",
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "1078060835665890",
+   "key": "uttlesford-area-crime-alert",
+   "name": "Uttlesford Area Crime Alert",
+   "members": 9700,
+   "postsMonth": 0,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "uttlesford",
+    "saffron walden",
+    "dunmow",
+    "stansted",
+    "thaxted",
+    "takeley"
+   ],
+   "note": "Joined 22 Dec 2026 20:5x (owner session), instant. Read About and rules in full before the first post. Crime, police and court stories for Uttlesford only.",
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "unknown"
+  },
+  {
+   "id": "136052856599112",
+   "key": "corringham-136052856599112",
+   "name": "Corringham",
+   "members": 9800,
+   "postsMonth": 120,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "corringham",
+    "stanford-le-hope",
+    "stanford le hope",
+    "fobbing",
+    "thurrock"
+   ],
+   "note": "Joined 22 Dec 2026 20:5x (owner session), instant. About: local events, news, gossip, photos and memories of Corringham. Read rules in full before the first post. Corringham, Stanford-le-Hope and Thurrock stories.",
+   "status": "caution",
+   "perWeek": 2,
+   "approval": "unknown"
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
