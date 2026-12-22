@@ -653,9 +653,10 @@
     "laindon",
     "basildon"
    ],
-   "status": "on",
+   "status": "off",
    "perWeek": 3,
-   "approval": "admin approval"
+   "approval": "admin approval",
+   "note": "OFF 22 Dec 2026 (21:02 run): admins declined the Wethersfield post (Declined list); Your content also shows 1 removed post."
   },
   {
    "id": "196202630394637",
