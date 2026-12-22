@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wes
 
 Plans for up to 300 more homes on Mersea Island will be examined by a government planning inspector, despite strong objections from the town council.
 
-Colchester City Council sent its new Local Plan to the government on 16 December. The plan sets out where homes can be built across the city area until 2043.
+Colchester City Council sent its [new Local Plan, with room for 21,692 homes](https://theseax.com/story/colchester-local-plan-submitted-21692-homes-2043-inspector/), to the government on 16 December. The plan sets out where homes can be built across the city area until 2043.
 
 It includes land east of Dawes Lane in West Mersea. West Mersea Town Council says the homes would come on top of 200 in the previous plan.
 
