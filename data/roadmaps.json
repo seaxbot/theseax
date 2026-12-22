@@ -3063,6 +3063,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "tendring-christmas-council-offices-leisure-centres-bin-changes-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton\", null]"
+ },
  "tendring-council-car-parks-all-pass-police-safer-parking-awards": {
   "none": "no road called Orwell Place near Dovercourt",
   "sig": "[[\"Orwell Place\"], \"Dovercourt\", null]"
