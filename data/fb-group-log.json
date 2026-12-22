@@ -4423,6 +4423,51 @@
    "result": "live",
    "batch": "22dec-0902-b9",
    "note": "Scheduled 09:02 run 22 Dec; Christmas services guide (owner push), Essex-wide crosspost batch, written in Essex UK Community with 4 groups added; fact: most GP surgeries close on the bank holidays, many pharmacies close or open short hours, order repeat prescriptions early (xmas-services.json health); not given to these groups before; my_pending_content empty in all 5 before (Essex Is United left out: Seax post pending); composer The Seax; owner's illustration in preview; pass-it-on ask; ref fbg-x-essex, no # (Essex-wide); legal check x3; Post 09:34:20; Our Essex not yet in Published or Pending at 09:36 (crossposts have shown up a minute or two late); found in my_posted_content at 09:38, logged live"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "clacton-beach-rare-ocean-sunfish-university-of-essex-investigation",
+   "t": 1797932303804,
+   "h": "Clacton: rare giant fish found on beach baffles scientists",
+   "result": "live",
+   "batch": "22dec-0902-b10",
+   "note": "Scheduled 09:02 run 22 Dec; crosspost batch (Tendring), written in Spotted in Clacton (UNFILTERED) with 4 groups added; all 5 had no Seax post pending (checked 09:14, guide posts there live since); composer The Seax; story's own sunfish photo in preview; ref fbg-x-tendring; hook only story facts (rare young ocean sunfish, 56kg, found dead on Clacton beach on 17 Dec, University of Essex scientists investigating); legal check x3; Post 09:37:30; all 5 found in my_posted_content"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "clacton-beach-rare-ocean-sunfish-university-of-essex-investigation",
+   "t": 1797932303804,
+   "h": "Clacton: rare giant fish found on beach baffles scientists",
+   "result": "live",
+   "batch": "22dec-0902-b10",
+   "note": "Scheduled 09:02 run 22 Dec; crosspost batch (Tendring), written in Spotted in Clacton (UNFILTERED) with 4 groups added; all 5 had no Seax post pending (checked 09:14, guide posts there live since); composer The Seax; story's own sunfish photo in preview; ref fbg-x-tendring; hook only story facts (rare young ocean sunfish, 56kg, found dead on Clacton beach on 17 Dec, University of Essex scientists investigating); legal check x3; Post 09:37:30; all 5 found in my_posted_content"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "clacton-beach-rare-ocean-sunfish-university-of-essex-investigation",
+   "t": 1797932303804,
+   "h": "Clacton: rare giant fish found on beach baffles scientists",
+   "result": "live",
+   "batch": "22dec-0902-b10",
+   "note": "Scheduled 09:02 run 22 Dec; crosspost batch (Tendring), written in Spotted in Clacton (UNFILTERED) with 4 groups added; all 5 had no Seax post pending (checked 09:14, guide posts there live since); composer The Seax; story's own sunfish photo in preview; ref fbg-x-tendring; hook only story facts (rare young ocean sunfish, 56kg, found dead on Clacton beach on 17 Dec, University of Essex scientists investigating); legal check x3; Post 09:37:30; all 5 found in my_posted_content"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "clacton-beach-rare-ocean-sunfish-university-of-essex-investigation",
+   "t": 1797932303804,
+   "h": "Clacton: rare giant fish found on beach baffles scientists",
+   "result": "live",
+   "batch": "22dec-0902-b10",
+   "note": "Scheduled 09:02 run 22 Dec; crosspost batch (Tendring), written in Spotted in Clacton (UNFILTERED) with 4 groups added; all 5 had no Seax post pending (checked 09:14, guide posts there live since); composer The Seax; story's own sunfish photo in preview; ref fbg-x-tendring; hook only story facts (rare young ocean sunfish, 56kg, found dead on Clacton beach on 17 Dec, University of Essex scientists investigating); legal check x3; Post 09:37:30; all 5 found in my_posted_content"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "clacton-beach-rare-ocean-sunfish-university-of-essex-investigation",
+   "t": 1797932303804,
+   "h": "Clacton: rare giant fish found on beach baffles scientists",
+   "result": "live",
+   "batch": "22dec-0902-b10",
+   "note": "Scheduled 09:02 run 22 Dec; crosspost batch (Tendring), written in Spotted in Clacton (UNFILTERED) with 4 groups added; all 5 had no Seax post pending (checked 09:14, guide posts there live since); composer The Seax; story's own sunfish photo in preview; ref fbg-x-tendring; hook only story facts (rare young ocean sunfish, 56kg, found dead on Clacton beach on 17 Dec, University of Essex scientists investigating); legal check x3; Post 09:37:30; all 5 found in my_posted_content"
   }
  ],
  "joins": [
