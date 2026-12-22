@@ -544,8 +544,8 @@
    "s": "christmas-services",
    "t": 1797668585000,
    "h": "christmas-services",
-   "result": "pending",
-   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Southend libraries close 2pm Christmas Eve, shut 25 to 28 Dec (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; 'submitted to group admins for approval'"
+   "result": "unconfirmed",
+   "note": "Scheduled 08:02 run 19 Dec; Christmas services guide (owner push); Southend libraries close 2pm Christmas Eve, shut 25 to 28 Dec (xmas-services.json); none pending before, newest post not ours; composer read The Seax; owner's illustration in preview; share ask; link #southend; legal check x3; 'submitted to group admins for approval'; 16:02 run: not in pending (empty) nor Published (only an older guide with a bin fact and Lazydays), treated as declined"
   },
   {
    "g": "colchester-support-information-hub",
@@ -2232,8 +2232,8 @@
    "s": "christmas-services",
    "t": 1797928200854,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
-   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Southend council car parks open as usual, parking free Christmas Day (xmas-services.json); none pending before; composer The Seax; owner's illustration; pass-on ask; #southend; legal check x3; Post 08:29:46; submitted to group admins for approval"
+   "result": "unconfirmed",
+   "note": "Scheduled 08:02 run 22 Dec; Christmas services guide (owner push); fact: Southend council car parks open as usual, parking free Christmas Day (xmas-services.json); none pending before; composer The Seax; owner's illustration; pass-on ask; #southend; legal check x3; Post 08:29:46; submitted to group admins for approval; 16:02 run: not in pending (empty) nor Published (only an older guide with a bin fact and Lazydays), treated as declined"
   },
   {
    "g": "langdon-hills-official-group-5388",
@@ -4284,9 +4284,9 @@
    "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
    "t": 1797945390000,
    "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1302-b5",
-   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 13:09 Wethersfield, county-wide biggest-first batch; crosspost from MALDON 53k (preview main gate picture; composer allows 9 added groups, 'limit for sharing' message is the composer cap, not a warning); hook: plans published today, planning statement says ministers decided to seek two more years with permission for 10 sought should they later wish to use the base beyond 2029, up to 1,700 men each staying up to nine months, here is what the documents say (all in story); Epping Community Group (5 pending), Friends of Southend (pending), Essex Is United (2 pending) left out; ?ref=fbg-x-essex; composer The Seax; legal check x3; Post clicked about 2 min 30 s after b4 (clock misjudged) | 14:02 run: my_pending_content shows it still pending, corrected from live."
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 13:09 Wethersfield, county-wide biggest-first batch; crosspost from MALDON 53k (preview main gate picture; composer allows 9 added groups, 'limit for sharing' message is the composer cap, not a warning); hook: plans published today, planning statement says ministers decided to seek two more years with permission for 10 sought should they later wish to use the base beyond 2029, up to 1,700 men each staying up to nine months, here is what the documents say (all in story); Epping Community Group (5 pending), Friends of Southend (pending), Essex Is United (2 pending) left out; ?ref=fbg-x-essex; composer The Seax; legal check x3; Post clicked about 2 min 30 s after b4 (clock misjudged) | 14:02 run: my_pending_content shows it still pending, corrected from live.; 16:02 run: admin approved (notification about 15:47)"
   },
   {
    "g": "thurrock-essex-2344",
@@ -4772,6 +4772,15 @@
    "result": "live",
    "batch": "22dec-1502-b2",
    "note": "22 Dec 15:02 run, single, ref=fbg-x-castle-point; sentenced, police named; hook gives no address or record; Met custody photo card shown."
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "tendring-beach-huts-leases-strategy-review-resistance-owners",
+   "t": 1797955615119,
+   "h": "Tendring beach hut lease plans face review after resistance",
+   "result": "pending",
+   "batch": "22dec-1602-b1",
+   "note": "Scheduled 16:02 run 22 Dec; single; Wethersfield not posted (vetted Brightlingsea or Tendring stories only); no Seax post pending (checked live); composer read The Seax; Brightlingsea promenade beach huts card; legal check x3; fbcheck OK; submitted for admin approval"
   }
  ],
  "joins": [
