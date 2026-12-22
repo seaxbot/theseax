@@ -2829,6 +2829,51 @@
    "result": "live",
    "batch": "22dec-1002-b2",
    "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from All Things Canvey; fact: Castle Point offices close 3pm Christmas Eve, reopen 8.45am Tue 29 Dec, holiday emergencies 0800 833 162 (xmas-services.json); #castle-point; share ask; none pending before; composer The Seax; owner's illustration; legal check x3; both in Published list 10:09"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "christmas-services",
+   "t": 1797934320000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "22dec-1002-b3",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25)"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "christmas-services",
+   "t": 1797934321000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b3",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25)"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "christmas-services",
+   "t": 1797934322000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b3",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25)"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "christmas-services",
+   "t": 1797934323000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1002-b3",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25)"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "christmas-services",
+   "t": 1797934324000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "22dec-1002-b3",
+   "note": "Scheduled 10:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from What's going on Gosfield and Halstead; fact: Freedom Leisure's four Braintree district centres closed 25, 26 Dec and 1 Jan, normal hours from Sat 2 Jan (xmas-services.json); #braintree; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; checked 10:13 (Silver End published count rose 24 to 25)"
   }
  ],
  "joins": [
