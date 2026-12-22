@@ -5,42 +5,20 @@
  "title": "Christmas in Essex",
  "strap": "Festive stories from across the county",
  "feature": {
-  "id": "chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song",
-  "kicker": "Christmas history",
-  "image": "/img/people/chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song-wide.jpg",
-  "alt": "Eric Boswell at the piano",
-  "dek": "He worked at Marconi, lived on Boswells Drive and wrote the nation's favourite nativity song. Listen to Vera Lynn's version in the story.",
-  "cta": "Read the story",
-  "headline": "Chelmsford street gave Little Donkey writer Eric Boswell his name"
+  "id": "chelmsford-bishop-guli-christmas-message-2026",
+  "kicker": "Christmas message",
+  "image": "/img/people/chelmsford-bishop-guli-christmas-message-2026-wide.jpg",
+  "alt": "The Bishop of Chelmsford, the Rt Rev Dr Guli Francis-Dehqani",
+  "dek": "The Rt Rev Dr Guli Francis-Dehqani asks people to look out for those living \"in the space between the headlines\" this Christmas.",
+  "cta": "Read her message",
+  "headline": "Bishop of Chelmsford's Christmas message turns to forgotten places"
  },
  "more": [
   {
-   "id": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
-   "kicker": "Lights",
-   "image": "/img/people/chelmsford-kings-road-christmas-lights-house-wide.jpg",
-   "alt": "The Kings Road Christmas lights house in Chelmsford",
-   "headline": "Chelmsford's 95,000-light Christmas house: the most festive in Essex?"
-  },
-  {
-   "id": "harlow-council-christmas-film-harlow-alone-home-alone-2026",
-   "kicker": "Watch",
-   "image": "/img/people/harlow-council-christmas-film-harlow-alone-home-alone-2026-wide.jpg",
-   "alt": "The title card from Harlow Alone",
-   "headline": "Giving Home Alone a Harlow twist - fun PR film borrows from Xmas classic"
-  },
-  {
-   "id": "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams",
-   "kicker": "Heartwarming",
-   "image": "/img/people/basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams-wide.jpg",
-   "alt": "An elf reads a story to a girl on a children's ward",
-   "headline": "Santa's elves bring Christmas to children's wards at Basildon Hospital"
-  },
-  {
-   "id": "thurrock-thameside-theatre-rapunzel-panto-90-per-cent-sold",
-   "kicker": "Panto time",
-   "image": "/img/people/thurrock-thameside-theatre-rapunzel-panto-90-per-cent-sold-wide.jpg",
-   "alt": "The dame and cast on stage in Rapunzel at the Thameside Theatre",
-   "headline": "Thameside's Rapunzel panto lights up Grays theatre"
+   "id": "southend-hospital-neonatal-unit-3000-crocheted-gingerbread-men-christmas-tree",
+   "kicker": "Made with love",
+   "image": "/img/people/southend-hospital-neonatal-gingerbread-tree-wide.jpg",
+   "alt": "Southend Hospital neonatal staff with the crocheted gingerbread men Christmas tree"
   },
   {
    "id": "rettendon-princess-of-wales-rhs-hyde-hall-festive-gathering-children",
@@ -50,6 +28,20 @@
    "headline": "Princess of Wales hosts children's charity Christmas event in Rettendon"
   },
   {
+   "id": "chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song",
+   "kicker": "Christmas history",
+   "image": "/img/people/chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song-wide.jpg",
+   "alt": "Eric Boswell at the piano",
+   "headline": "Chelmsford street gave Little Donkey writer Eric Boswell his name"
+  },
+  {
+   "id": "thurrock-thameside-theatre-rapunzel-panto-90-per-cent-sold",
+   "kicker": "Panto time",
+   "image": "/img/people/thurrock-thameside-theatre-rapunzel-panto-90-per-cent-sold-wide.jpg",
+   "alt": "The dame and cast on stage in Rapunzel at the Thameside Theatre",
+   "headline": "Thameside's Rapunzel panto lights up Grays theatre"
+  },
+  {
    "id": "great-wakering-pupil-wins-rochford-chairman-christmas-card-2026",
    "kicker": "Little artist",
    "image": "/img/people/great-wakering-pupil-wins-rochford-chairman-christmas-card-2026-wide.jpg",
@@ -57,11 +49,11 @@
    "headline": "Great Wakering seven-year-old designs Rochford's official Christmas card"
   },
   {
-   "id": "c-jaywick-sunspot-christmas-party-carols",
-   "kicker": "Carols",
-   "image": "/img/people/c-jaywick-sunspot-christmas-party-carols-wide.jpg",
-   "alt": "A choir in Santa hats singing at the Sunspot in Jaywick Sands",
-   "headline": "Jaywick Sands party brings carols and fairground rides"
+   "id": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "kicker": "Lights on",
+   "image": "/img/people/essex-street-lights-all-night-christmas-eve-new-years-eve-2026-v2-wide.jpg",
+   "alt": "A street light lit at night",
+   "headline": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve"
   },
   {
    "id": "colchester-museums-christmas-2026-juliasaurus-dolls-house-opening-days",
@@ -71,10 +63,32 @@
    "headline": "Colchester museums offer a dinosaur and a restored dolls' house this Christmas"
   },
   {
-   "id": "southend-hospital-neonatal-unit-3000-crocheted-gingerbread-men-christmas-tree",
-   "kicker": "Made with love",
-   "image": "/img/people/southend-hospital-neonatal-gingerbread-tree-wide.jpg",
-   "alt": "Southend Hospital neonatal staff with the crocheted gingerbread men Christmas tree"
+   "id": "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams",
+   "kicker": "Heartwarming",
+   "image": "/img/people/basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams-wide.jpg",
+   "alt": "An elf reads a story to a girl on a children's ward",
+   "headline": "Santa's elves bring Christmas to children's wards at Basildon Hospital"
+  },
+  {
+   "id": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "kicker": "Lights",
+   "image": "/img/people/chelmsford-kings-road-christmas-lights-house-wide.jpg",
+   "alt": "The Kings Road Christmas lights house in Chelmsford",
+   "headline": "Chelmsford's 95,000-light Christmas house: the most festive in Essex?"
+  },
+  {
+   "id": "c-jaywick-sunspot-christmas-party-carols",
+   "kicker": "Carols",
+   "image": "/img/people/c-jaywick-sunspot-christmas-party-carols-wide.jpg",
+   "alt": "A choir in Santa hats singing at the Sunspot in Jaywick Sands",
+   "headline": "Jaywick Sands party brings carols and fairground rides"
+  },
+  {
+   "id": "harlow-council-christmas-film-harlow-alone-home-alone-2026",
+   "kicker": "Watch",
+   "image": "/img/people/harlow-council-christmas-film-harlow-alone-home-alone-2026-wide.jpg",
+   "alt": "The title card from Harlow Alone",
+   "headline": "Giving Home Alone a Harlow twist - fun PR film borrows from Xmas classic"
   },
   {
    "href": "/christmas-services/",
