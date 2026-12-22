@@ -4778,9 +4778,18 @@
    "s": "tendring-beach-huts-leases-strategy-review-resistance-owners",
    "t": 1797955615119,
    "h": "Tendring beach hut lease plans face review after resistance",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1602-b1",
-   "note": "Scheduled 16:02 run 22 Dec; single; Wethersfield not posted (vetted Brightlingsea or Tendring stories only); no Seax post pending (checked live); composer read The Seax; Brightlingsea promenade beach huts card; legal check x3; fbcheck OK; submitted for admin approval"
+   "note": "Scheduled 16:02 run 22 Dec; single; Wethersfield not posted (vetted Brightlingsea or Tendring stories only); no Seax post pending (checked live); composer read The Seax; Brightlingsea promenade beach huts card; legal check x3; fbcheck OK; submitted for admin approval; approved by admin (notification seen 17:03)"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959109658,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "22dec-1702-b1",
+   "note": "22 Dec 17:02 run, single (Add groups option vanished once the link card loaded), ref=fbg-x-essex; composer read The Seax; street light card shown; legal check x3; fbcheck OK; live in my_posted_content"
   }
  ],
  "joins": [
