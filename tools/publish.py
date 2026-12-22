@@ -277,14 +277,31 @@ def refresh_front(out):
     for s in taken:
         fc[fam(s)] = fc.get(fam(s), 0) + 1
         if area(s): ac[area(s)] = ac.get(area(s), 0) + 1
+    # owner, 22 Dec 2026 07:20 ("ensure site is recency heavy with today's published stories in the main section"):
+    # stories published today (UK date) fill the slots first, with the mix rule and then without it; stories from
+    # earlier days only fill any slots left over.
+    try:
+        from zoneinfo import ZoneInfo
+        _uk = ZoneInfo("Europe/London")
+    except Exception:
+        _uk = timezone.utc
+    _today = now.astimezone(_uk).date()
+    def is_today(s):
+        st = story_t(s)
+        return bool(st) and st.astimezone(_uk).date() == _today
     mix = []
-    for s in fresh:
-        if len(pins) + len(mix) >= FRONT_N:
-            break
-        if s["id"] in pins or fc.get(fam(s), 0) >= 2 or (area(s) and ac.get(area(s), 0) >= 2):
-            continue
-        mix.append(s["id"]); fc[fam(s)] = fc.get(fam(s), 0) + 1
-        if area(s): ac[area(s)] = ac.get(area(s), 0) + 1
+    def pick(group, capped):
+        for s in group:
+            if len(pins) + len(mix) >= FRONT_N:
+                return
+            if s["id"] in pins or s["id"] in mix:
+                continue
+            if capped and (fc.get(fam(s), 0) >= 2 or (area(s) and ac.get(area(s), 0) >= 2)):
+                continue
+            mix.append(s["id"]); fc[fam(s)] = fc.get(fam(s), 0) + 1
+            if area(s): ac[area(s)] = ac.get(area(s), 0) + 1
+    tod = [s for s in fresh if is_today(s)]; old = [s for s in fresh if not is_today(s)]
+    pick(tod, True); pick(tod, False); pick(old, True)
     mix += [s["id"] for s in fresh if s["id"] not in pins and s["id"] not in mix]
     front = (pins + mix)[:FRONT_N]
     for i in out.get("front") or []:
