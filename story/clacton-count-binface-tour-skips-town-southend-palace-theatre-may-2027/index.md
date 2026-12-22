@@ -1,8 +1,8 @@
-# Clacton gave Count Binface 9,455 votes. His tour is going to Southend
+# Clacton gave Count Binface 9,455 votes, but his tour is going to Southend
 
 **The comedian who came second to Nigel Farage in August's by-election plays Southend's Palace Theatre in May. No Clacton date is listed.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Tuesday 22 December 2026, 21:50 (UK time). Updated: Tuesday 22 December 2026, 21:51. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Tuesday 22 December 2026, 21:50 (UK time). Updated: Tuesday 22 December 2026, 21:56. Section: News. Topic: Politics.
 
 ## Key points
 
