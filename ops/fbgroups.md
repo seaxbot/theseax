@@ -1,4 +1,4 @@
-# OWNER RULE (Tue 22 Dec 2026, 08:08, STANDING, EVERY RUN): CROSSPOST EACH STORY TO SEVERAL GROUPS AT ONCE. TOP OF THE BRIEF.
+# OWNER PUSH AND STANDING RULE (Tue 22 Dec 2026, 08:08, APPLIES TODAY AND EVERY DAY, EVERY RUN): CROSSPOST EACH STORY TO SEVERAL GROUPS AT ONCE. TOP OF THE BRIEF.
 Owner: "when putting facebook stories live - you can crosspost to other groups at the same time --- if essex wide, use the most followed essex groups, if town or city specific post to the most followed groups from that town or city - this is much more efficient than posting 1 by 1".
 This OVERRIDES posting one group at a time, "different hook in every group" (one hook per batch is fine) and the per-group ?ref= tag, here and in the scheduled task's prompt. All other rules still apply.
 - HOW: write the post in the biggest suitable group as The Seax, then use the composer's own option to add more groups ("Add groups", "Post to more groups" or similar wording) before clicking Post. Use only Facebook's own option, never a script or a third-party tool.
