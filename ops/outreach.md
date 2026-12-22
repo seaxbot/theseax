@@ -94,6 +94,20 @@ email all five the same day with the same wording.
 NOT FOUND on their own sites this batch (no email shown): UNISON Eastern, Unite, NEU, Thames Water, Peabody, Braintree
 Town, ACL Essex.
 
+LATER ON 22 Dec (owner, 11:22):
+- Moat answered: no single housing lead, the general news team picks up anything sent to news@theseax.com.
+- More confirmations: Housing Ombudsman (added). Network Rail Anglia says its media lists are run by Onclusive
+  (researcher@onclusive.com); our request was forwarded there the same morning.
+- BOUNCED: artsmarketing@chelmsfordtheatre.co.uk is rejected by the theatre's mail server. Find Chelmsford Theatre's
+  current press address on its own site before trying again.
+- Published from the new contacts' releases: the Bishop of Chelmsford's Christmas message (rewritten in full, with the
+  diocese's picture) and Essex & Suffolk Water's Local Action round-up. The Bishop's New Year message for 2027 has also
+  arrived: it is for New Year, so run it on 31 Dec or 1 Jan, not before.
+- PARTIES, still held so all five go on the same day: Labour's regional press address is easternpress@labour.org.uk
+  (read on laboureast.org.uk); Greens press@greenparty.org.uk; Reform UK media@reformparty.uk. The Conservatives' only
+  route is the contact form on conservatives.com (it has a "Press Office" option) and it REQUIRES a postcode, which the
+  owner has to supply. The Liberal Democrats' only route is the Typeform on libdems.org.uk/contact.
+
 STILL TO DO (next wave; check Sent first):
 - The five parties (see above); group leaders at ECC, Southend and Thurrock.
 - Unions still missing: UNISON Eastern, Unite, NEU Eastern, BMA.
