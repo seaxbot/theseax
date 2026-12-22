@@ -1501,6 +1501,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Maldon\", null]"
+ },
  "essex-dementia-strategy-2027-2032-cabinet-approves-32300-by-2030": {
   "none": "no road named",
   "sig": "[[], null, null]"
@@ -2088,6 +2092,17 @@
  "hmp-chelmsford-dean-maynard-death-prisons-ombudsman-investigation": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
+ },
+ "hockley-greensward-lane-86-homes-care-home-councillors-fight-appeal": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-22T07:13:31Z",
+  "road": "Greensward Lane",
+  "sig": "[[\"Greensward Lane\", \"Harrogate Drive\"], \"Hockley\", null]",
+  "src": "/img/maps/hockley-greensward-lane-86-homes-care-home-councillors-fight-appeal.svg",
+  "town": "Hockley",
+  "w": 1200
  },
  "holland-on-sea-bin-lorry-fire-batteries-bedford-road": {
   "none": "no town to search near",
@@ -2980,6 +2995,10 @@
   "none": "no road named",
   "sig": "[[], \"Clacton-on-Sea\", null]"
  },
+ "tendring-beach-huts-leases-strategy-review-resistance-owners": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "tendring-christmas-bin-collections-revised-dates-2026": {
   "none": "no road named",
   "sig": "[[], null, null]"
@@ -2987,6 +3006,10 @@
  "tendring-council-car-parks-all-pass-police-safer-parking-awards": {
   "none": "no road called Orwell Place near Dovercourt",
   "sig": "[[\"Orwell Place\"], \"Dovercourt\", null]"
+ },
+ "tendring-council-rents-4-5-percent-rise-council-tax-2-99-percent-2027-28": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "tendring-council-tax-discounts-second-homes-premium-2027-28": {
   "none": "no road named",
