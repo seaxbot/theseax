@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "ct-loughton-edson-cosme-shop-thief-jailed-202612"
+  ],
+  "match": "Edson Cosme",
+  "name": "Edson Cosme",
+  "label": "Picture",
+  "wide": "/img/people/loughton-edson-cosme-shop-thief-jailed-wide.jpg",
+  "og": "/img/people/loughton-edson-cosme-shop-thief-jailed-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/loughton-shop-thief-jailed/",
+  "plainCaption": "Edson Cosme. Picture: Essex Police",
+  "addedBy": "Essex Police news sweep, 22 Dec 2026 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
    "tendring-christmas-council-offices-leisure-centres-bin-changes-2026"
   ],
   "name": "Picture supplied by Tendring District Council",
