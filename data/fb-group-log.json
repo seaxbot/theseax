@@ -4518,9 +4518,9 @@
    "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
    "t": 1797945726000,
    "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
-   "result": "live",
+   "result": "pending",
    "batch": "22dec-1302-b7",
-   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 13:09 Wethersfield, county-wide batch; crosspost from Wickford Chinwag (preview main gate picture); hook: documents on GOV.UK today show the Home Office wants permission to house up to 1,700 single men aged 18 to 65 at the base until April 2037, each staying no more than nine months, 90 days on average, here is what the documents say (all in story); ?ref=fbg-x-essex; composer The Seax; legal check x3; Post clicked about 2 min 20 s after b6 (clock misjudged)"
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 13:09 Wethersfield, county-wide batch; crosspost from Wickford Chinwag (preview main gate picture); hook: documents on GOV.UK today show the Home Office wants permission to house up to 1,700 single men aged 18 to 65 at the base until April 2037, each staying no more than nine months, 90 days on average, here is what the documents say (all in story); ?ref=fbg-x-essex; composer The Seax; legal check x3; Post clicked about 2 min 20 s after b6 (clock misjudged) | 14:02 run: my_pending_content shows it still pending, corrected from live."
   },
   {
    "g": "langdon-hills-official-group-5388",
@@ -4655,6 +4655,24 @@
    "h": "Mersea Island: 300-home plan goes to inspector despite objections",
    "result": "live",
    "note": "22 Dec 14:02 run: NOT posted by this run. The group feed shows a Seax post on this story from about 07:00 that was never logged (posted outside the desk). Logged so no run posts it there again; time is approximate."
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026",
+   "t": 1797948953909,
+   "h": "Maldon and Uttlesford would swap sides in new Essex council map",
+   "result": "live",
+   "batch": "22dec-1402-b3",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-maldon"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "essex-county-council-three-council-map-maldon-uttlesford-swap-december-2026",
+   "t": 1797948953909,
+   "h": "Maldon and Uttlesford would swap sides in new Essex council map",
+   "result": "live",
+   "batch": "22dec-1402-b3",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-maldon"
   }
  ],
  "joins": [
