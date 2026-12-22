@@ -2,7 +2,7 @@
 
 **The Home Office's application for the former RAF base near Braintree was published today. Its papers say ministers have decided on two more years, with 10 sought in case they want longer.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 13:01. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 13:12. Section: News. Topic: Council.
 
 ## Key points
 
@@ -28,7 +28,7 @@ In a letter to the ministry dated 22 December, the Home Office's asylum accommod
 
 It said there were "currently no plans to increase occupancy beyond 1,245".
 
-According to the papers, regular occupancy was capped at about 800 until this year, when the Home Office decided to lift the limit to 1,245.
+Wethersfield has 1,245 bed spaces, its management plan says. Regular occupancy was capped at 800 until summer 2026, when the Home Office decided to raise it to 1,245.
 
 About 89 staff would be on site each day if it held 1,700 people, the letter says. Staffing is lower than that now and would rise only if more people were housed there.
 
@@ -42,7 +42,7 @@ Residents are not detained and can come and go. Free shuttle buses take them to 
 
 At full capacity, the planning statement expects demand for up to 45 bus departures a day between 8am and 8pm. With 15 seats on each, that is up to 675 people a day.
 
-On security and health, the site's management plan says guards are there around the clock and two Essex Police community officers are assigned to it. A medical centre run for the NHS opens on weekdays from 9am to 5pm.
+Security staff are on site around the clock. Two Essex Police community officers are assigned to it, the management plan says, and the Home Office offers money towards the cost of policing. The on-site medical centre opens on weekdays from 9am to 5pm.
 
 ## Why the Home Office says it is urgent
 
@@ -74,13 +74,13 @@ Some information has been ruled sensitive by the Secretary of State and will not
 
 ## Council to object
 
-Braintree District Council has said it will object and is considering all its legal options. It has questioned the use of urgent powers for a site that has been open since July 2023 and has already had its life extended once.
+Braintree District Council said on 1 December that it would object and was considering all its legal options. It questioned the use of urgent powers for a site that has been open since July 2023 and has already had its life extended once.
 
-Council officers will go through the plans "line by line", it said, to check the Home Office is doing all it can to keep the site self-contained and limit the effect on residents.
+At that point the council had not seen the plans. It said it would go through them "line by line" to check the Home Office is doing all it can to keep the site self-contained and limit the effect on residents.
 
 Braintree's Conservative MP, Sir James Cleverly, has called the extension and expansion unacceptable and said it shows a lack of respect for local people, LBC reported.
 
-Essex Police has asked the Home Office to pay for more officers if numbers at the site rise, the county's police, fire and crime panel heard this month.
+Essex Police has asked the Home Office to fund the officers needed to patrol the site, the county's police, fire and crime panel heard on 8 December.
 
 ## How the site got here
 
@@ -97,7 +97,9 @@ Villagers have recently set up a campaign to buy the base and turn it into a Col
 - [Home Office planning statement (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a2be5fb80a545f429121e/Wethersfield_UCD_Planning_Statement_-_28102026_REDACTED.pdf)
 - [Home Office letter of 22 December clarifying capacity (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a6323337626e2f3df8ce7/Urgent_Crown_Development__Wethersfield_Clarifications.pdf)
 - [Home Office statement of national importance and urgency (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a5b66934ae15314df8cd2/Wethersfield_-_Statement_of_National_Importance_redacted.pdf)
-- [Braintree District Council: Wethersfield updates](https://www.braintree.gov.uk/wethersfieldairfield)
+- [Braintree District Council statement, 1 December](https://www.braintree.gov.uk/news/article/941/urgent-crown-development-wethersfield-home-office-submits-plans-to-accommodate-1-700-asylum-seekers)
+- [Home Office operational management plan (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a307f79d576f302ed2a76/Wethersfield_UCD_OMP_20260930HOUP19_REDACTED.pdf)
+- [Home Office socio-economic statement (GOV.UK)](https://assets.publishing.service.gov.uk/media/6b2a2f66963d6bb841d0cbdc/Wethersfield_UCD_Socio-economic_Statement_REDACTED.pdf)
 - [LBC: reaction to the Wethersfield plans](https://www.lbc.co.uk/article/raf-base-asylum-seekers-braintree-5Hjdnzd_2/)
 - [The Telegraph via Yahoo: villagers plan to buy base](https://www.yahoo.com/news/us/articles/villagers-plan-buy-military-t-161239499.html)
 
