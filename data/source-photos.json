@@ -326,5 +326,20 @@
   "logo": true,
   "creator": "Essex Wildlife Trust",
   "site": "https://www.essexwt.org.uk/"
+ },
+ "harlow-jack-sullivan-kidnapper-jailed-ten-years": {
+  "page": "https://www.essex.police.uk/news/essex/news/news/2026/december/harlow-kidnapper-jailed/",
+  "creator": "Essex Police",
+  "name": "Jack Sullivan"
+ },
+ "colchester-joseph-knox-jailed-vicious-knife-attack": {
+  "page": "https://www.essex.police.uk/news/essex/news/news/2026/december/colchester-man-jailed-for-vicious--assault/",
+  "creator": "Essex Police",
+  "name": "Joseph Knox"
+ },
+ "essex-hotspot-patrols-81-arrests-knife-crime-falls": {
+  "page": "https://www.essex.police.uk/news/essex/news/news/2026/december/hotspot-patrols-81-arrests/",
+  "creator": "Essex Police",
+  "name": "The live facial recognition van in Colchester city centre"
  }
 }
