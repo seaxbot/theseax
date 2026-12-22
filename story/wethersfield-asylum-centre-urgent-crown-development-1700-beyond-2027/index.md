@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wet
 ## Key points
 
 - Council leader: Wethersfield 'must close at the earliest opportunity'
-- He says its planning powers have been bypassed 'for the third time'
+- He says the council's planning powers have been bypassed for a third time
 - Ministers decided to seek two more years; permission is sought for 10
 - Home Office letter says no current plans to go above 1,245
 
