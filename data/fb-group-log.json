@@ -3315,6 +3315,33 @@
    "result": "live",
    "batch": "22dec-1102-b4",
    "note": "Scheduled 11:02 run 22 Dec; w8 Thurrock planning story, under 24h; crosspost batch from Thurrock- Essex (Thurrock groups without it); hook: up to 31 homes on green belt land off Harrington Crescent, North Stifford; Essex Wildlife Trust says site 'very likely' holds rare Thames Terrace grassland and wants spring/summer surveys before a decision (all attributed, in story; applicant not named); preview Essex Wildlife Trust logo (charity's own logo, same as earlier posts); ?ref=fbg-x-thurrock; none pending before; composer The Seax; legal check x3; in Published list 11:17"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "christmas-services",
+   "t": 1797938365000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1102-b5",
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Rayleigh Group For Action (Rochford district groups); fact: no Rochford garden waste from Fri 25 Dec, resumes Sat 9 Jan (xmas-services.json); #rochford; ?ref=fbg-x-rochford; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; all three in Published list 11:20"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "christmas-services",
+   "t": 1797938365000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1102-b5",
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Rayleigh Group For Action (Rochford district groups); fact: no Rochford garden waste from Fri 25 Dec, resumes Sat 9 Jan (xmas-services.json); #rochford; ?ref=fbg-x-rochford; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; all three in Published list 11:20"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "christmas-services",
+   "t": 1797938365000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "22dec-1102-b5",
+   "note": "Scheduled 11:02 run 22 Dec; Christmas services guide (owner push), crosspost batch from Rayleigh Group For Action (Rochford district groups); fact: no Rochford garden waste from Fri 25 Dec, resumes Sat 9 Jan (xmas-services.json); #rochford; ?ref=fbg-x-rochford; bookmark ask; none pending before; composer The Seax; owner's illustration; legal check x3; all three in Published list 11:20"
   }
  ],
  "joins": [
