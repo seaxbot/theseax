@@ -4638,6 +4638,23 @@
    "result": "live",
    "batch": "22dec-1402-b1",
    "note": "22 Dec 14:02 run, crosspost ref=fbg-x-castle-point"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "southend-riley-bigham-jailed-nine-years-attack-pregnant-woman",
+   "t": 1797948758700,
+   "h": "Man who attacked pregnant woman in Southend jailed for nine years",
+   "result": "live",
+   "batch": "22dec-1402-b2",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-southend"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "mersea-island-300-homes-dawes-lane-local-plan-inspector-examination",
+   "t": 1797923558726,
+   "h": "Mersea Island: 300-home plan goes to inspector despite objections",
+   "result": "live",
+   "note": "22 Dec 14:02 run: NOT posted by this run. The group feed shows a Seax post on this story from about 07:00 that was never logged (posted outside the desk). Logged so no run posts it there again; time is approximate."
   }
  ],
  "joins": [
