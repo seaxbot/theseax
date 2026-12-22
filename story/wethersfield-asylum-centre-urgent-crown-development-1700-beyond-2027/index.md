@@ -1,15 +1,15 @@
-# Wethersfield asylum site 'must close', council leader says as plans go public
+# Wethersfield asylum site could hold up to 1,700 men until 2037, plans show
 
 **The Home Office's application is now public. The formal consultation, to 6 January, is for official bodies, but the council is urging residents to write in.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 17:03. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Tuesday 1 December 2026, 17:58 (UK time). Updated: Tuesday 22 December 2026, 17:08. Section: News. Topic: Council.
 
 ## Key points
 
-- Up to 1,700 single men aged 18 to 65, each staying up to nine months
+- Council leader: Wethersfield 'must close at the earliest opportunity'
+- He says its planning powers have been bypassed 'for the third time'
 - Ministers decided to seek two more years; permission is sought for 10
 - Home Office letter says no current plans to go above 1,245
-- Council says parking on site would more than double
 
 ## The story
 
