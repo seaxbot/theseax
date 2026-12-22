@@ -4970,6 +4970,15 @@
    "result": "unconfirmed",
    "batch": "22dec-1702-b3",
    "note": "22 Dec 17:02 run, crosspost from Loughton Life (+9 groups), ref=fbg-x-essex; composer read The Seax; card removed to keep the 9 groups; legal check x3; fbcheck OK; crosspost notice not yet seen"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1797959725340,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "22dec-1702-b4",
+   "note": "22 Dec 17:02 run, single with card, ref=fbg-x-maldon; composer read The Seax; street light card shown; legal check x3; fbcheck OK; live in Published"
   }
  ],
  "joins": [
