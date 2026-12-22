@@ -4611,6 +4611,33 @@
    "result": "live",
    "batch": "22dec-1302-b9",
    "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 13:09 Wethersfield; single post (no other free group left to crosspost with); hook: planning application for the base near Braintree published today, seeks permission for up to 1,700 men until April 2037, official bodies have until 6 January to respond, the Secretary of State decides, here is what the documents say (all in story); preview main gate picture; ?ref=fbg-x-essex; composer The Seax; legal check x3; 3 min 5 s after b8"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "canvey-island-lee-culleton-jailed-15-years-a12-romford-moped-rider-anwar-shinwari",
+   "t": 1797948589870,
+   "h": "Canvey Island driver jailed for 15 years for killing moped rider on A12",
+   "result": "live",
+   "batch": "22dec-1402-b1",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-castle-point"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "canvey-island-lee-culleton-jailed-15-years-a12-romford-moped-rider-anwar-shinwari",
+   "t": 1797948589870,
+   "h": "Canvey Island driver jailed for 15 years for killing moped rider on A12",
+   "result": "live",
+   "batch": "22dec-1402-b1",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-castle-point"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "canvey-island-lee-culleton-jailed-15-years-a12-romford-moped-rider-anwar-shinwari",
+   "t": 1797948589870,
+   "h": "Canvey Island driver jailed for 15 years for killing moped rider on A12",
+   "result": "live",
+   "batch": "22dec-1402-b1",
+   "note": "22 Dec 14:02 run, crosspost ref=fbg-x-castle-point"
   }
  ],
  "joins": [
