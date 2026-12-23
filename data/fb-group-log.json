@@ -6737,6 +6737,24 @@
    "result": "live",
    "batch": "23dec-0902-b4",
    "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:18."
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798017580000,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "pending",
+   "batch": "23dec-0902-b5",
+   "note": "23 Dec 09:02 run, crosspost. first group, Chelmsford line (postman told The Seax), ref=fbg-x-chelmsford, delivery office picture card, composer The Seax, headline rechecked, fbcheck OK, legal x3; submitted to admins for approval"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798017580000,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b5",
+   "note": "23 Dec 09:02 run, crosspost. "
   }
  ],
  "joins": [
