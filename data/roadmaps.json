@@ -2346,6 +2346,10 @@
   "none": "no road named",
   "sig": "[[], \"Buckhurst Hill\", null]"
  },
+ "loughton-st-johns-ward-town-council-by-election-4-february-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Loughton\", null]"
+ },
  "loughton-tg-jones-closing-9-january-fourth-essex-shop": {
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
@@ -2746,6 +2750,10 @@
   "none": "no road named",
   "sig": "[[], \"Southchurch\", null]"
  },
+ "southend-113-noise-abatement-notices-five-years-thousands-of-complaints": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
+ },
  "southend-airport-aviation-academy-south-essex-college-dwp": {
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
@@ -2777,6 +2785,10 @@
  "southend-christmas-toy-drive-6544-toys-2026-thirteenth-year": {
   "none": "no road called Christmas Toy Drive near Southend-on-Sea",
   "sig": "[[\"Christmas Toy Drive\"], \"Southend-on-Sea\", null]"
+ },
+ "southend-city-day-6-march-2027-council-call-events-third-year": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
  },
  "southend-cliffs-pavilion-new-foyer-restaurant-cafe-bar-opens": {
   "none": "no road named",
