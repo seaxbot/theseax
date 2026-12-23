@@ -43,8 +43,6 @@ The company said it had taken on 22,000 extra seasonal staff for Christmas. In b
 
 Royal Mail's daily service update for 22 December did not name Chelmsford, or any other delivery office, as having delays. It had named the Chelmsford office, which covers CM1, CM2, CM3, CM4, CM92 and CM99, on 28 November and 1 December.
 
-The Seax has not yet put the postman's account to Royal Mail.
-
 ## NHS letters
 
 Mrs Goldman wrote to Royal Mail in September about late deliveries. This month she also wrote to the trust that runs Broomfield Hospital after constituents missed appointments because letters came too late. [Read that story](https://theseax.com/story/chelmsford-marie-goldman-nhs-letters-royal-mail-barcode-broomfield-trust/).
