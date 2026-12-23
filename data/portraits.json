@@ -1418,20 +1418,6 @@
   "addedBy": "inbox desk 17 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
  },
  {
-  "ids": [],
-  "match": "(?!x)x",
-  "name": "Graphic: Thurrock Council's draft budget for 2027/28, from the cabinet meeting on 16 December",
-  "label": "Graphic",
-  "wide": "/img/people/thurrock-draft-budget-2027-council-tax-graphic-wide.jpg",
-  "og": "/img/people/thurrock-draft-budget-2027-council-tax-graphic-og.jpg",
-  "creator": "The Seax",
-  "provider": "",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
-  "addedBy": "owner, 17 Dec 2026 07:43 ('think of different pic')"
- },
- {
   "ids": [
    "braintree-council-christmas-new-year-offices-bins-markets-parking"
   ],
@@ -7955,5 +7941,21 @@
   "licenseUrl": "",
   "source": "https://www.southend.gov.uk/news/article/3656/council-action-helps-bring-illegal-leigh-on-sea-waste-operator-to-justice",
   "addedBy": "owner, 23 Dec 2026 12:19 (\"Here's the pic\": the council's after-clean-up photo from its news release)"
+ },
+ {
+  "ids": [
+   "basildon-broomfield-southend-hospitals-3000-christmas-gifts-patients"
+  ],
+  "match": "(?!x)x",
+  "name": "Hospital staff and a charity volunteer on a ward decorated for Christmas",
+  "label": "Picture",
+  "wide": "/img/people/basildon-broomfield-southend-hospitals-3000-christmas-gifts-patients-wide.jpg",
+  "og": "/img/people/basildon-broomfield-southend-hospitals-3000-christmas-gifts-patients-og.jpg",
+  "creator": "Mid and South Essex NHS Foundation Trust",
+  "provider": "Mid and South Essex NHS Foundation Trust",
+  "license": "",
+  "licenseUrl": "",
+  "source": "press release picture, 23 Dec 2026 (Gmail thread 1a2a2c6a1243b79d)",
+  "addedBy": "owner, 23 Dec 2026 14:10 (\"use the pic they gave us\")"
  }
 ]
