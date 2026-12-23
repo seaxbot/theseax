@@ -6284,27 +6284,27 @@
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798013470000,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0802-b3",
-   "note": "23 Dec 08:02 run, crosspost. crosspost not yet showing at 08:13"
+   "note": "23 Dec 08:02 run, crosspost. crosspost not yet showing at 08:13 live at 08:18 (crosspost lag)."
   },
   {
    "g": "braintree-hub-2264",
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798013470000,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0802-b3",
-   "note": "23 Dec 08:02 run, crosspost. crosspost not yet showing at 08:13"
+   "note": "23 Dec 08:02 run, crosspost. crosspost not yet showing at 08:13 live at 08:18 (crosspost lag)."
   },
   {
    "g": "halstead-surrounding-villages-2712",
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798013470000,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "unconfirmed",
+   "result": "pending",
    "batch": "23dec-0802-b3",
-   "note": "23 Dec 08:02 run, crosspost. crosspost not yet showing at 08:13"
+   "note": "23 Dec 08:02 run, crosspost. crosspost not yet showing at 08:13 pending at 08:18 (crosspost lag)."
   },
   {
    "g": "chelmsford-community-uk-3645",
@@ -6347,45 +6347,72 @@
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798013645000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0802-b4",
-   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15"
+   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15 live at 08:18 (crosspost lag)."
   },
   {
    "g": "chelmsford-maldon-wickford-localsconnect-0934",
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798013645000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0802-b4",
-   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15"
+   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15 live at 08:18 (crosspost lag)."
   },
   {
    "g": "new-beaulieu-residents-group-0734",
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798013645000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0802-b4",
-   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15"
+   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15 live at 08:18 (crosspost lag)."
   },
   {
    "g": "beaulieu-springfield-community-1517",
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798013645000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0802-b4",
-   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15"
+   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15 live at 08:18 (crosspost lag)."
   },
   {
    "g": "swf-locals-connected-2508",
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798013645000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0802-b4",
-   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15"
+   "note": "23 Dec 08:02 run, crosspost. crosspost lag at 08:15 live at 08:18 (crosspost lag)."
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013835000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b5",
+   "note": "23 Dec 08:02 run, crosspost. first group, county batch, ref=fbg-x-essex, picture card, composer The Seax, fbcheck OK, legal x3"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013835000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b5",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013835000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b5",
+   "note": "23 Dec 08:02 run, crosspost."
   }
  ],
  "joins": [
