@@ -6969,6 +6969,15 @@
    "result": "pending",
    "note": "Scheduled 14:02 run 23 Dec; OWNER PUSH 23 Dec three stories; single; Royal Mail national line (no post 25, 26, 28 Dec, Royal Mail says; chief executive before MPs 5 Jan; Goldman due back today); headline re-read 14:19, unchanged; its Vanguard post was approved about 14:00 (notification) and my_pending_content was empty at 14:18; delivery office card; composer The Seax; fbcheck OK; legal check x3; 'submitted to group admins for approval'",
    "batch": "0123-1420-post-national"
+  },
+  {
+   "g": "essex-events-and-days-out-1104",
+   "s": "christmas-services",
+   "t": 1798035816000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 14:02 run 23 Dec; Essex-wide days-out group (vetted 14:21: admin Angie, 38 posts a day, one rule: no spam or fake profiles); Christmas guide, no # (Essex-wide), travel angle for a days-out group; fact: Christmas Eve last direct trains from Liverpool Street 22.02 Colchester, 21.50 Southend Victoria, no trains Christmas Day (xmas-services.json trains); ask: worth saving before planning a day out; owner's illustration card; composer The Seax; fbcheck OK; legal check x3; seen live at once",
+   "batch": "0123-1423-guide-essex"
   }
  ],
  "joins": [
