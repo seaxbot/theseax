@@ -2,7 +2,7 @@
 
 **A judge has refused Kiran Kaur permission to fight deportation to India. She could be removed from 9 January but can still seek a hearing.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chafford Hundred, Essex, England. Published: Wednesday 23 December 2026, 14:07 (UK time). Updated: Wednesday 23 December 2026, 15:05. Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chafford Hundred, Essex, England. Published: Wednesday 23 December 2026, 14:07 (UK time). Updated: Wednesday 23 December 2026, 14:52. Section: News. Topic: Court.
 
 ## Key points
 

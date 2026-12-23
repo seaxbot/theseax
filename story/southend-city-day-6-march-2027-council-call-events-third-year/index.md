@@ -2,7 +2,7 @@
 
 **The third City Day is on Saturday 6 March. Businesses, schools, charities and community groups are being asked to send in their plans.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Wednesday 23 December 2026, 15:30 (UK time). Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Wednesday 23 December 2026, 14:56 (UK time). Section: News. Topic: Community.
 
 ## Key points
 

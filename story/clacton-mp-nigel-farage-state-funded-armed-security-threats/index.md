@@ -2,7 +2,7 @@
 
 **The BBC has been told the Reform UK leader's protection is changing after a rise in threats. The government will not discuss individual arrangements.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Wednesday 23 December 2026, 14:08 (UK time). Updated: Wednesday 23 December 2026, 15:05. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, Essex, England. Published: Wednesday 23 December 2026, 14:08 (UK time). Updated: Wednesday 23 December 2026, 14:52. Section: News. Topic: Politics.
 
 ## Key points
 

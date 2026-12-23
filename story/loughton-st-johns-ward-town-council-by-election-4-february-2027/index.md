@@ -2,7 +2,7 @@
 
 **A by-election will fill an empty seat on Loughton Town Council. Would-be candidates have from 4 to 8 January to hand in nomination papers.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Loughton, Essex, England. Published: Wednesday 23 December 2026, 15:30 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Loughton, Essex, England. Published: Wednesday 23 December 2026, 14:56 (UK time). Section: News. Topic: Politics.
 
 ## Key points
 

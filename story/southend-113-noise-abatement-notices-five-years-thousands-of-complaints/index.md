@@ -2,7 +2,7 @@
 
 **A BBC investigation found Southend issued four times as many noise notices as any other Essex council that answered. Most complaints never reach that stage.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Wednesday 23 December 2026, 15:30 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Wednesday 23 December 2026, 14:56 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
