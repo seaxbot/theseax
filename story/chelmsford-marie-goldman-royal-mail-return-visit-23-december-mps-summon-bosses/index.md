@@ -2,7 +2,7 @@
 
 **Marie Goldman said she would return today to check the backlog has gone. Royal Mail's chief executive is being called before MPs on 5 January.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 23 December 2026, 07:48 (UK time). Updated: Wednesday 23 December 2026, 07:49. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 23 December 2026, 07:48 (UK time). Updated: Wednesday 23 December 2026, 08:08. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -19,7 +19,9 @@ Marie Goldman, the Liberal Democrat MP, visited the office on Friday 11 December
 
 Managers assured her the backlog would be cleared before Christmas, she wrote on Facebook afterwards. She said she would hold them to that and return on 23 December to see what progress had been made.
 
-Mrs Goldman had not posted about today's visit when The Seax checked her Facebook page just before 8am. We will update this story when she reports back.
+But one postman who works at the depot, and who asked not to be named, told The Seax the backlog had not been cleared. He said the MP would be appalled to see how little progress had been made.
+
+Some crates for the worst affected postcodes were still full of mail, with no way of clearing them before Christmas, he said.
 
 ## Royal Mail bosses called before MPs
 
@@ -41,7 +43,7 @@ The company said it had taken on 22,000 extra seasonal staff for Christmas. In b
 
 Royal Mail's daily service update for 22 December did not name Chelmsford, or any other delivery office, as having delays. It had named the Chelmsford office, which covers CM1, CM2, CM3, CM4, CM92 and CM99, on 28 November and 1 December.
 
-We have not yet put Mrs Goldman's findings to the company.
+The Seax has not yet put the postman's account to Royal Mail.
 
 ## NHS letters
 
