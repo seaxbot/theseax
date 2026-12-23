@@ -6458,6 +6458,33 @@
    "result": "pending",
    "batch": "23dec-0802-b8",
    "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "southend-discussion-group-7589",
+   "s": "westcliff-doris-jones-home-care-rated-outstanding-cqc-december-2026",
+   "t": 1798014548000,
+   "h": "Westcliff home care firm Doris Jones rated outstanding by inspectors",
+   "result": "live",
+   "batch": "23dec-0802-b9",
+   "note": "23 Dec 08:02 run, crosspost. first group, ref=fbg-x-southend, staff photo card, composer The Seax, fbcheck OK, legal x3"
+  },
+  {
+   "g": "new-leigh-on-sea-residents",
+   "s": "westcliff-doris-jones-home-care-rated-outstanding-cqc-december-2026",
+   "t": 1798014548000,
+   "h": "Westcliff home care firm Doris Jones rated outstanding by inspectors",
+   "result": "live",
+   "batch": "23dec-0802-b9",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "westcliff-doris-jones-home-care-rated-outstanding-cqc-december-2026",
+   "t": 1798014548000,
+   "h": "Westcliff home care firm Doris Jones rated outstanding by inspectors",
+   "result": "live",
+   "batch": "23dec-0802-b9",
+   "note": "23 Dec 08:02 run, crosspost."
   }
  ],
  "joins": [
