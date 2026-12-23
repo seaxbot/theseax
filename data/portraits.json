@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "wickford-missing-16-year-old-samira-mizra-police-appeal"
+  ],
+  "match": "(?!x)x",
+  "name": "Samira Mizra",
+  "label": "Picture",
+  "wide": "/img/people/wickford-missing-16-year-old-samira-mizra-police-appeal-wide.jpg",
+  "og": "/img/people/wickford-missing-16-year-old-samira-mizra-police-appeal-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "plainCaption": "Samira Mizra. Picture: Essex Police",
+  "source": "https://www.facebook.com/EPBasildon",
+  "addedBy": "owner, 23 Dec 2026 16:56 (screenshot of the Essex Police Basildon District appeal picture: 'Put live'). REMOVE this entry and the two image files as soon as police say she has been found."
+ },
+ {
+  "ids": [
    "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses"
   ],
   "match": "(?!x)x",
