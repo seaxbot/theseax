@@ -6755,6 +6755,42 @@
    "result": "unconfirmed",
    "batch": "23dec-0902-b5",
    "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "wickford-discussion-group-3159",
+   "s": "christmas-services",
+   "t": 1798017765000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0902-b6",
+   "note": "23 Dec 09:02 run, crosspost. Christmas services guide, Basildon batch, ref=fbg-x-basildon #basildon; fact: Basildon 25 Dec bins to Tue 29 Dec, Mon 28 Dec to Wed 30 Dec (xmas-services.json binTable); share-with-neighbours ask; owner's illustration; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "wickford-village-group-3572",
+   "s": "christmas-services",
+   "t": 1798017765000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b6",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "christmas-services",
+   "t": 1798017765000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b6",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "christmas-services",
+   "t": 1798017765000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b6",
+   "note": "23 Dec 09:02 run, crosspost. "
   }
  ],
  "joins": [
