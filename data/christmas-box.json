@@ -1,5 +1,5 @@
 {
- "_note": "Christmas in Essex box (owner, 19 Dec 2026 22:55: 'Make a special Christmas in Essex box on front page and put this as main feature with three others below it'). Shown on the front page just below The Weekend between 'from' and 'until' (UTC). 'feature' is the big piece; 'more' are the three below it, each a story id or a page address (href). Headlines come from the live story when it is in the edition. The newsroom never edits this file.",
+ "_note": "Christmas in Essex box (owner, 19 Dec 2026 22:55: 'Make a special Christmas in Essex box on front page and put this as main feature with three others below it'). Shown on the front page just below The Weekend between 'from' and 'until' (UTC). 'feature' is the big piece; 'more' are the three below it, each a story id or a page address (href). Headlines come from the live story when it is in the edition. Owner, 23 Dec 2026 22:32: 'extend out the Christmas in Essex box even further as it's Xmas Eve tomorrow': now 24 below the feature (index.html shows up to 24; keep the count a multiple of 6 so the rows stay full on desktop and mobile). The newsroom never edits this file.",
  "from": "2026-12-19T22:55:00Z",
  "until": "2027-01-01T00:00:00Z",
  "title": "Christmas in Essex",
@@ -96,6 +96,90 @@
    "headline": "Essex Christmas: bin collections, tips, pharmacies and trains",
    "image": "/img/og/christmas-services.jpg",
    "alt": "Essex Christmas services guide"
+  },
+  {
+   "id": "essex-last-trains-christmas-eve-2026-greater-anglia-c2c-elizabeth-line",
+   "kicker": "Christmas Eve",
+   "image": "/img/topics/greateranglia.jpg",
+   "alt": "A train in blue Anglia livery at a station platform",
+   "headline": "Essex trains: when the last ones run on Christmas Eve"
+  },
+  {
+   "id": "basildon-broomfield-southend-hospitals-3000-christmas-gifts-patients",
+   "kicker": "Christmas morning",
+   "image": "/img/people/basildon-broomfield-southend-hospitals-3000-christmas-gifts-patients-wide.jpg",
+   "alt": "Hospital staff and a charity volunteer on a ward decorated for Christmas",
+   "headline": "Basildon, Broomfield and Southend patients to get 3,000 Christmas gifts"
+  },
+  {
+   "id": "purfleet-community-pantry-mulberry-drive-sheltered-housing-christmas-dinner",
+   "kicker": "Christmas dinner",
+   "image": "/img/people/purfleet-community-pantry-mulberry-drive-sheltered-housing-christmas-dinner-wide.jpg",
+   "alt": "Volunteers and residents at the Mulberry Drive Christmas party in Purfleet",
+   "headline": "Purfleet volunteers bring Christmas dinner to sheltered housing residents"
+  },
+  {
+   "id": "waltham-abbey-ninefields-families-christmas-gifts-hampers-leisure-centre",
+   "kicker": "Meeting Santa",
+   "image": "/img/people/waltham-abbey-ninefields-families-christmas-gifts-hampers-leisure-centre-wide.jpg",
+   "alt": "Council chairman Alan Lion helping Santa's elves at Waltham Abbey Leisure Centre",
+   "headline": "Waltham Abbey families get Christmas gifts and hampers at leisure centre"
+  },
+  {
+   "id": "christmas-rescued-bears-bruno-bella-first-christmas-sanctuary",
+   "kicker": "First Christmas",
+   "image": "/img/people/christmas-filler-bears-bruno-bella-wide.jpg",
+   "alt": "A rescued brown bear behind bars before its release",
+   "headline": "Rescued bears Bruno and Bella spend their first Christmas on soft straw"
+  },
+  {
+   "id": "essex-hospitals-staff-christmas-caring-mid-south-essex-nhs",
+   "kicker": "Working Christmas",
+   "image": "/img/people/essex-hospitals-staff-christmas-caring-mid-south-essex-nhs-wide.jpg",
+   "alt": "Gemma May, community midwife at the WJC Birthing Unit, Braintree",
+   "headline": "Essex hospitals: staff step into Christmas caring for patients"
+  },
+  {
+   "id": "c-essex-foster-carer-emmanuelle-christmas-call-30-children",
+   "kicker": "Family",
+   "image": "/img/people/c-essex-foster-carer-emmanuelle-christmas-call-30-children-wide.jpg",
+   "alt": "Essex foster carer Emmanuelle",
+   "headline": "Essex foster carer's two-week Christmas guest is still family 8 years on"
+  },
+  {
+   "id": "clacton-princes-theatre-sleeping-beauty-panto-five-star-reviews",
+   "kicker": "Panto",
+   "image": "/img/people/clacton-princes-theatre-sleeping-beauty-panto-five-star-reviews-wide.jpg",
+   "alt": "The cast of Sleeping Beauty at the Princes Theatre, Clacton",
+   "headline": "Clacton's Sleeping Beauty panto wins five-star reviews from families"
+  },
+  {
+   "id": "epping-forest-christmas-giving-campaign-1000-presents-355-children",
+   "kicker": "Giving",
+   "image": "/img/people/epping-forest-christmas-giving-campaign-1000-presents-355-children-wide.jpg",
+   "alt": "Presents collected for the Epping Forest Christmas giving campaign",
+   "headline": "Epping Forest campaign collects 1,000+ Christmas presents for children"
+  },
+  {
+   "id": "colchester-st-aubyn-centre-eput-staff-donate-colchester-foodbank",
+   "kicker": "Foodbank",
+   "image": "/img/people/colchester-st-aubyn-centre-eput-staff-donate-colchester-foodbank-wide.jpg",
+   "alt": "Staff from the St Aubyn Centre with boxes for Colchester Foodbank",
+   "headline": "Colchester mental health unit staff fill boxes for town foodbank"
+  },
+  {
+   "id": "nhs-essex-christmas-health-advice-nhs-111-self-care-pharmacy-opening",
+   "kicker": "Stay well",
+   "image": "/img/people/nhs-essex-christmas-health-advice-nhs-111-self-care-pharmacy-opening-wide.jpg",
+   "alt": "NHS Essex Christmas health advice",
+   "headline": "NHS Essex tells families to stock up on medicines before Christmas"
+  },
+  {
+   "id": "farleigh-hospice-christmas-tree-recycling-january-2027-half-million-target",
+   "kicker": "After Christmas",
+   "image": "/img/people/farleigh-hospice-christmas-tree-recycling-january-2027-half-million-target-wide.jpg",
+   "alt": "Volunteers collecting Christmas trees for Farleigh Hospice in January 2026",
+   "headline": "Farleigh Hospice Christmas tree collection returns across mid Essex"
   }
  ]
 }
