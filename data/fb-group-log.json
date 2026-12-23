@@ -6302,9 +6302,9 @@
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798013470000,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "pending",
+   "result": "live",
    "batch": "23dec-0802-b3",
-   "note": "23 Dec 08:02 run, crosspost. crosspost not yet showing at 08:13 pending at 08:18 (crosspost lag)."
+   "note": "23 Dec 08:02 run, crosspost. crosspost not yet showing at 08:13 pending at 08:18 (crosspost lag). Crosspost notification seen 08:26."
   },
   {
    "g": "chelmsford-community-uk-3645",
@@ -6431,6 +6431,33 @@
    "result": "live",
    "batch": "23dec-0802-b7",
    "note": "23 Dec 08:02 run, crosspost. single, ref=fbg-radwinter-saffron-walden-7353 #uttlesford; fact: Uttlesford Thursday homes collected Wed 23 Dec, Friday homes Christmas Eve; owner's illustration; composer The Seax; fbcheck OK"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1798014360000,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "pending",
+   "batch": "23dec-0802-b8",
+   "note": "23 Dec 08:02 run, crosspost. first group, ref=fbg-x-essex, street light picture card, composer The Seax, fbcheck OK, time-sensitive for 24 Dec night"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1798014360000,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "23dec-0802-b8",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1798014360000,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "pending",
+   "batch": "23dec-0802-b8",
+   "note": "23 Dec 08:02 run, crosspost."
   }
  ],
  "joins": [
