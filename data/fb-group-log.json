@@ -6797,9 +6797,9 @@
    "s": "christmas-services",
    "t": 1798017958000,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "23dec-0902-b7",
-   "note": "23 Dec 09:02 run, crosspost. single, Christmas services guide, ref=fbg-south-ockendon-families #thurrock; fact: Linford recycling centre closed 24-26 Dec, open Mon 28 Dec, 8am to noon 31 Dec (xmas-services.json councils.thurrock); save-the-link ask; owner's illustration; composer The Seax; fbcheck OK; post shown greyed (held for admins)"
+   "note": "23 Dec 09:02 run, crosspost. single, Christmas services guide, ref=fbg-south-ockendon-families #thurrock; fact: Linford recycling centre closed 24-26 Dec, open Mon 28 Dec, 8am to noon 31 Dec (xmas-services.json councils.thurrock); save-the-link ask; owner's illustration; composer The Seax; fbcheck OK; post shown greyed (held for admins) Admin approved 09:27 (notification)."
   },
   {
    "g": "spotted-in-harlow-1919",
@@ -6815,27 +6815,27 @@
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798018140000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b8",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:34."
   },
   {
    "g": "real-stanford-le-hope-2564",
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798018140000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b8",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:34."
   },
   {
    "g": "wickford-chat-and-views",
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798018140000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b8",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:34."
   },
   {
    "g": "rayleigh-group-for-action",
@@ -6851,9 +6851,9 @@
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798018140000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b8",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:34."
   },
   {
    "g": "braintree-hub-community-group-9690",
@@ -6869,27 +6869,27 @@
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798018335000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b9",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:34."
   },
   {
    "g": "coggeshall-essex-4914",
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798018335000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b9",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:34."
   },
   {
    "g": "tiptree-network-6614",
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798018335000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b9",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:34."
   },
   {
    "g": "silver-end-witham-community",
@@ -6932,9 +6932,9 @@
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798018335000,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b9",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  \"Crossposted to\" notification seen 09:34."
   }
  ],
  "joins": [
