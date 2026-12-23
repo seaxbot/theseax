@@ -1,0 +1,79 @@
+{
+ "items": [
+  {
+   "id": "colchester-100-household-energy-payment-letters-genuine-15000-homes",
+   "section": "stories",
+   "tag": "Money",
+   "icon": "business",
+   "official": true,
+   "areas": [
+    "colchester"
+   ],
+   "place": "Colchester",
+   "weight": 7,
+   "headline": "Colchester £100 energy payment letters to 15,000 homes are genuine",
+   "summary": "The city council says households need do nothing yet. A secure online form for bank details opens on its website in January.",
+   "body": [
+    "Letters arriving at Colchester homes about a £100 Household Energy Payment are genuine, the city council has said.",
+    "Colchester City Council is writing to around 15,000 eligible households because it does not hold their bank details.",
+    "People who get a letter do not need to do anything straight away. The council says a secure online form will go on its website in January, where they can give their bank details and have the money paid directly.",
+    "## Who gets the payment",
+    "The one-off £100 payment is the Government's. It goes to eligible households living in homes in council tax bands A to D.",
+    "Households that already pay council tax by direct debit generally do not need to do anything. The council can use the bank details it already has to pay them.",
+    "The council says it is contacting eligible households directly with details of their payment.",
+    "## Watch for scams",
+    "The council has asked people to stay alert for scams. Updates will be posted on its Household Energy Payment page at new.colchester.gov.uk/household-energy-payment-2027."
+   ],
+   "points": [
+    "The payment is for homes in council tax bands A to D",
+    "Direct debit payers generally need do nothing",
+    "The council warns people to stay alert for scams"
+   ],
+   "source": "Colchester City Council",
+   "url": "https://new.colchester.gov.uk/household-energy-payment-2027",
+   "researched": true,
+   "researchNote": "Editor for the day, 23 Dec 13:55. From Colchester City Council's press release of 23 Dec 2026 (Gmail thread 1a2a2ac2c756f4db), read in full; every fact (15,000 households, bands A to D, direct debit, online form in January, scam warning, web address) checked three times against it. The inbox desk's 13:20 run had not used it.",
+   "desk": "owner",
+   "time": "2026-12-23T13:51:25Z"
+  },
+  {
+   "id": "colchester-bike-hub-80000-revamp-closes-january",
+   "tag": "Transport",
+   "icon": "transport",
+   "areas": [
+    "colchester"
+   ],
+   "place": "Colchester",
+   "weight": 3,
+   "headline": "Colchester Bike Hub to close in January for £80,000 revamp",
+   "summary": "The city centre Bike Hub shuts from 10 January for about eight weeks. It will gain more secure spaces and wider doors for cargo bikes.",
+   "body": [
+    "Colchester's city centre Bike Hub will close from Sunday 10 January for a refurbishment costing around £80,000.",
+    "The hub is at Portal Precinct, off Sir Isaac's Walk. Colchester City Council says the work should take about eight weeks and finish by mid-March.",
+    "## What will change",
+    "The revamp will add around 8 to 10 secure cycle parking spaces. Wider doors will make it easier to get in, and will fit larger bikes and e-cargo bikes.",
+    "New sound insulation will cut noise for people living above the hub. Better CCTV will improve security for users, nearby shops and residents.",
+    "The council may expand into a neighbouring unit in 2028. That would add a further 30 to 40 secure spaces.",
+    "## Where the money comes from",
+    "The funding came from the UK Government Local Regeneration Fund. It was awarded to Team Colchester, a partnership between the city council and Essex County Council, which bought five units at Portal Precinct.",
+    "Since it opened in 2023, the hub has signed up more than 250 users. Colchester Bike Kitchen, next door, has helped around 1,800 people fix their bikes.",
+    "## While it is shut",
+    "Colchester Bike Kitchen will move to Lion Walk so its sessions can carry on. Spokesafe, which runs the cycle parking, is contacting registered users through its app.",
+    "Secure lockers are available at Colchester Town station, and public cycle racks stay open across the city centre. The council advises using two locks.",
+    "Cllr David King, the council's deputy leader, said the investment would help \"build people's confidence to cycle into the city centre\"."
+   ],
+   "points": [
+    "Closes Sunday 10 January, reopening expected by mid-March",
+    "Around £80,000 of work, adding 8 to 10 secure spaces",
+    "Bike Kitchen moves to Lion Walk in the meantime"
+   ],
+   "source": "Colchester City Council",
+   "researchNote": "From Colchester City Council's press release of 23 December, received by email, with the council's own picture pinned. Triple-checked: writing, legal and editorial, accuracy.",
+   "time": "2026-12-23T13:21:59Z",
+   "desk": "owner",
+   "url": "https://www.colchester.gov.uk/",
+   "updated": "2026-12-23T13:51:25Z",
+   "section": "stories"
+  }
+ ]
+}
