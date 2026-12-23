@@ -2,7 +2,7 @@
 
 **Patients in hospital on Christmas Day will be given a wrapped present on the morning. The hospitals' charity has delivered 3,000 to wards.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 23 December 2026, 13:21 (UK time). Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Wednesday 23 December 2026, 13:21 (UK time). Updated: Wednesday 23 December 2026, 14:13. Section: News. Topic: Health.
 
 ## Key points
 
