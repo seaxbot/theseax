@@ -6948,8 +6948,8 @@
    "s": "colchester-100-household-energy-payment-letters-genuine-15000-homes",
    "t": 1798035258000,
    "h": "Colchester £100 energy payment letters to 15,000 homes are genuine",
-   "result": "live",
-   "note": "Scheduled 14:02 run 23 Dec; new story (weight 7, Money, first 13:51); crosspost batch from Tiptree Network; hook: letter is genuine, do nothing yet, secure form in January; gas flame card; composer The Seax; fbcheck OK; legal check x3; the bigger Colchester groups all show a Seax post pending or review (live checks 14:12); crosspost notification \"Your post was crossposted to Wivenhoe Community Group\" seen 14:15, marked live",
+   "result": "pending",
+   "note": "Scheduled 14:02 run 23 Dec; new story (weight 7, Money, first 13:51); crosspost batch from Tiptree Network; hook: letter is genuine, do nothing yet, secure form in January; gas flame card; composer The Seax; fbcheck OK; legal check x3; the bigger Colchester groups all show a Seax post pending or review (live checks 14:12); crosspost notification \"Your post was crossposted to Wivenhoe Community Group\" seen 14:15, marked live | 15:15 check: my_pending_content shows it Pending admin approval (crosspost held), corrected from live",
    "batch": "0123-1414-colchester-energy"
   },
   {
