@@ -6402,6 +6402,15 @@
    "result": "unconfirmed",
    "batch": "23dec-1002-b2",
    "note": "23 Dec 10:02 run, crosspost written in Frinton talk with 8 groups added, national 5 Jan line, ref=fbg-x-essex; headline re-read 10:09 (unchanged, no Goldman update yet); delivery office picture card; composer The Seax; fbcheck OK; legal x3; each group's Vanguard post over an hour before"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "christmas-services",
+   "t": 1798020842865,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-1002-b3",
+   "note": "23 Dec 10:02 run, FIRST post in Spotted: St. Osyth (join approved, seen 10:08), single, ref=fbg-spotted-st-osyth #tendring; fact: Tendring Christmas Day bins to Tue 29 Dec, two extra black bags at first collection (xmas-services.json); share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; in feed at once"
   }
  ],
  "joins": [
