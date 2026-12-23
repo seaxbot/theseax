@@ -865,7 +865,8 @@
  },
  {
   "ids": [
-   "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree"
+   "operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree",
+   "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research"
   ],
   "match": "(?i)\\b(operation )?vanguard\\b",
   "notMatch": "(?i)\\b(protest\\w*|rally|demonstrat\\w*|charged|court|jailed|died|death|injur\\w*|assault\\w*)\\b",
