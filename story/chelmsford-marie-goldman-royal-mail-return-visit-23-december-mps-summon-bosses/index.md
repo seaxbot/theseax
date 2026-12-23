@@ -2,7 +2,7 @@
 
 **Marie Goldman said she would return today to check the backlog has gone. Royal Mail's chief executive is being called before MPs on 5 January.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 23 December 2026, 07:48 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 23 December 2026, 07:48 (UK time). Updated: Wednesday 23 December 2026, 07:49. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -23,11 +23,11 @@ Mrs Goldman had not posted about today's visit when The Seax checked her Faceboo
 
 ## Royal Mail bosses called before MPs
 
-Her visit comes as MPs prepare to question Royal Mail's leaders. The Guardian reported on Tuesday that the Commons business committee has called the company's new chief executive in for questioning on 5 January.
+MPs are also preparing to question Royal Mail's leaders. The Guardian reported on Tuesday that the Commons business committee has called the company's new chief executive in for questioning on 5 January.
 
 The committee's chair, Labour MP Liam Byrne, told the paper the delays were a "national scandal". Some people have reported waiting up to five weeks for post, and missing hospital appointments and bank cards, the Guardian said.
 
-Parliament's website lists an evidence session for the Business, Innovation, Science and Trade Committee at 2pm on Tuesday 5 January. The listing did not yet name the witnesses when The Seax checked.
+Parliament's website lists an evidence session for the Business, Innovation, Science and Trade Committee at 2pm on 5 January. The listing did not yet name the witnesses when The Seax checked.
 
 On 11 December the committee published a letter from the regulator Ofcom. The committee said Royal Mail had missed all of its yearly delivery targets for six years, and that nearly one in six first class letters arrives late.
 
@@ -39,9 +39,9 @@ Royal Mail told the Guardian its service is improving, with first class performa
 
 The company said it had taken on 22,000 extra seasonal staff for Christmas. In busy periods it puts next-day services first, including first class letters and NHS post, it said.
 
-Royal Mail's daily service update for Tuesday 22 December did not name Chelmsford, or any other delivery office, as having delays. It had named the Chelmsford office, which covers CM1, CM2, CM3, CM4, CM92 and CM99, on 28 November and 1 December.
+Royal Mail's daily service update for 22 December did not name Chelmsford, or any other delivery office, as having delays. It had named the Chelmsford office, which covers CM1, CM2, CM3, CM4, CM92 and CM99, on 28 November and 1 December.
 
-The Seax has not asked Royal Mail about the Chelmsford office.
+We have not yet put Mrs Goldman's findings to the company.
 
 ## NHS letters
 
@@ -51,7 +51,7 @@ The trust has since confirmed it uses Royal Mail's NHS barcode, which lets sorti
 
 ## Christmas post
 
-There are no deliveries or collections on Christmas Day, Boxing Day or Monday 28 December, Royal Mail says.
+There are no deliveries or collections on Christmas Day, Boxing Day or 28 December, Royal Mail says.
 
 ## Sources
 
