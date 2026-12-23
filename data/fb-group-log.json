@@ -7020,9 +7020,9 @@
    "s": "southend-113-noise-abatement-notices-five-years-thousands-of-complaints",
    "t": 1798038615455,
    "h": "Southend: 113 noise notices in five years, but thousands of complaints",
-   "result": "pending",
+   "result": "live",
    "batch": "1223-1510-southend-noise",
-   "note": "15:02 run. Second hook (86 of 3,323, council's case); map card; composer The Seax; fbcheck OK; legal check x3; submitted to group admins for approval. Ticked OUR SOUTHEND and Southend Benfleet and Rochford as crossposts but the chip vanished once the link was typed: not logged for them unless a crosspost notification shows"
+   "note": "15:02 run. Second hook (86 of 3,323, council's case); map card; composer The Seax; fbcheck OK; legal check x3; submitted to group admins for approval. Ticked OUR SOUTHEND and Southend Benfleet and Rochford as crossposts but the chip vanished once the link was typed: not logged for them unless a crosspost notification shows | 23 Dec 16:23: notification \"An admin approved your post in Our Southend\": live."
   },
   {
    "g": "our-southend-caps-1628",
@@ -7167,6 +7167,24 @@
    "result": "live",
    "batch": "1223-1609-post-national",
    "note": "16:02 run. Crosspost from Leigh-on-Sea 16:09; crosspost notification and my_posted_content seen 16:12 (about 3 minutes late); fbcheck OK"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798043035000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "1223-1623-vanguard",
+   "note": "16:02 run. OWNER PUSH 23 Dec; seventh hook (one in five of 234 surveyed, half disagreed, council case, extended six months); an hour after its 15:23 Royal Mail post; About read (no written rules); my_pending_content empty; patrol photo card; composer The Seax; fbcheck OK; legal check x3; live at once; crosspost ticked: The Real Stanford Le Hope Say it as it is"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798043040000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "1223-1623-vanguard",
+   "note": "16:02 run. Crosspost from Bishops Stortford 16:23; seen in my_posted_content 16:25; fbcheck OK"
   }
  ],
  "joins": [
