@@ -2,7 +2,7 @@
 
 **Essex councils can now make battery storage developers draw up a fire plan. It must be done before equipment goes in.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Essex, England. Published: Wednesday 23 December 2026, 15:45 (UK time). Updated: Wednesday 23 December 2026, 16:16. Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Essex, England. Published: Wednesday 23 December 2026, 15:45 (UK time). Updated: Wednesday 23 December 2026, 16:14. Section: News. Topic: Fire.
 
 ## Key points
 
