@@ -431,7 +431,8 @@
    ],
    "status": "on",
    "perWeek": 2,
-   "approval": "instant"
+   "approval": "instant",
+   "note": " | 23 Dec 12:11: About: public, created 2022, admin Gwendoline, about 500 posts a month, no written rules shown; my_pending_content shows 1 older Seax post pending (A12 Marks Tey crash); skip until it clears."
   },
   {
    "id": "1676609492555409",
@@ -445,7 +446,8 @@
     "colchester"
    ],
    "status": "on",
-   "perWeek": 2
+   "perWeek": 2,
+   "note": " | 23 Dec 12:11: About: public, created 2015, admin Ovidiu, about 680 posts a month, no written rules shown; my_pending_content shows 1 older Seax post pending (Colchester and Manningtree men arrested after New Forest crash); skip until it clears."
   },
   {
    "id": "colchesteressex",
@@ -3991,13 +3993,13 @@
     "moulsham",
     "beaulieu"
    ],
-   "status": "caution",
+   "status": "hold",
    "perWeek": 2,
    "days": [
     1,
     2
    ],
-   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2011, admin Jack, about 218 posts a day, no Group by banner, not Essex Live. About: information and details for Chelmsford residents. Rules: business posts Monday and Tuesday only, once every 24 hours; jobs must show wage; crime/ASB posts need a police reference number (so no crime stories here); no MLM, no animal sales."
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2011, admin Jack, about 218 posts a day, no Group by banner, not Essex Live. About: information and details for Chelmsford residents. Rules: business posts Monday and Tuesday only, once every 24 hours; jobs must show wage; crime/ASB posts need a police reference number (so no crime stories here); no MLM, no animal sales. | 23 Dec 12:12: the group page and my_pending_content both show \"This content isn't available at the moment\" for The Seax (group gone private/deleted, or the Page removed). Its 22 Dec 22:05 Wethersfield post was pending. Set to hold; owner to check whether the Page is still a member."
   },
   {
    "id": "2455930874874733",
@@ -4418,7 +4420,7 @@
    ],
    "status": "caution",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created October 2024, admin Gavin, no Group by banner, not Essex Live, about 440 posts a month; no About text or written rules shown. Braintree district stories."
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created October 2024, admin Gavin, no Group by banner, not Essex Live, about 440 posts a month; no About text or written rules shown. Braintree district stories. | 23 Dec 12:10: my_pending_content shows 1 older Seax post pending (drink and drug driving crackdown); skip until it clears (fb-queue offered Wethersfield, not posted: not today's story)."
   },
   {
    "id": "756549149219166",
