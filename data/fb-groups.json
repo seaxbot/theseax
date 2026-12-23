@@ -1548,9 +1548,9 @@
    "privacy": "Public",
    "kind": "events",
    "match": [],
-   "status": "caution",
+   "status": "off",
    "perWeek": 1,
-   "note": "Heavily moderated: rules on sharing, no sales, no paid online events.",
+   "note": "Heavily moderated: rules on sharing, no sales, no paid online events. 23 Dec 14:32: set OFF. Rules: events with date, time and location only; no business promotion; 2 older Seax posts still pending. News and the Christmas guide do not fit.",
    "onlyTags": [
     "What's On"
    ]
@@ -1566,7 +1566,7 @@
    "match": [],
    "status": "caution",
    "perWeek": 1,
-   "note": "Quiet group; days out only.",
+   "note": "Quiet group; days out only. 23 Dec 14:31: shows \"Your review is still pending\" and 1 older Seax post pending; days-out group, 2 posts a day; skip until cleared.",
    "onlyTags": [
     "What's On"
    ]
