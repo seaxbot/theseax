@@ -5468,6 +5468,42 @@
    "result": "pending",
    "batch": "23dec-0602-b3",
    "note": "23 Dec 06:02 run, crosspost from Chelmsford Community (UK) 3332 (8 groups; Wednesday is its business-post day), ref=fbg-x-chelmsford; hook: seven one-person homes approved at New Dukes Way, parish council objected over noise, parking and site (story facts only); story picture card (modular homes); composer The Seax; fbcheck OK; legal check x3. Chelmsford Community (UK) 3645 left out (two same-name groups in the picker, could not tell which)"
+  },
+  {
+   "g": "spotted-in-colchester-7014",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1798006558112,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "23dec-0602-b4",
+   "note": "23 Dec 06:02 run, crosspost from Spotted in Colchester (4 groups), ref=fbg-x-essex; time-sensitive service notice for Christmas Eve (story 22 Dec, flagged by the 22 Dec 23:08 note as the most time-sensitive story for 23 Dec morning runs); hook: ECC lights stay on all night Christmas Eve and NYE, normally most off 1am to 5am (story facts); street light picture card; composer The Seax; fbcheck OK; legal check x3. Left out: Official Spotted in Clacton and Colchester Community Page (Seax posts pending), Hutton Brentwood (one a week) and Ongar (perWeek 1), both had the guide 22 Dec"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1798006558112,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "23dec-0602-b4",
+   "note": "23 Dec 06:02 run, crosspost from Spotted in Colchester (4 groups), ref=fbg-x-essex; time-sensitive service notice for Christmas Eve (story 22 Dec, flagged by the 22 Dec 23:08 note as the most time-sensitive story for 23 Dec morning runs); hook: ECC lights stay on all night Christmas Eve and NYE, normally most off 1am to 5am (story facts); street light picture card; composer The Seax; fbcheck OK; legal check x3. Left out: Official Spotted in Clacton and Colchester Community Page (Seax posts pending), Hutton Brentwood (one a week) and Ongar (perWeek 1), both had the guide 22 Dec"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1798006558112,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "23dec-0602-b4",
+   "note": "23 Dec 06:02 run, crosspost from Spotted in Colchester (4 groups), ref=fbg-x-essex; time-sensitive service notice for Christmas Eve (story 22 Dec, flagged by the 22 Dec 23:08 note as the most time-sensitive story for 23 Dec morning runs); hook: ECC lights stay on all night Christmas Eve and NYE, normally most off 1am to 5am (story facts); street light picture card; composer The Seax; fbcheck OK; legal check x3. Left out: Official Spotted in Clacton and Colchester Community Page (Seax posts pending), Hutton Brentwood (one a week) and Ongar (perWeek 1), both had the guide 22 Dec"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "essex-street-lights-all-night-christmas-eve-new-years-eve-2026",
+   "t": 1798006558112,
+   "h": "Essex street lights to stay on all night on Christmas Eve and New Year's Eve",
+   "result": "live",
+   "batch": "23dec-0602-b4",
+   "note": "23 Dec 06:02 run, crosspost from Spotted in Colchester (4 groups), ref=fbg-x-essex; time-sensitive service notice for Christmas Eve (story 22 Dec, flagged by the 22 Dec 23:08 note as the most time-sensitive story for 23 Dec morning runs); hook: ECC lights stay on all night Christmas Eve and NYE, normally most off 1am to 5am (story facts); street light picture card; composer The Seax; fbcheck OK; legal check x3. Left out: Official Spotted in Clacton and Colchester Community Page (Seax posts pending), Hutton Brentwood (one a week) and Ongar (perWeek 1), both had the guide 22 Dec"
   }
  ],
  "joins": [
