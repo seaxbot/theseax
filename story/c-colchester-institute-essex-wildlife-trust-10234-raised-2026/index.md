@@ -1,6 +1,6 @@
 # Colchester Institute raises £10,234 for Essex Wildlife Trust
 
-**Colchester Institute staff and students more than doubled their fundraising goal for the college's 2026 charity of the year.**
+**Colchester Institute staff and students more than doubled their goal for Essex Wildlife Trust in 2026.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Wednesday 23 December 2026, 15:26 (UK time). Section: Community. Topic: Charity.
 

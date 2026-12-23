@@ -16,7 +16,7 @@ Single bus tickets across Essex will cost no more than £2 from Friday 1 January
 
 The cut of a third applies to single tickets, according to the Bishop's Stortford Independent, which first reported the national change for Essex and Hertfordshire on 22 December. Mark Webster, Essex County Council's cabinet member for highways and infrastructure, called it "positive news for Essex residents and visitors".
 
-He said affordable public transport was essential for connected communities and urged people to use the cheaper fares. The £3 cap has been in place through 2026. Passengers who make one or two journeys a day will see the biggest saving.
+He said affordable public transport was essential for connected communities and urged people to use the cheaper fares. The £3 cap has been in place through 2026. The new £2 limit starts on Friday 1 January 2027, New Year's Day.
 
 Essex County Council is also asking passengers [which routes matter most to them](https://theseax.com/story/essex-bus-survey-routes-matter-most-county-council-10-february-2027/) in a survey running until 10 February 2027. Travel Essex lists routes and timetables for every operator in the county.
 
