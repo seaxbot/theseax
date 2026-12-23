@@ -7973,5 +7973,22 @@
   "licenseUrl": "",
   "source": "picture embedded in the council's Year of the Normans press release, 23 Dec 2026",
   "addedBy": "editor for the day, 23 Dec 2026 14:35 (council: images welcome to use, credit Colchester City Council)"
+ },
+ {
+  "ids": [
+   "clacton-mp-nigel-farage-state-funded-armed-security-threats"
+  ],
+  "match": "(?!x)x",
+  "name": "Nigel Farage",
+  "label": "Picture",
+  "wide": "/img/people/nigel-farage-mp-clacton-wide.jpg",
+  "og": "/img/people/nigel-farage-mp-clacton-og.jpg",
+  "creator": "House of Commons",
+  "provider": "UK Parliament",
+  "plainCaption": "Nigel Farage. Picture: House of Commons",
+  "license": "",
+  "licenseUrl": "",
+  "source": "owner supplied 23 Dec 2026 (the House of Commons portrait he asked for)",
+  "addedBy": "owner, 23 Dec 2026 14:31 (\"Farage pic for stories about him\"): add each new story about Mr Farage to ids; do not use on stories that only mention him"
  }
 ]
