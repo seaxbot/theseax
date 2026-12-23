@@ -5720,6 +5720,33 @@
    "result": "live",
    "batch": "23dec-0602-b8",
    "note": "23 Dec 06:02 run, crosspost from Braintree Hub - Community Group (6 groups), ref=fbg-x-braintree #braintree; fact: free parking in BDC pay and display car parks in Braintree and Witham on Christmas Day, Mon 28 Dec and New Year's Day; George Yard multi-storey closed Christmas Day (xmas-services.json councils.braintree.offices); ask: pass on to family; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "christmas-services",
+   "t": 1798007498763,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b9",
+   "note": "23 Dec 06:02 run, crosspost from Bishops Stortford - Sawbridgeworth - Stansted - Great Dunmow (3 groups), ref=fbg-x-uttlesford #uttlesford; fact: Uttlesford Thursday bins collected today Wed 23 Dec, Christmas Day round on Christmas Eve; food caddy and grey-lidded bin week (xmas-services.json binTable and bins); owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Radwinter left out (its rule: Uttlesford stories sparingly; had the guide 21 and 22 Dec)"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "christmas-services",
+   "t": 1798007498763,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b9",
+   "note": "23 Dec 06:02 run, crosspost from Bishops Stortford - Sawbridgeworth - Stansted - Great Dunmow (3 groups), ref=fbg-x-uttlesford #uttlesford; fact: Uttlesford Thursday bins collected today Wed 23 Dec, Christmas Day round on Christmas Eve; food caddy and grey-lidded bin week (xmas-services.json binTable and bins); owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Radwinter left out (its rule: Uttlesford stories sparingly; had the guide 21 and 22 Dec)"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "christmas-services",
+   "t": 1798007498763,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b9",
+   "note": "23 Dec 06:02 run, crosspost from Bishops Stortford - Sawbridgeworth - Stansted - Great Dunmow (3 groups), ref=fbg-x-uttlesford #uttlesford; fact: Uttlesford Thursday bins collected today Wed 23 Dec, Christmas Day round on Christmas Eve; food caddy and grey-lidded bin week (xmas-services.json binTable and bins); owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Radwinter left out (its rule: Uttlesford stories sparingly; had the guide 21 and 22 Dec)"
   }
  ],
  "joins": [
