@@ -2,13 +2,13 @@
 
 **Marie Goldman said she would return today to check the backlog has gone. Royal Mail's chief executive is being called before MPs on 5 January.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 23 December 2026, 07:48 (UK time). Updated: Wednesday 23 December 2026, 08:08. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 23 December 2026, 07:48 (UK time). Updated: Wednesday 23 December 2026, 15:52. Section: News. Topic: Politics.
 
 ## Key points
 
 - Managers promised her the backlog would be cleared before Christmas
 - Committee chair Liam Byrne calls late post a "national scandal"
-- Royal Mail says first class performance is its best since 2019
+- Royal Mail says it is on track to meet its targets from April 2027
 - Chelmsford was not on Royal Mail's delay list on Tuesday
 
 ## The story
@@ -19,6 +19,8 @@ Marie Goldman, the Liberal Democrat MP, visited the office on Friday 11 December
 
 Managers assured her the backlog would be cleared before Christmas, she wrote on Facebook afterwards. She said she would hold them to that and return on 23 December to see what progress had been made.
 
+By 3.50pm on Wednesday she had posted nothing about the visit on her Facebook page. The Seax will update this story when she reports back.
+
 But one postman who works at the depot, and who asked not to be named, told The Seax the backlog had not been cleared. He said the MP would be appalled to see how little progress had been made.
 
 Some crates for the worst affected postcodes were still full of mail, with no way of clearing them before Christmas, he said.
@@ -27,7 +29,7 @@ Some crates for the worst affected postcodes were still full of mail, with no wa
 
 MPs are also preparing to question Royal Mail's leaders. The Guardian reported on Tuesday that the Commons business committee has called the company's new chief executive in for questioning on 5 January.
 
-The committee's chair, Labour MP Liam Byrne, told the paper the delays were a "national scandal". Some people have reported waiting up to five weeks for post, and missing hospital appointments and bank cards, the Guardian said.
+The committee's chair, Labour MP Liam Byrne, told the paper the delays were a "national scandal".
 
 Parliament's website lists an evidence session for the Business, Innovation, Science and Trade Committee at 2pm on 5 January. The listing did not yet name the witnesses when The Seax checked.
 
@@ -37,9 +39,7 @@ It said Royal Mail had paused the last phase of its recovery programme. Ofcom's 
 
 ## What Royal Mail says
 
-Royal Mail told the Guardian its service is improving, with first class performance at its highest level since 2019. It said it was broadly on track to meet its regulated targets from April 2027.
-
-The company said it had taken on 22,000 extra seasonal staff for Christmas. In busy periods it puts next-day services first, including first class letters and NHS post, it said.
+Royal Mail told the Guardian its service is improving and that it is broadly on track to meet its regulated targets from April 2027. It said it had taken on 22,000 extra seasonal staff for Christmas.
 
 Royal Mail's daily service update for 22 December did not name Chelmsford, or any other delivery office, as having delays. It had named the Chelmsford office, which covers CM1, CM2, CM3, CM4, CM92 and CM99, on 28 November and 1 December.
 
