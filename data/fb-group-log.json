@@ -5528,9 +5528,9 @@
    "s": "christmas-services",
    "t": 1798006767213,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "23dec-0602-b5",
-   "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford)"
+   "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford) Approved by 09:03 (notification)."
   },
   {
    "g": "corringham-and-stanford-le-hope-together",
@@ -6503,6 +6503,42 @@
    "result": "pending",
    "batch": "23dec-0802-b11",
    "note": "23 Dec 08:02 run, crosspost. single, ref=fbg-chelmsford-community-uk-3645, picture card, composer The Seax, fbcheck OK, legal x3; held for admin approval"
+  },
+  {
+   "g": "crimewatch-colchester-surrounding-areas",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798016730000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0902-b1",
+   "note": "23 Dec 09:02 run, crosspost. first group, ref=fbg-x-crime, patrol picture card, composer The Seax, fbcheck OK, legal x3"
+  },
+  {
+   "g": "crimewatch-chelmsford-local-areas",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798016730000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b1",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "chelmsford-crime-watch-8402",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798016730000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b1",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "essex-politics-planning-and-news",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798016730000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b1",
+   "note": "23 Dec 09:02 run, crosspost. "
   }
  ],
  "joins": [
