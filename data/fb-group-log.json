@@ -6411,6 +6411,42 @@
    "result": "live",
    "batch": "23dec-1002-b3",
    "note": "23 Dec 10:02 run, FIRST post in Spotted: St. Osyth (join approved, seen 10:08), single, ref=fbg-spotted-st-osyth #tendring; fact: Tendring Christmas Day bins to Tue 29 Dec, two extra black bags at first collection (xmas-services.json); share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; in feed at once"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798021040323,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "live",
+   "batch": "23dec-1002-b4",
+   "note": "23 Dec 10:02 run, crosspost written in Saffron Walden Community with 3 groups added, national 5 Jan line (new wording), ref=fbg-x-essex; headline re-read 10:14 (unchanged); delivery office picture card; composer The Seax; fbcheck OK; legal x3; each group's Vanguard post over an hour before"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798021040323,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "unconfirmed",
+   "batch": "23dec-1002-b4",
+   "note": "23 Dec 10:02 run, crosspost written in Saffron Walden Community with 3 groups added, national 5 Jan line (new wording), ref=fbg-x-essex; headline re-read 10:14 (unchanged); delivery office picture card; composer The Seax; fbcheck OK; legal x3; each group's Vanguard post over an hour before"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798021040323,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "unconfirmed",
+   "batch": "23dec-1002-b4",
+   "note": "23 Dec 10:02 run, crosspost written in Saffron Walden Community with 3 groups added, national 5 Jan line (new wording), ref=fbg-x-essex; headline re-read 10:14 (unchanged); delivery office picture card; composer The Seax; fbcheck OK; legal x3; each group's Vanguard post over an hour before"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798021040323,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "unconfirmed",
+   "batch": "23dec-1002-b4",
+   "note": "23 Dec 10:02 run, crosspost written in Saffron Walden Community with 3 groups added, national 5 Jan line (new wording), ref=fbg-x-essex; headline re-read 10:14 (unchanged); delivery office picture card; composer The Seax; fbcheck OK; legal x3; each group's Vanguard post over an hour before"
   }
  ],
  "joins": [
