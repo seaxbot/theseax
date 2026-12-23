@@ -1,3 +1,5 @@
+# OWNER (Wed 23 Dec 2026, 14:05 and 14:06): (1) The Kiran Kaur deportation ruling story (chafford-hundred-henry-nowak-killer-mother-kiran-kaur-refused-deportation-challenge) is to be the LEAD from 16:00 "unless something bigger"; the editor session makes that change just after 16:00, so the 15:35 run must not move it. (2) The Farage armed security story (clacton-mp-nigel-farage-state-funded-armed-security-threats) is the SECOND story (first in "front") until 21:30: keep it there. Both are from BBC reports the owner supplied, triple checked: do not rewrite them.
+
 # OWNER (Wed 23 Dec 2026, 08:48): "Put Chelmsford mp post story second". The Marie Goldman Royal Mail story (chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses) is FIRST in "front" (directly under the lead) until 16:00 on Wed 23 Dec: keep it there. It is due an update after 12:30 when she reports back on her visit (a follow-up is set); do not rewrite it before then.
 
 # OWNER SCHEDULE (Wed 23 Dec 2026, 08:17): EMBARGOED OWNER STORY FOR 11:00 ON SAT 26 DEC. EVERY DESK: HANDS OFF.
