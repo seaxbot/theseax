@@ -6816,6 +6816,51 @@
    "result": "pending",
    "batch": "23dec-1202-b3",
    "note": "23 Dec 12:02 run, single, Post 12:28:4x (3 min after b2); headline re-read 12:27, unchanged (no Goldman update yet); national line for a Thurrock group: 5 Jan questioning by the Commons business committee, Royal Mail says first class best since 2019, no deliveries or collections 25, 26, 28 Dec (all in story); ref=fbg-united-thurrock-forum; delivery office picture card; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval (first post in the group today; its 22 Dec post approved 12:19)"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798031230000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "note": "Scheduled 13:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from MALDON (fourth hook: council survey 234 visitors, 20%/50%, extended 18 Dec); composer read The Seax; patrol photo card; legal check x3; fbcheck OK; lead group, seen live at once",
+   "batch": "0123-1307-vanguard"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798031230000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "note": "Scheduled 13:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from MALDON (fourth hook: council survey 234 visitors, 20%/50%, extended 18 Dec); composer read The Seax; patrol photo card; legal check x3; fbcheck OK; in Published list",
+   "batch": "0123-1307-vanguard"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798031230000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "note": "Scheduled 13:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from MALDON (fourth hook: council survey 234 visitors, 20%/50%, extended 18 Dec); composer read The Seax; patrol photo card; legal check x3; fbcheck OK; in Published list",
+   "batch": "0123-1307-vanguard"
+  },
+  {
+   "g": "wickford-local",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798031230000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "note": "Scheduled 13:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from MALDON (fourth hook: council survey 234 visitors, 20%/50%, extended 18 Dec); composer read The Seax; patrol photo card; legal check x3; fbcheck OK; in Published list",
+   "batch": "0123-1307-vanguard"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798031230000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "note": "Scheduled 13:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from MALDON (fourth hook: council survey 234 visitors, 20%/50%, extended 18 Dec); composer read The Seax; patrol photo card; legal check x3; fbcheck OK; ticked in the batch but no crosspost notification and in neither Published nor Pending at 13:09 (rechecking later)",
+   "batch": "0123-1307-vanguard"
   }
  ],
  "joins": [
