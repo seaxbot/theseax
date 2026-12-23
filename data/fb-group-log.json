@@ -6692,6 +6692,51 @@
    "result": "unconfirmed",
    "batch": "23dec-0902-b3",
    "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017390000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0902-b4",
+   "note": "23 Dec 09:02 run, crosspost. first group, ref=fbg-x-essex-towns, patrol picture card, composer The Seax, fbcheck OK, legal x3"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017390000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b4",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017390000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b4",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017390000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b4",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017390000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b4",
+   "note": "23 Dec 09:02 run, crosspost. "
   }
  ],
  "joins": [
