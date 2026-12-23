@@ -98,8 +98,8 @@
    "until": "2026-12-23T09:00:00Z",
    "repeat_until": "ALL LIVE AND PINNED",
    "cmd": "python3 data/scheduled/2026-12-23-morning-two-publish.py",
-   "done": "",
-   "result": ""
+   "done": "2026-12-23T05:31:09Z",
+   "result": "ppened in 30 words or fewer, detail later\nbuild: 879 story pages from this edition, 1595 in archive, 14 briefings, 17 files changed\nPUSHED 91f9be7 (attempt 1, remote was bc4e438)\n \nALL LIVE AND PINNED"
   }
  ]
 }
