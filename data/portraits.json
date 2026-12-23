@@ -872,14 +872,14 @@
   "notMatch": "(?i)\\b(protest\\w*|rally|demonstrat\\w*|charged|court|jailed|died|death|injur\\w*|assault\\w*)\\b",
   "name": "Security patrol",
   "label": "",
-  "wide": "/img/people/operation-vanguard-security-patrol-wide.jpg",
-  "og": "/img/people/operation-vanguard-security-patrol-og.jpg",
+  "wide": "/img/people/operation-vanguard-security-patrol-v2-wide.jpg",
+  "og": "/img/people/operation-vanguard-security-patrol-v2-og.jpg",
   "creator": "",
   "provider": "",
   "license": "",
   "licenseUrl": "",
   "source": "",
-  "addedBy": "owner 18 Dec 2026 17:34: 'Vanguard needs the vanguard guards pic' (owner's security patrol photo, 22 Nov rule) for Operation Vanguard stories, protests excepted | 17:47 owner: no caption, no credit",
+  "addedBy": "owner 18 Dec 2026 17:34: 'Vanguard needs the vanguard guards pic' (owner's security patrol photo, 22 Nov rule) for Operation Vanguard stories, protests excepted | 17:47 owner: no caption, no credit | 23 Dec 07:40 owner: \"Upscale and sharpen the vanguard pic\" (v2: 1800 wide, denoised and sharpened from the same photo, nothing added)",
   "noCaption": true
  },
  {
