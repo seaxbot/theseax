@@ -6233,6 +6233,33 @@
    "result": "unconfirmed",
    "batch": "23dec-0802-b1",
    "note": "23 Dec 08:02 run, crosspost. not in published or pending at 08:08"
+  },
+  {
+   "g": "spotted-in-colchester-7014",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013275000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "pending",
+   "batch": "23dec-0802-b2",
+   "note": "23 Dec 08:02 run, crosspost. first group, ref=fbg-x-colchester, picture card, composer The Seax, fbcheck OK, legal x3; PACING SLIP: about 2.5 min after batch 1"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013275000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b2",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013275000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b2",
+   "note": "23 Dec 08:02 run, crosspost."
   }
  ],
  "joins": [
