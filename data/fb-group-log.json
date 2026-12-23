@@ -6906,6 +6906,15 @@
    "result": "unconfirmed",
    "note": "Scheduled 14:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from MALDON; Royal Mail national line (5 Jan MPs, Goldman due back today, Royal Mail says first class at highest since 2019); headline re-read 14:03, unchanged; delivery office card; composer The Seax; fbcheck OK; legal check x3; posted 58 minutes after the 13:07 Vanguard batch in these groups (2 minutes short of the hour gap)",
    "batch": "0123-1405-post-national"
+  },
+  {
+   "g": "canvey-island-friendly-page-2762",
+   "s": "christmas-services",
+   "t": 1798034885000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "note": "Scheduled 14:02 run 23 Dec; first post in this group (vetted 14:06: Rick and Adam admins, 48 posts a day, one rule: no spam, self-promotion or irrelevant links, so local useful info only); Christmas guide #castle-point; fact: Christmas Day bins collected Tue 29 Dec, normal service from Mon 18 Jan (xmas-services.json castle-point); ask: save or pass on to family; owner's illustration card; composer The Seax; fbcheck OK; legal check x3; 'submitted to group admins for approval'",
+   "batch": "0123-1408-guide-castle-point"
   }
  ],
  "joins": [
