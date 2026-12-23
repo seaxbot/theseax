@@ -6413,6 +6413,15 @@
    "result": "live",
    "batch": "23dec-0802-b5",
    "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "we-love-shoeburyness-thorpe-bay",
+   "s": "christmas-services",
+   "t": 1798013990000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0802-b6",
+   "note": "23 Dec 08:02 run, crosspost. single, ref=fbg-we-love-shoeburyness-thorpe-bay #southend; fact: Southend libraries close 2pm Christmas Eve, shut 25 to 28 Dec; owner's illustration; composer The Seax; fbcheck OK; PACING SLIP about 2.5 min after previous batch"
   }
  ],
  "joins": [
