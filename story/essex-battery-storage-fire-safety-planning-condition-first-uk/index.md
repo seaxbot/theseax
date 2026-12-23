@@ -1,6 +1,6 @@
 # Essex councils get UK-first fire safety rule for battery storage sites
 
-**Councils across Essex can now make battery storage developers draw up a fire plan before any equipment goes in.**
+**Essex councils can now make battery storage developers draw up a fire plan. It must be done before equipment goes in.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Epping, Essex, England. Published: Wednesday 23 December 2026, 15:45 (UK time). Section: News. Topic: Fire.
 

@@ -1,6 +1,6 @@
 # Tilbury names board to spend £20m Pride in Place money
 
-**Local businessman Craig Austin chairs a new Tilbury board that will decide how £20m of government money is spent on the town.**
+**A new Tilbury board will decide how £20m of government money is spent. Local businessman Craig Austin is its chair.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Tilbury, Essex, England. Published: Wednesday 23 December 2026, 15:45 (UK time). Section: News. Topic: Community.
 
