@@ -48,6 +48,10 @@ A protest against Vanguard is planned outside Colchester Town Hall on Saturday. 
 
 Braintree District Council's leader, Tom Cunningham, has previously asked the county council for the evidence behind Vanguard. Mr Harris replied in an open letter in September that he made "no apology" for introducing it.
 
+## Latest
+
+Latest, 23 December: [the council's own survey found only one in five people asked felt safer](https://theseax.com/story/operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research/).
+
 ## Sources
 
 - [BBC News](https://www.bbc.co.uk/news)

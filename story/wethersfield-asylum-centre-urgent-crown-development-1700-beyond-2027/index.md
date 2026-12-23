@@ -99,7 +99,7 @@ Some information has been ruled sensitive by the Secretary of State and will not
 
 Braintree's Conservative MP, Sir James Cleverly, has called the extension and expansion unacceptable and said it shows a lack of respect for local people, LBC reported.
 
-Essex Police has asked the Home Office to fund the officers needed to patrol the site, the county's police, fire and crime panel heard on 8 December.
+Essex Police has asked the Home Office to fund the officers needed to patrol the site, the county's police, fire and crime panel heard on 8 December. [Read that story](https://theseax.com/story/wethersfield-asylum-centre-essex-police-asks-home-office-officers-1700/).
 
 ## How the site got here
 
@@ -108,6 +108,18 @@ Asylum seekers first arrived at Wethersfield on 12 July 2023, under emergency pl
 A Special Development Order then came into force in April 2024. It allowed the site to be used for three years, to April 2027, with a legal maximum of 1,700 people.
 
 Villagers have recently set up a campaign to buy the base and turn it into a Cold War museum, in a bid to stop its use as an asylum centre.
+
+## More from The Seax
+
+- [Operation Vanguard: Only 1 in 5 feel safer, says council survey](https://theseax.com/story/operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research/)
+
+- [Essex Police asks Home Office to fund more officers for Wethersfield](https://theseax.com/story/wethersfield-asylum-centre-essex-police-asks-home-office-officers-1700/)
+
+- [Wethersfield asylum centre extension goes to ministers, not Braintree council](https://theseax.com/story/wethersfield-asylum-centre-home-office-urgent-crown-development-braintree/)
+
+- [Braintree and County Hall leaders vow to resist Home Office bid to keep Wethersfield open](https://theseax.com/story/wethersfield-asylum-site-beyond-april-2027/)
+
+- [Operation Vanguard patrols confirmed until July 2027](https://theseax.com/story/operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree/)
 
 ## Sources
 

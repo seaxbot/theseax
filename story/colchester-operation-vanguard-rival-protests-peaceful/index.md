@@ -32,6 +32,10 @@ Maria Wilby, of Refugee, Asylum Seeker and Migrant Action, said the scheme was b
 
 Essex Police Chief Constable Rachel Nolan has said crime linked to Wethersfield is "very low". The Conservatives and Liberal Democrats will not oppose the extension but plan to scrutinise it next year.
 
+## Latest
+
+Latest, 23 December: [the council's own survey found only one in five people asked felt safer](https://theseax.com/story/operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research/).
+
 ## Sources
 
 - [BBC News](https://www.yahoo.com/news/us/articles/crowds-protest-against-asylum-security-165018356.html)

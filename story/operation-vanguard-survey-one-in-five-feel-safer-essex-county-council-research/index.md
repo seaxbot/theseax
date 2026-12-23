@@ -15,7 +15,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 Only one in five people asked said Operation Vanguard had made them feel safer in Braintree, Chelmsford or Colchester, according to Essex County Council's own research. Half disagreed.
 
-The council ran the survey to help decide the future of its private security patrols in the three centres. Its leader, Councillor Peter Harris, extended them for six months on 18 December, at a cost of up to £300,000.
+The council ran the survey to help decide the future of its private security patrols in the three centres. Its leader, Councillor Peter Harris, extended them for six months on 18 December, at a cost of up to £300,000. [The Seax reported the plan to extend the patrols on 2 December](https://theseax.com/story/operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree/).
 
 The report written for that decision told him Vanguard "is making a notable proportion of residents feel safer". The 18-page report gives the one in five figure. It does not mention the half who disagreed.
 
@@ -73,7 +73,7 @@ The decision report says the trial has made some people feel safer and has helpe
 
 In the first two months the guards worked 2,625.5 patrol hours and recorded 552 contacts with businesses, 59 retail theft incidents and 52 antisocial behaviour interventions. Most of the incidents involved people with no link to the Wethersfield asylum centre, the report says.
 
-The council set up Vanguard in September over fear of crime linked to people from Wethersfield gathering in the centres. The report repeats the police view that there is no evidence of any measurable rise in crime caused by people living there.
+The council set up Vanguard in September over fear of crime linked to people from Wethersfield gathering in the centres. The report repeats the police view that there is no evidence of any measurable rise in crime caused by people living there. [The Home Office's plans to keep Wethersfield open until 2037 were published on Tuesday](https://theseax.com/story/wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027/).
 
 It also promises a direct way for people to complain about Vanguard. Future survey work will consider checking that the patrols are not making any groups feel less safe, it says.
 
@@ -88,6 +88,16 @@ There was also no survey before the patrols began, so the research cannot show w
 The report says the modified service starts on 21 December and runs for six months, with a break clause after three. The contract was awarded directly to the security firm My Local Bobby, under a waiver of the council's procurement rules. The decision was made exempt from call-in, the process that lets councillors pause and review a decision, with the agreement of the scrutiny committee's chairman.
 
 The council says the money comes from a reserve fund and will not add to council tax.
+
+## More from The Seax
+
+- [Wethersfield asylum site could hold up to 1,700 men until 2037, plans show](https://theseax.com/story/wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027/)
+
+- [Essex Police asks Home Office to fund more officers for Wethersfield](https://theseax.com/story/wethersfield-asylum-centre-essex-police-asks-home-office-officers-1700/)
+
+- [Peaceful protests split Colchester over Operation Vanguard](https://theseax.com/story/colchester-operation-vanguard-rival-protests-peaceful/)
+
+- [Operation Vanguard patrols confirmed until July 2027](https://theseax.com/story/operation-vanguard-security-patrols-extended-six-months-chelmsford-colchester-braintree/)
 
 ## Sources
 

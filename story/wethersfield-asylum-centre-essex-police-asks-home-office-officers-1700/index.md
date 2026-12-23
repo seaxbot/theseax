@@ -36,6 +36,10 @@ Town centre police teams were working in Braintree, he said, and the town had no
 
 Wethersfield opened as an asylum centre in July 2023 and is the largest in the country.
 
+## Latest
+
+Latest, 22 December: [the Home Office's application to keep the site open until 2037 has been published](https://theseax.com/story/wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027/). [A county council survey on its Operation Vanguard patrols followed on 23 December](https://theseax.com/story/operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research/).
+
 ## Sources
 
 - [Essex Police, Fire and Crime Panel](https://www.youtube.com/watch?v=GHYuHHZjIA4)
