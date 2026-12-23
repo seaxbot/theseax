@@ -7014,6 +7014,15 @@
    "result": "live",
    "batch": "1223-1513-southend-noise",
    "note": "15:02 run. Single (composer showed no Add groups option); map card; composer The Seax; fbcheck OK; legal check x3; live at once"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "southend-113-noise-abatement-notices-five-years-thousands-of-complaints",
+   "t": 1798038615455,
+   "h": "Southend: 113 noise notices in five years, but thousands of complaints",
+   "result": "pending",
+   "batch": "1223-1510-southend-noise",
+   "note": "15:02 run. Second hook (86 of 3,323, council's case); map card; composer The Seax; fbcheck OK; legal check x3; submitted to group admins for approval. Ticked OUR SOUTHEND and Southend Benfleet and Rochford as crossposts but the chip vanished once the link was typed: not logged for them unless a crosspost notification shows"
   }
  ],
  "joins": [
