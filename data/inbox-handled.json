@@ -1,20 +1,5 @@
 {
  "handled": {
-  "1a20225e6e637800": "2026-11-22 flagged",
-  "1a201d845865c661": "2026-11-22 rejected",
-  "1a2010ead92f4e14": "2026-11-22 service",
-  "1a200ff06547762d": "2026-11-22 flagged",
-  "1a20092d2dfdf858": "2026-11-22 service",
-  "1a20090d8ea4483a": "2026-11-22 service",
-  "1a2006d7e8922f86": "2026-11-22 service",
-  "1a20058de0359efe": "2026-11-22 service",
-  "1a2005426e964e9f": "2026-11-22 service",
-  "1a200528a7293a3c": "2026-11-22 flagged",
-  "1a2005070138c9a5": "2026-11-22 flagged",
-  "1a2004da58edd1f8": "2026-11-22 service",
-  "1a2004a1605157a7": "2026-11-22 service",
-  "1a2030ad300d1fc4": "2026-11-22 service",
-  "1a2030834784468b": "2026-11-22 flagged",
   "1a207a11bb86d4c4": "2026-11-23 service",
   "1a206ffcbb9b3302": "2026-11-23 rejected",
   "1a2057f0411ebd51": "2026-11-23 service",
@@ -687,6 +672,19 @@
   "1a29e4378b808523": "2026-12-22 flagged",
   "1a2981b189c9548c": "2026-12-22 service",
   "1a29e8392394f283": "2026-12-22 scheduled 05:30 Wed 23 Dec (owner)",
-  "1a2a1eae392388ce": "2026-12-23 scheduled"
+  "1a2a1eae392388ce": "2026-12-23 scheduled",
+  "1a2a20941255125b": "2026-12-23 rejected",
+  "1a2a17d84a0190b3": "2026-12-23 rejected",
+  "1a2a176a434d1cac": "2026-12-23 rejected",
+  "1a2a110177ddad21": "2026-12-23 service",
+  "1a29f80398d7dfe2": "2026-12-23 rejected",
+  "1a29eec0991f0699": "2026-12-23 rejected",
+  "1a29eb893d14b350": "2026-12-23 rejected",
+  "1a2998af0f776fc2": "2026-12-23 published",
+  "1a299737bf959c29": "2026-12-23 rejected",
+  "1a2995d6d52802ba": "2026-12-23 rejected",
+  "1a29834466fb3a99": "2026-12-23 rejected",
+  "1a29816d849fc320": "2026-12-23 rejected",
+  "1a2980ce064c21c4": "2026-12-23 rejected"
  }
 }
