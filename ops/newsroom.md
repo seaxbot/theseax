@@ -1,3 +1,5 @@
+# OWNER LEAD (Wed 23 Dec 2026, 22:06): "make wickford missing girl top story now". DONE 22:06. LEAD = the Samira Mizra police appeal (wickford-missing-16-year-old-samira-mizra-police-appeal), ownerUntil 08:00 Thu 24 Dec. The 05:55 fresh-lead job and the 06:15 run leave it in place; do not reword its headline in the morning refresh (police facts only). The bus fares story it replaced is in "front". IF POLICE SAY SHE IS FOUND: follow the story watch note below at once (update, remove picture and details), then pick a fresh lead. After 08:00 Thu, if she is still missing, keep it in the top two unless the owner says otherwise.
+
 # OWNER HOLD (Wed 23 Dec 2026, 21:45, updated Thu 24 Dec 00:58): KELLY TURKEYS / KELLYBRONZE. THE OWNER'S SESSION HANDLES THIS SUBJECT. NO DESK TOUCHES IT.
 - No desk writes, publishes, posts or mentions anything on this subject, in any story, round-up, social post or group, unless the owner says so in his own words. Do not use other outlets' reports on it.
 - The owner's session holds the research, the replies and the drafts privately. Nothing about them belongs in this repository, which the public can read.
