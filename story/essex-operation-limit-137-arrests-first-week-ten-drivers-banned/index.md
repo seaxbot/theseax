@@ -43,6 +43,10 @@ Operation Limit runs through the whole Christmas period. Officers will keep taki
 
 The force's message to drivers is short: "if you drink or take drugs, do not drive." Anyone who sees an impaired driver about to set off, and who poses an immediate danger, should call 999.
 
+## Latest
+
+On Wednesday 23 December Essex Police said nearly 400 drivers had been arrested in the first three weeks of the crackdown. [Read the latest](https://theseax.com/story/essex-operation-limit-nearly-400-arrests-three-weeks-drink-drug-driving/).
+
 ## Sources
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/ten-drivers-banned-in-week/)

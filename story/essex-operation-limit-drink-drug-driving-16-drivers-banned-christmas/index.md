@@ -30,6 +30,10 @@ Roads policing officers will carry on targeting drink and drug drivers across th
 
 "The message is clear: if you drink or take drugs, do not drive," Essex Police said.
 
+## Latest
+
+On Wednesday 23 December Essex Police said nearly 400 drivers had been arrested in the first three weeks of the crackdown. [Read the latest](https://theseax.com/story/essex-operation-limit-nearly-400-arrests-three-weeks-drink-drug-driving/).
+
 ## Sources
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/swift-justice-safer-roads-six-more-drivers-banned-in-christmas-crackdown/)

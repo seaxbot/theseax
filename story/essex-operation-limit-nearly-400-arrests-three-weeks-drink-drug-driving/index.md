@@ -1,6 +1,6 @@
 # Essex Christmas drink and drug drive crackdown nears 400 arrests in three weeks
 
-**Essex Police have arrested nearly 400 drivers in three weeks of their Christmas crackdown. Drug driving is still the biggest problem.**
+**Police made 116 more drink and drug-related arrests in the third week. Drug driving is still the biggest problem.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Wednesday 23 December 2026, 15:09 (UK time). Section: News. Topic: Police.
 
@@ -23,9 +23,7 @@ Drug driving remains the force's biggest worry. On the Friday of that week alone
 
 ## How the weeks compare
 
-The pace has eased a little but stays high. In [the second week](https://theseax.com/story/essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas/), from 8 to 14 December, officers arrested 85 suspected drug drivers and 31 suspected drink drivers.
-
-[The first week](https://theseax.com/story/essex-operation-limit-137-arrests-first-week-ten-drivers-banned/) brought 137 drink and drug-related arrests. Of those, 88 were for drug driving offences and 28 for drink driving.
+The pace has eased a little but stays high. In [the second week](https://theseax.com/story/essex-operation-limit-drink-drug-driving-16-drivers-banned-christmas/), from 8 to 14 December, officers arrested 85 suspected drug drivers and 31 suspected drink drivers. [The first week](https://theseax.com/story/essex-operation-limit-137-arrests-first-week-ten-drivers-banned/) was busier, with 137 arrests linked to drink or drugs, 88 of them for drug driving offences.
 
 Essex Police said last week that the first fortnight produced 278 such arrests. Adding this week's 116 gives 394 so far.
 
