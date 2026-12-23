@@ -5175,8 +5175,8 @@
    "s": "essex-hotspot-patrols-81-arrests-knife-crime-falls",
    "t": 1797975121594,
    "h": "Essex hotspot patrols lead to 81 arrests as knife crime falls",
-   "result": "pending",
-   "note": "21:02 run, single, Essex Police van picture card shown, Chelmsford figure (22), ref fbg-chelmsford-crime-watch-8402"
+   "result": "live",
+   "note": "21:02 run, single, Essex Police van picture card shown, Chelmsford figure (22), ref fbg-chelmsford-crime-watch-8402 | approved (notification seen 23 Dec 06:04)"
   },
   {
    "g": "wickford-local",
@@ -5297,6 +5297,69 @@
    "h": "Tendring council offices close for Christmas, emergency line stays open",
    "result": "live",
    "note": "22:02 run, single, story picture card (Tendring council), live in Published"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "christmas-services",
+   "t": 1798006028506,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b1",
+   "note": "23 Dec 06:02 run, crosspost from The original City of Southend (7 groups), ref=fbg-x-southend #southend; fact: free parking in Southend council car parks on Christmas Day; flats with communal bins Christmas Day collection moves to Sat 26 Dec (xmas-services.json councils.southend); ask: share with family visiting; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "christmas-services",
+   "t": 1798006028506,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "23dec-0602-b1",
+   "note": "23 Dec 06:02 run, crosspost from The original City of Southend (7 groups), ref=fbg-x-southend #southend; fact: free parking in Southend council car parks on Christmas Day; flats with communal bins Christmas Day collection moves to Sat 26 Dec (xmas-services.json councils.southend); ask: share with family visiting; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "we-love-leigh-on-sea-nsea",
+   "s": "christmas-services",
+   "t": 1798006028506,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b1",
+   "note": "23 Dec 06:02 run, crosspost from The original City of Southend (7 groups), ref=fbg-x-southend #southend; fact: free parking in Southend council car parks on Christmas Day; flats with communal bins Christmas Day collection moves to Sat 26 Dec (xmas-services.json councils.southend); ask: share with family visiting; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "we-love-southendonsea-nsea",
+   "s": "christmas-services",
+   "t": 1798006028506,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b1",
+   "note": "23 Dec 06:02 run, crosspost from The original City of Southend (7 groups), ref=fbg-x-southend #southend; fact: free parking in Southend council car parks on Christmas Day; flats with communal bins Christmas Day collection moves to Sat 26 Dec (xmas-services.json councils.southend); ask: share with family visiting; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "new-leigh-on-sea-residents",
+   "s": "christmas-services",
+   "t": 1798006028506,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b1",
+   "note": "23 Dec 06:02 run, crosspost from The original City of Southend (7 groups), ref=fbg-x-southend #southend; fact: free parking in Southend council car parks on Christmas Day; flats with communal bins Christmas Day collection moves to Sat 26 Dec (xmas-services.json councils.southend); ask: share with family visiting; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "christmas-services",
+   "t": 1798006028506,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b1",
+   "note": "23 Dec 06:02 run, crosspost from The original City of Southend (7 groups), ref=fbg-x-southend #southend; fact: free parking in Southend council car parks on Christmas Day; flats with communal bins Christmas Day collection moves to Sat 26 Dec (xmas-services.json councils.southend); ask: share with family visiting; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "christmas-services",
+   "t": 1798006028506,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b1",
+   "note": "23 Dec 06:02 run, crosspost from The original City of Southend (7 groups), ref=fbg-x-southend #southend; fact: free parking in Southend council car parks on Christmas Day; flats with communal bins Christmas Day collection moves to Sat 26 Dec (xmas-services.json councils.southend); ask: share with family visiting; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
