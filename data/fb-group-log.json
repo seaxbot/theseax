@@ -6456,6 +6456,42 @@
    "result": "live",
    "batch": "23dec-1002-b5",
    "note": "23 Dec 10:02 run, single, ref=fbg-spotted-in-frinton-9934 #tendring; fact: no trains Christmas Day, last direct Liverpool Street to Clacton on Christmas Eve 21.18 (xmas-services.json trains); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; over an hour after its Vanguard post; in feed at once"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798021360775,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-1002-b6",
+   "note": "23 Dec 10:02 run, crosspost written in Canvey Island chat with 3 groups added (Castle Point, Maldon district, Basildon and a county group: ECC areas, groups with no town-only limit), ref=fbg-x-essex; survey 20% agree / 50% disagree, extension and cost, council's case; no asylum or Wethersfield, no question; patrol picture card; composer The Seax; fbcheck OK; legal x3; each group's Royal Mail post over an hour before"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798021360775,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1002-b6",
+   "note": "23 Dec 10:02 run, crosspost written in Canvey Island chat with 3 groups added (Castle Point, Maldon district, Basildon and a county group: ECC areas, groups with no town-only limit), ref=fbg-x-essex; survey 20% agree / 50% disagree, extension and cost, council's case; no asylum or Wethersfield, no question; patrol picture card; composer The Seax; fbcheck OK; legal x3; each group's Royal Mail post over an hour before"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798021360775,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1002-b6",
+   "note": "23 Dec 10:02 run, crosspost written in Canvey Island chat with 3 groups added (Castle Point, Maldon district, Basildon and a county group: ECC areas, groups with no town-only limit), ref=fbg-x-essex; survey 20% agree / 50% disagree, extension and cost, council's case; no asylum or Wethersfield, no question; patrol picture card; composer The Seax; fbcheck OK; legal x3; each group's Royal Mail post over an hour before"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798021360775,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1002-b6",
+   "note": "23 Dec 10:02 run, crosspost written in Canvey Island chat with 3 groups added (Castle Point, Maldon district, Basildon and a county group: ECC areas, groups with no town-only limit), ref=fbg-x-essex; survey 20% agree / 50% disagree, extension and cost, council's case; no asylum or Wethersfield, no question; patrol picture card; composer The Seax; fbcheck OK; legal x3; each group's Royal Mail post over an hour before"
   }
  ],
  "joins": [
