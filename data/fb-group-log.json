@@ -7077,6 +7077,15 @@
    "result": "unconfirmed",
    "batch": "1223-1516-colchester-castle",
    "note": "15:02 run. Crosspost from Tiptree Network 15:16; no crosspost notification yet at 15:17"
+  },
+  {
+   "g": "loughton-mums-dads-everyone",
+   "s": "loughton-st-johns-ward-town-council-by-election-4-february-2027",
+   "t": 1798039220653,
+   "h": "Loughton: St John's ward by-election set for 4 February to fill council seat",
+   "result": "live",
+   "batch": "1223-1520-loughton-byelection",
+   "note": "15:02 run. New story (weight 6, 14:56); notice of by-election card; composer The Seax; fbcheck OK; legal check x3 (dates only, no candidate, no party); live at once; crosspost ticked: Loughton community. Not to Loughton Life (party-run) or LOUGHTON ESSEX MUMS AND DADS (sister group, Seax post pending)"
   }
  ],
  "joins": [
