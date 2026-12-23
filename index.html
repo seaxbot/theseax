@@ -5492,17 +5492,22 @@ setInterval(() => { try{ renderSpon(); }catch(_){} }, 60000);
 let XM = null;
 /* owner, 20 Dec 2026 ("move eric boswell off the news section and keep in christmas in essex"): the box's main feature is
    not repeated in the top slots or the News lists while the box is up, unless the owner has made it the lead */
-function xmasSkipId(){ const x = XM, n = Date.now(), id = x && x.feature && x.feature.id; if(!id || !(n >= +new Date(x.from) && n < +new Date(x.until))) return null;
+/* Owner, 23 Dec 2026 22:38: the box's big feature changes on a timetable. data/christmas-box.json "rotation" is a list of
+   features, each with "from" (UTC); the newest one whose time has passed is shown, and the standing feature takes its card. */
+function xmasFeature(x, n){ let f = x && x.feature; (x && x.rotation || []).forEach(r => { if(r && r.from && r.headline && n >= +new Date(r.from) && (!f || !f.from || +new Date(r.from) >= +new Date(f.from))) f = r; }); return f; }
+function xmasSkipId(){ const x = XM, n = Date.now(), cf = x && x.feature && xmasFeature(x, n), id = cf && cf.id; if(!id || !(n >= +new Date(x.from) && n < +new Date(x.until))) return null;
   const L = (typeof ED !== "undefined" && ED && ED.lead) || null; return (L && L.id === id && L.ownerUntil && n < +new Date(L.ownerUntil)) ? null : id; }
 function renderXmas(){
   const el = document.getElementById("xmas"); if(!el) return;
   const now = Date.now(), x = XM;
   if(!(x && x.feature && now >= +new Date(x.from) && now < +new Date(x.until))){ if(!el.hidden){ el.hidden = true; el.innerHTML = ""; } return; }
   const find = id => (id && typeof ED !== "undefined" && ED && (ED.stories||[]).find(s => s && s.id === id)) || null;
-  const f = x.feature, fs = find(f.id), fh = (fs && fs.headline) || f.headline;
+  const f = xmasFeature(x, now), fs = find(f.id), fh = (fs && fs.headline) || f.headline;
   if(!fh){ el.hidden = true; return; }
   const fhref = fs ? storyHref(fs) : "/story/" + encodeURIComponent(f.id) + "/";
-  const more = (x.more||[]).slice(0,24).map(m => { const ms = find(m.id), mh = (ms && ms.headline) || m.headline; if(!mh) return "";
+  const cards = (x.more||[]).slice();
+  if(f !== x.feature && f.id !== x.feature.id){ const base = {id:x.feature.id, kicker:x.feature.kicker, image:x.feature.image, alt:x.feature.alt, headline:x.feature.headline}; const at = cards.findIndex(m => m && m.id === f.id); if(at >= 0) cards[at] = base; else cards.unshift(base); }
+  const more = cards.slice(0,24).map(m => { const ms = find(m.id), mh = (ms && ms.headline) || m.headline; if(!mh) return "";
     const mhref = m.href || (ms ? storyHref(ms) : "/story/" + encodeURIComponent(m.id) + "/");
     return `<a href="${esc(mhref)}">${m.image ? `<img src="${esc(m.image)}" alt="${esc(m.alt||"")}" width="1200" height="655" loading="lazy">` : ""}<div class="xm-mtext"><span class="xm-kick">${esc(m.kicker||"Christmas")}</span><h3>${esc(mh)}</h3></div></a>`; }).join("");
   const key = fh + "|" + more.length + "|" + (fs ? 1 : 0);

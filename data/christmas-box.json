@@ -1,5 +1,5 @@
 {
- "_note": "Christmas in Essex box (owner, 19 Dec 2026 22:55: 'Make a special Christmas in Essex box on front page and put this as main feature with three others below it'). Shown on the front page just below The Weekend between 'from' and 'until' (UTC). 'feature' is the big piece; 'more' are the three below it, each a story id or a page address (href). Headlines come from the live story when it is in the edition. Owner, 23 Dec 2026 22:32: 'extend out the Christmas in Essex box even further as it's Xmas Eve tomorrow': now 24 below the feature (index.html shows up to 24; keep the count a multiple of 6 so the rows stay full on desktop and mobile). The newsroom never edits this file.",
+ "_note": "Christmas in Essex box (owner, 19 Dec 2026 22:55: 'Make a special Christmas in Essex box on front page and put this as main feature with three others below it'). Shown on the front page just below The Weekend between 'from' and 'until' (UTC). 'feature' is the big piece; 'more' are the three below it, each a story id or a page address (href). Headlines come from the live story when it is in the edition. Owner, 23 Dec 2026 22:32: 'extend out the Christmas in Essex box even further as it's Xmas Eve tomorrow': now 24 below the feature (index.html shows up to 24; keep the count a multiple of 6 so the rows stay full on desktop and mobile). The newsroom never edits this file. Owner, 23 Dec 2026 22:38: 'shift the lead as well in that section too - five times between now and Dec 25 at 2359': 'rotation' lists five timed features (index.html xmasFeature shows the newest whose 'from' has passed; the standing 'feature' takes that story's card). No timer is needed: the page does it by the clock.",
  "from": "2026-12-19T22:55:00Z",
  "until": "2027-01-01T00:00:00Z",
  "title": "Christmas in Essex",
@@ -180,6 +180,58 @@
    "image": "/img/people/farleigh-hospice-christmas-tree-recycling-january-2027-half-million-target-wide.jpg",
    "alt": "Volunteers collecting Christmas trees for Farleigh Hospice in January 2026",
    "headline": "Farleigh Hospice Christmas tree collection returns across mid Essex"
+  }
+ ],
+ "rotation": [
+  {
+   "from": "2026-12-24T06:00:00Z",
+   "id": "essex-last-trains-christmas-eve-2026-greater-anglia-c2c-elizabeth-line",
+   "kicker": "Christmas Eve",
+   "image": "/img/topics/greateranglia.jpg",
+   "alt": "A train in blue Anglia livery at a station platform",
+   "dek": "Many final services leave before 10pm tonight, and no trains run at all on Christmas Day.",
+   "cta": "Check your last train",
+   "headline": "Essex trains: when the last ones run on Christmas Eve"
+  },
+  {
+   "from": "2026-12-24T14:00:00Z",
+   "id": "chelmsford-kings-road-95000-christmas-lights-paul-bibby-air-ambulance",
+   "kicker": "Christmas lights",
+   "image": "/img/people/chelmsford-kings-road-christmas-lights-house-wide.jpg",
+   "alt": "The Kings Road Christmas lights house in Chelmsford",
+   "dek": "Paul Bibby and his fiancée Marie have lit up Kings Road for 21 years. Every visitor is asked to help the air ambulance.",
+   "cta": "See the lights",
+   "headline": "Chelmsford's 95,000-light Christmas house: the most festive in Essex?"
+  },
+  {
+   "from": "2026-12-24T20:00:00Z",
+   "id": "chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song",
+   "kicker": "Christmas history",
+   "image": "/img/people/chelmsford-boswells-drive-little-donkey-eric-boswell-christmas-song-wide.jpg",
+   "alt": "Eric Boswell at the piano",
+   "dek": "The man behind the Christmas favourite worked at Marconi and took his pen name from Boswells Drive, the street where he lived.",
+   "cta": "Read the story",
+   "headline": "Chelmsford street gave Little Donkey writer Eric Boswell his name"
+  },
+  {
+   "id": "chelmsford-bishop-guli-christmas-message-2026",
+   "kicker": "Christmas message",
+   "image": "/img/people/chelmsford-bishop-guli-christmas-message-2026-wide.jpg",
+   "alt": "The Bishop of Chelmsford, the Rt Rev Dr Guli Francis-Dehqani",
+   "dek": "The Rt Rev Dr Guli Francis-Dehqani asks people to look out for those living \"in the space between the headlines\" this Christmas.",
+   "cta": "Read her message",
+   "headline": "Bishop of Chelmsford's Christmas message turns to forgotten places",
+   "from": "2026-12-25T06:00:00Z"
+  },
+  {
+   "from": "2026-12-25T13:00:00Z",
+   "id": "essex-hospitals-staff-christmas-caring-mid-south-essex-nhs",
+   "kicker": "Working Christmas",
+   "image": "/img/people/essex-hospitals-staff-christmas-caring-mid-south-essex-nhs-wide.jpg",
+   "alt": "Gemma May, community midwife at the WJC Birthing Unit, Braintree",
+   "dek": "Staff at Mid and South Essex hospitals are working Christmas Day to care for patients and families.",
+   "cta": "Meet the staff",
+   "headline": "Essex hospitals: staff step into Christmas caring for patients"
   }
  ]
 }
