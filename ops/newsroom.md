@@ -1,3 +1,12 @@
+# OWNER STANDING RULE (Wed 23 Dec 2026, 08:11, EVERY DESK, EVERY STORY): LINK BACK TO OUR OWN STORIES
+Owner: "remember to link back to our own stories if a new story or development warrants it - like the Operation Vanguard - we had loads on that plus Wethersfield latest - ensure it's all there and linked so people can see." (He first asked for this on 21 Nov 2026.)
+- BEFORE publishing any new story or development on a running subject, search edition.json AND the story/ folder for our earlier stories on it (one python3 one-liner on the subject's key words). If we have any, the new story must carry them:
+  1. an inline link where the earlier event is mentioned, written "[words](/story/<id>/)";
+  2. "followUp": "<id of the most recent earlier story>" so the page shows "Earlier on this story";
+  3. when there are two or more, a closing "## More from The Seax" section, one "- [headline](/story/<id>/)" line each, newest first, five at most.
+- AND link the other way: add a short "## Latest" paragraph to each earlier story still in the edition, pointing to the new one. Do not set "updated" on the earlier stories.
+- Running subjects with several Seax stories now: Operation Vanguard; the Wethersfield asylum centre; Chelmsford's Royal Mail backlog; Basildon Council's intervention; the Essex council map (LGR); Broomfield Hospital; the Norwich to Tilbury pylons. Done 23 Dec 08:13 for Vanguard and Wethersfield (five stories cross-linked).
+
 # OWNER (Wed 23 Dec 2026, 07:15): "Put as lead". The Operation Vanguard survey story (operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research) is the LEAD until 16:00 on Wed 23 Dec: do not change the lead, its headline ("Operation Vanguard: Only 1 in 5 feel safer, says council survey", the owner's) or its summary before then. It is The Seax's own reporting from the council's research report and decision report, triple checked and stamped: do not rewrite its figures. The Tendring council offices notice stays relegated (owner, 22 Dec).
 
 # OWNER STORY WATCH (Sun 20 Dec 2026, 20:15): THATCHED HOUSE FIRE, SPORTSMAN LANE, HATFIELD PEVEREL
