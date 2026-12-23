@@ -7122,6 +7122,24 @@
    "result": "live",
    "batch": "1223-1526-southend-noise",
    "note": "15:02 run. Crosspost from Leigh-on-Sea 15:26; seen in my_posted_content 15:27; fbcheck OK"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798041982000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "1223-1606-vanguard",
+   "note": "16:02 run. OWNER PUSH 23 Dec; sixth hook (council survey 234 visitors, 20% agreed / 50% disagreed, extended six months at up to £300,000, council case); 59 min after its 15:07 noise post (gap ok); rules read (no hate, be kind; no politics ban); my_pending_content empty; patrol photo card; composer The Seax; fbcheck OK; legal check x3; live at once; crosspost ticked: OUR SOUTHEND (287)"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798041990000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "1223-1606-vanguard",
+   "note": "16:02 run. Crosspost from The original City of Southend 16:06; seen in my_posted_content 16:08; fbcheck OK"
   }
  ],
  "joins": [
