@@ -929,6 +929,17 @@
   "none": "no road named",
   "sig": "[[], \"Clacton-on-Sea\", null]"
  },
+ "clacton-leisure-centre-changing-rooms-reopen-400000-revamp": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-23T12:36:55Z",
+  "road": "Vista Road",
+  "sig": "[[\"Vista Road\"], \"Clacton-on-Sea\", null]",
+  "src": "/img/maps/clacton-leisure-centre-changing-rooms-reopen-400000-revamp.svg",
+  "town": "Clacton-on-Sea",
+  "w": 1200
+ },
  "clacton-local-24-7-old-road-alcohol-licence-revoked-illicit-tobacco": {
   "after": 1,
   "h": 750,
