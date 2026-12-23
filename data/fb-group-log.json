@@ -6008,6 +6008,33 @@
    "result": "live",
    "batch": "23dec-0702-b4",
    "note": "23 Dec 07:02 run, crosspost from Chelmsford Community (UK) 3645 (8 groups), ref=fbg-x-chelmsford #chelmsford; fact: Chelmsford council offices close 2pm 24 Dec, reopen Mon 4 Jan; no collections 25, 26 Dec, 1 Jan, some rounds to Saturdays (xmas-services.json); share-with-family ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 7 in my_posted_content, Maldon Burnham in Pending. Skipped: Chelmsford Community (UK) 3332 (no AI posters rule; Chelmer went there today), Chelmsford Community Group 64.3k (Mon and Tue only), Chelmsford Gossip (3 pending), Chelmsford Community Group Essex (4 pending), Chelmsford Community Group (165) (2 pending), Chelmsford and Maldon Community (Chelmer pending)"
+  },
+  {
+   "g": "south-woodham-ferrers-information-page",
+   "s": "christmas-services",
+   "t": 1798010370000,
+   "h": "Christmas services guide",
+   "result": "pending",
+   "batch": "23dec-0702-b5",
+   "note": "23 Dec 07:02 run, crosspost from South Woodham Ferrers Information Page (3 groups), ref=fbg-x-chelmsford #chelmsford; fact: new Chelmsford bin calendars from second half of January, about one in ten homes change day or pattern and get a letter, bins team 01245 615800 (xmas-services.json); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 2 in my_posted_content, SWF Information Page in Pending. SWF discussion page skipped (1 pending)"
+  },
+  {
+   "g": "south-woodham-ferrers-community-chat",
+   "s": "christmas-services",
+   "t": 1798010370000,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "23dec-0702-b5",
+   "note": "23 Dec 07:02 run, crosspost from South Woodham Ferrers Information Page (3 groups), ref=fbg-x-chelmsford #chelmsford; fact: new Chelmsford bin calendars from second half of January, about one in ten homes change day or pattern and get a letter, bins team 01245 615800 (xmas-services.json); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 2 in my_posted_content, SWF Information Page in Pending. SWF discussion page skipped (1 pending)"
+  },
+  {
+   "g": "swf-locals-connected-2508",
+   "s": "christmas-services",
+   "t": 1798010370000,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "23dec-0702-b5",
+   "note": "23 Dec 07:02 run, crosspost from South Woodham Ferrers Information Page (3 groups), ref=fbg-x-chelmsford #chelmsford; fact: new Chelmsford bin calendars from second half of January, about one in ten homes change day or pattern and get a letter, bins team 01245 615800 (xmas-services.json); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 2 in my_posted_content, SWF Information Page in Pending. SWF discussion page skipped (1 pending)"
   }
  ],
  "joins": [
