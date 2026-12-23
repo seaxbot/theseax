@@ -360,8 +360,8 @@
    "s": "eput-lowest-nhs-staff-flu-jab-uptake-england-27-per-cent",
    "t": 1797698468000,
    "h": "Essex mental health trust has England's lowest staff flu jab rate",
-   "result": "pending",
-   "note": "Scheduled 16:02 run 19 Dec; OWNER PUSH flu jab; no Seax post pending before; right picture in the preview; composer read The Seax; legal check x3; submitted to group admins for approval (Pending 1)"
+   "result": "unconfirmed",
+   "note": "Scheduled 16:02 run 19 Dec; OWNER PUSH flu jab; no Seax post pending before; right picture in the preview; composer read The Seax; legal check x3; submitted to group admins for approval (Pending 1); no longer in my_pending_content at 14:18 23 Dec (approved or declined, not checked)"
   },
   {
    "g": "spotted-in-harlow-1919",
@@ -3346,9 +3346,9 @@
    "s": "chelmsford-bishop-guli-christmas-message-2026",
    "t": 1797942893391,
    "h": "Bishop of Chelmsford's Christmas message turns to forgotten places",
-   "result": "pending",
+   "result": "unconfirmed",
    "batch": "22dec-1202-b10",
-   "note": "Scheduled 12:02 run 22 Dec; w4 Bishop of Chelmsford Christmas message as today's Essex-wide story for Loughton and Saffron Walden groups (diocese covers Essex); crosspost from Loughton Essex Mums and Dads; new hook: the people left behind when the headlines move on, still living with conflict, poverty and grief; asks us to notice those who are forgotten (all in story); preview bishop's photo; ?ref=fbg-x-epping; none pending before; composer The Seax; legal check x3; still pending at 13:18 (the 12:2x approval notification was for another post)"
+   "note": "Scheduled 12:02 run 22 Dec; w4 Bishop of Chelmsford Christmas message as today's Essex-wide story for Loughton and Saffron Walden groups (diocese covers Essex); crosspost from Loughton Essex Mums and Dads; new hook: the people left behind when the headlines move on, still living with conflict, poverty and grief; asks us to notice those who are forgotten (all in story); preview bishop's photo; ?ref=fbg-x-epping; none pending before; composer The Seax; legal check x3; still pending at 13:18 (the 12:2x approval notification was for another post); no longer in my_pending_content at 14:18 23 Dec (approved or declined, not checked)"
   },
   {
    "g": "loughton-mums-dads-everyone",
@@ -6732,9 +6732,9 @@
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798028516763,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "pending",
+   "result": "live",
    "batch": "23dec-1202-b1",
-   "note": "23 Dec 12:02 run, crosspost written in LOUGHTON ESSEX MUMS AND DADS with 2 groups added (groups picked before typing), Post 12:21:3x; third hook: extension on 18 Dec, up to £300,000, council says helps prevent and detect crime, survey 20% agreed / 50% disagreed (brief facts only); ref=fbg-x-essex; patrol photo card; composer The Seax; fbcheck OK; clock gate (St Osyth 1h after 11:21); legal x3; checked 12:22: Loughton held for admin approval, St Osyth and SWF Chat in my_posted_content"
+   "note": "23 Dec 12:02 run, crosspost written in LOUGHTON ESSEX MUMS AND DADS with 2 groups added (groups picked before typing), Post 12:21:3x; third hook: extension on 18 Dec, up to £300,000, council says helps prevent and detect crime, survey 20% agreed / 50% disagreed (brief facts only); ref=fbg-x-essex; patrol photo card; composer The Seax; fbcheck OK; clock gate (St Osyth 1h after 11:21); legal x3; checked 12:22: Loughton held for admin approval, St Osyth and SWF Chat in my_posted_content; approved (notification about 14:00, seen 14:03)"
   },
   {
    "g": "spotted-st-osyth",
@@ -6960,6 +6960,15 @@
    "result": "live",
    "note": "Scheduled 14:02 run 23 Dec; first post in this group (vetted 14:15: Group by Stephen Duller, a person, not a news outlet; admins Alfie and Stephen; 44 posts a day; rules: no promotions or spam, no hate speech, be kind); Christmas guide #maldon; fact: garden waste paused over Christmas and New Year, resumes week starting 11 Jan (xmas-services.json maldon); ask: save or share with neighbours; owner's illustration card; composer The Seax; fbcheck OK; legal check x3; seen live at once",
    "batch": "0123-1417-guide-maldon"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798035630000,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "pending",
+   "note": "Scheduled 14:02 run 23 Dec; OWNER PUSH 23 Dec three stories; single; Royal Mail national line (no post 25, 26, 28 Dec, Royal Mail says; chief executive before MPs 5 Jan; Goldman due back today); headline re-read 14:19, unchanged; its Vanguard post was approved about 14:00 (notification) and my_pending_content was empty at 14:18; delivery office card; composer The Seax; fbcheck OK; legal check x3; 'submitted to group admins for approval'",
+   "batch": "0123-1420-post-national"
   }
  ],
  "joins": [
