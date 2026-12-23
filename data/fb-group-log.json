@@ -7041,6 +7041,15 @@
    "result": "live",
    "batch": "1223-1510-southend-noise",
    "note": "15:02 run. Crosspost from Our Southend 15:10 (Facebook notification 'Your post was crossposted to ...' seen 15:12); fbcheck OK"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798038817255,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "live",
+   "batch": "1223-1513-post-national",
+   "note": "15:02 run. OWNER PUSH 23 Dec; national line (5 Jan hearing, 'national scandal' attributed to the committee chair, Royal Mail's best since 2019); headline re-read 15:03 unchanged; delivery office card; composer The Seax; fbcheck OK; legal check x3; live at once; 62 minutes after its Vanguard post"
   }
  ],
  "joins": [
