@@ -7923,5 +7923,21 @@
   "source": "",
   "plainCaption": "The team at Doris Jones. Picture: Doris Jones Limited",
   "addedBy": "owner 23 Dec 00:23: team picture supplied by the owner in chat, replacing the Westcliff file picture"
+ },
+ {
+  "ids": [
+   "leigh-on-sea-progress-road-illegal-waste-site-john-presland-suspended-sentence"
+  ],
+  "match": "(?!x)x",
+  "name": "The Progress Road site in Leigh-on-Sea after the waste was cleared",
+  "label": "Picture",
+  "wide": "/img/people/leigh-on-sea-progress-road-illegal-waste-site-john-presland-suspended-sentence-wide.jpg",
+  "og": "/img/people/leigh-on-sea-progress-road-illegal-waste-site-john-presland-suspended-sentence-og.jpg",
+  "creator": "Southend-on-Sea City Council",
+  "provider": "Southend-on-Sea City Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.southend.gov.uk/news/article/3656/council-action-helps-bring-illegal-leigh-on-sea-waste-operator-to-justice",
+  "addedBy": "owner, 23 Dec 2026 12:19 (\"Here's the pic\": the council's after-clean-up photo from its news release)"
  }
 ]
