@@ -1,29 +1,39 @@
-# Chelmsford MP due back at Royal Mail office today as MPs summon bosses
+# Chelmsford MP finds 'significant improvements' on return to Royal Mail office
 
-**Marie Goldman said she would return today to check the backlog has gone. Royal Mail's chief executive is being called before MPs on 5 January.**
+**Marie Goldman hopes late post will now arrive in time for Christmas. She wants a long-term plan and says Royal Mail will advertise new jobs.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 23 December 2026, 07:48 (UK time). Updated: Wednesday 23 December 2026, 15:52. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 23 December 2026, 07:48 (UK time). Updated: Wednesday 23 December 2026, 16:26. Section: News. Topic: Politics.
 
 ## Key points
 
-- Managers promised her the backlog would be cleared before Christmas
-- Committee chair Liam Byrne calls late post a "national scandal"
-- Royal Mail says it is on track to meet its targets from April 2027
-- Chelmsford was not on Royal Mail's delay list on Tuesday
+- She credits staff for the progress
+- A postman told The Seax before the visit that some crates were still full
+- Royal Mail's chief executive is due before MPs on 5 January
+- There are no deliveries on Christmas Day, Boxing Day or 28 December
 
 ## The story
 
-Chelmsford's MP is due back at the city's Royal Mail delivery office today to check whether a backlog of late post has been cleared, as she was promised.
+Chelmsford's MP says she saw "significant improvements" when she went back to the city's Royal Mail delivery office on Wednesday to check on a backlog of late post.
 
-Marie Goldman, the Liberal Democrat MP, visited the office on Friday 11 December. She said she found letters that should have been delivered at the end of November still waiting to go out.
+Marie Goldman, the Liberal Democrat MP, said she hoped residents would now get their long-awaited post in time for Christmas. She gave the credit to staff, who she said had worked tirelessly through a very busy period.
+
+She did not say the backlog had been cleared. Writing on Facebook at about 4pm, she said a long-term plan was needed so the improvements last into the new year and beyond.
+
+Royal Mail will be advertising new jobs, she added. She said she would keep working with local managers and keep raising the issue in Parliament.
+
+## The promise
+
+Mrs Goldman first visited the office on Friday 11 December. She said she found letters that should have been delivered at the end of November still waiting to go out.
 
 Managers assured her the backlog would be cleared before Christmas, she wrote on Facebook afterwards. She said she would hold them to that and return on 23 December to see what progress had been made.
 
-By 3.50pm on Wednesday she had posted nothing about the visit on her Facebook page. The Seax will update this story when she reports back.
+## A postman's account
 
-But one postman who works at the depot, and who asked not to be named, told The Seax the backlog had not been cleared. He said the MP would be appalled to see how little progress had been made.
+Before the visit, one postman who works at the depot gave The Seax a different picture. He asked not to be named.
 
-Some crates for the worst affected postcodes were still full of mail, with no way of clearing them before Christmas, he said.
+He said the backlog had not been cleared and that the MP would be appalled to see how little progress had been made. Some crates for the worst affected postcodes were still full of mail, he said.
+
+Mrs Goldman thanked residents who had told her about their own late post, and said she would make sure they were heard in Chelmsford and at Westminster.
 
 ## Royal Mail bosses called before MPs
 
