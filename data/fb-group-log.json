@@ -2887,9 +2887,9 @@
    "s": "south-essex-mark-francois-mp-housing-infrastructure-challenge-minister",
    "t": 1797939143000,
    "h": "South Essex: MP challenges minister over housing and infrastructure plans",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1102-b9",
-   "note": "Scheduled 11:02 run 22 Dec; w7 politics story, under 36h; crosspost batch from Wickford Chat group to the MP's Rayleigh and Wickford constituency groups (none bans politics); hook: Rayleigh and Wickford MP Mark Francois asked the housing minister how south Essex can cope with 100,000+ homes when, he says, A12 widening and A127 junction upgrades were cancelled; minister's reply (infrastructure assessed at each local plan inquiry) included for balance (all in story, claims attributed); story picture (MP in the Commons); ?ref=fbg-x-rayleigh-wickford; Wickford Discussion Group left out (two groups of that name in the picker, could not tell which), Wickford Village left out (rotates with Wickford Local and Discussion); none pending before; composer The Seax; legal check x3; all six in Published list or group feed 11:34; 12:13 check: shows in Pending, not live"
+   "note": "Scheduled 11:02 run 22 Dec; w7 politics story, under 36h; crosspost batch from Wickford Chat group to the MP's Rayleigh and Wickford constituency groups (none bans politics); hook: Rayleigh and Wickford MP Mark Francois asked the housing minister how south Essex can cope with 100,000+ homes when, he says, A12 widening and A127 junction upgrades were cancelled; minister's reply (infrastructure assessed at each local plan inquiry) included for balance (all in story, claims attributed); story picture (MP in the Commons); ?ref=fbg-x-rayleigh-wickford; Wickford Discussion Group left out (two groups of that name in the picker, could not tell which), Wickford Village left out (rotates with Wickford Local and Discussion); none pending before; composer The Seax; legal check x3; all six in Published list or group feed 11:34; 12:13 check: shows in Pending, not live 23 Dec 10:34: notification \"An admin approved your post in Wickford Chat group\"."
   },
   {
    "g": "wickford-chinwag-6275",
@@ -6555,6 +6555,15 @@
    "result": "pending",
    "batch": "23dec-1002-b9",
    "note": "23 Dec 10:02 run, single (Wickford Chinwag: its 22 Dec Wethersfield post now published, nothing pending at 10:29), ref=fbg-wickford-chinwag-6275 #basildon; fact: Barleylands recycling centre 9am to 2.30pm Christmas Eve, closed 25 to 28 Dec (xmas-services.json basildon bins); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "christmas-services",
+   "t": 1798022143022,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "23dec-1002-b10",
+   "note": "23 Dec 10:02 run, single, ref=fbg-brightlingsea-and-surrounding-8530 #tendring; fact: Tendring offices close 4pm Christmas Eve, reopen Mon 4 Jan, 24-hour out-of-hours emergency line 01255 222022 (xmas-services.json offices); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
   }
  ],
  "joins": [
