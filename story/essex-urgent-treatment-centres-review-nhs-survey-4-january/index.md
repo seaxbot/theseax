@@ -2,7 +2,7 @@
 
 **NHS Essex wants to hear where people go when they need help fast. Its survey will shape a new plan for urgent care.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 27 November 2026, 10:09 (UK time). Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 27 November 2026, 10:09 (UK time). Updated: Wednesday 23 December 2026, 18:58. Section: News. Topic: Health.
 
 ## Key points
 
@@ -13,6 +13,10 @@ Published by The Seax (https://theseax.com/), independent Essex news. Published:
 ## The story
 
 NHS Essex is reviewing the county's urgent treatment centres and minor injuries units, and wants to hear from patients before it decides what happens to them.
+
+## Latest
+
+NHS Essex issued a last-chance reminder on Wednesday 23 December. The survey closes at 5pm on Monday 4 January 2027 and takes about 10 minutes. Anyone who would prefer a paper copy can email essexicb.getinvolved@nhs.net.
 
 Urgent treatment centres sit between a GP and A&E. They see problems that need treating the same day but are not life-threatening, such as sprains, suspected broken bones, cuts, minor burns and eye or skin problems. Most treat adults and children aged two and over.
 
