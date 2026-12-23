@@ -5747,6 +5747,42 @@
    "result": "live",
    "batch": "23dec-0602-b9",
    "note": "23 Dec 06:02 run, crosspost from Bishops Stortford - Sawbridgeworth - Stansted - Great Dunmow (3 groups), ref=fbg-x-uttlesford #uttlesford; fact: Uttlesford Thursday bins collected today Wed 23 Dec, Christmas Day round on Christmas Eve; food caddy and grey-lidded bin week (xmas-services.json binTable and bins); owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Radwinter left out (its rule: Uttlesford stories sparingly; had the guide 21 and 22 Dec)"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "christmas-services",
+   "t": 1798007689465,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b10",
+   "note": "23 Dec 06:02 run, Essex-wide crosspost from Essex UK Community (4 groups), ref=fbg-x-essex (no #); fact: Christmas Eve last direct trains from Liverpool Street 21.18 Clacton, 21.50 Southend Victoria, 22.02 Colchester; no trains Christmas Day (xmas-services.json trains); ask: worth saving; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Essex Locals Connected left out (sister of Basildon LocalsConnect, which had the guide this run); Now that's what I call an Essex community not found in the picker search"
+  },
+  {
+   "g": "young-essex-mums",
+   "s": "christmas-services",
+   "t": 1798007689465,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b10",
+   "note": "23 Dec 06:02 run, Essex-wide crosspost from Essex UK Community (4 groups), ref=fbg-x-essex (no #); fact: Christmas Eve last direct trains from Liverpool Street 21.18 Clacton, 21.50 Southend Victoria, 22.02 Colchester; no trains Christmas Day (xmas-services.json trains); ask: worth saving; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Essex Locals Connected left out (sister of Basildon LocalsConnect, which had the guide this run); Now that's what I call an Essex community not found in the picker search"
+  },
+  {
+   "g": "essex-kids",
+   "s": "christmas-services",
+   "t": 1798007689465,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b10",
+   "note": "23 Dec 06:02 run, Essex-wide crosspost from Essex UK Community (4 groups), ref=fbg-x-essex (no #); fact: Christmas Eve last direct trains from Liverpool Street 21.18 Clacton, 21.50 Southend Victoria, 22.02 Colchester; no trains Christmas Day (xmas-services.json trains); ask: worth saving; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Essex Locals Connected left out (sister of Basildon LocalsConnect, which had the guide this run); Now that's what I call an Essex community not found in the picker search"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "christmas-services",
+   "t": 1798007689465,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b10",
+   "note": "23 Dec 06:02 run, Essex-wide crosspost from Essex UK Community (4 groups), ref=fbg-x-essex (no #); fact: Christmas Eve last direct trains from Liverpool Street 21.18 Clacton, 21.50 Southend Victoria, 22.02 Colchester; no trains Christmas Day (xmas-services.json trains); ask: worth saving; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Essex Locals Connected left out (sister of Basildon LocalsConnect, which had the guide this run); Now that's what I call an Essex community not found in the picker search"
   }
  ],
  "joins": [
