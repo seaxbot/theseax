@@ -6987,6 +6987,24 @@
    "result": "live",
    "note": "Scheduled 14:02 run 23 Dec; Christmas guide #brentwood (first post here today; 22 Dec it had the text reminders fact); fact: 27 Dec to 3 Jan buses replace Greater Anglia trains between Shenfield and Newbury Park, tickets accepted to Stratford and Liverpool Street (xmas-services.json trains); ask: pass on to anyone travelling into London; my_pending_content empty 14:21; owner's illustration card; composer The Seax; fbcheck OK; legal check x3; seen live at once",
    "batch": "0123-1426-guide-brentwood"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798036189000,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "pending",
+   "note": "Scheduled 14:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from What's going on in and around Gosfield and Halstead; Royal Mail national line (5 Jan MPs first; 'a postman told The Seax' backlog not cleared; MP due back today; Royal Mail says first class best since 2019); headline re-read 14:19, unchanged; both groups' Vanguard posts approved this afternoon and my_pending_content empty at 14:27; delivery office card; composer The Seax; fbcheck OK; legal check x3; both 'submitted to group admins for approval', seen in my_pending_content",
+   "batch": "0123-1429-post-national"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798036189000,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "pending",
+   "note": "Scheduled 14:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from What's going on in and around Gosfield and Halstead; Royal Mail national line (5 Jan MPs first; 'a postman told The Seax' backlog not cleared; MP due back today; Royal Mail says first class best since 2019); headline re-read 14:19, unchanged; both groups' Vanguard posts approved this afternoon and my_pending_content empty at 14:27; delivery office card; composer The Seax; fbcheck OK; legal check x3; both 'submitted to group admins for approval', seen in my_pending_content",
+   "batch": "0123-1429-post-national"
   }
  ],
  "joins": [
