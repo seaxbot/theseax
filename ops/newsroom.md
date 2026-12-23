@@ -1,3 +1,5 @@
+# OWNER (Wed 23 Dec 2026, 08:48): "Put Chelmsford mp post story second". The Marie Goldman Royal Mail story (chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses) is FIRST in "front" (directly under the lead) until 16:00 on Wed 23 Dec: keep it there. It is due an update after 12:30 when she reports back on her visit (a follow-up is set); do not rewrite it before then.
+
 # OWNER SCHEDULE (Wed 23 Dec 2026, 08:17): EMBARGOED OWNER STORY FOR 11:00 ON SAT 26 DEC. EVERY DESK: HANDS OFF.
 - Inbox thread 1a2a1eae392388ce is under embargo until 11:00 GMT on Saturday 26 December 2026. The owner asked for it at 08:17 on 23 Dec and his own session holds the finished story and picture privately and publishes them at 11:00 (desk "owner"). The thread is marked "scheduled" in data/inbox-handled.json.
 - EVERY DESK, before 11:00 on 26 Dec: publish nothing from that email, not a mention, not a social post, not a diary line, and commit none of its details here (embargo rule, owner, 24 Nov). Do not open or re-handle the thread.
