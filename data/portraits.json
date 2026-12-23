@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses"
+  ],
+  "match": "(?!x)x",
+  "name": "Marie Goldman outside Royal Mail's Chelmsford delivery office on 23 December",
+  "label": "Picture",
+  "wide": "/img/people/marie-goldman-chelmsford-delivery-office-23-dec-wide.jpg",
+  "og": "/img/people/marie-goldman-chelmsford-delivery-office-23-dec-og.jpg",
+  "creator": "Marie Goldman MP",
+  "provider": "Marie Goldman MP",
+  "license": "",
+  "licenseUrl": "",
+  "plainCaption": "Marie Goldman outside Royal Mail's Chelmsford delivery office on Wednesday. Picture: Marie Goldman MP",
+  "source": "https://www.facebook.com/MarieGoldmanLD",
+  "addedBy": "owner, 23 Dec 2026 16:24 (screenshot of the picture on her Facebook post about the visit: 'put live, build out etc')"
+ },
+ {
+  "ids": [
    "essex-battery-storage-fire-safety-planning-condition-first-uk"
   ],
   "name": "From left: Chris Else, Dean Hermitage, Matt Winslow and Ben Turner",
@@ -2315,8 +2332,7 @@
  },
  {
   "ids": [
-   "chelmsford-royal-mail-delivery-office-backlog-marie-goldman-visit",
-   "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses"
+   "chelmsford-royal-mail-delivery-office-backlog-marie-goldman-visit"
   ],
   "name": "Royal Mail's Chelmsford delivery office",
   "label": "Picture",
