@@ -6948,9 +6948,18 @@
    "s": "colchester-100-household-energy-payment-letters-genuine-15000-homes",
    "t": 1798035258000,
    "h": "Colchester £100 energy payment letters to 15,000 homes are genuine",
-   "result": "unconfirmed",
-   "note": "Scheduled 14:02 run 23 Dec; new story (weight 7, Money, first 13:51); crosspost batch from Tiptree Network; hook: letter is genuine, do nothing yet, secure form in January; gas flame card; composer The Seax; fbcheck OK; legal check x3; the bigger Colchester groups all show a Seax post pending or review (live checks 14:12)",
+   "result": "live",
+   "note": "Scheduled 14:02 run 23 Dec; new story (weight 7, Money, first 13:51); crosspost batch from Tiptree Network; hook: letter is genuine, do nothing yet, secure form in January; gas flame card; composer The Seax; fbcheck OK; legal check x3; the bigger Colchester groups all show a Seax post pending or review (live checks 14:12); crosspost notification \"Your post was crossposted to Wivenhoe Community Group\" seen 14:15, marked live",
    "batch": "0123-1414-colchester-energy"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "christmas-services",
+   "t": 1798035445000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 14:02 run 23 Dec; first post in this group (vetted 14:15: Group by Stephen Duller, a person, not a news outlet; admins Alfie and Stephen; 44 posts a day; rules: no promotions or spam, no hate speech, be kind); Christmas guide #maldon; fact: garden waste paused over Christmas and New Year, resumes week starting 11 Jan (xmas-services.json maldon); ask: save or share with neighbours; owner's illustration card; composer The Seax; fbcheck OK; legal check x3; seen live at once",
+   "batch": "0123-1417-guide-maldon"
   }
  ],
  "joins": [
