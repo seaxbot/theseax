@@ -6564,6 +6564,15 @@
    "result": "pending",
    "batch": "23dec-1002-b10",
    "note": "23 Dec 10:02 run, single, ref=fbg-brightlingsea-and-surrounding-8530 #tendring; fact: Tendring offices close 4pm Christmas Eve, reopen Mon 4 Jan, 24-hour out-of-hours emergency line 01255 222022 (xmas-services.json offices); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
+  },
+  {
+   "g": "wickford-chat-group-9041",
+   "s": "christmas-services",
+   "t": 1798022336015,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "23dec-1002-b11",
+   "note": "23 Dec 10:02 run, single (Wickford Chat group: its 22 Dec Mark Francois post approved 10:34, nothing pending at 10:36), ref=fbg-wickford-chat-group-9041 #basildon; fact: Basildon Christmas Day bins to Tue 29 Dec, offices 9am to 1pm Christmas Eve with phones to 5pm (xmas-services.json); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
   }
  ],
  "joins": [
