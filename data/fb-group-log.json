@@ -6422,6 +6422,15 @@
    "result": "live",
    "batch": "23dec-0802-b6",
    "note": "23 Dec 08:02 run, crosspost. single, ref=fbg-we-love-shoeburyness-thorpe-bay #southend; fact: Southend libraries close 2pm Christmas Eve, shut 25 to 28 Dec; owner's illustration; composer The Seax; fbcheck OK; PACING SLIP about 2.5 min after previous batch"
+  },
+  {
+   "g": "radwinter-saffron-walden-7353",
+   "s": "christmas-services",
+   "t": 1798014172000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0802-b7",
+   "note": "23 Dec 08:02 run, crosspost. single, ref=fbg-radwinter-saffron-walden-7353 #uttlesford; fact: Uttlesford Thursday homes collected Wed 23 Dec, Friday homes Christmas Eve; owner's illustration; composer The Seax; fbcheck OK"
   }
  ],
  "joins": [
