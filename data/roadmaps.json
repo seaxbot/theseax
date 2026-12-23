@@ -2556,6 +2556,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "purfleet-community-pantry-mulberry-drive-sheltered-housing-christmas-dinner": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-23T17:39:14Z",
+  "road": "Mulberry Drive",
+  "sig": "[[\"Mulberry Drive\"], \"Purfleet\", null]",
+  "src": "/img/maps/purfleet-community-pantry-mulberry-drive-sheltered-housing-christmas-dinner.svg",
+  "town": "Purfleet",
+  "w": 1200
+ },
  "purleigh-crash-henry-barnes-admits-causing-death-dangerous-driving": {
   "none": "no road named",
   "sig": "[[], \"Purleigh\", null]"
