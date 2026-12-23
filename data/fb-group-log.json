@@ -6573,6 +6573,69 @@
    "result": "pending",
    "batch": "23dec-1002-b11",
    "note": "23 Dec 10:02 run, single (Wickford Chat group: its 22 Dec Mark Francois post approved 10:34, nothing pending at 10:36), ref=fbg-wickford-chat-group-9041 #basildon; fact: Basildon Christmas Day bins to Tue 29 Dec, offices 9am to 1pm Christmas Eve with phones to 5pm (xmas-services.json); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798024210549,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-1102-b1",
+   "note": "23 Dec 11:02 run, crosspost written in Maldon juicy Gossip with 6 groups added (groups picked before typing so the patrol photo card attached), ref=fbg-x-essex; composer read The Seax"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798024210549,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1102-b1",
+   "note": "23 Dec 11:02 run, crosspost written in Maldon juicy Gossip with 6 groups added (groups picked before typing so the patrol photo card attached), ref=fbg-x-essex; composer read The Seax"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798024210549,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1102-b1",
+   "note": "23 Dec 11:02 run, crosspost written in Maldon juicy Gossip with 6 groups added (groups picked before typing so the patrol photo card attached), ref=fbg-x-essex; composer read The Seax"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798024210549,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1102-b1",
+   "note": "23 Dec 11:02 run, crosspost written in Maldon juicy Gossip with 6 groups added (groups picked before typing so the patrol photo card attached), ref=fbg-x-essex; composer read The Seax"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798024210549,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1102-b1",
+   "note": "23 Dec 11:02 run, crosspost written in Maldon juicy Gossip with 6 groups added (groups picked before typing so the patrol photo card attached), ref=fbg-x-essex; composer read The Seax"
+  },
+  {
+   "g": "spotted-in-harlow-1919",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798024210549,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1102-b1",
+   "note": "23 Dec 11:02 run, crosspost written in Maldon juicy Gossip with 6 groups added (groups picked before typing so the patrol photo card attached), ref=fbg-x-essex; composer read The Seax"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798024210549,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-1102-b1",
+   "note": "23 Dec 11:02 run, crosspost written in Maldon juicy Gossip with 6 groups added (groups picked before typing so the patrol photo card attached), ref=fbg-x-essex; composer read The Seax"
   }
  ],
  "joins": [
