@@ -4407,8 +4407,8 @@
    "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
    "t": 1797969915571,
    "h": "Wethersfield asylum site could hold up to 1,700 men until 2037, plans show",
-   "result": "pending",
-   "note": "20:02 run, single, picture card shown, ref fbg-united-thurrock-forum; submitted to group admins for approval"
+   "result": "live",
+   "note": "20:02 run, single, picture card shown, ref fbg-united-thurrock-forum; submitted to group admins for approval | 23 Dec 12:21: notification \"An admin approved your post in UNITED THURROCK FORUM\"."
   },
   {
    "g": "frinton-talk",
@@ -6726,6 +6726,33 @@
    "result": "live",
    "batch": "23dec-1102-b4",
    "note": "23 Dec 11:02 run, crosspost written in Wickford Chinwag with 5 groups added (groups picked before typing), second hook with the council's case, ref=fbg-x-essex; patrol photo card; composer read The Seax; each group an hour after its last post; checked 11:34: found in my_posted_content"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798028516763,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "pending",
+   "batch": "23dec-1202-b1",
+   "note": "23 Dec 12:02 run, crosspost written in LOUGHTON ESSEX MUMS AND DADS with 2 groups added (groups picked before typing), Post 12:21:3x; third hook: extension on 18 Dec, up to £300,000, council says helps prevent and detect crime, survey 20% agreed / 50% disagreed (brief facts only); ref=fbg-x-essex; patrol photo card; composer The Seax; fbcheck OK; clock gate (St Osyth 1h after 11:21); legal x3; checked 12:22: Loughton held for admin approval, St Osyth and SWF Chat in my_posted_content"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798028516763,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-1202-b1",
+   "note": "23 Dec 12:02 run, crosspost written in LOUGHTON ESSEX MUMS AND DADS with 2 groups added (groups picked before typing), Post 12:21:3x; third hook: extension on 18 Dec, up to £300,000, council says helps prevent and detect crime, survey 20% agreed / 50% disagreed (brief facts only); ref=fbg-x-essex; patrol photo card; composer The Seax; fbcheck OK; clock gate (St Osyth 1h after 11:21); legal x3; checked 12:22: Loughton held for admin approval, St Osyth and SWF Chat in my_posted_content"
+  },
+  {
+   "g": "south-woodham-ferrers-community-chat",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798028516763,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-1202-b1",
+   "note": "23 Dec 12:02 run, crosspost written in LOUGHTON ESSEX MUMS AND DADS with 2 groups added (groups picked before typing), Post 12:21:3x; third hook: extension on 18 Dec, up to £300,000, council says helps prevent and detect crime, survey 20% agreed / 50% disagreed (brief facts only); ref=fbg-x-essex; patrol photo card; composer The Seax; fbcheck OK; clock gate (St Osyth 1h after 11:21); legal x3; checked 12:22: Loughton held for admin approval, St Osyth and SWF Chat in my_posted_content"
   }
  ],
  "joins": [
