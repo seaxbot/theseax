@@ -126,3 +126,6 @@ The Gmail connector rewrites links into google.com/url redirects when it sends, 
 reader sees that long Google address instead of ours. In htmlBody, write each link as an anchor with clean
 visible text (the story headline, or "theseax.com"), so the reader never sees a Google address. Sign as The Seax
 only, never the owner's name (owner, 4 Dec 2026).
+
+## Story request, 23 Dec 2026 08:33 (owner: "2.")
+- To communications@colchester.gov.uk, cc museums@colchester.gov.uk (thread 1a2a207d2a3e5416): asked for the Colchester Castle "Year of the Normans" 2027 release, pictures with credits, and detail on the new Colchester Tapestry (inspired by the Bayeux Tapestry), the newly opened areas and the Easter installation. The release never reached us; the Gazette ran it about 18 Dec. When the reply comes: build a full feature (owner's choice over a short version), link it to "greater-anglia-1066-free-tickets-school-groups-bayeux-tapestry", and mention the castle and Epping Forest District Museum as Essex partners in the British Museum's Bayeux Around Britain programme. Do not publish a thin version from other outlets meanwhile. Do not chase before 5 Jan.
