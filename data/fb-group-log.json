@@ -6546,6 +6546,15 @@
    "result": "pending",
    "batch": "23dec-1002-b8",
    "note": "23 Dec 10:02 run, single (Braintree district group; its 08:26 street lights post had cleared, my_pending_content empty at 10:27), ref=fbg-what-s-going-on-in-and-aroun-3633; survey figures and the council's case, no asylum or Wethersfield, no question; patrol picture card; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
+  },
+  {
+   "g": "wickford-chinwag-6275",
+   "s": "christmas-services",
+   "t": 1798021951978,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "23dec-1002-b9",
+   "note": "23 Dec 10:02 run, single (Wickford Chinwag: its 22 Dec Wethersfield post now published, nothing pending at 10:29), ref=fbg-wickford-chinwag-6275 #basildon; fact: Barleylands recycling centre 9am to 2.30pm Christmas Eve, closed 25 to 28 Dec (xmas-services.json basildon bins); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
   }
  ],
  "joins": [
