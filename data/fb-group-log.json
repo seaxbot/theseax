@@ -6861,6 +6861,15 @@
    "result": "live",
    "note": "Scheduled 13:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from MALDON (fourth hook: council survey 234 visitors, 20%/50%, extended 18 Dec); composer read The Seax; patrol photo card; legal check x3; fbcheck OK; crosspost notification came late; in Published list at 13:12",
    "batch": "0123-1307-vanguard"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "christmas-services",
+   "t": 1798031417000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 13:02 run 23 Dec; first post in a newly approved group; Christmas guide #thurrock; fact: Linford recycling centre closed Christmas Eve, Christmas Day and Boxing Day, open as usual from Mon 28 Dec (xmas-services.json councils.thurrock offices); ask: save or share with family; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3; seen live at once",
+   "batch": "0123-1310-guide-thurrock"
   }
  ],
  "joins": [
