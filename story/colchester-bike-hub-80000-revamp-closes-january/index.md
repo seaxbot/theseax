@@ -1,8 +1,8 @@
 # Colchester Bike Hub to close in January for £80,000 revamp
 
-**The city centre Bike Hub shuts from Sunday 10 January for about eight weeks. It will gain more secure spaces and wider doors for cargo bikes.**
+**The city centre Bike Hub shuts from 10 January for about eight weeks. It will gain more secure spaces and wider doors for cargo bikes.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Wednesday 23 December 2026, 13:21 (UK time). Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Wednesday 23 December 2026, 13:21 (UK time). Updated: Wednesday 23 December 2026, 13:51. Section: News. Topic: Transport.
 
 ## Key points
 
