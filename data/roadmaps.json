@@ -100,6 +100,10 @@
   "town": "Aveley",
   "w": 1200
  },
+ "basildon-broomfield-southend-hospitals-3000-christmas-gifts-patients": {
+  "none": "no road named",
+  "sig": "[[], \"Basildon\", null]"
+ },
  "basildon-broomfield-southend-hospitals-christmas-elves-children-wards-play-teams": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
@@ -1008,6 +1012,17 @@
  "colchester-b-and-m-st-johns-walk-former-wilko-opening": {
   "none": "St John's Walk not found in the map data",
   "sig": "[[\"St John's Walk\"], \"Colchester\", null]"
+ },
+ "colchester-bike-hub-80000-revamp-closes-january": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-23T13:22:54Z",
+  "road": "Sir Isaac's Walk",
+  "sig": "[[\"Sir Isaac's Walk\"], \"Colchester\", null]",
+  "src": "/img/maps/colchester-bike-hub-80000-revamp-closes-january.svg",
+  "town": "Colchester",
+  "w": 1200
  },
  "colchester-borough-homes-armed-forces-gold-award": {
   "none": "no road named",
