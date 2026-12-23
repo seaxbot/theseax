@@ -63,6 +63,8 @@ Story "aveley-missing-man-daniel-ross-63-love-lane-fields-police-search" (owner 
 
 # TODAY FIRST (owner, 22 Dec 2026 07:20): "ensure site is recency heavy with today's published stories in the main section". The six slots under the lead go to stories published today (UK date) before anything older; tools/publish.py refresh_front enforces it. Do not pin yesterday's stories over today's without the owner asking.
 
+# CHRISTMAS BOX (owner, Wed 23 Dec 2026, 22:32): "extend out the Christmas in Essex box even further as it's Xmas Eve tomorrow". DONE 22:35: data/christmas-box.json now has 24 cards under the Bishop feature (the first 12 unchanged, then last trains on Christmas Eve, the hospital gifts, Purfleet dinner, Waltham Abbey Santa, the rescued bears, hospital staff, the foster carer, Clacton panto, Epping presents, Colchester foodbank, NHS advice, Farleigh tree collection). index.html shows up to 24. Desks do not edit the file.
+
 # CHRISTMAS BOX ONLY (owner, 20 Dec 2026 11:21): the Eric Boswell / Little Donkey story stays in the Christmas in Essex box and off the front and News lists (frontDrop until 1 Jan 2027, and index.html xmasSkipId keeps the box's main feature out of News). Do not put it back.
 
 # FRONT DROP (owner, 19 Dec 2026 00:15): edition.frontDrop [{id, until}] keeps a story off the front. The A12 closure story is off the front until Tue 22 Dec 06:00; do not put it back.
