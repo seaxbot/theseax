@@ -1,3 +1,8 @@
+# OWNER HOLD (Wed 23 Dec 2026, 21:45, updated Thu 24 Dec 00:58): KELLY TURKEYS / KELLYBRONZE. THE OWNER'S SESSION HANDLES THIS SUBJECT. NO DESK TOUCHES IT.
+- No desk writes, publishes, posts or mentions anything on this subject, in any story, round-up, social post or group, unless the owner says so in his own words. Do not use other outlets' reports on it.
+- The owner's session holds the research, the replies and the drafts privately. Nothing about them belongs in this repository, which the public can read.
+- INBOX DESK: Gmail threads 1a2a4f7a6976a737, 1a2a4f7a9f2c270a, 1a2a4f7aaeffdd9b and 1a2a51954d92b268 are the owner's. Do not open, answer, publish or re-handle them; if one has a new reply, say only "reply waiting in an owner thread" in your run summary.
+
 # OWNER STORY WATCH (Wed 23 Dec 2026, 20:54): TILLINGHAM, HAVE THE TWO ASYLUM SEEKERS BEEN MOVED?
 Owner 20:51: "Can you stand the Tillingham asylum seekers left village story up?" and, 20:54, "Yes" to emailing Maldon District Council and PUBLISHING THE UPDATE ONCE THE COUNCIL CONFIRMS. Media enquiry sent 20:54 from news@theseax.com to press.office@maldon.gov.uk (Gmail thread 1a2a4af21f30c33c): have the two people been relocated, when and why, will the property be used again, where is the HMO licence application.
 - The only report so far is the Maldon and Burnham Standard (Newsquest, syndicated to its sister titles): TIP ONLY. Never use its wording, its quotes (including what the council and Sir John Whittingdale told it) or its name.
@@ -21,12 +26,6 @@ Owner: "Kaur is widely reported - ensure you have built out this story and - fro
 - Never copy another outlet's wording, structure or quotes beyond one short quote a source. Never use Newsquest or Reach titles at all.
 - Done 23 Dec 14:52 for the Kaur deportation ruling (21 paragraphs) and the Farage armed security story (18 paragraphs).
 
-# OWNER (Wed 23 Dec 2026, 16:24: Marie Goldman's Facebook post about her return visit, "put live, build out etc"). DONE 16:26: the Royal Mail story (chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses) now leads on what she found ("significant improvements"; she does not say the backlog is cleared), with her picture from the post. It is THIRD in "front", pinned until 21:30. Do not change its headline or cut it back. No further Facebook check is needed for this story today.
-
-# OWNER (Wed 23 Dec 2026, 15:06 and 15:17: "put Farage top ... kaur second and vanguard survey third", then "Actually let's do that now"). DONE 15:18. LEAD = the Farage armed security story (clacton-mp-nigel-farage-state-funded-armed-security-threats), ownerUntil 21:30. FIRST in "front" = the Kiran Kaur deportation ruling; SECOND = the Operation Vanguard survey story; both pinned until 21:30. Do not move the lead or these two before then, and do not change their headlines. The Goldman Royal Mail pin (08:48) ended with this change. Both BBC-led stories were built out at 14:52 on the owner's 14:48 instruction: do not cut them back.
-
-# OWNER (Wed 23 Dec 2026, 08:48): "Put Chelmsford mp post story second". The Marie Goldman Royal Mail story (chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses) is FIRST in "front" (directly under the lead) until 16:00 on Wed 23 Dec: keep it there. It is due an update after 12:30 when she reports back on her visit (a follow-up is set); do not rewrite it before then.
-
 # OWNER SCHEDULE (Wed 23 Dec 2026, 08:17): EMBARGOED OWNER STORY FOR 11:00 ON SAT 26 DEC. EVERY DESK: HANDS OFF.
 - Inbox thread 1a2a1eae392388ce is under embargo until 11:00 GMT on Saturday 26 December 2026. The owner asked for it at 08:17 on 23 Dec and his own session holds the finished story and picture privately and publishes them at 11:00 (desk "owner"). The thread is marked "scheduled" in data/inbox-handled.json.
 - EVERY DESK, before 11:00 on 26 Dec: publish nothing from that email, not a mention, not a social post, not a diary line, and commit none of its details here (embargo rule, owner, 24 Nov). Do not open or re-handle the thread.
@@ -42,8 +41,6 @@ Owner: "remember to link back to our own stories if a new story or development w
   3. when there are two or more, a closing "## More from The Seax" section, one "- [headline](/story/<id>/)" line each, newest first, five at most.
 - AND link the other way: add a short "## Latest" paragraph to each earlier story still in the edition, pointing to the new one. Do not set "updated" on the earlier stories.
 - Running subjects with several Seax stories now: Operation Vanguard; the Wethersfield asylum centre; Chelmsford's Royal Mail backlog; Basildon Council's intervention; the Essex council map (LGR); Broomfield Hospital; the Norwich to Tilbury pylons. Done 23 Dec 08:13 for Vanguard and Wethersfield (five stories cross-linked).
-
-# (Superseded 15:18 by the owner note above.) OWNER (Wed 23 Dec 2026, 07:15): "Put as lead". The Operation Vanguard survey story (operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research) is the LEAD until 16:00 on Wed 23 Dec: do not change the lead, its headline ("Operation Vanguard: Only 1 in 5 feel safer, says council survey", the owner's) or its summary before then. It is The Seax's own reporting from the council's research report and decision report, triple checked and stamped: do not rewrite its figures. The Tendring council offices notice stays relegated (owner, 22 Dec).
 
 # OWNER STORY WATCH (Sun 20 Dec 2026, 20:15): THATCHED HOUSE FIRE, SPORTSMAN LANE, HATFIELD PEVEREL
 Story "hatfield-peverel-thatched-house-fire-sportsman-lane-closed". EVERY RUN until it is over: check Essex County Fire and Rescue Service (website incidents and Facebook) for updates: fire out, damage to the roof, anyone hurt, the cause, road reopened. Add each with its time at the top of the body and keep to what the fire service says.
