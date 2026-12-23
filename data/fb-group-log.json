@@ -5360,6 +5360,42 @@
    "result": "live",
    "batch": "23dec-0602-b1",
    "note": "23 Dec 06:02 run, crosspost from The original City of Southend (7 groups), ref=fbg-x-southend #southend; fact: free parking in Southend council car parks on Christmas Day; flats with communal bins Christmas Day collection moves to Sat 26 Dec (xmas-services.json councils.southend); ask: share with family visiting; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "christmas-services",
+   "t": 1798006146543,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b2",
+   "note": "23 Dec 06:02 run, crosspost from MALDON (4 groups), ref=fbg-x-maldon #maldon; fact: Park Drive, Maldon recycling centre closes 1pm Christmas Eve, closed Christmas Day and Boxing Day, book a slot (xmas-services.json recycling); ask: bookmark for the fortnight; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Burnham-on-Crouch Community UNCENSORED left out (its rule: one post every few days when busy; it had the guide 21 and 22 Dec)"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "christmas-services",
+   "t": 1798006146543,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b2",
+   "note": "23 Dec 06:02 run, crosspost from MALDON (4 groups), ref=fbg-x-maldon #maldon; fact: Park Drive, Maldon recycling centre closes 1pm Christmas Eve, closed Christmas Day and Boxing Day, book a slot (xmas-services.json recycling); ask: bookmark for the fortnight; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Burnham-on-Crouch Community UNCENSORED left out (its rule: one post every few days when busy; it had the guide 21 and 22 Dec)"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "christmas-services",
+   "t": 1798006146543,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b2",
+   "note": "23 Dec 06:02 run, crosspost from MALDON (4 groups), ref=fbg-x-maldon #maldon; fact: Park Drive, Maldon recycling centre closes 1pm Christmas Eve, closed Christmas Day and Boxing Day, book a slot (xmas-services.json recycling); ask: bookmark for the fortnight; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Burnham-on-Crouch Community UNCENSORED left out (its rule: one post every few days when busy; it had the guide 21 and 22 Dec)"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "christmas-services",
+   "t": 1798006146543,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b2",
+   "note": "23 Dec 06:02 run, crosspost from MALDON (4 groups), ref=fbg-x-maldon #maldon; fact: Park Drive, Maldon recycling centre closes 1pm Christmas Eve, closed Christmas Day and Boxing Day, book a slot (xmas-services.json recycling); ask: bookmark for the fortnight; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Burnham-on-Crouch Community UNCENSORED left out (its rule: one post every few days when busy; it had the guide 21 and 22 Dec)"
   }
  ],
  "joins": [
