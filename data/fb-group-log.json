@@ -5564,9 +5564,9 @@
    "s": "christmas-services",
    "t": 1798006990060,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "23dec-0602-b6",
-   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect)"
+   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect); approved by an admin (notification seen 07:03, 23 Dec)"
   },
   {
    "g": "wickford-local",
@@ -5810,6 +5810,69 @@
    "result": "live",
    "batch": "23dec-0602-b12",
    "note": "23 Dec 06:02 run, crosspost from All Things Canvey (2 groups), ref=fbg-x-castle-point #castle-point; fact: Castle Point garden waste three-week pause, restarts week starting 11 Jan; country round keeps normal day (xmas-services.json councils.castle-point.bins); ask: share with neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "christmas-services",
+   "t": 1798009560000,
+   "h": "Christmas services guide",
+   "result": "pending",
+   "batch": "23dec-0702-b1",
+   "note": "23 Dec 07:02 run, crosspost from Loughton Essex Mums and Dads (7 groups), ref=fbg-x-epping-forest #epping-forest; fact: EFDC offices close noon 24 Dec, reopen 9am Mon 4 Jan, emergencies 01992 564000 (xmas-services.json offices); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 6 found in my_posted_content 07:08"
+  },
+  {
+   "g": "ongar-community-group-essex-roup",
+   "s": "christmas-services",
+   "t": 1798009560000,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "23dec-0702-b1",
+   "note": "23 Dec 07:02 run, crosspost from Loughton Essex Mums and Dads (7 groups), ref=fbg-x-epping-forest #epping-forest; fact: EFDC offices close noon 24 Dec, reopen 9am Mon 4 Jan, emergencies 01992 564000 (xmas-services.json offices); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 6 found in my_posted_content 07:08"
+  },
+  {
+   "g": "loughton-life",
+   "s": "christmas-services",
+   "t": 1798009560000,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "23dec-0702-b1",
+   "note": "23 Dec 07:02 run, crosspost from Loughton Essex Mums and Dads (7 groups), ref=fbg-x-epping-forest #epping-forest; fact: EFDC offices close noon 24 Dec, reopen 9am Mon 4 Jan, emergencies 01992 564000 (xmas-services.json offices); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 6 found in my_posted_content 07:08"
+  },
+  {
+   "g": "loughton-mums-dads-everyone",
+   "s": "christmas-services",
+   "t": 1798009560000,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "23dec-0702-b1",
+   "note": "23 Dec 07:02 run, crosspost from Loughton Essex Mums and Dads (7 groups), ref=fbg-x-epping-forest #epping-forest; fact: EFDC offices close noon 24 Dec, reopen 9am Mon 4 Jan, emergencies 01992 564000 (xmas-services.json offices); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 6 found in my_posted_content 07:08"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "christmas-services",
+   "t": 1798009560000,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "23dec-0702-b1",
+   "note": "23 Dec 07:02 run, crosspost from Loughton Essex Mums and Dads (7 groups), ref=fbg-x-epping-forest #epping-forest; fact: EFDC offices close noon 24 Dec, reopen 9am Mon 4 Jan, emergencies 01992 564000 (xmas-services.json offices); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 6 found in my_posted_content 07:08"
+  },
+  {
+   "g": "local-support-north-weald-epping",
+   "s": "christmas-services",
+   "t": 1798009560000,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "23dec-0702-b1",
+   "note": "23 Dec 07:02 run, crosspost from Loughton Essex Mums and Dads (7 groups), ref=fbg-x-epping-forest #epping-forest; fact: EFDC offices close noon 24 Dec, reopen 9am Mon 4 Jan, emergencies 01992 564000 (xmas-services.json offices); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 6 found in my_posted_content 07:08"
+  },
+  {
+   "g": "epping-newbies",
+   "s": "christmas-services",
+   "t": 1798009560000,
+   "h": "Christmas services guide",
+   "result": "live",
+   "batch": "23dec-0702-b1",
+   "note": "23 Dec 07:02 run, crosspost from Loughton Essex Mums and Dads (7 groups), ref=fbg-x-epping-forest #epping-forest; fact: EFDC offices close noon 24 Dec, reopen 9am Mon 4 Jan, emergencies 01992 564000 (xmas-services.json offices); save/pass-on ask; composer The Seax; owner's illustration in preview; fbcheck OK; legal check x3; 6 found in my_posted_content 07:08"
   }
  ],
  "joins": [
