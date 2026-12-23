@@ -5783,6 +5783,15 @@
    "result": "live",
    "batch": "23dec-0602-b10",
    "note": "23 Dec 06:02 run, Essex-wide crosspost from Essex UK Community (4 groups), ref=fbg-x-essex (no #); fact: Christmas Eve last direct trains from Liverpool Street 21.18 Clacton, 21.50 Southend Victoria, 22.02 Colchester; no trains Christmas Day (xmas-services.json trains); ask: worth saving; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Essex Locals Connected left out (sister of Basildon LocalsConnect, which had the guide this run); Now that's what I call an Essex community not found in the picker search"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "christmas-services",
+   "t": 1798007850532,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b11",
+   "note": "23 Dec 06:02 run, single, ref=fbg-brentwood-locals-uk-5482 #brentwood; fact: Brentwood bin changes in the council's route schedules (routes 1 to 11), free text reminders (xmas-services.json councils.brentwood.bins); owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
