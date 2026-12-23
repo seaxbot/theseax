@@ -7140,6 +7140,24 @@
    "result": "live",
    "batch": "1223-1606-vanguard",
    "note": "16:02 run. Crosspost from The original City of Southend 16:06; seen in my_posted_content 16:08; fbcheck OK"
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798042166000,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "live",
+   "batch": "1223-1609-post-national",
+   "note": "16:02 run. OWNER PUSH 23 Dec; national line (5 Jan hearing, Goldman back at the delivery office today, Royal Mail best since 2019); headline re-read 16:07 unchanged; my_pending_content empty; delivery office card; composer The Seax; fbcheck OK; legal check x3; live at once; crossposts ticked: New Leigh on Sea Residents, Southend Benfleet and Rochford"
+  },
+  {
+   "g": "new-leigh-on-sea-residents",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798042170000,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "live",
+   "batch": "1223-1609-post-national",
+   "note": "16:02 run. Crosspost from Leigh-on-Sea 16:09; seen in my_posted_content 16:11; fbcheck OK"
   }
  ],
  "joins": [
