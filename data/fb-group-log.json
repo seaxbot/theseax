@@ -6170,6 +6170,69 @@
    "result": "live",
    "batch": "23dec-0702-b9",
    "note": "23 Dec 07:02 run, crosspost from Chelmsford community hub (9 groups), ref=fbg-x-essex; time-sensitive service notice for 24 Dec night (Chelmsford, Rochford and Epping Forest areas, all covered by ECC part-night lighting); story's street light picture in preview; composer The Seax; fbcheck OK; legal check x3; all 9 in my_posted_content"
+  },
+  {
+   "g": "chelmsford-community-uk-3332",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013130000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b1",
+   "note": "23 Dec 08:02 run, crosspost. first group, ref=fbg-x-chelmsford, Vanguard guards picture card, composer The Seax, fbcheck OK, legal x3, Wednesday business day"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013130000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b1",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013130000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b1",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013130000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b1",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "chelmsford-maldon-wickford-localsconnect-0934",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013130000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b1",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013130000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0802-b1",
+   "note": "23 Dec 08:02 run, crosspost."
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798013130000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0802-b1",
+   "note": "23 Dec 08:02 run, crosspost. not in published or pending at 08:08"
   }
  ],
  "joins": [
