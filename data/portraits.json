@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "high-laver-ongar-injunction-continued-final-hearing-2027"
+  ],
+  "name": "Picture supplied by Epping Forest District Council",
+  "label": "Picture",
+  "wide": "/img/people/high-laver-ongar-injunction-continued-final-hearing-2027-wide.jpg",
+  "og": "/img/people/high-laver-ongar-injunction-continued-final-hearing-2027-og.jpg",
+  "creator": "Epping Forest District Council",
+  "provider": "Epping Forest District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.eppingforestdc.gov.uk/interim-high-court-injunction-granted-and-continued/",
+  "addedBy": "photo desk 23 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "wickford-missing-16-year-old-samira-mizra-police-appeal"
   ],
   "match": "(?!x)x",
