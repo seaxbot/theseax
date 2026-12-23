@@ -6978,6 +6978,15 @@
    "result": "live",
    "note": "Scheduled 14:02 run 23 Dec; Essex-wide days-out group (vetted 14:21: admin Angie, 38 posts a day, one rule: no spam or fake profiles); Christmas guide, no # (Essex-wide), travel angle for a days-out group; fact: Christmas Eve last direct trains from Liverpool Street 22.02 Colchester, 21.50 Southend Victoria, no trains Christmas Day (xmas-services.json trains); ask: worth saving before planning a day out; owner's illustration card; composer The Seax; fbcheck OK; legal check x3; seen live at once",
    "batch": "0123-1423-guide-essex"
+  },
+  {
+   "g": "the-hutton-brentwood-discuss-7770",
+   "s": "christmas-services",
+   "t": 1798036002000,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 14:02 run 23 Dec; Christmas guide #brentwood (first post here today; 22 Dec it had the text reminders fact); fact: 27 Dec to 3 Jan buses replace Greater Anglia trains between Shenfield and Newbury Park, tickets accepted to Stratford and Liverpool Street (xmas-services.json trains); ask: pass on to anyone travelling into London; my_pending_content empty 14:21; owner's illustration card; composer The Seax; fbcheck OK; legal check x3; seen live at once",
+   "batch": "0123-1426-guide-brentwood"
   }
  ],
  "joins": [
