@@ -7957,5 +7957,21 @@
   "licenseUrl": "",
   "source": "press release picture, 23 Dec 2026 (Gmail thread 1a2a2c6a1243b79d)",
   "addedBy": "owner, 23 Dec 2026 14:10 (\"use the pic they gave us\")"
+ },
+ {
+  "ids": [
+   "colchester-castle-year-of-the-normans-2027-colchester-tapestry-new-areas"
+  ],
+  "match": "(?!x)x",
+  "name": "Colchester Castle",
+  "label": "Picture",
+  "wide": "/img/people/colchester-castle-year-of-the-normans-2027-colchester-tapestry-new-areas-wide.jpg",
+  "og": "/img/people/colchester-castle-year-of-the-normans-2027-colchester-tapestry-new-areas-og.jpg",
+  "creator": "Colchester City Council",
+  "provider": "Colchester City Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "picture embedded in the council's Year of the Normans press release, 23 Dec 2026",
+  "addedBy": "editor for the day, 23 Dec 2026 14:35 (council: images welcome to use, credit Colchester City Council)"
  }
 ]
