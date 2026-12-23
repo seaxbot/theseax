@@ -6518,26 +6518,98 @@
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798016730000,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b1",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  Crossposted notification 09:08."
   },
   {
    "g": "chelmsford-crime-watch-8402",
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798016730000,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b1",
-   "note": "23 Dec 09:02 run, crosspost. "
+   "note": "23 Dec 09:02 run, crosspost.  Crossposted notification 09:08."
   },
   {
    "g": "essex-politics-planning-and-news",
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798016730000,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "23dec-0902-b1",
+   "note": "23 Dec 09:02 run, crosspost.  Crossposted notification 09:08."
+  },
+  {
+   "g": "frinton-talk",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017010000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "live",
+   "batch": "23dec-0902-b2",
+   "note": "23 Dec 09:02 run, crosspost. first group, ref=fbg-x-essex, patrol picture card, composer The Seax, fbcheck OK, legal x3"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017010000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b2",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017010000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b2",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017010000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b2",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017010000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b2",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017010000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b2",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017010000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b2",
+   "note": "23 Dec 09:02 run, crosspost. "
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
+   "t": 1798017010000,
+   "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
+   "result": "unconfirmed",
+   "batch": "23dec-0902-b2",
    "note": "23 Dec 09:02 run, crosspost. "
   }
  ],
