@@ -1,8 +1,8 @@
-# Leigh-on-Sea waste site boss gets suspended jail term over 10,000 tonnes
+# Leigh-on-Sea: 10,000 tonnes of waste piled illegally, director sentenced
 
 **John Presland's firm was fined £15,000 after waste was piled four metres high in Progress Road without permits. The landowner paid to clear it.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Wednesday 23 December 2026, 12:10 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Wednesday 23 December 2026, 12:10 (UK time). Updated: Wednesday 23 December 2026, 12:22. Section: News. Topic: Court.
 
 ## Key points
 
