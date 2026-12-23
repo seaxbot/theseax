@@ -7050,6 +7050,33 @@
    "result": "live",
    "batch": "1223-1513-post-national",
    "note": "15:02 run. OWNER PUSH 23 Dec; national line (5 Jan hearing, 'national scandal' attributed to the committee chair, Royal Mail's best since 2019); headline re-read 15:03 unchanged; delivery office card; composer The Seax; fbcheck OK; legal check x3; live at once; 62 minutes after its Vanguard post"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "colchester-castle-year-of-the-normans-2027-colchester-tapestry-new-areas",
+   "t": 1798039026849,
+   "h": "Colchester Castle plans new tapestry and unseen rooms for Year of the Normans",
+   "result": "live",
+   "batch": "1223-1516-colchester-castle",
+   "note": "15:02 run. New story (weight 6, Heritage, 14:30); council's castle photo card; composer The Seax; fbcheck OK; legal check x3; live at once; crossposts ticked: mersea locals, Dovercourt/Harwich/Clacton/Colchester No Rules"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "colchester-castle-year-of-the-normans-2027-colchester-tapestry-new-areas",
+   "t": 1798039026883,
+   "h": "Colchester Castle plans new tapestry and unseen rooms for Year of the Normans",
+   "result": "live",
+   "batch": "1223-1516-colchester-castle",
+   "note": "15:02 run. Crosspost from Tiptree Network 15:16 (notification 'crossposted to mersea locals'); fbcheck OK"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "colchester-castle-year-of-the-normans-2027-colchester-tapestry-new-areas",
+   "t": 1798039026925,
+   "h": "Colchester Castle plans new tapestry and unseen rooms for Year of the Normans",
+   "result": "unconfirmed",
+   "batch": "1223-1516-colchester-castle",
+   "note": "15:02 run. Crosspost from Tiptree Network 15:16; no crosspost notification yet at 15:17"
   }
  ],
  "joins": [
