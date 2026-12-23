@@ -2,7 +2,7 @@
 
 **Half of the town centre visitors asked said the patrols had not made them feel safer. The report that extended them leaves that out.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Wednesday 23 December 2026, 07:33 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Wednesday 23 December 2026, 07:33 (UK time). Updated: Wednesday 23 December 2026, 07:35. Section: News. Topic: Council.
 
 ## Key points
 
@@ -75,7 +75,7 @@ In the first two months the guards worked 2,625.5 patrol hours and recorded 552 
 
 The council set up Vanguard in September over fear of crime linked to people from Wethersfield gathering in the centres. The report repeats the police view that there is no evidence of any measurable rise in crime caused by people living there.
 
-It also promises a direct way for people to complain about Vanguard, and says future surveys will check whether the patrols make any groups feel less safe.
+It also promises a direct way for people to complain about Vanguard. Future survey work will consider checking that the patrols are not making any groups feel less safe, it says.
 
 ## The limits of the survey
 
@@ -85,7 +85,7 @@ There was also no survey before the patrols began, so the research cannot show w
 
 ## What happens next
 
-The extension runs for six months from 21 December, with a break clause after three. The contract went directly to the security firm My Local Bobby without a tender. The decision was made exempt from call-in, the process that lets councillors pause and review a decision, with the agreement of the scrutiny committee's chairman.
+The report says the modified service starts on 21 December and runs for six months, with a break clause after three. The contract was awarded directly to the security firm My Local Bobby, under a waiver of the council's procurement rules. The decision was made exempt from call-in, the process that lets councillors pause and review a decision, with the agreement of the scrutiny committee's chairman.
 
 The council says the money comes from a reserve fund and will not add to council tax.
 
