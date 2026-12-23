@@ -2261,6 +2261,17 @@
   "none": "no road called Keep The Broadway near Leigh-on-Sea",
   "sig": "[[\"Leigh Broadway\", \"Sea's Broadway\", \"Keep The Broadway\"], \"Leigh-on-Sea\", null]"
  },
+ "leigh-on-sea-progress-road-illegal-waste-site-john-presland-suspended-sentence": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-23T12:11:08Z",
+  "road": "Progress Road",
+  "sig": "[[\"Progress Road\"], \"Leigh-on-Sea\", null]",
+  "src": "/img/maps/leigh-on-sea-progress-road-illegal-waste-site-john-presland-suspended-sentence.svg",
+  "town": "Leigh-on-Sea",
+  "w": 1200
+ },
  "leigh-ward-by-election-result-greens-hold-simon-gittus": {
   "none": "no road named",
   "sig": "[[], \"Leigh-on-Sea\", null]"
