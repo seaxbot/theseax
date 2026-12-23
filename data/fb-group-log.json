@@ -7005,6 +7005,15 @@
    "result": "pending",
    "note": "Scheduled 14:02 run 23 Dec; OWNER PUSH 23 Dec three stories; crosspost batch from What's going on in and around Gosfield and Halstead; Royal Mail national line (5 Jan MPs first; 'a postman told The Seax' backlog not cleared; MP due back today; Royal Mail says first class best since 2019); headline re-read 14:19, unchanged; both groups' Vanguard posts approved this afternoon and my_pending_content empty at 14:27; delivery office card; composer The Seax; fbcheck OK; legal check x3; both 'submitted to group admins for approval', seen in my_pending_content",
    "batch": "0123-1429-post-national"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "southend-113-noise-abatement-notices-five-years-thousands-of-complaints",
+   "t": 1798038434389,
+   "h": "Southend: 113 noise notices in five years, but thousands of complaints",
+   "result": "live",
+   "batch": "1223-1513-southend-noise",
+   "note": "15:02 run. Single (composer showed no Add groups option); map card; composer The Seax; fbcheck OK; legal check x3; live at once"
   }
  ],
  "joins": [
