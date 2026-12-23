@@ -1,8 +1,8 @@
 # Operation Vanguard: Only 1 in 5 feel safer, says council survey
 
-**Half of the town centre visitors asked said the patrols had not made them feel safer. The report that extended them leaves that out.**
+**Half of the town centre visitors asked said the patrols had not made them feel safer.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Wednesday 23 December 2026, 07:33 (UK time). Updated: Wednesday 23 December 2026, 07:35. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Wednesday 23 December 2026, 07:33 (UK time). Updated: Wednesday 23 December 2026, 07:39. Section: News. Topic: Council.
 
 ## Key points
 
