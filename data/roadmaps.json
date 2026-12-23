@@ -959,6 +959,10 @@
   "town": "Clacton",
   "w": 1200
  },
+ "clacton-mp-nigel-farage-state-funded-armed-security-threats": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton\", null]"
+ },
  "clacton-nhs-essex-health-checks-flu-jabs-research-event-30-november": {
   "after": 0,
   "h": 750,
