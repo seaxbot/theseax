@@ -50,7 +50,7 @@ SOUTHEND-ON-SEA CITY COUNCIL: NOT ON THE MEDIA LIST (found 23 Dec 2026, owner: "
 sending me stuff? Email them And chase"). It was wrongly listed above as already sending. What we get is the PUBLIC
 newsletter from news@updates.southend.gov.uk (signed up 12 Nov): a round-up on Fridays, a planning list on Saturdays
 and a monthly "Our Southend", so releases reach us up to a week late. Our 4 Dec request to media@southend.gov.uk got
-only the automatic reply. CHASER SENT 23 Dec 15:04 as a reply in that thread (1a241bf7c7d26d18). The inbox desk
+only the automatic reply. CHASER SENT 23 Dec 15:02 as a reply in that thread (1a241bf7c7d26d18). The inbox desk
 watches for an answer; the editor session checks on Wed 30 Dec and sends ONE more chaser then if there is still
 nothing (the owner asked for the chase). Until they add us, the newsroom reads https://www.southend.gov.uk/news once a
 day (owner rule, ops/newsroom.md).
