@@ -100,8 +100,8 @@
   {
    "id": "essex-last-trains-christmas-eve-2026-greater-anglia-c2c-elizabeth-line",
    "kicker": "Christmas Eve",
-   "image": "/img/topics/greateranglia.jpg",
-   "alt": "A train in blue Anglia livery at a station platform",
+   "image": "/img/topics/c2c.jpg",
+   "alt": "A c2c train near Ripple Lane, Barking",
    "headline": "Essex trains: when the last ones run on Christmas Eve"
   },
   {
@@ -197,9 +197,9 @@
    "from": "2026-12-24T06:00:00Z",
    "id": "essex-last-trains-christmas-eve-2026-greater-anglia-c2c-elizabeth-line",
    "kicker": "Christmas Eve",
-   "image": "/img/topics/greateranglia.jpg",
-   "alt": "A train in blue Anglia livery at a station platform",
-   "dek": "Many final services leave before 10pm tonight, and no trains run at all on Christmas Day.",
+   "image": "/img/topics/c2c.jpg",
+   "alt": "A c2c train near Ripple Lane, Barking",
+   "dek": "Most last trains from London leave by about 10pm tonight. The Elizabeth line runs past midnight, and nothing runs on Christmas Day.",
    "cta": "Check your last train",
    "headline": "Essex trains: when the last ones run on Christmas Eve"
   },
