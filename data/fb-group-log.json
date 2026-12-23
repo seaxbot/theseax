@@ -6645,6 +6645,33 @@
    "result": "live",
    "batch": "23dec-1102-b2",
    "note": "23 Dec 11:02 run, single, Chelmsford line with CM3 and 'a postman at the depot told The Seax'; delivery office picture card; headline re-read 11:05 unchanged; composer read The Seax; live in group feed"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798024861604,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "live",
+   "batch": "23dec-1102-b3",
+   "note": "23 Dec 11:02 run, crosspost written in Spotted: St. Osyth with 2 groups added, national 5 Jan line, ref=fbg-x-tendring; delivery office card; headline unchanged; composer read The Seax; each group at least an hour after its Christmas guide"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798024861604,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "unconfirmed",
+   "batch": "23dec-1102-b3",
+   "note": "23 Dec 11:02 run, crosspost written in Spotted: St. Osyth with 2 groups added, national 5 Jan line, ref=fbg-x-tendring; delivery office card; headline unchanged; composer read The Seax; each group at least an hour after its Christmas guide"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798024861604,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "unconfirmed",
+   "batch": "23dec-1102-b3",
+   "note": "23 Dec 11:02 run, crosspost written in Spotted: St. Osyth with 2 groups added, national 5 Jan line, ref=fbg-x-tendring; delivery office card; headline unchanged; composer read The Seax; each group at least an hour after its Christmas guide"
   }
  ],
  "joins": [
