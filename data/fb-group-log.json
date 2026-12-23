@@ -4439,8 +4439,8 @@
    "s": "essex-hotspot-patrols-81-arrests-knife-crime-falls",
    "t": 1797972060000,
    "h": "Essex hotspot patrols lead to 81 arrests as knife crime falls",
-   "result": "pending",
-   "note": "owner session 22 Dec 20:41, single with the story's picture card, Basildon hook, ref fbg-crime-watch-pitsea-bas-laindon; composer read The Seax; legal check x3; first post in a group joined tonight; submitted for admin approval (my_pending_content 1)"
+   "result": "live",
+   "note": "owner session 22 Dec 20:41, single with the story's picture card, Basildon hook, ref fbg-crime-watch-pitsea-bas-laindon; composer read The Seax; legal check x3; first post in a group joined tonight; submitted for admin approval (my_pending_content 1) | 23 Dec 16:02 run: notification \"An admin approved your post in Crime Watch Pitsea Bas Laindon\" (about 15:28): live."
   },
   {
    "g": "bard-finch-wethersfield-community",
@@ -7158,6 +7158,15 @@
    "result": "live",
    "batch": "1223-1609-post-national",
    "note": "16:02 run. Crosspost from Leigh-on-Sea 16:09; seen in my_posted_content 16:11; fbcheck OK"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
+   "t": 1798042172000,
+   "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
+   "result": "live",
+   "batch": "1223-1609-post-national",
+   "note": "16:02 run. Crosspost from Leigh-on-Sea 16:09; crosspost notification and my_posted_content seen 16:12 (about 3 minutes late); fbcheck OK"
   }
  ],
  "joins": [
