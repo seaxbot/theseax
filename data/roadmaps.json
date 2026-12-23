@@ -536,6 +536,10 @@
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
  },
+ "chelmer-village-dukes-lane-seven-homes-homeless-approved-parish-council-objected": {
+  "none": "no town to search near",
+  "sig": "[[\"Dukes Way\"], null, null]"
+ },
  "chelmsford-a414-three-mile-hill-roundabout-serious-collision-road-closed": {
   "none": "roads called Margaretting Road far apart near Chelmsford: not sure which",
   "sig": "[[\"Margaretting Road\"], \"Chelmsford\", null]"
@@ -3375,6 +3379,10 @@
  "west-mersea-gp-worries-300-homes-local-plan": {
   "none": "no road named",
   "sig": "[[], \"West Mersea\", null]"
+ },
+ "westcliff-doris-jones-home-care-rated-outstanding-cqc-december-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Westcliff\", null]"
  },
  "westcliff-samuel-beckman-charged-criminal-damage-southend-video": {
   "none": "no road named",
