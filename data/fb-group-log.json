@@ -5504,6 +5504,60 @@
    "result": "live",
    "batch": "23dec-0602-b4",
    "note": "23 Dec 06:02 run, crosspost from Spotted in Colchester (4 groups), ref=fbg-x-essex; time-sensitive service notice for Christmas Eve (story 22 Dec, flagged by the 22 Dec 23:08 note as the most time-sensitive story for 23 Dec morning runs); hook: ECC lights stay on all night Christmas Eve and NYE, normally most off 1am to 5am (story facts); street light picture card; composer The Seax; fbcheck OK; legal check x3. Left out: Official Spotted in Clacton and Colchester Community Page (Seax posts pending), Hutton Brentwood (one a week) and Ongar (perWeek 1), both had the guide 22 Dec"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "christmas-services",
+   "t": 1798006767213,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b5",
+   "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford)"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "christmas-services",
+   "t": 1798006767213,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b5",
+   "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford)"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "christmas-services",
+   "t": 1798006767213,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "23dec-0602-b5",
+   "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford)"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "christmas-services",
+   "t": 1798006767213,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b5",
+   "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford)"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "christmas-services",
+   "t": 1798006767213,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b5",
+   "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford)"
+  },
+  {
+   "g": "east-tilbury-linford-parents-3047",
+   "s": "christmas-services",
+   "t": 1798006767213,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b5",
+   "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford)"
   }
  ],
  "joins": [
