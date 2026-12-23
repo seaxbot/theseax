@@ -227,7 +227,7 @@
    "status": "on",
    "perWeek": 4,
    "approval": "instant",
-   "note": "2 Dec 2026: skipped, shows Pending admin approval (1 Seax post). Vetted 23 Nov 2026: no group rules or Group by banner shown; first Seax post went live at once."
+   "note": "2 Dec 2026: skipped, shows Pending admin approval (1 Seax post). Vetted 23 Nov 2026: no group rules or Group by banner shown; first Seax post went live at once. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending; skip until it clears."
   },
   {
    "id": "361117071553387",
@@ -551,7 +551,7 @@
    ],
    "status": "on",
    "perWeek": 2,
-   "note": "Vetted 2 Dec 2026: no Group by, no rules; About 'for the villagers by the villager' (village noticeboard). Skipped for Vanguard (a Colchester town centre story fits poorly); fine for Layer de la Haye or county-wide public-service items."
+   "note": "Vetted 2 Dec 2026: no Group by, no rules; About 'for the villagers by the villager' (village noticeboard). Skipped for Vanguard (a Colchester town centre story fits poorly); fine for Layer de la Haye or county-wide public-service items. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending; skip until it clears."
   },
   {
    "id": "401840213879172",
@@ -1232,7 +1232,7 @@
    ],
    "status": "caution",
    "perWeek": 1,
-   "note": "2 Dec 2026 11:48: skipped in the trial, shows Pending admin approval (5 Seax posts) and 'Your review is still pending'. Strict rules: no business ads, some profiles declined automatically."
+   "note": "2 Dec 2026 11:48: skipped in the trial, shows Pending admin approval (5 Seax posts) and 'Your review is still pending'. Strict rules: no business ads, some profiles declined automatically. 23 Dec 15:0x-15:29 live check: my_pending_content shows 5 pending + review pending; skip until it clears."
   },
   {
    "id": "1611232452714761",
@@ -1270,7 +1270,7 @@
    ],
    "status": "on",
    "perWeek": 4,
-   "note": "2 Dec 2026: skipped, shows Pending admin approval (1 Seax post). Vetted 24 Nov 2026: no rules listed, very busy (227 posts a day). First Seax post (house prices) held for admin approval.",
+   "note": "2 Dec 2026: skipped, shows Pending admin approval (1 Seax post). Vetted 24 Nov 2026: no rules listed, very busy (227 posts a day). First Seax post (house prices) held for admin approval. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending (A414 crash, arrested: held-category, owner to decide); skip until it clears.",
    "approval": "admin approval"
   },
   {
@@ -2906,7 +2906,7 @@
    "status": "on",
    "perWeek": 1,
    "joined": "2026-11-21",
-   "note": "3 Dec 2026 08:53: skipped in the trial, shows Pending admin approval (1 Seax post). Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages. Vetted 27 Nov 2026: About allows business adverts and links (3 business posts a day), selling Sundays only. First Seax post (GP push) live at once."
+   "note": "3 Dec 2026 08:53: skipped in the trial, shows Pending admin approval (1 Seax post). Auto-joined in the 21 Nov 2026 bulk join. Not yet vetted: before the first post, check the Group by banner (never Essex Live) and the rules; set off or caution if they ban links, news or Pages. Vetted 27 Nov 2026: About allows business adverts and links (3 business posts a day), selling Sundays only. First Seax post (GP push) live at once. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending (New Forest crash arrests: held-category, owner to decide); skip until it clears."
   },
   {
    "id": "330834718889459",
@@ -3578,7 +3578,7 @@
    "status": "on",
    "perWeek": 1,
    "joined": "2026-11-22",
-   "note": "2 Dec 2026: skipped, shows Pending admin approval (1 Seax post). Vetted 27 Nov 2026: no Group by banner; rules: no spam, no repeat posts, one advert post a day, be kind. 110 posts a day. First Seax post 27 Nov held for admin approval.",
+   "note": "2 Dec 2026: skipped, shows Pending admin approval (1 Seax post). Vetted 27 Nov 2026: no Group by banner; rules: no spam, no repeat posts, one advert post a day, be kind. 110 posts a day. First Seax post 27 Nov held for admin approval. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending; skip until it clears.",
    "approval": "admin approval"
   },
   {
@@ -3762,7 +3762,7 @@
    "perWeek": 3,
    "approval": "admin approval",
    "owner": "Braintree Essex Community",
-   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: for residents or anyone with an interest in Braintree and the surrounding area; chat about what is going on; share and discuss local news and views; support local businesses. No written rules seen. First Seax post (Princess of Wales at Hyde Hall) held for approval 22:59."
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: for residents or anyone with an interest in Braintree and the surrounding area; chat about what is going on; share and discuss local news and views; support local businesses. No written rules seen. First Seax post (Princess of Wales at Hyde Hall) held for approval 22:59. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending; skip until it clears."
   },
   {
    "id": "essexcoronavirusactionsupport",
@@ -3777,7 +3777,7 @@
    "perWeek": 2,
    "approval": "admin approval",
    "owner": "Essex Is United",
-   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run); the Essex Is United group the owner asked about on 5 Dec. Already joined (the Page is a member). About: sister group to the Essex Is United page, a professionally moderated safe space; private, do not screenshot or reshare. No written rules seen. At 22:57 on 9 Dec it already showed a Seax post Pending (Southchurch Library), so skip until it clears."
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run); the Essex Is United group the owner asked about on 5 Dec. Already joined (the Page is a member). About: sister group to the Essex Is United page, a professionally moderated safe space; private, do not screenshot or reshare. No written rules seen. At 22:57 on 9 Dec it already showed a Seax post Pending (Southchurch Library), so skip until it clears. 23 Dec 15:0x-15:29 live check: my_pending_content shows 2 Seax posts pending; skip until it clears."
   },
   {
    "id": "340561089478907",
@@ -3883,7 +3883,7 @@
    "status": "caution",
    "perWeek": 2,
    "approval": "admin approval",
-   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: local information and support for Colchester communities. Rules: be kind, no hate, no self-promotion/spam/irrelevant links, privacy. A welcome card shows on first visit (closed, not acted on). First Seax post (Princess of Wales at Hyde Hall) held for approval 23:14."
+   "note": "added for 250-a-day rule (9 Dec 2026, 22:41 run). Already joined. About: local information and support for Colchester communities. Rules: be kind, no hate, no self-promotion/spam/irrelevant links, privacy. A welcome card shows on first visit (closed, not acted on). First Seax post (Princess of Wales at Hyde Hall) held for approval 23:14. 23 Dec 15:0x-15:29 live check: my_pending_content shows 2 pending; skip until it clears."
   },
   {
    "id": "eppingforestforum",
@@ -4142,7 +4142,7 @@
    ],
    "status": "caution",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). About: South Ockendon News, report anything going on in and around South Ockendon to keep others aware; about 9 posts a day; no Group by banner, not Essex Live. Rules: no hate speech or bullying, be kind. Ockendon or Thurrock stories. 22 Dec 09:05: shows 1 Seax post pending (participant review, the unemployment benefits post): skip until it clears."
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). About: South Ockendon News, report anything going on in and around South Ockendon to keep others aware; about 9 posts a day; no Group by banner, not Essex Live. Rules: no hate speech or bullying, be kind. Ockendon or Thurrock stories. 22 Dec 09:05: shows 1 Seax post pending (participant review, the unemployment benefits post): skip until it clears. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending + review pending; skip until it clears."
   },
   {
    "id": "883942794981327",
@@ -4310,7 +4310,7 @@
    ],
    "status": "caution",
    "perWeek": 1,
-   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created September 2025, admin Simon, no Group by banner, not Essex Live, about 534 posts a month. About: a no-censorship page for Wivenhoe residents, businesses serving Wivenhoe and anyone else; business posts once a week. Rules: be kind, no hate. Colchester borough stories, at most one Seax post a week. Vetted the same run and NOT added: Wivenhoe Community Notice Board (20.7k; advertising only for Wivenhoe-based people and groups, one a month, all posts approved)."
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created September 2025, admin Simon, no Group by banner, not Essex Live, about 534 posts a month. About: a no-censorship page for Wivenhoe residents, businesses serving Wivenhoe and anyone else; business posts once a week. Rules: be kind, no hate. Colchester borough stories, at most one Seax post a week. Vetted the same run and NOT added: Wivenhoe Community Notice Board (20.7k; advertising only for Wivenhoe-based people and groups, one a month, all posts approved). 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending (Colchester energy crosspost 14:14); skip until it clears."
   },
   {
    "id": "584185991377337",
@@ -5230,7 +5230,7 @@
     "chelmsford"
    ],
    "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Rules: respect admins, no bullying, one advertising post per person per day, 'Feel free to share local news and events as often as you like'."
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Rules: respect admins, no bullying, one advertising post per person per day, 'Feel free to share local news and events as often as you like'. 23 Dec 15:0x-15:29 live check: my_pending_content shows 2 pending + review pending; skip until it clears."
   },
   {
    "id": "1408355226046376",
@@ -5445,7 +5445,7 @@
     "colchester"
    ],
    "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Small notice board for events, offers, jobs, public notices. Not the 15.5k Colchester Community Notice Board."
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Small notice board for events, offers, jobs, public notices. Not the 15.5k Colchester Community Notice Board. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending; skip until it clears."
   },
   {
    "id": "1965605587097788",
@@ -6471,7 +6471,7 @@
     "holland-on-sea"
    ],
    "status": "caution",
-   "note": "Found already joined, 16 Dec 2026 23:10. About says it is for advertising events and services in Clacton: read rules before the first post. | VETTED 17 Dec 2026 08:41 run: rules allow advertising businesses, services and events (no flooding, no party-political attacks); admin Gary; first Seax post (Christmas services) approved within minutes.",
+   "note": "Found already joined, 16 Dec 2026 23:10. About says it is for advertising events and services in Clacton: read rules before the first post. | VETTED 17 Dec 2026 08:41 run: rules allow advertising businesses, services and events (no flooding, no party-political attacks); admin Gary; first Seax post (Christmas services) approved within minutes. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending; skip until it clears.",
    "joined": "2026-12-16"
   },
   {
@@ -6550,7 +6550,7 @@
    ],
    "status": "caution",
    "perWeek": 3,
-   "note": "added for 250-a-day rule (17 Dec 2026, 12:41 run). Already joined (groups/joins; was a join request on 9 Dec, now Joined). Created 19 Nov 2013, admins Sian and Fiona, moderator Heather, no Group by banner, not Essex Live; about 243 posts a month. About: 'the original Thurrock Essex group where we share news, events and history'. One rule: Facebook's standard 'No promotions or spam' (self-promotion, spam and irrelevant links). Thurrock stories only, relevant and useful, no hype."
+   "note": "added for 250-a-day rule (17 Dec 2026, 12:41 run). Already joined (groups/joins; was a join request on 9 Dec, now Joined). Created 19 Nov 2013, admins Sian and Fiona, moderator Heather, no Group by banner, not Essex Live; about 243 posts a month. About: 'the original Thurrock Essex group where we share news, events and history'. One rule: Facebook's standard 'No promotions or spam' (self-promotion, spam and irrelevant links). Thurrock stories only, relevant and useful, no hype. 23 Dec 15:0x-15:29 live check: my_pending_content shows 2 pending; skip until it clears."
   },
   {
    "id": "southwoodhamferrerscommunitychat",
@@ -7398,7 +7398,7 @@
    ],
    "status": "caution",
    "perWeek": 1,
-   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2011, admins Don and Joe, no About text or rules shown, quiet (about 4 posts a month). Brentwood stories only, sparingly."
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created 2011, admins Don and Joe, no About text or rules shown, quiet (about 4 posts a month). Brentwood stories only, sparingly. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending + review pending; skip until it clears."
   },
   {
    "id": "378820092460002",
@@ -7641,7 +7641,7 @@
    ],
    "status": "caution",
    "perWeek": 1,
-   "note": "Vetted 17 Dec 2026 (21:41 run): already joined; c2c rail customers in Essex and beyond, admins Jenna and 3 others, about 518 posts a month; no written rules seen. Shows Pending admin approval: 1 post (not in the log), so skipped. Only c2c rail stories fit: the Christmas services guide (Essex-wide, no #) with the c2c fact from data/xmas-services.json (Fenchurch Street via West Ham all period; no trains London to Grays via Rainham 27 to 29 Dec) once the pending post clears."
+   "note": "Vetted 17 Dec 2026 (21:41 run): already joined; c2c rail customers in Essex and beyond, admins Jenna and 3 others, about 518 posts a month; no written rules seen. Shows Pending admin approval: 1 post (not in the log), so skipped. Only c2c rail stories fit: the Christmas services guide (Essex-wide, no #) with the c2c fact from data/xmas-services.json (Fenchurch Street via West Ham all period; no trains London to Grays via Rainham 27 to 29 Dec) once the pending post clears. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 Seax post pending + review pending; skip until it clears."
   },
   {
    "id": "1648372618741585",
@@ -7779,7 +7779,7 @@
     "epping forest"
    ],
    "status": "caution",
-   "note": "Joined 22 Dec 2026, 20:28 to 20:39 (owner session), instant. No written rules or About text; busy (39 posts a day), many local business posts. Chigwell, Abridge and Epping Forest district stories, and Essex-wide stories.",
+   "note": "Joined 22 Dec 2026, 20:28 to 20:39 (owner session), instant. No written rules or About text; busy (39 posts a day), many local business posts. Chigwell, Abridge and Epping Forest district stories, and Essex-wide stories. 23 Dec 15:0x-15:29 live check: my_pending_content shows 1 pending + review pending; skip until it clears.",
    "perWeek": 2,
    "approval": "unknown"
   },
