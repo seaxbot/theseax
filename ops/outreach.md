@@ -43,8 +43,17 @@ Theatre; and, replying to the 22 Dec chaser the same morning: ESNEFT (added), Es
 Networks ("will keep you in mind for anything Essex").
 
 ALREADY SENDING us releases or newsletters without a reply (not chased): Basildon, Castle Point, Colchester, Chelmsford,
-Tendring, Epping Forest, Southend, Thurrock and Brentwood councils, Essex County Fire and Rescue, PFCC, Essex Cricket,
+Tendring, Epping Forest, Thurrock and Brentwood councils, Essex County Fire and Rescue, PFCC, Essex Cricket,
 Farleigh Hospice, Havens Hospices, Stansted Airport, NHS Essex ICB, Affinity Water, First Bus, MCA, most Essex MPs.
+
+SOUTHEND-ON-SEA CITY COUNCIL: NOT ON THE MEDIA LIST (found 23 Dec 2026, owner: "Work out why Southend city council not
+sending me stuff? Email them And chase"). It was wrongly listed above as already sending. What we get is the PUBLIC
+newsletter from news@updates.southend.gov.uk (signed up 12 Nov): a round-up on Fridays, a planning list on Saturdays
+and a monthly "Our Southend", so releases reach us up to a week late. Our 4 Dec request to media@southend.gov.uk got
+only the automatic reply. CHASER SENT 23 Dec 15:04 as a reply in that thread (1a241bf7c7d26d18). The inbox desk
+watches for an answer; the editor session checks on Wed 30 Dec and sends ONE more chaser then if there is still
+nothing (the owner asked for the chase). Until they add us, the newsroom reads https://www.southend.gov.uk/news once a
+day (owner rule, ops/newsroom.md).
 
 FOLLOW-UP SENT 22 Dec (31, each as a reply in the original thread): University of Essex (comms@, with the Clacton
 sunfish story), Anglia Ruskin, c2c, Greater Anglia, Network Rail Anglia, East of England Ambulance, Princess Alexandra
