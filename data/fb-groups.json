@@ -737,7 +737,8 @@
    ],
    "status": "on",
    "perWeek": 2,
-   "approval": "admin approval"
+   "approval": "admin approval",
+   "note": "23 Dec 16:05 live check: my_pending_content shows 1 pending (Page launch post); skip until it clears."
   },
   {
    "id": "1632782690572648",
@@ -1043,7 +1044,8 @@
    ],
    "status": "on",
    "perWeek": 3,
-   "approval": "admin approval"
+   "approval": "admin approval",
+   "note": "23 Dec 16:05 live check: my_pending_content shows 2 pending (shown on About); skip until it clears."
   },
   {
    "id": "1725656447726209",
@@ -1063,7 +1065,8 @@
    ],
    "status": "on",
    "perWeek": 2,
-   "approval": "instant"
+   "approval": "instant",
+   "note": "23 Dec 16:05 live check: my_pending_content shows 1 pending (Purleigh crash); skip until it clears."
   },
   {
    "id": "1792412990992701",
@@ -4057,7 +4060,7 @@
    ],
    "status": "caution",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2021, admin Roderick, about 21 posts a day, no Group by banner, not Essex Live. About: for everyone living in the Takeley and Canfield area. One rule: use common sense, keep it friendly. Takeley, Stansted or Uttlesford stories only."
+   "note": "added for 250-a-day rule (15 Dec 2026, 12:41 run). Already joined (groups/joins). Created 2021, admin Roderick, about 21 posts a day, no Group by banner, not Essex Live. About: for everyone living in the Takeley and Canfield area. One rule: use common sense, keep it friendly. Takeley, Stansted or Uttlesford stories only. 23 Dec 16:05 live check: my_pending_content shows 1 pending (claimant count) + review pending; skip until it clears."
   },
   {
    "id": "3968226903251782",
@@ -4383,7 +4386,7 @@
    ],
    "status": "caution",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created November 2022, admins Julie and Claire, no Group by banner, not Essex Live, about 62 posts a month; no About text or written rules shown. Maldon district stories."
+   "note": "added for 250-a-day rule (15 Dec 2026, 13:41 run). Already joined (groups/joins). Created November 2022, admins Julie and Claire, no Group by banner, not Essex Live, about 62 posts a month; no About text or written rules shown. Maldon district stories. 23 Dec 16:05 live check: my_pending_content shows 2 pending (Wethersfield); skip until it clears."
   },
   {
    "id": "2228292354652712",
@@ -5403,7 +5406,7 @@
     "shoebury"
    ],
    "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. For events, offers, jobs, public notices; rules: keep it civil, keep it local and relevant (local matters or a wider story's local relevance), a rule on how business posts get approved."
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. For events, offers, jobs, public notices; rules: keep it civil, keep it local and relevant (local matters or a wider story's local relevance), a rule on how business posts get approved. 23 Dec 16:05 live check: my_pending_content shows 1 pending (Southend United Fossetts); skip until it clears."
   },
   {
    "id": "1242373349811628",
@@ -6963,7 +6966,7 @@
    ],
    "status": "caution",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2020, admin Raymonde, not Essex Live. About: for anyone in and around Basildon to post and chat. Rules: Facebook standard no promotions or spam (irrelevant links), be kind, privacy, no hate."
+   "note": "added for 250-a-day rule (17 Dec 2026, 13:41 run). Already joined. Created 2020, admin Raymonde, not Essex Live. About: for anyone in and around Basildon to post and chat. Rules: Facebook standard no promotions or spam (irrelevant links), be kind, privacy, no hate. 23 Dec 16:05 live check: my_pending_content shows 1 pending (Christmas guide) + review pending; skip until it clears."
   },
   {
    "id": "essextrafficandtravel",
@@ -7364,7 +7367,7 @@
    ],
    "status": "caution",
    "perWeek": 3,
-   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created July 2024, admin Colin, no Group by banner, not Essex Live; about 311 posts a month; no About text or written rules. Billericay and Basildon borough stories. First Seax post (Christmas services) submitted for admin approval. Approved within minutes (notification 21:09).",
+   "note": "added for 250-a-day rule (17 Dec 2026, 20:41 run). Already joined (groups/joins). Created July 2024, admin Colin, no Group by banner, not Essex Live; about 311 posts a month; no About text or written rules. Billericay and Basildon borough stories. First Seax post (Christmas services) submitted for admin approval. Approved within minutes (notification 21:09). 23 Dec 16:05 live check: my_pending_content shows 1 pending (Basildon street lights); skip until it clears.",
    "approval": "admin approval"
   },
   {
@@ -7594,7 +7597,7 @@
    ],
    "status": "caution",
    "perWeek": 2,
-   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2023, About: Local News and Information from across Epping Forest District; admins include Cllr Holly Whitbread and 7 others; about 210 posts a month. At 21:51 on 17 Dec it showed Pending admin approval: 2 posts (not in the log), so skipped; post the Christmas services guide #epping-forest once they clear. No politics in hooks."
+   "note": "added for 250-a-day rule (17 Dec 2026, 21:41 run). Already joined (groups/joins). Created 2023, About: Local News and Information from across Epping Forest District; admins include Cllr Holly Whitbread and 7 others; about 210 posts a month. At 21:51 on 17 Dec it showed Pending admin approval: 2 posts (not in the log), so skipped; post the Christmas services guide #epping-forest once they clear. No politics in hooks. 23 Dec 16:05 live check: my_pending_content shows 2 pending; skip until it clears."
   },
   {
    "id": "184408265466256",
