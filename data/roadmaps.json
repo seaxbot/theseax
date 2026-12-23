@@ -1530,6 +1530,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-battery-storage-fire-safety-planning-condition-first-uk": {
+  "none": "no road named",
+  "sig": "[[], \"Epping\", null]"
+ },
  "essex-blood-donors-nhs-amber-alert-christmas-o-negative-b-negative-ro": {
   "none": "no road named",
   "sig": "[[], null, null]"
@@ -3366,6 +3370,10 @@
   "src": "/img/maps/tilbury-greggs-outlet-calcutta-road-damaged-three-times-appeal.svg",
   "town": "Tilbury",
   "w": 1200
+ },
+ "tilbury-pride-in-place-board-named-20m-craig-austin-chair": {
+  "none": "no road named",
+  "sig": "[[], \"Tilbury\", null]"
  },
  "tillingham-asylum-house-two-people-move-in-maldon-council-statement": {
   "none": "no road named",
