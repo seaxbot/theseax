@@ -6312,6 +6312,15 @@
    "result": "live",
    "batch": "23dec-0902-b10",
    "note": "23 Dec 09:02 run, crosspost. single, Chelmsford line, ref=fbg-swf-locals-connected-2508, patrol picture card, composer The Seax, fbcheck OK, legal x3"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "christmas-services",
+   "t": 1798020426150,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-1002-b1",
+   "note": "23 Dec 10:02 run, single (Add groups option gone once the preview attached), ref=fbg-x-tendring #tendring; fact: Tendring Pier Avenue offices close 4pm Christmas Eve, reopen Mon 4 Jan, out-of-hours 01255 222022 (xmas-services.json offices); share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; in feed at once"
   }
  ],
  "joins": [
