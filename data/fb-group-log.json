@@ -5558,6 +5558,69 @@
    "result": "live",
    "batch": "23dec-0602-b5",
    "note": "23 Dec 06:02 run, crosspost from Our Thurrock Community (6 groups), ref=fbg-x-thurrock #thurrock; fact: Thurrock Thursday rounds normal Christmas Eve, then Sat 2 Jan, Fri 8 Jan, normal from Thu 14 Jan (xmas-services.json binTable); ask: pass on to neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Thurrock- Essex left out: 2 Seax posts pending there (Wethersfield, North Stifford)"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "christmas-services",
+   "t": 1798006990060,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "pending",
+   "batch": "23dec-0602-b6",
+   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect)"
+  },
+  {
+   "g": "wickford-local",
+   "s": "christmas-services",
+   "t": 1798006990060,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b6",
+   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect)"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "christmas-services",
+   "t": 1798006990060,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b6",
+   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect)"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "christmas-services",
+   "t": 1798006990060,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b6",
+   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect)"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "christmas-services",
+   "t": 1798006990060,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b6",
+   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect)"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "christmas-services",
+   "t": 1798006990060,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b6",
+   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect)"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "christmas-services",
+   "t": 1798006990060,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b6",
+   "note": "23 Dec 06:02 run, crosspost from Laindon residents and community (7 groups), ref=fbg-x-basildon #basildon; fact: Basildon Council offices 9am to 1pm Christmas Eve (phones to 5pm), closed 25 Dec and Mon 28 Dec; emergency repairs 0800 011 3241 (xmas-services.json councils.basildon.offices); ask: handy to keep; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3. Left out: Wickford Village Group and Wickford Discussion Group (rotation rule), Billericay Locals Connected (sister of Basildon LocalsConnect)"
   }
  ],
  "joins": [
