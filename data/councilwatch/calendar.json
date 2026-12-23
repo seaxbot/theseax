@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:38:56.516186+00:00",
+ "at": "2026-12-23T20:53:21.636854+00:00",
  "meetings": [
   {
    "council": "",
@@ -40,6 +40,16 @@
    "date": "2027-01-13",
    "time": "",
    "url": "https://www.chelmsford.gov.uk/committee-meetings/governance-committee-january-2027/",
+   "items": []
+  },
+  {
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "Licensing committee",
+   "date": "2027-01-15",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/licensing-committee-15-january-2027/",
    "items": []
   },
   {
