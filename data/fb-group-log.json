@@ -5792,6 +5792,24 @@
    "result": "live",
    "batch": "23dec-0602-b11",
    "note": "23 Dec 06:02 run, single, ref=fbg-brentwood-locals-uk-5482 #brentwood; fact: Brentwood bin changes in the council's route schedules (routes 1 to 11), free text reminders (xmas-services.json councils.brentwood.bins); owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "christmas-services",
+   "t": 1798008044999,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b12",
+   "note": "23 Dec 06:02 run, crosspost from All Things Canvey (2 groups), ref=fbg-x-castle-point #castle-point; fact: Castle Point garden waste three-week pause, restarts week starting 11 Jan; country round keeps normal day (xmas-services.json councils.castle-point.bins); ask: share with neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "christmas-services",
+   "t": 1798008044999,
+   "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
+   "result": "live",
+   "batch": "23dec-0602-b12",
+   "note": "23 Dec 06:02 run, crosspost from All Things Canvey (2 groups), ref=fbg-x-castle-point #castle-point; fact: Castle Point garden waste three-week pause, restarts week starting 11 Jan; country round keeps normal day (xmas-services.json councils.castle-point.bins); ask: share with neighbours; owner's illustration card shown; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
