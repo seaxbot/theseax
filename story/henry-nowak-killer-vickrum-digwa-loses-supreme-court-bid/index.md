@@ -38,6 +38,10 @@ The force said the matter is part of the Home Office review and it could not com
 
 Thursday, 3 December, marks one year since Henry died.
 
+## Latest
+
+On 23 December a judge refused Kiran Kaur permission to challenge her deportation to India. [Read the latest](https://theseax.com/story/chafford-hundred-henry-nowak-killer-mother-kiran-kaur-refused-deportation-challenge/).
+
 ## Sources
 
 - [The Guardian](https://www.theguardian.com/law/2026/dec/02/henry-nowak-killer-vickrum-digwa-loses-bid-take-appeal-supreme-court)

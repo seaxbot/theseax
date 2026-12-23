@@ -30,6 +30,10 @@ Henry, 18, grew up in Chafford Hundred and went to Harris Academy Chafford Hundr
 
 Digwa, 23, was convicted of his murder in May and jailed for life. In November the Court of Appeal raised his minimum term from 21 to 25 years, and earlier this month he lost a bid to take his case to the Supreme Court. Henry's family have campaigned for tougher knife laws since his death.
 
+## Latest
+
+On 23 December a judge refused Kiran Kaur permission to challenge her deportation to India. [Read the latest](https://theseax.com/story/chafford-hundred-henry-nowak-killer-mother-kiran-kaur-refused-deportation-challenge/).
+
 ## Sources
 
 - [Evening Standard](https://uk.news.yahoo.com/calls-deport-henry-nowak-killer-081322069.html)
