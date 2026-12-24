@@ -11039,6 +11039,24 @@
    "result": "live",
    "note": "Scheduled 11:02 run 24 Dec; crosspost from Braintree Hub - Community Group (base) + 6, ref=fbg-x-braintree; new hook: ECC leader wants until at least 15 Jan not 6 Jan, Christmas consultation 'unacceptable'; Braintree's council leader also criticised the 'appalling timing' (story facts only, minister not named); gate picture card; composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending 11:30; over an hour since each group's last Seax post (10:29 to 10:35); all seen in my_posted_content 11:34 (Silver End & Witham and Spotted in Clacton UNFILTERED showed late)",
    "batch": "1224-1132-wethersfield-harris-c"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "christmas-services",
+   "t": 1798112160000,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Basildon) from The peoples of the Basildon + 1, ref=fbg-x-basildon #basildon; fact: Barleylands recycling centre 9am to 2.30pm Christmas Eve, shut 25 to 28 Dec (xmas-services.json basildon bins; new to these groups); save/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:35); over an hour since each group's last Seax post; both seen in my_posted_content 11:37",
+   "batch": "1224-1136-guide-basildon"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "christmas-services",
+   "t": 1798112160000,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Basildon) from The peoples of the Basildon + 1, ref=fbg-x-basildon #basildon; fact: Barleylands recycling centre 9am to 2.30pm Christmas Eve, shut 25 to 28 Dec (xmas-services.json basildon bins; new to these groups); save/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:35); over an hour since each group's last Seax post; both seen in my_posted_content 11:37",
+   "batch": "1224-1136-guide-basildon"
   }
  ],
  "joins": [
