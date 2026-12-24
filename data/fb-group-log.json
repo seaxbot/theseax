@@ -11279,8 +11279,8 @@
    "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
    "t": 1798121425000,
    "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
-   "result": "pending",
-   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; crosspost, held for admin approval (my_pending_content 14:12)",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; crosspost, held for admin approval (my_pending_content 14:12); admin approved by 15:26 (notification)",
    "batch": "1224-1410-mild-a"
   },
   {
@@ -11732,6 +11732,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 15:02 run",
    "batch": "1224-1524-rnli"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "essex-christmas-eve-getaway-roads-rac-4-2-million-trips-roadworks-lifted",
+   "t": 1798126127020,
+   "h": "Essex drivers face Christmas Eve rush with 4.2m getaway trips planned",
+   "result": "pending",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1528-getaway"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "essex-christmas-eve-getaway-roads-rac-4-2-million-trips-roadworks-lifted",
+   "t": 1798126127020,
+   "h": "Essex drivers face Christmas Eve rush with 4.2m getaway trips planned",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1528-getaway"
   }
  ],
  "joins": [
