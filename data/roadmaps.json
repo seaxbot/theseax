@@ -2331,6 +2331,10 @@
   "none": "no road called Bosworth Road near Leigh-on-Sea",
   "sig": "[[\"Bosworth Road\"], \"Leigh-on-Sea\", null]"
  },
+ "leigh-on-sea-chartwell-hospital-cqc-requires-improvement-mri-safety": {
+  "none": "roads called London Road far apart near Leigh-on-Sea: not sure which",
+  "sig": "[[\"London Road\"], \"Leigh-on-Sea\", null]"
+ },
  "leigh-on-sea-finish-line-fund-defibrillator-pads-angus-browne-old-leigh": {
   "none": "no road named",
   "sig": "[[], \"Leigh-on-Sea\", null]"
