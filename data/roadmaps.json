@@ -1179,6 +1179,10 @@
   "town": "Colchester",
   "w": 1200
  },
+ "colchester-investment-fraudster-toby-cracknell-jailed-29-months": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
  "colchester-jade-taylor-29-missing-appeal": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
@@ -1236,6 +1240,17 @@
  "colchester-operation-vanguard-rival-protests-peaceful": {
   "none": "roads called High Street far apart near Colchester: not sure which",
   "sig": "[[\"High Street\"], \"Colchester\", null]"
+ },
+ "colchester-parcel-thief-aiden-rye-jailed-doorstep-theft-greenstead-road": {
+  "after": 2,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-24T16:29:07Z",
+  "road": "Greenstead Road",
+  "sig": "[[\"Greenstead Road\"], \"Colchester\", null]",
+  "src": "/img/maps/colchester-parcel-thief-aiden-rye-jailed-doorstep-theft-greenstead-road.svg",
+  "town": "Colchester",
+  "w": 1200
  },
  "colchester-prettygate-bridleway-gas-pipes-cadent-december": {
   "after": 0,
