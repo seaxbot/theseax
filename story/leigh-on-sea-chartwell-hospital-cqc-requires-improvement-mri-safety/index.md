@@ -2,7 +2,7 @@
 
 **Inspectors found out-of-date emergency equipment in Chartwell Hospital's MRI unit. The hospital, rated good before, has sent the watchdog an action plan.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Thursday 24 December 2026, 08:05 (UK time). Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Thursday 24 December 2026, 08:05 (UK time). Updated: Thursday 24 December 2026, 08:12. Section: News. Topic: Health.
 
 ## Key points
 
