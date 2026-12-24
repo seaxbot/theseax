@@ -2,7 +2,7 @@
 
 **The council's first review of the new bins shows a rocky start in June. Things had improved by August and far more is being recycled.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Thursday 24 December 2026, 03:15 (UK time). Updated: Thursday 24 December 2026, 10:56. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Thursday 24 December 2026, 03:15 (UK time). Updated: Thursday 24 December 2026, 11:00. Section: News. Topic: Council.
 
 ## Key points
 
