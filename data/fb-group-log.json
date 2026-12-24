@@ -10787,6 +10787,42 @@
    "result": "pending",
    "note": "Scheduled 11:02 run 24 Dec; single, as the owner's 23 Dec 17:15 block asks once the group's pending post cleared (cleared, approved about 10:10); police facts only (last seen Wickford early hours Tue 22 Dec; 101 incident 70 of 22 December; 999 if seen now); story page and EPBasildon checked 11:10, no found notice; police photo card; composer The Seax; fbcheck OK; legal x3; held for admin approval",
    "batch": "1224-1112-samira-single"
+  },
+  {
+   "g": "colchester-community-notice-board",
+   "s": "christmas-in-essex-page",
+   "t": 1798110930000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "pending",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas in Essex page push, crosspost from Colchester Community Notice Board (its pending post cleared, live-checked 11:09) + 3, ref=fbg-x-essex; hook: Basildon Hospital elves, 3,000 gingerbread men for Southend's baby unit, Great Wakering child's Rochford card design, plus last trains, bin days, what is open (box facts only; no Kelly or Taylor); preview checked (lights house, Christmas in Essex title); composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending; over an hour since each group's last Seax post; checked 11:17",
+   "batch": "1224-1115-xmaspage-colchester"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "christmas-in-essex-page",
+   "t": 1798110930000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "pending",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas in Essex page push, crosspost from Colchester Community Notice Board (its pending post cleared, live-checked 11:09) + 3, ref=fbg-x-essex; hook: Basildon Hospital elves, 3,000 gingerbread men for Southend's baby unit, Great Wakering child's Rochford card design, plus last trains, bin days, what is open (box facts only; no Kelly or Taylor); preview checked (lights house, Christmas in Essex title); composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending; over an hour since each group's last Seax post; checked 11:17",
+   "batch": "1224-1115-xmaspage-colchester"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "christmas-in-essex-page",
+   "t": 1798110930000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas in Essex page push, crosspost from Colchester Community Notice Board (its pending post cleared, live-checked 11:09) + 3, ref=fbg-x-essex; hook: Basildon Hospital elves, 3,000 gingerbread men for Southend's baby unit, Great Wakering child's Rochford card design, plus last trains, bin days, what is open (box facts only; no Kelly or Taylor); preview checked (lights house, Christmas in Essex title); composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending; over an hour since each group's last Seax post; checked 11:17",
+   "batch": "1224-1115-xmaspage-colchester"
+  },
+  {
+   "g": "frinton-connect-0016",
+   "s": "christmas-in-essex-page",
+   "t": 1798110930000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "pending",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas in Essex page push, crosspost from Colchester Community Notice Board (its pending post cleared, live-checked 11:09) + 3, ref=fbg-x-essex; hook: Basildon Hospital elves, 3,000 gingerbread men for Southend's baby unit, Great Wakering child's Rochford card design, plus last trains, bin days, what is open (box facts only; no Kelly or Taylor); preview checked (lights house, Christmas in Essex title); composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending; over an hour since each group's last Seax post; checked 11:17",
+   "batch": "1224-1115-xmaspage-colchester"
   }
  ],
  "joins": [
