@@ -11282,6 +11282,42 @@
    "result": "pending",
    "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; crosspost, held for admin approval (my_pending_content 14:12)",
    "batch": "1224-1410-mild-a"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "christmas-in-essex-page",
+   "t": 1798121648000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "pending",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from What's going on in and around Gosfield and Halstead (base) + Ongar Community Group, Southend discussion group, Billericay Locals Connected (4 groups), ref=fbg-x-essex; new hook: Ongar lit-up tractors, 3,000 gingerbread men for Southend Hospital baby unit, elves at Basildon Hospital, plus last trains and bin days; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:06; an hour since each group's last Seax post; base held for admin approval",
+   "batch": "1224-1414-xmas-page-b"
+  },
+  {
+   "g": "ongar-community-group-essex-roup",
+   "s": "christmas-in-essex-page",
+   "t": 1798121648000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from What's going on in and around Gosfield and Halstead (base) + Ongar Community Group, Southend discussion group, Billericay Locals Connected (4 groups), ref=fbg-x-essex; new hook: Ongar lit-up tractors, 3,000 gingerbread men for Southend Hospital baby unit, elves at Basildon Hospital, plus last trains and bin days; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:06; an hour since each group's last Seax post; confirmed live in my_posted_content 14:15",
+   "batch": "1224-1414-xmas-page-b"
+  },
+  {
+   "g": "southend-discussion-group-7589",
+   "s": "christmas-in-essex-page",
+   "t": 1798121648000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from What's going on in and around Gosfield and Halstead (base) + Ongar Community Group, Southend discussion group, Billericay Locals Connected (4 groups), ref=fbg-x-essex; new hook: Ongar lit-up tractors, 3,000 gingerbread men for Southend Hospital baby unit, elves at Basildon Hospital, plus last trains and bin days; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:06; an hour since each group's last Seax post; confirmed live in my_posted_content 14:15",
+   "batch": "1224-1414-xmas-page-b"
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "christmas-in-essex-page",
+   "t": 1798121648000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from What's going on in and around Gosfield and Halstead (base) + Ongar Community Group, Southend discussion group, Billericay Locals Connected (4 groups), ref=fbg-x-essex; new hook: Ongar lit-up tractors, 3,000 gingerbread men for Southend Hospital baby unit, elves at Basildon Hospital, plus last trains and bin days; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:06; an hour since each group's last Seax post; confirmed live in my_posted_content 14:15",
+   "batch": "1224-1414-xmas-page-b"
   }
  ],
  "joins": [
