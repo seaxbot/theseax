@@ -109,6 +109,15 @@
    "cmd": "python3 data/scheduled/2026-12-25-thank-you-publish.py",
    "done": "",
    "result": ""
+  },
+  {
+   "id": "boxing-day-derbies-2026-12-25",
+   "at": "2026-12-25T05:30:00Z",
+   "until": "2026-12-25T12:00:00Z",
+   "repeat_until": "DERBIES LIVE",
+   "cmd": "python3 data/scheduled/2026-12-25-boxing-day-derbies-publish.py",
+   "done": "",
+   "result": ""
   }
  ]
 }
