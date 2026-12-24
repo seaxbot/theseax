@@ -5301,7 +5301,7 @@ function renderStory(id){
       <a class="go" href="${safeUrl(s.url)}" target="_blank" rel="noopener">Open at ${esc(host||s.source)} ↗</a>
     </div>`}
     ${s.also.length ? `<div class="also"><h2>${s.researched === true ? "Our research also drew on" : "Also reported by"}</h2>${s.also.map(a=>`<a href="${safeUrl(a.url)}" target="_blank" rel="noopener"><b>${esc(a.name)}</b><span>${esc(hostOf(a.url))} ↗</span></a>`).join("")}</div>` : ""}
-    <div class="note-copy">${s.original ? `This is original ${s.original === "data" ? "analysis" : "reporting"} by The Seax${s.original === "data" && s.source ? " of " + esc(s.source) + " figures" : ""}.${s.verified ? " Every figure was checked three times before publication." : ""}` : `This page is a summary written by The Seax. The original reporting, quotes and images belong to ${esc(s.source)}${s.also.length?" and the other outlets listed":""}.`}</div>`;
+    <div class="note-copy">${s.noNote === true ? "" : s.original ? `This is original ${s.original === "data" ? "analysis" : "reporting"} by The Seax${s.original === "data" && s.source ? " of " + esc(s.source) + " figures" : ""}.${s.verified ? " Every figure was checked three times before publication." : ""}` : `This page is a summary written by The Seax. The original reporting, quotes and images belong to ${esc(s.source)}${s.also.length?" and the other outlets listed":""}.`}</div>`;
   /* The map box (no heading, owner's rule Nov 2026: the story may not have happened yet) only when the story is tied to a place: a named place or district.
      County-wide stories (weather warnings, policy, all-Essex news) skip the box. Sport keeps its box.
      "noWhere": true hides it for stories whose events happened outside Essex (owner's rule, Nov 2026). */

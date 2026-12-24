@@ -2568,7 +2568,7 @@ def story_page(sec, it, more):
   {'<p class="pointer">The Seax has not reported this story itself. This page points you to the outlet that did.</p>' if is_thin(it, sec) and surl else ''}
   {readfull}
   {also_html}
-  {cw_note(corr) if sec == "councilwatch" else original_note(it, src, corr) if it.get("original") else f'<p class="note">This is a summary written by The Seax. The original reporting, quotes and images belong to {E(src or "the outlet named above")}{" and the other outlets listed" if also else ""}. <a href="{E(corr)}">Spotted a mistake? Tell us</a>.</p>'}
+  {cw_note(corr) if sec == "councilwatch" else f'<p class="note"><a href="{E(corr)}">Spotted a mistake? Tell us</a>.</p>' if it.get("noNote") is True else original_note(it, src, corr) if it.get("original") else f'<p class="note">This is a summary written by The Seax. The original reporting, quotes and images belong to {E(src or "the outlet named above")}{" and the other outlets listed" if also else ""}. <a href="{E(corr)}">Spotted a mistake? Tell us</a>.</p>'}
   {tip}
 </article>
 <aside>
