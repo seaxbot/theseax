@@ -11768,6 +11768,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 21:02 run",
    "batch": "1224-2106-mild"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
+   "t": 1798146516000,
+   "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
+   "result": "pending",
+   "note": "Trial 2 Dec; 21:02 run",
+   "batch": "1224-2108-ambulance"
+  },
+  {
+   "g": "frinton-connect-0016",
+   "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
+   "t": 1798146516000,
+   "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
+   "result": "pending",
+   "note": "Trial 2 Dec; 21:02 run",
+   "batch": "1224-2108-ambulance"
   }
  ],
  "joins": [
