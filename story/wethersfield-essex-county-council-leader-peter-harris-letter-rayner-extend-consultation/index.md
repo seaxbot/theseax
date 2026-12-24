@@ -2,7 +2,7 @@
 
 **Cllr Peter Harris has asked the Housing Secretary to extend the 6 January deadline. He says consulting over Christmas is unacceptable.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Thursday 24 December 2026, 10:43 (UK time). Updated: Thursday 24 December 2026, 10:56. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Thursday 24 December 2026, 10:43 (UK time). Updated: Thursday 24 December 2026, 11:00. Section: News. Topic: Politics.
 
 ## Key points
 
