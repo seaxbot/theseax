@@ -1694,6 +1694,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-greater-anglia-norwich-london-trains-disrupted-fallen-tree-diss-christmas-eve": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
  "essex-gritters-55-winter-service-2026-27": {
   "none": "no town to search near",
   "sig": "[[\"Snowy Way\"], null, null]"
