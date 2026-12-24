@@ -1,4 +1,10 @@
-# STOP (Thu 24 Dec 2026, 08:41): THE KELLY TURKEYS GROUP POSTS ARE PAUSED. The story has a new headline and new news, so the fixed wording in the block below is out of date. Post NOTHING on this story in any group until the owner approves new wording here. Leave the posts already made as they are. Carry on with everything else, the Christmas in Essex page first.
+# KELLY TURKEYS: NEW WORDING FROM THE 09:02 RUN (owner, Thu 24 Dec 08:41: "also update any facebook groups link with the new lines"). THIS REPLACES THE WORDING AND THE HEADLINE CHECK IN THE BLOCK BELOW. Everything else in that block stands.
+- THE POST IS EXACTLY THIS, word for word, then the link (usual ?ref tag), then the sign-off:
+  RSPCA Assured has suspended seven Kelly Turkeys sites from its scheme and launched an urgent investigation over covert footage. The Danbury firm behind KellyBronze strongly disputes the campaigner's claims and says the footage is heavily edited.
+  https://theseax.com/story/danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes/
+  Follow The Seax for the latest Essex news with no annoying pop-ups!
+- The headline in edition.json and in the link preview must now read "Danbury: RSPCA Assured suspends seven Kelly Turkeys sites from scheme". If the preview still shows the old headline, scrape that exact link again in the Sharing Debugger before clicking Post. If the headline or summary changes again, STOP this story.
+- Only groups that have NOT had the story. Do not post it again, comment, or edit posts in groups that already have it unless the owner says so here.
 
 # OWNER PUSH (Thu 24 Dec 2026, FROM THE 06:02 RUN): TODAY'S LEAD, WITH FIXED WORDING. VERY TOP OF THE BRIEF.
 Owner, 00:56: "you should post this out on facebook groups across essex from 0600 -- but should be very careful legally -- stick to the facts -- play it straight - perhaps just one or two lines that give balance."
