@@ -5890,9 +5890,9 @@
    "s": "christmas-services",
    "t": 1798022336015,
    "h": "Essex Christmas 2026: bin collections, tips, pharmacies and trains",
-   "result": "pending",
+   "result": "live",
    "batch": "23dec-1002-b11",
-   "note": "23 Dec 10:02 run, single (Wickford Chat group: its 22 Dec Mark Francois post approved 10:34, nothing pending at 10:36), ref=fbg-wickford-chat-group-9041 #basildon; fact: Basildon Christmas Day bins to Tue 29 Dec, offices 9am to 1pm Christmas Eve with phones to 5pm (xmas-services.json); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
+   "note": "23 Dec 10:02 run, single (Wickford Chat group: its 22 Dec Mark Francois post approved 10:34, nothing pending at 10:36), ref=fbg-wickford-chat-group-9041 #basildon; fact: Basildon Christmas Day bins to Tue 29 Dec, offices 9am to 1pm Christmas Eve with phones to 5pm (xmas-services.json); new fact for this group; share ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval | approved, notification seen 11:03 24 Dec (11:02 run)"
   },
   {
    "g": "maldon-juicy-gossip",
@@ -8356,8 +8356,8 @@
    "s": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
    "t": 1798092680345,
    "h": "Danbury: KellyBronze firm faces cruelty claims for second Christmas running",
-   "result": "pending",
-   "note": "Scheduled 06:02 run 24 Dec; OWNER PUSH KellyBronze, owner's exact wording and sign-off, ?ref=fbg-x-essex; crosspost from The original City of Southend (+ Our Southend, Your East Tilbury, Frinton talk, Brentwood locals UK, Laindon residents, Braintree Hub - Community Group, Essex UK Community, OUR ESSEX, Now that's what I call an Essex community); headline re-checked in edition.json; fbcheck OK; composer read The Seax; turkey picture in preview; legal check x3; checked in my_posted_content / my_pending_content 06:12",
+   "result": "live",
+   "note": "Scheduled 06:02 run 24 Dec; OWNER PUSH KellyBronze, owner's exact wording and sign-off, ?ref=fbg-x-essex; crosspost from The original City of Southend (+ Our Southend, Your East Tilbury, Frinton talk, Brentwood locals UK, Laindon residents, Braintree Hub - Community Group, Essex UK Community, OUR ESSEX, Now that's what I call an Essex community); headline re-checked in edition.json; fbcheck OK; composer read The Seax; turkey picture in preview; legal check x3; checked in my_posted_content / my_pending_content 06:12 | approved, notification seen 11:22 (11:02 run)",
    "batch": "1224-0610-kelly-b"
   },
   {
