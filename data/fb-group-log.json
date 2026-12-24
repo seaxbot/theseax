@@ -11615,6 +11615,24 @@
    "result": "pending",
    "note": "Trial 2 Dec; 15:02 run",
    "batch": "1224-1508-kelly-utf"
+  },
+  {
+   "g": "south-ockendon-families",
+   "s": "christmas-in-essex-page",
+   "t": 1798125085074,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "pending",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1511-xmaspage-south"
+  },
+  {
+   "g": "wickford-discussion-group-3159",
+   "s": "christmas-in-essex-page",
+   "t": 1798125085074,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1511-xmaspage-south"
   }
  ],
  "joins": [
