@@ -1,8 +1,8 @@
 # Danbury turkey firm disputes film claims as "horrified" RSPCA Assured suspends seven of its sites
 
-**RSPCA Assured says it is urgently investigating a new film by a campaigner. Kelly Turkeys disputes the claims and says the footage is heavily edited.**
+**RSPCA Assured says it is urgently investigating a new film by an animal rights campaigner. Kelly Turkeys disputes the claims and says the footage is heavily edited.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 09:13. Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 09:34. Section: News. Topic: Business.
 
 ## Key points
 
