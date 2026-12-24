@@ -10949,6 +10949,33 @@
    "result": "live",
    "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Tendring) from Holland on sea + 2, ref=fbg-x-tendring #tendring; fact: Tendring Pier Avenue offices close 4pm Christmas Eve, shut until Mon 4 Jan; out-of-hours emergencies 24 hours on 01255 222022 (xmas-services.json tendring offices; new to these groups); save/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:21); over an hour since each group's last Seax post; all seen in my_posted_content 11:27",
    "batch": "1224-1126-guide-tendring"
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "christmas-services",
+   "t": 1798111768000,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Southend) from Leigh-on-Sea 506 + 2, ref=fbg-x-southend #southend; fact: Stock Road and Leigh Marshes recycling centres shut 25 and 26 Dec and 1 Jan (xmas-services.json southend offices; new to these groups); bookmark/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:27); over an hour since each group's last Seax post; all seen in my_posted_content 11:30",
+   "batch": "1224-1129-guide-southend"
+  },
+  {
+   "g": "we-love-shoeburyness-thorpe-bay",
+   "s": "christmas-services",
+   "t": 1798111768000,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Southend) from Leigh-on-Sea 506 + 2, ref=fbg-x-southend #southend; fact: Stock Road and Leigh Marshes recycling centres shut 25 and 26 Dec and 1 Jan (xmas-services.json southend offices; new to these groups); bookmark/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:27); over an hour since each group's last Seax post; all seen in my_posted_content 11:30",
+   "batch": "1224-1129-guide-southend"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "christmas-services",
+   "t": 1798111768000,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Southend) from Leigh-on-Sea 506 + 2, ref=fbg-x-southend #southend; fact: Stock Road and Leigh Marshes recycling centres shut 25 and 26 Dec and 1 Jan (xmas-services.json southend offices; new to these groups); bookmark/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:27); over an hour since each group's last Seax post; all seen in my_posted_content 11:30",
+   "batch": "1224-1129-guide-southend"
   }
  ],
  "joins": [
