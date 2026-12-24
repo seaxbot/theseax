@@ -1,22 +1,26 @@
-# Danbury: RSPCA Assured suspends seven Kelly Turkeys sites from scheme
+# Danbury turkey firm disputes claims as RSPCA Assured suspends seven sites
 
-**The animal welfare scheme is "horrified" by covert film of turkeys and is investigating. The KellyBronze firm strongly disputes the campaigner's claims.**
+**The scheme says it is "horrified" by covert film and is investigating. Kelly Turkeys disputes the claims and says the footage is heavily edited.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 08:40. Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 08:50. Section: News. Topic: Business.
 
 ## Key points
 
 - Two of the seven sites appear in the footage, RSPCA Assured says
-- Kelly Turkeys says the film is heavily edited
-- The firm says it passed all 12 of its RSPCA audits last year
+- Kelly Turkeys says it passed all 12 of its RSPCA audits last year
+- The Seax has not been able to verify the footage independently
 
 ## The story
 
-RSPCA Assured has suspended seven Kelly Turkeys sites from its farm assurance scheme and launched an urgent investigation, after covert footage was released by an animal rights campaigner.
+RSPCA Assured has suspended seven Kelly Turkeys sites from its farm assurance scheme while it investigates covert footage released by an animal rights campaigner.
 
-The animal welfare scheme said it was "horrified" by the treatment of turkeys shown in the film. Two of the seven sites appear in it, the scheme said. The other five have been suspended while it investigates across the group.
+The scheme said it was "horrified" by the treatment of turkeys shown in the film. It said two of the seven sites appear in the footage, and that it suspended the other five while it investigates across the group.
 
 Kelly Turkeys, the Danbury firm behind the KellyBronze brand, strongly disputes the campaigner's allegations. It says the footage is heavily edited and that parts of it appear to show birds being handled carefully.
+
+The company said it was "disappointed at the RSPCA's stance before even having spoken with us or conducting an investigation". It said it passed all 12 of its RSPCA audits last year.
+
+The Seax has not been able to verify the footage or the campaigner's claims independently, and is not aware of anyone being charged with an offence. RSPCA Assured's investigation has not finished.
 
 ## What RSPCA Assured says
 
@@ -28,13 +32,15 @@ An RSPCA Assured spokesperson said: "We are horrified by the treatment of turkey
 
 "Animal welfare is our absolute priority and the sole reason our charity scheme exists. We take every allegation of poor welfare on a member farm extremely seriously and act wherever concerns are raised. We urge anyone with concerns about the welfare of animals on one of our member farms to contact us immediately so that we can investigate and take action."
 
-The statement does not name the sites, or say how long the suspensions will last. They apply to membership of the scheme, and the statement does not say that any site has been told to stop operating.
+The statement does not name the sites or say how long the suspensions will last.
 
-RSPCA Assured is the RSPCA's farm assurance and food labelling scheme.
+RSPCA Assured is the RSPCA's farm assurance and food labelling scheme. Its website says food from a suspended farm cannot carry the RSPCA Assured label.
+
+A suspension applies to membership of the scheme. The statement does not say that any site has stopped operating.
 
 ## What Kelly Turkeys says
 
-In a revised statement sent to The Seax on Thursday morning, the company said: "Last year, Kelly Turkeys had 12 RSPCA audits, six of which were unannounced. We passed every one, and no concerns were raised about our practices. We are therefore disappointed at the RSPCA's stance before even having spoken with us or conducting an investigation.
+In a statement sent to The Seax at 7.33am on Thursday, the company said: "Last year, Kelly Turkeys had 12 RSPCA audits, six of which were unannounced. We passed every one, and no concerns were raised about our practices. We are therefore disappointed at the RSPCA's stance before even having spoken with us or conducting an investigation.
 
 "Kelly Turkeys has built its business on a commitment to the highest standards of animal welfare. The care of our birds is fundamental to everything we do, and we take any allegation of mistreatment extremely seriously.
 
@@ -46,17 +52,19 @@ In a revised statement sent to The Seax on Thursday morning, the company said: "
 
 "We would reject any suggestion that animal mistreatment is an accepted part of our operations. Our commitment to animal welfare is longstanding, genuine and central to our business."
 
-The company sent that statement at 7.33am, before The Seax received the one from RSPCA Assured. It replaced a version sent on Wednesday night. The Seax has asked the company about the suspensions.
+That statement reached The Seax about an hour before the one from RSPCA Assured. It replaced a version the company sent on Wednesday night.
 
-Kelly Turkeys refers to two short edited videos. The versions of the film on Mr Carbstrong's YouTube channel are longer, at about 41 minutes and 15 minutes.
+The Seax contacted the company again on Thursday morning about the suspensions and will add any further response.
+
+The company's statement refers to two edited videos totalling 4½ minutes. The versions of the film on Mr Carbstrong's YouTube channel are longer, at about 41 minutes and 15 minutes.
 
 ## What the film alleges
 
-The allegations of cruelty are the second against the company in two Christmases. The film was published on YouTube on Wednesday 23 December by the animal rights campaigner Joey Carbstrong, whose real name is Joseph Armstrong. He promotes veganism and has released undercover footage from other farms. His first film about the company came out in December 2025.
+The film was published on YouTube on Wednesday 23 December by the animal rights campaigner Joey Carbstrong, whose real name is Joseph Armstrong. He promotes veganism and has released undercover footage from other farms.
+
+It is his second film about the company in two Christmases. The first came out in December 2025.
 
 Mr Carbstrong alleges that turkeys were roughly handled while being caught and loaded into crates at sites rearing birds for KellyBronze this year, and that the handling broke animal welfare law. The company disputes that.
-
-The Seax has not been able to verify the footage or those claims independently, and is not aware of anyone being charged with an offence.
 
 ## Last year's film
 
@@ -82,7 +90,11 @@ Forbes reported in November 2025 that the business had revenue of $28m in 2024, 
 
 ## What happens next
 
-RSPCA Assured says its investigation is under way. It told The Seax it would check with its investigations team on our other questions, including what its inquiries into last year's footage concluded.
+RSPCA Assured says its investigation is under way. It has not said when it will finish.
+
+It told The Seax it would check with its investigations team on our other questions, including what its inquiries into last year's footage concluded.
+
+This story will be updated with any further response from Kelly Turkeys or RSPCA Assured.
 
 ---
 Story page: https://theseax.com/story/danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes/
