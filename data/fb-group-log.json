@@ -11444,6 +11444,33 @@
    "result": "live",
    "note": "Scheduled 14:02 run 24 Dec; crosspost from DOVERCOURT/HARWICH/CLACTON/COLCHESTER no rules (base) + Southend Benfleet and Rochford, chelmsford community page, Basildon laindon (4 groups), ref=fbg-x-essex; new hook: Met Office says UK Christmas Day record could come under threat, 14C forecast for Chelmsford, breezy, sunny spells possible (story summary facts); illustration card; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:19; an hour since each group's last Seax post; OUR SOUTHEND (small) left out: two groups of that name in Add groups; all 4 confirmed live (base in feed, crossposts in my_posted_content 14:25)",
    "batch": "1224-1424-mild-d"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "christmas-in-essex-page",
+   "t": 1798122428000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Essex Locals Connected (base) + SWF Locals Connected, Now that's what I call an Essex community (3 groups), ref=fbg-x-essex; new hook: bears Bruno and Bella's first Christmas, Great Wakering seven-year-old's Rochford card design, 6,544 presents in the Southend toy drive, plus what's open; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 3 my_pending_content empty at 14:25; an hour since each group's last Seax post; Loughton Mums & Dads and Everyone left out (its sister group Loughton Essex Mums and Dads already has the page, never the same story in both); all 3 confirmed live 14:28",
+   "batch": "1224-1427-xmas-page-c"
+  },
+  {
+   "g": "swf-locals-connected-2508",
+   "s": "christmas-in-essex-page",
+   "t": 1798122428000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Essex Locals Connected (base) + SWF Locals Connected, Now that's what I call an Essex community (3 groups), ref=fbg-x-essex; new hook: bears Bruno and Bella's first Christmas, Great Wakering seven-year-old's Rochford card design, 6,544 presents in the Southend toy drive, plus what's open; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 3 my_pending_content empty at 14:25; an hour since each group's last Seax post; Loughton Mums & Dads and Everyone left out (its sister group Loughton Essex Mums and Dads already has the page, never the same story in both); all 3 confirmed live 14:28",
+   "batch": "1224-1427-xmas-page-c"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "christmas-in-essex-page",
+   "t": 1798122428000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Essex Locals Connected (base) + SWF Locals Connected, Now that's what I call an Essex community (3 groups), ref=fbg-x-essex; new hook: bears Bruno and Bella's first Christmas, Great Wakering seven-year-old's Rochford card design, 6,544 presents in the Southend toy drive, plus what's open; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 3 my_pending_content empty at 14:25; an hour since each group's last Seax post; Loughton Mums & Dads and Everyone left out (its sister group Loughton Essex Mums and Dads already has the page, never the same story in both); all 3 confirmed live 14:28",
+   "batch": "1224-1427-xmas-page-c"
   }
  ],
  "joins": [
