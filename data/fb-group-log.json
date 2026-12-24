@@ -7969,8 +7969,8 @@
    "s": "essex-bus-single-fares-fall-to-2-pounds-1-january-2027",
    "t": 1798064590000,
    "h": "Essex bus single fares drop to £2 from New Year's Day",
-   "result": "pending",
-   "note": "Scheduled 22:02 run 23 Dec; crosspost from Spotted: St Osyth; weight 7 Essex story; fbcheck OK; composer read The Seax; bus interior picture in preview; legal check x3 (fares facts only); an hour since each group's last Seax post; checked in my_posted_content / my_pending_content",
+   "result": "live",
+   "note": "Scheduled 22:02 run 23 Dec; crosspost from Spotted: St Osyth; weight 7 Essex story; fbcheck OK; composer read The Seax; bus interior picture in preview; legal check x3 (fares facts only); an hour since each group's last Seax post; checked in my_posted_content / my_pending_content; admin approved (seen 21:13 24 Dec)",
    "batch": "1223-2223-busfares-d"
   },
   {
@@ -10757,8 +10757,8 @@
    "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
    "t": 1798110410000,
    "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
-   "result": "pending",
-   "note": "Scheduled 11:02 run 24 Dec; new story (weight 8, 10:43), crosspost from Gosfield (base) + 8, ref=fbg-x-braintree; hook: ECC leader wants consultation deadline moved from 6 Jan to at least 15 Jan, consulting over Christmas 'unacceptable' (story facts only, minister not named); gate picture card; composer The Seax; fbcheck OK; legal x3; bases and all crosspost groups live-checked no Seax post pending; over an hour since each group's last Seax post; checked my_posted_content / my_pending_content 11:08",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; new story (weight 8, 10:43), crosspost from Gosfield (base) + 8, ref=fbg-x-braintree; hook: ECC leader wants consultation deadline moved from 6 Jan to at least 15 Jan, consulting over Christmas 'unacceptable' (story facts only, minister not named); gate picture card; composer The Seax; fbcheck OK; legal x3; bases and all crosspost groups live-checked no Seax post pending; over an hour since each group's last Seax post; checked my_posted_content / my_pending_content 11:08; admin approved (seen 21:13 24 Dec)",
    "batch": "1224-1106-wethersfield-harris-a"
   },
   {
@@ -11288,8 +11288,8 @@
    "s": "christmas-in-essex-page",
    "t": 1798121648000,
    "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
-   "result": "pending",
-   "note": "Scheduled 14:02 run 24 Dec; crosspost from What's going on in and around Gosfield and Halstead (base) + Ongar Community Group, Southend discussion group, Billericay Locals Connected (4 groups), ref=fbg-x-essex; new hook: Ongar lit-up tractors, 3,000 gingerbread men for Southend Hospital baby unit, elves at Basildon Hospital, plus last trains and bin days; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:06; an hour since each group's last Seax post; base held for admin approval",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from What's going on in and around Gosfield and Halstead (base) + Ongar Community Group, Southend discussion group, Billericay Locals Connected (4 groups), ref=fbg-x-essex; new hook: Ongar lit-up tractors, 3,000 gingerbread men for Southend Hospital baby unit, elves at Basildon Hospital, plus last trains and bin days; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:06; an hour since each group's last Seax post; base held for admin approval; admin approved (seen 21:13 24 Dec)",
    "batch": "1224-1414-xmas-page-b"
   },
   {
