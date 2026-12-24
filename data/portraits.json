@@ -8297,5 +8297,39 @@
   "noCaption": true,
   "plainCaption": "",
   "addedBy": "owner, 24 Dec 2026 08:11 ('use this pic for chartwell story'); number plates blurred"
+ },
+ {
+  "ids": [
+   "colchester-investment-fraudster-toby-cracknell-jailed-29-months"
+  ],
+  "match": "(?!x)x",
+  "name": "Toby Cracknell",
+  "label": "Picture",
+  "wide": "/img/people/colchester-investment-fraudster-toby-cracknell-jailed-29-months-wide.jpg",
+  "og": "/img/people/colchester-investment-fraudster-toby-cracknell-jailed-29-months-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/colchester-fraudster-jailed/",
+  "plainCaption": "Toby Cracknell. Picture: Essex Police",
+  "addedBy": "Owner request 24 Dec 2026 16:25, Essex Police website check (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "colchester-parcel-thief-aiden-rye-jailed-doorstep-theft-greenstead-road"
+  ],
+  "match": "(?!x)x",
+  "name": "A parcel on a doorstep",
+  "label": "Picture",
+  "wide": "/img/people/colchester-parcel-thief-aiden-rye-jailed-doorstep-theft-greenstead-road-wide.jpg",
+  "og": "/img/people/colchester-parcel-thief-aiden-rye-jailed-doorstep-theft-greenstead-road-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/colchester-parcel-thief-jailed/",
+  "plainCaption": "A parcel on a doorstep. Picture: Essex Police",
+  "addedBy": "Owner request 24 Dec 2026 16:25, Essex Police website check (owner's rule: pictures from the Essex Police website)"
  }
 ]
