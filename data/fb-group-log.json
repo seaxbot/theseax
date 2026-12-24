@@ -11802,7 +11802,7 @@
    "t": 1798150013571,
    "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
    "result": "live",
-   "note": "Trial 2 Dec; 22:02 run; single; composer The Seax; fbcheck OK; legal x3; band picture in preview; submitted to group admins for approval Approved, seen live in my_posted_content 24 Dec 23:14."
+   "note": "Trial 2 Dec; 22:02 run; single; composer The Seax; fbcheck OK; legal x3; band picture in preview; submitted to group admins for approval. Approved, seen live in my_posted_content 24 Dec 23:04."
   },
   {
    "g": "maldon-juicy-gossip-group-36k",
@@ -11827,6 +11827,24 @@
    "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
    "result": "pending",
    "note": "Trial 2 Dec; 22:02 run; single; composer The Seax; fbcheck OK; legal x3; band picture in preview; submitted to group admins for approval"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-hospital-christmas-day-staff-300-hampers",
+   "t": 1798153499864,
+   "h": "Essex hospital staff on Christmas Day get almost 300 thank-you hampers",
+   "result": "live",
+   "batch": "1224-2305-hampers",
+   "note": "Trial 2 Dec; 23:02 run; crosspost from Maldon Juicy Gossip; composer The Seax; fbcheck OK; legal x3; hospital library picture in preview; Christmas Eve festive rule; live at once"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "essex-hospital-christmas-day-staff-300-hampers",
+   "t": 1798153499864,
+   "h": "Essex hospital staff on Christmas Day get almost 300 thank-you hampers",
+   "result": "pending",
+   "batch": "1224-2305-hampers",
+   "note": "Trial 2 Dec; 23:02 run; crosspost from Maldon Juicy Gossip; composer The Seax; fbcheck OK; legal x3; hospital library picture in preview; Christmas Eve festive rule; submitted to group admins for approval"
   }
  ],
  "joins": [
