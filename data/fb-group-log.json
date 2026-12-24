@@ -11237,6 +11237,51 @@
    "result": "live",
    "note": "Scheduled 14:02 run 24 Dec; single; FIRST Seax post in this group (rules read 14:13: events only, nice things to do in Essex; no spam or repeats); hook on things to do from the box (Kings Road 95,000 lights for the air ambulance; Sleeping Beauty at Princes Theatre to 29 Dec; Rapunzel at Thameside) plus last trains, bin days, what's open; preview showed the Kings Road lights picture; composer The Seax; fbcheck OK; legal x3; my_pending_content empty; live in group feed at once",
    "batch": "1224-1407-xmas-page-single"
+  },
+  {
+   "g": "canvey-island-friendly-page-2762",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121425000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "pending",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; base held for admin approval",
+   "batch": "1224-1410-mild-a"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121425000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "unconfirmed",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; crosspost, to confirm",
+   "batch": "1224-1410-mild-a"
+  },
+  {
+   "g": "young-essex-mums",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121425000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "unconfirmed",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; crosspost, to confirm",
+   "batch": "1224-1410-mild-a"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121425000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "unconfirmed",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; crosspost, to confirm",
+   "batch": "1224-1410-mild-a"
+  },
+  {
+   "g": "frinton-connect-0016",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121425000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "unconfirmed",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; crosspost, to confirm",
+   "batch": "1224-1410-mild-a"
   }
  ],
  "joins": [
