@@ -1,8 +1,8 @@
 # Danbury turkey firm disputes claims as RSPCA Assured suspends seven sites
 
-**The scheme says it is "horrified" by covert film and is investigating. Kelly Turkeys disputes the claims and says the footage is heavily edited.**
+**RSPCA Assured says it is "horrified" by covert film and is investigating. Kelly Turkeys disputes the claims and says the footage is heavily edited.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 08:50. Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 08:54. Section: News. Topic: Business.
 
 ## Key points
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Dan
 
 RSPCA Assured has suspended seven Kelly Turkeys sites from its farm assurance scheme while it investigates covert footage released by an animal rights campaigner.
 
-The scheme said it was "horrified" by the treatment of turkeys shown in the film. It said two of the seven sites appear in the footage, and that it suspended the other five while it investigates across the group.
+The charity said it was "horrified" by the treatment of turkeys shown in the film. It said two of the seven sites appear in the footage, and that it suspended the other five while it investigates across the group.
 
 Kelly Turkeys, the Danbury firm behind the KellyBronze brand, strongly disputes the campaigner's allegations. It says the footage is heavily edited and that parts of it appear to show birds being handled carefully.
 
@@ -34,7 +34,7 @@ An RSPCA Assured spokesperson said: "We are horrified by the treatment of turkey
 
 The statement does not name the sites or say how long the suspensions will last.
 
-RSPCA Assured is the RSPCA's farm assurance and food labelling scheme. Its website says food from a suspended farm cannot carry the RSPCA Assured label.
+RSPCA Assured is a charity that runs the RSPCA's farm assurance and food labelling scheme. Its website says food from a suspended farm cannot carry the RSPCA Assured label.
 
 A suspension applies to membership of the scheme. The statement does not say that any site has stopped operating.
 
