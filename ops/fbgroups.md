@@ -1,8 +1,9 @@
 # KELLY TURKEYS: NEW WORDING FROM THE 09:02 RUN (owner, Thu 24 Dec 08:41: "also update any facebook groups link with the new lines"). THIS REPLACES THE WORDING AND THE HEADLINE CHECK IN THE BLOCK BELOW. Everything else in that block stands.
 - THE POST IS EXACTLY THIS, word for word, then the link (usual ?ref tag), then the sign-off:
-  RSPCA Assured has suspended seven Kelly Turkeys sites from its scheme and launched an urgent investigation over covert footage. The Danbury firm behind KellyBronze strongly disputes the campaigner's claims and says the footage is heavily edited.
+  RSPCA Assured says it has suspended seven Kelly Turkeys sites from its farm assurance scheme while it investigates covert footage released by an animal rights campaigner. Kelly Turkeys, the Danbury firm behind KellyBronze, strongly disputes the campaigner's claims. It says the footage is heavily edited and that it passed all 12 of its RSPCA audits last year.
   https://theseax.com/story/danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes/
   Follow The Seax for the latest Essex news with no annoying pop-ups!
+- Owner, 08:44: "facebook group posts must be balanced and fair and legally sound". So never shorten the post: both sides go in every time. Never say or imply that cruelty is proven, that farms are shut, or that anyone has broken the law, and name no farm or worker.
 - The headline in edition.json and in the link preview must now read "Danbury: RSPCA Assured suspends seven Kelly Turkeys sites from scheme". If the preview still shows the old headline, scrape that exact link again in the Sharing Debugger before clicking Post. If the headline or summary changes again, STOP this story.
 - Only groups that have NOT had the story. Do not post it again, comment, or edit posts in groups that already have it unless the owner says so here.
 
