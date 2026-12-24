@@ -1,3 +1,5 @@
+# OWNER UPDATE 08:40 Thu 24 Dec 2026: the lead story (danbury-kellybronze...) has a new headline and the RSPCA Assured statement in full. It stays the lead to 12:00. The hold stands: NO DESK TOUCHES IT, its headline included; replies go to the owner only.
+
 # OWNER STORY LIVE 05:31 Thu 24 Dec 2026: "southend-united-former-defender-richard-taylor-charged-with-rape" (owner's headline; second in "front", pinned until 12:00). ACTIVE CRIMINAL PROCEEDINGS.
 - EVERY DESK: never change its headline, summary, words, points, sources or picture, and add nothing to it: no background, no comment, no detail of any kind, nothing about anyone else. Do not write another story on this case. The owner controls every change by hand.
 - Its picture is the court building, pinned in data/photo-requests.json. Never swap it for a picture of a person, a club, a ground or a badge.
