@@ -11129,6 +11129,24 @@
    "result": "pending",
    "note": "Scheduled 12:02 run 24 Dec; single, ref=fbg-laindon-residents-community; hook: Basildon Hospital elves, Rapunzel at the Thameside in Grays, Chelmsford house with 95,000 lights; lights-house preview shown; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 12:06); submitted to group admins for approval",
    "batch": "1224-1207-xpage-laindon"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "christmas-services",
+   "t": 1798114162919,
+   "h": "Christmas in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 12:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost from The original City of Southend + Our Southend, ref=fbg-x-southend #southend; fact: Stock Road and Leigh Marshes recycling centres closed 25, 26 Dec and 1 Jan (xmas-services.json), new to both; ask: save or share with family who are hosting; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 12:04/12:09); an hour since each group's last Seax post",
+   "batch": "1224-1208-guide-southend"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "christmas-services",
+   "t": 1798114162919,
+   "h": "Christmas in Essex: bins, tips, pharmacies and trains",
+   "result": "unconfirmed",
+   "note": "Scheduled 12:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost from The original City of Southend + Our Southend, ref=fbg-x-southend #southend; fact: Stock Road and Leigh Marshes recycling centres closed 25, 26 Dec and 1 Jan (xmas-services.json), new to both; ask: save or share with family who are hosting; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 12:04/12:09); an hour since each group's last Seax post",
+   "batch": "1224-1208-guide-southend"
   }
  ],
  "joins": [
