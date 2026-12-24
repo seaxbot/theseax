@@ -1669,7 +1669,7 @@ def link_query(it):
 
 STORY_CTX = {"archive": {}, "diary": {}, "takedown": set()}
 OWN_BANNERS = True  # owner, 8 Dec 2026: banners stay on story pages; only the front page has them off (index.html OWN_BANNERS)
-PAGE_CSS_V = "20261207b"
+PAGE_CSS_V = "20261224a"
 
 
 def story_extras(it, sec):
