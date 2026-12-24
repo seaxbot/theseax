@@ -934,6 +934,18 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .lp-map svg{position:absolute;inset:0;width:100%;height:100%}
 .lp-map .mcap{position:absolute;left:12px;bottom:12px;background:rgba(255,253,247,.95);border:1px solid var(--hair);border-radius:4px;padding:6px 10px;font-size:12.5px;font-weight:600;color:var(--ink)}
 .lp-map .mcap b{color:var(--c);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;margin-right:6px}
+/* Lead video (story field "clip", owner, 24 Dec 2026: "make it the front page so it's a video to click on"). The lead
+   picture carries a play button; a click plays our own clip in a box over the page. */
+.lp-play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(rgba(10,14,28,0),rgba(10,14,28,.3))}
+.lp-play i{position:relative;width:86px;height:86px;border-radius:50%;background:#c8102e;box-shadow:0 6px 26px rgba(0,0,0,.4);transition:transform .15s}
+.lp-play i:after{content:"";position:absolute;left:34px;top:25px;border-style:solid;border-width:18px 0 18px 30px;border-color:transparent transparent transparent #fff}
+.lp-map:hover .lp-play i{transform:scale(1.07)}
+.lp-play b{background:#fff;color:#1b2a44;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:7px 13px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.clipbox{position:fixed;inset:0;z-index:300;background:rgba(8,12,24,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.clipbox video{display:block;width:min(100%,1180px);max-height:80vh;aspect-ratio:16/9;background:#12264a;border-radius:6px}
+.clipbox .cb-bar{width:min(100%,1180px);display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:10px}
+.clipbox .cb-bar a{color:#fff;font-weight:700;font-size:15px;text-decoration:underline}
+.clipbox .cb-x{background:#fff;color:#1b2a44;border:0;border-radius:999px;font:inherit;font-weight:800;font-size:14px;padding:8px 16px;cursor:pointer}
 
 .fp-grid{align-items:stretch}
 .latest{background:var(--card);border:1px solid var(--hair);padding:16px 18px 14px;display:flex;flex-direction:column;contain:size;min-height:0}
@@ -1096,6 +1108,9 @@ ol.mn .mm{font-size:12px;color:var(--muted)}
   .lead-pkg{grid-template-columns:1fr;min-height:0}
   .lp-map{order:-1;height:auto;padding-top:230px;border-left:0;border-bottom:1px solid var(--hair)}
   .lp-map svg{bottom:auto;height:230px}
+  .lp-play{bottom:auto;height:230px}
+  .lp-play i{width:70px;height:70px}
+  .lp-play i:after{left:27px;top:19px;border-width:16px 0 16px 26px}
   .lp-map .mcap{position:relative;left:auto;bottom:auto;display:block;border:0;border-top:1px solid var(--hair);border-radius:0;background:var(--card);padding:9px 14px}
   .lp-text{padding:20px 20px 18px}
   .lp-text h2{font-size:30px}
@@ -5267,6 +5282,23 @@ function playVid(el){
   el.replaceWith(f);
 }
 document.addEventListener("click", e => { const v = e.target.closest && e.target.closest(".svid"); if(v){ e.preventDefault(); playVid(v); } });
+/* Our own clip on the lead (story field "clip": {"src": "/video/<name>.mp4", "poster": "/img/video/<name>.jpg"}; owner,
+   24 Dec 2026). The lead picture gets a play button; clicking the picture plays the clip in a box over the page, and the
+   headline still opens the story, which carries the same clip in its body (a "charts" entry of kind "video"). */
+let leadClipS = null;
+function clipOf(s){ const c = s && s.clip; return c && /^\/video\/[a-z0-9-]{3,120}\.mp4$/.test(String(c.src || "")) ? c : null; }
+function closeClip(){ const b = document.getElementById("clipBox"); if(!b) return; try{ b.querySelector("video").pause(); }catch(_){} b.remove(); }
+function openClip(s){
+  const c = clipOf(s); if(!c) return; closeClip();
+  const b = document.createElement("div"); b.className = "clipbox"; b.id = "clipBox"; b.setAttribute("role", "dialog"); b.setAttribute("aria-label", "Video");
+  b.innerHTML = `<div class="cb-bar"><a href="${storyHref(s)}">${esc(s.headline || "Read the story")}</a><button class="cb-x" type="button">Close</button></div>
+    <video src="${esc(c.src)}" ${/^\/img\/[a-z0-9\/-]{3,160}\.jpg$/.test(String(c.poster || "")) ? `poster="${esc(c.poster)}"` : ""} controls autoplay playsinline></video>`;
+  b.addEventListener("click", e => { if(e.target === b || e.target.classList.contains("cb-x")) closeClip(); });
+  document.body.appendChild(b);
+  try{ const p = b.querySelector("video").play(); if(p && p.catch) p.catch(() => {}); }catch(_){}
+}
+document.addEventListener("click", e => { const a = leadClipS && e.target.closest && e.target.closest("#leadPkg a.lp-map"); if(a){ e.preventDefault(); openClip(leadClipS); } });
+document.addEventListener("keydown", e => { if(e.key === "Escape") closeClip(); });
 document.addEventListener("keydown", e => { if((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("svid")){ e.preventDefault(); playVid(e.target); } });
 function renderStory(id){
   /* an old link may carry an id cut to 60 characters (before the 16 Nov 2026 fix): fall back to the story it starts */
@@ -5908,7 +5940,8 @@ function buildHero(){
       ${leadChecker(s)}
       <div class="lp-meta">${lastUpd(s) && new Date(lastUpd(s)) > new Date(s.time||0) ? `<span class="lp-upd">Updated ${esc(hhmm(lastUpd(s)))}</span>` : `<span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span>`}<a class="lp-read" href="${storyHref(s)}">Read the story</a></div>
     </div>
-    <a class="lp-map" href="${storyHref(s)}" style="--c:${pillar(s)}" aria-label="${artKick(s) === "Club" ? "Club colours" : artKick(s) === "Sport" ? "Illustration" : artKick(s) === "Photo" ? "Photo" : artKick(s) === "Breaking" ? "Breaking news picture" : artCaption(s) ? "Map" : "Picture"}: ${esc(artCaption(s) || s.headline || "")}">${flashBadge(s)}${storyArt(s,{zoom:430,aspect:1.05})}${frontCap(s) ? `<span class="mcap"${artKick(s) ? "" : ' style="font-size:10.5px;font-weight:400;padding:3px 7px;opacity:.85"'}>${artKick(s) ? `<b>${artKick(s)}</b> ` : ""}${esc(frontCap(s))}</span>` : ""}</a>`;
+    <a class="lp-map" href="${storyHref(s)}" style="--c:${pillar(s)}" aria-label="${artKick(s) === "Club" ? "Club colours" : artKick(s) === "Sport" ? "Illustration" : artKick(s) === "Photo" ? "Photo" : artKick(s) === "Breaking" ? "Breaking news picture" : artCaption(s) ? "Map" : "Picture"}: ${esc(artCaption(s) || s.headline || "")}">${flashBadge(s)}${storyArt(s,{zoom:430,aspect:1.05})}${frontCap(s) ? `<span class="mcap"${artKick(s) ? "" : ' style="font-size:10.5px;font-weight:400;padding:3px 7px;opacity:.85"'}>${artKick(s) ? `<b>${artKick(s)}</b> ` : ""}${esc(frontCap(s))}</span>` : ""}${clipOf(s) ? '<span class="lp-play"><i></i><b>Watch the video</b></span>' : ""}</a>`;
+  leadClipS = clipOf(s) ? s : null;
   (function(){
     const nm = lpTmp.querySelector("a.lp-map"), nt = lpTmp.querySelector(".lp-text"), ot = lpBox.querySelector(".lp-text");
     const oi = lpKeep && lpKeep.querySelector("svg > image"), ni = nm && nm.querySelectorAll("svg image");

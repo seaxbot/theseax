@@ -65,7 +65,20 @@
    "noNote": true,
    "researched": true,
    "time": "2026-12-25T00:01:00Z",
-   "researchNote": "Owner, 24 Dec 14:06: a thank-you post for readers since launch on 9 November, with the Facebook figure, site visits, stories and no pop-ups, as the lead from 00:01. Visits from the site's GoatCounter export to 23 December (18,798 since launch; 1,111 on 3 Dec; weeks of 637 and 4,979). Stories counted from the archive (1,447 first published since 9 Nov; 594 in 1 to 23 Dec). Facebook: Meta Business Suite insights read on 24 Dec for 24 Nov to 23 Dec (470.5K views, 95.0K viewers); earlier views from the Page's November insights. Groups: 175 with a live post in the posting log. Own reporting: 17 entries in data/own.json."
+   "researchNote": "Owner, 24 Dec 14:06: a thank-you post for readers since launch on 9 November, with the Facebook figure, site visits, stories and no pop-ups, as the lead from 00:01. Visits from the site's GoatCounter export to 23 December (18,798 since launch; 1,111 on 3 Dec; weeks of 637 and 4,979). Stories counted from the archive (1,447 first published since 9 Nov; 594 in 1 to 23 Dec). Facebook: Meta Business Suite insights read on 24 Dec for 24 Nov to 23 Dec (470.5K views, 95.0K viewers); earlier views from the Page's November insights. Groups: 175 with a live post in the posting log. Own reporting: 17 entries in data/own.json.",
+   "clip": {
+    "src": "/video/the-seax-christmas-sleigh-tracker.mp4",
+    "poster": "/img/video/the-seax-christmas-sleigh-tracker.jpg"
+   },
+   "charts": [
+    {
+     "kind": "video",
+     "src": "/video/the-seax-christmas-sleigh-tracker.mp4",
+     "poster": "/img/video/the-seax-christmas-sleigh-tracker.jpg",
+     "after": 0,
+     "caption": "Our Christmas sleigh tracker: a bit of festive fun from The Seax."
+    }
+   ]
   }
  ]
 }
