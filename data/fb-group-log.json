@@ -11318,6 +11318,51 @@
    "result": "live",
    "note": "Scheduled 14:02 run 24 Dec; crosspost from What's going on in and around Gosfield and Halstead (base) + Ongar Community Group, Southend discussion group, Billericay Locals Connected (4 groups), ref=fbg-x-essex; new hook: Ongar lit-up tractors, 3,000 gingerbread men for Southend Hospital baby unit, elves at Basildon Hospital, plus last trains and bin days; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:06; an hour since each group's last Seax post; confirmed live in my_posted_content 14:15",
    "batch": "1224-1414-xmas-page-b"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121836000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Maldon juicy Gossip (base) + Basildon LocalsConnect, Essex Kids, Wickford Unhinged, Billericay Community Support (5 groups), ref=fbg-x-essex; new hook: Met Office, breezy exceptionally mild Christmas Day, 14C Chelmsford, rain clears Boxing Day, colder air before New Year (story points only); illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:15; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:18)",
+   "batch": "1224-1417-mild-b"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121836000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Maldon juicy Gossip (base) + Basildon LocalsConnect, Essex Kids, Wickford Unhinged, Billericay Community Support (5 groups), ref=fbg-x-essex; new hook: Met Office, breezy exceptionally mild Christmas Day, 14C Chelmsford, rain clears Boxing Day, colder air before New Year (story points only); illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:15; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:18)",
+   "batch": "1224-1417-mild-b"
+  },
+  {
+   "g": "essex-kids",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121836000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Maldon juicy Gossip (base) + Basildon LocalsConnect, Essex Kids, Wickford Unhinged, Billericay Community Support (5 groups), ref=fbg-x-essex; new hook: Met Office, breezy exceptionally mild Christmas Day, 14C Chelmsford, rain clears Boxing Day, colder air before New Year (story points only); illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:15; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:18)",
+   "batch": "1224-1417-mild-b"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121836000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Maldon juicy Gossip (base) + Basildon LocalsConnect, Essex Kids, Wickford Unhinged, Billericay Community Support (5 groups), ref=fbg-x-essex; new hook: Met Office, breezy exceptionally mild Christmas Day, 14C Chelmsford, rain clears Boxing Day, colder air before New Year (story points only); illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:15; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:18)",
+   "batch": "1224-1417-mild-b"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798121836000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Maldon juicy Gossip (base) + Basildon LocalsConnect, Essex Kids, Wickford Unhinged, Billericay Community Support (5 groups), ref=fbg-x-essex; new hook: Met Office, breezy exceptionally mild Christmas Day, 14C Chelmsford, rain clears Boxing Day, colder air before New Year (story points only); illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:15; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:18)",
+   "batch": "1224-1417-mild-b"
   }
  ],
  "joins": [
