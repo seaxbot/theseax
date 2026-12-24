@@ -11633,6 +11633,42 @@
    "result": "live",
    "note": "Trial 2 Dec; 15:02 run",
    "batch": "1224-1511-xmaspage-south"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "broomfield-hospital-salvation-army-band-christmas-eve-carols",
+   "t": 1798125284203,
+   "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1514-broomfield"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "broomfield-hospital-salvation-army-band-christmas-eve-carols",
+   "t": 1798125284203,
+   "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1514-broomfield"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "broomfield-hospital-salvation-army-band-christmas-eve-carols",
+   "t": 1798125284203,
+   "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1514-broomfield"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "broomfield-hospital-salvation-army-band-christmas-eve-carols",
+   "t": 1798125284203,
+   "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1514-broomfield"
   }
  ],
  "joins": [
