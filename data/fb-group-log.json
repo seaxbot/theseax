@@ -11669,6 +11669,33 @@
    "result": "live",
    "note": "Trial 2 Dec; 15:02 run",
    "batch": "1224-1514-broomfield"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "hadleigh-little-wild-tribe-outdoor-nursery-ofsted-exceptional-four-areas",
+   "t": 1798125469843,
+   "h": "Hadleigh outdoor nursery rated 'exceptional' by Ofsted in four areas",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1517-hadleigh"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "hadleigh-little-wild-tribe-outdoor-nursery-ofsted-exceptional-four-areas",
+   "t": 1798125469843,
+   "h": "Hadleigh outdoor nursery rated 'exceptional' by Ofsted in four areas",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1517-hadleigh"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "hadleigh-little-wild-tribe-outdoor-nursery-ofsted-exceptional-four-areas",
+   "t": 1798125469843,
+   "h": "Hadleigh outdoor nursery rated 'exceptional' by Ofsted in four areas",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1517-hadleigh"
   }
  ],
  "joins": [
