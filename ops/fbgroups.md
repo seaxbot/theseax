@@ -1,3 +1,5 @@
+# STOP (Thu 24 Dec 2026, 08:41): THE KELLY TURKEYS GROUP POSTS ARE PAUSED. The story has a new headline and new news, so the fixed wording in the block below is out of date. Post NOTHING on this story in any group until the owner approves new wording here. Leave the posts already made as they are. Carry on with everything else, the Christmas in Essex page first.
+
 # OWNER PUSH (Thu 24 Dec 2026, FROM THE 06:02 RUN): TODAY'S LEAD, WITH FIXED WORDING. VERY TOP OF THE BRIEF.
 Owner, 00:56: "you should post this out on facebook groups across essex from 0600 -- but should be very careful legally -- stick to the facts -- play it straight - perhaps just one or two lines that give balance."
 Story "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes", https://theseax.com/story/danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes/ (add the group's ?ref=fbg-<group key> tag to the link as usual).
