@@ -1,8 +1,8 @@
-# Colchester investment fraudster Toby Cracknell jailed for 29 months
+# Colchester investment fraudster jailed for 29 months
 
 **Toby Cracknell, 30, took £144,000 from at least five people. He spent savings and inheritances on a trip across Asia, police said.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 24 December 2026, 14:25 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 24 December 2026, 14:25 (UK time). Updated: Thursday 24 December 2026, 19:01. Section: News. Topic: Court.
 
 ## Key points
 
