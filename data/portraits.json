@@ -8115,5 +8115,21 @@
   "licenseUrl": "",
   "source": "owner supplied 23 Dec 2026 (the House of Commons portrait he asked for)",
   "addedBy": "owner, 23 Dec 2026 14:31 (\"Farage pic for stories about him\"): add each new story about Mr Farage to ids; do not use on stories that only mention him"
+ },
+ {
+  "ids": [
+   "essex-christmas-eve-getaway-roads-rac-4-2-million-trips-roadworks-lifted"
+  ],
+  "match": "(?!x)x",
+  "name": "The M25 near Waltham Abbey",
+  "plainCaption": "The M25 near Waltham Abbey. Picture: The wub, Wikimedia Commons, CC BY-SA 4.0",
+  "wide": "/img/people/m25-waltham-abbey-wide.jpg",
+  "og": "/img/people/m25-waltham-abbey-og.jpg",
+  "creator": "The wub",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:M25_from_footbridge_near_Waltham_Abbey.jpg",
+  "addedBy": "owner, 24 Dec 2026 02:06 ('For RAC getaway story use Creative Commons M25 Essex stretch pic'); cropped from the original"
  }
 ]
