@@ -11786,6 +11786,15 @@
    "result": "pending",
    "note": "Trial 2 Dec; 21:02 run",
    "batch": "1224-2108-ambulance"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798146710000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Trial 2 Dec; 21:02 run; first Seax post in this group (join approved 24 Dec about 20:35)",
+   "batch": "1224-2111-mild-maldonjg"
   }
  ],
  "joins": [
