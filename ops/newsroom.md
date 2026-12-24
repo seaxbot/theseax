@@ -1,3 +1,5 @@
+# OWNER DROP (Thu 24 Dec 2026, 09:46): "drop the Diss trains story - not affecting trains". The fallen tree near Diss story, its travel line and ticker line are removed. Do NOT republish it or add it back to travel or the ticker unless Greater Anglia or National Rail says Essex stations are affected.
+
 # OWNER UPDATE 08:40 Thu 24 Dec 2026: the lead story (danbury-kellybronze...) has a new headline (the owner's own, set at 09:00: never reword it) and the RSPCA Assured statement in full. It stays the lead to 12:00. The hold stands: NO DESK TOUCHES IT, its headline included; replies go to the owner only.
 
 # OWNER STORY LIVE 05:31 Thu 24 Dec 2026: "southend-united-former-defender-richard-taylor-charged-with-rape" (owner's headline; second in "front", pinned until 12:00). ACTIVE CRIMINAL PROCEEDINGS.
