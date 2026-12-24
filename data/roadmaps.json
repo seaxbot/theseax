@@ -437,6 +437,10 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "broomfield-hospital-salvation-army-band-christmas-eve-carols": {
+  "none": "no road named",
+  "sig": "[[], \"Broomfield\", null]"
+ },
  "broomfield-hospital-trust-cqc-prosecution-two-girls-sepsis": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -2545,6 +2549,10 @@
  "nick-charrington-new-lord-lieutenant-of-essex": {
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
+ },
+ "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital": {
+  "none": "no road called Christmas Toy Drive near Colchester",
+  "sig": "[[\"Christmas Toy Drive\"], \"Colchester\", null]"
  },
  "north-stifford-31-homes-rare-thames-terrace-grassland-essex-wildlife-trust-objects": {
   "none": "no road named",
