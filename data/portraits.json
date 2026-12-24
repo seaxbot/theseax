@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "epping-memory-train-christmas-dementia-80-passengers"
+  ],
+  "name": "Passengers on the Memory Train Christmas trip on the Epping Ongar Railway",
+  "label": "Picture",
+  "wide": "/img/people/epping-memory-train-christmas-dementia-80-passengers-wide.jpg",
+  "og": "/img/people/epping-memory-train-christmas-dementia-80-passengers-og.jpg",
+  "creator": "Epping Forest District Council",
+  "provider": "Epping Forest District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.eppingforestdc.gov.uk/memory-train-christmas-celebration/",
+  "addedBy": "photo desk 24 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "c-colchester-institute-essex-wildlife-trust-10234-raised-2026"
   ],
   "name": "Picture supplied by Colchester Institute",
