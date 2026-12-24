@@ -11408,6 +11408,42 @@
    "result": "live",
    "note": "Scheduled 14:02 run 24 Dec; crosspost from Spotted in Harlow (base) + Wickford chat and views, Holland on sea community, New Leigh on Sea Residents, Loughton community (5 groups), ref=fbg-x-essex; new hook: exceptionally mild, Met Office 14C Chelmsford, no snow, tonight not below 12C there (story facts only); illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:15 to 14:19; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:22)",
    "batch": "1224-1420-mild-c"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798122240000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from DOVERCOURT/HARWICH/CLACTON/COLCHESTER no rules (base) + Southend Benfleet and Rochford, chelmsford community page, Basildon laindon (4 groups), ref=fbg-x-essex; new hook: Met Office says UK Christmas Day record could come under threat, 14C forecast for Chelmsford, breezy, sunny spells possible (story summary facts); illustration card; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:19; an hour since each group's last Seax post; OUR SOUTHEND (small) left out: two groups of that name in Add groups; all 4 confirmed live (base in feed, crossposts in my_posted_content 14:25)",
+   "batch": "1224-1424-mild-d"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798122240000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from DOVERCOURT/HARWICH/CLACTON/COLCHESTER no rules (base) + Southend Benfleet and Rochford, chelmsford community page, Basildon laindon (4 groups), ref=fbg-x-essex; new hook: Met Office says UK Christmas Day record could come under threat, 14C forecast for Chelmsford, breezy, sunny spells possible (story summary facts); illustration card; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:19; an hour since each group's last Seax post; OUR SOUTHEND (small) left out: two groups of that name in Add groups; all 4 confirmed live (base in feed, crossposts in my_posted_content 14:25)",
+   "batch": "1224-1424-mild-d"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798122240000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from DOVERCOURT/HARWICH/CLACTON/COLCHESTER no rules (base) + Southend Benfleet and Rochford, chelmsford community page, Basildon laindon (4 groups), ref=fbg-x-essex; new hook: Met Office says UK Christmas Day record could come under threat, 14C forecast for Chelmsford, breezy, sunny spells possible (story summary facts); illustration card; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:19; an hour since each group's last Seax post; OUR SOUTHEND (small) left out: two groups of that name in Add groups; all 4 confirmed live (base in feed, crossposts in my_posted_content 14:25)",
+   "batch": "1224-1424-mild-d"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798122240000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from DOVERCOURT/HARWICH/CLACTON/COLCHESTER no rules (base) + Southend Benfleet and Rochford, chelmsford community page, Basildon laindon (4 groups), ref=fbg-x-essex; new hook: Met Office says UK Christmas Day record could come under threat, 14C forecast for Chelmsford, breezy, sunny spells possible (story summary facts); illustration card; composer The Seax; fbcheck OK; legal x3; all 4 my_pending_content empty at 14:19; an hour since each group's last Seax post; OUR SOUTHEND (small) left out: two groups of that name in Add groups; all 4 confirmed live (base in feed, crossposts in my_posted_content 14:25)",
+   "batch": "1224-1424-mild-d"
   }
  ],
  "joins": [
