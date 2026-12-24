@@ -11471,6 +11471,33 @@
    "result": "live",
    "note": "Scheduled 14:02 run 24 Dec; crosspost from Essex Locals Connected (base) + SWF Locals Connected, Now that's what I call an Essex community (3 groups), ref=fbg-x-essex; new hook: bears Bruno and Bella's first Christmas, Great Wakering seven-year-old's Rochford card design, 6,544 presents in the Southend toy drive, plus what's open; Kings Road lights preview; composer The Seax; fbcheck OK; legal x3; all 3 my_pending_content empty at 14:25; an hour since each group's last Seax post; Loughton Mums & Dads and Everyone left out (its sister group Loughton Essex Mums and Dads already has the page, never the same story in both); all 3 confirmed live 14:28",
    "batch": "1224-1427-xmas-page-c"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "southend-rnli-boxing-day-dip-cancelled-strong-winds",
+   "t": 1798122605000,
+   "h": "Southend RNLI Boxing Day Dip cancelled over strong winds",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Our Southend (base, 10k) + The original City of Southend, Leigh-on-Sea 506 (3 groups), ref=fbg-x-southend; NEW STORY (weight 6, 13:53, time sensitive, over 15 minutes old); hook: dip at Jubilee Beach cancelled over strong winds forecast for Saturday; charity asks people to share so nobody turns up (story facts only); RNLI lifeboat library picture card; composer The Seax; fbcheck OK; legal x3; all 3 my_pending_content empty at 14:28; an hour since each group's last Seax post; We Love Leigh and We Love Southend left out (one post a day, used 06:27); all 3 confirmed live in my_posted_content 14:31",
+   "batch": "1224-1430-rnli-dip"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "southend-rnli-boxing-day-dip-cancelled-strong-winds",
+   "t": 1798122605000,
+   "h": "Southend RNLI Boxing Day Dip cancelled over strong winds",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Our Southend (base, 10k) + The original City of Southend, Leigh-on-Sea 506 (3 groups), ref=fbg-x-southend; NEW STORY (weight 6, 13:53, time sensitive, over 15 minutes old); hook: dip at Jubilee Beach cancelled over strong winds forecast for Saturday; charity asks people to share so nobody turns up (story facts only); RNLI lifeboat library picture card; composer The Seax; fbcheck OK; legal x3; all 3 my_pending_content empty at 14:28; an hour since each group's last Seax post; We Love Leigh and We Love Southend left out (one post a day, used 06:27); all 3 confirmed live in my_posted_content 14:31",
+   "batch": "1224-1430-rnli-dip"
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "southend-rnli-boxing-day-dip-cancelled-strong-winds",
+   "t": 1798122605000,
+   "h": "Southend RNLI Boxing Day Dip cancelled over strong winds",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Our Southend (base, 10k) + The original City of Southend, Leigh-on-Sea 506 (3 groups), ref=fbg-x-southend; NEW STORY (weight 6, 13:53, time sensitive, over 15 minutes old); hook: dip at Jubilee Beach cancelled over strong winds forecast for Saturday; charity asks people to share so nobody turns up (story facts only); RNLI lifeboat library picture card; composer The Seax; fbcheck OK; legal x3; all 3 my_pending_content empty at 14:28; an hour since each group's last Seax post; We Love Leigh and We Love Southend left out (one post a day, used 06:27); all 3 confirmed live in my_posted_content 14:31",
+   "batch": "1224-1430-rnli-dip"
   }
  ],
  "joins": [
