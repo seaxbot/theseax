@@ -1,7 +1,7 @@
 {
  "note": "Every Seax post into a Facebook group, newest last. Written by the groups desk (ops/fbgroups.md). The queue page merges it with the ticks saved in the browser.",
- "paused": false,
- "pauseReason": "Not paused. Group posting back on since 2 Dec 2026 (owner's trial); 250 groups a day standing from 16 Dec 2026. History of earlier pauses (27 to 29 Nov 2026) is in git history.",
+ "paused": true,
+ "pauseReason": "PAUSED 24 Dec 2026 12:15 UK by the 12:02 groups desk run: Facebook refused a Post click (mild Christmas Day story, Spotted in Harlow + Maldon juicy Gossip) with the message: \"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later.\" Nothing was posted on that click. Under the STOP rule all group posting is paused until the owner unpauses. Earlier history of pauses is in git history.",
  "posts": [
   {
    "g": "chelmsford-community-page-0684",
