@@ -11225,8 +11225,8 @@
    "s": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
    "t": 1798121045000,
    "h": "Danbury turkey firm disputes film claims as \"horrified\" RSPCA Assured suspends seven of its sites",
-   "result": "live",
-   "note": "Scheduled 14:02 run 24 Dec; single; owner's exact 08:41 wording, link ?ref=fbg-wickford-chat-group-9041, sign-off; headline and summary checked in edition.json 14:03; preview showed the owner's 09:00 headline and turkey picture; composer The Seax; fbcheck OK; legal x3; no Seax post pending (checked 14:03); seen live in group feed straight after posting; no rate-limit message",
+   "result": "pending",
+   "note": "Scheduled 14:02 run 24 Dec; single; owner's exact 08:41 wording, link ?ref=fbg-wickford-chat-group-9041, sign-off; headline and summary checked in edition.json 14:03; preview showed the owner's 09:00 headline and turkey picture; composer The Seax; fbcheck OK; legal x3; no Seax post pending (checked 14:03); seen live in group feed straight after posting; no rate-limit message 24 Dec 23:08 live check: still in my_pending_content, not published; corrected from live to pending.",
    "batch": "1224-1404-kelly-single"
   },
   {
