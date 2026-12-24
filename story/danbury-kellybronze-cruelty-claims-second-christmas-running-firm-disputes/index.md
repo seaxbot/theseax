@@ -2,7 +2,7 @@
 
 **RSPCA Assured says it is urgently investigating a new film by a campaigner. Kelly Turkeys disputes the claims and says the footage is heavily edited.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 09:01. Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 09:13. Section: News. Topic: Business.
 
 ## Key points
 
@@ -21,6 +21,14 @@ Kelly Turkeys, the Danbury firm behind the KellyBronze brand, strongly disputes 
 The company said it was "disappointed at the RSPCA's stance before even having spoken with us or conducting an investigation". It said it passed all 12 of its RSPCA audits last year.
 
 The Seax has not been able to verify the footage or the campaigner's claims independently, and is not aware of anyone being charged with an offence. RSPCA Assured's investigation has not finished.
+
+## What the film alleges
+
+The film was published on YouTube on Wednesday 23 December by the animal rights campaigner Joey Carbstrong, whose real name is Joseph Armstrong. He promotes veganism and has released undercover footage from other farms.
+
+It is his second film about the company. The first came out in December 2025.
+
+Mr Carbstrong alleges that turkeys were roughly handled while being caught and loaded into crates at sites rearing birds for KellyBronze this year, and that the handling broke animal welfare law. The company disputes that.
 
 ## What RSPCA Assured says
 
@@ -57,14 +65,6 @@ That statement reached The Seax about an hour before the one from RSPCA Assured.
 The Seax contacted the company again on Thursday morning about the suspensions and will add any further response.
 
 The company's statement refers to two edited videos totalling 4½ minutes. The versions of the film on Mr Carbstrong's YouTube channel are longer, at about 41 minutes and 15 minutes.
-
-## What the film alleges
-
-The film was published on YouTube on Wednesday 23 December by the animal rights campaigner Joey Carbstrong, whose real name is Joseph Armstrong. He promotes veganism and has released undercover footage from other farms.
-
-It is his second film about the company in two Christmases. The first came out in December 2025.
-
-Mr Carbstrong alleges that turkeys were roughly handled while being caught and loaded into crates at sites rearing birds for KellyBronze this year, and that the handling broke animal welfare law. The company disputes that.
 
 ## Last year's film
 
