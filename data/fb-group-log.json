@@ -11819,6 +11819,14 @@
    "h": "Essex toothache over Christmas: call NHS 111 for urgent dental care",
    "result": "live",
    "note": "Trial 2 Dec; 22:02 run; batch 1224-2212-dental (2 groups); composer The Seax; fbcheck OK; legal x3; dentist picture in preview; checked my_posted_content"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "broomfield-hospital-salvation-army-band-christmas-eve-carols",
+   "t": 1798151945377,
+   "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
+   "result": "pending",
+   "note": "Trial 2 Dec; 22:02 run; single; composer The Seax; fbcheck OK; legal x3; band picture in preview; submitted to group admins for approval"
   }
  ],
  "joins": [
