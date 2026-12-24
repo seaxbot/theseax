@@ -2,7 +2,7 @@
 
 **The RAC says Christmas Eve is one of the two busiest days of the getaway. Most roadworks on motorways and main roads have been lifted.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Thursday 24 December 2026, 01:58 (UK time). Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Thursday 24 December 2026, 01:58 (UK time). Updated: Thursday 24 December 2026, 02:16. Section: News. Topic: Transport.
 
 ## Key points
 
