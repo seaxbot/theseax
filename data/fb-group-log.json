@@ -11102,6 +11102,24 @@
    "result": "live",
    "note": "Scheduled 11:02 run 24 Dec; crosspost from NEW Beaulieu (base) + 4, ref=fbg-x-chelmsford; new hook: ECC wants the Housing Secretary to confirm by 10am on 30 Dec that the deadline moves from 6 Jan to at least 15 Jan; leader calls consulting over Christmas 'unacceptable' (story facts only, minister not named); gate picture card; composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending 11:35 to 11:37; over an hour since each group's last Seax post; all seen in my_posted_content 11:40",
    "batch": "1224-1139-wethersfield-harris-d"
+  },
+  {
+   "g": "radwinter-saffron-walden-7353",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798112534000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; sixth mild-Christmas batch, crosspost from Radwinter + Essex Locals Connected, ref=fbg-x-essex; new hook: breezy, mild, 14C forecast for Essex, some sunny spells possible; Met Office says UK record for the day could come under threat (all in the story); owner's illustration card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:41); over an hour since each group's last Seax post; Maldon juicy Gossip not offered in Add groups; both seen in my_posted_content 11:43",
+   "batch": "1224-1142-mild-f"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798112534000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; sixth mild-Christmas batch, crosspost from Radwinter + Essex Locals Connected, ref=fbg-x-essex; new hook: breezy, mild, 14C forecast for Essex, some sunny spells possible; Met Office says UK record for the day could come under threat (all in the story); owner's illustration card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:41); over an hour since each group's last Seax post; Maldon juicy Gossip not offered in Add groups; both seen in my_posted_content 11:43",
+   "batch": "1224-1142-mild-f"
   }
  ],
  "joins": [
