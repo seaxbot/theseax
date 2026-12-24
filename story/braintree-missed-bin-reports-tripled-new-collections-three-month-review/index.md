@@ -2,7 +2,7 @@
 
 **The council's first review of the new bins shows a rocky start in June. Things had improved by August and far more is being recycled.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Thursday 24 December 2026, 03:15 (UK time). Updated: Thursday 24 December 2026, 07:58. Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Thursday 24 December 2026, 03:15 (UK time). Updated: Thursday 24 December 2026, 10:56. Section: News. Topic: Council.
 
 ## Key points
 
@@ -72,7 +72,7 @@ The review says there has been no significant change to the waste budget so far.
 
 Council leader Cllr Tom Cunningham told the meeting he expects another review after six months.
 
-The Seax reported earlier this month that the council put £1 million into the plant that sorts recycling from the blue-lidded bins.
+The Seax reported earlier this month that [the council put £1 million into the plant that sorts recycling from the blue-lidded bins](https://theseax.com/story/braintree-council-1m-masons-recycling-plant-glass-blue-lidded-bins/).
 
 ## Sources
 
