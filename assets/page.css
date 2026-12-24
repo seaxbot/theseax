@@ -195,3 +195,7 @@ html,body{max-width:100%;overflow-x:clip}
 .totop:hover{background:var(--red)}
 .totop:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.totop{transition:none}}
+/* 24 Dec 2026, second pass (cosmetic): tap colour on phones, and the section menu fades at the right edge on a phone to show it scrolls */
+html{-webkit-tap-highlight-color:rgba(200,16,46,.14)}
+@media (max-width:900px){nav.sec .wrap{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent)}}
+@media (max-width:600px){.meta{flex-direction:column;align-items:flex-start;gap:3px}.meta .dot{display:none}}
