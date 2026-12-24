@@ -1694,6 +1694,18 @@ def story_extras(it, sec):
         t0 = parse_t(prev.get("t") or prev.get("first"))
         earlier = (f'<p class="earlier"><b>Earlier on this story:</b> <a href="/story/{E(fid)}/">{E(prev.get("h") or "")}</a>'
                    f'{(" (" + E(uk_day(t0)) + ")") if t0 else ""}</p>')
+    # "coverage" (owner, 24 Dec 2026: "Ensure there are physical links to our coverage in any ongoing stories"): a list of
+    # earlier (or later) Seax story ids on the same running story. Shown as a boxed list of links, newest first, in
+    # place of the single "Earlier on this story" line. The followUp story is always in the list.
+    cov = []
+    for c in ([fid] if fid else []) + [str(x) for x in (it.get("coverage") or []) if isinstance(x, str)]:
+        r = STORY_CTX["archive"].get(c)
+        if c and c != it.get("id") and r and c not in [x[0] for x in cov] and os.path.exists(os.path.join(ROOT, "story", c, "index.html")):
+            cov.append((c, r, parse_t(r.get("t") or r.get("first"))))
+    if it.get("coverage") and cov:
+        cov.sort(key=lambda x: x[2] or NOW, reverse=True)
+        earlier = ('<div class="next cov"><h2>Our coverage of this story</h2><ul>' + "".join(
+            f'<li><a href="/story/{E(c)}/">{E(r.get("h") or "")}</a>{(" (" + E(uk_day(t0)) + ")") if t0 else ""}</li>' for c, r, t0 in cov[:6]) + "</ul></div>")
     return nxt, earlier
 
 

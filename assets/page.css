@@ -143,7 +143,7 @@ figure.flashfig{position:relative}
 a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .next{margin:26px 0 0;padding:16px 18px;border:1px solid var(--line);border-left:5px solid var(--c,var(--red));border-radius:10px;background:var(--card)}
 .next h2{margin:0 0 8px;font-size:18px}.next ul{margin:0;padding-left:18px}.next li{margin:4px 0}
-.earlier{margin-top:18px;font-size:15px}.earlier a{text-decoration:underline}
+.next.cov a{text-decoration:underline;font-weight:600}.earlier{margin-top:18px;font-size:15px}.earlier a{text-decoration:underline}
 .pointer{margin-top:22px;font:600 15px var(--sans);color:var(--ink2)}
 .log-table{width:100%;border-collapse:collapse;font-size:15px}.log-table th,.log-table td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 .slink{color:#c8102e;font-weight:650;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.slink:hover{color:#8f0b20} /* links to our own earlier stories (owner, 21 Nov 2026) */
