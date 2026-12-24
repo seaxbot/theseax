@@ -3016,6 +3016,10 @@
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
+ "southend-rnli-boxing-day-dip-cancelled-strong-winds": {
+  "none": "roads called Marine Parade far apart near Southend-on-Sea: not sure which",
+  "sig": "[[\"Marine Parade\"], \"Southend-on-Sea\", null]"
+ },
  "southend-rough-sleeping-winter-offer-every-rough-sleeper-by-christmas-83-offers": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
