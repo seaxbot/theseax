@@ -11228,6 +11228,15 @@
    "result": "live",
    "note": "Scheduled 14:02 run 24 Dec; single; owner's exact 08:41 wording, link ?ref=fbg-wickford-chat-group-9041, sign-off; headline and summary checked in edition.json 14:03; preview showed the owner's 09:00 headline and turkey picture; composer The Seax; fbcheck OK; legal x3; no Seax post pending (checked 14:03); seen live in group feed straight after posting; no rate-limit message",
    "batch": "1224-1404-kelly-single"
+  },
+  {
+   "g": "events-in-essex-6969",
+   "s": "christmas-in-essex-page",
+   "t": 1798121760000,
+   "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; single; FIRST Seax post in this group (rules read 14:13: events only, nice things to do in Essex; no spam or repeats); hook on things to do from the box (Kings Road 95,000 lights for the air ambulance; Sleeping Beauty at Princes Theatre to 29 Dec; Rapunzel at Thameside) plus last trains, bin days, what's open; preview showed the Kings Road lights picture; composer The Seax; fbcheck OK; legal x3; my_pending_content empty; live in group feed at once",
+   "batch": "1224-1416-xmas-page-single"
   }
  ],
  "joins": [
