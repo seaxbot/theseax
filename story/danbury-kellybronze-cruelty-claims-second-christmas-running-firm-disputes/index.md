@@ -2,7 +2,7 @@
 
 **An animal rights campaigner has released new covert footage of the Essex turkey firm. Kelly Turkeys disputes his claims and says it is heavily edited.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Danbury, Essex, England. Published: Thursday 24 December 2026, 05:30 (UK time). Updated: Thursday 24 December 2026, 08:14. Section: News. Topic: Business.
 
 ## Key points
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Dan
 
 An Essex turkey producer is facing allegations of animal cruelty for the second Christmas in a row, after an animal rights campaigner released new covertly filmed footage. The company strongly disputes the claims.
 
-Kelly Turkeys, the Danbury firm behind the KellyBronze brand, said the footage is heavily edited and that parts of it appear to show birds being handled carefully. It said it takes any allegation of mistreatment "extremely seriously" and would act on any genuine failure by individuals.
+Kelly Turkeys, the Danbury firm behind the KellyBronze brand, said the footage is heavily edited and that parts of it appear to show birds being handled carefully. It said it takes any allegation of mistreatment "extremely seriously" and would take appropriate action if any unacceptable practices are identified.
 
 The film was published on YouTube on Wednesday 23 December by the animal rights campaigner Joey Carbstrong, whose real name is Joseph Armstrong. He promotes veganism and has released undercover footage from other farms. His first film about the company came out in December 2025.
 
@@ -26,15 +26,19 @@ The Seax has not been able to verify the footage or those claims independently, 
 
 ## What Kelly Turkeys says
 
-In a statement to The Seax, the company said: "Kelly Turkeys has built its business on a commitment to the highest standards of animal welfare. The care of our birds is fundamental to everything we do, and we take any allegation of mistreatment extremely seriously.
+In a revised statement sent to The Seax on Thursday morning, the company said: "Last year, Kelly Turkeys had 12 RSPCA audits, six of which were unannounced. We passed every one, and no concerns were raised about our practices. We are therefore disappointed at the RSPCA's stance before even having spoken with us or conducting an investigation.
+
+"Kelly Turkeys has built its business on a commitment to the highest standards of animal welfare. The care of our birds is fundamental to everything we do, and we take any allegation of mistreatment extremely seriously.
 
 "We have seen two edited videos totalling just 4½ minutes, filmed covertly over a six-month period. We strongly dispute the allegations in the accompanying commentary.
 
 "Contrary to what is alleged, significant parts of the footage appear to show birds being handled carefully and appropriately. We believe the footage has been heavily edited and presented in a way that does not always provide a fair or balanced picture of what is transpiring.
 
-"However, we recognise that any genuine failure by certain individuals to meet our animal welfare standards should be thoroughly investigated and addressed. We will therefore review any material carefully and take appropriate action. We are disappointed at the RSPCA's stance before even having spoken with us or conducting an investigation.
+"However, we recognise that any genuine failure by certain individuals to meet our animal welfare standards should be thoroughly investigated and addressed. We will therefore review any material carefully and take appropriate action if any unacceptable practices are identified.
 
 "We would reject any suggestion that animal mistreatment is an accepted part of our operations. Our commitment to animal welfare is longstanding, genuine and central to our business."
+
+This replaces the statement the company sent on Wednesday night. It does not say what stance by the RSPCA it is referring to, and RSPCA Assured has not yet replied to The Seax.
 
 The statement refers to two short edited videos. The versions of the film on Mr Carbstrong's YouTube channel are longer, at about 41 minutes and 15 minutes.
 
