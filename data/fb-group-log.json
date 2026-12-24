@@ -11750,6 +11750,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 15:02 run",
    "batch": "1224-1528-getaway"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798146390000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "pending",
+   "note": "Trial 2 Dec; 21:02 run",
+   "batch": "1224-2106-mild"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798146390000,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Trial 2 Dec; 21:02 run",
+   "batch": "1224-2106-mild"
   }
  ],
  "joins": [
