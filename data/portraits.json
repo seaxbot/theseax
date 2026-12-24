@@ -6832,8 +6832,7 @@
  },
  {
   "ids": [
-   "braintree-council-1m-masons-recycling-plant-glass-blue-lidded-bins",
-   "braintree-missed-bin-reports-tripled-new-collections-three-month-review"
+   "braintree-council-1m-masons-recycling-plant-glass-blue-lidded-bins"
   ],
   "name": "Recycling at the upgraded Masons facility near Ipswich",
   "label": "Picture",
@@ -8168,5 +8167,23 @@
   "noCaption": true,
   "plainCaption": "",
   "addedBy": "owner, 24 Dec 2026 07:33 ('Use this for Mild weather Christmas Day story')"
+ },
+ {
+  "ids": [
+   "braintree-missed-bin-reports-tripled-new-collections-three-month-review"
+  ],
+  "match": "(?!x)x",
+  "name": "Full wheelie bins and rubbish bags on a pavement",
+  "label": "Picture",
+  "wide": "/img/people/braintree-bins-overflowing-street-wide.jpg",
+  "og": "/img/people/braintree-bins-overflowing-street-og.jpg",
+  "creator": "",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "owner supplied",
+  "noCaption": true,
+  "plainCaption": "",
+  "addedBy": "owner, 24 Dec 2026 07:57 ('use this image for the bin collections story braintree')"
  }
 ]
