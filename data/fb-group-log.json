@@ -9301,8 +9301,8 @@
    "s": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
    "t": 1798099725000,
    "h": "Danbury: KellyBronze firm faces cruelty claims for second Christmas running",
-   "result": "pending",
-   "note": "Scheduled 08:02 run 24 Dec; OWNER PUSH, owner's exact wording and sign-off, ?ref=fbg-x-essex; turkey picture; composer The Seax; fbcheck OK; legal x3; headline and summary unchanged in edition.json; no Seax post pending (live-checked 08:05); over an hour since group's last Seax post; crossposted from Gosfield group (base held for admin approval); checked my_posted_content/my_pending_content 08:11",
+   "result": "live",
+   "note": "Scheduled 08:02 run 24 Dec; OWNER PUSH, owner's exact wording and sign-off, ?ref=fbg-x-essex; turkey picture; composer The Seax; fbcheck OK; legal x3; headline and summary unchanged in edition.json; no Seax post pending (live-checked 08:05); over an hour since group's last Seax post; crossposted from Gosfield group (base held for admin approval); checked my_posted_content/my_pending_content 08:11; admin approved, seen live 17:10 24 Dec",
    "batch": "1224-0808-kelly-a"
   },
   {
@@ -9886,8 +9886,8 @@
    "s": "christmas-in-essex-page",
    "t": 1798103870000,
    "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
-   "result": "pending",
-   "note": "Scheduled 09:02 run 24 Dec; Christmas in Essex page push, second batch, new hook (Epping Forest 1,000+ presents, Southend toy drive 6,544, bears Bruno and Bella); ?ref=fbg-x-essex; lights-house preview; composer The Seax; fbcheck OK; legal x3; over an hour since each group's last Seax post; crossposted from LOUGHTON ESSEX MUMS AND DADS (base submitted for admin approval; its earlier pending post approved 09:04, live-checked none pending 09:16); checked my_posted_content and my_pending_content 09:19",
+   "result": "live",
+   "note": "Scheduled 09:02 run 24 Dec; Christmas in Essex page push, second batch, new hook (Epping Forest 1,000+ presents, Southend toy drive 6,544, bears Bruno and Bella); ?ref=fbg-x-essex; lights-house preview; composer The Seax; fbcheck OK; legal x3; over an hour since each group's last Seax post; crossposted from LOUGHTON ESSEX MUMS AND DADS (base submitted for admin approval; its earlier pending post approved 09:04, live-checked none pending 09:16); checked my_posted_content and my_pending_content 09:19; admin approved, seen live 17:10 24 Dec",
    "batch": "1224-0917-xmaspage-b"
   },
   {
