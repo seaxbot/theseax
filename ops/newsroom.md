@@ -1,3 +1,8 @@
+# OWNER STORY LIVE 05:31 Thu 24 Dec 2026: "southend-united-former-defender-richard-taylor-charged-with-rape" (owner's headline; second in "front", pinned until 12:00). ACTIVE CRIMINAL PROCEEDINGS.
+- EVERY DESK: never change its headline, summary, words, points, sources or picture, and add nothing to it: no background, no comment, no detail of any kind, nothing about anyone else. Do not write another story on this case. The owner controls every change by hand.
+- Its picture is the court building, pinned in data/photo-requests.json. Never swap it for a picture of a person, a club, a ground or a badge.
+- GROUPS DESK: do NOT post this story in any Facebook group, and do not comment on it anywhere. X and the Facebook Page may carry it with its own headline only.
+
 # OWNER STORY LIVE 05:30 Thu 24 Dec 2026, AND IT IS THE LEAD (owner: "yes" to 05:30 at 00:51; "make this the lead" at 00:53). Story "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes", lead held by ownerUntil 12:00 Thu 24 Dec. The Wickford missing appeal is first in "front" under it.
 - EVERY DESK: never change its headline, summary, words, points, picture, caption or sources. No morning headline refresh on it, no "Latest" lines, no rewrite for style, no map, no extra links. Every word was checked with the owner.
 - ADD NOTHING AND UPDATE NOTHING. No desk adds a name, a link, a claim or a detail to it, or writes about this subject anywhere else, whatever other outlets report and whatever arrives by email. The owner controls every change to this story by hand (owner, 01:06: "i need full manual control"): nobody updates it, the owner's own session included, until he says so in his own words.
