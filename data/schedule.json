@@ -100,6 +100,15 @@
    "cmd": "python3 data/scheduled/2026-12-23-morning-two-publish.py",
    "done": "2026-12-23T05:31:09Z",
    "result": "ppened in 30 words or fewer, detail later\nbuild: 879 story pages from this edition, 1595 in archive, 14 briefings, 17 files changed\nPUSHED 91f9be7 (attempt 1, remote was bc4e438)\n \nALL LIVE AND PINNED"
+  },
+  {
+   "id": "thank-you-lead-2026-12-25",
+   "at": "2026-12-25T00:01:00Z",
+   "until": "2026-12-25T06:00:00Z",
+   "repeat_until": "LEAD SET",
+   "cmd": "python3 data/scheduled/2026-12-25-thank-you-publish.py",
+   "done": "",
+   "result": ""
   }
  ]
 }

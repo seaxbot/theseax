@@ -1,6 +1,24 @@
 [
  {
   "ids": [
+   "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups"
+  ],
+  "match": "(?!x)x",
+  "name": "Thank you, Essex",
+  "label": "Picture",
+  "wide": "/img/people/the-seax-thank-you-essex-wide.jpg",
+  "og": "/img/people/the-seax-thank-you-essex-og.jpg",
+  "creator": "",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "noCaption": true,
+  "plainCaption": "",
+  "addedBy": "owner session 24 Dec 2026: thank-you post picture"
+ },
+ {
+  "ids": [
    "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital"
   ],
   "match": "(?!x)x",
