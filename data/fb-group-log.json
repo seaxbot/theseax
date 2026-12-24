@@ -11803,6 +11803,22 @@
    "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
    "result": "pending",
    "note": "Trial 2 Dec; 22:02 run; single; composer The Seax; fbcheck OK; legal x3; band picture in preview; submitted to group admins for approval"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-nhs-111-urgent-dental-care-christmas-21000-patients",
+   "t": 1798150310368,
+   "h": "Essex toothache over Christmas: call NHS 111 for urgent dental care",
+   "result": "live",
+   "note": "Trial 2 Dec; 22:02 run; batch 1224-2212-dental (2 groups); composer The Seax; fbcheck OK; legal x3; dentist picture in preview; checked my_posted_content"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "essex-nhs-111-urgent-dental-care-christmas-21000-patients",
+   "t": 1798150310368,
+   "h": "Essex toothache over Christmas: call NHS 111 for urgent dental care",
+   "result": "live",
+   "note": "Trial 2 Dec; 22:02 run; batch 1224-2212-dental (2 groups); composer The Seax; fbcheck OK; legal x3; dentist picture in preview; checked my_posted_content"
   }
  ],
  "joins": [
