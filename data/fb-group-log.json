@@ -10922,6 +10922,33 @@
    "result": "live",
    "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Epping Forest) from Loughton Life + 2, ref=fbg-x-epping-forest #epping-forest; fact: ECC libraries open today close 5pm, shut 25 to 28 Dec, close 5.30pm 29 to 31 Dec (xmas-services.json libraries; new to these groups); save/pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; LOUGHTON ESSEX MUMS AND DADS skipped (Seax post pending, live check 11:21); no Seax post pending in these; over an hour since each group's last Seax post; all seen in my_posted_content 11:24",
    "batch": "1224-1123-guide-epping-forest"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "christmas-services",
+   "t": 1798111582000,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Tendring) from Holland on sea + 2, ref=fbg-x-tendring #tendring; fact: Tendring Pier Avenue offices close 4pm Christmas Eve, shut until Mon 4 Jan; out-of-hours emergencies 24 hours on 01255 222022 (xmas-services.json tendring offices; new to these groups); save/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:21); over an hour since each group's last Seax post; all seen in my_posted_content 11:27",
+   "batch": "1224-1126-guide-tendring"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "christmas-services",
+   "t": 1798111582000,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Tendring) from Holland on sea + 2, ref=fbg-x-tendring #tendring; fact: Tendring Pier Avenue offices close 4pm Christmas Eve, shut until Mon 4 Jan; out-of-hours emergencies 24 hours on 01255 222022 (xmas-services.json tendring offices; new to these groups); save/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:21); over an hour since each group's last Seax post; all seen in my_posted_content 11:27",
+   "batch": "1224-1126-guide-tendring"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "christmas-services",
+   "t": 1798111582000,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Tendring) from Holland on sea + 2, ref=fbg-x-tendring #tendring; fact: Tendring Pier Avenue offices close 4pm Christmas Eve, shut until Mon 4 Jan; out-of-hours emergencies 24 hours on 01255 222022 (xmas-services.json tendring offices; new to these groups); save/share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 11:21); over an hour since each group's last Seax post; all seen in my_posted_content 11:27",
+   "batch": "1224-1126-guide-tendring"
   }
  ],
  "joins": [
