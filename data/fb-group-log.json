@@ -11243,8 +11243,8 @@
    "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
    "t": 1798121425000,
    "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
-   "result": "pending",
-   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; base held for admin approval",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Canvey Island Friendly Page (base) + Laindon residents, Young Essex mums, Bishops Stortford-Dunmow, Frinton connect (5 groups, owner's 5-a-click limit), ref=fbg-x-essex; hook: Met Office, Chelmsford 14C Christmas Day, sunny spells possible, no snow, UK record 15.6C Devon 1920 (story facts only); story illustration card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:06; an hour since each group's last Seax post; base held for admin approval; approved by admin, notification seen 14:42",
    "batch": "1224-1410-mild-a"
   },
   {
@@ -11588,6 +11588,15 @@
    "result": "live",
    "note": "Scheduled 14:02 run 24 Dec; crosspost from Braintree Hub - Community Group (base) + Silver End & Witham Community Group, Silver End News & Events, Braintree Hub, Coggeshall essex (5 groups), ref=fbg-x-braintree; today's story (weight 5); Braintree hook: First Stop Braintree and Braintree Village donated gifts and were collection points as ambulance staff delivered 350+ presents to children in north Essex (story facts only); trust picture card; composer The Seax; fbcheck OK; legal x3; all 5 my_pending_content empty at 14:35; an hour since each group's last Seax post; all 5 confirmed live in my_posted_content 14:40",
    "batch": "1224-1437-ambulance-toys-braintree"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "southend-rnli-boxing-day-dip-cancelled-strong-winds",
+   "t": 1798123280000,
+   "h": "Southend RNLI Boxing Day Dip cancelled over strong winds",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; single in the small OUR SOUTHEND group, posted from its own page (not via Add groups, two groups share the name); hook: dip at Jubilee Beach called off over strong winds, entrants get an email (story facts only); ref=fbg-our-southend-caps-1628; RNLI library picture; composer The Seax; fbcheck OK; legal x3; my_pending_content empty 14:40; last Seax post 09:42; live in feed at once",
+   "batch": "1224-1441-rnli-single"
   }
  ],
  "joins": [
