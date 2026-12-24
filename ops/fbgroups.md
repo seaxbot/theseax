@@ -4,7 +4,7 @@
   https://theseax.com/story/danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes/
   Follow The Seax for the latest Essex news with no annoying pop-ups!
 - Owner, 08:44: "facebook group posts must be balanced and fair and legally sound". So never shorten the post: both sides go in every time. Never say or imply that cruelty is proven, that farms are shut, or that anyone has broken the law, and name no farm or worker.
-- The headline in edition.json and in the link preview must now read "Danbury turkey firm disputes claims as RSPCA Assured suspends seven sites" (changed 08:51 so the headline carries both sides). If the preview still shows the old headline, scrape that exact link again in the Sharing Debugger before clicking Post. If the headline or summary changes again, STOP this story.
+- The headline in edition.json and in the link preview must now read "Danbury turkey firm disputes film claims as "horrified" RSPCA Assured suspends seven of its sites" (owner's headline, 09:00). If the preview still shows the old headline, scrape that exact link again in the Sharing Debugger before clicking Post. If the headline or summary changes again, STOP this story.
 - Only groups that have NOT had the story. Do not post it again, comment, or edit posts in groups that already have it unless the owner says so here.
 
 # OWNER PUSH (Thu 24 Dec 2026, FROM THE 06:02 RUN): TODAY'S LEAD, WITH FIXED WORDING. VERY TOP OF THE BRIEF.
