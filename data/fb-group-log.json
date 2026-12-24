@@ -10544,6 +10544,33 @@
    "result": "live",
    "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Thurrock) from Your East Tilbury, ref=fbg-x-thurrock #thurrock; fact: Thurrock Monday rounds to Tue 29 Dec and Tue 5 Jan, normal from Mon 11 Jan (xmas-services.json binTable, not used in these groups before); save ask; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:26",
    "batch": "1224-1025-guide-thurrock"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "christmas-services",
+   "t": 1798108171685,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Tendring) from Frinton talk, ref=fbg-x-tendring #tendring; facts: ECC recycling centres close 1pm Christmas Eve, shut 25 and 26 Dec; Tendring Mon 28 Dec bins to Wed 30 Dec (xmas-services.json recycling.intro, councils.tendring binTable; new to these groups); pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; seen in my_posted_content 10:29",
+   "batch": "1224-1028-guide-tendring"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "christmas-services",
+   "t": 1798108171685,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Tendring) from Frinton talk, ref=fbg-x-tendring #tendring; facts: ECC recycling centres close 1pm Christmas Eve, shut 25 and 26 Dec; Tendring Mon 28 Dec bins to Wed 30 Dec (xmas-services.json recycling.intro, councils.tendring binTable; new to these groups); pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; seen in my_posted_content 10:29",
+   "batch": "1224-1028-guide-tendring"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "christmas-services",
+   "t": 1798108171685,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Tendring) from Frinton talk, ref=fbg-x-tendring #tendring; facts: ECC recycling centres close 1pm Christmas Eve, shut 25 and 26 Dec; Tendring Mon 28 Dec bins to Wed 30 Dec (xmas-services.json recycling.intro, councils.tendring binTable; new to these groups); pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; seen in my_posted_content 10:29",
+   "batch": "1224-1028-guide-tendring"
   }
  ],
  "joins": [
