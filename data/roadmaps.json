@@ -906,6 +906,17 @@
   "none": "no road named",
   "sig": "[[], \"Clacton-on-Sea\", null]"
  },
+ "clacton-cadent-gas-pipes-replaced-32-weeks-jaywick-lane-4-january": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-24T15:38:08Z",
+  "road": "Jaywick Lane",
+  "sig": "[[\"Jaywick Lane\", \"Bluehouse Gardens\", \"Omar Avenue\", \"Bluehouse Avenue\", \"St Johns Road\", \"Wordsworth Way\", \"Legerton Drive\", \"Powell Close\", \"Little Clacton Road\", \"St Johns Service Road\", \"Cloes Lane\", \"Woodrows Lane\", \"Orchard Close\", \"Cottage Grove\", \"Peter Bruff Avenue\", \"Hampstead Avenue\"], \"Clacton-on-Sea\", null]",
+  "src": "/img/maps/clacton-cadent-gas-pipes-replaced-32-weeks-jaywick-lane-4-january.svg",
+  "town": "Clacton-on-Sea",
+  "w": 1200
+ },
  "clacton-carnarvon-road-car-park-closes-january-carnarvon-terrace": {
   "after": 0,
   "h": 750,
@@ -1940,6 +1951,10 @@
  "essex-weekend-travel-2026-11-28": {
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
+ },
+ "essex-wildlife-trust-wins-for-wildlife-2026-ringed-plover-fen-mason-wasp": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "essex-will-never-forget-fund-battlefield-visits-schools-veterans-village": {
   "none": "no road named",
@@ -3286,6 +3301,10 @@
   "sig": "[[], null, null]"
  },
  "tendring-council-tax-discounts-second-homes-premium-2027-28": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton-on-Sea\", null]"
+ },
+ "tendring-council-tax-support-backdating-consultation-open-11-january": {
   "none": "no road named",
   "sig": "[[], \"Clacton-on-Sea\", null]"
  },
