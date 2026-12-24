@@ -1,3 +1,11 @@
+# ALL FACEBOOK POSTING PAUSED UNTIL 06:00 UK ON FRI 25 DEC 2026 (owner, Thu 24 Dec 2026, 17:14: "pause facebook posting until 0600 tomorrow"). READ THIS FIRST.
+- "paused" is true in data/fb-group-log.json, with "pausedUntil": "2026-12-25T06:00:00Z". Until 06:00 UK on Fri 25 Dec: NO Post click, NO comment, NO share, NO edit of an earlier post, NO join request, in any group or on the Page. Do not open a composer. A run before then stops at step 1 and reports "paused by the owner until 06:00".
+- The 250 groups target for 24 Dec is dropped. Do not try to catch it up.
+- The Page round-ups are paused for the same time by data/fb-pause.json (tools/fbdigest.py reads it and lifts itself at 06:00).
+- RESUME: the first run at or after 06:00 UK on Fri 25 Dec (the 06:02 run) sets "paused" to false itself, removes "pausedUntil", writes the reason ("owner's pause ended 06:00 25 Dec"), pushes, and then posts by the normal standing rules below. A timed job (data/scheduled/2026-12-25-fb-unpause.py, from 05:45) also lifts the flag, so it may already be false.
+- WHEN POSTING RESUMES: Facebook refused the first Post click of three runs in a row before this pause (15:31, 16:08, 17:06 on 24 Dec). The rule below still stands: if the rate-limit message appears, do not retry, stop for that run, log it, and email the owner if it happens two runs in a row. No more than 5 groups on one Post click.
+- Everything else is unchanged: the Kelly Turkeys wording, the Richard Taylor ban, fbcheck first, Page only.
+
 # GROUP POSTING BACK ON FROM 13:00 TODAY (owner, Thu 24 Dec 2026, 12:20: "You can resume the Facebook group postings from 1300"). READ THIS FIRST.
 - "paused" is false again in data/fb-group-log.json. NO Post click before 13:00 UK. The 13:02 run is the first to post.
 - WHY IT STOPPED: at 12:15 Facebook refused a Post click with its rate-limit message ("We limit how often you can post, comment or do other things in a given amount of time"). The run before it made 4 Post clicks in 7 minutes, one of them going to 7 groups at once.

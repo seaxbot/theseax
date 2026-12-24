@@ -288,6 +288,12 @@ def main():
         ok = who.get("name") == fbpage.PAGE_NAME
         print(f"CHECK: token belongs to {who.get('name')!r} ({'OK, The Seax Page' if ok else 'NOT The Seax Page'})")
         sys.exit(0 if ok else 1)
+    # Timed pause (owner, 24 Dec 2026 17:14: "pause facebook posting until 0600 tomorrow"). data/fb-pause.json
+    # {"until": "YYYY-MM-DDTHH:MM:SSZ", "reason": text}: nothing is posted to the Page before that time. It lifts itself.
+    pz = fbpage.load(os.path.join(ROOT, "data", "fb-pause.json"), {})
+    pu = fbpage.parse_t(pz.get("until")) if isinstance(pz, dict) and pz.get("until") else None
+    if pu and now < pu and "--dry-run" not in a and "--choose" not in a:
+        print(f"Facebook posting paused until {pz['until']}: {pz.get('reason', '')}"); return
     if slot == "push":  # owner-requested single-story Page posts from data/social-push.json (owner, 23 Nov 2026)
         return push_posts(now, st, posts)
     if slot == "auto":

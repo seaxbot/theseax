@@ -109,6 +109,15 @@
    "cmd": "python3 data/scheduled/2026-12-25-thank-you-publish.py",
    "done": "",
    "result": ""
+  },
+  {
+   "id": "fb-unpause-2026-12-25",
+   "at": "2026-12-25T05:45:00Z",
+   "until": "2026-12-25T09:00:00Z",
+   "repeat_until": "UNPAUSED",
+   "cmd": "python3 data/scheduled/2026-12-25-fb-unpause.py",
+   "done": "",
+   "result": ""
   }
  ]
 }
