@@ -2,7 +2,7 @@
 
 **Aiden Rye, 41, took three parcels from a doorstep in Greenstead Road. He also admitted nine shop thefts and a burglary.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 24 December 2026, 14:15 (UK time). Section: News. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 24 December 2026, 14:15 (UK time). Updated: Thursday 24 December 2026, 18:54. Section: News. Topic: Court.
 
 ## Key points
 
