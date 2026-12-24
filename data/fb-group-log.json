@@ -11714,6 +11714,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 15:02 run",
    "batch": "1224-1520-mild"
+  },
+  {
+   "g": "new-leigh-on-sea-residents",
+   "s": "southend-rnli-boxing-day-dip-cancelled-strong-winds",
+   "t": 1798125864125,
+   "h": "Southend RNLI Boxing Day Dip cancelled over strong winds",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1524-rnli"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "southend-rnli-boxing-day-dip-cancelled-strong-winds",
+   "t": 1798125864125,
+   "h": "Southend RNLI Boxing Day Dip cancelled over strong winds",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1524-rnli"
   }
  ],
  "joins": [
