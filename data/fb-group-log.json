@@ -10703,8 +10703,8 @@
    "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
    "t": 1798110410000,
    "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
-   "result": "pending",
-   "note": "Scheduled 11:02 run 24 Dec; new story (weight 8, 10:43), crosspost from Gosfield (base) + 8, ref=fbg-x-braintree; hook: ECC leader wants consultation deadline moved from 6 Jan to at least 15 Jan, consulting over Christmas 'unacceptable' (story facts only, minister not named); gate picture card; composer The Seax; fbcheck OK; legal x3; bases and all crosspost groups live-checked no Seax post pending; over an hour since each group's last Seax post; checked my_posted_content / my_pending_content 11:08",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; new story (weight 8, 10:43), crosspost from Gosfield (base) + 8, ref=fbg-x-braintree; hook: ECC leader wants consultation deadline moved from 6 Jan to at least 15 Jan, consulting over Christmas 'unacceptable' (story facts only, minister not named); gate picture card; composer The Seax; fbcheck OK; legal x3; bases and all crosspost groups live-checked no Seax post pending; over an hour since each group's last Seax post; checked my_posted_content / my_pending_content 11:08; approved (notification seen 12:12)",
    "batch": "1224-1106-wethersfield-harris-a"
   },
   {
@@ -11126,8 +11126,8 @@
    "s": "christmas-in-essex-page",
    "t": 1798113944275,
    "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
-   "result": "pending",
-   "note": "Scheduled 12:02 run 24 Dec; single, ref=fbg-laindon-residents-community; hook: Basildon Hospital elves, Rapunzel at the Thameside in Grays, Chelmsford house with 95,000 lights; lights-house preview shown; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 12:06); submitted to group admins for approval",
+   "result": "live",
+   "note": "Scheduled 12:02 run 24 Dec; single, ref=fbg-laindon-residents-community; hook: Basildon Hospital elves, Rapunzel at the Thameside in Grays, Chelmsford house with 95,000 lights; lights-house preview shown; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 12:06); submitted to group admins for approval; approved 12:06 (notification)",
    "batch": "1224-1207-xpage-laindon"
   },
   {
@@ -11144,9 +11144,81 @@
    "s": "christmas-services",
    "t": 1798114162919,
    "h": "Christmas in Essex: bins, tips, pharmacies and trains",
-   "result": "unconfirmed",
-   "note": "Scheduled 12:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost from The original City of Southend + Our Southend, ref=fbg-x-southend #southend; fact: Stock Road and Leigh Marshes recycling centres closed 25, 26 Dec and 1 Jan (xmas-services.json), new to both; ask: save or share with family who are hosting; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 12:04/12:09); an hour since each group's last Seax post",
+   "result": "live",
+   "note": "Scheduled 12:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost from The original City of Southend + Our Southend, ref=fbg-x-southend #southend; fact: Stock Road and Leigh Marshes recycling centres closed 25, 26 Dec and 1 Jan (xmas-services.json), new to both; ask: save or share with family who are hosting; owner's illustration in preview; composer The Seax; fbcheck OK; legal x3; no Seax post pending (live check 12:04/12:09); an hour since each group's last Seax post; crossposted and approved by admin 12:09 (notifications)",
    "batch": "1224-1208-guide-southend"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
+   "t": 1798114353002,
+   "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
+   "result": "live",
+   "note": "Scheduled 12:02 run 24 Dec; crosspost from Your East Tilbury (base) + 7, ref=fbg-x-essex; new hook: ECC has written to the Housing Secretary asking for more time to respond to plans to expand the site; responses due 6 Jan, council wants at least 15 Jan (story facts only, minister not named, no adjectives); main gate picture card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (base live-checked 12:09); an hour since each group's last Seax post; Corringham and All Things Canvey and Canvey Island Friendly left out (Thurrock-only / Canvey-only remits), Loughton Life left out (no council politics)",
+   "batch": "1224-1212-wethersfield-harris-e"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
+   "t": 1798114353002,
+   "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
+   "result": "live",
+   "note": "Scheduled 12:02 run 24 Dec; crosspost from Your East Tilbury (base) + 7, ref=fbg-x-essex; new hook: ECC has written to the Housing Secretary asking for more time to respond to plans to expand the site; responses due 6 Jan, council wants at least 15 Jan (story facts only, minister not named, no adjectives); main gate picture card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (base live-checked 12:09); an hour since each group's last Seax post; Corringham and All Things Canvey and Canvey Island Friendly left out (Thurrock-only / Canvey-only remits), Loughton Life left out (no council politics)",
+   "batch": "1224-1212-wethersfield-harris-e"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
+   "t": 1798114353002,
+   "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
+   "result": "live",
+   "note": "Scheduled 12:02 run 24 Dec; crosspost from Your East Tilbury (base) + 7, ref=fbg-x-essex; new hook: ECC has written to the Housing Secretary asking for more time to respond to plans to expand the site; responses due 6 Jan, council wants at least 15 Jan (story facts only, minister not named, no adjectives); main gate picture card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (base live-checked 12:09); an hour since each group's last Seax post; Corringham and All Things Canvey and Canvey Island Friendly left out (Thurrock-only / Canvey-only remits), Loughton Life left out (no council politics)",
+   "batch": "1224-1212-wethersfield-harris-e"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
+   "t": 1798114353002,
+   "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
+   "result": "live",
+   "note": "Scheduled 12:02 run 24 Dec; crosspost from Your East Tilbury (base) + 7, ref=fbg-x-essex; new hook: ECC has written to the Housing Secretary asking for more time to respond to plans to expand the site; responses due 6 Jan, council wants at least 15 Jan (story facts only, minister not named, no adjectives); main gate picture card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (base live-checked 12:09); an hour since each group's last Seax post; Corringham and All Things Canvey and Canvey Island Friendly left out (Thurrock-only / Canvey-only remits), Loughton Life left out (no council politics)",
+   "batch": "1224-1212-wethersfield-harris-e"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
+   "t": 1798114353002,
+   "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
+   "result": "unconfirmed",
+   "note": "Scheduled 12:02 run 24 Dec; crosspost from Your East Tilbury (base) + 7, ref=fbg-x-essex; new hook: ECC has written to the Housing Secretary asking for more time to respond to plans to expand the site; responses due 6 Jan, council wants at least 15 Jan (story facts only, minister not named, no adjectives); main gate picture card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (base live-checked 12:09); an hour since each group's last Seax post; Corringham and All Things Canvey and Canvey Island Friendly left out (Thurrock-only / Canvey-only remits), Loughton Life left out (no council politics)",
+   "batch": "1224-1212-wethersfield-harris-e"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
+   "t": 1798114353002,
+   "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
+   "result": "unconfirmed",
+   "note": "Scheduled 12:02 run 24 Dec; crosspost from Your East Tilbury (base) + 7, ref=fbg-x-essex; new hook: ECC has written to the Housing Secretary asking for more time to respond to plans to expand the site; responses due 6 Jan, council wants at least 15 Jan (story facts only, minister not named, no adjectives); main gate picture card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (base live-checked 12:09); an hour since each group's last Seax post; Corringham and All Things Canvey and Canvey Island Friendly left out (Thurrock-only / Canvey-only remits), Loughton Life left out (no council politics)",
+   "batch": "1224-1212-wethersfield-harris-e"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
+   "t": 1798114353002,
+   "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
+   "result": "unconfirmed",
+   "note": "Scheduled 12:02 run 24 Dec; crosspost from Your East Tilbury (base) + 7, ref=fbg-x-essex; new hook: ECC has written to the Housing Secretary asking for more time to respond to plans to expand the site; responses due 6 Jan, council wants at least 15 Jan (story facts only, minister not named, no adjectives); main gate picture card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (base live-checked 12:09); an hour since each group's last Seax post; Corringham and All Things Canvey and Canvey Island Friendly left out (Thurrock-only / Canvey-only remits), Loughton Life left out (no council politics)",
+   "batch": "1224-1212-wethersfield-harris-e"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "wethersfield-essex-county-council-leader-peter-harris-letter-rayner-extend-consultation",
+   "t": 1798114353002,
+   "h": "Wethersfield: Essex council leader demands more time over asylum site plans",
+   "result": "unconfirmed",
+   "note": "Scheduled 12:02 run 24 Dec; crosspost from Your East Tilbury (base) + 7, ref=fbg-x-essex; new hook: ECC has written to the Housing Secretary asking for more time to respond to plans to expand the site; responses due 6 Jan, council wants at least 15 Jan (story facts only, minister not named, no adjectives); main gate picture card; composer The Seax; fbcheck OK; legal x3; no Seax post pending (base live-checked 12:09); an hour since each group's last Seax post; Corringham and All Things Canvey and Canvey Island Friendly left out (Thurrock-only / Canvey-only remits), Loughton Life left out (no council politics)",
+   "batch": "1224-1212-wethersfield-harris-e"
   }
  ],
  "joins": [
