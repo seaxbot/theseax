@@ -2058,6 +2058,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "hadleigh-little-wild-tribe-outdoor-nursery-ofsted-exceptional-four-areas": {
+  "none": "no road named",
+  "sig": "[[], \"Hadleigh\", null]"
+ },
  "hadleigh-solby-wood-farm-160-homes-appeal-allowed-grey-belt": {
   "after": 0,
   "h": 750,
