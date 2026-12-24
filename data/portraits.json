@@ -8132,5 +8132,23 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source": "https://commons.wikimedia.org/wiki/File:M25_from_footbridge_near_Waltham_Abbey.jpg",
   "addedBy": "owner, 24 Dec 2026 02:06 ('For RAC getaway story use Creative Commons M25 Essex stretch pic'); cropped from the original"
+ },
+ {
+  "ids": [
+   "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes"
+  ],
+  "match": "(?!x)x",
+  "name": "A bronze turkey",
+  "label": "Picture",
+  "wide": "/img/people/danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes-wide.jpg",
+  "og": "/img/people/danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes-og.jpg",
+  "creator": "",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "owner supplied",
+  "noCaption": true,
+  "plainCaption": "",
+  "addedBy": "owner, 24 Dec 2026 00:19 (no caption: owner, 01:01)"
  }
 ]
