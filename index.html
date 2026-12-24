@@ -946,6 +946,16 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .clipbox .cb-bar{width:min(100%,1180px);display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:10px}
 .clipbox .cb-bar a{color:#fff;font-weight:700;font-size:15px;text-decoration:underline}
 .clipbox .cb-x{background:#fff;color:#1b2a44;border:0;border-radius:999px;font:inherit;font-weight:800;font-size:14px;padding:8px 16px;cursor:pointer}
+/* 24 Dec 2026 polish. Back to top (the front page is very long on a phone), a "New" flag on stories published since
+   the reader's last visit, and the Council Watch side panel no longer stretches into an empty block when few meetings are due. */
+.totop{position:fixed;right:18px;bottom:18px;z-index:90;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font:700 21px/46px var(--sans);text-align:center;text-decoration:none;box-shadow:0 6px 20px rgba(14,27,48,.28);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{background:var(--red)}
+.totop:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+a.is-new h3::before{content:"New";display:inline-block;vertical-align:middle;position:relative;top:-2px;margin-right:7px;padding:3px 6px 3px;border-radius:4px;background:var(--red);color:#fff;font:800 10px/1 var(--sans);letter-spacing:.09em;text-transform:uppercase}
+@media (min-width:901px){.cw-side{align-self:start;position:sticky;top:16px}}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}}
+@media print{.totop{display:none}}
 
 .fp-grid{align-items:stretch}
 .latest{background:var(--card);border:1px solid var(--hair);padding:16px 18px 14px;display:flex;flex-direction:column;contain:size;min-height:0}
@@ -1649,7 +1659,7 @@ apply();setInterval(apply,300000)}catch(e){}})();</script>
   <div class="wrap">
     <div class="bh"><h2>What's On<small>Fireworks, festivals, lights and live sport</small></h2><div class="tools" id="evTools"></div></div>
     <!--seax-xmas--><p style="margin:0 0 16px;font:700 16px var(--sans)"><a href="/whats-on/christmas/" style="color:var(--red);text-decoration:underline">Christmas in Essex: every lights switch-on, market, light trail and panto in one list →</a></p><!--/seax-xmas-->
-    <div class="events" id="events"><!--seax-s:events--><p><b><a href="https://www.yourthurrock.com/2026/11/02/christmas-comes-early-as-santa-clause-lane-opens-at-the-baytree-shopping-centre/" target="_blank" rel="noopener">Santa Claus Lane Christmas store and sleigh photo spot</a></b>, The Baytree Shopping Centre, Brentwood, Mon to Sat 9am to 5pm, Sun 10am to 4pm. A seasonal shop selling decorations next to Sports Direct, with a festive sleigh and throne for photos.</p><p><b><a href="https://www.yourharlow.com/2026/11/12/santas-grotto-returns-to-the-harvey-centre/" target="_blank" rel="noopener">Santa&#x27;s Grotto at the Harvey Centre (35th year)</a></b>, The Harvey Centre, Harlow, Mon to Sat 10am to 5pm (closed 1pm to 2pm on weekdays), Sun 11am to 4pm; Christmas Eve 10am to 3pm, booking needed, £8 per child, including a gift. Santa returns to the Harlow shopping centre seven days a week, with a singing animatronic reindeer, a selfie sleigh and dog-friendly sessions on Tuesdays and Wednesdays.</p><p><b><a href="https://www.visitessex.com/whats-on/epping-ongar-railway-lights-party-express-train-p2697811" target="_blank" rel="noopener">Epping Ongar Railway Lights Party Express</a></b>, Chipping Ongar, 4pm to 8pm, £22 to £25. Festive light-up train rides on the heritage line.</p><p><b><a href="https://www.visitessex.com/whats-on/christmas-special-p2678311" target="_blank" rel="noopener">Audley End Railway Christmas Special</a></b>, Audley End, Saffron Walden, Various, £11.75 to £23.50. Festive rides on the miniature railway.</p><p><b><a href="https://www.colchesterzoologicalsociety.com/event/magic-of-christmas/" target="_blank" rel="noopener">Magic of Christmas at Colchester Zoo</a></b>, Colchester Zoo, Stanway, Selected weekends, then daily 19 to 24 Dec, Free for Zoo members; Santa Experience £17. Present trail, reindeer stable, shows and an optional Santa Experience.</p><p><b><a href="https://www.visiteppingforest.org/events/whats-on/santa-claws-tree-house-grotto-p2294881" target="_blank" rel="noopener">Santa Claws Tree House Grotto at Get To Know Animals</a></b>, Get To Know Animals, Epping Road, Epping, Booked slots, closed Mondays; arrive 15 minutes early, £15 per child, including one adult, zoo entry and a gift. Children meet Santa and one of the indoor zoo&#x27;s animals in a new tree house, reached by stairs with no step-free access; booking is needed.</p><p><b><a href="https://southendtoday.co.uk/scotts-light-up-the-night/" target="_blank" rel="noopener">Scott&#x27;s Light Up the Night</a></b>, Scott&#x27;s garden centre, Rochford, 30 evenings from 21 November to 3 January, £7 adults and children, under-2s free. An evening light trail at the Rochford garden centre over the festive season.</p><p><b><a href="https://www.visitessex.com/whats-on/lumina-p2650641" target="_blank" rel="noopener">Lumina</a></b>, South Woodham Ferrers, 4.30pm to 7pm, £12.95 to £40. Illuminated after-dark trail running into February.</p><!--/seax-s:events--></div>
+    <div class="events" id="events"><!--seax-s:events--><p><b><a href="https://www.yourthurrock.com/2026/11/02/christmas-comes-early-as-santa-clause-lane-opens-at-the-baytree-shopping-centre/" target="_blank" rel="noopener">Santa Claus Lane Christmas store and sleigh photo spot</a></b>, The Baytree Shopping Centre, Brentwood, Mon to Sat 9am to 5pm, Sun 10am to 4pm. A seasonal shop selling decorations next to Sports Direct, with a festive sleigh and throne for photos.</p><p><b><a href="https://www.visitessex.com/whats-on/epping-ongar-railway-lights-party-express-train-p2697811" target="_blank" rel="noopener">Epping Ongar Railway Lights Party Express</a></b>, Chipping Ongar, 4pm to 8pm, £22 to £25. Festive light-up train rides on the heritage line.</p><p><b><a href="https://www.visitessex.com/whats-on/christmas-special-p2678311" target="_blank" rel="noopener">Audley End Railway Christmas Special</a></b>, Audley End, Saffron Walden, Various, £11.75 to £23.50. Festive rides on the miniature railway.</p><p><b><a href="https://www.colchesterzoologicalsociety.com/event/magic-of-christmas/" target="_blank" rel="noopener">Magic of Christmas at Colchester Zoo</a></b>, Colchester Zoo, Stanway, Selected weekends, then daily 19 to 24 Dec, Free for Zoo members; Santa Experience £17. Present trail, reindeer stable, shows and an optional Santa Experience.</p><p><b><a href="https://www.visiteppingforest.org/events/whats-on/santa-claws-tree-house-grotto-p2294881" target="_blank" rel="noopener">Santa Claws Tree House Grotto at Get To Know Animals</a></b>, Get To Know Animals, Epping Road, Epping, Booked slots, closed Mondays; arrive 15 minutes early, £15 per child, including one adult, zoo entry and a gift. Children meet Santa and one of the indoor zoo&#x27;s animals in a new tree house, reached by stairs with no step-free access; booking is needed.</p><p><b><a href="https://southendtoday.co.uk/scotts-light-up-the-night/" target="_blank" rel="noopener">Scott&#x27;s Light Up the Night</a></b>, Scott&#x27;s garden centre, Rochford, 30 evenings from 21 November to 3 January, £7 adults and children, under-2s free. An evening light trail at the Rochford garden centre over the festive season.</p><p><b><a href="https://www.visitessex.com/whats-on/lumina-p2650641" target="_blank" rel="noopener">Lumina</a></b>, South Woodham Ferrers, 4.30pm to 7pm, £12.95 to £40. Illuminated after-dark trail running into February.</p><p><b><a href="https://www.essextouristguide.co.uk/essex-events-calendar/rhs-glow-at-hyde-hall" target="_blank" rel="noopener">RHS Glow 2026</a></b>, RHS Garden Hyde Hall, near Chelmsford, 4.30pm to 9pm. Hyde Hall&#x27;s gardens are lit up after dark for the festive season.</p><!--/seax-s:events--></div>
     <div class="show-all" id="evMore"></div>
     <p class="sec-mail">Running an event in Essex? Send us the date, time, place and price: <a href="mailto:events@theseax.com?subject=Event">events@theseax.com</a></p>
   </div>
@@ -6268,7 +6278,42 @@ function capList(containerSel, moreSel, limit, flag, label){
   kids.forEach((c,i) => c.style.display = (window[flag] || i < limit) ? "" : "none");
   more.innerHTML = total > limit ? `<button data-showall="${flag}">${window[flag] ? "Show fewer" : `Show all ${total} ${label}`}</button>` : "";
 }
+/* "New" flags (24 Dec 2026): a story first published since this reader's last visit gets a small New flag on its
+   headline. The last visit is kept on the reader's own device only. Nothing is flagged on a first visit, and the
+   flags stay put while the same tab is open. */
+const seaxSince = (function(){
+  try{
+    const now = Date.now();
+    if(sessionStorage.getItem("seax-since-set")) return +sessionStorage.getItem("seax-since") || 0;
+    const last = +localStorage.getItem("seax-last-visit") || 0;
+    const since = (last && now - last > 30 * 60000 && now - last < 14 * 864e5) ? last : 0;
+    sessionStorage.setItem("seax-since", String(since)); sessionStorage.setItem("seax-since-set", "1");
+    localStorage.setItem("seax-last-visit", String(now));
+    return since;
+  }catch(_){ return 0; }
+})();
+function markNew(){
+  if(!seaxSince || typeof ED === "undefined" || !ED) return;
+  try{
+    const when = {}, add = l => (Array.isArray(l) ? l : []).forEach(x => { if(x && x.id && x.time) when[x.id] = Date.parse(x.time); });
+    Object.keys(ED).forEach(k => { const v = ED[k]; if(Array.isArray(v)) add(v); else if(v && typeof v === "object" && Array.isArray(v.stories)) add(v.stories); });
+    const floor = Math.max(seaxSince, Date.now() - 36 * 3600000);
+    document.querySelectorAll('a[href^="/story/"]').forEach(a => {
+      if(a.closest("#leadPkg") || !a.querySelector("h3")) return;
+      const m = a.getAttribute("href").match(/^\/story\/([a-z0-9-]+)\//), t = m && when[m[1]];
+      a.classList.toggle("is-new", !!(t && t > floor && t <= Date.now() + 600000));
+    });
+  }catch(_){}
+}
+function seaxToTop(){
+  const b = document.getElementById("toTop"); if(!b || b.dataset.on) return; b.dataset.on = "1"; b.hidden = false; let on = false;
+  const c = () => { const s = (window.scrollY || document.documentElement.scrollTop) > 1200; if(s !== on){ on = s; b.classList.toggle("show", s); } };
+  window.addEventListener("scroll", c, {passive:true}); c();
+  b.addEventListener("click", e => { e.preventDefault(); const r = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches; window.scrollTo({top:0, behavior: r ? "auto" : "smooth"}); });
+}
+if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", seaxToTop); else seaxToTop();
 function afterRender(){
+  markNew();
   fitLatest();
   renderAround();
   capList("#events", "evMore", 8, "SEAX_EV_ALL", "events");
@@ -6522,5 +6567,6 @@ setTimeout(navOverflow, 0);
   else run();
 })();
 </script>
+<a class="totop" id="toTop" href="#top" aria-label="Back to top" hidden>&uarr;</a>
 </body>
 </html>

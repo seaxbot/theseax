@@ -1009,6 +1009,11 @@ def foot():
   <p class="foot-mail"><b>Contact The Seax:</b> news tips {mlink("news")} · sport {mlink("sport")} · events {mlink("events")} · community and charity {mlink("community")} · corrections {mlink("corrections")} · everything else {mlink("info")}</p>
   <p><a href="/about/">About The Seax</a> · <a href="/investigates/">Seax Investigates</a> · <a href="/whats-on/">What's on</a>{' · <a href="/whats-on/christmas/">Christmas in Essex</a>' if XMAS_HTML else ''} · <a href="/podcast.xml">Podcast feed</a> · <a href="/standards/">Editorial standards</a> · <a href="/corrections/">Corrections</a> · <a href="/contact/">Contact us</a> · <a href="/briefing/">Morning briefing</a> · <a href="/feed.xml">RSS</a>{' · ' + ' · '.join(social) if social else ''}</p>
 </div></footer>
+<a class="totop" href="#top" aria-label="Back to top" hidden>&uarr;</a>
+<script>(function(){{var b=document.querySelector(".totop");if(!b)return;b.hidden=false;var on=false;
+function c(){{var s=(window.scrollY||document.documentElement.scrollTop)>900;if(s!==on){{on=s;b.classList.toggle("show",s);}}}}
+window.addEventListener("scroll",c,{{passive:true}});c();
+b.addEventListener("click",function(e){{e.preventDefault();var r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;window.scrollTo({{top:0,behavior:r?"auto":"smooth"}});}});}})();</script>
 """
 
 SHARE_JS = """<script>
@@ -1018,7 +1023,7 @@ document.addEventListener("click",function(e){
   if(b.dataset.share==="native"){ if(navigator.share){ navigator.share({title:title,url:url}).catch(function(){}); e.preventDefault(); } }
   else if(b.dataset.share==="copy"){ e.preventDefault(); try{ navigator.clipboard.writeText(url).then(function(){ b.textContent="Link copied"; setTimeout(function(){ b.textContent="Copy link"; },2500); }); }catch(_){ b.textContent=url; } }
 });
-if(!navigator.share){ var n=document.querySelector('[data-share="native"]'); if(n) n.style.display="none"; }
+if(!navigator.share){ document.querySelectorAll('[data-share="native"]').forEach(function(n){ n.style.display="none"; }); }
 </script>"""
 
 def share_bar(url, title):
@@ -1669,7 +1674,7 @@ def link_query(it):
 
 STORY_CTX = {"archive": {}, "diary": {}, "takedown": set()}
 OWN_BANNERS = True  # owner, 8 Dec 2026: banners stay on story pages; only the front page has them off (index.html OWN_BANNERS)
-PAGE_CSS_V = "20261224a"
+PAGE_CSS_V = "20261224b"
 
 
 def story_extras(it, sec):
@@ -2564,6 +2569,10 @@ def story_page(sec, it, more):
         extra += f'<link rel="alternate" type="text/markdown" href="{url}index.md" title="Plain-text copy of this story">\n'
     # search results cut titles at about 60 characters and show the site's name beside them anyway, so a long headline
     # stands alone and a short one keeps the name (27 Nov 2026)
+    # reading time (24 Dec 2026): about 220 words a minute, shown on full stories only
+    _words = len(re.sub(r"<[^>]+>", " ", " ".join(str(x) for x in body)).split()) + len(str(summary or "").split())
+    if _words >= 120 and not is_thin(it, sec):
+        meta.append(f'<span class="mins">{max(1, round(_words / 220))} min read</span>')
     return head(title if len(title) > 54 else f"{title} · The Seax", desc, url, og_img, "article", extra, og_alt=f"{title}. The Seax") + f"""<main class="wrap story">
 <article style="--c:{colour}">
   {own_banner(it)}<div class="kick"><span>{E(kicker)}</span><span>{E(place)}</span></div>
@@ -2578,6 +2587,7 @@ def story_page(sec, it, more):
   {link_box(it)}
   {('<h2>Key points</h2><ul class="points">' + ''.join(f'<li>{E(p)}</li>' for p in points) + '</ul>') if points else ''}
   <!-- Article End -->
+  {('<div class="share-end"><b>Share this story</b>' + share_bar(url, title) + '</div>') if not is_thin(it, sec) else ''}
   {interested}
   {story_extras(it, sec)[0]}{story_extras(it, sec)[1]}
   {'<p class="pointer">The Seax has not reported this story itself. This page points you to the outlet that did.</p>' if is_thin(it, sec) and surl else ''}

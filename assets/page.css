@@ -178,8 +178,20 @@ article .stock img{box-shadow:0 1px 0 var(--line),0 10px 24px -18px rgba(14,27,4
   @keyframes readbar{to{transform:scaleX(1)}}
 }
 @media (prefers-reduced-motion:reduce){body::before{display:none}}
-@media print{.mast,nav,.share,.interested,.foot,.nl,aside,.readfull .go,body::before{display:none!important}body{background:#fff;font-size:12pt}.wrap{max-width:none;padding:0}a{text-decoration:none}}
+@media print{.mast,nav,.share,.share-end,.totop,.interested,.foot,.nl,aside,.readfull .go,body::before{display:none!important}body{background:#fff;font-size:12pt}.wrap{max-width:none;padding:0}a{text-decoration:none}}
 
 /* owner, 7 Dec 2026: long web addresses (e.g. Companies House) pushed the phone page wider than the screen */
 .go,.also a,.also span,.src,.story p,.story li{overflow-wrap:anywhere}
 html,body{max-width:100%;overflow-x:clip}
+
+/* 24 Dec 2026 polish: reading time, share row at the foot of a story, a side rail that stays in view, back to top */
+.meta .mins{white-space:nowrap}
+.share-end{margin:26px 0 6px;padding-top:16px;border-top:1px solid var(--line)}
+.share-end b{display:block;font:800 13px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.share-end .share{margin:12px 0 8px}
+@media (min-width:901px){main.story>aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow-y:auto;scrollbar-width:thin}}
+.totop{position:fixed;right:18px;bottom:18px;z-index:55;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font:700 21px/46px var(--sans);text-align:center;text-decoration:none;box-shadow:0 6px 20px rgba(14,27,48,.28);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{background:var(--red)}
+.totop:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}}
