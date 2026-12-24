@@ -2,7 +2,7 @@
 
 **Cllr Peter Harris has asked the Housing Secretary to extend the 6 January deadline. He says consulting over Christmas is unacceptable.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Thursday 24 December 2026, 10:43 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Wethersfield, Essex, England. Published: Thursday 24 December 2026, 10:43 (UK time). Updated: Thursday 24 December 2026, 10:56. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -45,6 +45,8 @@ The Home Office has applied to keep using the former RAF base near Braintree as 
 The application was published and accepted as valid on 22 December. It was made under the Urgent Crown Development route, which means the Secretary of State will decide it, not Braintree District Council.
 
 The site has housed asylum seekers since July 2023 and has 1,245 bed spaces. In a letter published with the application, the Home Office said it had no current plans to go above that number.
+
+Essex Police has asked the Home Office to pay for more officers to patrol the site, [The Seax reported on 10 December](https://theseax.com/story/wethersfield-asylum-centre-essex-police-asks-home-office-officers-1700/).
 
 Braintree District Council's leader, Cllr Tom Cunningham, has also criticised the "appalling timing" of a consultation over the Christmas holidays. His council says Wethersfield must close at the earliest opportunity.
 
