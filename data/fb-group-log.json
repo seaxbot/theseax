@@ -10643,6 +10643,42 @@
    "result": "live",
    "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Uttlesford) from saffron walden residents, ref=fbg-x-uttlesford #uttlesford; facts: ECC recycling centres close 1pm Christmas Eve, shut 25 and 26 Dec; libraries open today close 5pm (xmas-services.json; new to these groups); keep ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; both seen in my_posted_content 10:35",
    "batch": "1224-1035-guide-uttlesford"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "christmas-services",
+   "t": 1798108725259,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Chelmsford) from Chelmsford community hub, ref=fbg-x-chelmsford #chelmsford; facts: no Chelmsford collections 25 or 26 Dec, some to Saturdays, Loci app; ECC recycling centres close 1pm Christmas Eve (xmas-services.json); pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:39",
+   "batch": "1224-1038-guide-chelmsford"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "christmas-services",
+   "t": 1798108725259,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Chelmsford) from Chelmsford community hub, ref=fbg-x-chelmsford #chelmsford; facts: no Chelmsford collections 25 or 26 Dec, some to Saturdays, Loci app; ECC recycling centres close 1pm Christmas Eve (xmas-services.json); pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:39",
+   "batch": "1224-1038-guide-chelmsford"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "christmas-services",
+   "t": 1798108725259,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Chelmsford) from Chelmsford community hub, ref=fbg-x-chelmsford #chelmsford; facts: no Chelmsford collections 25 or 26 Dec, some to Saturdays, Loci app; ECC recycling centres close 1pm Christmas Eve (xmas-services.json); pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:39",
+   "batch": "1224-1038-guide-chelmsford"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "christmas-services",
+   "t": 1798108725259,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Chelmsford) from Chelmsford community hub, ref=fbg-x-chelmsford #chelmsford; facts: no Chelmsford collections 25 or 26 Dec, some to Saturdays, Loci app; ECC recycling centres close 1pm Christmas Eve (xmas-services.json); pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:39",
+   "batch": "1224-1038-guide-chelmsford"
   }
  ],
  "joins": [
