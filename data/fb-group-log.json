@@ -10778,6 +10778,15 @@
    "result": "live",
    "note": "Scheduled 11:02 run 24 Dec; new story (weight 8, 10:43), crosspost from Gosfield (base) + 8, ref=fbg-x-braintree; hook: ECC leader wants consultation deadline moved from 6 Jan to at least 15 Jan, consulting over Christmas 'unacceptable' (story facts only, minister not named); gate picture card; composer The Seax; fbcheck OK; legal x3; bases and all crosspost groups live-checked no Seax post pending; over an hour since each group's last Seax post; checked my_posted_content / my_pending_content 11:08",
    "batch": "1224-1106-wethersfield-harris-a"
+  },
+  {
+   "g": "wickford-chat-group-9041",
+   "s": "wickford-missing-16-year-old-samira-mizra-police-appeal",
+   "t": 1798110735000,
+   "h": "Wickford: Police appeal to find missing 16 year old Samira Mizra",
+   "result": "pending",
+   "note": "Scheduled 11:02 run 24 Dec; single, as the owner's 23 Dec 17:15 block asks once the group's pending post cleared (cleared, approved about 10:10); police facts only (last seen Wickford early hours Tue 22 Dec; 101 incident 70 of 22 December; 999 if seen now); story page and EPBasildon checked 11:10, no found notice; police photo card; composer The Seax; fbcheck OK; legal x3; held for admin approval",
+   "batch": "1224-1112-samira-single"
   }
  ],
  "joins": [
