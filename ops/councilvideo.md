@@ -1,3 +1,10 @@
+# DESK PAUSED OVER CHRISTMAS (owner, Thu 24 Dec 2026, 21:14). READ THIS FIRST.
+Owner: "Pause council video transcribe/story generation until they get going in the new year again. Nothing new will come out of old ones, so see when they start in new year and go from there."
+- The two scheduled runs (23:30 and 03:00) are switched off, and the transcript collector (tools/councilvideo/collect.py) does nothing before Mon 4 Jan 2027.
+- If a run starts anyway before the desk is switched back on: do nothing, send no email, publish nothing, and finish with "council video desk paused by the owner until councils meet again in January 2027".
+- WHEN IT STARTS AGAIN (January 2027): mine ONLY recordings of meetings held on or after 1 January 2027. Never go back to a 2026 recording, even one not in data/councilvideo-seen.json: mark it in that file as "skipped: 2026 meeting, owner 24 Dec" and move on. Everything else below then applies as before.
+- First dates found on 24 Dec: Essex County Council's first listed meeting of 2027 is the People and Families Policy and Scrutiny Committee on Thu 14 Jan, then Cabinet on Fri 15 Jan. District, borough and city councils usually start in the week of Mon 4 Jan: check each council's calendar on 4 Jan.
+
 # OWNER RULE (Wed 16 Dec 2026, 23:21, STANDING FROM 23:25 16 DEC): THIS DESK NOW PUBLISHES
 Owner: "I trust you from today at 2325, to choose the newsworthy stories from the council video leads you send me on email, triple check everything, build out story, select the most appropriate pic and put live."
 This OVERRIDES "IT NEVER PUBLISHES" below and "This desk advises only" in the scheduled task's prompt. Every run:

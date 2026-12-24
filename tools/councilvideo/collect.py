@@ -191,7 +191,16 @@ def transcribe(v):
     return (text, "Whisper speech model (" + MODEL + ") via Hugging Face", int(dur)) if len(text) > 400 else (None, "empty transcript", 0)
 
 
+# Owner, Thu 24 Dec 2026, 21:14: "Pause council video transcribe/story generation until they get going in the new year
+# again. Nothing new will come out of old ones". Nothing is collected or transcribed before PAUSE_UNTIL (the first
+# working day of 2027), and recordings published before NOT_BEFORE are never picked up afterwards.
+PAUSE_UNTIL = datetime.datetime(2027, 1, 4, tzinfo=datetime.timezone.utc)
+NOT_BEFORE = "2027-01-01T00:00:00Z"
+
 def main():
+    if NOW < PAUSE_UNTIL:
+        log("paused by the owner until", PAUSE_UNTIL.strftime("%a %d %b %Y"), "(councils are not meeting over Christmas); nothing collected")
+        return
     os.makedirs(OUT + "/transcripts", exist_ok=True)
     state = json.load(open(OUT + "/state.json")) if os.path.exists(OUT + "/state.json") else {"done": {}, "tries": {}}
     index = json.load(open(OUT + "/index.json")) if os.path.exists(OUT + "/index.json") else []
@@ -205,6 +214,8 @@ def main():
                 continue
             if SKIP_RX.search(v["title"]) or not (src.get("all") or v.get("publici") or MEETING_RX.search(v["title"])):
                 continue
+            if v["published"] and v["published"] < NOT_BEFORE:
+                continue  # owner, 24 Dec 2026: no old (2026) recordings when the desk starts again
             if v["published"]:
                 age = (NOW - datetime.datetime.strptime(v["published"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)).days
                 if age > MAX_AGE_DAYS:
