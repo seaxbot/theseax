@@ -2043,7 +2043,8 @@ def story_markdown(sec, it):
     return "\n".join(out)
 
 
-ILINK_RE = re.compile(r"\[([^\[\]]{1,200})\]\((/story/[a-z0-9-]{3,140}/)\)")
+# The full address of our own story page (https://theseax.com/story/<id>/) is accepted too and written as /story/<id>/.
+ILINK_RE = re.compile(r"\[([^\[\]]{1,200})\]\((?:https?://(?:www\.)?theseax\.com)?(/story/[a-z0-9-]{3,140}/)\)")
 
 
 def ilinks(escaped):
