@@ -3592,12 +3592,12 @@ def about_page():
 <p>The Seax went live at 7am on Monday 9 November 2026: a free website that brings Essex's news, sport, council decisions, community life and what's on together in one place, from Harlow to Harwich and Saffron Walden to Southend.</p>
 <p><a href="/story/the-seax-launches/">Read our launch story: A new way to see Essex</a></p>
 
-{photo_credits()}
 <h2>Who publishes The Seax</h2>
 <p>The Seax is published by The Seax, an independent Essex news site that is not part of any newspaper group, political party, council or company. You can reach the publisher at {mlink("info", "The Seax")}, the newsroom at {mlink("news", "The Seax")}, and send corrections and complaints to {mlink("corrections", "Correction")}. Our <a href="/standards/">editorial standards</a> and <a href="/corrections/">corrections log</a> are public.</p>
 
 <h2>Why "The Seax"?</h2>
 <p>The seax is the short sword of the Saxons, and three seaxes appear on the arms of Essex: gules, three seaxes fesswise in pale argent, pommels and hilts or. Our badge follows that blazon.</p>
+{photo_credits()}
 </main>
 {newsletter_box()}
 {foot()}
