@@ -2151,6 +2151,17 @@
   "none": "no road called Eastwick Hall Lane near Harlow",
   "sig": "[[\"Eastwick Hall Lane\"], \"Harlow\", null]"
  },
+ "harlow-gilston-garden-town-annual-review-23000-homes-ken-williamson": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-24T15:27:15Z",
+  "road": "Water Lane",
+  "sig": "[[\"Water Lane\"], \"Harlow\", null]",
+  "src": "/img/maps/harlow-gilston-garden-town-annual-review-23000-homes-ken-williamson.svg",
+  "town": "Harlow",
+  "w": 1200
+ },
  "harlow-hector-labradoodle-river-rescue-sled": {
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
