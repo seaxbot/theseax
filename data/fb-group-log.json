@@ -11621,8 +11621,8 @@
    "s": "christmas-in-essex-page",
    "t": 1798125085074,
    "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
-   "result": "pending",
-   "note": "Trial 2 Dec; 15:02 run",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run; admin approved by 15:18",
    "batch": "1224-1511-xmaspage-south"
   },
   {
@@ -11696,6 +11696,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 15:02 run",
    "batch": "1224-1517-hadleigh"
+  },
+  {
+   "g": "ongar-community-group-essex-roup",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798125663823,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1520-mild"
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "t": 1798125663823,
+   "h": "Essex set for exceptionally mild Christmas Day, with 14C forecast",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1520-mild"
   }
  ],
  "joins": [
