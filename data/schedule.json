@@ -29,8 +29,8 @@
    "id": "morning-lead-daily",
    "daily": "05:56",
    "cmd": "python3 tools/morninglead.py",
-   "done": "2026-12-23T06:01:20Z",
-   "result": " 32 words: say what happened in 30 words or fewer, detail later\nbuild: 879 story pages from this edition, 1595 in archive, 14 briefings, 18 files changed\nPUSHED 0f68fc7 (attempt 1, remote was 18458e0)"
+   "done": "2026-12-24T06:01:16Z",
+   "result": "fresh lead already set this morning"
   },
   {
    "id": "police-appeals-2026-12-19",
