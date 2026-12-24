@@ -1,20 +1,20 @@
 # Essex set for exceptionally mild Christmas Day, with 14C forecast
 
-**The Met Office says Christmas Day will be windy and mostly cloudy. The UK record for the day could come under threat.**
+**The Met Office says Christmas Day will be breezy, with some sunny spells possible. The UK record for the day could come under threat.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Thursday 24 December 2026, 01:58 (UK time). Section: News. Topic: Weather.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Thursday 24 December 2026, 01:58 (UK time). Updated: Thursday 24 December 2026, 07:35. Section: News. Topic: Weather.
 
 ## Key points
 
 - Chelmsford is forecast to reach 14C on Christmas Day, after 13C on Christmas Eve
 - The UK's Christmas Day record is 15.6C, set in Devon in 1920
-- Boxing Day turns wet and windy, and colder air arrives before New Year
+- Rain clears on Boxing Day, and colder air arrives before New Year
 
 ## The story
 
 Essex is heading for an exceptionally mild Christmas Day, with temperatures forecast to reach 14C.
 
-The Met Office says the day will be windy and mostly cloudy across the East of England, with the odd spot of rain. There is no sign of snow.
+The Met Office says the East of England could see some sunny spells on Christmas Day, before cloud brings patchy rain and drizzle overnight. It will be breezy, and there is no sign of snow.
 
 Its forecast for Chelmsford shows a high of 14C on Christmas Day, after 13C on Christmas Eve.
 
@@ -40,13 +40,13 @@ The same pattern is bringing wet and windy weather to Scotland and the west. The
 
 ## Boxing Day and beyond
 
-Boxing Day looks cloudy and windy in Essex, with spells of rain. It turns colder that night, with a low of about 4C forecast for Chelmsford.
+Rain is expected to clear eastwards on Boxing Day. It turns colder that night, with a low of about 3C forecast for Chelmsford.
 
-Sunday 27 December should be drier and brighter, with a high of about 10C.
+Sunday 27 December should be largely dry and bright, with a high of about 9C.
 
 Colder air is expected to arrive around Wednesday 30 December. The Chelmsford forecast shows a high of 7C on New Year's Eve and 9C on New Year's Day.
 
-The Met Office says there is no strong sign of severe winter weather in the days after Christmas. It had no weather warnings in force anywhere in the UK early on Christmas Eve.
+The Met Office says there is no strong sign of severe winter weather in the days after Christmas.
 
 ## Sources
 
