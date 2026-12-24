@@ -3983,6 +3983,14 @@
    "at": "2026-12-24T07:37:07Z",
    "update": false,
    "buffer": "6b2ccba32880381f194040e6"
+  },
+  {
+   "id": "braintree-missed-bin-reports-tripled-new-collections-three-month-review",
+   "kind": "story",
+   "headline": "Braintree bin changes: missed collections tripled, but recycling is up",
+   "at": "2026-12-24T08:06:25Z",
+   "update": false,
+   "buffer": "6b2cd281cf4001168b62be22"
   }
  ]
 }
