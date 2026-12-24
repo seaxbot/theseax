@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "tendring-council-tax-support-backdating-consultation-open-11-january"
+  ],
+  "name": "Picture supplied by Tendring District Council",
+  "label": "Picture",
+  "wide": "/img/people/tendring-council-tax-support-backdating-consultation-open-11-january-wide.jpg",
+  "og": "/img/people/tendring-council-tax-support-backdating-consultation-open-11-january-og.jpg",
+  "creator": "Tendring District Council",
+  "provider": "Tendring District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.tendringdc.gov.uk/news/consultation-open-on-proposed-changes-to-council-tax-support-for-working-age-residents-to-allow-back-dated-claims",
+  "addedBy": "photo desk 24 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
    "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups"
   ],
   "match": "(?!x)x",
