@@ -10571,6 +10571,60 @@
    "result": "live",
    "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Tendring) from Frinton talk, ref=fbg-x-tendring #tendring; facts: ECC recycling centres close 1pm Christmas Eve, shut 25 and 26 Dec; Tendring Mon 28 Dec bins to Wed 30 Dec (xmas-services.json recycling.intro, councils.tendring binTable; new to these groups); pass-on ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; seen in my_posted_content 10:29",
    "batch": "1224-1028-guide-tendring"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "christmas-services",
+   "t": 1798108361360,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), Tendring crosspost from Frinton talk (posted 10:28:41), ref=fbg-x-tendring #tendring; same facts as the batch; appeared late, seen in my_posted_content 10:33",
+   "batch": "1224-1028-guide-tendring"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "christmas-services",
+   "t": 1798108361392,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Braintree) from Braintree Hub - Community Group, ref=fbg-x-braintree #braintree; facts: ECC libraries close 5pm Christmas Eve, closed 25 to 28 Dec; ECC recycling centres close 1pm Christmas Eve (xmas-services.json libraries, recycling.intro; new to these groups); share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:33",
+   "batch": "1224-1031-guide-braintree"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "christmas-services",
+   "t": 1798108361392,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Braintree) from Braintree Hub - Community Group, ref=fbg-x-braintree #braintree; facts: ECC libraries close 5pm Christmas Eve, closed 25 to 28 Dec; ECC recycling centres close 1pm Christmas Eve (xmas-services.json libraries, recycling.intro; new to these groups); share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:33",
+   "batch": "1224-1031-guide-braintree"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "christmas-services",
+   "t": 1798108361392,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Braintree) from Braintree Hub - Community Group, ref=fbg-x-braintree #braintree; facts: ECC libraries close 5pm Christmas Eve, closed 25 to 28 Dec; ECC recycling centres close 1pm Christmas Eve (xmas-services.json libraries, recycling.intro; new to these groups); share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:33",
+   "batch": "1224-1031-guide-braintree"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "christmas-services",
+   "t": 1798108361392,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Braintree) from Braintree Hub - Community Group, ref=fbg-x-braintree #braintree; facts: ECC libraries close 5pm Christmas Eve, closed 25 to 28 Dec; ECC recycling centres close 1pm Christmas Eve (xmas-services.json libraries, recycling.intro; new to these groups); share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:33",
+   "batch": "1224-1031-guide-braintree"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "christmas-services",
+   "t": 1798108361392,
+   "h": "Christmas services in Essex: bins, tips, pharmacies and trains",
+   "result": "live",
+   "note": "Scheduled 10:02 run 24 Dec; Christmas services guide (Christmas Eve), crosspost by council area (Braintree) from Braintree Hub - Community Group, ref=fbg-x-braintree #braintree; facts: ECC libraries close 5pm Christmas Eve, closed 25 to 28 Dec; ECC recycling centres close 1pm Christmas Eve (xmas-services.json libraries, recycling.intro; new to these groups); share ask; owner's illustration; composer The Seax; fbcheck OK; legal x3; no Seax post pending in base; over an hour since each group's last Seax post; all seen in my_posted_content 10:33",
+   "batch": "1224-1031-guide-braintree"
   }
  ],
  "joins": [
