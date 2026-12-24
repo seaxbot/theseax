@@ -7159,8 +7159,8 @@
    "s": "wickford-missing-16-year-old-samira-mizra-police-appeal",
    "t": 1798052795000,
    "h": "Wickford: Police appeal to find missing 16 year old Samira Mizra",
-   "result": "pending",
-   "note": "groups desk 19:02 run",
+   "result": "live",
+   "note": "groups desk 19:02 run; seen live in group 24 Dec 15:08",
    "batch": "1223-1906-samira-e"
   },
   {
@@ -11606,6 +11606,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 15:02 run",
    "batch": "1224-1508-wethersfield-politics"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "t": 1798124940709,
+   "h": "Danbury turkey firm disputes film claims as \"horrified\" RSPCA Assured suspends seven of its sites",
+   "result": "pending",
+   "note": "Trial 2 Dec; 15:02 run",
+   "batch": "1224-1508-kelly-utf"
   }
  ],
  "joins": [
