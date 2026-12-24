@@ -8185,5 +8185,23 @@
   "noCaption": true,
   "plainCaption": "",
   "addedBy": "owner, 24 Dec 2026 07:57 ('use this image for the bin collections story braintree')"
+ },
+ {
+  "ids": [
+   "leigh-on-sea-chartwell-hospital-cqc-requires-improvement-mri-safety"
+  ],
+  "match": "(?!x)x",
+  "name": "Chartwell Hospital in Leigh-on-Sea",
+  "label": "Picture",
+  "wide": "/img/people/leigh-on-sea-chartwell-hospital-building-wide.jpg",
+  "og": "/img/people/leigh-on-sea-chartwell-hospital-building-og.jpg",
+  "creator": "",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "owner supplied",
+  "noCaption": true,
+  "plainCaption": "",
+  "addedBy": "owner, 24 Dec 2026 08:11 ('use this pic for chartwell story'); number plates blurred"
  }
 ]
