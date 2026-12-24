@@ -11498,6 +11498,51 @@
    "result": "live",
    "note": "Scheduled 14:02 run 24 Dec; crosspost from Our Southend (base, 10k) + The original City of Southend, Leigh-on-Sea 506 (3 groups), ref=fbg-x-southend; NEW STORY (weight 6, 13:53, time sensitive, over 15 minutes old); hook: dip at Jubilee Beach cancelled over strong winds forecast for Saturday; charity asks people to share so nobody turns up (story facts only); RNLI lifeboat library picture card; composer The Seax; fbcheck OK; legal x3; all 3 my_pending_content empty at 14:28; an hour since each group's last Seax post; We Love Leigh and We Love Southend left out (one post a day, used 06:27); all 3 confirmed live in my_posted_content 14:31",
    "batch": "1224-1430-rnli-dip"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
+   "t": 1798122820000,
+   "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Frinton talk (base) + Spotted St Osyth, Spotted in Clacton UNFILTERED, Spotted in Frinton, Tiptree Network (5 groups), ref=fbg-x-tendring; today's story (weight 5, 13:52, 16 Dec 5+ rule); hook: ambulance staff delivered 350+ presents to young patients at Colchester Hospital and families in Clacton, Jaywick and St Osyth, wrapped in their own time (story facts only); East of England Ambulance Service picture card; composer The Seax; fbcheck OK; legal x3 (no child named); all 5 my_pending_content empty at 14:32; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:36)",
+   "batch": "1224-1433-ambulance-toys"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
+   "t": 1798122820000,
+   "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Frinton talk (base) + Spotted St Osyth, Spotted in Clacton UNFILTERED, Spotted in Frinton, Tiptree Network (5 groups), ref=fbg-x-tendring; today's story (weight 5, 13:52, 16 Dec 5+ rule); hook: ambulance staff delivered 350+ presents to young patients at Colchester Hospital and families in Clacton, Jaywick and St Osyth, wrapped in their own time (story facts only); East of England Ambulance Service picture card; composer The Seax; fbcheck OK; legal x3 (no child named); all 5 my_pending_content empty at 14:32; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:36)",
+   "batch": "1224-1433-ambulance-toys"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
+   "t": 1798122820000,
+   "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Frinton talk (base) + Spotted St Osyth, Spotted in Clacton UNFILTERED, Spotted in Frinton, Tiptree Network (5 groups), ref=fbg-x-tendring; today's story (weight 5, 13:52, 16 Dec 5+ rule); hook: ambulance staff delivered 350+ presents to young patients at Colchester Hospital and families in Clacton, Jaywick and St Osyth, wrapped in their own time (story facts only); East of England Ambulance Service picture card; composer The Seax; fbcheck OK; legal x3 (no child named); all 5 my_pending_content empty at 14:32; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:36)",
+   "batch": "1224-1433-ambulance-toys"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
+   "t": 1798122820000,
+   "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Frinton talk (base) + Spotted St Osyth, Spotted in Clacton UNFILTERED, Spotted in Frinton, Tiptree Network (5 groups), ref=fbg-x-tendring; today's story (weight 5, 13:52, 16 Dec 5+ rule); hook: ambulance staff delivered 350+ presents to young patients at Colchester Hospital and families in Clacton, Jaywick and St Osyth, wrapped in their own time (story facts only); East of England Ambulance Service picture card; composer The Seax; fbcheck OK; legal x3 (no child named); all 5 my_pending_content empty at 14:32; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:36)",
+   "batch": "1224-1433-ambulance-toys"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
+   "t": 1798122820000,
+   "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
+   "result": "live",
+   "note": "Scheduled 14:02 run 24 Dec; crosspost from Frinton talk (base) + Spotted St Osyth, Spotted in Clacton UNFILTERED, Spotted in Frinton, Tiptree Network (5 groups), ref=fbg-x-tendring; today's story (weight 5, 13:52, 16 Dec 5+ rule); hook: ambulance staff delivered 350+ presents to young patients at Colchester Hospital and families in Clacton, Jaywick and St Osyth, wrapped in their own time (story facts only); East of England Ambulance Service picture card; composer The Seax; fbcheck OK; legal x3 (no child named); all 5 my_pending_content empty at 14:32; an hour since each group's last Seax post; all 5 confirmed live (base in feed, crossposts in my_posted_content 14:36)",
+   "batch": "1224-1433-ambulance-toys"
   }
  ],
  "joins": [
