@@ -5,7 +5,7 @@ its weather because edition.weather had not been refreshed since 30 Nov)."""
 import json, sys, urllib.request
 from datetime import datetime, timezone
 U = ("https://api.open-meteo.com/v1/forecast?latitude=51.7356&longitude=0.4685"
-     "&current=temperature_2m,apparent_temperature,weather_code,wind_gusts_10m,wind_direction_10m,precipitation_probability"
+     "&current=temperature_2m,apparent_temperature,weather_code,wind_gusts_10m,wind_direction_10m,precipitation_probability,is_day"
      "&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max,wind_gusts_10m_max,wind_speed_10m_max"
      "&hourly=temperature_2m,weather_code"
      "&timezone=Europe%2FLondon&wind_speed_unit=mph&forecast_days=7")
@@ -16,6 +16,7 @@ CODES = {0: ("Clear", "sun"), 1: ("Mostly sunny", "sun"), 2: ("Partly cloudy", "
          73: ("Snow", "snow"), 75: ("Heavy snow", "snow"), 77: ("Snow grains", "snow"), 80: ("Showers", "rain"),
          81: ("Showers", "rain"), 82: ("Heavy showers", "rain"), 85: ("Snow showers", "snow"), 86: ("Snow showers", "snow"),
          95: ("Thunderstorms", "storm"), 96: ("Thunderstorms", "storm"), 99: ("Thunderstorms", "storm")}
+NIGHT = {"Mostly sunny": "Mostly clear", "Sunny": "Clear"}
 DIRS = ["north", "north-north-east", "north-east", "east-north-east", "east", "east-south-east", "south-east", "south-south-east",
         "south", "south-south-west", "south-west", "west-south-west", "west", "west-north-west", "north-west", "north-north-west"]
 def main(out):
@@ -23,6 +24,9 @@ def main(out):
     j = json.load(urllib.request.urlopen(req, timeout=20))
     c, d = j["current"], j["daily"]
     desc, icon = CODES.get(c["weather_code"], ("Cloudy", "cloud"))
+    # owner, 24 Dec 2026 ("Weather looks wrong - says mostly sunny and it's 0205"): after dark it is "clear", never "sunny"
+    if str(c.get("is_day")) == "0":
+        desc = NIGHT.get(desc, desc)
     w = {"place": "Chelmsford", "source": "Open-Meteo", "url": "https://open-meteo.com/",
          "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
          "now": {"temp": round(c["temperature_2m"]), "feels": round(c["apparent_temperature"]), "desc": desc, "icon": icon,
@@ -47,6 +51,7 @@ def main(out):
         if night:
             codes = [x[2] for x in night]
             ds, ic = CODES.get(max(set(codes), key=codes.count), ("Cloudy", "cloud"))
+            ds = NIGHT.get(ds, ds)
             w["tonight"] = {"lo": round(min(x[1] for x in night)), "desc": ds, "icon": ic, "until": f"{tmrw}T08:00"}
     json.dump(w, open(out, "w"), ensure_ascii=False, indent=1)
     print("weather", w["updatedAt"], w["days"][0])

@@ -4788,6 +4788,8 @@ function wmoWx(code, day){
   if(c === 96 || c === 99) return ["Thunderstorm with hail", "storm"];
   return ["Cloudy", "cloud"];
 }
+/* owner, 24 Dec 2026 ("Weather looks wrong - says mostly sunny and it's 0205"): after dark the words are "clear", never "sunny" */
+function wxNightWords(desc, night){ const s = String(desc || ""); return night ? s.replace(/^mostly sunny$/i, "Mostly clear").replace(/^sunny intervals$/i, "Clear spells").replace(/^sunny$/i, "Clear") : s; }
 function compass16(deg){ return ["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW"][Math.round(((+deg % 360) + 360) % 360 / 22.5) % 16]; }
 function parseLiveWx(j){
   const c = j && j.current; if(!c || !Number.isFinite(+c.temperature_2m)) return null;
@@ -4920,7 +4922,7 @@ function renderTicker(){
   if(cdb && cdb !== "Today") items.push({text:"Bonfire Night: " + cdb.toLowerCase() + ". See every display", href:"#whatson"});
   else if(cdb === "Today") items.push({text:"Happy Bonfire Night, Essex. Find a display near you", href:"#whatson"});
   items.push({text:(now < st.set ? "Sunset in Chelmsford today at " : "Sunrise tomorrow at ") + fmt(now < st.set ? st.set : solar(new Date(now.getTime()+864e5)).rise, {hour:"2-digit", minute:"2-digit"}), href:"#weather"});
-  const w = ED.weather; if(w && w.now) items.push({text:`${w.place||"Chelmsford"} now: ${w.now.temp}°C, ${String(w.now.desc||"").toLowerCase()}`, href:"#weather"});
+  const w = ED.weather; if(w && w.now) items.push({text:`${w.place||"Chelmsford"} now: ${w.now.temp}°C, ${wxNightWords(w.now.desc, (() => { try{ const n = new Date(), s = solar(n); return n > s.set || n < s.rise; }catch(_){ return false; } })()).toLowerCase()}`, href:"#weather"});
   const html = items.map(i => `<a href="${esc(i.href)}"${i.ext?' target="_blank" rel="noopener"':""}>${esc(i.text)}${i.ext?" ↗":""}</a>`).join("");
   const track = $("#track");
   if(track.dataset.html !== html){ track.innerHTML = html + html; track.dataset.html = html; }
@@ -5082,7 +5084,7 @@ function renderWeather(){
   $("#wxPlace").textContent = `${w.place||"Chelmsford"} and across Essex`;
   const box = $("#wxNow"); box.classList.toggle("day", !night);
   box.innerHTML = `<div class="place">${esc(w.place||"Chelmsford")} · now</div>
-    <div class="big">${wxIcon(w.now.icon, night)}<div><div class="temp">${esc(w.now.temp)}°</div><div class="desc">${esc(w.now.desc)}</div></div></div>
+    <div class="big">${wxIcon(w.now.icon, night)}<div><div class="temp">${esc(w.now.temp)}°</div><div class="desc">${esc(wxNightWords(w.now.desc, night))}</div></div></div>
     <div class="facts"><div>Feels like<b>${esc(w.now.feels)}°C</b></div><div>Wind<b>${esc(w.now.wind||"")}</b></div><div>Chance of rain<b>${esc(w.now.rain||"")}</b></div><div>Updated<b title="${esc(ago(w.updatedAt))}">${w.live ? fmt(new Date(w.updatedAt),{hour:"2-digit",minute:"2-digit"}) : ago(w.updatedAt)}</b></div></div>`;
   const today = dayKey(now);
   $("#wxDays").innerHTML = w.days.slice(0,7).map(d => {
@@ -5507,7 +5509,7 @@ function renderXmas(){
   const fhref = fs ? storyHref(fs) : "/story/" + encodeURIComponent(f.id) + "/";
   const cards = (x.more||[]).slice();
   if(f !== x.feature && f.id !== x.feature.id){ const base = {id:x.feature.id, kicker:x.feature.kicker, image:x.feature.image, alt:x.feature.alt, headline:x.feature.headline}; const at = cards.findIndex(m => m && m.id === f.id); if(at >= 0) cards[at] = base; else cards.unshift(base); }
-  const more = cards.slice(0,24).map(m => { const ms = find(m.id), mh = (ms && ms.headline) || m.headline; if(!mh) return "";
+  const more = cards.slice(0,36).map(m => { const ms = find(m.id), mh = (ms && ms.headline) || m.headline; if(!mh) return "";
     const mhref = m.href || (ms ? storyHref(ms) : "/story/" + encodeURIComponent(m.id) + "/");
     return `<a href="${esc(mhref)}">${m.image ? `<img src="${esc(m.image)}" alt="${esc(m.alt||"")}" width="1200" height="655" loading="lazy">` : ""}<div class="xm-mtext"><span class="xm-kick">${esc(m.kicker||"Christmas")}</span><h3>${esc(mh)}</h3></div></a>`; }).join("");
   const key = fh + "|" + more.length + "|" + (fs ? 1 : 0);
@@ -5992,7 +5994,7 @@ function renderToday(){
     function mistWord(desc){ const s = String(desc || ""); return /\bfog/i.test(s) ? "FOG" : /\bmist/i.test(s) ? "MIST" : ""; }
     function isWindy(d){ return !!d && (d.windy === true || (Number.isFinite(+d.wind) && +d.wind > 20) || (Number.isFinite(+d.speed) && +d.speed > 20) || (Number.isFinite(+d.gust) && +d.gust >= 40)); }
     const nightNow = now > st.set || now < st.rise;
-    const parts = [`<span class="wk">Now</span>${ico(w.now.icon, nightNow, w.now.temp, isWindy(w.now), w.now.desc)}<b>${esc(w.now.temp)}°C</b>&nbsp;${low(w.now.desc)}`];
+    const parts = [`<span class="wk">Now</span>${ico(w.now.icon, nightNow, w.now.temp, isWindy(w.now), w.now.desc)}<b>${esc(w.now.temp)}°C</b>&nbsp;${low(wxNightWords(w.now.desc, nightNow))}`];
     if(today && ukHour < 16) parts.push(`<!--opt--><span class="wk">Later</span>${ico(today.icon, false, today.hi, isWindy(today), today.desc)}high&nbsp;<b>${esc(today.hi)}°C</b>${rain(today)}`);
     /* "Tonight" uses the overnight low (6pm to 8am) from the feed, not the day's minimum, which is often the early morning (owner, 12 Dec 2026) */
     const tn = (w.tonight && Number.isFinite(+w.tonight.lo)) ? w.tonight : (tmrw && Number.isFinite(+tmrw.lo) ? {lo: Math.min(tmrw.lo, Number.isFinite(+w.now.temp) ? +w.now.temp : tmrw.lo), icon: tmrw.icon, desc: tmrw.desc} : null);

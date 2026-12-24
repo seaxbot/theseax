@@ -1,5 +1,5 @@
 {
- "_note": "Christmas in Essex box (owner, 19 Dec 2026 22:55: 'Make a special Christmas in Essex box on front page and put this as main feature with three others below it'). Shown on the front page just below The Weekend between 'from' and 'until' (UTC). 'feature' is the big piece; 'more' are the three below it, each a story id or a page address (href). Headlines come from the live story when it is in the edition. Owner, 23 Dec 2026 22:32: 'extend out the Christmas in Essex box even further as it's Xmas Eve tomorrow': now 24 below the feature (index.html shows up to 24; keep the count a multiple of 6 so the rows stay full on desktop and mobile). The newsroom never edits this file. Owner, 23 Dec 2026 22:38: 'shift the lead as well in that section too - five times between now and Dec 25 at 2359': 'rotation' lists five timed features (index.html xmasFeature shows the newest whose 'from' has passed; the standing 'feature' takes that story's card). No timer is needed: the page does it by the clock.",
+ "_note": "Christmas in Essex box (owner, 19 Dec 2026 22:55: 'Make a special Christmas in Essex box on front page and put this as main feature with three others below it'). Shown on the front page just below The Weekend between 'from' and 'until' (UTC). 'feature' is the big piece; 'more' are the three below it, each a story id or a page address (href). Headlines come from the live story when it is in the edition. Owner, 23 Dec 2026 22:32: 'extend out the Christmas in Essex box even further as it's Xmas Eve tomorrow': now 24 below the feature (index.html shows up to 24; keep the count a multiple of 6 so the rows stay full on desktop and mobile). The newsroom never edits this file. Owner, 23 Dec 2026 22:38: 'shift the lead as well in that section too - five times between now and Dec 25 at 2359': 'rotation' lists five timed features (index.html xmasFeature shows the newest whose 'from' has passed; the standing 'feature' takes that story's card). No timer is needed: the page does it by the clock. Owner, 24 Dec 2026 01:53: 'Build out Xmas section to have even more stories - it's Xmas eve!!': now 36 below the feature (index.html shows up to 36).",
  "from": "2026-12-19T22:55:00Z",
  "until": "2027-01-01T00:00:00Z",
  "title": "Christmas in Essex",
@@ -14,6 +14,20 @@
   "headline": "Bishop of Chelmsford's Christmas message turns to forgotten places"
  },
  "more": [
+  {
+   "id": "essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast",
+   "kicker": "Christmas weather",
+   "image": "/img/topics/frinton.jpg",
+   "alt": "A dog on an Essex beach at sunset",
+   "headline": "Essex set for exceptionally mild Christmas Day, with 14C forecast"
+  },
+  {
+   "id": "essex-christmas-eve-getaway-roads-rac-4-2-million-trips-roadworks-lifted",
+   "kicker": "Getaway",
+   "image": "/img/stock/essex-christmas-eve-getaway-roads-rac-4-2-million-trips-roadworks-lifted.jpg",
+   "alt": "Traffic on the M25 near Waltham Abbey",
+   "headline": "Essex drivers face Christmas Eve rush with 4.2m getaway trips planned"
+  },
   {
    "id": "southend-hospital-neonatal-unit-3000-crocheted-gingerbread-men-christmas-tree",
    "kicker": "Made with love",
@@ -98,6 +112,41 @@
    "alt": "Essex Christmas services guide"
   },
   {
+   "id": "essex-operation-limit-nearly-400-arrests-three-weeks-drink-drug-driving",
+   "kicker": "Drink driving",
+   "image": "/img/people/essex-police-drug-drink-drive-test-wide.jpg",
+   "alt": "An Essex Police officer carrying out a roadside breath test",
+   "headline": "Essex Christmas drink and drug drive crackdown nears 400 arrests in three weeks"
+  },
+  {
+   "id": "southend-extra-evening-buses-christmas-arriva-routes-7-9",
+   "kicker": "Late buses",
+   "image": "/img/topics/bus.jpg",
+   "alt": "Inside a bus",
+   "headline": "Southend gets extra evening buses over Christmas and New Year"
+  },
+  {
+   "id": "stansted-busiest-november-2-17m-passengers-christmas-1-5m",
+   "kicker": "Flying away",
+   "image": "/img/topics/stansted-1.jpg",
+   "alt": "Passengers in the terminal at Stansted Airport",
+   "headline": "Stansted has its busiest November ever, with 1.5m expected over Christmas"
+  },
+  {
+   "id": "southend-christmas-toy-drive-6544-toys-2026-thirteenth-year",
+   "kicker": "Toy drive",
+   "image": "/img/topics/christmas.jpg",
+   "alt": "Red baubles on a Christmas tree",
+   "headline": "Southend toy drive collects 6,544 presents for local children"
+  },
+  {
+   "id": "southend-rough-sleeping-winter-offer-every-rough-sleeper-by-christmas-83-offers",
+   "kicker": "Off the streets",
+   "image": "/img/topics/homeless.jpg",
+   "alt": "A person sitting on a pavement",
+   "headline": "Southend aims to offer every rough sleeper a way off the streets by Christmas"
+  },
+  {
    "id": "essex-last-trains-christmas-eve-2026-greater-anglia-c2c-elizabeth-line",
    "kicker": "Christmas Eve",
    "image": "/img/topics/c2c.jpg",
@@ -180,6 +229,41 @@
    "image": "/img/people/farleigh-hospice-christmas-tree-recycling-january-2027-half-million-target-wide.jpg",
    "alt": "Volunteers collecting Christmas trees for Farleigh Hospice in January 2026",
    "headline": "Farleigh Hospice Christmas tree collection returns across mid Essex"
+  },
+  {
+   "id": "harlow-katie-vacani-one-more-christmas-cooks-spinney-sponsored",
+   "kicker": "Christmas single",
+   "image": "/img/people/katie-vacani-one-more-christmas-wide.jpg",
+   "alt": "Katie Vacani's One More Christmas video",
+   "headline": "Harlow-born singer Katie Vacani puts her old school in a knitted Christmas video"
+  },
+  {
+   "id": "video-essex-illuminated-tractor-run-ongar-high-street",
+   "kicker": "Video",
+   "image": "/img/people/essex-illuminated-tractor-run-writtle-wide.jpg",
+   "alt": "A tractor covered in lights on an Essex charity tractor run",
+   "headline": "VIDEO: Lit-up tractors roll through Ongar High Street for charity"
+  },
+  {
+   "id": "basildon-mental-health-unit-cherrydown-ward-christmas-gifts-charity-funds",
+   "kicker": "Gift bags",
+   "image": "/img/people/basildon-mental-health-unit-cherrydown-ward-christmas-gifts-charity-funds-wide.jpg",
+   "alt": "Christmas gift bags decorated by patients on Cherrydown ward",
+   "headline": "Basildon mental health ward buys Christmas gifts with charity money"
+  },
+  {
+   "id": "braintree-council-christmas-new-year-offices-bins-markets-parking",
+   "kicker": "Closing early",
+   "image": "/img/people/braintree-council-christmas-new-year-offices-bins-markets-parking-wide.jpg",
+   "alt": "The Christmas tree in Braintree",
+   "headline": "Braintree council offices shut from 3pm on Christmas Eve as bin days change"
+  },
+  {
+   "id": "epping-forest-st-clare-hospice-christmas-tree-collection-january-2027",
+   "kicker": "Tree collection",
+   "image": "/img/people/epping-forest-st-clare-hospice-christmas-tree-collection-january-2027-wide.jpg",
+   "alt": "Christmas tree collection in aid of St Clare Hospice",
+   "headline": "Epping Forest hospice will collect your Christmas tree for a donation"
   }
  ],
  "rotation": [
