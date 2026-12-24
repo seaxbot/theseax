@@ -10057,8 +10057,8 @@
    "s": "christmas-in-essex-page",
    "t": 1798104315000,
    "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
-   "result": "pending",
-   "note": "Scheduled 09:02 run 24 Dec; Christmas in Essex page push, fourth batch, new Chelmsford-led hook (Kings Road 95,000 lights for the air ambulance, Little Donkey writer's street); ?ref=fbg-x-essex; lights-house preview; composer The Seax; fbcheck OK; legal x3; over an hour since each group's last Seax post (08:24); crossposted from Chelmsford Community (UK) 3645, badge one (base submitted for admin approval); checked my_posted_content 09:27",
+   "result": "live",
+   "note": "Scheduled 09:02 run 24 Dec; Christmas in Essex page push, fourth batch, new Chelmsford-led hook (Kings Road 95,000 lights for the air ambulance, Little Donkey writer's street); ?ref=fbg-x-essex; lights-house preview; composer The Seax; fbcheck OK; legal x3; over an hour since each group's last Seax post (08:24); crossposted from Chelmsford Community (UK) 3645, badge one (base submitted for admin approval); checked my_posted_content 09:27; live in my_posted_content 24 Dec 22:10 (22:02 run)",
    "batch": "1224-0925-xmaspage-d"
   },
   {
@@ -11774,8 +11774,8 @@
    "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
    "t": 1798146516000,
    "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
-   "result": "pending",
-   "note": "Trial 2 Dec; 21:02 run",
+   "result": "live",
+   "note": "Trial 2 Dec; 21:02 run; live in my_posted_content 24 Dec 22:10 (22:02 run)",
    "batch": "1224-2108-ambulance"
   },
   {
@@ -11795,6 +11795,14 @@
    "result": "live",
    "note": "Trial 2 Dec; 21:02 run; first Seax post in this group (join approved 24 Dec about 20:35)",
    "batch": "1224-2111-mild-maldonjg"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "broomfield-hospital-salvation-army-band-christmas-eve-carols",
+   "t": 1798150013571,
+   "h": "Broomfield Hospital patients hear Christmas Eve carols from Salvation Army band",
+   "result": "pending",
+   "note": "Trial 2 Dec; 22:02 run; single; composer The Seax; fbcheck OK; legal x3; band picture in preview; submitted to group admins for approval"
   }
  ],
  "joins": [
