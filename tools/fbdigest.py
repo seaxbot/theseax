@@ -32,6 +32,16 @@ SLOTS = {
     "commute": {"at": (17, 0), "weekend": (17, 30), "n": 3, "hours": 18},
     "night":   {"at": (21, 0), "weekend": (21, 0), "n": 10, "hours": 0},   # 0 = since midnight UK time today
 }
+# Date-aware wording and picks (owner, 24 Dec 2026, 20:47: "Switch all back on. Remind and be sensitive to date etc").
+# On a named day the round-ups say so and drop the workday wording ("Heading home?"). On Christmas Day court stories
+# and the Kelly Turkeys story stay out of the Page round-ups: festive and useful stories only that day.
+def special_day(uk):
+    return {(12, 24): "Christmas Eve", (12, 25): "Christmas Day", (12, 26): "Boxing Day",
+            (12, 31): "New Year's Eve", (1, 1): "New Year's Day"}.get((uk.month, uk.day))
+
+def held_today(it, uk):
+    return (uk.month, uk.day) == (12, 25) and (it.get("kind") == "court" or str(it.get("tag") or "") == "Court" or "kellybronze" in str(it.get("id") or ""))
+
 NUM = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"]
 
 def latest_t(it):
@@ -60,6 +70,8 @@ def pick(ed, now, slot, full=False):
             continue
         if it.get("summaryOnly") or it.get("linkOnly"):
             continue  # link-only outlets: never promoted on social media
+        if held_today(it, uk):
+            continue  # Christmas Day: no court stories and no Kelly Turkeys story in the Page round-ups
         if not os.path.exists(os.path.join(ROOT, "story", it["id"], "index.html")):
             continue
         w = float(it.get("weight") or 3)
@@ -171,10 +183,11 @@ def message(slot, items, now, ed=None):
         if fx and not os.path.exists(os.path.join(ROOT, "story", fid, "index.html")):
             fx = None
         items = [it for it in items if it.get("id") != fid]
+    sd = special_day(uk)
     if slot == "lunch":
         it = items[0]
         summ = " ".join(str(it.get("summary") or "").split())
-        lines = [f"🥪 {day + ' lunchtime' if wkend else 'Lunchtime'} in Essex: the big story", "", one(it)] + (["", summ] if summ else []) + ["", f"Read more: {url(it)}"]
+        lines = [f"🥪 {sd + ' lunchtime' if sd else day + ' lunchtime' if wkend else 'Lunchtime'} in Essex: the big story", "", one(it)] + (["", summ] if summ else []) + ["", f"Read more: {url(it)}"]
     else:
         top = {"morning": f"☀️ Morning Essex: {len(items)} stories to start your {day}",
                "commute": {4: f"🚆 Heading home for the weekend? {len(items)} Essex stories for the journey:",
@@ -182,6 +195,10 @@ def message(slot, items, now, ed=None):
                            6: f"🌆 Your Sunday evening catch-up: {len(items)} Essex stories before the week ahead"}.get(
                                uk.weekday(), f"🚆 Heading home? {len(items)} Essex stories for the journey:"),
                "night": f"🌙 News at 9: the {len(items)} Essex stories you may have missed {'this ' + day if wkend else 'today'}"}[slot]
+        if sd and slot == "commute":
+            top = f"🎄 Your Christmas Eve catch-up: {len(items)} Essex stories from today" if sd == "Christmas Eve" else f"🌆 Your {sd} evening catch-up: {len(items)} Essex stories from today"
+        if sd and slot == "night":
+            top = f"🌙 News at 9: the {len(items)} Essex stories you may have missed this {sd}"
         lines = [top, ""]
         if slot == "morning":
             # owner's wording, 12 Nov 2026: greeting and weather first, then the stories
@@ -192,6 +209,10 @@ def message(slot, items, now, ed=None):
                      5: f"Here are {len(items)} stories to start your Saturday across the county:",
                      6: f"Here are {len(items)} stories for your Sunday morning across the county:"}.get(
                          uk.weekday(), f"Here are {len(items)} stories making news this morning across the county:"), ""]
+            if sd:
+                hello = {"Christmas Day": "🎄 Merry Christmas, Essex", "New Year's Day": "🎉 Happy New Year, Essex"}.get(sd, "Good morning Essex")
+                lines = ([f"{hello}: weather today {wx[0]}"] + wx[1:] if wx else [f"{hello}!"]) + \
+                        ["", f"Here are {len(items)} stories for {sd} morning across the county:", ""]
         for i, it in enumerate(items):
             lines += [f"{NUM[i]} {one(it)}", url(it), ""]
         if fx:
