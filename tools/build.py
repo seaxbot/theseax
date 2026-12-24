@@ -1047,6 +1047,8 @@ try:
     PORTRAITS = json.load(open(os.path.join(ROOT, "data", "portraits.json"), encoding="utf-8"))
     # "generic": true (topic pictures such as the jail cell or energy hob, owner 25 Nov 2026) are tried after every story-specific entry
     PORTRAITS = [x for x in PORTRAITS if not x.get("generic")] + [x for x in PORTRAITS if x.get("generic")]
+    # a picture pinned to one story ("match": "(?!x)x") beats every name or logo rule (owner, 24 Dec 2026: the RSPCA logo replaced his turkey picture)
+    PORTRAITS.sort(key=lambda x: 0 if x.get("match") == "(?!x)x" else 1)
 except Exception:
     PORTRAITS = []
 
