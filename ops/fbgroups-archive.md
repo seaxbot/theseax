@@ -1040,3 +1040,12 @@ NO NEW STORIES since the 15:36 edition. Still pending: thank-you post in Halstea
 COUNTS: unchanged. Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
 NEXT (19:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. essex-recycling-rates-fly-tipping-council-areas-analysis-2026 stays held for Boxing Day. No court, crime, deaths, crashes, political rows or Kelly.
 
+
+# GROUPS DESK NOTE (25 Dec 19:06, 19:02 run, Christmas Day): 1 POST CLICK, 1 GROUP POST, NO RATE LIMIT.
+NO LIMIT SEEN: the one Post click went through (about 19:03 UK; composer "The Seax"; single). No block, freeze, restriction, security check or login screen. Notifications: one new approval, comments and follows; no declines or removals.
+APPROVAL LOGGED LIVE: Maldon, Burnham, Chelmsford & Surrounding Areas (thank-you post, approved about 18:55).
+POST: Boxing Day weather, batch 1225-1907-weather-f, single to Maldon, Burnham, Chelmsford & Surrounding Areas (cleared by that approval; my_pending_content empty first); afternoon rain, 47mph gusts in Chelmsford, morning better for a walk; Essex map card. PENDING admin approval.
+NEW STORIES since 18:02: m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day (weight 6, police appeal: HELD under the Christmas Day no-crime rule; Boxing Day only if still current and it passes the legal check) and thurrock-leader-bingley-christmas-message-2026-key-workers (weight 3, below the bar). Still held for Boxing Day: essex-recycling-rates-fly-tipping-council-areas-analysis-2026.
+COUNTS at 19:06: thank-you post 59 groups (57 live, 2 pending); Boxing Day weather 24 groups (22 live, 2 pending). Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
+NEXT (20:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
+

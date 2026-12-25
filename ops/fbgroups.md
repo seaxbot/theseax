@@ -237,6 +237,17 @@ At 12:14:55 a Post click (mild Christmas Day story, single from Spotted in Harlo
 This run before the block (4 Post clicks, 12:05 to 12:12, 3 minutes apart, fbcheck OK, composer The Seax): Christmas page single to Laindon residents (approved, live); Southend Christmas guide to The original City of Southend + Our Southend (both live; fact: Stock Road and Leigh Marshes tips shut 25, 26 Dec, 1 Jan); Wethersfield council leader letter from Your East Tilbury + Our Thurrock, West Thurrock, Spotted in Frinton (live, crosspost notices) and Frinton talk, Spotted St Osyth, Saffron Walden Community, Canvey Island chat (UNCONFIRMED: no crosspost notice by 12:16, possibly hit by the limit). Approvals logged: Our Southend Christmas page, Gosfield Wethersfield. KELLY still held (09:34 summary change, owner to confirm). Big pending-blocked groups re-checked 12:03 to 12:13: still pending in Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, South Ockendon News, Westcliff, Wickford Chit Chat, spotted in clacton and surrounding, East Tilbury-Tilbury-Chadwell, Epping Forest Life (2), Rayleigh peoples group, News Around Basildon.
 NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unconfirmed Wethersfield groups in my_posted_content, then post at the gentler pace set at the top of this file.
 
+# GROUPS DESK NOTE (25 Dec 22:10, 22:02 run, Christmas Day): 2 POST CLICKS, 7 GROUP POSTS, ALL LIVE, NO RATE LIMIT.
+NO LIMIT SEEN: both Post clicks went through (22:05 and 22:08 UK, 3 minutes apart; composer "The Seax"; crossposts of 5 and 2 groups). No block, freeze, restriction, security check or login screen.
+APPROVALS: Maldon, Burnham, Chelmsford & Surrounding Areas approved the 19:04 weather post (logged live). Our Southend approved tonight's crosspost within a minute.
+POSTS (Boxing Day weather, ?ref=fbg-x-essex / fbg-x-maldon, Essex map card): batch 1225-2205-weather-h from MALDON (53k) to Our Southend, Your East Tilbury, Spotted in Jaywick, Braintree Hub - Community Group, all LIVE; batch 1225-2208-weather-i from Burnham Chit Chat to Burnham-on-Crouch Community Group UNCENSORED, both LIVE.
+LIVE-CHECKED 22:07, STILL PENDING: Thurrock- Essex (2), South Ockendon News (1 + review), Westcliff-on-Sea (1 + review), Join if your from East Tilbury, Tilbury, Chadwell and Grays (1 + review).
+NOTIFICATIONS: joins declined by Stanford Le Hope & Corringham and Witham Community. Newly admitted (still to vet, status unchanged): Coggeshall, Essex; Tiptree Community Group; Manningtree Community (was HOLD); Stansted; Basildon, Essex, UK; coggeshall going on's; Essex Walks; Spotted in Southend; FORD GROUP UK (never).
+NO JOINS this run: the groups desk scheduled task only covers posting; joins are left to the owner's own session.
+NO NEW STORIES since the 18:36 edition. Still held for Boxing Day: m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day (legal check and still current first) and essex-recycling-rates-fly-tipping-council-areas-analysis-2026.
+COUNTS at 22:10: thank-you post 62 groups (59 live, 2 pending); Boxing Day weather 32 groups (31 live, 1 pending). Groups today: 69 of 250 (no target on Christmas Day); members reached 457,768.
+NEXT (23:02): last Christmas Day run. Post only where a group clears and its rules allow. From midnight it is Boxing Day: never "tomorrow" on the weather story after 00:00.
+
 # GROUPS DESK NOTE (25 Dec 21:10, 21:02 run, Christmas Day): 2 POST CLICKS, 2 GROUP POSTS, BOTH LIVE, NO RATE LIMIT.
 NO LIMIT SEEN: both Post clicks went through (21:05 and 21:08 UK, 3 minutes apart; composer "The Seax"; singles). No block, freeze, restriction, security check or login screen. No joins (per the 21:02 rule).
 APPROVALS: Halstead and the surrounding villages approved the 11:05 thank-you post (logged live), then approved tonight's weather post within a minute.
@@ -256,14 +267,6 @@ LIVE-CHECKED 20:05, STILL PENDING: Essex Is United (2), Maldon Essex Local, OFFI
 NO NEW STORIES since the 18:36 edition. Still held for Boxing Day: m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day (legal check and still current first) and essex-recycling-rates-fly-tipping-council-areas-analysis-2026.
 COUNTS at 20:06: thank-you post 60 groups (57 live, 3 pending); Boxing Day weather 24 groups (22 live, 2 pending). Groups today: 66 of 250 (no target on Christmas Day); members reached 426,395.
 NEXT (21:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
-
-# GROUPS DESK NOTE (25 Dec 19:06, 19:02 run, Christmas Day): 1 POST CLICK, 1 GROUP POST, NO RATE LIMIT.
-NO LIMIT SEEN: the one Post click went through (about 19:03 UK; composer "The Seax"; single). No block, freeze, restriction, security check or login screen. Notifications: one new approval, comments and follows; no declines or removals.
-APPROVAL LOGGED LIVE: Maldon, Burnham, Chelmsford & Surrounding Areas (thank-you post, approved about 18:55).
-POST: Boxing Day weather, batch 1225-1907-weather-f, single to Maldon, Burnham, Chelmsford & Surrounding Areas (cleared by that approval; my_pending_content empty first); afternoon rain, 47mph gusts in Chelmsford, morning better for a walk; Essex map card. PENDING admin approval.
-NEW STORIES since 18:02: m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day (weight 6, police appeal: HELD under the Christmas Day no-crime rule; Boxing Day only if still current and it passes the legal check) and thurrock-leader-bingley-christmas-message-2026-key-workers (weight 3, below the bar). Still held for Boxing Day: essex-recycling-rates-fly-tipping-council-areas-analysis-2026.
-COUNTS at 19:06: thank-you post 59 groups (57 live, 2 pending); Boxing Day weather 24 groups (22 live, 2 pending). Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
-NEXT (20:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
 
 # STANDING, NOT A TRIAL (owner, Wed 2 Dec 2026, 23:07): "let's continue with the Facebook posting like today until I say stop." Everything in the section below now runs every day with no end date. Only the owner stops it (or a Facebook freeze/block, as before).
 
