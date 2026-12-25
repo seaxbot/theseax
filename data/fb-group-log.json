@@ -12085,6 +12085,42 @@
    "result": "live",
    "batch": "1225-1308-derbies-a",
    "note": "Christmas Day 13:02 run; crosspost from The original City of Southend; sport preview, football preview picture"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798204285000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1225-1311-derbies-b",
+   "note": "Christmas Day 13:02 run; crosspost from Braintree Hub - Community Group (private 9690); Chelmsford v Braintree hook"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798204285000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1225-1311-derbies-b",
+   "note": "Christmas Day 13:02 run; crosspost from Braintree Hub - Community Group (private 9690); Chelmsford v Braintree hook"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798204285000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1225-1311-derbies-b",
+   "note": "Christmas Day 13:02 run; crosspost from Braintree Hub - Community Group (private 9690); Chelmsford v Braintree hook"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798204285000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1225-1311-derbies-b",
+   "note": "Christmas Day 13:02 run; crosspost from Braintree Hub - Community Group (private 9690); Chelmsford v Braintree hook"
   }
  ],
  "joins": [
