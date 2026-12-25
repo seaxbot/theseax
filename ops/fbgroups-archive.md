@@ -1028,3 +1028,8 @@ COUNTS at 16:10: thank-you post 59 groups (56 live, 3 pending; 1 earlier decline
 Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
 NEXT (17:02): Christmas Day rules at the top. Nothing new to post unless a pending group clears; essex-recycling-rates-fly-tipping-council-areas-analysis-2026 stays held for Boxing Day. No court, crime, deaths, crashes, political rows or Kelly.
 
+# GROUPS DESK NOTE (25 Dec 17:06, 17:02 run, Christmas Day): NO POST CLICKS, NOTHING OPEN TO POST TO.
+NO LIMIT SEEN: no Post clicks. Notifications show comments and the two approvals already logged at 16:10 (Colchester United FC Supporters, Frinton connect ambulance post); no new approvals, declines, removals, block, freeze, restriction, security check or login screen.
+NO NEW STORIES since the 16:02 run. Frinton connect thank-you post (16:04) still PENDING (not in my_posted_content at 17:05). No approval notice for any pending-blocked group (Essex Is United, Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Your Southend, Wickford Chit Chat, Braintree Essex Community, Chelmsford Community (UK) 3645, Spotted in Colchester, Chigwell Row, My Southend on Sea), so none has cleared.
+COUNTS at 17:06: unchanged from 16:10. Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
+NEXT (18:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. essex-recycling-rates-fly-tipping-council-areas-analysis-2026 stays held for Boxing Day. No court, crime, deaths, crashes, political rows or Kelly.

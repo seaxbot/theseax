@@ -231,6 +231,16 @@ At 12:14:55 a Post click (mild Christmas Day story, single from Spotted in Harlo
 This run before the block (4 Post clicks, 12:05 to 12:12, 3 minutes apart, fbcheck OK, composer The Seax): Christmas page single to Laindon residents (approved, live); Southend Christmas guide to The original City of Southend + Our Southend (both live; fact: Stock Road and Leigh Marshes tips shut 25, 26 Dec, 1 Jan); Wethersfield council leader letter from Your East Tilbury + Our Thurrock, West Thurrock, Spotted in Frinton (live, crosspost notices) and Frinton talk, Spotted St Osyth, Saffron Walden Community, Canvey Island chat (UNCONFIRMED: no crosspost notice by 12:16, possibly hit by the limit). Approvals logged: Our Southend Christmas page, Gosfield Wethersfield. KELLY still held (09:34 summary change, owner to confirm). Big pending-blocked groups re-checked 12:03 to 12:13: still pending in Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, South Ockendon News, Westcliff, Wickford Chit Chat, spotted in clacton and surrounding, East Tilbury-Tilbury-Chadwell, Epping Forest Life (2), Rayleigh peoples group, News Around Basildon.
 NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unconfirmed Wethersfield groups in my_posted_content, then post at the gentler pace set at the top of this file.
 
+# GROUPS DESK NOTE (25 Dec 20:06, 20:02 run, Christmas Day): 1 POST CLICK, 1 GROUP POST, NO RATE LIMIT.
+NO LIMIT SEEN: the one Post click went through (about 20:04 UK; composer "The Seax"; single). No block, freeze, restriction, security check or login screen.
+APPROVAL LOGGED LIVE: Braintree Essex Community & surrounding areas, the 22 Dec Wethersfield post (approved about 19:55; my_pending_content then empty).
+ARCHIVED: South Ockendon Families ("An admin archived South Ockendon Families. You won't be able to post, react or comment in this group."), set off in data/fb-groups.json.
+POST: thank-you post, batch 1225-2008-thankyou-p, single to Braintree Essex Community & surrounding areas; "Merry Christmas, Braintree" line, Merry Christmas card preview. PENDING admin approval.
+LIVE-CHECKED 20:05, STILL PENDING: Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Wickford Chit Chat & Adverts.
+NO NEW STORIES since the 18:36 edition. Still held for Boxing Day: m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day (legal check and still current first) and essex-recycling-rates-fly-tipping-council-areas-analysis-2026.
+COUNTS at 20:06: thank-you post 60 groups (57 live, 3 pending); Boxing Day weather 24 groups (22 live, 2 pending). Groups today: 66 of 250 (no target on Christmas Day); members reached 426,395.
+NEXT (21:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
+
 # GROUPS DESK NOTE (25 Dec 19:06, 19:02 run, Christmas Day): 1 POST CLICK, 1 GROUP POST, NO RATE LIMIT.
 NO LIMIT SEEN: the one Post click went through (about 19:03 UK; composer "The Seax"; single). No block, freeze, restriction, security check or login screen. Notifications: one new approval, comments and follows; no declines or removals.
 APPROVAL LOGGED LIVE: Maldon, Burnham, Chelmsford & Surrounding Areas (thank-you post, approved about 18:55).
@@ -244,12 +254,6 @@ NO LIMIT SEEN: no Post clicks. Notifications show comments, follows and crosspos
 NO NEW STORIES since the 15:36 edition. Still pending: thank-you post in Halstead and the surrounding villages, Maldon Burnham Chelmsford, Frinton connect; Boxing Day weather in Loughton Essex Mums and Dads. Pending-blocked big groups unchanged.
 COUNTS: unchanged. Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
 NEXT (19:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. essex-recycling-rates-fly-tipping-council-areas-analysis-2026 stays held for Boxing Day. No court, crime, deaths, crashes, political rows or Kelly.
-
-# GROUPS DESK NOTE (25 Dec 17:06, 17:02 run, Christmas Day): NO POST CLICKS, NOTHING OPEN TO POST TO.
-NO LIMIT SEEN: no Post clicks. Notifications show comments and the two approvals already logged at 16:10 (Colchester United FC Supporters, Frinton connect ambulance post); no new approvals, declines, removals, block, freeze, restriction, security check or login screen.
-NO NEW STORIES since the 16:02 run. Frinton connect thank-you post (16:04) still PENDING (not in my_posted_content at 17:05). No approval notice for any pending-blocked group (Essex Is United, Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Your Southend, Wickford Chit Chat, Braintree Essex Community, Chelmsford Community (UK) 3645, Spotted in Colchester, Chigwell Row, My Southend on Sea), so none has cleared.
-COUNTS at 17:06: unchanged from 16:10. Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
-NEXT (18:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. essex-recycling-rates-fly-tipping-council-areas-analysis-2026 stays held for Boxing Day. No court, crime, deaths, crashes, political rows or Kelly.
 
 # STANDING, NOT A TRIAL (owner, Wed 2 Dec 2026, 23:07): "let's continue with the Facebook posting like today until I say stop." Everything in the section below now runs every day with no end date. Only the owner stops it (or a Facebook freeze/block, as before).
 
