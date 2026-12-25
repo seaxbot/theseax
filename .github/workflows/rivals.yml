@@ -4,6 +4,13 @@ name: Rival front pages
 on:
   schedule:
     - cron: "2 6 * * *"
+    # GitHub has been starting the 06:02 run about seven hours late (13:30 UK, 21 to 24 Dec), so the morning
+    # brief has had to start it by hand. Extra overnight runs give a better chance of a fresh file by 06:20
+    # (morning brief fix, 25 Dec 2026). The brief still starts one by hand if "fetched" is not from this morning.
+    - cron: "47 22 * * *"
+    - cron: "47 0 * * *"
+    - cron: "47 2 * * *"
+    - cron: "47 4 * * *"
   workflow_dispatch:
   push:
     branches: [main]
