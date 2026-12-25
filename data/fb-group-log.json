@@ -12046,9 +12046,45 @@
    "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
    "t": 1798203915000,
    "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1225-1305-weather-d",
    "note": "Christmas Day 13:02 run; crosspost from Canvey Island chat"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798204100000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1225-1308-derbies-a",
+   "note": "Christmas Day 13:02 run; crosspost from The original City of Southend; sport preview, football preview picture"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798204100000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1225-1308-derbies-a",
+   "note": "Christmas Day 13:02 run; crosspost from The original City of Southend; sport preview, football preview picture"
+  },
+  {
+   "g": "new-leigh-on-sea-residents",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798204100000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1225-1308-derbies-a",
+   "note": "Christmas Day 13:02 run; crosspost from The original City of Southend; sport preview, football preview picture"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798204100000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1225-1308-derbies-a",
+   "note": "Christmas Day 13:02 run; crosspost from The original City of Southend; sport preview, football preview picture"
   }
  ],
  "joins": [
