@@ -18,6 +18,9 @@ if not (350 <= _m <= 435) and not os.environ.get("DRY"):
     sys.exit("outside 05:50-07:15, skipping (GitHub ran late)")
 if str(lead.get("since", ""))[:10] == now.strftime("%Y-%m-%d") and str(lead.get("since", ""))[11:13] in ("05", "06"):
     sys.exit("fresh lead already set this morning")
+# an owner-set lead still in force is never replaced by this job (it did so at 06:01 on 25 Dec 2026)
+if lead.get("ownerUntil") and P(lead["ownerUntil"]) > now + timedelta(minutes=20):
+    sys.exit("owner-set lead holds until " + lead["ownerUntil"] + ", left as it is")
 recent = {h["id"] for h in (lead.get("history") or []) if P(h["at"]) > now - timedelta(hours=12)}
 recent.add(lead.get("id"))
 SOFT = re.compile(r"christmas lights|festive|grotto|panto|what's on|light trail|sponsored", re.I)
