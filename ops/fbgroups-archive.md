@@ -1049,3 +1049,14 @@ NEW STORIES since 18:02: m11-two-white-bmws-dangerous-driving-dashcam-appeal-chr
 COUNTS at 19:06: thank-you post 59 groups (57 live, 2 pending); Boxing Day weather 24 groups (22 live, 2 pending). Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
 NEXT (20:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
 
+
+# GROUPS DESK NOTE (25 Dec 20:06, 20:02 run, Christmas Day): 1 POST CLICK, 1 GROUP POST, NO RATE LIMIT.
+NO LIMIT SEEN: the one Post click went through (about 20:04 UK; composer "The Seax"; single). No block, freeze, restriction, security check or login screen.
+APPROVAL LOGGED LIVE: Braintree Essex Community & surrounding areas, the 22 Dec Wethersfield post (approved about 19:55; my_pending_content then empty).
+ARCHIVED: South Ockendon Families ("An admin archived South Ockendon Families. You won't be able to post, react or comment in this group."), set off in data/fb-groups.json.
+POST: thank-you post, batch 1225-2008-thankyou-p, single to Braintree Essex Community & surrounding areas; "Merry Christmas, Braintree" line, Merry Christmas card preview. PENDING admin approval.
+LIVE-CHECKED 20:05, STILL PENDING: Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Wickford Chit Chat & Adverts.
+NO NEW STORIES since the 18:36 edition. Still held for Boxing Day: m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day (legal check and still current first) and essex-recycling-rates-fly-tipping-council-areas-analysis-2026.
+COUNTS at 20:06: thank-you post 60 groups (57 live, 3 pending); Boxing Day weather 24 groups (22 live, 2 pending). Groups today: 66 of 250 (no target on Christmas Day); members reached 426,395.
+NEXT (21:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
+
