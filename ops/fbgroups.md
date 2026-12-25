@@ -231,6 +231,18 @@ At 12:14:55 a Post click (mild Christmas Day story, single from Spotted in Harlo
 This run before the block (4 Post clicks, 12:05 to 12:12, 3 minutes apart, fbcheck OK, composer The Seax): Christmas page single to Laindon residents (approved, live); Southend Christmas guide to The original City of Southend + Our Southend (both live; fact: Stock Road and Leigh Marshes tips shut 25, 26 Dec, 1 Jan); Wethersfield council leader letter from Your East Tilbury + Our Thurrock, West Thurrock, Spotted in Frinton (live, crosspost notices) and Frinton talk, Spotted St Osyth, Saffron Walden Community, Canvey Island chat (UNCONFIRMED: no crosspost notice by 12:16, possibly hit by the limit). Approvals logged: Our Southend Christmas page, Gosfield Wethersfield. KELLY still held (09:34 summary change, owner to confirm). Big pending-blocked groups re-checked 12:03 to 12:13: still pending in Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, South Ockendon News, Westcliff, Wickford Chit Chat, spotted in clacton and surrounding, East Tilbury-Tilbury-Chadwell, Epping Forest Life (2), Rayleigh peoples group, News Around Basildon.
 NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unconfirmed Wethersfield groups in my_posted_content, then post at the gentler pace set at the top of this file.
 
+# GROUPS DESK NOTE (25 Dec 07:15, 07:02 run, Christmas Day): 2 POST CLICKS, 4 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: both Post clicks went through (07:06:22 and 07:09:31 UK; shell clock checked before each; composer "The Seax" both times). No block, freeze, restriction, security check or login screen.
+POSTS (Christmas Day rules: no hard news, no Kelly):
+- Thank-you post: crosspost from Castle Point Community (Friday is its business-post day) + Chelmsford community hub + mersea locals, all live (batch 1225-0706-thankyou-d). Hook: "Merry Christmas from The Seax. Thank you for reading: more than 1,400 Essex stories since we launched on 9 November, and not one pop-up."
+- Christmas in Essex page: single to Maldon, Burnham, Chelmsford & Surrounding Areas (Chelmsford-led hook: 95,000 lights, Little Donkey street), PENDING admin approval (batch 1225-0709-xmaspage).
+APPROVALS LOGGED: thank-you post in Loughton Essex Mums and Dads (now live).
+STILL PENDING-BLOCKED (live-checked 07:03 to 07:05): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Epping Community Group (5 + review), The Clacton On Sea Community Page (1), Wickford Chit Chat (1), Your Southend (1), Thurrock- Essex (2), Chelmsford Gossip (3), South Ockendon News (review pending).
+NOT POSTED: almost every free group has had the thank-you post or the Christmas page, or its rules bar it (Chelmsford Community (UK) 3332 business posts Wednesdays only; Hutton and Shenfield once a week used; Burnham groups Burnham and Dengie only). Weather story already in 69 groups. Frinton-on-Sea (9850) allows adverts Fridays 8am to 8pm only: a festive single there from the 08:02 run is possible.
+THANK-YOU COUNT at 07:15: 16 groups (16 live), 169,010 members. CHRISTMAS IN ESSEX PAGE COUNT: 86 groups (81 live, 4 pending, 1 unconfirmed), 546,710 members.
+Groups today: 20 of 250 (no target on Christmas Day); members reached 252,581.
+NEXT (08:02): Christmas Day rules at the top. Re-check the pending list; Frinton-on-Sea after 08:00; anything festive or useful only.
+
 # GROUPS DESK NOTE (25 Dec 06:20, 06:02 run, first Christmas Day run): 4 POST CLICKS, 16 GROUP POSTS, NO RATE LIMIT.
 NO LIMIT SEEN: all four Post clicks went through (06:05:04, 06:08:13, 06:11:26, 06:15:10 UK; shell clock checked in its own step before each; composer "The Seax" each time; at most 5 groups a click). No block, freeze, restriction, security check or login screen.
 POSTS (Christmas Day rules: thank-you post first, no hard news, no Kelly):
@@ -253,19 +265,6 @@ NOT POSTED: RNLI dip (no free Southend group); Christmas in Essex page (Burnham 
 KELLY COUNT at 23:10: 75 groups (71 live, 4 pending), 351,072 members. CHRISTMAS IN ESSEX PAGE COUNT: 82 groups (77 live, 4 pending, 1 unconfirmed), 463,139 members.
 Groups today: 95 of 250 (no target tonight); members reached 586,636.
 NEXT (Christmas Day from 06:02; no Post click before 06:00): Christmas Day rules at the top. Merry Christmas thank-you post first, then the Christmas page (Maldon Juicy Gossip first), festive stories, weather and closures. No court, crime, deaths, crashes, political rows or Kelly.
-
-# GROUPS DESK NOTE (24 Dec 22:41, 22:02 run): GENTLE CHRISTMAS EVE RUN. 3 POST CLICKS, 4 GROUP POSTS, NO RATE LIMIT.
-NO LIMIT SEEN: all three Post clicks went through (22:07:00, 22:12:20, 22:39:25 UK; composer "The Seax" each time; shell clock checked before each). No block, freeze, restriction, security check or login screen.
-POSTS (festive or useful only, per the Christmas Eve rule; no hard news, no Kelly):
-- Broomfield Hospital carols (broomfield-hospital-salvation-army-band-christmas-eve-carols): Maldon, Burnham, Chelmsford & Surrounding Areas (pending); Chelmsford Community (UK) 3645 single (pending).
-- NHS 111 urgent dental over Christmas (essex-nhs-111-urgent-dental-care-christmas-21000-patients): Maldon Juicy Gossip Group 36k + MALDON (both live).
-APPROVALS LOGGED: Christmas page in Chelmsford Community (UK) 3645 (live); ambulance toy drive in Brightlingsea and surrounding (live).
-OWNER POSTS NOT IN THE LOG: a "Merry Christmas from The Seax" reel (AI content label) went into Chelmsford Community (UK) 3645 about 21:38; the 3645 post waited an hour after it.
-STILL PENDING-BLOCKED (live-checked 22:03 to 22:10): Essex Is United (2), Maldon Essex Local (1, A414 crash), OFFICIAL SPOTTED IN CLACTON (1, New Forest crash), Your Southend (1), Wickford Chit Chat (1), Colchester Community Notice Board (1), Thurrock- Essex (2), We Are Southend (2), Frinton connect (1), Loughton Essex Mums and Dads (1), Southend Notice Board (1); participant review pending in Chelmsford Community Group UK (165), Basildon and surrounding areas 3589, Shoeburyness Q&A, Community Connectors Southend.
-NOT POSTED: RNLI Boxing Day Dip cancelled (no free Southend group); Christmas in Essex page (no free big group without it). Every other free group had 5 or more Seax posts today or a one-a-day / once-a-week rule already used.
-KELLY COUNT at 22:41: 75 groups (72 live, 3 pending), 351,072 members (no Kelly posts tonight). CHRISTMAS IN ESSEX PAGE COUNT: 82 groups (77 live, 4 pending, 1 unconfirmed), 463,139 members.
-Groups today: 95 of 250 (no target tonight); members reached 586,636.
-NEXT (23:02, last run of Christmas Eve, no Post click after 23:59): festive and useful only; re-check the pending list. From 00:00 the Christmas Day rules at the top apply (Merry Christmas thank-you post first).
 
 # STANDING, NOT A TRIAL (owner, Wed 2 Dec 2026, 23:07): "let's continue with the Facebook posting like today until I say stop." Everything in the section below now runs every day with no end date. Only the owner stops it (or a Facebook freeze/block, as before).
 

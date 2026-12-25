@@ -872,3 +872,16 @@ KELLY COUNT at 21:16: 75 groups (72 live, 3 pending), 351,072 members (no Kelly 
 Groups today: 94 of 250 (no target tonight); members reached 585,165.
 NEXT (22:02): festive and useful only. Re-check the pending list above and give the RNLI dip story to any Southend group that clears; the Christmas page to any big group that clears. Christmas Day rules apply from 00:00.
 
+
+# GROUPS DESK NOTE (24 Dec 22:41, 22:02 run): GENTLE CHRISTMAS EVE RUN. 3 POST CLICKS, 4 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: all three Post clicks went through (22:07:00, 22:12:20, 22:39:25 UK; composer "The Seax" each time; shell clock checked before each). No block, freeze, restriction, security check or login screen.
+POSTS (festive or useful only, per the Christmas Eve rule; no hard news, no Kelly):
+- Broomfield Hospital carols (broomfield-hospital-salvation-army-band-christmas-eve-carols): Maldon, Burnham, Chelmsford & Surrounding Areas (pending); Chelmsford Community (UK) 3645 single (pending).
+- NHS 111 urgent dental over Christmas (essex-nhs-111-urgent-dental-care-christmas-21000-patients): Maldon Juicy Gossip Group 36k + MALDON (both live).
+APPROVALS LOGGED: Christmas page in Chelmsford Community (UK) 3645 (live); ambulance toy drive in Brightlingsea and surrounding (live).
+OWNER POSTS NOT IN THE LOG: a "Merry Christmas from The Seax" reel (AI content label) went into Chelmsford Community (UK) 3645 about 21:38; the 3645 post waited an hour after it.
+STILL PENDING-BLOCKED (live-checked 22:03 to 22:10): Essex Is United (2), Maldon Essex Local (1, A414 crash), OFFICIAL SPOTTED IN CLACTON (1, New Forest crash), Your Southend (1), Wickford Chit Chat (1), Colchester Community Notice Board (1), Thurrock- Essex (2), We Are Southend (2), Frinton connect (1), Loughton Essex Mums and Dads (1), Southend Notice Board (1); participant review pending in Chelmsford Community Group UK (165), Basildon and surrounding areas 3589, Shoeburyness Q&A, Community Connectors Southend.
+NOT POSTED: RNLI Boxing Day Dip cancelled (no free Southend group); Christmas in Essex page (no free big group without it). Every other free group had 5 or more Seax posts today or a one-a-day / once-a-week rule already used.
+KELLY COUNT at 22:41: 75 groups (72 live, 3 pending), 351,072 members (no Kelly posts tonight). CHRISTMAS IN ESSEX PAGE COUNT: 82 groups (77 live, 4 pending, 1 unconfirmed), 463,139 members.
+Groups today: 95 of 250 (no target tonight); members reached 586,636.
+NEXT (23:02, last run of Christmas Eve, no Post click after 23:59): festive and useful only; re-check the pending list. From 00:00 the Christmas Day rules at the top apply (Merry Christmas thank-you post first).
