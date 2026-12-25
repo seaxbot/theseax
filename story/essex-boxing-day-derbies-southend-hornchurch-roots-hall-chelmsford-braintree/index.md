@@ -2,7 +2,7 @@
 
 **Southend United host Hornchurch at 3pm on Boxing Day. Chelmsford City have sold more than 1,700 tickets for Braintree Town's visit.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 25 December 2026, 05:31 (UK time). Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 25 December 2026, 05:31 (UK time). Updated: Friday 25 December 2026, 18:03. Section: News. Topic: Sport.
 
 ## Key points
 
@@ -18,6 +18,8 @@ Two Essex derbies top the bill on Boxing Day, Saturday 26 December, and a third 
 Southend United expect about 10,000 fans at Roots Hall for the visit of Hornchurch. Chelmsford City are heading for one of their biggest crowds of the season against Braintree Town.
 
 Both games kick off at 3pm. Colchester United and Billericay Town are both away from home.
+
+Plan the trip before you leave. No c2c trains run on Boxing Day, and Greater Anglia is only running a [limited Stansted Express](https://theseax.com/story/essex-last-trains-christmas-eve-2026-greater-anglia-c2c-elizabeth-line/). [Rain is also forecast](https://theseax.com/story/essex-boxing-day-weather-afternoon-rain-heavy-at-times-football/) for the afternoon.
 
 ## Southend United v Hornchurch
 
@@ -60,6 +62,8 @@ A seven-game unbeaten league run ended with a 3-2 defeat at Truro City on 19 Dec
 Manager Mark Cooper said: "We will ask questions and be on the front foot against Braintree."
 
 Defender Joe Grimwood is back after 147 days out. He returned in the Truro game.
+
+Midfielder Ben Worman has signed for the club permanently after a loan spell. Chelmsford announced the move on Christmas Eve.
 
 Braintree are 17th with 22 points from 22 games. Tom Austin is in interim charge after manager Steve Pitt left on 14 December, and George Borg has returned as director of football.
 
