@@ -940,6 +940,13 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .lp-play i{position:relative;width:86px;height:86px;border-radius:50%;background:#c8102e;box-shadow:0 6px 26px rgba(0,0,0,.4);transition:transform .15s}
 .lp-play i:after{content:"";position:absolute;left:34px;top:25px;border-style:solid;border-width:18px 0 18px 30px;border-color:transparent transparent transparent #fff}
 .lp-map:hover .lp-play i{transform:scale(1.07)}
+/* 25 Dec 2026 (owner: "the merry christmas video box on front page looks cut off"): a lead with a video shows its whole
+   picture, never cropped, and the play button sits in the bottom corner so it does not cover the picture. */
+.lp-map.has-clip,.lp-map.has-clip svg{background:#faf6ea!important}
+.has-clip .lp-play{background:none;flex-direction:row;align-items:flex-end;justify-content:flex-end;gap:0;padding:14px}
+.has-clip .lp-play i{width:52px;height:52px;margin-right:-10px;z-index:1;flex:none}
+.has-clip .lp-play i:after{left:20px;top:15px;border-width:11px 0 11px 18px}
+.has-clip .lp-play b{margin-bottom:10px;padding:9px 14px 9px 20px}
 .lp-play b{background:#fff;color:#1b2a44;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:7px 13px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
 .clipbox{position:fixed;inset:0;z-index:300;background:rgba(8,12,24,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
 .clipbox video{display:block;width:min(100%,1180px);max-height:80vh;aspect-ratio:16/9;background:#12264a;border-radius:6px}
@@ -1135,6 +1142,12 @@ ol.mn .mm{font-size:12px;color:var(--muted)}
   .lp-play{bottom:auto;height:230px}
   .lp-play i{width:70px;height:70px}
   .lp-play i:after{left:27px;top:19px;border-width:16px 0 16px 26px}
+  .lp-map.has-clip{padding-top:54.6%}
+  .lp-map.has-clip svg,.has-clip .lp-play{height:100%}
+  .has-clip .lp-play{padding:8px}
+  .has-clip .lp-play i{width:40px;height:40px}
+  .has-clip .lp-play i:after{left:15px;top:11px;border-width:9px 0 9px 15px}
+  .has-clip .lp-play b{font-size:11px;margin-bottom:6px;padding:7px 11px 7px 17px}
   .lp-map .mcap{position:relative;left:auto;bottom:auto;display:block;border:0;border-top:1px solid var(--hair);border-radius:0;background:var(--card);padding:9px 14px}
   .lp-text{padding:20px 20px 18px}
   .lp-text h2{font-size:30px}
@@ -5677,7 +5690,7 @@ function renderAll(staged){
   if(typeof renderPinned === "function") renderPinned();
   if(typeof renderWeekend === "function") renderWeekend();
   try{ if(typeof renderXmas === "function") renderXmas(); }catch(_){}
-  renderChips(); renderTicker(); buildHero(); renderTopList(); renderMeta();
+  renderChips(); renderTicker(); buildHero(); fitClipLead(); renderTopList(); renderMeta();
   /* 27 Nov 2026: on the first draw the sections below the lead are drawn a few at a time, each in its own turn, so a
      phone is never locked up for one long stretch. Any later draw, or the 1.5s safety net, finishes them all at once. */
   const gen = ++seaxGen;
@@ -6326,7 +6339,14 @@ function seaxToTop(){
   b.addEventListener("click", e => { e.preventDefault(); const r = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches; window.scrollTo({top:0, behavior: r ? "auto" : "smooth"}); });
 }
 if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", seaxToTop); else seaxToTop();
+/* a lead with a video: show the whole picture (see .has-clip) */
+function fitClipLead(){
+  const a = document.querySelector("#leadPkg a.lp-map"); if(!a) return;
+  const on = !!a.querySelector(".lp-play"); a.classList.toggle("has-clip", on);
+  if(on) a.querySelectorAll("svg image").forEach(x => x.setAttribute("preserveAspectRatio", "xMidYMax meet"));
+}
 function afterRender(){
+  fitClipLead();
   markNew();
   fitLatest();
   renderAround();
