@@ -55,6 +55,7 @@ Cabinet also agreed draft plans for [council rents to rise by an average of £6.
 - [Thurrock Council cabinet, 16 December 2026](https://thurrock.public-i.tv/core/portal/webcast_interactive/1138397#t=1747)
 - [Thurrock Council: Thurrock Council budget approved for 2026/27](https://www.thurrock.gov.uk/news/council-tax/thurrock-council-budget-approved-for-202627)
 - [Thurrock Council: How much council tax you must pay](https://www.thurrock.gov.uk/how-much-council-tax-you-must-pay)
+- [Thurrock Council](https://www.thurrock.gov.uk/news/cabinet-approves-budget-proposals-challenging-circumstances-aim-protecting-frontline-services)
 
 ---
 Story page: https://theseax.com/story/thurrock-draft-budget-2027-council-tax-4-99-savings-14-7m-cabinet/
