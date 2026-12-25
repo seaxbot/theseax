@@ -16,7 +16,7 @@ Colchester United travel to Barnet in League Two on Saturday 26 December, kick-o
 
 The U's are 18th with 21 points from 20 games. They lost 1-0 at home to Fleetwood Town on 20 December, five days after beating Port Vale 2-1. Their last away game ended in a 1-0 defeat at Salford.
 
-The club said on 18 December that Teddy Bishop and Jay Williams face time out with injuries. It has not published any other team news. The club has put out an away-day guide for fans making the trip to north London.
+The club said on 18 December that Teddy Bishop and Jay Williams face time out with injuries. It has not published any other team news. The club has put out an away-day guide for fans making the trip.
 
 ## Sources
 

@@ -6,19 +6,20 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bil
 
 ## Key points
 
-- Kick-off is 1pm, two hours earlier than usual
+- Maidstone brought the kick-off forward in November
 - Billericay have lost only two league games all season
-- Adult tickets on the day cost 18 pounds
+- Adult tickets cost £18
 
 ## The story
 
 Billericay Town visit Maidstone United in the National League South on Saturday 26 December, kick-off 1pm at the Gallagher Stadium. Maidstone are third on 40 points from 22 games. Billericay are fourth on 39 from 21.
 
-Both sides drew last time out. Billericay were held 2-2 by AFC Totton, and Maidstone drew 1-1 with Walton & Hersham. Billericay have won three and drawn three of their last six league games. Maidstone lost two of their last six, then won two and drew two.
+Both sides drew last time out. Billericay were held 2-2 by AFC Totton, and Maidstone drew 1-1 with Walton & Hersham. In their last six league games, Billericay have won three and drawn three. Maidstone have won two, drawn two and lost two.
 
 ## Sources
 
 - [Maidstone United](https://maidstoneunited.co.uk/12/23/key-info-billericay-town/)
+- [Maidstone United: Boxing Day kick-off brought forward](https://maidstoneunited.co.uk/11/17/boxing-day-kick-off-brought-forward/)
 - [Maidstone United: match preview video](https://maidstoneunited.co.uk/12/22/match-preview-billericay-town/)
 
 ---

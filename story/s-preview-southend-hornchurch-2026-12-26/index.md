@@ -1,6 +1,6 @@
 # Southend United host struggling Hornchurch before 10,000 at Roots Hall
 
-**The Shrimpers want to bounce back from defeat at AFC Fylde. Their visitors have lost nine away league games in a row.**
+**Kieron Dyer's side want to bounce back from a defeat, against visitors who have struggled on the road this season.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Friday 25 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
 
@@ -16,7 +16,7 @@ Southend United host Hornchurch in the National League at Roots Hall on Saturday
 
 Southend lost 2-1 at AFC Fylde on 18 December, which ended a five-game unbeaten run. Hornchurch have won two of their last 10 league games. They drew 2-2 at home to Harrogate Town before Christmas but have lost nine away league games in a row.
 
-Defender Rayan Oyebade was sent off for two yellow cards at Fylde. Striker Tyreece Simpson, on loan from Port Vale, is still recovering from a groin injury. "He's back on the grass this week so he's ahead of schedule," head coach Kieron Dyer said. Southend had not named any other injuries in writing. BBC Essex has commentary and the game is on DAZN.
+Defender Rayan Oyebade was sent off for two yellow cards at Fylde. Striker Tyreece Simpson, on loan from Port Vale, is still recovering from a groin injury. "He's back on the grass this week so he's ahead of schedule," head coach Kieron Dyer said. We could find no other Southend injury news in writing. BBC Essex has commentary and the game is on DAZN.
 
 ## Sources
 

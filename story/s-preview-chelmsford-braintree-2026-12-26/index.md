@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Che
 
 - Jack Barham is Chelmsford's top scorer with 12 goals
 - Chelmsford have drawn 12 of their 22 league games
-- The sides meet again in the league later in the season
+- Tom Austin's first game in charge was the defeat at Chesham
 
 ## The story
 
