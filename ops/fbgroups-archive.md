@@ -1018,3 +1018,13 @@ FOR THE OWNER: the old pending posts in Maldon Essex Local and OFFICIAL SPOTTED 
 COUNTS at 15:10: unchanged from 14:12. Groups today: 65 of 250 (no target on Christmas Day).
 NEXT (16:02): Christmas Day rules at the top. Re-check the pending list; post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
 
+
+# GROUPS DESK NOTE (25 Dec 16:10, 16:02 run, Christmas Day): 1 POST CLICK, 1 GROUP POST, NO RATE LIMIT.
+NO LIMIT SEEN: the one Post click went through (16:04:40 UK; shell clock checked; composer "The Seax"; single). No block, freeze, restriction, security check or login screen. Notifications show two approvals, comments and follows; no declines or removals.
+APPROVALS LOGGED LIVE: Frinton connect (24 Dec ambulance toy drive post, confirmed in my_posted_content) and Colchester United FC Supporters (today's Boxing Day derbies post).
+POST: thank-you post, batch 1225-1604-thankyou-o, single to Frinton connect (cleared once the ambulance post was approved; rules: no negativity, no politics), "Merry Christmas, Frinton, from The Seax" hook with the launch date and 1,400+ stories from the story; Merry Christmas card in the preview: PENDING admin approval.
+STILL PENDING-BLOCKED (live-checked 16:03 to 16:08): Essex Is United (2), Maldon Essex Local (1, old A414 crash arrest post), OFFICIAL SPOTTED IN CLACTON (1, old arrest post), Your Southend (1), Wickford Chit Chat (1), Braintree Essex Community (1), Chelmsford Community (UK) 3645 (1), Spotted in Colchester (1), Chigwell Row (1 + review), My Southend on Sea (1).
+COUNTS at 16:10: thank-you post 59 groups (56 live, 3 pending; 1 earlier decline not counted), 308,359 members. Others unchanged from 14:12.
+Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
+NEXT (17:02): Christmas Day rules at the top. Nothing new to post unless a pending group clears; essex-recycling-rates-fly-tipping-council-areas-analysis-2026 stays held for Boxing Day. No court, crime, deaths, crashes, political rows or Kelly.
+
