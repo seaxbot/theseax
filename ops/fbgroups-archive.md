@@ -970,3 +970,16 @@ THANK-YOU COUNT at 11:14: 58 groups (56 live, 2 pending; Frinton-on-Sea declined
 Groups today: 62 of 250 (no target on Christmas Day); members reached 405,501.
 NEXT (12:02): Christmas Day rules at the top. Few rule-free groups are left without the thank-you post; re-check the pending list and give the thank-you or the Christmas page only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
 
+
+# GROUPS DESK NOTE (25 Dec 12:15, 12:02 run, Christmas Day): 3 POST CLICKS, 15 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: all three Post clicks went through (12:05:55, 12:09:00, 12:12:05 UK; shell clock checked before each; composer "The Seax" each time; at most 5 groups a click). No block, freeze, restriction, security check or login screen; notifications show only crosspost notices, an approval and follows. No declines or removals.
+POSTS: the Boxing Day weather story (essex-boxing-day-weather-afternoon-rain-heavy-at-times-football, Essex-wide, weight 6, published 09:18; Christmas Day rules list the weather), only to groups that took the thank-you post over an hour earlier and have no written rule against it; preview is the story's own Essex map card; fbcheck OK; three different hooks, facts only (afternoon rain could be heavy, 3pm kick-offs, no warnings, gusts up to 47mph in Chelmsford). All 15 LIVE:
+- Batch 1225-1205-weather-a: The original City of Southend On Sea Group (47.3k) + Our Thurrock Community + Frinton talk + Laindon residents (admin approved within minutes) + saffron walden residents.
+- Batch 1225-1209-weather-b: Brentwood locals UK + West Thurrock + Silver End & Witham Community Group + Tiptree Network + Essex UK Community.
+- Batch 1225-1212-weather-c: Chelmsford community hub + Spotted in Clacton (UNFILTERED) + All Things Canvey + Braintree Hub (the public 2264) + Coggeshall essex.
+LEFT OUT: Castle Point Community (Castle Point stories only), Maldon groups (Maldon-district only), We Love Leigh and We Love Southend (one post a day), Your East Tilbury (Thurrock stories only). TIP: in the Add groups list, ticking a box can reorder the list; check the "Share to" row before Done.
+STILL PENDING-BLOCKED (live-checked 12:03 to 12:04): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Your Southend (1), Braintree Essex Community (1), Wickford Chit Chat (1).
+COUNTS at 12:15: thank-you post 58 groups (56 live, 2 pending), 303,501 members; Christmas in Essex page 87 groups (83 live, 3 pending, 1 unconfirmed), 566,610 members (no new posts this run; almost every open group has had it); Boxing Day weather 15 groups (15 live), 124,623 members.
+Groups today: 62 of 250 (no target on Christmas Day; no new groups this run); members reached 405,501.
+NEXT (13:02): Christmas Day rules at the top. The weather story can go to a few more open groups whose rules allow county stories (Canvey Island chat, Chelmsford social, Wickford chat and views, Rayleigh Rochford CastlePoint Streetlife, Leigh-on-Sea 506), an hour after their last Seax post. Re-check the pending list. No court, crime, deaths, crashes, political rows or Kelly.
+
