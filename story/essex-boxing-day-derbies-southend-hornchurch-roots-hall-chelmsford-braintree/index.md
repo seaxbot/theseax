@@ -1,8 +1,8 @@
 # Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football
 
-**Southend United host Hornchurch at 3pm on Boxing Day. Chelmsford City have sold more than 1,700 tickets for Braintree Town's visit.**
+**Southend United host Hornchurch at 3pm on Boxing Day. Chelmsford City have sold more than 2,100 tickets for Braintree Town's visit.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 25 December 2026, 05:31 (UK time). Updated: Friday 25 December 2026, 18:03. Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 25 December 2026, 05:31 (UK time). Updated: Friday 25 December 2026, 18:30. Section: News. Topic: Sport.
 
 ## Key points
 
@@ -15,7 +15,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 Two Essex derbies top the bill on Boxing Day, Saturday 26 December, and a third follows two days later.
 
-Southend United expect about 10,000 fans at Roots Hall for the visit of Hornchurch. Chelmsford City are heading for one of their biggest crowds of the season against Braintree Town.
+Southend United expect about 10,000 fans at Roots Hall for the visit of Hornchurch. Chelmsford City are on course for their biggest league crowd of the season against Braintree Town.
 
 Both games kick off at 3pm. Colchester United and Billericay Town are both away from home.
 
@@ -49,9 +49,9 @@ BBC Essex has radio commentary. The game is also streamed on DAZN, which carries
 
 National League South, Dunmow Group Community Stadium, 3pm.
 
-Chelmsford said on Christmas Eve that more than 1,700 tickets had been sold. It is the club's first home game on Boxing Day for four years.
+Chelmsford chairman Spencer Gore said on Christmas Day that 2,112 tickets had been sold, including 270 to Braintree fans. The total was 1,867 a day earlier. It is the club's first home game on Boxing Day for four years.
 
-That puts the crowd within reach of the club's biggest in the league this season, the 1,887 who watched the Horsham game on 26 September. Chelmsford's average home league crowd this season is 1,390.
+If the ticket holders turn up, it will be Chelmsford's biggest league crowd of the season. The mark to beat is the 1,887 who watched the Horsham game on 26 September. Chelmsford's average home league crowd this season is 1,390.
 
 Tickets are on sale online and will be sold on the gate, where they cost a little more. The turnstiles open at 11am.
 
@@ -100,6 +100,7 @@ Kick-off times can change. Check with the club before you travel.
 - [Southend United FC](https://www.southendunited.co.uk/news/2026/december/23/preview--hornchurch-fc--h-/)
 - [Southend United FC: Roots Hall capacity increased ahead of Boxing Day](https://www.southendunited.co.uk/news/2026/december/22/10k-strong--roots-hall-stadium-capacity-increased-ahead-of-boxing-day-fixture/)
 - [Chelmsford City FC: match preview, Chelmsford City v Braintree Town](https://chelmsfordcityfc.com/fixture/2026-2027-chelmsford-city-vs-braintree-town-26-12-2026/)
+- [Chelmsford City chairman Spencer Gore on X: 2,112 tickets sold](https://x.com/SJGore)
 - [Chelmsford City FC on X: Boxing Day ticket sales](https://x.com/OfficialClarets)
 - [Football Web Pages: National League South attendances](https://www.footballwebpages.co.uk/national-league-south/attendances)
 - [National League South home attendances by club, 2026-27](https://www.thelinnets.co.uk/homeattendances.php?l=3)
