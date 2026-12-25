@@ -107,8 +107,8 @@
    "until": "2026-12-25T06:00:00Z",
    "repeat_until": "LEAD SET",
    "cmd": "python3 data/scheduled/2026-12-25-thank-you-publish.py",
-   "done": "",
-   "result": ""
+   "done": "2026-12-25T00:01:22Z",
+   "result": "ummary: \"More than 1,000 patients a year expected\"\nbuild: 925 story pages from this edition, 1646 in archive, 14 briefings, 15 files changed\nPUSHED 834a2c8 (attempt 1, remote was d306359)\n \n \nLEAD SET"
   },
   {
    "id": "boxing-day-derbies-2026-12-25",
