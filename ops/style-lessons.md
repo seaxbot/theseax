@@ -6,3 +6,4 @@
 - 19 Dec 2026: publish.py overwrites uncommitted edits to edition.json, data/source-photos.json and data/portraits.json, so commit AND PUSH picture entries before publishing; a local commit alone is also dropped by publish.py's reset (22 Dec: sweep pictures were lost both ways), and add What's On listings and photo requests after.
 
 - 19 Dec 2026 (owner: "repetition here"): the points box must never repeat figures already in the summary. Use it for facts the summary does not give (dates covered, comparisons, what to do).
+- 25 Dec 2026 (weekend desk): Defra recycling rates for Essex's 12 district councils exclude the county's tips, while Southend and Thurrock include theirs; say so, and compare rubbish-per-household only between districts.
