@@ -12175,6 +12175,15 @@
    "result": "pending",
    "batch": "1225-1604-thankyou-o",
    "note": "Christmas Day 16:02 run; single; submitted to group admins for approval"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798225460110,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "pending",
+   "batch": "1225-1907-weather-f",
+   "note": "Christmas Day 19:02 run; single; group cleared after thank-you post approved; submitted to group admins for approval"
   }
  ],
  "joins": [
