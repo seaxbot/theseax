@@ -43,5 +43,14 @@
   "data": "OS Open Names October 2026; OS Open Roads October 2026 and HM Land Registry Price Paid Data as checks",
   "from": "2026-12-18T17:00:00Z",
   "until": "2026-12-21T07:00:00Z"
+ },
+ {
+  "weekend": "2026-12-26",
+  "id": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+  "headline": "Nine Essex council areas recycle a smaller share than 10 years ago",
+  "topic": "household recycling rates, rubbish per household and fly-tipping by council area",
+  "data": "Defra local authority collected waste 2024/25 (published 31 Mar 2026) and fly-tipping statistics 2024/25 (published 25 Feb 2026)",
+  "from": "2026-12-25T17:00:00Z",
+  "until": "2026-12-28T07:00:00Z"
  }
 ]

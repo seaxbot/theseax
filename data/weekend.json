@@ -1,66 +1,65 @@
 {
  "_note": "The Weekend (owner's section, 21 Nov 2026): a prominent weekend feature shown on the front page just below the lead, between 'from' and 'until' (UTC), then it hides itself. The feature story is not repeated in the lead slots, News grid or the Only on The Seax row while the section is up. 'tiles' must not repeat facts in the headline. 'checker' mounts the neighbourhood crime checker beside the feature. The newsroom never edits this file. A 'more' card with \"keepOut\": true keeps that story out of the News lists while the section is up (owner, 12 Dec 2026). 'more' (owner, 27 Nov 2026: 'we need 3 bits'): two further pieces shown beside the feature, each {id or href, kicker, headline, image, alt, dek, cta}.",
- "from": "2026-12-18T17:00:00Z",
- "until": "2026-12-21T07:00:00Z",
+ "from": "2026-12-25T17:00:00Z",
+ "until": "2026-12-28T07:00:00Z",
  "title": "The Weekend Read",
  "feature": {
-  "id": "essex-street-names-chase-christmas-analysis-2026",
+  "id": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
   "kicker": "The big read",
-  "headline": "Essex has more than a quarter of Britain's roads named 'Chase'",
-  "image": "/img/people/essex-street-names-stock-chase-heybridge-wide.jpg",
-  "alt": "The street sign for Stock Chase in Heybridge. Photo: David Howard, CC BY-SA 2.0, via Wikimedia Commons",
-  "dek": "What is a chase, and which name turns up most on our street signs? We counted Britain's named streets to find out, and mapped 12 in Essex with a festive ring.",
+  "headline": "Nine Essex council areas recycle a smaller share than 10 years ago",
+  "image": "/img/people/rochford-garden-waste-norse-wide.jpg",
+  "alt": "A Rochford Norse crew member empties a green garden waste bin. Picture: Rochford District Council",
+  "dek": "As the wrapping paper piles up, our map of official figures shows how much your council recycles, how that has changed, and what can go in the bin at Christmas.",
   "tiles": [
    {
-    "n": "48",
-    "t": "chases in the Maldon district",
-    "c": "One in every 25 streets, the highest share in Britain",
+    "n": "57.8%",
+    "t": "of Maldon's household waste recycled",
+    "c": "The highest share in Essex",
     "dir": "flat"
    },
    {
-    "n": "72",
-    "t": "Church Roads in Essex",
-    "c": "The most common name, ahead of High Street",
+    "n": "33.8%",
+    "t": "recycled by Brentwood's bin rounds",
+    "c": "The lowest, down from 48.6% ten years ago",
     "dir": "flat"
    },
    {
-    "n": "7,350",
-    "t": "Essex street names that appear only once in Britain",
-    "c": "Is yours one of them?",
+    "n": "27,485",
+    "t": "fly-tips recorded by Essex councils",
+    "c": "The most in 13 years of records",
     "dir": "flat"
    }
   ],
   "cta": "Read the full analysis",
-  "checker": "/data/streetnames/lookup-2026-12.json",
-  "checkerType": "streetnames"
+  "checker": "/data/waste/essex-2026.json",
+  "checkerType": "waste"
  },
  "more": [
   {
-   "id": "essex-mayor-devolution-five-councils-explained-december-2026",
-   "kicker": "Explained",
-   "headline": "Your Essex mayor and the council shake-up",
-   "image": "/img/people/essex-mayor-chain-wide.jpg",
-   "alt": "",
-   "dek": "A mayor for Greater Essex is back on track, and the government wants five new councils. How we got here and what comes next.",
-   "cta": "Read the explainer",
-   "keepOut": false
+   "id": "essex-claimant-count-november-2026-council-areas",
+   "kicker": "Check your area",
+   "headline": "Unemployment claims: how your area compares",
+   "image": "/img/people/essex-jobs-claimant-count-laptop-wide.jpg",
+   "alt": "A man looking at job listings on a laptop",
+   "dek": "Claims rose in 13 of Essex's 14 council areas in the year to November. Southend was the only one where they fell.",
+   "cta": "Read the story"
   },
   {
-   "id": "essex-rents-house-prices-november-2026-thurrock-epping-forest-council-areas",
-   "kicker": "Check your area",
-   "headline": "What has happened to rents where you live?",
-   "image": "/img/people/colchester-layer-road-new-homes-wide.jpg",
-   "alt": "New homes on Layer Road, Colchester. Photo: David Howard, CC BY-SA 2.0, via Geograph",
-   "dek": "Rents rose faster than England's in eight Essex areas and fell in just one. Our table shows every council area.",
-   "cta": "Read the story"
+   "id": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "kicker": "Weekend sport",
+   "headline": "Boxing Day football: the Essex derbies",
+   "image": "/img/sport/football-4.jpg",
+   "alt": "Library photo: football",
+   "dek": "Southend United host Hornchurch at Roots Hall, and Chelmsford City welcome Braintree Town. Our guide to the festive fixtures.",
+   "cta": "Read the guide"
   },
   {
    "href": "/whats-on/christmas/",
    "kicker": "Out and about",
-   "headline": "What's on this last weekend before Christmas",
+   "headline": "Light trails to visit after Christmas",
    "image": "/img/people/christmas-in-essex-guide-wide.jpg",
    "alt": "Christmas lights",
-   "dek": "Find light trails, markets, pantos and grottos near you.",
+   "dek": "Trails at Hylands, Hyde Hall and Colchester Zoo are still running. Find one near you.",
    "cta": "Find an event"
   }
  ]
