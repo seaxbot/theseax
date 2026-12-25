@@ -1,0 +1,217 @@
+lacw first 2012-11-08T00:00:00+00:00 public_updated 2026-03-31T09:30:00+01:00
+ att: Local authority collected waste management – annual results 2024/25 https://www.gov.uk/government/statistics/local-authority-collected-waste-management-annual-results/local-authority-collected-waste-management-annual-results-202425
+ att: Local authority collected waste from households annual results 2024/25 England data https://assets.publishing.service.gov.uk/media/69c68a26b66ff902f454434b/WFH_England_Data_202425.ods
+saved lacw_WFH_England_Data_202425.ods 50187
+ att: Local authority collected waste generation annual results 2024/25 (England and regions) and local authority data annual results 2024/25 https://assets.publishing.service.gov.uk/media/69c68a6578ca1aa5a63609c3/LA_and_Regional_Spreadsheet_2024-25.ods
+saved lacw_LA_and_Regional_Spreadsheet_2024-25.ods 2141218
+ att: Statistics on waste management by local authorities Figures and Tables Dataset https://assets.publishing.service.gov.uk/media/69c68a8c43217762153609b9/Statistics_on_Waste_Management_by_Local_Authorities_Statistical_Release_Figures_and_Tables_Dataset.ods
+saved lacw_Statistics_on_Waste_Management_by_Local_Authorities_Statistical_Release_Figures_and_Tables_Dataset.ods 23308
+ att: Local authority collected waste management in England: Methodological summary, 2024/25 https://www.gov.uk/government/statistics/local-authority-collected-waste-management-annual-results/local-authority-collected-waste-management-in-england-methodological-summary-202425
+ att: Local authority collected waste statistics in the UK: Recycling explainer, 2024/25 https://www.gov.uk/government/statistics/local-authority-collected-waste-management-annual-results/local-authority-collected-waste-statistics-in-the-uk-recycling-explainer-202425
+ att: Recycler Explainer table https://assets.publishing.service.gov.uk/media/69c40ce123fcbcd838a6f6b6/Recycling_Explainer_Table_A1_v2.pdf
+fly first 2012-12-18T00:00:00+00:00 public_updated 2026-02-25T09:30:05+00:00
+ att: Fly-tipping statistics for England, 2024 to 2025 https://www.gov.uk/government/statistics/fly-tipping-statistics-for-england/fly-tipping-statistics-for-england-2024-to-2025
+ att: Flytipping incidents and actions taken (national level data) 2007-08 to 2024-25 https://assets.publishing.service.gov.uk/media/699dbf58c497bac082bc75a4/Flytipping_incidents_and_actions_taken__national_level_data__2007-08_to_2024-25v2.ods
+saved fly_Flytipping_incidents_and_actions_taken__national_level_data__2007-08_to_2024-25v2.ods 47042
+ att: Flytipping incidents and actions taken (reported by LAs in England) 2012-13 to 2024-25 https://assets.publishing.service.gov.uk/media/699dbf7e3e672177d0bc75b0/Flytipping_incidents_and_actions_taken__reported_by_LAs_in_England__2012-13_to_2024-25v2.ods
+saved fly_Flytipping_incidents_and_actions_taken__reported_by_LAs_in_England__2012-13_to_2024-25v2.ods 2123569
+ att: Fly-tipping statistical release figures and tables dataset https://assets.publishing.service.gov.uk/media/699711a0b33a4db7ff889e4a/Fly-tipping_statistical_release_figures_and_tables_dataset.ods
+saved fly_Fly-tipping_statistical_release_figures_and_tables_dataset.ods 6597
+fly_Fly-tipping_statistical_release_figures_and_tables_dataset.ods ['Figure_1', 'Figure_2', 'Figure_3', 'Figure_4', 'Figure_5', 'Figure_6', 'Figure_7', 'Figure_8', 'Table_1', 'Table_2']
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+fly_Flytipping_incidents_and_actions_taken__national_level_data__2007-08_to_2024-25v2.ods ['Cover_sheet', 'Table_of_contents', 'Notes', 'Revisions', 'National_Level_Incidents', 'National_Level_Actions']
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+fly_Flytipping_incidents_and_actions_taken__reported_by_LAs_in_England__2012-13_to_2024-25v2.ods ['Cover_sheet', 'Table_of_contents', 'Notes', 'Revisions', 'LA_incidents', 'LA_actions', 'Lookup_']
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+lacw_LA_and_Regional_Spreadsheet_2024-25.ods ['Metadata', 'Index', 'Notes', 'Revisions_to_2023_24_Figures', 'Table_1', 'Table_1a', 'Table_2', 'Table_2a', 'Table_3', 'Table_3a', 'Table_3b', 'Table_4', 'Figure_1', 'Figure_2']
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+lacw_Statistics_on_Waste_Management_by_Local_Authorities_Statistical_Release_Figures_and_Tables_Dataset.ods ['Metadata', 'Figure_1', 'Figure_2', 'Figure_3', 'Figure_4', 'Figure_5', 'Figure_6', 'Figure_7', 'Figure_8', 'Figure_9', 'Table_1', 'Table_2', 'Table_3', 'Table_4', 'Table_5', 'Table_6', 'Table_7', 'Table_8']
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+lacw_WFH_England_Data_202425.ods ['Coversheet', 'Index', 'Notes', 'Revisions_to_2023_24', 'WfH_Quarterly', 'WfH_Calendar_', 'WfH_Financial']
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+/home/runner/work/theseax/theseax/tools/datadesk/waste_snapshot.py:77: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  x.parse(s, header=None).to_csv(os.path.join(CSV, f.rsplit(".", 1)[0] + "__" + re.sub(r"[^A-Za-z0-9]+", "_", s) + ".csv"),
+{
+ "_at": "2026-12-25T10:11:51Z",
+ "files": [
+  {
+   "key": "lacw_release",
+   "url": "https://www.gov.uk/government/statistics/local-authority-collected-waste-management-annual-results/local-authority-collected-waste-management-annual-results-202425",
+   "file": "pages/lacw_release.html"
+  },
+  {
+   "key": "lacw_method",
+   "url": "https://www.gov.uk/government/statistics/local-authority-collected-waste-management-annual-results/local-authority-collected-waste-management-in-england-methodological-summary-202425",
+   "file": "pages/lacw_method.html"
+  },
+  {
+   "key": "fly_release",
+   "url": "https://www.gov.uk/government/statistics/fly-tipping-statistics-for-england/fly-tipping-statistics-for-england-2024-to-2025",
+   "file": "pages/fly_release.html"
+  },
+  {
+   "key": "lacw",
+   "title": "Local authority collected waste from households annual results 2024/25 England data",
+   "url": "https://assets.publishing.service.gov.uk/media/69c68a26b66ff902f454434b/WFH_England_Data_202425.ods",
+   "file": "raw/lacw_WFH_England_Data_202425.ods",
+   "sha256": "d301225b307c73b1b7c7cd716144909ac5093f7989eb0912f5dc1e92df39b0a8",
+   "bytes": 50187
+  },
+  {
+   "key": "lacw",
+   "title": "Local authority collected waste generation annual results 2024/25 (England and regions) and local authority data annual results 2024/25",
+   "url": "https://assets.publishing.service.gov.uk/media/69c68a6578ca1aa5a63609c3/LA_and_Regional_Spreadsheet_2024-25.ods",
+   "file": "raw/lacw_LA_and_Regional_Spreadsheet_2024-25.ods",
+   "sha256": "81884b926434a1064f127b93aec466b9bb1017c892e5ddafb2f951dd8a36bf86",
+   "bytes": 2141218
+  },
+  {
+   "key": "lacw",
+   "title": "Statistics on waste management by local authorities Figures and Tables Dataset",
+   "url": "https://assets.publishing.service.gov.uk/media/69c68a8c43217762153609b9/Statistics_on_Waste_Management_by_Local_Authorities_Statistical_Release_Figures_and_Tables_Dataset.ods",
+   "file": "raw/lacw_Statistics_on_Waste_Management_by_Local_Authorities_Statistical_Release_Figures_and_Tables_Dataset.ods",
+   "sha256": "3b22154ca328aaf5886e13a402050fff4adbcc5ada09ed3ce6955b2ae25277a5",
+   "bytes": 23308
+  },
+  {
+   "key": "fly",
+   "title": "Flytipping incidents and actions taken (national level data) 2007-08 to 2024-25",
+   "url": "https://assets.publishing.service.gov.uk/media/699dbf58c497bac082bc75a4/Flytipping_incidents_and_actions_taken__national_level_data__2007-08_to_2024-25v2.ods",
+   "file": "raw/fly_Flytipping_incidents_and_actions_taken__national_level_data__2007-08_to_2024-25v2.ods",
+   "sha256": "f6553e540eea6b97102ef9c24d05229c0101b1c51ab61261010ac71a16c439e3",
+   "bytes": 47042
+  },
+  {
+   "key": "fly",
+   "title": "Flytipping incidents and actions taken (reported by LAs in England) 2012-13 to 2024-25",
+   "url": "https://assets.publishing.service.gov.uk/media/699dbf7e3e672177d0bc75b0/Flytipping_incidents_and_actions_taken__reported_by_LAs_in_England__2012-13_to_2024-25v2.ods",
+   "file": "raw/fly_Flytipping_incidents_and_actions_taken__reported_by_LAs_in_England__2012-13_to_2024-25v2.ods",
+   "sha256": "f9d5eff2d132be2f193c957b23cbf5785b944495a666a0644018afe960270350",
+   "bytes": 2123569
+  },
+  {
+   "key": "fly",
+   "title": "Fly-tipping statistical release figures and tables dataset",
+   "url": "https://assets.publishing.service.gov.uk/media/699711a0b33a4db7ff889e4a/Fly-tipping_statistical_release_figures_and_tables_dataset.ods",
+   "file": "raw/fly_Fly-tipping_statistical_release_figures_and_tables_dataset.ods",
+   "sha256": "1c056b0da8ded80713566a8305268663335d50d659997e82ef0b48c2d921752c",
+   "bytes": 6597
+  }
+ ]
+}

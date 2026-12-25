@@ -1,0 +1,13 @@
+"Figure 6 Data: 'Waste from households' dry recycling composition, England, 2020 to 2024 (thousand tonnes)",,,,,
+"Source: WasteDataflow, Defra",,,,,
+"Other materials includes batteries (both automotive and post-consumer), bric-a-brac, chipboard and MDF, composite food and beverage cartons, composite wood materials, fire extinguishers, furniture, ink and toner cartridges, mattresses, mineral oil, paint, tyres (car, large vehicle, van and mixed tyres), vegetable oil, video tapes, DVDs and CDs, wood, and other.",,,,,
+,,,,,
+Material,2020.0,2021.0,2022.0,2023.0,2024.0
+Glass,1438.0,1413.0,1293.0,1230.0,1183.0
+Paper and card,2101.0,2156.0,1960.0,1894.0,1913.0
+Textiles,87.0,100.0,96.0,92.0,99.0
+Plastic,528.0,522.0,492.0,496.0,511.0
+WEEE & other scrap metals,465.0,508.0,482.0,491.0,522.0
+IBA metal,222.0,228.0,222.0,216.0,221.0
+Metals,270.0,268.0,240.0,235.0,239.0
+Other materials,761.0,774.0,761.0,761.0,832.0

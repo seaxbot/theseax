@@ -1,0 +1,16 @@
+"Figure 8 Data: Management of all local authority collected waste, England by region, 2024/25 (proportions of total local authority collected waste)",,,
+"Source: WasteDataflow, Defra",,,
+* Incineration includes incineration with energy recover/without energy recovery. This includes incinerator bottom ash (IBA) and metals from IBA.,,,
+"** Recycling refers to the proportion of all local authority collected waste sent for recycling, composting, anaerobic digestion or reuse.",,,
+,,,
+Region,Landfill,Recycling**,Incineration*
+East Midlands,0.059,0.419,0.493
+Eastern,0.183,0.446,0.358
+London,0.0,0.288,0.652
+North East,0.054,0.315,0.603
+North West,0.091,0.451,0.42
+South East,0.023,0.452,0.503
+South West,0.031,0.498,0.46
+West Midlands,0.032,0.379,0.567
+Yorkshire and the Humber,0.03,0.417,0.512
+England,0.055,0.412,0.503

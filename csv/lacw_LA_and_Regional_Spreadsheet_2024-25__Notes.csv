@@ -1,0 +1,61 @@
+Notes for tables,
+,
+,Revisions
+,These tables have been updated to include Bristol City Council figures for 2023/24. 
+,"Tables showing aggregated data for Engalnd and the South West have been updated to include 2023/24 final figures for Bristol City Council.  Actual levels of revisions to the figures are shown in the ""Revisions to 2023/24"" worksheet."
+,
+,Tables are based on data entered by local authorities onto WasteDataFlow for each quarterly return for 2024-25.
+,WasteDataFlow is a web-based system for quarterly reporting on Local Authority collected waste data by local authorities to central government.  It was also used by the Environment Agency for monitoring biodegradable waste sent to landfill under the Landfill Allowance Trading Scheme.  
+,
+,"Table 1 and Table 2 contain data for 2014-15 to 2023-24, although currently filtered to only display 2024-25 data. Others years can be accessed using the filter in cell A4. "
+,"Similarly, Table 3 contains data for 2010-11 to 2023-24, although currently filtered to only display 2024-25. Other years can be access used the filter in cell A4. "
+,
+,Table 1
+,"Regular household collection' means wastes within Schedule 1 of the Controlled Waste Regulations 1992.  Small amounts of commercial and industrial wastes may also be included in the case of collections that include mixed domestic and commercial hereditaments. Wherever possible, these wastes are included in ‘Non-household sources’.  Regular household collection tonnages also include household material which was collected for recycling or composting but rejected as not suitable for recycling, either at collection, during sorting at a Materials Recovery Facility (MRF) or at the gate of the reprocessor.  "
+,'Other household sources' refers to Schedule 2 wastes under the Controlled Waste Regulations 1992 ~ those from household sources not collected as part of the ordinary waste collection round service.
+,"'Civic Amenity Sites' refers to household waste collected at sites provided by local authorities for the disposal of excess household and garden waste free of charge, as required by the Refuse Disposal (Amenity) Act 1978."
+,"Household recycling' contains materials sent for recycling, composting or reuse by local authorities as well as those collected from household sources by 'private- voluntary' organisations. "
+,'Non household sources (excl. recycling)' includes any wastes collected by a local authority from non-household sources (i.e. not covered by 'Schedules 1 and 2 of the controlled Waste Regulations 1992).   It includes non-household material which was collected for recycling but actually rejected at collection or at the gate of a recycling reprocessor.
+,'Non household recycling’ includes municipally collected materials for recycling from commercial sources. It excludes material which was collected for recycling from non-household sources but actually rejected at collection or at the gate of a recycling reprocessor.
+,Figures for Waste Disposal Authorities include all waste collected for recycling or disposal by the WDA and their constituent waste collection authorities.  
+,A total for England cannot be obtained by summing data from all local authorities - data for Waste Collection Authorities must be excluded to avoid double counting. 
+,"Rejects figures
+
+Household - estimated rejects (tonnes)
+
+This figure is an estimate of the tonnage of waste which was collected with the intention of recycling but that did not end up being sent for recycling i.e. rejects. 
+The figure relates to all household recycling sources, not just material collected by kerbside dry recycling schemes. 
+Material can be rejected due contamination by water or dirt, chemical treatments (such as preservatives or paint), inclusion of non-target material or lack of market outlet.
+The figure may include significant tonnages of wood collected from HWRC’s which cannot be recycled due to use of wood preservatives or paint.
+This figure also takes into account recycling extracted from residual waste streams and this as well as other reporting factors (see below) may result in a negative figure.
+  
+The figure for ‘household rejects’ (column P) is calculated from :
+
+Total Household waste not sent for recycling minus Household waste collected not with the intention for recycling.  (Residual waste streams such as that from HH Kerbside , HWRC residual and other sources– these data items are not shown separately in the dataset).
+
+Non-household - estimated rejects (tonnes)  - rejects from non Household waste streams and rubble collected at HWRCs (Rubble is classed as construction and demolition waste).
+
+continues below....."
+,"Rejects notes continued....
+
+Local authority collected - estimated rejects (tonnes) is the sum of household recycling rejects and non-household rejects.
+
+Further detail
+In the “WasteDataFlow” reporting system which local authorities use to enter their data there is an option for local authorities to record rejects at :
+• the point of collection, 
+• the materials recovery facility (where used) or
+• the gate of the re-processor, where this latter information is available. 
+The Q100 reporting matrix for waste disposal & processing (introduced in 2015) allows a flexible structure for reporting data which reflects the more complex multi-stage processes that can be used to treat waste. 
+This does however result in a more complex data structure which means the data extractions and data compilation are more complex.  This is particularly the case for rejects which can occur at different stages and where a reject at one facility may be sent to a subsequent facility where recyclate may be further recovered i.e. not end up as a true reject.  For this reason the decision was taken at the time to estimate rejects based on derivation from other figures as described above rather than more directly.  At an England level this approach will give a good estimate. At an individual local authority level, some anomalies may result e.g. negative estimates. This is most likely where there is some differences in waste collected and sent for recycling e.g. through stock changes or lags in treatment throughput which can happen,  and also where recycling has been extracted from the residual stream."
+,Table 2 
+,"Landfill estimates include recycling, composting or reuse rejects."
+,"Incineration with EfW:  EfW is energy from waste. Also included are amounts rejected for recycling, composting or reuse where incineration with EfW is reported as the final destination of these rejects."
+,RDF is refuse derived fuel.
+,"Recycled-composted' includes household and non-household sources sent for recycling or for centralised composting; home composting estimates are not included in this total.  It also includes small amounts of materials sent for reuse.  Material which was collected for recycling but actually rejected at collection, by the MRF or at the gate of a recycling reprocessor is excluded."
+,Other' includes waste treated-disposed through other unspecified treatment processes as well as process and moisture loss. 
+,
+,Total Local Authority collected waste managed in Table 2 may not match the total Local Authority collected waste collected as reported in Table 1 due to stockpiling of waste between reporting periods.  Totals in Table 1 are based on collected Local Authority collected waste.  Totals in Table 2 are based on Local Authority collected waste that is disposed or sent for recycling-composting.
+,Tables 3 and 4
+,"The National Indicator set for local authorities was discontinued in 2012, and the performance framework they were intended to monitor does not exist any more. They are included here due to user demand."
+,
+,""":"" or ""-"" symbols mean that the data is not available."

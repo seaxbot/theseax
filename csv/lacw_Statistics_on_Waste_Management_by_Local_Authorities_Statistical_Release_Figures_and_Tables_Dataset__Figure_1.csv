@@ -1,0 +1,12 @@
+"Figure 1 Data: Waste composition: Waste stream proportions as a percentage of total waste from households, 2019-2024, England",,,,,,
+"Source: WasteDataflow, Defra",,,,,,
+"Residual waste includes residual 'waste from households' regular collections (black bags), bulky waste, residual waste from civic amenity centres, and rejects from recycling. It excludes waste diverted for recycling from residual waste.",,,,,,
+"Dry recycling includes paper and card, glass, plastic, waste electrical and electronic equipment (WEEE), scrap metals including those reclaimed from incinerator bottom ash as well as other materials.",,,,,,
+"Other organics includes green garden waste, mixed garden and food waste, wood for composting and other compostable waste.",,,,,,
+Percentages may not add to exactly 100. This is due to rounding.,,,,,,
+,,,,,,
+Waste stream,2019.0,2020.0,2021.0,2022.0,2023.0,2024.0
+Residual waste,0.544,0.559,0.558,0.565,0.56,0.562
+Dry recycling,0.266,0.26,0.258,0.259,0.25,0.252
+Separately collected food waste,0.02,0.022,0.022,0.023,0.023,0.024
+Other organics,0.17,0.159,0.161,0.153,0.167,0.162

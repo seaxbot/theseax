@@ -1,0 +1,18 @@
+"Table 5 Data: Management of all local authority collected waste, England by region, 2024/25 (thousand tonnes)",,,,,,,,,
+"Source: WasteDataflow, Defra",,,,,,,,,
+Incineration includes incineration with energy recover/without energy recovery. This includes incinerator bottom ash (IBA) and metals from IBA.,,,,,,,,,
+Recycled/Composted refers to the proportion of all local authority collected waste sent for recycling/composting.,,,,,,,,,
+Other includes waste treated/disposed of through other unspecified methods as well as process and moisture loss.,,,,,,,,,
+Numbers may not add to exact totals. This is due to rounding.,,,,,,,,,
+,,,,,,,,,
+Region,Landfill (thousand tonnes),Landfill (% of total),Incineration (thousand tonnes),Incineration (% of total),Recycled/Composted (thousand tonnes),Recycled/Composted (% of total),Other (thousand tonnes),Other (% of total),Total (thousand tonnes)
+East Midlands,134,5.9,1129,49.3,959,41.9,68,3,2290
+Eastern,527,18.3,1034,35.8,1287,44.6,41,1.4,2889
+London,2,0,2312,65.2,1023,28.8,210,5.9,3548
+North East,68,5.4,756,60.3,395,31.5,35,2.8,1254
+North West,315,9.1,1455,42,1564,45.1,132,3.8,3465
+South East,93,2.3,2043,50.3,1836,45.2,88,2.2,4060
+South West,79,3.1,1189,46,1286,49.8,30,1.2,2584
+West Midlands,85,3.2,1492,56.7,997,37.9,58,2.2,2631
+Yorkshire and the Humber,73,3,1244,51.2,1014,41.7,100,4.1,2432
+England,1375,5.5,12653,50.3,10362,41.2,762,3,25153

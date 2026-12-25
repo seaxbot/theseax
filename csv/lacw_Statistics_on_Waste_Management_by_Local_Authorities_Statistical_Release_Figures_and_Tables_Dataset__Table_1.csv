@@ -1,0 +1,16 @@
+"Table 1 Data: Composition breakdown and recycling rate of 'waste from households' in England, 2020 to 2024, (thousand tonnes)",,,,,,
+"Source: WasteDataflow, Defra",,,,,,
+"Total recycling is calculated from disposal tonnages sent to reprocessors as reported in WasteDataFlow. The processing of collected waste and recycling, stockpiling, process loss and transfer means that there are inevitably differences between collected and disposal tonnages reported by local authorities. For these reasons Total Recycling and Total Residual Waste will not sum to Total 'Waste from Households'. Subtotals in the table may not add due to rounding.",,,,,,
+"Total waste from households is calculated from collection tonnages reported in WasteDataFlow. It includes dry recycling/preparing for reuse and organics, and residual waste (or 'black bag' waste) and rejects from recycling. It excludes collected tonnages of plasterboard, rubble, or soil. IBA metal is included in the recycling figures.",,,,,,
+"Where information on some secondary waste treatments of smaller waste tonnages is not available and waste has been reported as going to treatment unknown (typically for rejects from the recycling stream), there has been a change to calculation methodology and this waste is now allocated to residual waste. See the data & methodology section of this notice for further detail",,,,,,
+,,,,,,
+Waste type,2020.0,2021.0,2022.0,2023.0,2024.0,% change 2024 over 2023
+Total Recycling of which:,9935.0,10200.0,9322.0,9549.0,9602.0,0.006
+Dry recycling of which:,5871.0,5969.0,5546.0,5416.0,5519.0,0.019
+IBA Metal,222.0,228.0,222.0,216.0,221.0,0.023
+Separately collected food waste,485.0,512.0,499.0,501.0,535.0,0.067
+Other organics recycling,3579.0,3718.0,3277.0,3632.0,3548.0,-0.023
+Total Residual,12616.0,12901.0,12125.0,12149.0,12324.0,0.014
+Total waste from Households,22586.0,23120.0,21466.0,21718.0,21936.0,0.01
+Waste from households recycling rate (including IBA metal),0.44,0.441,0.434,0.44,0.438,-0.2 percentage points
+Waste from households recycling rate (excluding IBA metal),0.43,0.431,0.424,0.43,0.428,-0.2 percentage points
