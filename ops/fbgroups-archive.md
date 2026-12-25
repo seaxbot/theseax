@@ -957,3 +957,16 @@ STILL PENDING-BLOCKED (live-checked 10:08 to 10:10): Essex Is United (2), Maldon
 THANK-YOU COUNT at 10:16: 45 groups (44 live), 278,877 members. CHRISTMAS IN ESSEX PAGE COUNT: 87 groups (83 live, 3 pending, 1 unconfirmed), 566,610 members.
 Groups today: 49 of 250 (no target on Christmas Day); members reached 379,790.
 NEXT (11:02): Christmas Day rules at the top. Small rule-free groups still without the thank-you post include Southend Benfleet Rochford 7481, Essex Locals Connected, Chelmsford-Maldon-Wickford LocalsConnect 0934, Halstead surrounding villages, Burnham-on-Crouch 6166, Silver End (check each group's rules). Re-check the pending list. No court, crime, deaths, crashes, political rows or Kelly.
+
+# GROUPS DESK NOTE (25 Dec 11:14, 11:02 run, Christmas Day): 3 POST CLICKS, 14 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: all three Post clicks went through (11:05:00, 11:08:15, 11:11:20 UK; shell clock checked before each; composer "The Seax" each time; at most 5 groups a click). No block, freeze, restriction, security check or login screen; notifications show only crosspost notices, approvals and comments. No declines or removals.
+POSTS (thank-you post only, Christmas Day rules; every group live-checked for pending posts, fbcheck OK, no written rule against it, preview the Merry Christmas card), three different wordings:
+- Batch 1225-1105-thankyou-l: Halstead and the surrounding villages (PENDING admin approval) + Silver End News & Events + Burnham on Crouch 6166 + Southend Benfleet and Rochford + SWF Locals Connected (all live).
+- Batch 1225-1108-thankyou-m: Young Essex mums + Bishops Stortford Sawbridgeworth + Brightlingsea NO RULES + NEW Beaulieu Residents + Essex Kids (all live).
+- Batch 1225-1111-thankyou-n: Maldon, Burnham, Chelmsford & Surrounding Areas (PENDING admin approval) + New Leigh on Sea Residents + Local Community (Harwich & Dovercourt) + chelmsford community page 0684 (all live).
+LEFT OUT ON RULES: Burnham Chit Chat and Burnham Community Uncensored, Wickford Local, Corringham & SLH Together (no self-promotion); Hutton Brentwood discussion (local news only); Ongar, Loughton Life (own-town practical posts only); the Locals Connected sister groups CMW 0934, Essex and Billericay (Basildon LocalsConnect already had it today); Our Southend caps 1628 (name clashes with the 10k Our Southend in the Add groups list).
+STILL PENDING-BLOCKED (live-checked 11:06 to 11:07): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Your Southend (1), Braintree Essex Community (1), Wickford Chit Chat (1), South Ockendon News (review pending), Westcliff-on-Sea (review pending).
+THANK-YOU COUNT at 11:14: 58 groups (56 live, 2 pending; Frinton-on-Sea declined), 306,059 members. CHRISTMAS IN ESSEX PAGE COUNT: 87 groups (83 live, 3 pending, 1 unconfirmed), 566,610 members (no new posts this run).
+Groups today: 62 of 250 (no target on Christmas Day); members reached 405,501.
+NEXT (12:02): Christmas Day rules at the top. Few rule-free groups are left without the thank-you post; re-check the pending list and give the thank-you or the Christmas page only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
+
