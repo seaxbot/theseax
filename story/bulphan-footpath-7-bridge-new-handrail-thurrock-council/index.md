@@ -1,6 +1,6 @@
 # Bulphan footbridge gets new handrail on popular countryside walk
 
-**Thurrock Council has fitted a missing handrail to a footbridge in Bulphan, making a well-used walking route safer to cross.**
+**Thurrock Council has fitted a missing handrail to a Bulphan footbridge. The bridge carries a well-used countryside path.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Bulphan, Thurrock, Essex, England. Published: Friday 25 December 2026, 21:36 (UK time). Section: News. Topic: Community.
 
