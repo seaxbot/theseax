@@ -1008,3 +1008,13 @@ COUNTS at 14:12: Boxing Day derbies 10 groups (9 live, 1 pending), 73,358 member
 Groups today: 64 of 250 (no target on Christmas Day); members reached 412,455.
 NEXT (15:02): Christmas Day rules at the top. Few open groups are left for the derbies or weather stories; re-check the pending list and post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
 
+
+# GROUPS DESK NOTE (25 Dec 15:10, 15:02 run, Christmas Day): NO POST CLICKS, NOTHING OPEN TO POST TO.
+NO LIMIT SEEN: no Post clicks this run. Notifications show only crosspost notices, one approval (a thank-you post, already logged live) and a comment. No block, freeze, restriction, security check, login screen, declines or removals.
+WHY NO POSTS: every group that could take one of today's Christmas Day stories (thank-you, Christmas in Essex page, Boxing Day weather, Boxing Day derbies) has either had it, has a Seax post pending, or has a written rule that rules it out (own-area only, events only, one post a day, Castle Point or Thurrock only). Fewer, better posts on Christmas Day, so nothing was forced.
+HELD FOR BOXING DAY: essex-recycling-rates-fly-tipping-council-areas-analysis-2026 (weight 6, Essex-wide data analysis, 10:23). It is not on the Christmas Day list (festive, community, weather, travel, closures); as an analysis it can go out from the 06:02 run on Sat 26 Dec with Boxing Day wording, the group's own council figure from the story only.
+STILL PENDING-BLOCKED (live-checked 15:04 to 15:07): Essex Is United (2, the old Coca-Cola truck post on top), Maldon Essex Local (1, an older A414 crash post naming an arrest), OFFICIAL SPOTTED IN CLACTON (1, an older post about two men arrested and bailed), Your Southend (1), Wickford Chit Chat (1), Braintree Essex Community (1). Today's pending still pending: Halstead and the surrounding villages and Maldon Burnham Chelmsford (thank-you), Loughton Essex Mums and Dads (weather), Colchester United FC Supporters (derbies).
+FOR THE OWNER: the old pending posts in Maldon Essex Local and OFFICIAL SPOTTED IN CLACTON are arrest stories from earlier days; if an admin approves them now they go up out of date. The desk has not deleted them (not its call).
+COUNTS at 15:10: unchanged from 14:12. Groups today: 65 of 250 (no target on Christmas Day).
+NEXT (16:02): Christmas Day rules at the top. Re-check the pending list; post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
+
