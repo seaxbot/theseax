@@ -449,6 +449,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "bulphan-footpath-7-bridge-new-handrail-thurrock-council": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-25T21:37:17Z",
+  "road": "China Lane",
+  "sig": "[[\"Fen Lane\", \"China Lane\"], \"Thurrock\", null]",
+  "src": "/img/maps/bulphan-footpath-7-bridge-new-handrail-thurrock-council.svg",
+  "town": "Thurrock",
+  "w": 1200
+ },
  "c-southend-havens-hospices-father-son-cycle-plymouth-fair-havens": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
