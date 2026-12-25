@@ -118,6 +118,13 @@
    "cmd": "python3 data/scheduled/2026-12-25-boxing-day-derbies-publish.py",
    "done": "2026-12-25T05:31:17Z",
    "result": "mary: \"More than 1,000 patients a year expected\"\nbuild: 926 story pages from this edition, 1647 in archive, 14 briefings, 14 files changed\nPUSHED a59aef9 (attempt 1, remote was f237a3c)\n \nDERBIES LIVE"
+  },
+  {
+   "id": "recycling-lead-2026-12-26",
+   "at": "2026-12-26T05:30:00Z",
+   "until": "2026-12-26T11:30:00Z",
+   "repeat_until": "RECYCLING LEADS",
+   "cmd": "python3 data/scheduled/2026-12-26-recycling-lead.py"
   }
  ]
 }

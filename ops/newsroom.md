@@ -1,3 +1,9 @@
+# BOXING DAY LEAD (owner, Fri 25 Dec 2026, 23:41): "Lead with our own investigation about recycling for 0530 Boxing Day unless a bigger story comes along - brand it EXCLUSIVE & Seax Investigates"
+- "essex-recycling-rates-fly-tipping-council-areas-analysis-2026" leads from 05:30 to 12:00 on Sat 26 Dec (timed job "recycling-lead-2026-12-26"). The Boxing Day derbies story leads from midnight to 05:30, then sits second. Keep "exclusive": true, "investigates": true and the headline if the story is republished.
+- A BIGGER STORY means major, confirmed Essex news (deaths, a major incident, a serious emergency). If that breaks, it leads. Routine news does not replace it.
+- The gold SEAX INVESTIGATES banner is on for this story only ("investigates": true). It stays off the front page for everything else unless the owner asks.
+- What is exclusive is our ten-year comparison of every Essex council. Brentwood having the lowest rate, and Colchester's fly-tips more than doubling, were already public: never call those two facts exclusive in a post.
+
 # CHRISTMAS DAY RUNNING ORDER (Fri 25 Dec 2026, today only). The desks run the site to the standing rules without asking questions.
 - LEAD (owner, Fri 25 Dec, 07:01: "Put the merry Christmas video top for today unless something absolutely major"): the thank-you post with the Merry Christmas video leads ALL DAY, to midnight. No newsroom run changes it. The only exception is something absolutely major in Essex (deaths, a major incident, a serious emergency affecting thousands), confirmed by an official source; when that is over, put the video back. The Boxing Day derbies story may lead from 00:00 on Sat 26 Dec.
 - TONE: festive, useful and kind. No jokes near bad news. Court, crime and political rows are not pushed today. Only today's stories on the front page.

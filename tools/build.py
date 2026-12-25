@@ -2321,7 +2321,7 @@ def own_banner(it):
         return ('<style>' + OWN_CSS + '</style><div class="ownban" style="display:inline-flex;margin:0 0 12px;font-family:inherit;line-height:1;border-radius:3px;overflow:hidden">'
                 '<b style="background:linear-gradient(180deg,#f7cf5a 0%,#e9b33c 55%,#d79f2b 100%);color:#1c1400;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;'
                 'padding:7px 12px;border-left:5px solid #a8781a">' + OWN_ICON_INV + 'The Full Story</b></div>')
-    inv = it.get("original") != "data"
+    inv = it.get("original") != "data" or bool(it.get("investigates"))  # "investigates": owner, 25 Dec 2026
     return ('<style>' + OWN_CSS + '</style><div class="ownban" style="display:inline-flex;margin:0 0 12px;font-family:inherit;line-height:1;border-radius:3px;overflow:hidden">'
             '<b style="background:linear-gradient(180deg,#f7cf5a 0%,#e9b33c 55%,#d79f2b 100%);color:#1c1400;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;'
             'padding:7px 10px 7px 12px;border-left:5px solid #a8781a">' + (OWN_ICON_INV if inv else OWN_ICON_DATA) + ("Seax Investigates" if inv else "Seax Analysis") + '</b>'
@@ -3981,7 +3981,7 @@ def investigates_page(ed, archive):
     for k in ("stories", "features", "official", "community", "courts"):
         for it in ed.get(k) or []:
             if isinstance(it, dict) and it.get("id") and it.get("headline") and it.get("original") in ("report", "data"):
-                own[it["id"]] = {"kind": it["original"], "h": str(it["headline"]).strip(), "s": trunc(it.get("summary") or "", 230),
+                own[it["id"]] = {"kind": "report" if it.get("investigates") else it["original"], "h": str(it["headline"]).strip(), "s": trunc(it.get("summary") or "", 230),
                                  "place": it.get("place") or "Essex", "t": it.get("time") or "", "x": bool(it.get("exclusive"))}
     own = {k: v for k, v in own.items() if k in archive}
     changed = write("data/own.json", json.dumps(own, ensure_ascii=False, sort_keys=True, indent=0))
