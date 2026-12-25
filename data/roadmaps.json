@@ -1584,6 +1584,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
+ },
  "essex-bus-single-fares-fall-to-2-pounds-1-january-2027": {
   "none": "no road named",
   "sig": "[[], null, null]"
@@ -3346,6 +3350,10 @@
  "tendring-second-homes-premium-council-tax-discounts-2027-28": {
   "none": "no road named",
   "sig": "[[], \"Clacton-on-Sea\", null]"
+ },
+ "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "the-week-in-essex-2026-11-22": {
   "none": "no road named",
