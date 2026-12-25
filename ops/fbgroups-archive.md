@@ -933,3 +933,16 @@ THANK-YOU COUNT at 08:10: 18 groups (17 live, 1 pending), 224,548 members. CHRIS
 Groups today: 22 of 250 (no target on Christmas Day); members reached 308,119.
 NEXT (09:02): Christmas Day rules at the top. Re-check the pending list; thank-you or Christmas page only where a group clears and its rules allow.
 
+# GROUPS DESK NOTE (25 Dec 09:15, 09:02 run, Christmas Day): 3 POST CLICKS, 13 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: all three Post clicks went through (09:05:34, 09:08:46, 09:11:57 UK; shell clock checked before each; composer "The Seax" each time; at most 5 groups a click). No block, freeze, restriction, security check or login screen; notifications show only crosspost notices, approvals and follows.
+POSTS (thank-you post only, Christmas Day rules, every group checked: no written rule against it, nothing pending, fbcheck OK, preview the Merry Christmas card), all LIVE, three different wordings:
+- Batch 1225-0905-thankyou-f: All Things Canvey + Maldon juicy Gossip (the public 3,200 group, NOT the private 36k "Maldon Juicy Gossip Group") + Basildon LocalsConnect.
+- Batch 1225-0908-thankyou-g: Beaulieu & Springfield Community Group + Saffron Walden Community + Spotted in Frinton + Coggeshall essex + Essex UK Community.
+- Batch 1225-0912-thankyou-h: Canvey Island chat + Burnham Juicy Gossip + Wickford Unhinged + Rayleigh Group For Action + Chelmsford social.
+TIP: after typing, the "+ N groups" chip vanishes from the composer header, but the added groups still get the post.
+APPROVALS AND DECLINES: Christmas page in Maldon, Burnham, Chelmsford & Surrounding Areas approved (live). Frinton-on-Sea DECLINED the 08:04 thank-you post: logged declined, group set off.
+STILL PENDING-BLOCKED (live-checked 09:03 to 09:04): Essex Is United (2), Maldon Essex Local (1), Epping Community Group (5 + review), OFFICIAL SPOTTED IN CLACTON (1), Your Southend (1), Chelmsford Gossip (3), Thurrock- Essex (2).
+THANK-YOU COUNT at 09:15: 30 groups (30 live), 252,231 members. CHRISTMAS IN ESSEX PAGE COUNT: 86 groups (82 live, 3 pending, 1 unconfirmed), 546,710 members.
+Groups today: 34 of 250 (no target on Christmas Day); members reached 335,802.
+NEXT (10:02): Christmas Day rules at the top. Small rule-free groups still without the thank-you post include Wickford chat and views, peoples of Basildon, Leigh-on-Sea 506, Rayleigh Rochford CastlePoint Streetlife, Loughton Community, Dovercourt no-rules, Spotted in Harlow 1919, Wickford Discussion Group, Holland-on-Sea community news (check each group's rules first). Re-check the pending list. No court, crime, deaths, crashes, political rows or Kelly.
+
