@@ -11743,6 +11743,51 @@
    "result": "live",
    "batch": "1225-1014-thankyou-k",
    "note": "Christmas Day 10:02 run; crosspost from Wickford Discussion Group"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798196700000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "pending",
+   "batch": "1225-1105-thankyou-l",
+   "note": "Christmas Day 11:02 run; crosspost from Halstead and the surrounding villages"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798196700000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "live",
+   "batch": "1225-1105-thankyou-l",
+   "note": "Christmas Day 11:02 run; crosspost from Halstead and the surrounding villages"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798196700000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "live",
+   "batch": "1225-1105-thankyou-l",
+   "note": "Christmas Day 11:02 run; crosspost from Halstead and the surrounding villages"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798196700000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "live",
+   "batch": "1225-1105-thankyou-l",
+   "note": "Christmas Day 11:02 run; crosspost from Halstead and the surrounding villages"
+  },
+  {
+   "g": "swf-locals-connected-2508",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798196700000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "live",
+   "batch": "1225-1105-thankyou-l",
+   "note": "Christmas Day 11:02 run; crosspost from Halstead and the surrounding villages"
   }
  ],
  "joins": [
