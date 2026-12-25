@@ -11231,8 +11231,8 @@
    "s": "north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital",
    "t": 1798146516000,
    "h": "North Essex ambulance staff deliver 350+ Christmas gifts to children",
-   "result": "pending",
-   "note": "Trial 2 Dec; 21:02 run",
+   "result": "live",
+   "note": "Trial 2 Dec; 21:02 run; approved by admin, confirmed live 25 Dec 16:08",
    "batch": "1224-2108-ambulance"
   },
   {
@@ -12154,9 +12154,9 @@
    "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
    "t": 1798207500000,
    "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
-   "result": "pending",
+   "result": "live",
    "batch": "1225-1405-derbies-c",
-   "note": "Christmas Day 14:02 run; single; first Seax post in this group, submitted to group admins for approval; Colchester at Barnet hook"
+   "note": "Christmas Day 14:02 run; single; first Seax post in this group, submitted to group admins for approval; Colchester at Barnet hook; approved by admin (notification 25 Dec ~15:20)"
   },
   {
    "g": "billericay-locals-connected-4746",
