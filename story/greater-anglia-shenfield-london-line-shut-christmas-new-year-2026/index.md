@@ -2,7 +2,7 @@
 
 **Essex rail passengers face buses to the Tube for a week over New Year. Trains also finish early on Christmas Eve.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Shenfield, Essex, England. Published: Friday 27 November 2026, 13:40 (UK time). Updated: Sunday 20 December 2026, 09:22. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Shenfield, Essex, England. Published: Friday 27 November 2026, 13:40 (UK time). Updated: Friday 25 December 2026, 18:04. Section: News. Topic: Transport.
 
 ## Key points
 
@@ -40,6 +40,8 @@ Late on Monday 4 January, work near Clacton changes two trains. The 10.56pm from
 
 The festive closure comes before the weekend cancellations planned on lines into London early next year, [as The Seax reported](https://theseax.com/story/essex-greater-anglia-elizabeth-line-weekend-cancellations-early-2027/). Greater Anglia is asking passengers to check before they travel, both on Christmas Eve and across the holiday.
 
+There is a separate change on Sunday 27 December. Before 8.15am and after 11.59pm, trains that normally go through Tottenham Hale will run through Seven Sisters instead, at different times. National Rail says this affects Stansted Express, Hertford East, Bishop's Stortford and Cambridge trains.
+
 ## Sources
 
 - [National Rail](https://www.nationalrail.co.uk/travel-information/bank-holiday-information-greater-anglia/)
@@ -47,6 +49,7 @@ The festive closure comes before the weekend cancellations planned on lines into
 - [Bishop's Stortford Independent](https://www.bishopsstortfordindependent.co.uk/news/plan-ahead-for-greater-anglia-timetable-changes-this-christm-9493244/)
 - [Greater Anglia](https://www.greateranglia.co.uk/about-us/news-desk/news-articles/reminder-greater-anglia-issues-travel-advice-christmas-and-new-1)
 - [National Rail: amended c2c services 27 to 29 December](https://www.nationalrail.co.uk/engineering-works/c-2-c-services-sunday-27-to-tuesday-29-december-20261227/)
+- [National Rail: Tottenham Hale engineering work, 27 December](https://www.nationalrail.co.uk/engineering-works/greater-anglia-stansted-express-tottenham-hale-27-december-20261227/)
 
 ---
 Story page: https://theseax.com/story/greater-anglia-shenfield-london-line-shut-christmas-new-year-2026/

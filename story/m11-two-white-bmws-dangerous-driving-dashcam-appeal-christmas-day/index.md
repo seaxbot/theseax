@@ -7,8 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: M11
 ## Key points
 
 - Police say other drivers had to brake to avoid the cars
-- Footage from the M11 or M25 could help
-- Witnesses can also come forward
+- Witnesses are asked to email the investigating officer or call 101
 
 ## The story
 
