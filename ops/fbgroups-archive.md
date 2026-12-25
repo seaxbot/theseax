@@ -857,3 +857,18 @@ APPROVALS LOGGED: Kelly at Brightlingsea and surrounding (live); Christmas page 
 NEW WEIGHT 6 STORY NOT YET IN ANY GROUP: colchester-investment-fraudster-toby-cracknell-jailed-29-months (sentenced case, police-named; legal check passed: name, age 30, offences admitted, 29 months, Chelmsford Crown Court only). Colchester town and Colchester crime groups when the limit clears.
 Groups today: 93 of 250; members reached 548,765.
 NEXT (18:02): if the limit has gone, the same Hadleigh crosspost (still OK in fbcheck), then the Colchester fraudster story to Colchester groups, then the 15:36 NEXT list; keep re-checking the pending-blocked list and give Kelly first to any that clears, then the Christmas page.
+
+# GROUPS DESK NOTE (24 Dec 21:16, 21:02 run): POSTING RESUMED GENTLY. 3 POST CLICKS, 5 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: all three Post clicks went through (21:06:25, 21:08:36, 21:11:50 UK; composer "The Seax" each time). No block, freeze, restriction, security check or login screen.
+PACE SLIP, MY ERROR: the second click (21:08:36) came about 2 min 10 s after the first, under the 3-minute rule. The third waited on the shell clock. Next run: check the shell clock in its own step before EVERY click, never batched with the click.
+POSTS (all festive or useful, per the Christmas Eve rule at the top; no hard news, no Kelly):
+- Mild Christmas Day (essex-exceptionally-mild-christmas-day-2026-met-office-14c-forecast): Loughton Essex Mums and Dads (pending) + Burnham Chit Chat (live, crosspost notice); Maldon Juicy Gossip Group 36k single (live).
+- Ambulance toy drive (north-essex-ambulance-staff-christmas-toy-drive-350-gifts-colchester-hospital): Brightlingsea and surrounding + Frinton connect (both pending).
+NEW BIG GROUP: Maldon Juicy Gossip Group (36,400) approved the Page's join about 20:35 ("Welcome... Now you can post"). Rules read, welcome dialog closed (nothing accepted), set to caution, first post live. Rules: no adverts except Sundays, keep politics to a minimum, Maldon District (plus Chelmsford and Tiptree).
+APPROVALS LOGGED: Christmas page at What's going on in and around Gosfield and Halstead (live); bus fares and Wethersfield letter at Halstead and the surrounding villages (both live).
+STILL PENDING-BLOCKED (live-checked 21:03 to 21:14): Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Epping Community Group, Your Southend, Wickford Chit Chat (1), Chelmsford Gossip (3), Colchester Community Notice Board (1), Thurrock- Essex (2), We Are Southend (2), Rayleigh peoples group (1), My Southend on Sea (1), Halstead Things going on (1), I love Stansted Mountfitchet (1), Stanway Community Group (1); review pending in South Ockendon News, Colchester community page, Westcliff-on-Sea, spotted in clacton and surrounding, Southend Community, Essex 4539, Essex breaking news.
+NOT POSTED: RNLI Boxing Day Dip cancelled (every Southend group without it is pending-blocked or on its one-a-day rule); Christmas in Essex page (no free group left that suits it; Essex East Anglia Events Page is free but events-only, and the page's events may be over).
+KELLY COUNT at 21:16: 75 groups (72 live, 3 pending), 351,072 members (no Kelly posts tonight). CHRISTMAS IN ESSEX PAGE COUNT: 82 groups (76 live, 5 pending, 1 unconfirmed), 463,139 members.
+Groups today: 94 of 250 (no target tonight); members reached 585,165.
+NEXT (22:02): festive and useful only. Re-check the pending list above and give the RNLI dip story to any Southend group that clears; the Christmas page to any big group that clears. Christmas Day rules apply from 00:00.
+
