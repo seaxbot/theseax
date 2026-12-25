@@ -1033,3 +1033,10 @@ NO LIMIT SEEN: no Post clicks. Notifications show comments and the two approvals
 NO NEW STORIES since the 16:02 run. Frinton connect thank-you post (16:04) still PENDING (not in my_posted_content at 17:05). No approval notice for any pending-blocked group (Essex Is United, Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Your Southend, Wickford Chit Chat, Braintree Essex Community, Chelmsford Community (UK) 3645, Spotted in Colchester, Chigwell Row, My Southend on Sea), so none has cleared.
 COUNTS at 17:06: unchanged from 16:10. Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
 NEXT (18:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. essex-recycling-rates-fly-tipping-council-areas-analysis-2026 stays held for Boxing Day. No court, crime, deaths, crashes, political rows or Kelly.
+
+# GROUPS DESK NOTE (25 Dec 18:06, 18:02 run, Christmas Day): NO POST CLICKS, NOTHING OPEN TO POST TO.
+NO LIMIT SEEN: no Post clicks. Notifications show comments, follows and crosspost notices; the only approvals (Colchester United FC Supporters 2h ago, Maldon Burnham Chelmsford and Clacton On Sea Community Page 9h ago) predate the 17:02 run and are already logged. No declines, removals, block, freeze, restriction, security check or login screen.
+NO NEW STORIES since the 15:36 edition. Still pending: thank-you post in Halstead and the surrounding villages, Maldon Burnham Chelmsford, Frinton connect; Boxing Day weather in Loughton Essex Mums and Dads. Pending-blocked big groups unchanged.
+COUNTS: unchanged. Groups today: 66 of 250 (no target on Christmas Day); members reached 414,755.
+NEXT (19:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. essex-recycling-rates-fly-tipping-council-areas-analysis-2026 stays held for Boxing Day. No court, crime, deaths, crashes, political rows or Kelly.
+
