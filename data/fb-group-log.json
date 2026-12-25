@@ -12250,6 +12250,51 @@
    "result": "pending",
    "batch": "1225-1010-xmaspage-clacton",
    "note": "Christmas Day 10:02 run; single, Clacton-led hook"
+  },
+  {
+   "g": "wickford-discussion-group-3159",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798193640000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "live",
+   "batch": "1225-1014-thankyou-k",
+   "note": "Christmas Day 10:02 run; crosspost from Wickford Discussion Group"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798193640000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "unconfirmed",
+   "batch": "1225-1014-thankyou-k",
+   "note": "Christmas Day 10:02 run; crosspost from Wickford Discussion Group"
+  },
+  {
+   "g": "radwinter-saffron-walden-7353",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798193640000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "unconfirmed",
+   "batch": "1225-1014-thankyou-k",
+   "note": "Christmas Day 10:02 run; crosspost from Wickford Discussion Group"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798193640000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "unconfirmed",
+   "batch": "1225-1014-thankyou-k",
+   "note": "Christmas Day 10:02 run; crosspost from Wickford Discussion Group"
+  },
+  {
+   "g": "southend-discussion-group-7589",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798193640000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "unconfirmed",
+   "batch": "1225-1014-thankyou-k",
+   "note": "Christmas Day 10:02 run; crosspost from Wickford Discussion Group"
   }
  ],
  "joins": [
