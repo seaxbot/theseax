@@ -35,7 +35,9 @@ Choose your area below to see how it has changed each year.
 
 Brentwood Borough Council's rounds recycled 33.8%, the smallest share in Essex. It was 48.6% in 2014/15, and it has fallen in nine of the ten years since.
 
-The council has said so itself. [Its website](https://www.brentwood.gov.uk/bin-pilot) says Brentwood has "the lowest recycling rate in Essex". From October 2025 to April 2026 it tried a new system on 17 roads in Ingatestone, with general rubbish collected every two weeks in a wheelie bin. It reported a "substantial uplift" in recycling there. The council says it is still at an early stage with plans for the rest of the borough and will ask residents before any long-term change.
+The council has said so itself. [Its website](https://www.brentwood.gov.uk/bin-pilot) says Brentwood has "the lowest recycling rate in Essex". From October 2025 to April 2026 it tried a new system on 17 roads in Ingatestone, with general rubbish collected every two weeks in a wheelie bin. It reported a "substantial uplift" in recycling there.
+
+In September, councillors approved a plan to reverse the fall, after Essex County Council declined to help pay for changing the collections. It includes a food waste campaign in Ingatestone and a recycling officer due to start early in the new year. As [we reported in December](https://theseax.com/story/brentwood-third-of-black-bag-rubbish-is-food-ingatestone-leaflet-challenge/), the council says about a third of what goes in its black bags is food.
 
 Among the district councils, Brentwood's rounds also collected the most rubbish that was not recycled: 563kg for every household over the year. Colchester's collected the least, 326kg.
 
