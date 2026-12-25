@@ -12292,6 +12292,33 @@
    "result": "declined",
    "batch": "1225-2305-weather-j",
    "note": "Christmas Day 23:02 run; crosspost from Halstead Community and Street Watch; first post in newly admitted group (rules: be kind, local businesses one post a week); not in posted or pending at 23:06; AUTO-DECLINED about 23:06: 'Criteria for declining met: New profile. Author has had their Facebook account for 3 months or less'"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798240094000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-2308-weather-k",
+   "note": "Christmas Day 23:02 run; posted in Spotted St Osyth; hook: rain due Boxing Day afternoon, could turn heavy, windier, morning the better bet; Essex map card"
+  },
+  {
+   "g": "canvey-island-friendly-page-2762",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798240094000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-2308-weather-k",
+   "note": "Christmas Day 23:02 run; crosspost from Spotted St Osyth; crossposted; hook: rain due Boxing Day afternoon, could turn heavy, windier, morning the better bet; Essex map card"
+  },
+  {
+   "g": "wickford-local",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798240094000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-2308-weather-k",
+   "note": "Christmas Day 23:02 run; crosspost from Spotted St Osyth; crossposted; hook: rain due Boxing Day afternoon, could turn heavy, windier, morning the better bet; Essex map card"
   }
  ],
  "joins": [
