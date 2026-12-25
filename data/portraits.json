@@ -1,6 +1,31 @@
 [
  {
   "ids": [
+   "essex-recycling-rates-fly-tipping-council-areas-analysis-2026"
+  ],
+  "name": "A Rochford Norse crew member emptying a green garden waste bin",
+  "label": "Picture",
+  "wide": "/img/people/rochford-garden-waste-norse-wide.jpg",
+  "og": "/img/people/rochford-garden-waste-norse-og.jpg",
+  "creator": "Rochford District Council",
+  "provider": "Rochford District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.facebook.com/RochfordDistrictCouncil",
+  "plainCaption": "A Rochford Norse crew member empties a garden waste bin. Rochford is one of Essex's two best recyclers. Picture: Rochford District Council",
+  "more": [
+   {
+    "name": "Map: how much household waste each Essex council area recycles",
+    "wide": "/img/people/essex-recycling-2024-25-wide.jpg",
+    "plainCaption": "Share of household waste recycled in each Essex council area, April 2024 to March 2025. Chart: The Seax. Source: Defra.",
+    "creator": "The Seax",
+    "label": "Chart"
+   }
+  ],
+  "addedBy": "Weekend desk, 25 Dec 2026: recycling and fly-tipping analysis (library picture already on the site, credited as before)"
+ },
+ {
+  "ids": [
    "tendring-council-tax-support-backdating-consultation-open-11-january"
   ],
   "name": "Picture supplied by Tendring District Council",

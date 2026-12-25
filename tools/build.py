@@ -2118,7 +2118,7 @@ def body_with_charts(it, body, opening=""):
     rmap = roadmap_of(it)
     # interactive look-ups (owner, 20 Nov 2026: "a selector [so] people could select any one of their 56 neighbourhoods")
     # house price look-up (owner, 24 Nov 2026: "a dropdown to select your area"), same shape, type "price-lookup"
-    widgets = [w for w in (it.get("widgets") or []) if isinstance(w, dict) and w.get("type") in ("crime-lookup", "price-lookup", "hygiene-lookup", "roads-lookup", "schools-lookup", "emptyhomes-lookup", "streetname-lookup")
+    widgets = [w for w in (it.get("widgets") or []) if isinstance(w, dict) and w.get("type") in ("crime-lookup", "price-lookup", "hygiene-lookup", "roads-lookup", "schools-lookup", "emptyhomes-lookup", "streetname-lookup", "waste-lookup")
                and str(w.get("src") or "").startswith("/data/")]
     # embedded X posts (owner, 25 Nov 2026: c2c's video apology to embed in the c2c investigation). Field "embeds": a list
     # of {"type": "x", "url": "https://x.com/<account>/status/<id>", "after": paragraph index, "caption": what it is}.
@@ -2247,6 +2247,8 @@ def body_with_charts(it, body, opening=""):
                     out.append(f'<div class="seax-rlookup" id="roads" data-src="{E(w["src"])}"><noscript>Turn on JavaScript to check road safety in your area.</noscript></div>')
                 elif w.get("type") == "emptyhomes-lookup":   # empty homes look-up (11 Dec 2026 weekend analysis)
                     out.append(f'<div class="seax-elookup" id="empty-homes" data-src="{E(w["src"])}"><noscript>Turn on JavaScript to check empty homes in your area.</noscript></div>')
+                elif w.get("type") == "waste-lookup":   # recycling and fly-tipping look-up (25 Dec 2026 weekend analysis)
+                    out.append(f'<div class="seax-wlookup" id="recycling" data-src="{E(w["src"])}"><noscript>Turn on JavaScript to check recycling in your area.</noscript></div>')
                 elif w.get("type") == "streetname-lookup":   # street names look-up (18 Dec 2026 weekend analysis)
                     out.append(f'<div class="seax-nlookup" id="street-names" data-src="{E(w["src"])}"><noscript>Turn on JavaScript to look up your street name.</noscript></div>')
                 elif w.get("type") == "hygiene-lookup":   # food hygiene look-up (27 Nov 2026 weekend analysis)
@@ -2276,6 +2278,8 @@ def body_with_charts(it, body, opening=""):
         out.append('<script src="/js/roads-lookup.js?v=1" defer></script>')
     if any(w.get("type") == "emptyhomes-lookup" for w in widgets):
         out.append('<script src="/js/emptyhomes-lookup.js?v=1" defer></script>')
+    if any(w.get("type") == "waste-lookup" for w in widgets):
+        out.append('<script src="/js/waste-lookup.js?v=1" defer></script>')
     if any(w.get("type") == "streetname-lookup" for w in widgets):
         out.append('<script src="/js/streetname-lookup.js?v=1" defer></script>')
     if any(w.get("type") == "schools-lookup" for w in widgets):
