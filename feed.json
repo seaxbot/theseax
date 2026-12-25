@@ -14,28 +14,6 @@
  ],
  "items": [
   {
-   "id": "https://theseax.com/story/cw-maldon-green-bin-fee-stays-75/",
-   "url": "https://theseax.com/story/cw-maldon-green-bin-fee-stays-75/",
-   "title": "Maldon plans to keep green bin charge at £75 next year",
-   "summary": "Maldon District Council wants to hold its green bin, bulky waste and taxi licence charges for another year.",
-   "content_text": "Maldon District Council wants to hold its green bin, bulky waste and taxi licence charges for another year.",
-   "date_published": "2026-12-25T06:19:49Z",
-   "tags": [
-    "Council Watch"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/cw-maldon-landlord-fines-housing-enforcement-policy/",
-   "url": "https://theseax.com/story/cw-maldon-landlord-fines-housing-enforcement-policy/",
-   "title": "Maldon landlords could face £40,000 fines under council plan",
-   "summary": "Maldon District Council has written new rules for tackling landlords who break the law. They follow big changes to renters' rights.",
-   "content_text": "Maldon District Council has written new rules for tackling landlords who break the law. They follow big changes to renters' rights.",
-   "date_published": "2026-12-25T06:19:49Z",
-   "tags": [
-    "Council Watch"
-   ]
-  },
-  {
    "id": "https://theseax.com/story/essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree/",
    "url": "https://theseax.com/story/essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree/",
    "title": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
@@ -669,6 +647,28 @@
    "summary": "The county council says it will help people who are out late. Last year the lights stayed on right through the festive period.",
    "content_text": "The county council says it will help people who are out late. Last year the lights stayed on right through the festive period.",
    "date_published": "2026-12-22T16:38:33Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/tendring-christmas-council-offices-leisure-centres-bin-changes-2026/",
+   "url": "https://theseax.com/story/tendring-christmas-council-offices-leisure-centres-bin-changes-2026/",
+   "title": "Tendring council offices close for Christmas, emergency line stays open",
+   "summary": "Tendring council offices shut over Christmas and bin days change. An out-of-hours phone line stays open throughout.",
+   "content_text": "Tendring council offices shut over Christmas and bin days change. An out-of-hours phone line stays open throughout.",
+   "date_published": "2026-12-22T16:19:57Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/anglia-ruskin-climate-shocks-uk-food-bills-billions-report/",
+   "url": "https://theseax.com/story/anglia-ruskin-climate-shocks-uk-food-bills-billions-report/",
+   "title": "Anglia Ruskin study warns climate shocks could add £3bn a year to food bills",
+   "summary": "Research led from Anglia Ruskin University says failing harvests could push up UK shopping bills. The poorest families would be hit hardest.",
+   "content_text": "Research led from Anglia Ruskin University says failing harvests could push up UK shopping bills. The poorest families would be hit hardest.",
+   "date_published": "2026-12-22T15:36:13Z",
    "tags": [
     "News"
    ]
