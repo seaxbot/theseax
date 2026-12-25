@@ -2159,9 +2159,9 @@
    "s": "wethersfield-asylum-centre-urgent-crown-development-1700-beyond-2027",
    "t": 1797944765000,
    "h": "Wethersfield asylum plans: up to 1,700 men until 2037, documents show",
-   "result": "pending",
+   "result": "live",
    "batch": "22dec-1302-b1",
-   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Braintree Essex Community; hook: application published on GOV.UK today, up to 1,700 single men aged 18 to 65 until April 2037, decision for the Secretary of State not Braintree District Council, here is what the documents say (all in story); ?ref=fbg-x-braintree; composer The Seax; legal check x3; NOTE crosspost rendered as a text link without the picture card (the multi-group composer drops the preview)"
+   "note": "Scheduled 13:02 run 22 Dec; OWNER PUSH 12:53 Wethersfield lead; crosspost from Braintree Essex Community; hook: application published on GOV.UK today, up to 1,700 single men aged 18 to 65 until April 2037, decision for the Secretary of State not Braintree District Council, here is what the documents say (all in story); ?ref=fbg-x-braintree; composer The Seax; legal check x3; NOTE crosspost rendered as a text link without the picture card (the multi-group composer drops the preview); approved 25 Dec about 19:55 (notification), live in my_posted_content 20:03"
   },
   {
    "g": "coggeshall-essex-4914",
@@ -12184,6 +12184,15 @@
    "result": "pending",
    "batch": "1225-1907-weather-f",
    "note": "Christmas Day 19:02 run; single; group cleared after thank-you post approved; submitted to group admins for approval"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798228950646,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "pending",
+   "batch": "1225-2008-thankyou-p",
+   "note": "Christmas Day 20:02 run; single; submitted to group admins for approval"
   }
  ],
  "joins": [
