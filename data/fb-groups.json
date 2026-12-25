@@ -6502,8 +6502,8 @@
    "match": [
     "billericay"
    ],
-   "status": "hold",
-   "note": "Owner asked to join, 16 Dec 2026 23:08. Join request pending; group asks membership questions (do you live in Billericay etc.) left for the owner to answer."
+   "status": "off",
+   "note": "DECLINED at once 25 Dec 20:55: it only takes people who live in Billericay. Do not ask again. | Owner asked to join, 16 Dec 2026 23:08. Join request pending; group asks membership questions (do you live in Billericay etc.) left for the owner to answer."
   },
   {
    "id": "1169607666576281",
@@ -6515,8 +6515,8 @@
    "match": [
     "south woodham ferrers"
    ],
-   "status": "hold",
-   "note": "Owner asked to join, 16 Dec 2026 23:08. Join request pending; membership questions (agree to no advertising except designated posts, be respectful) left for the owner to answer."
+   "status": "off",
+   "note": "DECLINED at once 25 Dec 20:56. Do not ask again. | Owner asked to join, 16 Dec 2026 23:08. Join request pending; membership questions (agree to no advertising except designated posts, be respectful) left for the owner to answer."
   },
   {
    "id": "332136814887784",
@@ -7977,6 +7977,409 @@
    ],
    "status": "caution",
    "note": "JOIN APPROVED 23 Dec 2026 (notification \"Welcome to Your East Tilbury! Now you can post\", r2j approved, seen 13:03; the join request is not in the log or candidates file, so it was made outside the desk). Vetted 13:08: private, 13,452 members, about 49 posts a day, created 2013, admins James and 2 others, no Group by banner, not Essex Live. About: talk about local events and news, gossip, photos and memories. Rules: accuracy (recheck posts), be kind and courteous, respect privacy, be understanding, no profanity, spamming or abuse. Set to caution: East Tilbury and Thurrock stories, plain and accurate, not repeated. First Seax post: Christmas guide #thurrock (Linford tip dates) 23 Dec 13:10, live at once."
+  },
+  {
+   "id": "2341456112743166",
+   "key": "braintree-hub-3166",
+   "name": "Braintree Hub",
+   "members": 32300,
+   "postsMonth": 2434,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "braintree",
+    "bocking"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules: no selling, be kind, business adverts only from Braintree firms."
+  },
+  {
+   "id": "387750881987772",
+   "key": "colchester-community-group-uk-23k-7772",
+   "name": "Colchester Community Group (UK) 23K",
+   "members": 23100,
+   "postsMonth": 300,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules: Colchester relevance only, no spam or repeat posts, all promotion via admins."
+  },
+  {
+   "id": "589513174468834",
+   "key": "halstead-community-and-street-watch-8834",
+   "name": "Halstead Community and Street Watch",
+   "members": 18400,
+   "postsMonth": 1097,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "halstead",
+    "gosfield",
+    "earls colne"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules: one post per 24 hours per business, no criticism of businesses, no swearing."
+  },
+  {
+   "id": "250237248402181",
+   "key": "kelvedon-village-2181",
+   "name": "Kelvedon Village",
+   "members": 15600,
+   "postsMonth": 775,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "kelvedon",
+    "feering"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "Joined 25 Dec 2026, 20:30 to 20:46 (owner session: 'find and join the biggest and most active'). Rules: business and selling posts weekends only, no promotions or spam. Write box seen."
+  },
+  {
+   "id": "780449342004689",
+   "key": "tiptree-community-group-4689",
+   "name": "Tiptree Community Group",
+   "members": 14200,
+   "postsMonth": 1353,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "tiptree"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules pinned inside: read them before the first post."
+  },
+  {
+   "id": "416920481801481",
+   "key": "manningtree-mistley-and-district-shout-out-1481",
+   "name": "Manningtree, Mistley and District Shout Out",
+   "members": 14100,
+   "postsMonth": 617,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "manningtree",
+    "mistley",
+    "lawford"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules: NO politics of any kind, business posts Mondays only, admin approves every post."
+  },
+  {
+   "id": "1788260651395583",
+   "key": "springfield-chelmer-village-beaulieu-chancell-5583",
+   "name": "Springfield, Chelmer Village, Beaulieu & Chancellor Park NOTICE BOARD",
+   "members": 12500,
+   "postsMonth": 600,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "springfield",
+    "chelmer village",
+    "beaulieu",
+    "chelmsford"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Welcomes local news. One post a day for businesses."
+  },
+  {
+   "id": "325070797703456",
+   "key": "stanford-le-hope-corringham-3456",
+   "name": "Stanford Le Hope & Corringham",
+   "members": 12400,
+   "postsMonth": 174,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "stanford-le-hope",
+    "stanford le hope",
+    "corringham"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules: no politics, no promotions, no irrelevant links, admin discretion."
+  },
+  {
+   "id": "1135525196594215",
+   "key": "colchester-community-group-uk-11k-4215",
+   "name": "Colchester Community Group (UK) 11K",
+   "members": 11100,
+   "postsMonth": 605,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules: no swearing, adverts Wed, Fri and Sun only."
+  },
+  {
+   "id": "coggeshallessex",
+   "key": "coggeshall-essex-ssex",
+   "name": "Coggeshall, Essex",
+   "members": 11200,
+   "postsMonth": 600,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "coggeshall"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules: NO political posts, no naming and shaming, business posts Mon and Thu only."
+  },
+  {
+   "id": "992372822585748",
+   "key": "south-ockendon-aveley-community-5748",
+   "name": "South Ockendon/Aveley Community",
+   "members": 10400,
+   "postsMonth": 3023,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "south ockendon",
+    "aveley",
+    "ockendon"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Welcomes local news and info."
+  },
+  {
+   "id": "793919640808313",
+   "key": "spotted-in-holland-on-sea-8313",
+   "name": "Spotted In Holland On Sea",
+   "members": 10100,
+   "postsMonth": 1421,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "holland-on-sea",
+    "holland on sea",
+    "clacton"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. 'Anything goes'."
+  },
+  {
+   "id": "SpottedinJaywick",
+   "key": "spotted-in-jaywick-wick",
+   "name": "Spotted in Jaywick",
+   "members": 10000,
+   "postsMonth": 1614,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "jaywick",
+    "clacton"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "Joined 25 Dec 2026, 20:30 to 20:46 (owner session: 'find and join the biggest and most active'). No written rules."
+  },
+  {
+   "id": "952704871413310",
+   "key": "greenstead-community-news-and-views-3310",
+   "name": "Greenstead Community News and Views",
+   "members": 9400,
+   "postsMonth": 186,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "greenstead",
+    "colchester"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "Joined 25 Dec 2026, 20:30 to 20:46 (owner session: 'find and join the biggest and most active'). Greenstead news only. Be kind, no hate speech."
+  },
+  {
+   "id": "1447372789133395",
+   "key": "earls-colne-3395",
+   "name": "Earls Colne",
+   "members": 8400,
+   "postsMonth": 959,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "earls colne",
+    "colne engaine",
+    "white colne"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "Joined 25 Dec 2026, 20:30 to 20:46 (owner session: 'find and join the biggest and most active'). Celebrates local shops, groups and events: good news and events first."
+  },
+  {
+   "id": "297828485696255",
+   "key": "witham-community-6255",
+   "name": "Witham Community",
+   "members": 8300,
+   "postsMonth": 1395,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "witham",
+    "hatfield peverel",
+    "rivenhall",
+    "silver end"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rule: do not repeat posts on the same subject (three warnings then out)."
+  },
+  {
+   "id": "671368542961462",
+   "key": "stansted-mountfitchet-community-group-1462",
+   "name": "Stansted Mountfitchet Community Group",
+   "members": 8300,
+   "postsMonth": 917,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "stansted"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. Rules: businesses one post a week."
+  },
+  {
+   "id": "2897713930314605",
+   "key": "manningtree-community-4605",
+   "name": "Manningtree Community",
+   "members": 7100,
+   "postsMonth": 1197,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "manningtree",
+    "mistley",
+    "lawford"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "Joined 25 Dec 2026, 20:30 to 20:46 (owner session: 'find and join the biggest and most active'). Be kind, no hate speech. Read all rules before the first post."
+  },
+  {
+   "id": "285113751677516",
+   "key": "mersea-locals-all-things-local-7516",
+   "name": "Mersea Locals all things local",
+   "members": 7000,
+   "postsMonth": 560,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "mersea"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. No written rules seen."
+  },
+  {
+   "id": "753096624808449",
+   "key": "rochford-area-community-8449",
+   "name": "Rochford Area Community",
+   "members": 6300,
+   "postsMonth": 400,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "rochford",
+    "ashingdon",
+    "hawkwell",
+    "canewdon"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. No business adverts or selling."
+  },
+  {
+   "id": "1232672520158472",
+   "key": "colchester-crimewatch-the-blocked-group-8472",
+   "name": "Colchester Crimewatch! (the Blocked Group)",
+   "members": 28700,
+   "postsMonth": 105,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "colchester"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. No promotions, spam or irrelevant links. Police stories only."
+  },
+  {
+   "id": "harwichessex",
+   "key": "harwich-ssex",
+   "name": "HARWICH",
+   "members": 5800,
+   "postsMonth": 458,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "harwich",
+    "dovercourt"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. No written rules seen."
+  },
+  {
+   "id": "1324785267551911",
+   "key": "spotted-in-clacton-on-sea-1911",
+   "name": "Spotted in Clacton-on-Sea",
+   "members": 5700,
+   "postsMonth": 363,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "clacton"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. No written rules seen."
+  },
+  {
+   "id": "338723973338216",
+   "key": "coggeshall-going-on-s-8216",
+   "name": "coggeshall going on's",
+   "members": 5200,
+   "postsMonth": 496,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "coggeshall"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "Joined 25 Dec 2026, 20:30 to 20:46 (owner session: 'find and join the biggest and most active'). Events and clubs."
+  },
+  {
+   "id": "essexmums1",
+   "key": "essex-mums-ums1",
+   "name": "Essex Mums",
+   "members": 25900,
+   "postsMonth": 30,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "essex"
+   ],
+   "status": "hold",
+   "perWeek": 3,
+   "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. No business promotion, all posts need approval. Family, school, health and event stories only, sparingly."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",

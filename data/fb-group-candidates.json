@@ -1,5 +1,5 @@
 {
- "note": "Groups found by searching Facebook on 22 Dec 2026 (owner: find and join big Essex groups). Check a group is really in Essex before joining (Braintree, Chelmsford, Harlow and Leigh all have namesakes elsewhere): look at the posts and the location. Update the status here whenever a group is joined, refused or ruled out. Searches done so far: pitsea, crime watch essex, crimewatch, basildon, thurrock, harlow, harlow essex, braintree, chelmsford, colchester, witham, rayleigh, brentwood, canvey, saffron walden, dunmow, waltham abbey, billericay, southend, essex community, wethersfield finchingfield, clacton. Also searched: grays essex, wickford, benfleet, maldon, epping loughton, leigh on sea, essex news, halstead harwich essex. Not yet searched: tilbury, stanford le hope, ockendon, laindon, hadleigh, hockley, burnham, ongar, frinton, brightlingsea, tiptree, thaxted, shoeburyness, south woodham ferrers, spotted. LESSONS 22 Dec: read About and ALL the rules before clicking Join on a private group (clicking Join sends the request at once); \"Braintree is Everything\" is in Massachusetts; 14 joins or requests were made between 20:20 and 20:39 on 22 Dec, so make no more than 5 more tonight.",
+ "note": "Groups found by searching Facebook on 22 Dec 2026 (owner: find and join big Essex groups). Check a group is really in Essex before joining (Braintree, Chelmsford, Harlow and Leigh all have namesakes elsewhere): look at the posts and the location. Update the status here whenever a group is joined, refused or ruled out. Searches done so far: pitsea, crime watch essex, crimewatch, basildon, thurrock, harlow, harlow essex, braintree, chelmsford, colchester, witham, rayleigh, brentwood, canvey, saffron walden, dunmow, waltham abbey, billericay, southend, essex community, wethersfield finchingfield, clacton. Also searched: grays essex, wickford, benfleet, maldon, epping loughton, leigh on sea, essex news, halstead harwich essex. Not yet searched: tilbury, stanford le hope, ockendon, laindon, hadleigh, hockley, burnham, ongar, frinton, brightlingsea, tiptree, thaxted, shoeburyness, south woodham ferrers, spotted. LESSONS 22 Dec: read About and ALL the rules before clicking Join on a private group (clicking Join sends the request at once); \"Braintree is Everything\" is in Massachusetts; 14 joins or requests were made between 20:20 and 20:39 on 22 Dec, so make no more than 5 more tonight. SWEEP 25 Dec 2026, 20:10 to 20:57 (owner session): about 50 searches covering every Essex town; every group of 4,000 or more the Page was not in is now recorded here, joined, requested, next or ruled out.",
  "groups": [
   {
    "id": "980671761957052",
@@ -95,7 +95,7 @@
    "id": "stlawrencebaystone",
    "name": "ST LAWRENCE BAY",
    "members": "6700",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join"
   },
   {
    "id": "436781040006454",
@@ -113,19 +113,19 @@
    "id": "236021963269029",
    "name": "Tillingham, Asheldham & Dengie News, Information & Events",
    "members": "5700",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join"
   },
   {
    "id": "1324785267551911",
    "name": "Spotted in Clacton-on-Sea",
    "members": "5700",
-   "status": "to vet and join"
+   "status": "join requested 25 Dec"
   },
   {
    "id": "234803200024868",
    "name": "The North East Essex Times",
    "members": "5500",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join"
   },
   {
    "id": "480787015398125",
@@ -161,7 +161,7 @@
    "id": "471381439901727",
    "name": "Hutton & Shenfield Community Chit Chat",
    "members": "4300",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join"
   },
   {
    "id": "maldoncrime",
@@ -179,7 +179,7 @@
    "id": "153458008827538",
    "name": "Southend Traffic & Travel",
    "members": "27000",
-   "status": "to vet and join"
+   "status": "skip: run by Your Southend, traffic only, 44 posts a month"
   },
   {
    "id": "225676564266003",
@@ -215,7 +215,7 @@
    "id": "walton.net",
    "name": "The Walton on the Naze network",
    "members": "20000",
-   "status": "join requested"
+   "status": "shows Join again on 25 Dec: earlier request lapsed or refused; do not ask again"
   },
   {
    "id": "400261963391881",
@@ -233,19 +233,19 @@
    "id": "beaulieu.residents.chelmsford",
    "name": "Beaulieu Residents Chelmsford",
    "members": "7600",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join (max one post a month for businesses)"
   },
   {
    "id": "harwichessex",
    "name": "HARWICH",
    "members": "5700",
-   "status": "to vet and join"
+   "status": "join requested 25 Dec"
   },
   {
    "id": "307280992321027",
    "name": "Harwich Updates (UK)",
    "members": "5100",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join"
   },
   {
    "id": "2234243755",
@@ -257,25 +257,247 @@
    "id": "Wickfordessex",
    "name": "Wickford",
    "members": "4400",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join"
   },
   {
    "id": "leighonseacommunityspirit",
    "name": "Leigh on Sea Community",
    "members": "4200",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join"
   },
   {
    "id": "rainhamessexandaveleyandpurfleetcommunitygroup",
    "name": "Rainham Essex, Aveley & Purfleet Community Group",
    "members": "4500",
-   "status": "to vet and join"
+   "status": "NEXT: vet and join"
   },
   {
    "id": "404011856721300",
    "name": "Gazette Community",
    "members": "5500",
    "status": "DO NOT JOIN: looks like a Newsquest Gazette group"
+  },
+  {
+   "id": "2341456112743166",
+   "name": "Braintree Hub",
+   "members": "32300",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "387750881987772",
+   "name": "Colchester Community Group (UK) 23K",
+   "members": "23100",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "589513174468834",
+   "name": "Halstead Community and Street Watch",
+   "members": "18400",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "250237248402181",
+   "name": "Kelvedon Village",
+   "members": "15600",
+   "status": "joined 25 Dec"
+  },
+  {
+   "id": "780449342004689",
+   "name": "Tiptree Community Group",
+   "members": "14200",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "416920481801481",
+   "name": "Manningtree, Mistley and District Shout Out",
+   "members": "14100",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "1788260651395583",
+   "name": "Springfield, Chelmer Village, Beaulieu & Chancellor Park NOTICE BOARD",
+   "members": "12500",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "325070797703456",
+   "name": "Stanford Le Hope & Corringham",
+   "members": "12400",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "1135525196594215",
+   "name": "Colchester Community Group (UK) 11K",
+   "members": "11100",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "coggeshallessex",
+   "name": "Coggeshall, Essex",
+   "members": "11200",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "992372822585748",
+   "name": "South Ockendon/Aveley Community",
+   "members": "10400",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "793919640808313",
+   "name": "Spotted In Holland On Sea",
+   "members": "10100",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "SpottedinJaywick",
+   "name": "Spotted in Jaywick",
+   "members": "10000",
+   "status": "joined 25 Dec"
+  },
+  {
+   "id": "952704871413310",
+   "name": "Greenstead Community News and Views",
+   "members": "9400",
+   "status": "joined 25 Dec"
+  },
+  {
+   "id": "1447372789133395",
+   "name": "Earls Colne",
+   "members": "8400",
+   "status": "joined 25 Dec"
+  },
+  {
+   "id": "297828485696255",
+   "name": "Witham Community",
+   "members": "8300",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "671368542961462",
+   "name": "Stansted Mountfitchet Community Group",
+   "members": "8300",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "2897713930314605",
+   "name": "Manningtree Community",
+   "members": "7100",
+   "status": "joined 25 Dec"
+  },
+  {
+   "id": "285113751677516",
+   "name": "Mersea Locals all things local",
+   "members": "7000",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "753096624808449",
+   "name": "Rochford Area Community",
+   "members": "6300",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "1232672520158472",
+   "name": "Colchester Crimewatch! (the Blocked Group)",
+   "members": "28700",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "338723973338216",
+   "name": "coggeshall going on's",
+   "members": "5200",
+   "status": "joined 25 Dec"
+  },
+  {
+   "id": "essexmums1",
+   "name": "Essex Mums",
+   "members": "25900",
+   "status": "join requested 25 Dec"
+  },
+  {
+   "id": "834195493293674",
+   "name": "Everything Braintree",
+   "members": "19000",
+   "status": "RULED OUT: Braintree, Massachusetts, USA"
+  },
+  {
+   "id": "466733516394059",
+   "name": "Hockley Happenings",
+   "members": "6600",
+   "status": "RULED OUT: Hockley, Houston, Texas"
+  },
+  {
+   "id": "1067281524386489",
+   "name": "Bonnie Colne",
+   "members": "18000",
+   "status": "RULED OUT: Colne, Lancashire"
+  },
+  {
+   "id": "2248131075424160",
+   "name": "Great Baddow Community Hub",
+   "members": "7200",
+   "status": "RULED OUT: rule 3 residents only; request withdrawn"
+  },
+  {
+   "id": "chippingongar",
+   "name": "Chipping Ongar Discussion Group",
+   "members": "6300",
+   "status": "skip: for people who live there"
+  },
+  {
+   "id": "1563837590383065",
+   "name": "Earls Colne Community Page",
+   "members": "7200",
+   "status": "skip: residents and businesses only"
+  },
+  {
+   "id": "367938123365897",
+   "name": "Chelmsford Remembered",
+   "members": "40100",
+   "status": "skip: memories only"
+  },
+  {
+   "id": "322485141424609",
+   "name": "Old Colchester and District in pictures",
+   "members": "37500",
+   "status": "skip: old pictures only"
+  },
+  {
+   "id": "4797765866917326",
+   "name": "Baddow And Sandon Neighbourhood Association",
+   "members": "5800",
+   "status": "NEXT: vet and join"
+  },
+  {
+   "id": "1528020720698145",
+   "name": "Manningtree & Lawford Community",
+   "members": "6000",
+   "status": "NEXT: vet and join"
+  },
+  {
+   "id": "444105003340199",
+   "name": "Mistley Shout Out",
+   "members": "6300",
+   "status": "NEXT: vet and join"
+  },
+  {
+   "id": "1497632793872609",
+   "name": "Bradwell On sea News, Business, Gossip",
+   "members": "5400",
+   "status": "NEXT: vet and join"
+  },
+  {
+   "id": "711260505609709",
+   "name": "Epping Forest Neighbourhood Group",
+   "members": "4200",
+   "status": "NEXT: vet and join"
+  },
+  {
+   "id": "312553575586332",
+   "name": "Lee Chapel South Forum",
+   "members": "4700",
+   "status": "NEXT: vet and join"
   }
  ]
 }
