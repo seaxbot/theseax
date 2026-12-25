@@ -12121,6 +12121,33 @@
    "result": "live",
    "batch": "1225-1311-derbies-b",
    "note": "Christmas Day 13:02 run; crosspost from Braintree Hub - Community Group (private 9690); Chelmsford v Braintree hook"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798204490000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "pending",
+   "batch": "1225-1314-weather-e",
+   "note": "Christmas Day 13:02 run; crosspost from Loughton Essex Mums and Dads (held for admin approval)"
+  },
+  {
+   "g": "loughton-mums-dads-everyone",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798204490000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1314-weather-e",
+   "note": "Christmas Day 13:02 run; crosspost from Loughton Essex Mums and Dads (held for admin approval)"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798204490000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1314-weather-e",
+   "note": "Christmas Day 13:02 run; crosspost from Loughton Essex Mums and Dads (held for admin approval)"
   }
  ],
  "joins": [
