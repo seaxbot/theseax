@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T20:51:03.089383+00:00",
+ "at": "2026-12-25T12:34:10.556808+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -32,7 +32,7 @@
    "name": "Maldon District Council",
    "system": "mg",
    "base": "https://democracy.maldon.gov.uk",
-   "meetings": 5,
+   "meetings": 4,
    "changed": 0,
    "state": "ok",
    "note": ""
@@ -41,10 +41,10 @@
    "name": "Tendring District Council",
    "system": "mg",
    "base": "https://tdcdemocracy.tendringdc.gov.uk",
-   "meetings": 0,
-   "changed": 0,
-   "state": "unreachable",
-   "note": "calendar 502 HTTP Error 502: Bad Gateway"
+   "meetings": 7,
+   "changed": 1,
+   "state": "ok",
+   "note": "per-council time cap reached"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -113,10 +113,10 @@
    "name": "Chelmsford City Council",
    "system": "chelmsford",
    "base": "https://www.chelmsford.gov.uk",
-   "meetings": 0,
-   "changed": 0,
-   "state": "quiet",
-   "note": "no meetings in window"
+   "meetings": 5,
+   "changed": 1,
+   "state": "ok",
+   "note": ""
   },
   "braintree": {
    "name": "Braintree District Council",
@@ -141,13 +141,13 @@
   "thurrock": 2,
   "southend": 2,
   "epping": 2,
-  "maldon": 7,
-  "tendring": 2,
+  "maldon": 6,
+  "tendring": 7,
   "harlow": 2,
   "basildon": 2,
   "brentwood": 2,
   "uttlesford": 2,
   "rochford": 1,
-  "chelmsford": 1
+  "chelmsford": 6
  }
 }

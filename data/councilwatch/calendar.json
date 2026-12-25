@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T20:51:03.089383+00:00",
+ "at": "2026-12-25T12:34:10.556808+00:00",
  "meetings": [
   {
    "council": "",
@@ -13,6 +13,26 @@
    "from": "diary"
   },
   {
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "Governance committee",
+   "date": "2027-01-13",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/governance-committee-january-2027/",
+   "items": []
+  },
+  {
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "Licensing committee",
+   "date": "2027-01-15",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/licensing-committee-15-january-2027/",
+   "items": []
+  },
+  {
    "council": "",
    "councilName": "Chelmsford (County Hall)",
    "area": "all",
@@ -22,6 +42,26 @@
    "url": "https://www.yourharlow.com/2026/11/14/your-money-your-say-essex-county-council-launches-2027-2028-budget-consultation/",
    "items": [],
    "from": "diary"
+  },
+  {
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "Planning committee",
+   "date": "2027-01-19",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/planning-committee-19-january-2027/",
+   "items": []
+  },
+  {
+   "council": "chelmsford",
+   "councilName": "Chelmsford City Council",
+   "area": "chelmsford",
+   "committee": "Regulatory committee",
+   "date": "2027-01-21",
+   "time": "",
+   "url": "https://www.chelmsford.gov.uk/committee-meetings/regulatory-committee-january-2027/",
+   "items": []
   }
  ]
 }
