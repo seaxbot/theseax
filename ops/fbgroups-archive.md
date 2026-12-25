@@ -897,3 +897,16 @@ KELLY COUNT at 23:10: 75 groups (71 live, 4 pending), 351,072 members. CHRISTMAS
 Groups today: 95 of 250 (no target tonight); members reached 586,636.
 NEXT (Christmas Day from 06:02; no Post click before 06:00): Christmas Day rules at the top. Merry Christmas thank-you post first, then the Christmas page (Maldon Juicy Gossip first), festive stories, weather and closures. No court, crime, deaths, crashes, political rows or Kelly.
 
+
+# GROUPS DESK NOTE (25 Dec 06:20, 06:02 run, first Christmas Day run): 4 POST CLICKS, 16 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: all four Post clicks went through (06:05:04, 06:08:13, 06:11:26, 06:15:10 UK; shell clock checked in its own step before each; composer "The Seax" each time; at most 5 groups a click). No block, freeze, restriction, security check or login screen.
+POSTS (Christmas Day rules: thank-you post first, no hard news, no Kelly):
+- Thank-you post (the-seax-thank-you-essex-46-days-since-launch-no-pop-ups), three different wordings: The original City of Southend, Our Southend, Frinton talk, Your East Tilbury, Braintree Hub - Community Group (all live, batch 1225-0605); Loughton Essex Mums and Dads (pending), Laindon residents, Brentwood locals UK, Silver End & Witham (live, batch 1225-0611); saffron walden residents, West Thurrock, Spotted in Clacton (UNFILTERED), Tiptree Network (all live, batch 1225-0615).
+- Christmas in Essex page: Maldon Juicy Gossip Group, We love Leigh-on-Sea, We love Southend-on-Sea (all live, batch 1225-0608). Leigh and Southend have used their one post a day.
+APPROVALS LOGGED: Christmas page in Brentwood locals UK, mild Christmas Day in Loughton Essex Mums and Dads, hampers in Laindon residents (all live).
+LEFT OUT ON RULES: thank-you post not offered where rules bar self-promotion or adverts (Maldon Juicy Gossip: adverts Sundays only; Canvey friendly, Wickford Local, Burnham groups, Colchester Community Notice Board); Our Thurrock Community (business posts only from Thurrock-based businesses); RNLI dip not posted: Southend Discussion Group rule 1 bans AI-generated content, We Love Shoeburyness allows a business post once a week (already well used), Westcliff and Shoeburyness Q&A pending.
+STILL PENDING-BLOCKED (live-checked 06:09 to 06:12): Essex Is United (2), Epping Community Group (5), Maldon Essex Local (1), Your Southend (1), Thurrock- Essex (2), Colchester Community Notice Board (1), OFFICIAL SPOTTED IN CLACTON (1), The Clacton On Sea Community Page (1), Westcliff-on-Sea (1, review pending), Shoeburyness Q&A (1, review pending).
+THANK-YOU COUNT at 06:20: 13 groups (12 live, 1 pending), 152,988 members. CHRISTMAS IN ESSEX PAGE COUNT: 85 groups (81 live, 3 pending, 1 unconfirmed), 545,239 members.
+Groups today: 16 of 250 (no target on Christmas Day); members reached 235,088.
+NEXT (07:02): Christmas Day rules at the top still apply. Thank-you post to any further group whose rules allow it; Christmas page to groups without it; RNLI dip to any Southend group that clears; mild Christmas Day weather where useful. The Boxing Day derbies preview (today's lead, sport) can wait for a later run. No court, crime, deaths, crashes, political rows or Kelly.
+
