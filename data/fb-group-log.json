@@ -11902,18 +11902,63 @@
    "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
    "t": 1798200355000,
    "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
-   "result": "pending",
+   "result": "live",
    "batch": "1225-1205-weather-a",
-   "note": "Christmas Day 12:02 run; crosspost from The original City of Southend On Sea Group"
+   "note": "Christmas Day 12:02 run; crosspost from The original City of Southend On Sea Group; confirmed live 12:10 (Laindon approved by admin)"
   },
   {
    "g": "saffron-walden-residents-1720",
    "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
    "t": 1798200355000,
    "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1225-1205-weather-a",
-   "note": "Christmas Day 12:02 run; crosspost from The original City of Southend On Sea Group"
+   "note": "Christmas Day 12:02 run; crosspost from The original City of Southend On Sea Group; confirmed live 12:10 (Laindon approved by admin)"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200540000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1209-weather-b",
+   "note": "Christmas Day 12:02 run; crosspost from Brentwood locals UK"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200540000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1209-weather-b",
+   "note": "Christmas Day 12:02 run; crosspost from Brentwood locals UK"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200540000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1209-weather-b",
+   "note": "Christmas Day 12:02 run; crosspost from Brentwood locals UK"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200540000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1209-weather-b",
+   "note": "Christmas Day 12:02 run; crosspost from Brentwood locals UK"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200540000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1209-weather-b",
+   "note": "Christmas Day 12:02 run; crosspost from Brentwood locals UK"
   }
  ],
  "joins": [
