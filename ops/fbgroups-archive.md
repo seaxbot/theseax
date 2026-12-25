@@ -996,3 +996,15 @@ COUNTS at 13:17: thank-you post 58 groups (56 live, 2 pending), 303,501 members;
 Groups today: 62 of 250 (no target on Christmas Day; every group this run had already had a Seax post today); members reached 405,501.
 NEXT (14:02): Christmas Day rules at the top. The derbies story can go to Colchester and Billericay groups that have not had a Seax post in the last hour (Colchester at Barnet, Billericay at Maidstone 1pm, Billericay v Chelmsford on Monday), facts from the story only. Re-check the pending list. No court, crime, deaths, crashes, political rows or Kelly.
 
+
+# GROUPS DESK NOTE (25 Dec 14:12, 14:02 run, Christmas Day): 2 POST CLICKS, 2 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: both Post clicks went through (14:05 and 14:08 UK; shell clock checked before each; composer "The Seax" each time; singles). No block, freeze, restriction, security check or login screen; notifications show only crosspost notices, an approval and a comment. No declines or removals.
+POSTS (Boxing Day derbies story, Christmas Day rules, fbcheck OK, pending live-checked, football picture in the preview, facts from the story only):
+- Batch 1225-1405-derbies-c: Colchester United FC Supporters (Group by the club, no written rules, first Seax post there) with the Barnet away and Crawley home on Tue 29 Dec hook: PENDING admin approval.
+- Batch 1225-1408-derbies-d: Billericay Locals Connected with the Maidstone 1pm and Billericay v Chelmsford Monday (2,600+ tickets) hook: LIVE.
+LEFT OUT: every other Colchester group (Stanway Community Group, All about Colchester, Real All Things Colchester, Colchester community page 3794, Colchester (Essex) 5409, Colchester Community group 1832: a Seax post or participant review pending; Spotted in Colchester and Colchester Community Notice Board pending in the log); Billericay discussion (1 pending), Your Billericay (2 pending + review), Billericay Community Support (rules: council, safety and roads news only).
+STILL PENDING-BLOCKED (live-checked 14:10): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Your Southend (1), Wickford Chit Chat (1), Braintree Essex Community (1).
+COUNTS at 14:12: Boxing Day derbies 10 groups (9 live, 1 pending), 73,358 members. Thank-you, Christmas page and weather counts unchanged from 13:17.
+Groups today: 64 of 250 (no target on Christmas Day); members reached 412,455.
+NEXT (15:02): Christmas Day rules at the top. Few open groups are left for the derbies or weather stories; re-check the pending list and post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly.
+
