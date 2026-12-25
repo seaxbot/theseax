@@ -11959,6 +11959,51 @@
    "result": "live",
    "batch": "1225-1209-weather-b",
    "note": "Christmas Day 12:02 run; crosspost from Brentwood locals UK"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200725000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1212-weather-c",
+   "note": "Christmas Day 12:02 run; crosspost from Chelmsford community hub; Braintree Hub = public 2264"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200725000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1212-weather-c",
+   "note": "Christmas Day 12:02 run; crosspost from Chelmsford community hub; Braintree Hub = public 2264"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200725000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1212-weather-c",
+   "note": "Christmas Day 12:02 run; crosspost from Chelmsford community hub; Braintree Hub = public 2264"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200725000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1212-weather-c",
+   "note": "Christmas Day 12:02 run; crosspost from Chelmsford community hub; Braintree Hub = public 2264"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "essex-boxing-day-weather-afternoon-rain-heavy-at-times-football",
+   "t": 1798200725000,
+   "h": "Essex weather: Rain could turn heavy on Boxing Day afternoon",
+   "result": "live",
+   "batch": "1225-1212-weather-c",
+   "note": "Christmas Day 12:02 run; crosspost from Chelmsford community hub; Braintree Hub = public 2264"
   }
  ],
  "joins": [
