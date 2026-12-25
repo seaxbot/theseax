@@ -1,0 +1,32 @@
+name: Waste snapshot
+# One-off: Defra local authority collected waste 2024/25 and fly-tipping 2024/25, for the weekend recycling analysis (weekend desk, 25 Dec 2026).
+# Saves raw files and CSVs to the branch "waste-snapshot". Runs by hand or when the script changes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/waste-snapshot.yml", "tools/datadesk/waste_snapshot.py"]
+permissions:
+  contents: write
+concurrency: waste-snapshot
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          set -o pipefail
+          pip -q install pandas odfpy openpyxl xlrd
+          python3 -u tools/datadesk/waste_snapshot.py /tmp/ws 2>&1 | tee /tmp/ws-run.log
+      - name: Save to the data branch
+        if: always()
+        run: |
+          mkdir -p /tmp/ws; cp /tmp/ws-run.log /tmp/ws/run.log 2>/dev/null || true
+          cd /tmp/ws && rm -rf .git
+          git init -q -b waste-snapshot
+          git config user.name "The Seax data desk"
+          git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "Waste snapshot $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" waste-snapshot
