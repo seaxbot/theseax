@@ -2053,6 +2053,17 @@
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
  },
+ "grays-pauline-quirke-academy-thurrock-launch-thames-park-9-january": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-25T12:37:28Z",
+  "road": "Chadwell Road",
+  "sig": "[[\"Chadwell Road\"], \"Thurrock\", null]",
+  "src": "/img/maps/grays-pauline-quirke-academy-thurrock-launch-thames-park-9-january.svg",
+  "town": "Thurrock",
+  "w": 1200
+ },
  "grays-redonate-dream-factory-christmas-appeal-20000": {
   "none": "no road named",
   "sig": "[[], \"Grays\", null]"
