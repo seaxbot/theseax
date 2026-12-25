@@ -12025,6 +12025,24 @@
    "result": "pending",
    "batch": "1225-0709-xmaspage",
    "note": "Trial 2 Dec; 07:02 run; Christmas Day; single; composer The Seax; fbcheck OK; legal x3; Kings Road lights picture in preview; submitted to group admins for approval (seen in my_pending_content)"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798185889000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "live",
+   "note": "Trial 2 Dec; 08:02 run; Christmas Day thank-you post; crosspost from MALDON (2 groups); composer The Seax; fbcheck OK; legal x3; hook: Merry Christmas from all of us at The Seax, and thank you for reading. More than 1,400 Essex stories since 9 November, and still not one pop-up.",
+   "batch": "1225-0804-thankyou-e"
+  },
+  {
+   "g": "frinton-on-sea-9850",
+   "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "t": 1798185889000,
+   "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "result": "pending",
+   "note": "Trial 2 Dec; 08:02 run; Christmas Day thank-you post; crosspost from MALDON (2 groups); composer The Seax; fbcheck OK; legal x3; hook: Merry Christmas from all of us at The Seax, and thank you for reading. More than 1,400 Essex stories since 9 November, and still not one pop-up.",
+   "batch": "1225-0804-thankyou-e"
   }
  ],
  "joins": [
