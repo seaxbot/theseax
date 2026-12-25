@@ -923,3 +923,13 @@ THANK-YOU COUNT at 07:15: 16 groups (16 live), 169,010 members. CHRISTMAS IN ESS
 Groups today: 20 of 250 (no target on Christmas Day); members reached 252,581.
 NEXT (08:02): Christmas Day rules at the top. Re-check the pending list; Frinton-on-Sea after 08:00; anything festive or useful only.
 
+
+# GROUPS DESK NOTE (25 Dec 08:10, 08:02 run, Christmas Day): 1 POST CLICK, 2 GROUP POSTS, NO RATE LIMIT.
+NO LIMIT SEEN: the one Post click (08:04:49 UK, shell clock checked first; composer "The Seax") went through. No block, freeze, restriction, security check or login screen.
+POST (Christmas Day rules: no hard news, no Kelly): thank-you post crossposted from MALDON (53k, live) + Frinton-on-Sea (Friday adverts day 8am to 8pm, PENDING admin approval). Batch 1225-0804-thankyou-e. Hook: "Merry Christmas from all of us at The Seax, and thank you for reading. More than 1,400 Essex stories since 9 November, and still not one pop-up." Frinton-on-Sea also shows an earlier Christmas guide post live (not in the log).
+STILL PENDING-BLOCKED (live-checked 08:03 to 08:07): Essex Is United (2), Maldon Essex Local (1), Epping Community Group (5 + review), OFFICIAL SPOTTED IN CLACTON (1), Your Southend (1), Chelmsford Gossip (3), Thurrock- Essex (2).
+NOT POSTED: Castle Point Community (Castle Point stories only, already had the thank-you post); Events in Chelmsford (2 Seax posts pending); Events in Tendring/Colchester (event details required); Chelmsford Community (UK) 3332 (business posts Wednesdays only). Nothing else festive and new to give.
+THANK-YOU COUNT at 08:10: 18 groups (17 live, 1 pending), 224,548 members. CHRISTMAS IN ESSEX PAGE COUNT: 86 groups (81 live, 4 pending, 1 unconfirmed), 546,710 members.
+Groups today: 22 of 250 (no target on Christmas Day); members reached 308,119.
+NEXT (09:02): Christmas Day rules at the top. Re-check the pending list; thank-you or Christmas page only where a group clears and its rules allow.
+
