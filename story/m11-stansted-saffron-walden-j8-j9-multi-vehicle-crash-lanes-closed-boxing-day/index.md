@@ -1,48 +1,44 @@
-# M11 near Stansted: lane still shut each way as barrier crews arrive
+# M11 lanes reopen near Stansted after crash caused four-mile queues
 
-**Delays have eased to about 30 minutes. A crash involving several vehicles earlier this evening damaged the central barrier.**
+**Several vehicles were involved in the Boxing Day crash. Drivers faced delays of up to an hour in both directions.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Stansted, Essex, England. Published: Saturday 26 December 2026, 19:54 (UK time). Updated: Saturday 26 December 2026, 21:23. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Stansted, Essex, England. Published: Saturday 26 December 2026, 19:54 (UK time). Updated: Saturday 26 December 2026, 22:52. Section: News. Topic: Transport.
 
 ## Key points
 
-- The closures are between junctions 8 and 9
-- Repair crews are at the scene of the damaged barrier
-- National Highways has not said whether anyone is hurt
+- The crash was between junctions 8 and 9, near Saffron Walden
+- It damaged the barrier in the middle of the motorway
+- National Highways did not say whether anyone was hurt
 
 ## The story
 
-One lane is still closed in each direction on the M11 in Essex tonight, Saturday 26 December, after a crash involving several vehicles.
+Lanes reopened on the M11 in Essex after a crash caused long queues on the evening of Saturday 26 December.
 
-The closures are between junction 8, for Stansted Airport, and junction 9, near Saffron Walden. The crash damaged the barrier in the middle of the motorway, and National Highways says barrier crews are now at the scene.
+The crash happened between junction 8, for Stansted Airport, and junction 9, near Saffron Walden. It involved several vehicles and led to a lane being closed in each direction.
 
-## How bad are the delays?
+At about 10.40pm, National Highways said there were no delays or congestion in the area.
 
-In an update at about 9.20pm, National Highways said there were delays of 30 minutes in the area. It asked drivers to plan ahead.
+## What happened on the M11?
 
-That is down from 60 minutes and four miles of queues when the crash was first reported at 6.17pm. By 7.24pm it was 40 minutes and three miles.
+National Highways first reported the crash at 6.17pm. At that point there were delays of 60 minutes and four miles of queues.
 
-A National Highways traffic camera picture from 7.53pm shows a long line of cars and lorries queuing on one side of the motorway.
+By 7.24pm the delays had eased to 40 minutes, with three miles of queues. A National Highways traffic camera picture from 7.53pm showed a long line of cars and lorries on one side of the motorway.
 
-A live traffic map sent to The Seax just before 8pm placed the crash near Wendens Ambo, west of Saffron Walden. At that point, northbound traffic was queuing from around Quendon and southbound queues stretched back past Littlebury.
+A live traffic map sent to The Seax just before 8pm placed the crash near Wendens Ambo, west of Saffron Walden. Northbound traffic was queuing from around Quendon. Southbound queues stretched back past Littlebury.
 
-National Highways has not said how many vehicles were involved, whether anyone was hurt or when the lanes will reopen.
+The crash damaged the barrier in the central reservation, and repair crews were sent to the scene. By about 9.20pm the delays were down to 30 minutes.
 
-## Going to or from Stansted Airport?
+## Was anyone hurt in the crash?
 
-Leave extra time and check your route before you set off. You can see live conditions on the [National Highways website](https://nationalhighways.co.uk/travel-updates/).
-
-The airport is at junction 8, at the southern end of the affected stretch. Drivers coming from Cambridge and the north are likely to be hit most.
-
-If you are stuck in the queue, stay in your vehicle unless you are told to leave it.
+National Highways did not say how many vehicles were involved or whether anyone was injured. Essex Police and the fire service had not posted anything about the crash by 10.35pm on Saturday.
 
 ## A busy few days on the M11
 
-This is the latest in a run of problems on the motorway. A separate crash closed a lane southbound between Loughton and the A406 earlier this evening. National Highways said all lanes there were open again at 5.49pm.
+It was the latest in a run of problems on the motorway. A separate crash closed a lane southbound between Loughton and the A406 earlier the same evening. National Highways said all lanes there were open again by 5.49pm.
 
-On Christmas Day, police [appealed for dashcam footage of two white BMWs](https://theseax.com/story/m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day/) seen being driven dangerously. Last Sunday, [a crash near Harlow](https://theseax.com/story/m11-southbound-harlow-j7-j6-two-vehicle-crash-20-december/) led to 45-minute delays.
+On Christmas Day, police [appealed for dashcam footage of two white BMWs](https://theseax.com/story/m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day/) seen being driven dangerously. On Sunday 20 December, [a crash near Harlow](https://theseax.com/story/m11-southbound-harlow-j7-j6-two-vehicle-crash-20-december/) led to 45-minute delays.
 
-The Seax will update this story when National Highways or the police say more.
+The Seax will update this story if the police or National Highways say more about the crash.
 
 ## Sources
 
