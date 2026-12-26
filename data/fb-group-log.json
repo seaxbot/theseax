@@ -11255,9 +11255,9 @@
    "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
    "t": 1798214680000,
    "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
-   "result": "pending",
+   "result": "live",
    "batch": "1225-1604-thankyou-o",
-   "note": "Christmas Day 16:02 run; single; submitted to group admins for approval"
+   "note": "Christmas Day 16:02 run; single; submitted to group admins for approval; approved, seen live 26 Dec 15:1x"
   },
   {
    "g": "maldon-burnham-chelmsford-7393",
@@ -12695,9 +12695,9 @@
    "s": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
    "t": 1798284600000,
    "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
-   "result": "pending",
+   "result": "live",
    "batch": "1226-1130-recycling-rochford",
-   "note": "11:02 run 26 Dec; FIRST post in newly approved Rochford Area Community, single; hook: Rochford bin rounds recycle 57.6%, a whisker behind Maldon, top 20 in England; exclusive look at every Essex council; ?ref=fbg-rochford-area-community-8449; story picture; submitted for admin approval"
+   "note": "11:02 run 26 Dec; FIRST post in newly approved Rochford Area Community, single; hook: Rochford bin rounds recycle 57.6%, a whisker behind Maldon, top 20 in England; exclusive look at every Essex council; ?ref=fbg-rochford-area-community-8449; story picture; submitted for admin approval; approved, seen live 26 Dec 15:1x"
   },
   {
    "g": "little-thurrock-news-6966",
@@ -12722,9 +12722,9 @@
    "s": "tendring-1-5m-derelict-buildings-fund-only-essex-council-clacton-harwich",
    "t": 1798284900000,
    "h": "Tendring to get £1.5m to bring derelict buildings back to life",
-   "result": "pending",
+   "result": "live",
    "batch": "1226-1135-tendring-single",
-   "note": "11:02 run 26 Dec; single; my_pending_content empty at 11:32; neutral wording (group bars negativity and politics): Tendring getting £1.5m from a national fund for empty, run-down buildings, only Essex council, residents should get a say; ?ref=fbg-frinton-connect-0016; story picture; submitted for admin approval"
+   "note": "11:02 run 26 Dec; single; my_pending_content empty at 11:32; neutral wording (group bars negativity and politics): Tendring getting £1.5m from a national fund for empty, run-down buildings, only Essex council, residents should get a say; ?ref=fbg-frinton-connect-0016; story picture; submitted for admin approval; approved, seen live 26 Dec 15:1x"
   },
   {
    "g": "maldon-roup",
@@ -13148,6 +13148,15 @@
    "result": "pending",
    "batch": "1226-1502-tiptree",
    "note": "15:02 run; single; Colchester fact (district crews' least non-recycled rubbish, 326kg a home); submitted to admins for approval; ?ref=fbg-tiptree-community-group-4689"
+  },
+  {
+   "g": "leigh-on-sea-events",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798297585954,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "pending",
+   "batch": "1226-1508-leigh-events",
+   "note": "15:02 run; single; held behind participant review; ?ref=fbg-leigh-on-sea-events"
   }
  ],
  "joins": [
