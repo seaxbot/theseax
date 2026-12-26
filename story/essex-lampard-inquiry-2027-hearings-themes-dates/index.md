@@ -1,8 +1,8 @@
-# Essex mental health inquiry: decision on early changes due in New Year
+# Essex mental health inquiry: decision on early changes likely in New Year
 
 **The Lampard Inquiry may call for changes to patient care before its final report. Public hearings restart in London on 25 January.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Saturday 26 December 2026, 17:37 (UK time). Updated: Saturday 26 December 2026, 18:29. Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Saturday 26 December 2026, 17:37 (UK time). Updated: Saturday 26 December 2026, 18:32. Section: News. Topic: Health.
 
 ## Key points
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## The story
 
-The public inquiry into the deaths of mental health patients in Essex is due to say in the New Year whether it wants changes made straight away.
+The public inquiry into the deaths of mental health patients in Essex is likely to say in the New Year whether it wants changes made straight away.
 
 The Lampard Inquiry is looking at more than 2,000 deaths between 2000 and the end of 2023. Its final report is not expected until 2028, but its chair, Baroness Lampard, can recommend changes before then.
 
