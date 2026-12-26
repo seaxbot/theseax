@@ -1213,3 +1213,16 @@ LIVE-CHECKED 17:03 TO 17:12, STILL PENDING (skip): Maldon Essex Local, Essex Is 
 NOT POSTED: queue's one ready pair (Christmas thank-you post to Things to do in Essex: Christmas wording out of date on Boxing Day and an events-only group). Halstead Community and Street Watch: next post after 23:05. Burnham uncensored: last Seax post 25 Dec 22:08, "one every few days". North Chelmsford Community: no North Chelmsford story.
 POOL: no other new story since 15:26. Groups today: 106 of 250; members reached 700,417.
 NEXT (18:02): new stories in edition.json first; check Southend United approval; the big pending-blocked groups as they clear.
+
+# GROUPS DESK NOTE (26 Dec 18:20, 18:02 run, Boxing Day): 4 POST CLICKS, 14 GROUP POSTS (11 LIVE, 3 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: Post clicks at 18:05:10, 18:08:25, 18:10:47 and 18:15:35 UK, all at least 1 minute apart; composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins.
+TIP CONFIRMED: the "N groups" chip disappears once text is typed, but the crosspost still goes to every ticked group (notifications "Your post was crossposted to ..." about a minute later).
+NEW STORIES (both weight 5, 17:37/17:38): Thurrock rats action plan: Your East Tilbury host + Our Thurrock Community, West Thurrock, Corringham and Stanford le hope together, Real Stanford Le Hope, all LIVE; then Little Thurrock News host + United Thurrock Forum, both PENDING admin approval. Lampard inquiry 2027 hearings (map picture, neutral facts only): Brentwood locals UK host + Frinton talk, Essex UK Community, Essex Locals Connected, OUR ESSEX, Now that's what I call Essex, all LIVE.
+RECYCLING EXCLUSIVE: Wickford Chat group (Basildon 47.9%, down from 51.7%), PENDING admin approval.
+APPROVALS LOGGED LIVE: Tiptree Community Group (recycling), Wickford Chat group (Kelly Turkeys, 24 Dec). Little Thurrock News and United Thurrock Forum showed no pending and nothing declined, so their old pending posts were logged live.
+LIVE-CHECKED 18:10 TO 18:16, STILL PENDING (skip): Basildon & surroundings crimewatch, Wickford Chit Chat, News Around Basildon, ***Basildon and Surrounding areas*** (review), Wickford Chinwag, Wickford Village Group, Thurrock- Essex (2), South Ockendon News (review), East Tilbury-Tilbury-Chadwell (review).
+GROUPS/JOINS SWEEP: 424 joined groups listed; the 79 not in data/fb-groups.json (after dropping selling, business and free-stuff groups) are hobby, school, nostalgia, events or London-borough groups (Hornchurch, Upminster), none worth adding for news. The supply of already-joined groups is used up: the limit is pending posts, not vetting.
+NOT POSTED: Lazydays, Tendring derelict fund, A127 appeal, derby results: every fitting group either has the story, a pending Seax post, a weekly limit used, or a topic rule against it.
+Groups today: 107 of 250; members reached 707,017.
+NEXT (19:02): new stories in edition.json first; check the three pending posts above; the big pending-blocked groups as they clear.
+
