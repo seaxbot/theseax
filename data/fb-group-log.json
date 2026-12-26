@@ -13139,6 +13139,15 @@
    "result": "live",
    "batch": "1226-1440-a127-update",
    "note": "owner session, owner order 14:33: labelled UPDATE; police statement only; ?ref=fbg-x-basildon"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "t": 1798297573153,
+   "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
+   "result": "pending",
+   "batch": "1226-1502-tiptree",
+   "note": "15:02 run; single; Colchester fact (district crews' least non-recycled rubbish, 326kg a home); submitted to admins for approval; ?ref=fbg-tiptree-community-group-4689"
   }
  ],
  "joins": [
