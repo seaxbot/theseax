@@ -13144,9 +13144,54 @@
    "s": "southend-rnli-boxing-day-dip-cancelled-strong-winds",
    "t": 1798273440000,
    "h": "Southend RNLI Boxing Day Dip cancelled over strong winds",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1226-0824-rnlidip-a",
-   "note": "crossposted, not in posted list at 08:26; do not post again"
+   "note": "crosspost batch, 08:02 run 26 Dec; crosspost notification seen 08:33"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273920000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0832-writtle-b",
+   "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273920000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0832-writtle-b",
+   "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273920000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0832-writtle-b",
+   "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273920000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0832-writtle-b",
+   "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273920000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0832-writtle-b",
+   "note": "crosspost batch, 08:02 run 26 Dec"
   }
  ],
  "joins": [
