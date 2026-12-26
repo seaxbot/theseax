@@ -4898,7 +4898,9 @@ async function pullLiveWx(){
 function normalise(d){
   const o = Object.assign({}, EMBED, d || {});
   /* owner, 26 Dec 2026: a preview marked supersededBy leaves every front page list once its replacement story is in the edition (its own page stays) */
-  if(Array.isArray(o.stories)){ const has = new Set(o.stories.map(s => s && s.id)); o.stories = o.stories.filter(s => !(s && s.supersededBy && has.has(s.supersededBy))); }
+  if(Array.isArray(o.stories)){ const has = new Set(o.stories.map(s => s && s.id)); const old = s => s && s.supersededBy && has.has(s.supersededBy) && (!s.supersededHeadline || s.supersededHeadline === s.headline); o.stories = o.stories.filter(s => !old(s));
+    /* sport previews too: a preview comes back by itself when the sport desk turns it into a report under a new headline */
+    if(o.sport && Array.isArray(o.sport.stories)) o.sport = Object.assign({}, o.sport, { stories: o.sport.stories.filter(s => !old(s)) }); }
   o.stories = (Array.isArray(o.stories) && o.stories.length ? o.stories : EMBED.stories).map(cleanStory).filter(Boolean);
   o.sport = Object.assign({}, EMBED.sport, o.sport || {});
   ["results","fixtures","stories"].forEach(k => { if(!Array.isArray(o.sport[k])) o.sport[k] = EMBED.sport[k]; });
