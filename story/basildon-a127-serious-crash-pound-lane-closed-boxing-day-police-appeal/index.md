@@ -2,12 +2,12 @@
 
 **The pedestrian died at the scene after a collision with a car. Police are asking witnesses to come forward.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 14:23. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 14:37. Section: News. Topic: Police.
 
 ## Key points
 
 - His family is being supported, Essex Police said
-- One lane has reopened and the second should follow very shortly
+- The A127 has now reopened after several hours
 - Police want to hear from anyone on the road between 3.30am and 4.10am
 
 ## The story
@@ -22,7 +22,7 @@ Police believe he may have been walking in the road before the collision. They a
 
 ## Is the A127 open?
 
-The Southend-bound side was closed while emergency services worked at the scene. One lane has now reopened. Police said early this afternoon that they expected the second to open very shortly.
+Yes, the road has now reopened. The Southend-bound side was closed for several hours while emergency services worked at the scene.
 
 Nearby, [East Mayne in Basildon was flooded](https://theseax.com/story/basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic/) this morning after a reported burst water main.
 

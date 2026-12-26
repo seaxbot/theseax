@@ -2,12 +2,12 @@
 
 **The road near Sainsbury's and the A127 is flooded. Pictures show a car stuck in the water.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 10:10 (UK time). Updated: Saturday 26 December 2026, 14:23. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 10:10 (UK time). Updated: Saturday 26 December 2026, 14:37. Section: News. Topic: Transport.
 
 ## Key points
 
 - Workers in high-visibility clothing are at the scene
-- The nearby A127 is reopening after a fatal collision
+- The nearby A127 has reopened after a fatal collision
 - The water company has not confirmed a burst yet
 
 ## The story
@@ -22,7 +22,7 @@ The cause has not been officially confirmed. When The Seax checked shortly after
 
 ## Avoid the area if you can
 
-The Southend-bound A127 nearby was also closed this morning after [a collision in which a man died](https://theseax.com/story/basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal/). Police say one lane has reopened and the second should follow very shortly.
+The Southend-bound A127 nearby was also closed this morning after [a collision in which a man died](https://theseax.com/story/basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal/). It has now reopened.
 
 Do not drive into flood water, as it can be deeper than it looks.
 
