@@ -8848,6 +8848,110 @@
    "status": "off",
    "perWeek": 0,
    "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Free items group: OFF."
+  },
+  {
+   "id": "southendevents",
+   "key": "southend-events",
+   "name": "Southend Events",
+   "members": 1378,
+   "postsMonth": 211,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "southend",
+    "leigh",
+    "westcliff",
+    "shoebury",
+    "thorpe bay",
+    "ss"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Admins Richard and Richard, not Essex Live. Only events taking place in an SS postcode; rule 3: at most two event posts a week. What's On and festival stories for Southend only."
+  },
+  {
+   "id": "137845503049088",
+   "key": "leigh-on-sea-events",
+   "name": "Leigh on Sea Events",
+   "members": 267,
+   "postsMonth": 0,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "leigh",
+    "southend"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Admin Kat, no About or rules, dormant (no posts in the last month). Leigh and Southend events only."
+  },
+  {
+   "id": "293749703176114",
+   "key": "southend-crime-watch-6114",
+   "name": "Southend crime watch",
+   "members": 21833,
+   "postsMonth": 6,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "southend",
+    "westcliff",
+    "leigh",
+    "shoebury",
+    "southchurch",
+    "prittlewell"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Admin John, moderator Shelster, not Essex Live, quiet (6 posts a month). Rule 1: ONLY posts about crime in the Southend area; no jokes. Southend crime and police stories only (sentenced cases, police appeals). Not used for the A127 crash appeal (Basildon end)."
+  },
+  {
+   "id": "227787234283074",
+   "key": "crimewatch-basildon-pitsea-3074",
+   "name": "Crimewatch Basildon/Pitsea, Essex UK & Community Chat",
+   "members": 17663,
+   "postsMonth": 0,
+   "privacy": "Public",
+   "kind": "crime",
+   "match": [
+    "basildon",
+    "pitsea",
+    "laindon",
+    "vange"
+   ],
+   "status": "caution",
+   "perWeek": 0,
+   "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Admins incl. Epicadpro.com, dormant (no posts in the last month). About: crime, lost pets, anything community based. Rules: no promotions, spam or irrelevant links; rule 6: no self-promotion of a business or other groups WITHOUT MESSAGING ADMINS FIRST; no fundraising links. Not posted: needs the owner to message the admins first (the desk never messages). perWeek 0 until then."
+  },
+  {
+   "id": "essexnostalgia",
+   "key": "we-grew-up-in-essex",
+   "name": "We grew up in Essex",
+   "members": 2057,
+   "postsMonth": 2,
+   "privacy": "Public",
+   "kind": "history",
+   "match": [
+    "essex"
+   ],
+   "status": "off",
+   "perWeek": 0,
+   "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Group by Echo Essex: old photos of Essex only. OFF (photo nostalgia group)."
+  },
+  {
+   "id": "old.essex",
+   "key": "essex-memories-old-photos",
+   "name": "Essex: Memories - Old Photos And Stories",
+   "members": 34444,
+   "postsMonth": 19,
+   "privacy": "Public",
+   "kind": "history",
+   "match": [
+    "essex"
+   ],
+   "status": "off",
+   "perWeek": 0,
+   "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Group by History Recommends. Rule 7: no self promotion of any kind, including links to websites: OFF."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
