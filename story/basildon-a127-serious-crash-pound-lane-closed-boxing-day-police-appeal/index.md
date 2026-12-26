@@ -2,7 +2,7 @@
 
 **The Southend-bound side is closed near Pound Lane. Police want dashcam footage and sightings of a damaged car.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 10:10. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 10:14. Section: News. Topic: Police.
 
 ## Key points
 
@@ -18,7 +18,7 @@ Essex Police said it happened on the Southend-bound side, close to Pound Lane. A
 
 The closure runs from the A132 junction for Basildon to the A1245 at the Fairglen Interchange, the BBC reported.
 
-Police have not said whether anyone was hurt.
+Police have not said whether anyone was hurt. They say they will give updates on the road and the investigation when they can.
 
 There is more trouble close by. [East Mayne in Basildon is flooded](https://theseax.com/story/basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic/) after a reported burst water main.
 
@@ -26,7 +26,7 @@ There is more trouble close by. [East Mayne in Basildon is flooded](https://thes
 
 Officers want to hear from anyone who saw suspicious driving on the A127 between Basildon and Southend in the early hours. That could include a car being driven while visibly damaged.
 
-They are also asking for CCTV and dashcam footage. You can report online or use Live Chat on the [Essex Police website](https://www.essex.police.uk/), quoting incident 167 of 26 December.
+They are also asking for CCTV and dashcam footage. You can [report online or use Live Chat](https://esxpol.uk/arRVz) at any time, quoting incident 167 of 26 December.
 
 ## Going to the football?
 
