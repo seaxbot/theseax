@@ -49,6 +49,10 @@ For the first time there will be an off-site campsite, with shuttle buses to Pri
 
 Weekend tickets start at £149.95, weekend camping tickets at £194.45 and day tickets at £54.95, all plus booking fees. Payment plans start at £35 a month for a weekend ticket and £10 a month for a day ticket. More acts and attractions are due to be announced in the coming months, at lazydaysfestival.com.
 
+## Latest
+
+Latest, 26 December: [Joel Corry and Example have joined the line-up](https://theseax.com/story/southend-lazydays-festival-2027-joel-corry-example-join-line-up/).
+
 ## Sources
 
 - [Lazydays Festival](https://www.lazydaysfestival.com/)
