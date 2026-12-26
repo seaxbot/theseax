@@ -13197,6 +13197,24 @@
    "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
    "result": "live",
    "note": "16:02 run, first post after admission, Colchester fact, submitted for admin approval; approved by admin (notification, 26 Dec 16:1x)"
+  },
+  {
+   "g": "southend-united-echo-5929",
+   "s": "southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026",
+   "t": 1798305520000,
+   "h": "Southend win in front of 10,532 as Braintree beat Chelmsford",
+   "result": "pending",
+   "batch": "1226-1718-derby",
+   "note": "17:02 run; crosspost host; submitted to group admins for approval; ?ref=fbg-x-southend"
+  },
+  {
+   "g": "roots-hall-southend-united-2564",
+   "s": "southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026",
+   "t": 1798305520000,
+   "h": "Southend win in front of 10,532 as Braintree beat Chelmsford",
+   "result": "unconfirmed",
+   "batch": "1226-1718-derby",
+   "note": "17:02 run; ticked in Add groups; not in posted or pending at 17:19, recheck later"
   }
  ],
  "joins": [
