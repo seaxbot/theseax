@@ -1,0 +1,919 @@
+{
+ "built": "2026-12-26T16:58:54Z",
+ "model": "claude-haiku-5-5",
+ "usage": {
+  "input_tokens": 58768,
+  "output_tokens": 11412
+ },
+ "queue": [
+  {
+   "n": 1,
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "headline": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
+   "group": "things-to-do-in-essex",
+   "groupId": "thingstodoessex",
+   "groupName": "Things to do in Essex",
+   "members": 6875,
+   "url": "https://theseax.com/story/the-seax-thank-you-essex-46-days-since-launch-no-pop-ups/?ref=fbg-things-to-do-in-essex",
+   "hook": "Thank you, Essex: 1,400+ stories in 46 days and not a single pop-up. Our busiest day brought 1,111 visits.",
+   "pushed": true
+  }
+ ],
+ "dropped": [
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "maldon-essex-local-4675",
+   "why": "Maldon Essex Local has a Seax post pending admin approval (A414 crash) and the group is skipped until it clears."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "spotted-in-southend-0220",
+   "why": "Crash story is for Basildon; this group covers Southend towns only, and its rules are photo-led, which this story is not."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "c2c-customers",
+   "why": "C2C Customers group is for c2c rail stories only; a flooded road is not rail news."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "spotted-in-southend-0220",
+   "why": "Spotted in Southend is photo-led for Southend; a festival line-up announcement has no strong picture of something people would see in the town, so it does not fit."
+  },
+  {
+   "story": "tendring-1-5m-derelict-buildings-fund-only-essex-council-clacton-harwich",
+   "group": "harwich-dovercourt-crime-group",
+   "why": "Harwich/Dovercourt crime group is for crime, police and road-safety stories; a council funding story is off-topic for it."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "chelmsford-community-uk-3332",
+   "why": "Chelmsford Community (UK) business posts are Wednesdays only and this is a non-urgent feature, so it is held for Wednesday."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "things-to-do-in-essex",
+   "why": "Things to do in Essex covers events and What's On only; a recycling analysis is off-topic."
+  },
+  {
+   "story": "m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day",
+   "group": "epping-community-group-essex-1187",
+   "why": "Epping Community Group has five Seax posts pending and a review pending, so it is skipped until they clear."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "essex-uk-history",
+   "why": "Essex UK History takes history features only, and a thank-you note about the website is not history."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "maldon-juicy-gossip-group-36k",
+   "why": "Maldon Juicy Gossip join was approved, but the group is set to caution and this is a news story about a business dispute that may need care; the join status also needs confirming before posting."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "southend-crime-watch-6114",
+   "why": "Southend crime watch is for Southend crime stories only; the A127 crash is at the Basildon end and is not a Southend crime story."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "crimewatch-basildon-pitsea-3074",
+   "why": "Crimewatch Basildon/Pitsea needs the owner to message the admins first under rule 6 before posting, so it cannot be posted yet."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "southend-crime-watch-6114",
+   "why": "Southend crime watch is for crime stories only; a festival line-up is not crime."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "uttlesford-area-crime-alert",
+   "why": "Uttlesford Crime Alert is for crime, police and court stories; a history feature is off-topic, and the first post is held for approval."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "essex-uk-history",
+   "why": "Essex UK History takes history features only; a recycling analysis is not history."
+  },
+  {
+   "story": "m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day",
+   "group": "epping-forest-life",
+   "why": "Epping Forest Life has two posts pending admin approval, so it is skipped until they clear."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "essex-parents",
+   "why": "Essex Parents is for family, school and parenting content; a thank-you note about the website does not fit."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "chelmsford-community-uk-3332",
+   "why": "Chelmsford Community (UK) business posts are Wednesdays only, and this is a non-urgent business story, so it is held for Wednesday."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "crimewatch-basildon-pitsea-3074",
+   "why": "Crimewatch Basildon/Pitsea needs the owner to message the admins first under rule 6, so it cannot be posted yet."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "crime-watch-pitsea-bas-laindon",
+   "why": "Crime Watch Pitsea Bas Laindon is for crime, police and court stories only; a burst water main is not crime."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "essex-4539",
+   "why": "Essex group is for the Southend area only and has a review pending; a Lazydays festival line-up is not a fit."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "chelmsford-gossip-5115",
+   "why": "Chelmsford Gossip has three Seax posts pending admin approval, so it is skipped until they clear."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "young-essex-mums",
+   "why": "Young Essex mums suits family, school and child-safety stories only; a recycling analysis is off-topic."
+  },
+  {
+   "story": "m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day",
+   "group": "local-support-north-weald-epping",
+   "why": "Local support group takes practical help stories only; a police dashcam appeal about the M11 does not fit."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "whats-on-where-to-go-essex-2286",
+   "why": "What's on Where to go in Essex is for event stories only; a thank-you note about the website is not an event."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "burnham-on-crouch-community-uncensored",
+   "why": "Burnham-on-Crouch Community Group UNCENSORED had its first Seax post on 23 Dec, and posting is limited to one every few days when busy; the Kelly Turkeys story is also a business dispute with legal sensitivities, so it is held."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "essex-4539",
+   "why": "Essex group is for the Southend area only; the A127 crash is at the Basildon end."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "southend-basildon-and-canvey-rime",
+   "why": "Southend, Basildon and Canvey crime and court watch has not been vetted yet, so it cannot be posted to until its rules are checked."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "we-love-southendonsea-nsea",
+   "why": "We Love Southend-on-Sea allows one Seax post per day and it already had five in the last four days; the Lazydays festival story is also a possible business mention, so it is held."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "things-to-do-in-essex",
+   "why": "Things to do in Essex is for events and What's On only; a Robert the Bruce history feature is off-topic."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "essex-parents",
+   "why": "Essex Parents is for family and parenting content; a recycling analysis does not fit."
+  },
+  {
+   "story": "m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day",
+   "group": "epping-newbies",
+   "why": "Epping Newbies is for practical Epping stories sparingly; a police dashcam appeal about the M11 does not fit well."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "essex-breaking-news-9464",
+   "why": "Essex breaking news has the first Seax post held for admin approval, so it is skipped until that clears."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "chelmsford-gossip-5115",
+   "why": "Chelmsford Gossip has Seax posts pending admin approval, so it is skipped until they clear."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "basildon-and-surroundings-ar-4630",
+   "why": "Group is police appeals, missing people and fire only; a Kelly Turkeys business dispute does not fit."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "news-around-basildon",
+   "why": "News Around Basildon has an earlier Seax post still pending admin approval, so it is skipped until that clears."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "your-southend-3912",
+   "why": "Your Southend has a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "chelmsford-community-group-e-8655",
+   "why": "Chelmsford Community Group Essex shows two Seax posts pending admin approval, so it is skipped."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "essex-breaking-news-9464",
+   "why": "Essex breaking news has the first Seax post held for admin approval, so it is skipped until that clears."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "southend-events",
+   "why": "Southend Events takes event stories only; a thank-you note about the website is not an event."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "chelmsford-community-group-e-8655",
+   "why": "Chelmsford Community Group Essex shows two Seax posts pending admin approval, so it is skipped."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "we-love-southendonsea-nsea",
+   "why": "We Love Southend-on-Sea allows one Seax post per day and already had five in the last four days; a Basildon crash is also outside the Southend area."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "basildon-and-surrounding-areas-3589",
+   "why": "Basildon and Surrounding areas has a pending post (Christmas guide) and review pending, so it is skipped until they clear."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "westcliff-on-sea-1764",
+   "why": "Westcliff-on-Sea has a Seax post pending admin approval since about 9 Dec, so it is skipped until it clears."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "chelmsford-and-maldon-community-9666",
+   "why": "The Chelmsford and Maldon Community Group is a general group; the Robert the Bruce history feature is a possible fit but the story is a non-urgent feature, and the group is quiet, so it is not posted as a clear fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "good-news-essex-3171",
+   "why": "Good News Essex is for good-news stories only; a recycling analysis is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "good-news-essex-3171",
+   "why": "Good News Essex is for good-news stories only, and a Seax post is pending; a Lazydays festival thank-you is not a good-news fit."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "chelmsford-and-maldon-community-9666",
+   "why": "The Chelmsford and Maldon Community Group is for local life; a business dispute over film claims is not a clear fit and the story has legal sensitivities."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "your-southend-3912",
+   "why": "Your Southend has a pending Seax post, so it is skipped until it clears; the A127 crash is also at the Basildon end."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "chelmsford-maldon-wickford-localsconnect-0934",
+   "why": "Essex locals connect group had a sister-group conflict noted, and a burst water main story is a possible fit but the group's no-written-rules, high-volume setup means a flood story is not a clear fit."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "our-southend-3387",
+   "why": "Our Southend has 29 Seax posts in the last four days; a festival line-up is a fit, but the group is over its daily volume."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "young-essex-mums",
+   "why": "Young Essex mums suits family, school and child-safety stories only; a Robert the Bruce history feature does not fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "good-news-essex-inyourarea",
+   "why": "Good News Essex! is for good-news stories only; a recycling analysis is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "good-news-essex-inyourarea",
+   "why": "Good News Essex! is for good-news stories only; a Lazydays festival thank-you is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "crimewatch-chelmsford-local-areas",
+   "why": "Crimewatch Chelmsford takes crime, police and safety stories only; a business dispute over turkey farm footage does not fit."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "westcliff-on-sea-1764",
+   "why": "Westcliff-on-Sea has a Seax post pending admin approval since about 9 Dec, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "billericay-discussion",
+   "why": "Billericay discussion has a Christmas services post pending and a review, so it is skipped until these clear."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "southend-basildon-and-canvey-rime",
+   "why": "Southend, Basildon and Canvey crime and court watch has not been vetted yet, so it cannot be posted to until its rules are checked."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "takeley-and-canfield-matters-3082",
+   "why": "Takeley and Canfield Matters has a pending post, so it is skipped until it clears."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "essex-is-united-community",
+   "why": "The Essex Is United Community has a Seax post pending since 9 Dec, so it is skipped until it clears."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "essex-locals-connected",
+   "why": "Essex Locals Connected is county-wide and busy, but a thank-you note about the website is not a clear fit."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "burnham-on-crouch-community-group-boccg",
+   "why": "Burnham On Crouch Community Group shows two Seax posts pending, so it is skipped until they clear."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "southend-basildon-and-canvey-rime",
+   "why": "Southend, Basildon and Canvey crime and court watch has not been vetted yet, so it cannot be posted to until its rules are checked."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "wickford-and-basildon-update-8797",
+   "why": "Wickford & Basildon Updates has a pending post, so it is skipped until it clears."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "we-are-southend-3072",
+   "why": "We Are Southend has two Seax posts pending admin approval, so it is skipped until they clear."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "essex-parents",
+   "why": "Essex Parents is for family and parenting content; a Robert the Bruce history feature does not fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "epping-community-group-essex-1187",
+   "why": "Epping Community Group has five Seax posts pending and a review pending, so it is skipped until they clear."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "now-thats-what-i-call-essex-community-4182",
+   "why": "Now that's what I call an Essex community group covers Chelmsford, Maldon and Essex, but the group is small and quiet, and the Seax thank-you note is not a clear community fit."
+  },
+  {
+   "story": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
+   "group": "chelmsford-crime-watch-8402",
+   "why": "Chelmsford Crime Watch has a Seax post pending admin approval, and a business dispute over turkey farm footage is not crime, so it does not fit."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "we-are-southend-3072",
+   "why": "We Are Southend has two Seax posts pending admin approval, so it is skipped until they clear."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "basildon-news-2648",
+   "why": "BASILDON NEWS has a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "we-love-shoeburyness-thorpe-bay",
+   "why": "We love Shoeburyness and Thorpe Bay had a Seax post on 16 Dec and the next is not before 23 Dec; the festival story is a fit but the Lazydays line-up is a business-sensitive announcement, so it is held for a clearer fit."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "essex-breaking-news-9464",
+   "why": "Essex breaking news has the first Seax post held for admin approval, so it is skipped until that clears."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "maldon-essex-local-4675",
+   "why": "Maldon Essex Local has a Seax post pending admin approval (A414 crash), so it is skipped until it clears."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "our-essex-8000",
+   "why": "OUR ESSEX is county-wide, but the group is small and the thank-you note is not a clear fit for the group's topic."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "we-love-shoeburyness-thorpe-bay",
+   "why": "We love Shoeburyness and Thorpe Bay is for non-political Shoeburyness and Southend stories; the A127 crash is at the Basildon end and is not a Southend story."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "essex-is-united-community",
+   "why": "The Essex Is United Community has a Seax post pending since 9 Dec, so it is skipped until it clears."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "my-southend-on-sea-1291",
+   "why": "My Southend on Sea has a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "crimewatch-chelmsford-local-areas",
+   "why": "Crimewatch Chelmsford takes crime, police and safety stories only; a Robert the Bruce history feature does not fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "official-spotted-in-clacton-7531",
+   "why": "OFFICIAL SPOTTED IN CLACTON is for Clacton news and the recycling analysis covers all Essex; the group is not a clear fit and a Seax post is pending."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "essex-is-united-community",
+   "why": "The Essex Is United Community has a Seax post pending since 9 Dec, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "my-southend-on-sea-1291",
+   "why": "My Southend on Sea has a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "essex-traffic-and-travel",
+   "why": "Essex Traffic and Travel is for travel stories only; a burst water main affecting traffic is possible but four Seax posts are already pending, so it is skipped."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "southend-discussion-group-7589",
+   "why": "Southend discussion group rule 1 bans AI-generated content and needs a real photo; a festival line-up story with no real photo does not fit."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "chelmsford-maldon-wickford-localsconnect-0934",
+   "why": "Chelmsford - Maldon - Wickford - Basildon - Billericay Essex locals connect is a busy group and sister-group conflicts apply; a Robert the Bruce history feature is not a clear fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "colchester-crimewatch-the-blocked-group-8472",
+   "why": "Colchester Crimewatch is for police stories only; a recycling analysis is not a police story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "epping-community-group-essex-1187",
+   "why": "Epping Community Group has five Seax posts pending and a review pending, so it is skipped until they clear."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "news-around-basildon",
+   "why": "News Around Basildon has an earlier Seax post still pending admin approval, so it is skipped until that clears."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "things-to-do-in-essex",
+   "why": "Things to do in Essex is for events and What's On only; a burst water main is not an event."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "southend-community-9026",
+   "why": "Southend Community is for Southend residents and crimes; a Basildon crash is not in Southend and has a Seax post pending."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "chelmsford-crime-watch-8402",
+   "why": "Chelmsford Crime Watch has a Seax post pending admin approval and takes crime stories only; a Robert the Bruce history feature does not fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "spotted-in-southend-0220",
+   "why": "Spotted in Southend is photo-led for Southend; a recycling analysis has no strong picture of something people would see in the town."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "maldon-essex-local-4675",
+   "why": "Maldon Essex Local has a Seax post pending admin approval (A414 crash), so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "southend-community-9026",
+   "why": "Southend Community has a Seax post pending admin approval, and the Basildon crash is not a Southend story."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "essex-uk-history",
+   "why": "Essex UK History takes history features only; a burst water main is not history."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "shoeburyness-questions-answers-9047",
+   "why": "Shoeburyness questions and answers suits everyday help for residents; a Lazydays festival line-up is not a clear everyday question."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "good-news-essex-3171",
+   "why": "Good News Essex is for good-news stories only; a Robert the Bruce history feature is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "chelmsford-community-uk-3332",
+   "why": "Chelmsford Community (UK) business posts are Wednesdays only, and this is a non-urgent feature, so it is held for Wednesday."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "maldon-juicy-gossip-group-36k",
+   "why": "Maldon Juicy Gossip has a join approval but is set to caution and this is a business dispute with legal sensitivities, so it is held."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "basildon-and-surrounding-areas-3589",
+   "why": "Basildon and Surrounding areas has a pending post and review pending, so it is skipped until they clear."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "young-essex-mums",
+   "why": "Young Essex mums suits family and school stories only; a burst water main does not fit."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "southend-notice-board",
+   "why": "Southend-on-Sea Notice Board has a pending post (Southend United Fossetts), so it is skipped until it clears."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "good-news-essex-inyourarea",
+   "why": "Good News Essex! is for good-news stories only; a Robert the Bruce history feature is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "halstead-community-and-street-watch-8834",
+   "why": "Halstead Community and Street Watch has one post per 24 hours per business and no politics; a recycling analysis is not a clear community fit and one Seax post already went in."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "we-love-leigh-on-sea-nsea",
+   "why": "We Love Leigh-on-Sea allows one Seax post a day and four were posted in the last four days; the Seax thank-you is not a clear fit for the group's topic."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "shoeburyness-questions-answers-9047",
+   "why": "Shoeburyness questions and answers suits everyday help; a Basildon crash is outside Shoeburyness and is not a clear fit."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "thurrock-essex-traffic-watch",
+   "why": "Thurrock and Essex traffic watch is for traffic only; a burst water main is traffic-related but its first Seax post is held and the group is limited to Thurrock and south Essex, which Basildon's East Mayne is not."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "new-leigh-on-sea-residents",
+   "why": "New Leigh on Sea Residents group has a Seax post in Pending with a Participation review, so it is skipped until that clears."
+  },
+  {
+   "story": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "group": "swf-locals-connected-2508",
+   "why": "South Woodham Ferrers Locals Connected shows fourteen Seax posts recently and a Robert the Bruce history feature is not a clear local fit, so it is not posted."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "south-ockendon-news-8206",
+   "why": "South Ockendon News has a Seax post pending participant review, so it is skipped until it clears."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "official-spotted-in-clacton-7531",
+   "why": "OFFICIAL SPOTTED IN CLACTON had a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "billericay-discussion",
+   "why": "Billericay discussion has a Christmas services post pending and a review, so it is skipped until these clear."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "essex-parents",
+   "why": "Essex Parents is for family and parenting content; a burst water main does not fit."
+  },
+  {
+   "story": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "group": "community-connectors-southend",
+   "why": "Community Connectors Southend has a review pending, so nothing is posted; a Lazydays festival line-up is not a community help story."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "wickford-chit-chat-adverts-0922",
+   "why": "Wickford Chit Chat has a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "colchester-crimewatch-the-blocked-group-8472",
+   "why": "Colchester Crimewatch is for police stories only; a Seax thank-you note is not police news."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "southend-notice-board",
+   "why": "Southend-on-Sea Notice Board has a pending post (Southend United Fossetts), so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "essex-breaking-news-9464",
+   "why": "Essex breaking news has the first Seax post held for admin approval, so it is skipped until that clears."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "essex-4539",
+   "why": "Essex group is for the Southend area only and has a review pending; a recycling analysis is not a Southend story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "spotted-in-southend-0220",
+   "why": "Spotted in Southend is photo-led for Southend; a thank-you note has no strong picture of something people would see in the town."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "new-leigh-on-sea-residents",
+   "why": "New Leigh on Sea Residents group has a Seax post in Pending with a Participation review, so it is skipped until that clears."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "essex-uk-community-2437",
+   "why": "Essex UK Community has no written rules shown and nineteen Seax posts in four days; the group is county-wide and not a clear topic fit for a Basildon flood story without rules to check."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "coggeshall-essex-ssex",
+   "why": "Coggeshall, Essex has a rule that business posts are Mon and Thu only, and the recycling analysis is not a Coggeshall story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "chelmsford-community-uk-3332",
+   "why": "Chelmsford Community (UK) business posts are Wednesdays only, and this is a non-urgent thank-you note, so it is held for Wednesday."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "leigh-on-sea-506",
+   "why": "Leigh-on-Sea (506) is for Leigh stories and a Basildon crash is not a Leigh story."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "essex-kids",
+   "why": "Essex Kids is for family, school and child-safety stories only; a burst water main does not fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "chigwell-row-chigwell-abridge",
+   "why": "Chigwell Row/Chigwell/Abridge has a pending post and review pending, so it is skipped until they clear."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "halstead-community-and-street-watch-8834",
+   "why": "Halstead Community and Street Watch allows one post per 24 hours per business and one Seax post already went in; a thank-you note is not a clear community fit."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "wickford-and-basildon-update-8797",
+   "why": "Wickford & Basildon Updates has a pending post, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "good-news-essex-3171",
+   "why": "Good News Essex is for good-news stories only; a burst water main is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "your-southend-3912",
+   "why": "Your Southend has a pending Seax post, so it is skipped until it clears; a recycling analysis is not a Southend story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "south-ockendon-news-8206",
+   "why": "South Ockendon News has a Seax post pending participant review, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "community-connectors-southend",
+   "why": "Community Connectors Southend has a review pending, so nothing is posted; a Basildon crash is not a Southend community story."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "good-news-essex-inyourarea",
+   "why": "Good News Essex! is for good-news stories only; a burst water main is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "westcliff-on-sea-1764",
+   "why": "Westcliff-on-Sea has a Seax post pending admin approval since about 9 Dec, so it is skipped until it clears."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "wickford-chit-chat-adverts-0922",
+   "why": "Wickford Chit Chat has a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "our-southend-caps-1628",
+   "why": "OUR SOUTHEND (287) has twenty-one Seax posts recently and the Basildon crash is not a Southend story."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "essex-locals-connected",
+   "why": "Essex Locals Connected is county-wide and busy, but a burst water main is a Basildon story and the group has eighteen Seax posts recently."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "burnham-on-crouch-community-uncensored",
+   "why": "Burnham-on-Crouch Community Group UNCENSORED allows a post only every few days when busy; a recycling analysis is not a clear Burnham story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "halstead-things-going-on",
+   "why": "Halstead Things going on has a join approval and three recent Seax posts; the thank-you note is not a Halstead story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "basildon-news-2648",
+   "why": "BASILDON NEWS has a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "now-thats-what-i-call-essex-community-4182",
+   "why": "Now that's what I call an Essex community group is for Chelmsford, Maldon and Essex; a Basildon flood is outside its focus and the group has fifteen recent Seax posts."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "colchester-community-page-3794",
+   "why": "Colchester community page shows two Seax posts pending admin approval, so it is skipped until they clear."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "essex-4539",
+   "why": "Essex group is for the Southend area only and has a review pending; a thank-you note is not a Southend story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "essex-is-united-community",
+   "why": "The Essex Is United Community has a Seax post pending since 9 Dec, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "group": "our-essex-8000",
+   "why": "OUR ESSEX is county-wide and busy with Seax posts, but a Basildon flood without rules to check is not a clear fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "chelmsford-gossip-5115",
+   "why": "Chelmsford Gossip has Seax posts pending admin approval, so it is skipped until they clear."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "whats-on-in-braintree-8711",
+   "why": "What's on in Braintree has two Seax posts pending and the thank-you note is not a Braintree event or news story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "things-to-do-in-essex",
+   "why": "Things to do in Essex is for events and What's On only; a Basildon crash is not an event."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "thurrock-essex-2344",
+   "why": "Thurrock - Essex has two Seax posts recently and a recycling analysis is a county-wide story; the group is a fit but the owner rule is standard, so it is held."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "we-love-southendonsea-nsea",
+   "why": "We Love Southend-on-Sea allows one Seax post per day and already had five; the thank-you note is not a Southend story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "essex-uk-history",
+   "why": "Essex UK History takes history features only; a Basildon crash is not history."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "greenstead-community-news-and-views-3310",
+   "why": "Greenstead Community News takes Greenstead news only; a county-wide recycling analysis is not a Greenstead story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "coggeshall-essex-ssex",
+   "why": "Coggeshall, Essex business posts are Thursdays only and the thank-you note is not a Coggeshall story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "young-essex-mums",
+   "why": "Young Essex mums suits family and school stories only; a Basildon crash does not fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "spotted-in-colchester-7014",
+   "why": "Spotted in Colchester has six Seax posts recently and a recycling analysis is not a Colchester photo story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "colchester-community-group-uk-11k-4215",
+   "why": "Colchester Community Group has no written rule against the thank-you note, but the owner has a fresh join and a Seax post went in recently; the note is not a Colchester story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "essex-parents",
+   "why": "Essex Parents is for family and parenting content; a Basildon crash does not fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "community-crimewatch-colchester",
+   "why": "Community Crimewatch Colchester takes crime and policing stories only; a Basildon crash is not a Colchester crime story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "canvey-island-friendly-page-2762",
+   "why": "Canvey Island Friendly Page has a Christmas guide held for admin approval; the thank-you note is not a Canvey or Castle Point story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "essex-breaking-news-9464",
+   "why": "Essex breaking news has the first Seax post held for admin approval, so it is skipped until that clears."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "the-hutton-brentwood-discuss-7770",
+   "why": "The Hutton Brentwood group allows one local news post a week and a Basildon crash is not a Hutton story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "burnham-chit-chat-7597",
+   "why": "Burnham Chit Chat has nine Seax posts recently and the thank-you note is not a Burnham story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "essex-uk-community-2437",
+   "why": "Essex UK Community has no written rules shown and nineteen Seax posts in four days; a Basildon crash is not a clear county-wide fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "shenfield-hutton-discussion-page",
+   "why": "Shenfield & Hutton Discussion Page allows one post a week and a post already went in on 23 Dec; the recycling analysis is not a Shenfield or Hutton story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "chigwell-row-chigwell-abridge",
+   "why": "Chigwell Row/Chigwell/Abridge has a pending post and review pending, so it is skipped until they clear."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "essex-kids",
+   "why": "Essex Kids is for family, school and child-safety stories only; a Basildon crash does not fit."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "wickford-chat-group-9041",
+   "why": "Wickford Chat group allows two adverts a week and a Seax post already went in; a recycling analysis is not a Wickford story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "your-southend-3912",
+   "why": "Your Southend has a pending Seax post, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "good-news-essex-3171",
+   "why": "Good News Essex is for good-news stories only; a Basildon crash is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "chelmsford-community-group-e-8655",
+   "why": "Chelmsford Community Group Essex shows two Seax posts pending admin approval, so it is skipped."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "westcliff-on-sea-1764",
+   "why": "Westcliff-on-Sea has a Seax post pending admin approval since about 9 Dec, so it is skipped until it clears."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "good-news-essex-inyourarea",
+   "why": "Good News Essex! is for good-news stories only; a Basildon crash is not good news, and a Seax post is pending."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "spotted-in-clacton-surrounding-9830",
+   "why": "Spotted in Clacton has a Seax post pending admin approval, so it is skipped until it clears."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "spotted-st-osyth",
+   "why": "Spotted: St. Osyth was approved on 23 Dec and the first Seax post went live; a thank-you note with no St Osyth or Tendring story is not a fit, and the group has fifteen recent posts."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "essex-locals-connected",
+   "why": "Essex Locals Connected is county-wide and busy, but a Basildon crash is a local Basildon story and the group has eighteen Seax posts recently."
+  },
+  {
+   "story": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "group": "chelmsford-and-maldon-community-9666",
+   "why": "The Chelmsford and Maldon Community Group is quiet and a recycling analysis is not a clear Chelmsford or Maldon community story."
+  },
+  {
+   "story": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
+   "group": "burnham-on-crouch-community-uncensored",
+   "why": "Burnham-on-Crouch Community Group UNCENSORED allows a post only every few days when busy; the thank-you note is not a Burnham story."
+  },
+  {
+   "story": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "group": "now-thats-what-i-call-essex-community-4182",
+   "why": "Now that's what I call an Essex community group covers Chelmsford, Maldon and Essex; a Basildon crash is outside its focus and it has fifteen recent Seax posts."
+  }
+ ]
+}
