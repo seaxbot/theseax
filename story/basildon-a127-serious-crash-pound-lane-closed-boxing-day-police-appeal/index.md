@@ -2,7 +2,7 @@
 
 **The Southend-bound side is closed near Pound Lane. Police want dashcam footage and sightings of a damaged car.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 10:14. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 10:16. Section: News. Topic: Police.
 
 ## Key points
 
@@ -15,8 +15,6 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bas
 Part of the A127 near Basildon is closed after a serious crash at about 4am on Boxing Day.
 
 Essex Police said it happened on the Southend-bound side, close to Pound Lane. At about 7am the force said the road was shut and likely to stay that way for some time.
-
-The closure runs from the A132 junction for Basildon to the A1245 at the Fairglen Interchange, the BBC reported.
 
 Police have not said whether anyone was hurt. They say they will give updates on the road and the investigation when they can.
 
@@ -35,7 +33,8 @@ About 10,000 people are expected at Roots Hall in Southend for a 3pm kick-off, a
 ## Sources
 
 - [Essex Police](https://www.facebook.com/EPBasildon)
-- [BBC News: Police appeal after serious crash closes A-road](https://www.bbc.co.uk/news/articles/ckyvv38dy98do)
+- [Essex Police: report information online](https://esxpol.uk/arRVz)
+- [Essex Police: news](https://www.essex.police.uk/news/essex/news/)
 
 ---
 Story page: https://theseax.com/story/basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal/
