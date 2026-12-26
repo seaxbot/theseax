@@ -3345,6 +3345,10 @@
   "none": "roads called Dunmow Road far apart near Dunmow: not sure which",
   "sig": "[[\"Dunmow Road\"], \"Dunmow\", null]"
  },
+ "tendring-1-5m-derelict-buildings-fund-only-essex-council-clacton-harwich": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "tendring-55-recycling-banks-removed-december-january": {
   "none": "no road named",
   "sig": "[[], \"Clacton-on-Sea\", null]"
