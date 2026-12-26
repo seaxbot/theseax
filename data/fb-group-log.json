@@ -12824,6 +12824,15 @@
    "result": "pending",
    "batch": "1226-1211-derbies-gosfield",
    "note": "12:02 run 26 Dec; single; Braintree Town at Chelmsford City 3pm, more than 2,100 tickets, 270 to Braintree fans; story picture; submitted for admin approval"
+  },
+  {
+   "g": "thurrock-essex-traffic-watch",
+   "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "t": 1798287096880,
+   "h": "A127 shut near Basildon after serious crash, police appeal",
+   "result": "live",
+   "batch": "1226-1212-a127-traffic",
+   "note": "12:02 run 26 Dec; single; traffic wording (police closed it after crash about 4am, said at 7am likely shut for some time; check before you travel; dashcam); my_pending_content had none; map preview"
   }
  ],
  "joins": [
