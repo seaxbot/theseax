@@ -11,6 +11,9 @@ The hourly newsroom cannot read facebook.com (cloud tools are refused there) and
 
 Never use em dashes. Every rule in ops/newsroom.md applies (editorial rules, 3b crime and court legal safety, 3d social media, the writing standard, the 3a vii HEADLINES rule, item format, district balance). Where this file differs, this file wins for Essex Police Facebook posts only. Every line of copy (headline, summary, body, points, captions) also follows ops/newsroom.md 3a viii (PLAIN ENGLISH): one idea per sentence, short sentences that make sense on one read, everyday words, active voice, no officialese.
 
+## OWNER WATCH (Sat 26 Dec 2026, until 12:00 Mon 28 Dec)
+On every run, also read https://www.facebook.com/EPSouthend (whatever today's group is) for a post about a car on its side in Treelawn Gardens, Leigh-on-Sea. If police post about it, write it up and follow the OWNER STORY WATCH note at the top of ops/newsroom.md (a reserve picture is already set up; do not add another).
+
 ## 1. Read the page
 - Open a NEW Chrome tab (tabs_context_mcp, then tabs_create_mcp) at https://www.facebook.com/EssexPoliceUK . If Chrome or the extension cannot be reached, or the page shows a login wall, end the run and report it in the summary (no retries beyond one).
 - Load posts by scrolling with javascript_tool (window.scrollBy in a loop with pauses), clicking every "See more" button, then reading post text from elements matching [data-ad-rendering-role="story_message"], [data-ad-preview="message"], [data-ad-comet-preview="message"]. Return results in small chunks (the tool truncates long output; never return URLs with query strings, they are blocked).
