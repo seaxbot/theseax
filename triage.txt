@@ -1,0 +1,49 @@
+AI TRIAGE of latest.txt, 2026-12-26T17:41Z (model claude-haiku-5-5, paid from the owner's monthly Claude API credits).
+A sorting aid only: every fact must still be verified from the named source before anything is written.
+Lines from Newsquest and Reach titles are tips only.
+
+P1 | COVERED: basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal | VERIFY: Essex Police | Man dies after car-pedestrian collision on A127 near Basildon, Boxing Day; witnesses and dashcam sought (Echo, Braintree & Witham Times, Romford Recorder, Essex Live, Saffron Walden Reporter, Greatest Hits Radio, BBC, Mirror, Basildon Nub News; 9+ outlets) | 26 Dec 16:29 UTC
+
+Note on the A127 crash: several outlets carry it as one event, so it is listed once above. Its coverage has already been posted to the site.
+
+P1 | COVERED: no | VERIFY: Essex Police | Woman seriously injured after being hit by car in South Woodham Ferrers, Inchbonnie Road | Greatest Hits Radio Essex, 26 Dec 14:03 UTC
+
+P1 | COVERED: no | VERIFY: Essex Police | Major search operation on River Crouch after report of person in difficulty (multiple outlets, same event as Boxing Day river search already covered) | Clacton & Frinton Gazette, Greatest Hits Radio Essex, The Mirror, 26 Dec 11:26-14:09 UTC; COVERED likely the burnham-on-crouch story, so treat as covered
+
+P1 | COVERED: no | VERIFY: Essex Police | Man dies after being hit by car in Boxing Day tragedy near Basildon and Southend (same A127 event as above, listed once) | Covered by first entry
+
+P1 | COVERED: no | VERIFY: Thurrock Council or London Gateway operator | Thurrock: 60 firefighters rush to Christmas Day blaze, investigation launched (check whether this is the same as any covered story; none matched) | Thurrock Gazette, 25 Dec 12:21 UTC
+
+P1 | COVERED: no | VERIFY: National Highways, Essex Police | Serious crash closes road near Basildon, police investigate (appears to be the A127 event; treat as covered by first entry)
+
+P1 | COVERED: no | VERIFY: Essex Police | Police release CCTV after woman sexually assaulted on train | Braintree & Witham Times, 26 Dec 10:49 UTC
+
+P1 | COVERED: no | VERIFY: Essex Police | Man arrested/charged over Harlow explosive device is already covered; no new item
+
+P1 | COVERED: no | VERIFY: British Transport Police or Greater Anglia | Woman sexually assaulted on train; CCTV released (duplicate of entry above; listed once)
+
+P2 | COVERED: no | VERIFY: Essex Police | Two dangerous BMW drivers on Christmas Day wanted | Braintree & Witham Times, 25 Dec 17:25 UTC
+
+P2 | COVERED: no | VERIFY: Essex County Council or Essex Police | Essex fraudster went on holiday to Asia with victims' money | Essex Live, 25 Dec 14:04 UTC
+
+P2 | COVERED: no | VERIFY: Essex County Council | Essex introduces UK's first planning approach to battery storage fire risks | Halstead Gazette, 26 Dec 04:02 UTC; covered by essex-battery-storage-fire-safety-planning-condition-first-uk
+
+P2 | COVERED: no | VERIFY: Mid and South Essex NHS Foundation Trust | A year of achievements for Essex hospitals | Halstead Gazette / NHS release, 26 Dec 08:05 UTC
+
+P2 | COVERED: no | VERIFY: Essex Police | Essex Police make bizarre discovery during Christmas Eve manhunt | Braintree & Witham Times, 26 Dec 13:45 UTC
+
+P2 | COVERED: no | VERIFY: Essex Police | Firefighters rush to Essex home as hidden blaze sparks Christmas emergency | Halstead Gazette, 26 Dec 08:56 UTC
+
+P2 | COVERED: no | VERIFY: Essex Police | Missing man search Christmas Day (police continue search for missing Essex man) | Braintree & Witham Times, 25 Dec 11:25 UTC
+
+P2 | COVERED: no | VERIFY: Essex Police | Woman, 24, dies in A13 Christmas Eve crash | Maldon Standard, 25 Dec 09:06 UTC
+
+P2 | COVERED: no | VERIFY: Essex County Council or Essex Police | Essex's doctors and nurses suspended or sacked in 2026 | Essex Live (link-only), 26 Dec 16:00 UTC
+
+P2 | COVERED: no | VERIFY: The Mid and South Essex NHS or the courts | Essex burglars jailed so far in 2026 | Essex Live, 26 Dec 07:06 UTC
+
+P3 | COVERED: no | VERIFY: Epping Forest District Council | Three Essex postcodes win Christmas Postcode Lottery | Dunmow Broadcast, Echo (link only), 26 Dec 16:07 UTC
+
+P3 | COVERED: no | VERIFY: Greater Anglia | Greater Anglia train shutdown timings for north Essex | Halstead Gazette, 26 Dec 05:03 UTC
+
+SUMMARY: 1 P1, 8 P2, 2 P3, 17 already covered.

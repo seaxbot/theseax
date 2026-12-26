@@ -1,0 +1,92 @@
+{
+ "place": "Chelmsford",
+ "source": "Open-Meteo",
+ "url": "https://open-meteo.com/",
+ "updatedAt": "2026-12-26T17:41:34Z",
+ "now": {
+  "temp": 8,
+  "feels": 4,
+  "desc": "Drizzle",
+  "icon": "rain",
+  "wind": "Gusts to 27mph from the west",
+  "rain": "92%"
+ },
+ "days": [
+  {
+   "date": "2026-12-26",
+   "hi": 13,
+   "lo": 6,
+   "desc": "Light rain",
+   "icon": "rain",
+   "rain": 100,
+   "gust": 38,
+   "wind": 20
+  },
+  {
+   "date": "2026-12-27",
+   "hi": 11,
+   "lo": 4,
+   "desc": "Overcast",
+   "icon": "cloud",
+   "rain": 6,
+   "gust": 27,
+   "wind": 14
+  },
+  {
+   "date": "2026-12-28",
+   "hi": 10,
+   "lo": 7,
+   "desc": "Overcast",
+   "icon": "cloud",
+   "rain": 2,
+   "gust": 28,
+   "wind": 14
+  },
+  {
+   "date": "2026-12-29",
+   "hi": 9,
+   "lo": 6,
+   "desc": "Overcast",
+   "icon": "cloud",
+   "rain": 42,
+   "gust": 25,
+   "wind": 14
+  },
+  {
+   "date": "2026-12-30",
+   "hi": 10,
+   "lo": 4,
+   "desc": "Rain",
+   "icon": "rain",
+   "rain": 65,
+   "gust": 32,
+   "wind": 18
+  },
+  {
+   "date": "2026-12-31",
+   "hi": 7,
+   "lo": 2,
+   "desc": "Drizzle",
+   "icon": "rain",
+   "rain": 6,
+   "gust": 26,
+   "wind": 14
+  },
+  {
+   "date": "2027-01-01",
+   "hi": 6,
+   "lo": 2,
+   "desc": "Overcast",
+   "icon": "cloud",
+   "rain": 18,
+   "gust": 24,
+   "wind": 13
+  }
+ ],
+ "tonight": {
+  "lo": 4,
+  "desc": "Clear",
+  "icon": "sun",
+  "until": "2026-12-27T08:00"
+ }
+}
