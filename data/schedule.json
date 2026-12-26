@@ -29,8 +29,8 @@
    "id": "morning-lead-daily",
    "daily": "05:56",
    "cmd": "python3 tools/morninglead.py",
-   "done": "2026-12-25T06:01:15Z",
-   "result": "headline or summary: \"More than 1,000 patients a year expected\"\nbuild: 926 story pages from this edition, 1647 in archive, 14 briefings, 18 files changed\nPUSHED 026a761 (attempt 1, remote was 4be2992)"
+   "done": "2026-12-26T06:01:19Z",
+   "result": "fresh lead already set this morning"
   },
   {
    "id": "police-appeals-2026-12-19",
