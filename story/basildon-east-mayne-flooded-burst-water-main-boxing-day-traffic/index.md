@@ -2,7 +2,7 @@
 
 **The road near Sainsbury's and the A127 is flooded. Pictures show a car stuck in the water.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 10:10 (UK time). Updated: Saturday 26 December 2026, 14:37. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 10:10 (UK time). Updated: Saturday 26 December 2026, 15:51. Section: News. Topic: Transport.
 
 ## Key points
 
@@ -18,7 +18,9 @@ Pictures posted in a local Facebook group shortly after 9am show brown water acr
 
 The person who posted them said both directions were affected. Another resident said it was the stretch by Sainsbury's, near the junction with the A127.
 
-The cause has not been officially confirmed. When The Seax checked shortly after 10am, Essex & Suffolk Water's website listed no leaks or supply problems for East Mayne.
+The cause has not been officially confirmed. Essex & Suffolk Water's website listed no leaks or supply problems for East Mayne when The Seax checked at about 10am, and again just before 4pm.
+
+We have not found an official statement on whether East Mayne is open again. Check before you travel.
 
 ## Avoid the area if you can
 
