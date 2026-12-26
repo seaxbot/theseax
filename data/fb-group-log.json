@@ -12662,6 +12662,15 @@
    "result": "unconfirmed",
    "batch": "1226-1121-tendring-b",
    "note": "11:02 run 26 Dec; started in Spotted in Frinton, 3 added groups; hook: £1.5m coming to Tendring to revive long-empty buildings, shops to old cinemas and churches, only Essex council of 60, locals should get a say; ?ref=fbg-x-tendring; story picture"
+  },
+  {
+   "g": "colchester-community-notice-board",
+   "s": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "t": 1798284240000,
+   "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
+   "result": "pending",
+   "batch": "1226-1124-recycling-single",
+   "note": "11:02 run 26 Dec; single; pending Christmas page post cleared 11:0x, my_pending_content empty; hook: Colchester recycles bigger share than 10 years ago, least non-recycled rubbish per home of any Essex district, recorded fly-tips more than doubled; exclusive comparison; ?ref=fbg-colchester-community-notice-board; story picture (bin crew); submitted for admin approval"
   }
  ],
  "joins": [
