@@ -1,32 +1,32 @@
-# M11 near Stansted: crash closes a lane each way and causes long queues
+# M11 near Stansted: lane still shut each way as barrier crews arrive
 
-**Several vehicles were involved and the central barrier is damaged. Allow extra time if you are heading to or from the airport.**
+**Delays have eased to about 30 minutes. A crash involving several vehicles earlier this evening damaged the central barrier.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Stansted, Essex, England. Published: Saturday 26 December 2026, 19:54 (UK time). Updated: Saturday 26 December 2026, 21:02. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Stansted, Essex, England. Published: Saturday 26 December 2026, 19:54 (UK time). Updated: Saturday 26 December 2026, 21:23. Section: News. Topic: Transport.
 
 ## Key points
 
 - The closures are between junctions 8 and 9
-- Queues have built up in both directions
+- Repair crews are at the scene of the damaged barrier
 - National Highways has not said whether anyone is hurt
 
 ## The story
 
-Drivers face long queues on the M11 in Essex tonight, Saturday 26 December, after a crash involving several vehicles.
+One lane is still closed in each direction on the M11 in Essex tonight, Saturday 26 December, after a crash involving several vehicles.
 
-One of the two lanes is closed in each direction between junction 8, for Stansted Airport, and junction 9, near Saffron Walden. National Highways said the crash damaged the barrier in the middle of the motorway.
+The closures are between junction 8, for Stansted Airport, and junction 9, near Saffron Walden. The crash damaged the barrier in the middle of the motorway, and National Highways says barrier crews are now at the scene.
 
 ## How bad are the delays?
 
-National Highways first reported the crash at 6.17pm. At that point there were delays of 60 minutes and four miles of queues.
+In an update at about 9.20pm, National Highways said there were delays of 30 minutes in the area. It asked drivers to plan ahead.
 
-By 7.24pm that had eased to 40 minutes and three miles. One lane was still shut each way. National Highways had not posted a newer update when The Seax checked at 9pm, so conditions may have changed since.
+That is down from 60 minutes and four miles of queues when the crash was first reported at 6.17pm. By 7.24pm it was 40 minutes and three miles.
 
-A National Highways traffic camera picture from 7.53pm shows a long line of cars and lorries still queuing on one side of the motorway.
+A National Highways traffic camera picture from 7.53pm shows a long line of cars and lorries queuing on one side of the motorway.
 
-A live traffic map sent to The Seax places the crash near Wendens Ambo, west of Saffron Walden. It shows northbound traffic queuing from around Quendon. Southbound queues stretch back past Littlebury.
+A live traffic map sent to The Seax just before 8pm placed the crash near Wendens Ambo, west of Saffron Walden. At that point, northbound traffic was queuing from around Quendon and southbound queues stretched back past Littlebury.
 
-National Highways has not said how many vehicles were involved, whether anyone was hurt or when the lanes will reopen. Essex Police and the fire service had not posted anything about the crash by 9pm.
+National Highways has not said how many vehicles were involved, whether anyone was hurt or when the lanes will reopen.
 
 ## Going to or from Stansted Airport?
 
