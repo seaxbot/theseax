@@ -20,7 +20,7 @@ It was a harder day for Colchester United and Billericay Town. Both lost away fr
 
 ## Southend United 2-1 Hornchurch
 
-The crowd at Roots Hall was 10,532, including 461 away fans. That beats the 9,985 who saw Southend play Boreham Wood in November. It also means the club reached its [target of 10,000 home fans](https://theseax.com/story/essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree/).
+The crowd at Roots Hall was 10,532, including 461 away fans. That beats the 9,985 who saw Southend play Boreham Wood in November. It also means the club reached its target of 10,000 home fans.
 
 Lewys Twamley put Southend ahead after 16 minutes. He scored the rebound after a team-mate's shot was saved. The club said it was its 100th goal of 2026.
 

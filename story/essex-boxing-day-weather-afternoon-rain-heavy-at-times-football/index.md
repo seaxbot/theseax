@@ -16,7 +16,7 @@ Boxing Day in Essex should be cloudy and breezy, with rain arriving during the a
 
 The forecast for the East of England was updated at 4pm on Christmas Day. It gives a top temperature of 13C on Saturday 26 December, with clear spells overnight.
 
-The rain matters for thousands of football fans. Southend United and Chelmsford City both kick off at 3pm, and we have [a full guide to the Essex derbies](https://theseax.com/story/essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree/).
+The rain matters for thousands of football fans. Southend United and Chelmsford City both kicked off at 3pm, and [the results are here](https://theseax.com/story/southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026/).
 
 ## Strong winds
 
