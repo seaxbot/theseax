@@ -12959,6 +12959,24 @@
    "result": "live",
    "batch": "1226-14xx-lazydays-events",
    "note": "14:02 run 26 Dec; single; newly vetted Southend Events (1.4k, SS-postcode events only, max two event posts a week); live at once (my_posted_content); a Seax post on the November Lazydays line-up story was already there (unlogged); hook: Joel Corry and Example join, Priory Park 23 to 25 July 2027, headliners; ?ref=fbg-southend-events; story picture (Joel Corry)"
+  },
+  {
+   "g": "whats-on-where-to-go-essex-2286",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798294614866,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "live",
+   "batch": "1226-14xx-lazydays-essex-events",
+   "note": "14:02 run 26 Dec; crosspost started in What's on Where to go in Essex, Things to do in Essex added; both newly vetted events groups; hook: Lazydays back at Priory Park 23 to 25 July 2027, Joel Corry and Example added, headliners; ?ref=fbg-x-essex; story picture (Joel Corry); my_posted_content"
+  },
+  {
+   "g": "things-to-do-in-essex",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798294614866,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "pending",
+   "batch": "1226-14xx-lazydays-essex-events",
+   "note": "14:02 run 26 Dec; crosspost started in What's on Where to go in Essex, Things to do in Essex added; both newly vetted events groups; hook: Lazydays back at Priory Park 23 to 25 July 2027, Joel Corry and Example added, headliners; ?ref=fbg-x-essex; story picture (Joel Corry); my_pending_content shows 1 (admin approval)"
   }
  ],
  "joins": [

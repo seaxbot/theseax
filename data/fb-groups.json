@@ -8952,6 +8952,36 @@
    "status": "off",
    "perWeek": 0,
    "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Group by History Recommends. Rule 7: no self promotion of any kind, including links to websites: OFF."
+  },
+  {
+   "id": "thingstodoessex",
+   "key": "things-to-do-in-essex",
+   "name": "Things to do in Essex",
+   "members": 6875,
+   "postsMonth": 5,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Group by Your Southend (not Essex Live), quiet. About: things to do, days out and special events in Essex. Events and What's On stories only."
+  },
+  {
+   "id": "393843214022286",
+   "key": "whats-on-where-to-go-essex-2286",
+   "name": "What's on Where to go in Essex",
+   "members": 3409,
+   "postsMonth": 482,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Admin Lucy, busy. About: post any events in Essex; no selling ads or anything else (repeat non-event posters removed). Event stories only."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
