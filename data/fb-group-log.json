@@ -12716,6 +12716,15 @@
    "result": "unconfirmed",
    "batch": "1226-1132-recycling-thurrock",
    "note": "11:02 run 26 Dec; both groups' my_pending_content empty at 11:31; started in Little Thurrock News, 1 added group; hook: Thurrock 34.5%, second from bottom in Essex, biggest rise on the year before, up 4.5 points; exclusive 10-year look; ?ref=fbg-x-thurrock; story picture; Little Thurrock submitted for admin approval"
+  },
+  {
+   "g": "frinton-connect-0016",
+   "s": "tendring-1-5m-derelict-buildings-fund-only-essex-council-clacton-harwich",
+   "t": 1798284900000,
+   "h": "Tendring to get £1.5m to bring derelict buildings back to life",
+   "result": "pending",
+   "batch": "1226-1135-tendring-single",
+   "note": "11:02 run 26 Dec; single; my_pending_content empty at 11:32; neutral wording (group bars negativity and politics): Tendring getting £1.5m from a national fund for empty, run-down buildings, only Essex council, residents should get a say; ?ref=fbg-frinton-connect-0016; story picture; submitted for admin approval"
   }
  ],
  "joins": [
