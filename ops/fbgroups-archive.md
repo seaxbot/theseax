@@ -1069,3 +1069,15 @@ LIVE-CHECKED 21:09, STILL PENDING: Essex Is United (2), Maldon Essex Local, OFFI
 NO NEW STORIES since the 18:36 edition. Still held for Boxing Day: m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day (legal check and still current first) and essex-recycling-rates-fly-tipping-council-areas-analysis-2026.
 COUNTS at 21:10: thank-you post 62 groups (59 live, 2 pending); Boxing Day weather 25 groups (23 live, 2 pending). Groups today: 68 of 250 (no target on Christmas Day); members reached 436,395.
 NEXT (22:02): Christmas Day rules at the top. Post only where a group clears and its rules allow. No court, crime, deaths, crashes, political rows or Kelly. From 22:02 at most 4 joins a run, 2 minutes apart.
+
+# GROUPS DESK NOTE (25 Dec 22:10, 22:02 run, Christmas Day): 2 POST CLICKS, 7 GROUP POSTS, ALL LIVE, NO RATE LIMIT.
+NO LIMIT SEEN: both Post clicks went through (22:05 and 22:08 UK, 3 minutes apart; composer "The Seax"; crossposts of 5 and 2 groups). No block, freeze, restriction, security check or login screen.
+APPROVALS: Maldon, Burnham, Chelmsford & Surrounding Areas approved the 19:04 weather post (logged live). Our Southend approved tonight's crosspost within a minute.
+POSTS (Boxing Day weather, ?ref=fbg-x-essex / fbg-x-maldon, Essex map card): batch 1225-2205-weather-h from MALDON (53k) to Our Southend, Your East Tilbury, Spotted in Jaywick, Braintree Hub - Community Group, all LIVE; batch 1225-2208-weather-i from Burnham Chit Chat to Burnham-on-Crouch Community Group UNCENSORED, both LIVE.
+LIVE-CHECKED 22:07, STILL PENDING: Thurrock- Essex (2), South Ockendon News (1 + review), Westcliff-on-Sea (1 + review), Join if your from East Tilbury, Tilbury, Chadwell and Grays (1 + review).
+NOTIFICATIONS: joins declined by Stanford Le Hope & Corringham and Witham Community. Newly admitted (still to vet, status unchanged): Coggeshall, Essex; Tiptree Community Group; Manningtree Community (was HOLD); Stansted; Basildon, Essex, UK; coggeshall going on's; Essex Walks; Spotted in Southend; FORD GROUP UK (never).
+NO JOINS this run: the groups desk scheduled task only covers posting; joins are left to the owner's own session.
+NO NEW STORIES since the 18:36 edition. Still held for Boxing Day: m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day (legal check and still current first) and essex-recycling-rates-fly-tipping-council-areas-analysis-2026.
+COUNTS at 22:10: thank-you post 62 groups (59 live, 2 pending); Boxing Day weather 32 groups (31 live, 1 pending). Groups today: 69 of 250 (no target on Christmas Day); members reached 457,768.
+NEXT (23:02): last Christmas Day run. Post only where a group clears and its rules allow. From midnight it is Boxing Day: never "tomorrow" on the weather story after 00:00.
+
