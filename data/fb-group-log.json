@@ -12833,6 +12833,42 @@
    "result": "live",
    "batch": "1226-1212-a127-traffic",
    "note": "12:02 run 26 Dec; single; traffic wording (police closed it after crash about 4am, said at 7am likely shut for some time; check before you travel; dashcam); my_pending_content had none; map preview"
+  },
+  {
+   "g": "events-in-essex-6969",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798287192018,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "live",
+   "batch": "1226-1214-lazydays-events",
+   "note": "12:02 run 26 Dec; crosspost from Events in Essex to county events groups (festival line-up fits events-only rules); Joel Corry and Example join Dizzee Rascal, Kaiser Chiefs, Olly Murs, Priory Park 23 to 25 July 2027; ?ref=fbg-x-essex-events; Joel Corry picture"
+  },
+  {
+   "g": "essex-events-and-days-out-1104",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798287192018,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "live",
+   "batch": "1226-1214-lazydays-events",
+   "note": "12:02 run 26 Dec; crosspost from Events in Essex to county events groups (festival line-up fits events-only rules); Joel Corry and Example join Dizzee Rascal, Kaiser Chiefs, Olly Murs, Priory Park 23 to 25 July 2027; ?ref=fbg-x-essex-events; Joel Corry picture"
+  },
+  {
+   "g": "whats-on-in-essex-ssex",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798287192018,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "live",
+   "batch": "1226-1214-lazydays-events",
+   "note": "12:02 run 26 Dec; crosspost from Events in Essex to county events groups (festival line-up fits events-only rules); Joel Corry and Example join Dizzee Rascal, Kaiser Chiefs, Olly Murs, Priory Park 23 to 25 July 2027; ?ref=fbg-x-essex-events; Joel Corry picture"
+  },
+  {
+   "g": "essex-fetes-fairs-and-festiv-0178",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798287192018,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "live",
+   "batch": "1226-1214-lazydays-events",
+   "note": "12:02 run 26 Dec; crosspost from Events in Essex to county events groups (festival line-up fits events-only rules); Joel Corry and Example join Dizzee Rascal, Kaiser Chiefs, Olly Murs, Priory Park 23 to 25 July 2027; ?ref=fbg-x-essex-events; Joel Corry picture"
   }
  ],
  "joins": [
