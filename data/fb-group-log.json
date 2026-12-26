@@ -13201,6 +13201,42 @@
    "result": "pending",
    "batch": "1226-0835-writtle-c",
    "note": "single, 08:02 run 26 Dec; submitted to admins"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798275900000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1226-0905-derbies-c",
+   "note": "Boxing Day 09:02 run; crosspost from Silver End News & Events; hook: both 3pm derbies, about 10,000 at Roots Hall, Chelmsford City 2,100+ tickets v Braintree, no c2c trains; ?ref=fbg-x-essex; football picture"
+  },
+  {
+   "g": "chelmsford-maldon-wickford-localsconnect-0934",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798275900000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1226-0905-derbies-c",
+   "note": "Boxing Day 09:02 run; crosspost from Silver End News & Events; hook: both 3pm derbies, about 10,000 at Roots Hall, Chelmsford City 2,100+ tickets v Braintree, no c2c trains; ?ref=fbg-x-essex; football picture"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798275900000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "live",
+   "batch": "1226-0905-derbies-c",
+   "note": "Boxing Day 09:02 run; crosspost from Silver End News & Events; hook: both 3pm derbies, about 10,000 at Roots Hall, Chelmsford City 2,100+ tickets v Braintree, no c2c trains; ?ref=fbg-x-essex; football picture"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree",
+   "t": 1798275900000,
+   "h": "Southend: 10,000 expected at Roots Hall as Essex derbies top Boxing Day football",
+   "result": "unconfirmed",
+   "batch": "1226-0905-derbies-c",
+   "note": "Boxing Day 09:02 run; crosspost from Silver End News & Events; hook: both 3pm derbies, about 10,000 at Roots Hall, Chelmsford City 2,100+ tickets v Braintree, no c2c trains; ?ref=fbg-x-essex; football picture"
   }
  ],
  "joins": [
