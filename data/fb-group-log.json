@@ -13192,6 +13192,15 @@
    "result": "live",
    "batch": "1226-0832-writtle-b",
    "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798274100000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "pending",
+   "batch": "1226-0835-writtle-c",
+   "note": "single, 08:02 run 26 Dec; submitted to admins"
   }
  ],
  "joins": [
