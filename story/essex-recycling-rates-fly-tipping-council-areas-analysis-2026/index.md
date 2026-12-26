@@ -2,7 +2,7 @@
 
 **As the wrapping paper piles up, Essex recycles less than half its household waste. Our map shows how your council compares.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 25 December 2026, 10:23 (UK time). Section: News. Topic: Environment.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 25 December 2026, 10:23 (UK time). Updated: Saturday 26 December 2026, 05:31. Section: News. Topic: Environment.
 
 ## Key points
 
@@ -33,7 +33,7 @@ Choose your area below to see how it has changed each year.
 
 ## Brentwood at the bottom
 
-Brentwood Borough Council's rounds recycled 33.8%, the smallest share in Essex. It was 48.6% in 2014/15, and it has fallen in nine of the ten years since.
+Brentwood Borough Council's rounds recycled 33.8%, the smallest share in Essex. It was 48.6% in 2014/15, and it has fallen in nine of the ten years since. The council's own reports round the latest figure to 35%.
 
 The council has said so itself. [Its website](https://www.brentwood.gov.uk/bin-pilot) says Brentwood has "the lowest recycling rate in Essex". From October 2025 to April 2026 it tried a new system on 17 roads in Ingatestone, with general rubbish collected every two weeks in a wheelie bin. It reported a "substantial uplift" in recycling there.
 
