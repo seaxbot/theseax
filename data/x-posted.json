@@ -4327,6 +4327,14 @@
    "at": "2026-12-26T21:03:06Z",
    "update": false,
    "buffer": "6b302b8a6a8dfd2bf763c645"
+  },
+  {
+   "id": "m11-stansted-saffron-walden-j8-j9-multi-vehicle-crash-lanes-closed-boxing-day",
+   "kind": "update",
+   "headline": "M11 near Stansted: lane still shut each way as barrier crews arrive",
+   "at": "2026-12-26T21:36:43Z",
+   "update": true,
+   "buffer": "6b30336ceecc05c0d3aec4bd"
   }
  ]
 }
