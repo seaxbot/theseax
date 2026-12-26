@@ -8533,6 +8533,52 @@
    "status": "caution",
    "perWeek": 2,
    "note": "Vetted 26 Dec 2026 (14:02 run): already joined (groups/joins). Created January 2014, admins Jennifer and David, no Group by banner seen, not Essex Live. About: anything to do with research and history in Essex; members post information, pictures and personal accounts of the county's history; no selling posts of any kind. Essex history features only (no news). my_pending_content empty at vetting."
+  },
+  {
+   "id": "101593576662906",
+   "key": "southend-pier-2906",
+   "name": "Southend Pier",
+   "members": 3927,
+   "postsMonth": 9,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend pier"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Vetted 26 Dec 2026 (14:02 run): joined by the owner by hand 25 Dec. Admins Southend and Anna, no Group by banner, not Essex Live, quiet (9 posts a month). Rules: no advertising, ONLY posts about Southend Pier; no promotions, spam or irrelevant links; no politics. Southend Pier stories only (no council rows). No post yet."
+  },
+  {
+   "id": "290376275882564",
+   "key": "roots-hall-southend-united-2564",
+   "name": "Roots Hall Home Of Southend United FC",
+   "members": 6513,
+   "postsMonth": 320,
+   "privacy": "Private",
+   "kind": "sport",
+   "match": [
+    "southend united",
+    "roots hall"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "Vetted 26 Dec 2026 (14:02 run): joined by the owner by hand 25 Dec. Group by Andrew Perry (a person, not a news outlet, not Essex Live), 11 admins, busy (21 posts a day). For Southend United fans. Rules: be kind, no hate, no promotions, spam or irrelevant links, privacy. Southend United club stories only (match reports, club news), sparingly. No post yet (26 Dec derby preview too close to kick-off)."
+  },
+  {
+   "id": "essex.walks",
+   "key": "essex-walks",
+   "name": "Essex Walks",
+   "members": 67484,
+   "postsMonth": 13,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "walk"
+   ],
+   "status": "off",
+   "perWeek": 0,
+   "note": "Vetted 26 Dec 2026 (14:02 run): joined by the owner by hand 25 Dec. Run by the Essex Walks app. Rules: walk photos, routes and tips only, admins approve about 5 posts a day. No news links: OFF."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
