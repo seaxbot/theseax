@@ -9324,8 +9324,8 @@
    "s": "christmas-in-essex-page",
    "t": 1798110930000,
    "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
-   "result": "pending",
-   "note": "Scheduled 11:02 run 24 Dec; Christmas in Essex page push, crosspost from Colchester Community Notice Board (its pending post cleared, live-checked 11:09) + 3, ref=fbg-x-essex; hook: Basildon Hospital elves, 3,000 gingerbread men for Southend's baby unit, Great Wakering child's Rochford card design, plus last trains, bin days, what is open (box facts only; no Kelly or Taylor); preview checked (lights house, Christmas in Essex title); composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending; over an hour since each group's last Seax post; checked 11:17",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas in Essex page push, crosspost from Colchester Community Notice Board (its pending post cleared, live-checked 11:09) + 3, ref=fbg-x-essex; hook: Basildon Hospital elves, 3,000 gingerbread men for Southend's baby unit, Great Wakering child's Rochford card design, plus last trains, bin days, what is open (box facts only; no Kelly or Taylor); preview checked (lights house, Christmas in Essex title); composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending; over an hour since each group's last Seax post; checked 11:17; approved by admin (notification seen 26 Dec 11:05)",
    "batch": "1224-1115-xmaspage-colchester"
   },
   {
@@ -11885,9 +11885,9 @@
    "s": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
    "t": 1798268940000,
    "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
-   "result": "pending",
+   "result": "live",
    "batch": "1226-0709-recycling-n",
-   "note": "Boxing Day 07:02 run; lead, Seax exclusive; crosspost from Halstead. Things going on.; hook: Braintree 54.3% to 46.2%, new bins in June and first review shows far more recycled; ?ref=fbg-x-braintree; story picture. Kelvedon Village left out: About says business posts weekends only except bank holidays (unclear on Boxing Day, first post there)"
+   "note": "Boxing Day 07:02 run; lead, Seax exclusive; crosspost from Halstead. Things going on.; hook: Braintree 54.3% to 46.2%, new bins in June and first review shows far more recycled; ?ref=fbg-x-braintree; story picture. Kelvedon Village left out: About says business posts weekends only except bank holidays (unclear on Boxing Day, first post there); approved by admin (notification seen 26 Dec 11:05)"
   },
   {
    "g": "south-woodham-ferrers-information-page",
