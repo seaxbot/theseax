@@ -1,3 +1,5 @@
+# LEAD NOW (owner, Sat 26 Dec 2026, 10:16): "Lead with A127". The A127 crash story near Basildon leads until 16:00, or later while the road is shut and police updates keep coming. The recycling investigation sits second, still tagged. Owner, 10:15: no reference to the BBC in the A127 story; use Essex Police only.
+
 # BOXING DAY LEAD (owner, Fri 25 Dec 2026, 23:41): "Lead with our own investigation about recycling for 0530 Boxing Day unless a bigger story comes along - brand it EXCLUSIVE & Seax Investigates"
 - "essex-recycling-rates-fly-tipping-council-areas-analysis-2026" leads from 05:30 to 12:00 on Sat 26 Dec (timed job "recycling-lead-2026-12-26"). The Boxing Day derbies story leads from midnight to 05:30, then sits second. Keep "exclusive": true, "investigates": true and the headline if the story is republished.
 - A BIGGER STORY means major, confirmed Essex news (deaths, a major incident, a serious emergency). If that breaks, it leads. Routine news does not replace it.
