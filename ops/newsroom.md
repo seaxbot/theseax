@@ -68,13 +68,6 @@ Owner: "Kaur is widely reported - ensure you have built out this story and - fro
 - Never copy another outlet's wording, structure or quotes beyond one short quote a source. Never use Newsquest or Reach titles at all.
 - Done 23 Dec 14:52 for the Kaur deportation ruling (21 paragraphs) and the Farage armed security story (18 paragraphs).
 
-# OWNER SCHEDULE (Wed 23 Dec 2026, 08:17): EMBARGOED OWNER STORY FOR 11:00 ON SAT 26 DEC. EVERY DESK: HANDS OFF.
-- Inbox thread 1a2a1eae392388ce is under embargo until 11:00 GMT on Saturday 26 December 2026. The owner asked for it at 08:17 on 23 Dec and his own session holds the finished story and picture privately and publishes them at 11:00 (desk "owner"). The thread is marked "scheduled" in data/inbox-handled.json.
-- EVERY DESK, before 11:00 on 26 Dec: publish nothing from that email, not a mention, not a social post, not a diary line, and commit none of its details here (embargo rule, owner, 24 Nov). Do not open or re-handle the thread.
-- After it is live: never change its words or picture. Normal front-page and Facebook rules apply to it as one of that day's stories.
-- FALLBACK: if at 11:30 on 26 Dec no desk "owner" story published after 11:00 names that thread in its researchNote, the inbox desk treats the email as any other email (the embargo has passed) and tells the owner in its log line.
-- Remove this note after 12:00 on Sat 26 Dec.
-
 # OWNER STANDING RULE (Wed 23 Dec 2026, 08:11, EVERY DESK, EVERY STORY): LINK BACK TO OUR OWN STORIES
 Owner: "remember to link back to our own stories if a new story or development warrants it - like the Operation Vanguard - we had loads on that plus Wethersfield latest - ensure it's all there and linked so people can see." (He first asked for this on 21 Nov 2026.)
 - BEFORE publishing any new story or development on a running subject, search edition.json AND the story/ folder for our earlier stories on it (one python3 one-liner on the subject's key words). If we have any, the new story must carry them:
