@@ -1,27 +1,55 @@
-# Chelmsford City host Braintree Town in Boxing Day Essex derby
+# Braintree Town win 3-2 at Chelmsford City with 86th-minute goal
 
-**Mark Cooper's play-off hopefuls face an Iron side under interim boss Tom Austin, who have not scored in three league games.**
+**It was a first win for interim boss Tom Austin. Chelmsford had two goals ruled out for offside.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Friday 25 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Saturday 26 December 2026, 23:16 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Jack Barham is Chelmsford's top scorer with 12 goals
-- Chelmsford have drawn 12 of their 22 league games
-- Tom Austin's first game in charge was the defeat at Chesham
+- The crowd was 2,475, including 317 away supporters
+- Goalkeeper Alfie Marriott made two good saves from Matthews in the second half
+- Braintree are now two points above Folkestone, their next opponents
 
 ## The story
 
-Chelmsford City host Braintree Town in the National League South at The Dunmow Group Community Stadium on Saturday 26 December, kick-off 3pm. Chelmsford are seventh with 36 points from 22 games. Braintree are 17th with 22 points from the same number.
+Braintree Town won the Boxing Day derby 3-2 at Chelmsford City in the National League South on Saturday 26 December.
 
-Chelmsford have lost only twice in the league. Their latest defeat was a 3-2 loss at Truro City on 19 December. Braintree lost 1-0 at Chesham United that day, after a 0-0 draw at Hemel Hempstead Town and a 3-0 defeat at Tonbridge Angels.
+The winner came four minutes from the end at the Dunmow Group Community Stadium. It ended a run of three games in which Braintree had not scored.
 
-Tom Austin is in interim charge of Braintree after Steve Pitt left on 14 December. George Borg has returned as director of football. Neither club's written preview named any injuries or suspensions.
+## How the game went
+
+Chelmsford's Jack Barham had an early goal ruled out. They did take the lead in the 22nd minute, when Liam Dulson scored on his home debut from Ben Worman's through ball.
+
+Braintree hit back with two goals in five minutes. Cav Miley brought down Courtney Senior in the box, and captain Alfie Matthews scored the penalty in the 38th minute.
+
+Alex Bolovan then fired in from close range when Chelmsford failed to clear a Matthews free kick.
+
+Chelmsford levelled in the 68th minute. Substitute Rhys Browne was pushed in the box and Barham scored from the spot.
+
+Ricky Holmes thought he had put Chelmsford ahead in the 82nd minute, but he was offside. Four minutes later substitute Amine Sassi set up the Braintree winner.
+
+Chelmsford City's report credits that goal to Alfie Lewis. Braintree's social media account had named Louie Johnson as the scorer.
+
+Harry Barbrook came close to an equaliser in stoppage time, and a late Cam Green free kick went over.
+
+## What it means
+
+Braintree move up to 16th with 25 points. Austin has been in charge since Steve Pitt left on 14 December.
+
+It was only Chelmsford's third league defeat of the season, but they slip to ninth with 36 points. They have drawn 12 of their 23 games.
+
+## What is next?
+
+Both teams play again at 3pm on Monday 28 December. Chelmsford go to Billericay Town in another Essex derby. Braintree host Folkestone Invicta.
+
+You can read about the other Essex games in our [Boxing Day round-up](https://theseax.com/story/southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026/).
 
 ## Sources
 
-- [Braintree Town](https://braintreetownfc.com/news/match-preview-chelmsford-city-vs-braintree-town)
-- [Football Web Pages: National League South table](https://www.footballwebpages.co.uk/national-league-south/league-table)
+- [Chelmsford City FC](https://chelmsfordcityfc.com/news/match-report-chelmsford-city-2-3-braintree-town/)
+- [Folkestone Invicta: Braintree preview](https://folkestoneinvictafc.co.uk/2026/12/preview-braintree-town-v-folkestone-invicta-28-12-26/)
+- [Braintree Town FC on X](https://x.com/braintreetownfc)
+- [Football Web Pages: National League South](https://www.footballwebpages.co.uk/national-league-south)
 
 ---
 Story page: https://theseax.com/story/s-preview-chelmsford-braintree-2026-12-26/

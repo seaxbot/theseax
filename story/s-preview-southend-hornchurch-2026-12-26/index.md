@@ -1,30 +1,60 @@
-# Southend United host struggling Hornchurch before 10,000 at Roots Hall
+# Southend beat Hornchurch 2-1 as substitute Colclough hits winner
 
-**Kieron Dyer's side want to bounce back from a defeat, against visitors who have struggled on the road this season.**
+**Lewys Twamley's opener was Southend United's 100th league goal of 2026. More than 10,500 people were at Roots Hall.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Friday 25 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Saturday 26 December 2026, 23:16 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Roots Hall can now hold 11,437
-- Seven former Southend players are in the Hornchurch squad
-- Defender Harry Taylor is on loan at Hornchurch from Southend
+- All four of Colclough's goals this season have come at Roots Hall
+- Defender Ash Palmer was named man of the match
+- Hornchurch brought 461 fans
 
 ## The story
 
-Southend United host Hornchurch in the National League at Roots Hall on Saturday 26 December, kick-off 3pm. Almost 10,000 tickets had been sold before Christmas. Southend are second with 42 points from 23 games, 13 behind leaders Boreham Wood. Hornchurch are 15th with 29 points.
+Southend United beat Hornchurch 2-1 in the National League at Roots Hall on Saturday 26 December. Ryan Colclough came off the bench to win it in the 74th minute.
 
-Southend lost 2-1 at AFC Fylde on 18 December, which ended a five-game unbeaten run. Hornchurch have won two of their last 10 league games. They drew 2-2 at home to Harrogate Town before Christmas but have lost nine away league games in a row.
+The win keeps Southend second with 45 points from 24 games. Leaders Boreham Wood dropped points in a 2-2 draw with Wealdstone.
 
-Defender Rayan Oyebade was sent off for two yellow cards at Fylde. Striker Tyreece Simpson, on loan from Port Vale, is still recovering from a groin injury. "He's back on the grass this week so he's ahead of schedule," head coach Kieron Dyer said. We could find no other Southend injury news in writing. BBC Essex has commentary and the game is on DAZN.
+## How the game went
+
+Twamley missed a good early chance, shooting over from close range. He made up for it in the 16th minute. Hornchurch goalkeeper Arthur Nasta saved from Promise Omochere, and Twamley put the loose ball into an empty net.
+
+It was the third league game in a row in which he has scored.
+
+Southend nearly had a second before half-time. Kyle McAdam's header beat Nasta, but Ernie Weaver hooked it off the line.
+
+Hornchurch were better after the break and drew level in the 61st minute. Southend headed a Sam Ling delivery clear, but only as far as Joe Kizzi. He volleyed it in from 20 yards.
+
+Colclough had come on in the 58th minute. He played a pass to fellow substitute Omari Patrick, ran on to the return ball and shot into the far corner.
+
+Southend then held on through eight minutes of added time.
+
+## What did Kieron Dyer say?
+
+The head coach praised his match-winner on the club's YouTube channel. "One thing with Coco, he's so brave," he said, using the player's nickname.
+
+Dyer was less happy with the second half. He felt his side should have been three goals up by the break, Dave.sport reported.
+
+## Team news
+
+Defender Rayan Oyebade missed the game after pulling a hamstring in training. Goalkeeper Joe Duncan was a doubt because of a knee problem in the warm-up, but he played.
+
+Oli Coker captained the side on his 150th appearance.
+
+## What is next for Southend?
+
+Southend go to Sutton United on Monday 28 December, with a 3pm kick-off. Dyer says he will make changes to freshen up the team.
+
+You can read about the other Essex games in our [Boxing Day round-up](https://theseax.com/story/southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026/).
 
 ## Sources
 
-- [Dave.sport](https://dave.sport/news/southend-united-vs-hornchurch-boxing-day-preview-roots-hall/)
-- [Dave.sport: Tyreece Simpson injury update](https://dave.sport/news/tyreece-simpson-injury-update-southend-united-return/)
-- [Southend United: Preview, Hornchurch FC (H)](https://www.southendunited.co.uk/news/2026/december/23/preview--hornchurch-fc--h-/)
-- [Southend United: Kieron Dyer previews Hornchurch](https://www.southendunited.co.uk/news/2026/december/22/pre-match--kieron-dyer-previews-hornchurch/)
-- [Southend United: report, AFC Fylde 2-1 Southend](https://www.southendunited.co.uk/news/2026/december/18/report--afc-fylde-2-1-southend/)
+- [Southend United](https://www.southendunited.co.uk/news/2026/december/26/report--southend-united-2-1-hornchurch-fc/)
+- [Dave.sport: Colclough fires Southend past Hornchurch](https://dave.sport/news/ryan-colclough-southend-united-hornchurch-boxing-day-win/)
+- [Dave.sport: Dyer on Oyebade's injury](https://dave.sport/news/kieron-dyer-rayan-oyebade-hamstring-injury-southend-united-sutton/)
+- [Yellow Advertiser: match report](https://www.yellowad.co.uk/blues-close-the-gap-after-colcloughs-winner/)
+- [Sky Sports: National League table](https://www.skysports.com/national-league-table)
 
 ---
 Story page: https://theseax.com/story/s-preview-southend-hornchurch-2026-12-26/

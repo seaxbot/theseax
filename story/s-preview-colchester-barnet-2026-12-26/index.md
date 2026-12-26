@@ -1,28 +1,51 @@
-# Colchester United go to League Two leaders Barnet on Boxing Day
+# Colchester United lose 2-0 at Barnet and drop to 20th in League Two
 
-**Danny Cowley's side sit three points above the relegation places and are without two injured players.**
+**Goals either side of half-time gave the leaders the win. The U's are now two points above the relegation places.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Friday 25 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Saturday 26 December 2026, 23:16 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Barnet have lost two of 19 league games
-- Colchester beat Port Vale 2-1 on 15 December
-- Crawley Town visit Colchester on Tuesday 29 December
+- The crowd was 3,256
+- Milton Oni and Sean Raggett were taken off in the 57th minute
+- Colchester's next two games are both against teams in the bottom two
 
 ## The story
 
-Colchester United travel to Barnet in League Two on Saturday 26 December, kick-off 3pm at The Hive. Barnet top the table on 37 points from 19 games, level with second-placed Salford City.
+Colchester United lost 2-0 to Barnet, the League Two leaders, at The Hive on Saturday 26 December.
 
-The U's are 18th with 21 points from 20 games. They lost 1-0 at home to Fleetwood Town on 20 December, five days after beating Port Vale 2-1. Their last away game ended in a 1-0 defeat at Salford.
+It was Colchester's fourth defeat in five games. Danny Cowley's side have 21 points from 21 matches.
 
-The club said on 18 December that Teddy Bishop and Jay Williams face time out with injuries. It has not published any other team news. The club has put out an away-day guide for fans making the trip.
+## How the game went
+
+Barnet nearly scored early on, when Idris Kanu's curling shot hit the post.
+
+They went ahead in the 31st minute from a Jake Reeves cross. Barnet credited the goal to defender Adam Senior. The Yellow Advertiser recorded it as an own goal by Colchester's Kane Vincent-Young, who was challenging with him.
+
+The second came straight after the restart. Charlie Lakin curled a left-footed shot past goalkeeper Thimothee Lo-Tutala from the edge of the box.
+
+It could have been worse. Jack Payne cleared a Lakin header that was going in, and Lo-Tutala tipped over a shot from Nnamdi Ofoborh.
+
+Colchester had the ball in the net through Harry Anderson, but he was offside. Adrian Akande also forced a near-post save from Matthew Cox in the 67th minute.
+
+Barnet's report said both teams had to cope with difficult conditions.
+
+## What it means
+
+Colchester have slipped two places since before the game. Bristol Rovers and Northampton Town are just behind them on 20 points.
+
+## What is next for Colchester?
+
+Colchester host Crawley Town at the JobServe Community Stadium on Tuesday 29 December, with a 7.45pm kick-off. Crawley are 23rd, two points behind them with a game in hand.
+
+They are at home again on New Year's Day, when bottom club Rotherham United visit at 3pm.
+
+You can read about the other Essex games in our [Boxing Day round-up](https://theseax.com/story/southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026/).
 
 ## Sources
 
-- [Colchester United](https://www.cu-fc.com/news/2026/december/18/bad-news-for-u-s-duo/)
-- [Colchester United: On the road with the U's, Barnet](https://www.cu-fc.com/news/2026/december/24/on-the-road-with-the-u-s-barnet/)
-- [Colchester United news](https://www.cu-fc.com/news/)
+- [Barnet FC](https://barnetfc.com/match-report-barnet-2-0-colchester-united)
+- [Yellow Advertiser: match report](https://www.yellowad.co.uk/us-remain-in-trouble-after-slipping-at-barnet/)
 - [Sky Sports: League Two table](https://www.skysports.com/league-2-table)
 
 ---
