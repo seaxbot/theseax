@@ -13215,6 +13215,15 @@
    "result": "unconfirmed",
    "batch": "1226-1718-derby",
    "note": "17:02 run; ticked in Add groups; not in posted or pending at 17:19, recheck later"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026",
+   "t": 1798305591279,
+   "h": "Southend win in front of 10,532 as Braintree beat Chelmsford",
+   "result": "live",
+   "batch": "1226-1720-derby-braintree",
+   "note": "17:02 run; single; live at once; ?ref=fbg-x-braintree"
   }
  ],
  "joins": [
