@@ -7762,7 +7762,7 @@
     "fobbing",
     "thurrock"
    ],
-   "note": "Joined 22 Dec 2026, about 20:20 (owner session), instant. About: local events, news, gossip, photos and memories of Corringham. Read rules in full before the first post. Corringham, Stanford-le-Hope and Thurrock stories. 22 Dec 21:16 (groups desk): no \"Write something\" post box shown to The Seax on the group page, so set hold; re-check in a later run. About read: local events, news/gossip, photos and memories; no written rules.",
+   "note": "Joined 22 Dec 2026, about 20:20 (owner session), instant. About: local events, news, gossip, photos and memories of Corringham. Read rules in full before the first post. Corringham, Stanford-le-Hope and Thurrock stories. 22 Dec 21:16 (groups desk): no \"Write something\" post box shown to The Seax on the group page, so set hold; re-check in a later run. About read: local events, news/gossip, photos and memories; no written rules. 26 Dec 16:12: still no 'Write something' post box for The Seax on the group page; stays hold.",
    "status": "hold",
    "perWeek": 2,
    "approval": "unknown"
@@ -8982,6 +8982,40 @@
    "status": "caution",
    "perWeek": 2,
    "note": "Vetted 26 Dec 2026 (14:02 run), already joined (groups/joins). Admin Lucy, busy. About: post any events in Essex; no selling ads or anything else (repeat non-event posters removed). Event stories only."
+  },
+  {
+   "id": "402628780192220",
+   "key": "spotted-in-southend-0220",
+   "name": "Spotted in Southend",
+   "members": 23151,
+   "postsMonth": 12,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southend",
+    "westcliff",
+    "leigh",
+    "shoebury",
+    "southchurch",
+    "thorpe bay"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "owner": "Your Southend",
+   "note": "Vetted 26 Dec 2026 16:13 (groups desk), already joined (groups/joins; owner joined by hand). Group by Your Southend (another local outlet, not Essex Live). About: 'Seen something interesting in Southend? Share your photos & videos here.' No written rules shown; quiet (12 posts a month). Photo-led: only Southend stories with a strong picture of something people would see in the town; not for plain news links. No post yet."
+  },
+  {
+   "id": "521824174506800",
+   "key": "anything-everything-essex-selling-6800",
+   "name": "Anything&Everything Essex Selling Paged",
+   "members": 5640,
+   "postsMonth": 472,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "perWeek": 0,
+   "note": "Vetted 26 Dec 2026 16:13 (groups desk): joined by the owner by hand 25 Dec; a selling group (name and About), so OFF under the vetting rules (no buy-and-sell groups)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
