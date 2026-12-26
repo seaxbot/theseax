@@ -2,7 +2,7 @@
 
 **Chelmsford City and Braintree Town meet in an Essex derby, and Billericay Town go to Maidstone in a top-four clash.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Friday 25 December 2026, 23:20 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Saturday 26 December 2026, 07:06 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 Southend United lead Essex football on Boxing Day, Saturday 26 December, when they host Hornchurch in the National League at 3pm. Almost 10,000 tickets had been sold before Christmas. Kieron Dyer's side are second, 13 points behind leaders Boreham Wood.
 
-Striker Tyreece Simpson, on loan from Port Vale, is still recovering from a groin injury. Dyer said he was back on the grass and ahead of schedule. Defender Rayan Oyebade was sent off in Southend's last game, a 2-1 defeat at AFC Fylde.
+Midfielder Oli Coker is set to make his 150th first-team appearance for Southend, Dave.sport reported. Striker Tyreece Simpson, on loan from Port Vale, is still recovering from a groin injury, but Dyer said he was ahead of schedule. Defender Rayan Oyebade was sent off in Southend's last game, a 2-1 defeat at AFC Fylde.
 
 Colchester United face League Two leaders Barnet at The Hive, also at 3pm. Danny Cowley's U's are 18th, three points above the relegation places. The club has said Teddy Bishop and Jay Williams are out injured.
 
@@ -37,6 +37,7 @@ Chelmsford Chieftains are on a Christmas break. Their next game is at home to Ro
 - [The Seax: Barnet v Colchester United preview](https://theseax.com/story/s-preview-colchester-barnet-2026-12-26/)
 - [The Seax: Chelmsford City v Braintree Town preview](https://theseax.com/story/s-preview-chelmsford-braintree-2026-12-26/)
 - [The Seax: Maidstone United v Billericay Town preview](https://theseax.com/story/s-preview-billericay-maidstone-2026-12-26/)
+- [Dave.sport: Oli Coker set for 150th Southend United appearance](https://dave.sport/news/oli-coker-150th-southend-united-appearance/)
 
 ---
 Story page: https://theseax.com/story/s-essex-fixtures-2026-12-26/
