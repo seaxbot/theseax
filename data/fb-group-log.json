@@ -12938,9 +12938,18 @@
    "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
    "t": 1798293975000,
    "h": "A127 shut near Basildon after serious crash, police appeal",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1226-1406-a127",
-   "note": "14:02 run 26 Dec; crosspost from Wickford chat and views; police appeal facts only (sightings, dashcam, crash about 4am near Pound Lane, incident 167 of 26 December), no claim on road status or casualties; ?ref=fbg-x-basildon; Essex Police picture preview; ticked in Add groups but not in my_posted_content or my_pending_content at 14:28; not reposted"
+   "note": "14:02 run 26 Dec; crosspost from Wickford chat and views; police appeal facts only (sightings, dashcam, crash about 4am near Pound Lane, incident 167 of 26 December), no claim on road status or casualties; ?ref=fbg-x-basildon; Essex Police picture preview; crosspost appeared late; seen in my_posted_content at 14:10"
+  },
+  {
+   "g": "essex-uk-history",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798294185829,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-14xx-writtle-history",
+   "note": "14:02 run 26 Dec; single; newly vetted Essex UK History (5.7k, history features only, no selling); first Seax post, live at once (my_posted_content); hook: was Bruce born in Writtle, family lords of the village, one historian believes so, others disagree; ?ref=fbg-essex-uk-history; story picture (Bruce statue)"
   }
  ],
  "joins": [

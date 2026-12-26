@@ -8518,6 +8518,21 @@
    "status": "hold",
    "perWeek": 1,
    "note": "JOIN PENDING. Private, Group by its own Page (not Essex Live). 'No rules, anything goes'. Tendring stories. Seen 26 Dec 2026 12:3x on groups/joins as 'Your membership is pending' (request made earlier, probably the 25 Dec owner session); not joined yet, so no post. When a 'Welcome to' notification arrives: read rules, set caution."
+  },
+  {
+   "id": "essexukhistory",
+   "key": "essex-uk-history",
+   "name": "Essex UK History",
+   "members": 5651,
+   "postsMonth": 162,
+   "privacy": "Private",
+   "kind": "history",
+   "match": [
+    "essex"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "Vetted 26 Dec 2026 (14:02 run): already joined (groups/joins). Created January 2014, admins Jennifer and David, no Group by banner seen, not Essex Live. About: anything to do with research and history in Essex; members post information, pictures and personal accounts of the county's history; no selling posts of any kind. Essex history features only (no news). my_pending_content empty at vetting."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
