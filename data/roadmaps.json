@@ -3811,5 +3811,9 @@
   "src": "/img/maps/writtle-christmas-tractor-run-air-ambulance-5-december-2026.svg",
   "town": "Writtle",
   "w": 1200
+ },
+ "writtle-robert-the-bruce-essex-birthplace-christmas-feature": {
+  "none": "no road named",
+  "sig": "[[], \"Writtle\", null]"
  }
 }
