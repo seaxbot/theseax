@@ -4085,17 +4085,17 @@ def main():
 
     # a page taken down that has been shared can send readers on: tools/redirects.json {"old id": ["new id", "new headline"]} (26 Dec 2026)
     rdp = os.path.join(ROOT, "tools", "redirects.json")
-    for old, (new, head) in (json.load(open(rdp, encoding="utf-8")) if os.path.exists(rdp) else {}).items():
-        if old not in takedown:
+    for _rd_old, (_rd_new, _rd_head) in (json.load(open(rdp, encoding="utf-8")) if os.path.exists(rdp) else {}).items():
+        if _rd_old not in takedown:
             continue
-        os.makedirs(os.path.join(ROOT, "story", old), exist_ok=True)
-        with open(os.path.join(ROOT, "story", old, "index.html"), "w", encoding="utf-8") as fh:
-            fh.write(f"""<!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><title>Moved: {html.escape(head)}</title>
-<link rel="canonical" href="https://theseax.com/story/{new}/">
+        os.makedirs(os.path.join(ROOT, "story", _rd_old), exist_ok=True)
+        with open(os.path.join(ROOT, "story", _rd_old, "index.html"), "w", encoding="utf-8") as _rd_f:
+            _rd_f.write(f"""<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Moved: {html.escape(_rd_head)}</title>
+<link rel="canonical" href="https://theseax.com/story/{_rd_new}/">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=/story/{new}/"></head>
-<body><p>This story has moved: <a href="/story/{new}/">{html.escape(head)}</a>.</p></body></html>
+<meta http-equiv="refresh" content="0; url=/story/{_rd_new}/"></head>
+<body><p>This story has moved: <a href="/story/{_rd_new}/">{html.escape(_rd_head)}</a>.</p></body></html>
 """)
 
     pick_police(ed)
