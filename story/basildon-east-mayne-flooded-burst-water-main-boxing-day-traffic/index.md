@@ -2,7 +2,7 @@
 
 **The road near Sainsbury's and the A127 is flooded. Pictures show a car stuck in the water.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 10:10 (UK time). Updated: Saturday 26 December 2026, 10:14. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 10:10 (UK time). Updated: Saturday 26 December 2026, 10:22. Section: News. Topic: Transport.
 
 ## Key points
 
