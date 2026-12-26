@@ -5866,7 +5866,9 @@ function rankStories(list, now){ return list.slice().sort((a,b) => frontScore(b,
 function frontPicks(){
   const now = Date.now();
   const pid = pinnedId();
-  const list = ED.stories.filter(inArea).filter(isTodayStory).filter(s => s.id !== pid && s.id !== weekendSkipId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId());
+  /* owner, 26 Dec 2026: a story the owner has pinned (ED.frontPin) shows under the lead even while it is also the Weekend Read */
+  const ownPin = new Set((ED.frontPin||[]).filter(p => p && p.id && !(Date.parse(p.until||"") <= now)).map(p => p.id));
+  const list = ED.stories.filter(inArea).filter(isTodayStory).filter(s => s.id !== pid && (s.id !== weekendSkipId() || ownPin.has(s.id)) && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId());
   const ranked = rankStories(list, now);
   let lead = null;
   const L = ED.lead || {};
