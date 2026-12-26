@@ -8403,5 +8403,21 @@
   "licenseUrl": "",
   "source": "https://www.facebook.com/groups/348813442508581/",
   "addedBy": "owner instruction, 26 Dec 2026 10:21"
+ },
+ {
+  "ids": [
+   "tendring-1-5m-derelict-buildings-fund-only-essex-council-clacton-harwich"
+  ],
+  "match": "(?!x)x",
+  "name": "Clacton Pier",
+  "plainCaption": "Clacton, the largest town in the Tendring district. Picture: Steve Daniels, CC BY-SA 2.0",
+  "wide": "/img/people/tendring-1-5m-derelict-buildings-fund-only-essex-council-clacton-harwich-wide.jpg",
+  "og": "/img/people/tendring-1-5m-derelict-buildings-fund-only-essex-council-clacton-harwich-og.jpg",
+  "creator": "Steve Daniels",
+  "provider": "Geograph",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.geograph.org.uk/",
+  "addedBy": "owner session, 26 Dec 2026"
  }
 ]
