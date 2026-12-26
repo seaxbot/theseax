@@ -1,0 +1,111 @@
+[0s] thurrock (mg)
+[1s] southend (mg)
+[2s] epping (mg)
+[4s] maldon (mg)
+  4 meetings in window
+[11s] tendring (mg)
+  7 meetings in window
+[96s] harlow (mg)
+[97s] basildon (mg)
+[98s] brentwood (mg)
+[100s] uttlesford (mg)
+[101s] essex (cmis)
+[102s] colchester (cmis)
+[102s] rochford (cmis)
+[162s] chelmsford (chelmsford)
+  5 meetings in window
+[170s] braintree (none)
+[170s] castlepoint (none)
+{
+"thurrock": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"southend": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"epping": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"maldon": [
+"ok",
+4,
+0,
+""
+],
+"tendring": [
+"ok",
+7,
+0,
+""
+],
+"harlow": [
+"unreachable",
+0,
+0,
+"calendar 0 URLError(gaierror(-2, 'Name or service not known'))"
+],
+"basildon": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"brentwood": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"uttlesford": [
+"blocked",
+0,
+0,
+"calendar 403 HTTP Error 403: Forbidden"
+],
+"essex": [
+"refused",
+0,
+0,
+"robots.txt disallows"
+],
+"colchester": [
+"refused",
+0,
+0,
+"robots.txt disallows"
+],
+"rochford": [
+"unreachable",
+0,
+0,
+"committees 0 URLError(TimeoutError('timed out'))"
+],
+"chelmsford": [
+"ok",
+5,
+1,
+""
+],
+"braintree": [
+"manual",
+0,
+0,
+"no machine-readable meetings system found; the desk checks it by search"
+],
+"castlepoint": [
+"manual",
+0,
+0,
+"no machine-readable meetings system found; the desk checks it by search"
+]
+}
+inbox 4 meetings, calendar 6, pdf excerpts 0
