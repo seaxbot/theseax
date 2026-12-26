@@ -12464,6 +12464,33 @@
    "result": "live",
    "batch": "1226-1011-a127-c",
    "note": "10:02 run 26 Dec; started in Billericay Community Support (roads fit its useful-local-news rule), 3 added groups (crosspost notices / my_posted_content); hook: heading out on the A127, Southend-bound side closed A132 to Fairglen after serious crash near Pound Lane about 4am, police appeal for dashcam; ?ref=fbg-x-basildon; map preview"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "s-preview-colchester-barnet-2026-12-26",
+   "t": 1798280040000,
+   "h": "Colchester United go to League Two leaders Barnet on Boxing Day",
+   "result": "live",
+   "batch": "1226-1014-cufc-a",
+   "note": "10:02 run 26 Dec; match-day preview (kick-off 3pm today); started in Tiptree Network, 2 added groups (crosspost notices); hook: U's at leaders Barnet 3pm, 18th, three points above the drop, Bishop and Williams injured; ?ref=fbg-x-colchester; football picture. Colchester United FC Supporters left out: had the derbies story with the Barnet line on 25 Dec"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "s-preview-colchester-barnet-2026-12-26",
+   "t": 1798280040000,
+   "h": "Colchester United go to League Two leaders Barnet on Boxing Day",
+   "result": "live",
+   "batch": "1226-1014-cufc-a",
+   "note": "10:02 run 26 Dec; match-day preview (kick-off 3pm today); started in Tiptree Network, 2 added groups (crosspost notices); hook: U's at leaders Barnet 3pm, 18th, three points above the drop, Bishop and Williams injured; ?ref=fbg-x-colchester; football picture. Colchester United FC Supporters left out: had the derbies story with the Barnet line on 25 Dec"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "s-preview-colchester-barnet-2026-12-26",
+   "t": 1798280040000,
+   "h": "Colchester United go to League Two leaders Barnet on Boxing Day",
+   "result": "live",
+   "batch": "1226-1014-cufc-a",
+   "note": "10:02 run 26 Dec; match-day preview (kick-off 3pm today); started in Tiptree Network, 2 added groups (crosspost notices); hook: U's at leaders Barnet 3pm, 18th, three points above the drop, Bishop and Williams injured; ?ref=fbg-x-colchester; football picture. Colchester United FC Supporters left out: had the derbies story with the Barnet line on 25 Dec"
   }
  ],
  "joins": [
