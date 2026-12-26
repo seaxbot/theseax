@@ -9016,6 +9016,76 @@
    "status": "off",
    "perWeek": 0,
    "note": "Vetted 26 Dec 2026 16:13 (groups desk): joined by the owner by hand 25 Dec; a selling group (name and About), so OFF under the vetting rules (no buy-and-sell groups)."
+  },
+  {
+   "id": "214622868711003",
+   "key": "whats-on-in-braintree-8711",
+   "name": "What's on in Braintree",
+   "members": 13261,
+   "postsMonth": 1344,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "braintree",
+    "bocking",
+    "great notley",
+    "rayne",
+    "black notley",
+    "silver end",
+    "coggeshall",
+    "cressing"
+   ],
+   "status": "caution",
+   "perWeek": 3,
+   "note": "Vetted 26 Dec 2026 16:24 (groups desk), already joined (groups/joins). Admin Heidi, no Group by banner, not Essex Live, very active (24 posts a day). About: 'Local news and events in the Braintree area.' Rules: business adverts approved once a week; no spam; be kind; no hate. Braintree-area news and events."
+  },
+  {
+   "id": "450509745135744",
+   "key": "colchester-events-5135",
+   "name": "Colchester Events",
+   "members": 6522,
+   "postsMonth": 643,
+   "privacy": "Public",
+   "kind": "events",
+   "match": [
+    "colchester"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "onlyTags": [
+    "What's On"
+   ],
+   "note": "Vetted 26 Dec 2026 16:24 (groups desk), already joined. Admin Carl, no Group by banner. About: parties, gigs and all types of entertainment events in Colchester. No written rules shown. Colchester What's On stories only."
+  },
+  {
+   "id": "clactonthenandnow",
+   "key": "clacton-then-and-now",
+   "name": "Clacton Then & Now",
+   "members": 36553,
+   "postsMonth": 294,
+   "privacy": "Public",
+   "kind": "history",
+   "match": [
+    "clacton"
+   ],
+   "status": "off",
+   "perWeek": 0,
+   "note": "Vetted 26 Dec 2026 16:24: rule 1 'purely for photos, videos & memories', no adverts; rule 2 no self-promotion or irrelevant links. OFF for news links."
+  },
+  {
+   "id": "227126538275152",
+   "key": "grays-thurrock-memories",
+   "name": "Grays Thurrock memories",
+   "members": 10834,
+   "postsMonth": 23,
+   "privacy": "Public",
+   "kind": "history",
+   "match": [
+    "grays"
+   ],
+   "status": "off",
+   "perWeek": 0,
+   "note": "Vetted 26 Dec 2026 16:24: rule 5 'Local memories only ... please don't use the group for any other purpose'; no self-promotion. OFF."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
