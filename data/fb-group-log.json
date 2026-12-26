@@ -12428,6 +12428,42 @@
    "result": "live",
    "batch": "1226-1008-a127-b",
    "note": "10:02 run 26 Dec; started in Our Southend (admin approved within a minute), 2 added groups (crosspost notices); hook: A127 towards Southend closed after serious crash near Pound Lane about 4am, police want dashcam/CCTV and sightings of damaged car; ?ref=fbg-x-southend; map preview. Wickford Discussion Group left out: two groups of that name in the picker"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "t": 1798279880000,
+   "h": "A127 shut near Basildon after serious crash, police appeal",
+   "result": "live",
+   "batch": "1226-1011-a127-c",
+   "note": "10:02 run 26 Dec; started in Billericay Community Support (roads fit its useful-local-news rule), 3 added groups (crosspost notices / my_posted_content); hook: heading out on the A127, Southend-bound side closed A132 to Fairglen after serious crash near Pound Lane about 4am, police appeal for dashcam; ?ref=fbg-x-basildon; map preview"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "t": 1798279880000,
+   "h": "A127 shut near Basildon after serious crash, police appeal",
+   "result": "live",
+   "batch": "1226-1011-a127-c",
+   "note": "10:02 run 26 Dec; started in Billericay Community Support (roads fit its useful-local-news rule), 3 added groups (crosspost notices / my_posted_content); hook: heading out on the A127, Southend-bound side closed A132 to Fairglen after serious crash near Pound Lane about 4am, police appeal for dashcam; ?ref=fbg-x-basildon; map preview"
+  },
+  {
+   "g": "southend-discussion-group-7589",
+   "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "t": 1798279880000,
+   "h": "A127 shut near Basildon after serious crash, police appeal",
+   "result": "live",
+   "batch": "1226-1011-a127-c",
+   "note": "10:02 run 26 Dec; started in Billericay Community Support (roads fit its useful-local-news rule), 3 added groups (crosspost notices / my_posted_content); hook: heading out on the A127, Southend-bound side closed A132 to Fairglen after serious crash near Pound Lane about 4am, police appeal for dashcam; ?ref=fbg-x-basildon; map preview"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "t": 1798279880000,
+   "h": "A127 shut near Basildon after serious crash, police appeal",
+   "result": "live",
+   "batch": "1226-1011-a127-c",
+   "note": "10:02 run 26 Dec; started in Billericay Community Support (roads fit its useful-local-news rule), 3 added groups (crosspost notices / my_posted_content); hook: heading out on the A127, Southend-bound side closed A132 to Fairglen after serious crash near Pound Lane about 4am, police appeal for dashcam; ?ref=fbg-x-basildon; map preview"
   }
  ],
  "joins": [
