@@ -2,7 +2,7 @@
 
 **Southend United beat Hornchurch 2-1 at Roots Hall. Braintree Town won 3-2 at Chelmsford City with a goal four minutes from time.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Saturday 26 December 2026, 17:02 (UK time). Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Saturday 26 December 2026, 17:02 (UK time). Updated: Saturday 26 December 2026, 17:26. Section: News. Topic: Sport.
 
 ## Key points
 
@@ -38,7 +38,7 @@ Braintree turned it around before half-time. Alfie Matthews scored a penalty in 
 
 Jack Barham levelled from the penalty spot in the 68th minute. Braintree won it in the 86th minute, when Louie Johnson finished off a run and cross by Amine Sassi.
 
-Chelmsford had lost only two league games all season before today. The result is a big lift for Braintree, who began the day 17th. They now have 25 points.
+Chelmsford had lost only two league games all season before today. The result is a big lift for Braintree, who move up one place to 16th with 25 points.
 
 ## Barnet 2-0 Colchester United
 
