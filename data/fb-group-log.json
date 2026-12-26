@@ -12500,6 +12500,51 @@
    "result": "live",
    "batch": "1226-1017-m11-single",
    "note": "10:02 run 26 Dec; open police appeal, police facts only, nobody identified; single; hook: M11 North Circular to M25 about 2.30pm Christmas Day, police want dashcam/phone footage of two white BMWs they say were driven dangerously; ?ref=fbg-loughton-community-2998; police picture"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "t": 1798283520000,
+   "h": "Basildon: East Mayne under water after reported burst main",
+   "result": "live",
+   "batch": "1226-1112-flood-a",
+   "note": "11:02 run 26 Dec; started in Basildon LocalsConnect, 4 added groups; hook: East Mayne under deep water by Sainsbury's near the A127 after a reported burst main, avoid, don't drive into flood water; ?ref=fbg-x-basildon; story picture (East Mayne flood)"
+  },
+  {
+   "g": "wickford-local",
+   "s": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "t": 1798283520000,
+   "h": "Basildon: East Mayne under water after reported burst main",
+   "result": "unconfirmed",
+   "batch": "1226-1112-flood-a",
+   "note": "11:02 run 26 Dec; started in Basildon LocalsConnect, 4 added groups; hook: East Mayne under deep water by Sainsbury's near the A127 after a reported burst main, avoid, don't drive into flood water; ?ref=fbg-x-basildon; story picture (East Mayne flood)"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "t": 1798283520000,
+   "h": "Basildon: East Mayne under water after reported burst main",
+   "result": "unconfirmed",
+   "batch": "1226-1112-flood-a",
+   "note": "11:02 run 26 Dec; started in Basildon LocalsConnect, 4 added groups; hook: East Mayne under deep water by Sainsbury's near the A127 after a reported burst main, avoid, don't drive into flood water; ?ref=fbg-x-basildon; story picture (East Mayne flood)"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "t": 1798283520000,
+   "h": "Basildon: East Mayne under water after reported burst main",
+   "result": "unconfirmed",
+   "batch": "1226-1112-flood-a",
+   "note": "11:02 run 26 Dec; started in Basildon LocalsConnect, 4 added groups; hook: East Mayne under deep water by Sainsbury's near the A127 after a reported burst main, avoid, don't drive into flood water; ?ref=fbg-x-basildon; story picture (East Mayne flood)"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic",
+   "t": 1798283520000,
+   "h": "Basildon: East Mayne under water after reported burst main",
+   "result": "unconfirmed",
+   "batch": "1226-1112-flood-a",
+   "note": "11:02 run 26 Dec; started in Basildon LocalsConnect, 4 added groups; hook: East Mayne under deep water by Sainsbury's near the A127 after a reported burst main, avoid, don't drive into flood water; ?ref=fbg-x-basildon; story picture (East Mayne flood)"
   }
  ],
  "joins": [
