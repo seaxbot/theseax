@@ -101,8 +101,15 @@
   "w": 1200
  },
  "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal": {
-  "none": "roads called Pound Lane far apart near Basildon: not sure which",
-  "sig": "[[\"Pound Lane\"], \"Basildon\", null]"
+  "after": 2,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-26T14:23:58Z",
+  "road": "Cranfield Park Road",
+  "sig": "[[\"Cranfield Park Road\", \"Pound Lane\"], \"Basildon\", null]",
+  "src": "/img/maps/basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal.svg",
+  "town": "Basildon",
+  "w": 1200
  },
  "basildon-broomfield-southend-hospitals-3000-christmas-gifts-patients": {
   "none": "no road named",
