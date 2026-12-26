@@ -1,4 +1,4 @@
-# Burnham-on-Crouch river search finds no sign of person in difficulty
+# Emergency services search River Crouch after report of person in difficulty
 
 **Emergency crews searched the river, yacht harbour and mud on Boxing Day morning. Police say they found no trace of anyone.**
 
