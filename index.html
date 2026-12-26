@@ -4897,6 +4897,8 @@ async function pullLiveWx(){
 }
 function normalise(d){
   const o = Object.assign({}, EMBED, d || {});
+  /* owner, 26 Dec 2026: a preview marked supersededBy leaves every front page list once its replacement story is in the edition (its own page stays) */
+  if(Array.isArray(o.stories)){ const has = new Set(o.stories.map(s => s && s.id)); o.stories = o.stories.filter(s => !(s && s.supersededBy && has.has(s.supersededBy))); }
   o.stories = (Array.isArray(o.stories) && o.stories.length ? o.stories : EMBED.stories).map(cleanStory).filter(Boolean);
   o.sport = Object.assign({}, EMBED.sport, o.sport || {});
   ["results","fixtures","stories"].forEach(k => { if(!Array.isArray(o.sport[k])) o.sport[k] = EMBED.sport[k]; });
