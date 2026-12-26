@@ -2512,6 +2512,10 @@
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
  },
+ "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "little-waltham-bird-flu-confirmed-captive-birds-chelmsford": {
   "none": "no road called Blasford Hill near Chelmsford",
   "sig": "[[\"Blasford Hill\"], \"Chelmsford\", null]"
