@@ -1164,3 +1164,12 @@ POOL RAN DRY AT 12:13: every other eligible group had a Seax post pending or had
 COUNTS at 12:40: recycling exclusive 78 groups (67 live, 11 pending); A127 appeal 15; Writtle 15; derbies 14; Tendring fund 10; Lazydays 8; East Mayne flood 7; Burnham search 5. Groups today: 95 of 250; members reached 637,097.
 NEXT (13:02): new stories in edition.json first; the big pending-blocked groups above the moment they clear; A127 only once the story says whether the road has reopened.
 
+
+# GROUPS DESK NOTE (26 Dec 13:15, 13:02 run, Boxing Day): 4 POST CLICKS, 4 GROUP POSTS (ALL LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: 4 singles 13:04 to 13:08 UK, at least 1 minute apart; composer "The Seax" every time; each seen in my_posted_content. No block, freeze, restriction, security check or login screen. No joins.
+RECYCLING EXCLUSIVE (area facts only, no blame): Wickford chat and views and Wickford Discussion Group 3159 (Basildon recorded the most fly-tips in Essex for its size, 32.1 per 1,000 people, councils record them differently; posted direct, not via the picker); Leigh-on-Sea 506 (Southend 39.4%, down from 51.4%, second-biggest fall); chelmsford community page 0684 (one of five areas recycling a bigger share than ten years ago). 4 live.
+LIVE-CHECKED 13:08 TO 13:12, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Wickford Chit Chat, Your Southend, Westcliff-on-Sea (+ review), Colchester community page (review), Chelmsford Gossip (3), Thurrock- Essex (2), Spotted in Colchester, Essex Traffic and Travel (4), spotted in clacton and surrounding (review), We Are Southend (2), LoveGreatDunmow, Epping Community Group (review), East Tilbury-Tilbury-Chadwell (review), Rayleigh peoples group, Loughton Essex Group, My Southend on Sea, News Around Basildon, Southend Community (review). CLEAR but no fitting story left: Your East Tilbury (had the recycling exclusive).
+NOT POSTED: Burnham River Crouch search (no update since the 07:00 search, may be overtaken); A127 appeal (story still has no reopening update); Loughton Mums Dads and Everyone (its sister group has the recycling post pending); Castle Point Community (Fridays only).
+POOL DRY AGAIN AT 13:12: no new story in edition.json since 11:09 (edition updatedAt 12:36Z). COUNTS at 13:15: recycling exclusive 82 groups (71 live). Groups today: 95 of 250; members reached 637,097.
+NEXT (14:02): new stories in edition.json first; the big pending-blocked groups above the moment they clear; derbies only until about 14:00.
+
