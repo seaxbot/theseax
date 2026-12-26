@@ -13412,6 +13412,78 @@
    "result": "live",
    "note": "20:02 run; host Saffron Walden Residents + Add groups; found in my_posted_content",
    "batch": "1226-2005-m11"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform",
+   "t": 1798315680000,
+   "h": "Little Bromley: hidden chimney fire takes crews four hours to put out",
+   "result": "live",
+   "note": "20:02 run; host Spotted St Osyth + Add groups; checked my_posted_content / my_pending_content and crosspost notifications",
+   "batch": "1226-2008-little-bromley"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform",
+   "t": 1798315680000,
+   "h": "Little Bromley: hidden chimney fire takes crews four hours to put out",
+   "result": "live",
+   "note": "20:02 run; host Spotted St Osyth + Add groups; checked my_posted_content / my_pending_content and crosspost notifications",
+   "batch": "1226-2008-little-bromley"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform",
+   "t": 1798315680000,
+   "h": "Little Bromley: hidden chimney fire takes crews four hours to put out",
+   "result": "live",
+   "note": "20:02 run; host Spotted St Osyth + Add groups; checked my_posted_content / my_pending_content and crosspost notifications",
+   "batch": "1226-2008-little-bromley"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform",
+   "t": 1798315680000,
+   "h": "Little Bromley: hidden chimney fire takes crews four hours to put out",
+   "result": "pending",
+   "note": "20:02 run; host Spotted St Osyth + Add groups; checked my_posted_content / my_pending_content and crosspost notifications",
+   "batch": "1226-2008-little-bromley"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform",
+   "t": 1798315680000,
+   "h": "Little Bromley: hidden chimney fire takes crews four hours to put out",
+   "result": "live",
+   "note": "20:02 run; host Spotted St Osyth + Add groups; checked my_posted_content / my_pending_content and crosspost notifications",
+   "batch": "1226-2008-little-bromley"
+  },
+  {
+   "g": "frinton-connect-0016",
+   "s": "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform",
+   "t": 1798315680000,
+   "h": "Little Bromley: hidden chimney fire takes crews four hours to put out",
+   "result": "live",
+   "note": "20:02 run; host Spotted St Osyth + Add groups; checked my_posted_content / my_pending_content and crosspost notifications",
+   "batch": "1226-2008-little-bromley"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform",
+   "t": 1798315680000,
+   "h": "Little Bromley: hidden chimney fire takes crews four hours to put out",
+   "result": "live",
+   "note": "20:02 run; host Spotted St Osyth + Add groups; checked my_posted_content / my_pending_content and crosspost notifications",
+   "batch": "1226-2008-little-bromley"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "little-bromley-hidden-chimney-fire-christmas-eve-aerial-ladder-platform",
+   "t": 1798315680000,
+   "h": "Little Bromley: hidden chimney fire takes crews four hours to put out",
+   "result": "live",
+   "note": "20:02 run; host Spotted St Osyth + Add groups; checked my_posted_content / my_pending_content and crosspost notifications",
+   "batch": "1226-2008-little-bromley"
   }
  ],
  "joins": [
