@@ -2,7 +2,7 @@
 
 **Southend United host Hornchurch at 3pm on Boxing Day. Chelmsford City have sold more than 2,100 tickets for Braintree Town's visit.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 25 December 2026, 05:31 (UK time). Updated: Saturday 26 December 2026, 14:37. Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 25 December 2026, 05:31 (UK time). Updated: Saturday 26 December 2026, 17:02. Section: News. Topic: Sport.
 
 ## Key points
 
@@ -12,6 +12,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 - Colchester United go to leaders Barnet, and Billericay are at Maidstone on Boxing Day
 
 ## The story
+
+**These Boxing Day games have now been played.** [Read the results from all four matches](https://theseax.com/story/southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026/).
 
 Two Essex derbies top the bill on Boxing Day, Saturday 26 December, and a third follows two days later.
 
