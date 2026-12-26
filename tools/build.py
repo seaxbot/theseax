@@ -1251,7 +1251,7 @@ def sport_kind(it, sec):
     if re.search(r"\brugby\b", t): return "rugby"
     if re.search(r"\btennis\b|wimbledon|\bwta\b|\batp\b", t): return "tennis"
     if re.search(r"\bgolf", t): return "golf"
-    if re.search(r"\bboxing\b|\bboxers?\b|\bbout\b|heavyweight|middleweight|welterweight|title fight", t): return "boxing"
+    if re.search(r"\bboxing\b(?! (?:day|week))|\bboxers?\b|\bbout\b|heavyweight|middleweight|welterweight|title fight", t): return "boxing"
     if re.search(r"cycling|cyclist|\bgiro\b|tour de france|velodrome|\bbike race", t): return "cycling"
     if k == "football" or re.search(r"football|\bfc\b|\bleague\b|\bunited\b|\bgoal", t): return "football"
     return "athletics"

@@ -3865,7 +3865,7 @@ function sportKindOf(s){
   if(/\brugby\b/.test(t)) return "rugby";
   if(/\btennis\b|wimbledon|\bwta\b|\batp\b/.test(t)) return "tennis";
   if(/\bgolf/.test(t)) return "golf";
-  if(/\bboxing\b|\bboxers?\b|\bbout\b|heavyweight|middleweight|welterweight|title fight/.test(t)) return "boxing";
+  if(/\bboxing\b(?! (?:day|week))|\bboxers?\b|\bbout\b|heavyweight|middleweight|welterweight|title fight/.test(t)) return "boxing";
   if(/cycling|cyclist|\bgiro\b|tour de france|velodrome|\bbike race/.test(t)) return "cycling";
   if(k === "football" || /football|\bfc\b|\bleague\b|\bunited\b|\bgoal/.test(t)) return "football";
   return "athletics";
