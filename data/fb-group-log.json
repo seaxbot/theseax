@@ -12401,6 +12401,33 @@
    "result": "live",
    "batch": "1226-1005-a127-a",
    "note": "10:02 run 26 Dec; started in Original City of Southend, 3 added groups (crosspost notices); hook: Southend-bound A127 shut after serious crash about 4am near Pound Lane, police want sightings of suspicious driving and dashcam; ?ref=fbg-x-basildon; map preview"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "t": 1798279694000,
+   "h": "A127 shut near Basildon after serious crash, police appeal",
+   "result": "live",
+   "batch": "1226-1008-a127-b",
+   "note": "10:02 run 26 Dec; started in Our Southend (admin approved within a minute), 2 added groups (crosspost notices); hook: A127 towards Southend closed after serious crash near Pound Lane about 4am, police want dashcam/CCTV and sightings of damaged car; ?ref=fbg-x-southend; map preview. Wickford Discussion Group left out: two groups of that name in the picker"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "t": 1798279694000,
+   "h": "A127 shut near Basildon after serious crash, police appeal",
+   "result": "live",
+   "batch": "1226-1008-a127-b",
+   "note": "10:02 run 26 Dec; started in Our Southend (admin approved within a minute), 2 added groups (crosspost notices); hook: A127 towards Southend closed after serious crash near Pound Lane about 4am, police want dashcam/CCTV and sightings of damaged car; ?ref=fbg-x-southend; map preview. Wickford Discussion Group left out: two groups of that name in the picker"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal",
+   "t": 1798279694000,
+   "h": "A127 shut near Basildon after serious crash, police appeal",
+   "result": "live",
+   "batch": "1226-1008-a127-b",
+   "note": "10:02 run 26 Dec; started in Our Southend (admin approved within a minute), 2 added groups (crosspost notices); hook: A127 towards Southend closed after serious crash near Pound Lane about 4am, police want dashcam/CCTV and sightings of damaged car; ?ref=fbg-x-southend; map preview. Wickford Discussion Group left out: two groups of that name in the picker"
   }
  ],
  "joins": [
