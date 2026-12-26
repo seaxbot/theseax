@@ -3766,7 +3766,7 @@ def static_sections(page, ed):
         sp = ed.get("sport") or {}
         boxes["sportStories"] = "".join(card(x) for x in newest(sp.get("stories"), 6))
         rows = []
-        for m in (sp.get("results") or [])[:12]:
+        for m in sorted(sp.get("results") or [], key=lambda r: str((r or {}).get("date") or ""), reverse=True)[:45]:
             if not (isinstance(m, dict) and m.get("home") and m.get("away")):
                 continue
             line = f'{m["home"]} {m.get("hs", "")}-{m.get("as", "")} {m["away"]}'
