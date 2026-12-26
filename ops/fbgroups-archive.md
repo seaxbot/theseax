@@ -1236,3 +1236,14 @@ POOL DRY: no new story since 17:38. Every remaining fitting group has the story,
 Groups today: 108 of 250; members reached 711,490.
 NEXT (20:02): new stories in edition.json first; the pending groups above as they clear.
 
+# GROUPS DESK NOTE (26 Dec 20:13, 20:02 run, Boxing Day): 4 POST CLICKS, 13 GROUP POSTS (12 LIVE, 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: Post clicks at about 20:05, 20:08, 20:09 and 20:11 UK, all at least 1 minute apart; composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins.
+M11 CRASH (new lead, weight 7, travel): Saffron Walden Residents host + Bishops Stortford - Sawbridgeworth - Stanstead - Great Dunmow + Saffron Walden Community, all LIVE (traffic camera picture). Checked first that National Highways' latest update still had both lanes shut. Note: clicked at about 10 minutes after the story first went up, under the 15-minute picture rule (my clock misjudgement); the preview did show the right picture. Left out, Seax post pending: Essex Traffic and Travel (4), Takeley and Canfield (1 + review), I Love Stansted Mountfitchet (1). Radwinter left out (2 today, "sparingly").
+LITTLE BROMLEY CHIMNEY FIRE (19:51, weight 5, fire crew library picture): Spotted St Osyth host + Spotted in Jaywick, Spotted in Clacton (UNFILTERED), Spotted in Frinton, Frinton connect, Holland on sea community news, Local Community (Harwich & Dovercourt) all LIVE; Brightlingsea and surrounding PENDING admin approval.
+NEW GROUP ADMITTED: Spotted In Holland On Sea (10,100; welcome notification about 19:10). About: "anything goes", no written rules. Set to caution; first post Tendring derelict buildings fund, single, LIVE.
+RECYCLING EXCLUSIVE: The Hutton Brentwood Discussion and Business Page (7,400), Brentwood figure (33.8%, lowest in Essex, down from 48.6%; council plan to turn it round), single, LIVE.
+VETTED: Stanway Community Group (rule: don't flood the newsfeed): set caution, but it shows 1 older Seax post pending, so skip until it clears.
+LIVE-CHECKED 20:03 TO 20:12, STILL PENDING (skip): OFFICIAL SPOTTED IN CLACTON, Essex Traffic and Travel (4), Takeley and Canfield (1 + review), I Love Stansted Mountfitchet, What's on in Braintree (2), Epping Forest Life (2), Brentwood & Billericay Community Hub (2 + review), Kelvedon Hatch (1), Waltham Abbey (1 + review), ***Basildon and Surrounding areas*** (1 + review), Billericay discussion (1).
+POOL: nothing else fits; every other group has the day's stories, a pending Seax post, its daily or weekly limit used, or a topic rule against it. Halstead Community and Street Watch may take a post after 23:05.
+Groups today: 110 of 250; members reached 728,790.
+NEXT (21:02): new stories in edition.json first (M11 may update: check it is still current before any further M11 post); Brightlingsea approval; pending groups as they clear; Halstead after 23:05.
