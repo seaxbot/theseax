@@ -12190,9 +12190,9 @@
    "s": "the-seax-thank-you-essex-46-days-since-launch-no-pop-ups",
    "t": 1798228950646,
    "h": "Thank you, Essex: 1,400+ stories in 46 days and not one pop-up",
-   "result": "pending",
+   "result": "live",
    "batch": "1225-2008-thankyou-p",
-   "note": "Christmas Day 20:02 run; single; submitted to group admins for approval"
+   "note": "Christmas Day 20:02 run; single; submitted to group admins for approval | live: comment notification seen 26 Dec 08:05"
   },
   {
    "g": "spotted-in-jaywick-wick",
@@ -13048,6 +13048,15 @@
    "result": "pending",
    "batch": "1226-0808-recycling-t",
    "note": "single, 08:02 run 26 Dec; lead, Seax exclusive; hook Chelmsford 52.0% from 46.4%, one of five areas to improve; ?ref=fbg-x-chelmsford; story picture; submitted to admins"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+   "t": 1798272660000,
+   "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
+   "result": "pending",
+   "batch": "1226-0811-recycling-u",
+   "note": "single, 08:02 run 26 Dec; lead, Seax exclusive; hook Braintree 46.2% from 54.3%, figures end before new bins in June; ?ref=fbg-x-braintree; story picture; submitted to admins"
   }
  ],
  "joins": [
