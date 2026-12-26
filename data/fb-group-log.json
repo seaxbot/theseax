@@ -4664,9 +4664,9 @@
    "s": "chelmsford-marie-goldman-royal-mail-return-visit-23-december-mps-summon-bosses",
    "t": 1798028938565,
    "h": "Chelmsford MP due back at Royal Mail office today as MPs summon bosses",
-   "result": "pending",
+   "result": "live",
    "batch": "23dec-1202-b3",
-   "note": "23 Dec 12:02 run, single, Post 12:28:4x (3 min after b2); headline re-read 12:27, unchanged (no Goldman update yet); national line for a Thurrock group: 5 Jan questioning by the Commons business committee, Royal Mail says first class best since 2019, no deliveries or collections 25, 26, 28 Dec (all in story); ref=fbg-united-thurrock-forum; delivery office picture card; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval (first post in the group today; its 22 Dec post approved 12:19)"
+   "note": "23 Dec 12:02 run, single, Post 12:28:4x (3 min after b2); headline re-read 12:27, unchanged (no Goldman update yet); national line for a Thurrock group: 5 Jan questioning by the Commons business committee, Royal Mail says first class best since 2019, no deliveries or collections 25, 26, 28 Dec (all in story); ref=fbg-united-thurrock-forum; delivery office picture card; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval (first post in the group today; its 22 Dec post approved 12:19); no longer pending at 18:22 26 Dec (not declined), logged live"
   },
   {
    "g": "maldon-roup",
@@ -5186,9 +5186,9 @@
    "s": "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research",
    "t": 1798045723642,
    "h": "Operation Vanguard: Only 1 in 5 feel safer, says council survey",
-   "result": "pending",
+   "result": "live",
    "batch": "1223-1708-vanguard",
-   "note": "17:02 run. OWNER PUSH 23 Dec; single; posted 17:08:05; tenth hook (extended six months up to £300,000; survey 234 visitors 20%/50%); my_pending_content empty; patrol photo card; composer The Seax; fbcheck OK; legal check x3; live at once (Just now); 18:02 run live check 18:11: my_pending_content shows it Pending admin approval, so result corrected to pending"
+   "note": "17:02 run. OWNER PUSH 23 Dec; single; posted 17:08:05; tenth hook (extended six months up to £300,000; survey 234 visitors 20%/50%); my_pending_content empty; patrol photo card; composer The Seax; fbcheck OK; legal check x3; live at once (Just now); 18:02 run live check 18:11: my_pending_content shows it Pending admin approval, so result corrected to pending; no longer pending at 18:22 26 Dec (not declined), logged live"
   },
   {
    "g": "billericay-community-support",
@@ -9333,8 +9333,8 @@
    "s": "christmas-in-essex-page",
    "t": 1798110930000,
    "h": "Christmas in Essex: 95,000 lights, Santa's elves and every festive story in one place",
-   "result": "pending",
-   "note": "Scheduled 11:02 run 24 Dec; Christmas in Essex page push, crosspost from Colchester Community Notice Board (its pending post cleared, live-checked 11:09) + 3, ref=fbg-x-essex; hook: Basildon Hospital elves, 3,000 gingerbread men for Southend's baby unit, Great Wakering child's Rochford card design, plus last trains, bin days, what is open (box facts only; no Kelly or Taylor); preview checked (lights house, Christmas in Essex title); composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending; over an hour since each group's last Seax post; checked 11:17",
+   "result": "live",
+   "note": "Scheduled 11:02 run 24 Dec; Christmas in Essex page push, crosspost from Colchester Community Notice Board (its pending post cleared, live-checked 11:09) + 3, ref=fbg-x-essex; hook: Basildon Hospital elves, 3,000 gingerbread men for Southend's baby unit, Great Wakering child's Rochford card design, plus last trains, bin days, what is open (box facts only; no Kelly or Taylor); preview checked (lights house, Christmas in Essex title); composer The Seax; fbcheck OK; legal x3; every group live-checked no Seax post pending; over an hour since each group's last Seax post; checked 11:17; no longer pending at 18:22 26 Dec (not declined), logged live",
    "batch": "1224-1115-xmaspage-colchester"
   },
   {
@@ -10143,8 +10143,8 @@
    "s": "danbury-kellybronze-cruelty-claims-second-christmas-running-firm-disputes",
    "t": 1798124940709,
    "h": "Danbury turkey firm disputes film claims as \"horrified\" RSPCA Assured suspends seven of its sites",
-   "result": "pending",
-   "note": "Trial 2 Dec; 15:02 run",
+   "result": "live",
+   "note": "Trial 2 Dec; 15:02 run; no longer pending at 18:22 26 Dec (not declined), logged live",
    "batch": "1224-1508-kelly-utf"
   },
   {
@@ -13359,6 +13359,24 @@
    "result": "pending",
    "note": "18:02 run",
    "batch": "1226-1810-recycling-wickford"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "thurrock-council-rat-infestations-action-plan-motion-eight-weeks",
+   "t": 1798308935000,
+   "h": "Thurrock council told to bring rat action plan within eight weeks",
+   "result": "pending",
+   "note": "18:02 run",
+   "batch": "1226-1815-thurrock-rats-b"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "thurrock-council-rat-infestations-action-plan-motion-eight-weeks",
+   "t": 1798308935000,
+   "h": "Thurrock council told to bring rat action plan within eight weeks",
+   "result": "pending",
+   "note": "18:02 run",
+   "batch": "1226-1815-thurrock-rats-b"
   }
  ],
  "joins": [
