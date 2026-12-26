@@ -2,7 +2,7 @@
 
 **Several vehicles were involved and the central barrier is damaged. Allow extra time if you are heading to or from the airport.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Stansted, Essex, England. Published: Saturday 26 December 2026, 19:54 (UK time). Updated: Saturday 26 December 2026, 19:57. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Stansted, Essex, England. Published: Saturday 26 December 2026, 19:54 (UK time). Updated: Saturday 26 December 2026, 20:31. Section: News. Topic: Transport.
 
 ## Key points
 
@@ -20,13 +20,13 @@ One of the two lanes is closed in each direction between junction 8, for Stanste
 
 National Highways first reported the crash at 6.17pm. At that point there were delays of 60 minutes and four miles of queues.
 
-By 7.24pm that had eased to 40 minutes and three miles. Both lanes were still shut. That was its latest update when The Seax checked at 7.55pm.
+By 7.24pm that had eased to 40 minutes and three miles. Both lanes were still shut. That was its latest update when The Seax checked at 8.30pm.
 
 A National Highways traffic camera picture from 7.53pm shows a long line of cars and lorries still queuing on one side of the motorway.
 
 A live traffic map sent to The Seax places the crash near Wendens Ambo, west of Saffron Walden. It shows northbound traffic queuing from around Quendon. Southbound queues stretch back past Littlebury.
 
-National Highways has not said how many vehicles were involved, whether anyone was hurt or when the lanes will reopen.
+National Highways has not said how many vehicles were involved, whether anyone was hurt or when the lanes will reopen. Essex Police and the fire service had not posted anything about the crash by 8.30pm.
 
 ## Going to or from Stansted Airport?
 
