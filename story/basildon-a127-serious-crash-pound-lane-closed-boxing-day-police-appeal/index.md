@@ -1,43 +1,41 @@
-# A127 shut near Basildon after serious crash, police appeal
+# Basildon: man dies after Boxing Day collision on the A127
 
-**The Southend-bound side is closed near Pound Lane. Police want dashcam footage and sightings of a damaged car.**
+**The pedestrian died at the scene after a collision with a car. Police are asking witnesses to come forward.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 14:02. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 14:23. Section: News. Topic: Police.
 
 ## Key points
 
-- Police expect the road to stay shut for some time
-- Officers want to hear about suspicious driving overnight
-- Quote incident 167 of 26 December
+- His family is being supported, Essex Police said
+- One lane has reopened and the second should follow very shortly
+- Police want to hear from anyone on the road between 3.30am and 4.10am
 
 ## The story
 
-Part of the A127 near Basildon has been closed since a serious crash at about 4am on Boxing Day.
+A man has died after a collision involving a car on the A127 near Basildon in the early hours of Boxing Day.
 
-Essex Police said it happened on the Southend-bound side, close to Pound Lane. At about 7am the force said the road was shut and likely to stay that way for some time.
+Essex Police said the man was a pedestrian and died at the scene. His family is being supported.
 
-Police had not announced that it was open again when The Seax checked just after 2pm.
+It happened at about 4am on the Southend-bound side, close to the Cranfield Park Road and Pound Lane junctions.
 
-A picture shared by the force shows several police vehicles across the Southend-bound lanes and officers on foot further up the road. Traffic can be seen on the other side.
+Police believe he may have been walking in the road before the collision. They are still looking into what happened.
 
-Police have not said whether anyone was hurt, or how many vehicles were involved. They say they will give updates on the road and the investigation when they can.
+## Is the A127 open?
 
-There is more trouble close by. [East Mayne in Basildon is flooded](https://theseax.com/story/basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic/) after a reported burst water main.
+The Southend-bound side was closed while emergency services worked at the scene. One lane has now reopened. Police said early this afternoon that they expected the second to open very shortly.
+
+Nearby, [East Mayne in Basildon was flooded](https://theseax.com/story/basildon-east-mayne-flooded-burst-water-main-boxing-day-traffic/) this morning after a reported burst water main.
 
 ## Police appeal
 
-Officers want to hear from anyone who saw suspicious driving on the A127 between Basildon and Southend in the early hours. That could include a car being driven while visibly damaged.
+Officers want to hear from anyone who saw suspicious or concerning behaviour on the A127 between 3.30am and 4.10am. They are also asking for CCTV and dashcam footage.
 
-They are also asking for CCTV and dashcam footage. You can [report online or use Live Chat](https://esxpol.uk/arRVz) at any time, quoting incident 167 of 26 December.
-
-## Going to the football?
-
-About 10,000 people are expected at Roots Hall in Southend for a 3pm kick-off, and [most trains are not running today](https://theseax.com/story/essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree/). Check the roads before you leave and allow extra time.
+You can [report online or use Live Chat](https://esxpol.uk/iSv17) at any time. Quote incident 167 of 26 December.
 
 ## Sources
 
 - [Essex Police](https://www.facebook.com/EPBasildon)
-- [Essex Police: report information online](https://esxpol.uk/arRVz)
+- [Essex Police: report information online](https://esxpol.uk/iSv17)
 - [Essex Police: news](https://www.essex.police.uk/news/essex/news/)
 
 ---
