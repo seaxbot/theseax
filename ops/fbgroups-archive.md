@@ -1226,3 +1226,13 @@ NOT POSTED: Lazydays, Tendring derelict fund, A127 appeal, derby results: every 
 Groups today: 107 of 250; members reached 707,017.
 NEXT (19:02): new stories in edition.json first; check the three pending posts above; the big pending-blocked groups as they clear.
 
+
+# GROUPS DESK NOTE (26 Dec 19:10, 19:02 run, Boxing Day): 1 POST CLICK, 1 GROUP POST (LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: one Post click at about 19:04 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
+POSTED: Lazydays 2027 line-up (Joel Corry, Example) to We love Shoeburyness and Thorpe Bay, single, LIVE (Joel Corry picture; last Seax post there 56h ago, one a day rule kept).
+APPROVALS LOGGED LIVE: Little Thurrock News (Thurrock rats), Maldon, Burnham, Chelmsford & Surrounding Areas (Writtle feature). Events In The Tendring / Colchester Area approved an old (archived) Tendring plan post.
+STILL PENDING (checked 19:03 to 19:08, skip): United Thurrock Forum (rats), Wickford Chat group (recycling), South Ockendon News (review), Thurrock- Essex (2), East Tilbury-Tilbury-Chadwell (review), Essex Is United (2), Westcliff (review), Your Southend, My Southend on Sea, We Are Southend (2), News Around Basildon, ***Basildon and Surrounding areas*** (review), Essex breaking news (review), Maldon Essex Local, Epping Community Group (5 + review), OFFICIAL SPOTTED IN CLACTON, Wickford Chit Chat, Chelmsford Gossip (3), Colchester community page (3 + review).
+POOL DRY: no new story since 17:38. Every remaining fitting group has the story, a pending Seax post, a weekly or daily limit used, or a topic or day rule against it (Castle Point Fridays only; Hutton one a week; Halstead next after 23:05).
+Groups today: 108 of 250; members reached 711,490.
+NEXT (20:02): new stories in edition.json first; the pending groups above as they clear.
+

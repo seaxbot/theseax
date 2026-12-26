@@ -247,6 +247,15 @@ At 12:14:55 a Post click (mild Christmas Day story, single from Spotted in Harlo
 This run before the block (4 Post clicks, 12:05 to 12:12, 3 minutes apart, fbcheck OK, composer The Seax): Christmas page single to Laindon residents (approved, live); Southend Christmas guide to The original City of Southend + Our Southend (both live; fact: Stock Road and Leigh Marshes tips shut 25, 26 Dec, 1 Jan); Wethersfield council leader letter from Your East Tilbury + Our Thurrock, West Thurrock, Spotted in Frinton (live, crosspost notices) and Frinton talk, Spotted St Osyth, Saffron Walden Community, Canvey Island chat (UNCONFIRMED: no crosspost notice by 12:16, possibly hit by the limit). Approvals logged: Our Southend Christmas page, Gosfield Wethersfield. KELLY still held (09:34 summary change, owner to confirm). Big pending-blocked groups re-checked 12:03 to 12:13: still pending in Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, South Ockendon News, Westcliff, Wickford Chit Chat, spotted in clacton and surrounding, East Tilbury-Tilbury-Chadwell, Epping Forest Life (2), Rayleigh peoples group, News Around Basildon.
 NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unconfirmed Wethersfield groups in my_posted_content, then post at the gentler pace set at the top of this file.
 
+# GROUPS DESK NOTE (26 Dec 22:10, 22:02 run, Boxing Day): 1 POST CLICK, 1 GROUP POST (PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: one Post click at about 22:05 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since the M11 crash (19:54). M11 not posted again: last update 21:20 (one lane each way, 30-minute delays, easing), and every M11-fitting group is still pending.
+APPROVALS LOGGED LIVE: Braintree Essex Community (recycling exclusive, from 08:11) and Brightlingsea and surrounding (Little Bromley chimney fire).
+POSTED: Lampard Inquiry (Essex-wide, weight 6) to Braintree Essex Community & surrounding areas, single, PENDING admin approval (Lampard Inquiry logo preview). Brightlingsea now clear but has both of today's Tendring stories and takes Tendring stories only.
+LIVE-CHECKED 22:03 TO 22:09, STILL PENDING (skip): Essex Traffic and Travel (4), Takeley and Canfield (1 + review), I Love Stansted Mountfitchet (1), Essex Is United (2), Epping Community Group (5 + review), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), South Ockendon News (1 + review), Wickford Chit Chat (1), Your Southend (1), Essex breaking news (1 + review), Chelmsford Gossip (3), Westcliff (1 + review), What's on in Braintree (2), Colchester community page (3 + review), News Around Basildon (1), Thurrock- Essex (2).
+Groups today: 110 of 250; members reached 728,790.
+NEXT (23:02): new stories in edition.json first; pending groups as they clear; Halstead Community and Street Watch after 23:05.
+
 # GROUPS DESK NOTE (26 Dec 21:10, 21:02 run, Boxing Day): NO POST CLICKS, POOL DRY, NO RATE LIMIT.
 NO LIMIT SEEN: no Post click this run. No block, freeze, restriction, security check or login screen. No joins.
 NO NEW STORY since the M11 crash (19:54). Prebuilt queue offered only the derby results to The original City of Southend: not posted (sport results-only item, and that group already has 4 Seax posts today).
@@ -266,15 +275,6 @@ LIVE-CHECKED 20:03 TO 20:12, STILL PENDING (skip): OFFICIAL SPOTTED IN CLACTON, 
 POOL: nothing else fits; every other group has the day's stories, a pending Seax post, its daily or weekly limit used, or a topic rule against it. Halstead Community and Street Watch may take a post after 23:05.
 Groups today: 110 of 250; members reached 728,790.
 NEXT (21:02): new stories in edition.json first (M11 may update: check it is still current before any further M11 post); Brightlingsea approval; pending groups as they clear; Halstead after 23:05.
-
-# GROUPS DESK NOTE (26 Dec 19:10, 19:02 run, Boxing Day): 1 POST CLICK, 1 GROUP POST (LIVE), NO RATE LIMIT.
-NO LIMIT SEEN: one Post click at about 19:04 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
-POSTED: Lazydays 2027 line-up (Joel Corry, Example) to We love Shoeburyness and Thorpe Bay, single, LIVE (Joel Corry picture; last Seax post there 56h ago, one a day rule kept).
-APPROVALS LOGGED LIVE: Little Thurrock News (Thurrock rats), Maldon, Burnham, Chelmsford & Surrounding Areas (Writtle feature). Events In The Tendring / Colchester Area approved an old (archived) Tendring plan post.
-STILL PENDING (checked 19:03 to 19:08, skip): United Thurrock Forum (rats), Wickford Chat group (recycling), South Ockendon News (review), Thurrock- Essex (2), East Tilbury-Tilbury-Chadwell (review), Essex Is United (2), Westcliff (review), Your Southend, My Southend on Sea, We Are Southend (2), News Around Basildon, ***Basildon and Surrounding areas*** (review), Essex breaking news (review), Maldon Essex Local, Epping Community Group (5 + review), OFFICIAL SPOTTED IN CLACTON, Wickford Chit Chat, Chelmsford Gossip (3), Colchester community page (3 + review).
-POOL DRY: no new story since 17:38. Every remaining fitting group has the story, a pending Seax post, a weekly or daily limit used, or a topic or day rule against it (Castle Point Fridays only; Hutton one a week; Halstead next after 23:05).
-Groups today: 108 of 250; members reached 711,490.
-NEXT (20:02): new stories in edition.json first; the pending groups above as they clear.
 
 # STANDING, NOT A TRIAL (owner, Wed 2 Dec 2026, 23:07): "let's continue with the Facebook posting like today until I say stop." Everything in the section below now runs every day with no end date. Only the owner stops it (or a Facebook freeze/block, as before).
 
