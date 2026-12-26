@@ -11714,9 +11714,9 @@
    "s": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
    "t": 1798266408159,
    "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
-   "result": "pending",
+   "result": "live",
    "batch": "1226-0626-recycling-h",
-   "note": "Boxing Day 06:02 run; lead, Seax exclusive; crosspost from Canvey Island Friendly Page (submitted for admin approval); hook: Castle Point 44.9%, down from 52.2%; ?ref=fbg-x-castle-point; story picture"
+   "note": "Boxing Day 06:02 run; lead, Seax exclusive; crosspost from Canvey Island Friendly Page (submitted for admin approval); hook: Castle Point 44.9%, down from 52.2%; ?ref=fbg-x-castle-point; story picture; approved, notification 16:0x 26 Dec"
   },
   {
    "g": "all-things-canvey-4278",
@@ -11867,9 +11867,9 @@
    "s": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
    "t": 1798268940000,
    "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
-   "result": "pending",
+   "result": "live",
    "batch": "1226-0709-recycling-n",
-   "note": "Boxing Day 07:02 run; lead, Seax exclusive; crosspost from Halstead. Things going on.; hook: Braintree 54.3% to 46.2%, new bins in June and first review shows far more recycled; ?ref=fbg-x-braintree; story picture. Kelvedon Village left out: About says business posts weekends only except bank holidays (unclear on Boxing Day, first post there)"
+   "note": "Boxing Day 07:02 run; lead, Seax exclusive; crosspost from Halstead. Things going on.; hook: Braintree 54.3% to 46.2%, new bins in June and first review shows far more recycled; ?ref=fbg-x-braintree; story picture. Kelvedon Village left out: About says business posts weekends only except bank holidays (unclear on Boxing Day, first post there); live: a member commented on it, notification 26 Dec"
   },
   {
    "g": "silver-end-news-and-events",
@@ -12128,9 +12128,9 @@
    "s": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
    "t": 1798272480000,
    "h": "Nine Essex council areas recycle a smaller share than 10 years ago",
-   "result": "pending",
+   "result": "live",
    "batch": "1226-0808-recycling-t",
-   "note": "single, 08:02 run 26 Dec; lead, Seax exclusive; hook Chelmsford 52.0% from 46.4%, one of five areas to improve; ?ref=fbg-x-chelmsford; story picture; submitted to admins"
+   "note": "single, 08:02 run 26 Dec; lead, Seax exclusive; hook Chelmsford 52.0% from 46.4%, one of five areas to improve; ?ref=fbg-x-chelmsford; story picture; submitted to admins; approved, notification about 15:30 26 Dec"
   },
   {
    "g": "braintree-essex-community",
@@ -12974,9 +12974,9 @@
    "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
    "t": 1798294614866,
    "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
-   "result": "pending",
+   "result": "live",
    "batch": "1226-14xx-lazydays-essex-events",
-   "note": "14:02 run 26 Dec; crosspost started in What's on Where to go in Essex, Things to do in Essex added; both newly vetted events groups; hook: Lazydays back at Priory Park 23 to 25 July 2027, Joel Corry and Example added, headliners; ?ref=fbg-x-essex; story picture (Joel Corry); my_pending_content shows 1 (admin approval)"
+   "note": "14:02 run 26 Dec; crosspost started in What's on Where to go in Essex, Things to do in Essex added; both newly vetted events groups; hook: Lazydays back at Priory Park 23 to 25 July 2027, Joel Corry and Example added, headliners; ?ref=fbg-x-essex; story picture (Joel Corry); my_pending_content shows 1 (admin approval); crossposted notification 26 Dec"
   },
   {
    "g": "the-original-city-of-southen-9185",
@@ -13157,6 +13157,14 @@
    "result": "pending",
    "batch": "1226-1508-leigh-events",
    "note": "15:02 run; single; held behind participant review; ?ref=fbg-leigh-on-sea-events"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798301141054,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "pending",
+   "note": "16:02 run, single, submitted for admin approval"
   }
  ],
  "joins": [
