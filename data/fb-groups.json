@@ -8380,6 +8380,25 @@
    "status": "hold",
    "perWeek": 3,
    "note": "JOIN REQUESTED 25 Dec 2026, 20:28 to 20:57 (owner session), waiting for admins. Answered as an Essex news Page, not a resident. No business promotion, all posts need approval. Family, school, health and event stories only, sparingly."
+  },
+  {
+   "id": "northchelmsford",
+   "key": "north-chelmsford-community",
+   "name": "North Chelmsford Community",
+   "members": 1896,
+   "postsMonth": 28,
+   "privacy": "Private",
+   "kind": "town",
+   "match": [
+    "north chelmsford",
+    "broomfield",
+    "springfield",
+    "chelmer village",
+    "beaulieu"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "JOIN APPROVED 26 Dec 2026 (notification 'Welcome to North Chelmsford... Now you can post', seen 12:16). Group by My North Chelmsford, admins My North Chelmsford and 3 others, moderator Ann; private; 1,896 members, 28 posts a month. Rules read 12:16: be kind; no hate; no promotions or sales; rule 4: for North Chelmsford residents to discuss community issues, open to any local resident or organisation, but items that could be posted in Chelmsford-wide groups are likely to be deleted. So ONLY stories specifically about North Chelmsford (Broomfield, Springfield north, Chelmer Village, Beaulieu, Broomfield Hospital area); never Chelmsford-wide or county stories. No post on 26 Dec (no North Chelmsford story)."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
