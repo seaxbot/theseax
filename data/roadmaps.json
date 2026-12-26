@@ -100,6 +100,10 @@
   "town": "Aveley",
   "w": 1200
  },
+ "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal": {
+  "none": "roads called Pound Lane far apart near Basildon: not sure which",
+  "sig": "[[\"Pound Lane\"], \"Basildon\", null]"
+ },
  "basildon-broomfield-southend-hospitals-3000-christmas-gifts-patients": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
