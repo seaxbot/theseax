@@ -2,7 +2,7 @@
 
 **Southend United beat Hornchurch 2-1 at Roots Hall. Braintree Town won 3-2 at Chelmsford City with a goal four minutes from time.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Saturday 26 December 2026, 17:02 (UK time). Updated: Saturday 26 December 2026, 17:26. Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Saturday 26 December 2026, 17:02 (UK time). Updated: Saturday 26 December 2026, 22:25. Section: News. Topic: Sport.
 
 ## Key points
 
@@ -52,6 +52,14 @@ Callum Watts gave Billericay an early lead in the 1pm kick-off. Frank Vincent eq
 
 It was only Billericay's third league defeat of the season.
 
+## Essex Senior League results
+
+Saffron Walden Town came from 2-0 down at half-time to draw 2-2 at Halstead Town. The crowd was 435.
+
+Heybridge Swifts won 3-1 at Harwich & Parkeston, after it was 1-1 at the break. Basildon United won 3-1 at Hutton.
+
+You can see every team's festive scores in the [Sport section](https://theseax.com/#sport), under Results club by club.
+
 ## What is next?
 
 Billericay host Chelmsford at the Pulse Stadium on Monday 28 December, in the third derby of the holiday. It kicks off at 3pm.
@@ -71,6 +79,7 @@ Kick-off times can change. Check with the club before you travel.
 - [Football Web Pages: National League results](https://www.footballwebpages.co.uk/national-league/fixtures-results)
 - [Football Web Pages: National League South results](https://www.footballwebpages.co.uk/national-league-south/fixtures-results)
 - [Football Web Pages: League Two results](https://www.footballwebpages.co.uk/league-two/fixtures-results)
+- [Football Web Pages: Essex Senior League results](https://www.footballwebpages.co.uk/essex-senior-league/fixtures-results)
 
 ---
 Story page: https://theseax.com/story/southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026/
