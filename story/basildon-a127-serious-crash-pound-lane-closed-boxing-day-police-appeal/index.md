@@ -1,25 +1,39 @@
 # A127 shut near Basildon after serious crash, police appeal
 
-**A serious crash on Boxing Day morning has closed part of the A127. Police want witnesses and dashcam footage.**
+**The Southend-bound side is closed near Pound Lane. Police want dashcam footage and sightings of a damaged car.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Saturday 26 December 2026, 09:50 (UK time). Updated: Saturday 26 December 2026, 10:03. Section: News. Topic: Police.
 
 ## Key points
 
-- Crash at about 4am near Pound Lane
-- Closure runs from the A132 to Fairglen
-- Police ask about a damaged car seen overnight
+- Police expect the road to stay shut for some time
+- Officers want to hear about suspicious driving overnight
+- Quote incident 167 of 26 December
 
 ## The story
 
-Essex Police said the crash happened at about 4am on Saturday 26 December near Pound Lane, Basildon, on the Southend-bound side of the A127, the BBC reported.
+Part of the A127 near Basildon is closed after a serious crash at about 4am on Boxing Day.
 
-The road is shut between the A132 junction for Basildon and the A1245 at Fairglen, and police warned it would stay closed for some time. Officers want to hear from anyone who saw suspicious driving between Basildon and Southend overnight, including a damaged car still being driven, and from anyone with dashcam or CCTV footage.
+Essex Police said it happened on the Southend-bound side, close to Pound Lane. At about 7am the force said the road was shut and likely to stay that way for some time.
+
+The closure runs from the A132 junction for Basildon to the A1245 at the Fairglen Interchange, the BBC reported.
+
+Police have not said whether anyone was hurt.
+
+## Police appeal
+
+Officers want to hear from anyone who saw suspicious driving on the A127 between Basildon and Southend in the early hours. That could include a car being driven while visibly damaged.
+
+They are also asking for CCTV and dashcam footage. You can report online or use Live Chat on the [Essex Police website](https://www.essex.police.uk/), quoting incident 167 of 26 December.
+
+## Going to the football?
+
+About 10,000 people are expected at Roots Hall in Southend for a 3pm kick-off, and [most trains are not running today](https://theseax.com/story/essex-boxing-day-derbies-southend-hornchurch-roots-hall-chelmsford-braintree/). Check the roads before you leave and allow extra time.
 
 ## Sources
 
-- [BBC News](https://www.bbc.co.uk/news/articles/ckyvv38dy98do)
-- [BBC News (Yahoo)](https://www.yahoo.com/news/articles/police-appeal-serious-crash-closes-072915372.html)
+- [Essex Police](https://www.facebook.com/EPBasildon)
+- [BBC News: Police appeal after serious crash closes A-road](https://www.bbc.co.uk/news/articles/ckyvv38dy98do)
 
 ---
 Story page: https://theseax.com/story/basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal/

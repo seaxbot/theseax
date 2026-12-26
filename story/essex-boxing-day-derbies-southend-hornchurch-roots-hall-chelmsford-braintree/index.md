@@ -2,7 +2,7 @@
 
 **Southend United host Hornchurch at 3pm on Boxing Day. Chelmsford City have sold more than 2,100 tickets for Braintree Town's visit.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 25 December 2026, 05:31 (UK time). Updated: Friday 25 December 2026, 18:30. Section: News. Topic: Sport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 25 December 2026, 05:31 (UK time). Updated: Saturday 26 December 2026, 10:03. Section: News. Topic: Sport.
 
 ## Key points
 
@@ -20,6 +20,8 @@ Southend United expect about 10,000 fans at Roots Hall for the visit of Hornchur
 Both games kick off at 3pm. Colchester United and Billericay Town are both away from home.
 
 Plan the trip before you leave. No c2c trains run on Boxing Day, and Greater Anglia is only running a [limited Stansted Express](https://theseax.com/story/essex-last-trains-christmas-eve-2026-greater-anglia-c2c-elizabeth-line/). [Rain is also forecast](https://theseax.com/story/essex-boxing-day-weather-afternoon-rain-heavy-at-times-football/) for the afternoon.
+
+Drivers heading for Southend should also know that [part of the A127 near Basildon was shut](https://theseax.com/story/basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal/) this morning after a serious crash. Police expected it to stay closed for some time.
 
 ## Southend United v Hornchurch
 
