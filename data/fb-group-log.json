@@ -13385,6 +13385,33 @@
    "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
    "result": "live",
    "note": "19:02 run, single, live at once"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "m11-stansted-saffron-walden-j8-j9-multi-vehicle-crash-lanes-closed-boxing-day",
+   "t": 1798315500000,
+   "h": "M11 near Stansted: crash closes a lane each way and causes long queues",
+   "result": "live",
+   "note": "20:02 run; host Saffron Walden Residents + Add groups; found in my_posted_content",
+   "batch": "1226-2005-m11"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "m11-stansted-saffron-walden-j8-j9-multi-vehicle-crash-lanes-closed-boxing-day",
+   "t": 1798315500000,
+   "h": "M11 near Stansted: crash closes a lane each way and causes long queues",
+   "result": "live",
+   "note": "20:02 run; host Saffron Walden Residents + Add groups; found in my_posted_content",
+   "batch": "1226-2005-m11"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "m11-stansted-saffron-walden-j8-j9-multi-vehicle-crash-lanes-closed-boxing-day",
+   "t": 1798315500000,
+   "h": "M11 near Stansted: crash closes a lane each way and causes long queues",
+   "result": "live",
+   "note": "20:02 run; host Saffron Walden Residents + Add groups; found in my_posted_content",
+   "batch": "1226-2005-m11"
   }
  ],
  "joins": [
