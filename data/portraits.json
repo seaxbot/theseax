@@ -8513,5 +8513,21 @@
   "licenseUrl": "",
   "source": "https://lampardinquiry.org.uk/",
   "addedBy": "owner, 26 Dec 2026 19:46: use for all Lampard Inquiry stories, now and future"
+ },
+ {
+  "ids": [
+   "m11-stansted-saffron-walden-j8-j9-multi-vehicle-crash-lanes-closed-boxing-day"
+  ],
+  "match": "(?!x)x",
+  "name": "Queues on the M11 in Essex on Boxing Day evening",
+  "plainCaption": "Queues on the M11 at 7.53pm on Boxing Day. Traffic camera picture: National Highways",
+  "wide": "/img/people/m11-stansted-saffron-walden-j8-j9-multi-vehicle-crash-lanes-closed-boxing-day-wide.jpg",
+  "og": "/img/people/m11-stansted-saffron-walden-j8-j9-multi-vehicle-crash-lanes-closed-boxing-day-og.jpg",
+  "creator": "National Highways",
+  "provider": "National Highways",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://nationalhighways.co.uk/travel-updates/",
+  "addedBy": "owner instruction, 26 Dec 2026 19:57"
  }
 ]
