@@ -13036,9 +13036,9 @@
    "s": "m11-two-white-bmws-dangerous-driving-dashcam-appeal-christmas-day",
    "t": 1798272240000,
    "h": "M11: Police want dashcam footage of two white BMWs on Christmas Day",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1226-0804-m11-a",
-   "note": "crossposted, not in posted or pending at 08:19; do not post again"
+   "note": "crosspost batch, 08:02 run 26 Dec; crosspost notification seen 08:19"
   },
   {
    "g": "chelmsford-community-uk-3645",
@@ -13057,6 +13057,51 @@
    "result": "pending",
    "batch": "1226-0811-recycling-u",
    "note": "single, 08:02 run 26 Dec; lead, Seax exclusive; hook Braintree 46.2% from 54.3%, figures end before new bins in June; ?ref=fbg-x-braintree; story picture; submitted to admins"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273080000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0818-writtle-a",
+   "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273080000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0818-writtle-a",
+   "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273080000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0818-writtle-a",
+   "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273080000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0818-writtle-a",
+   "note": "crosspost batch, 08:02 run 26 Dec"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798273080000,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1226-0818-writtle-a",
+   "note": "crosspost batch, 08:02 run 26 Dec"
   }
  ],
  "joins": [
