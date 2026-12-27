@@ -2,7 +2,7 @@
 
 **Firefighters were called to several incidents across the county. They are asking people to take care when driving today.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 09:39 (UK time). Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 09:39 (UK time). Updated: Sunday 27 December 2026, 09:46. Section: News. Topic: Travel.
 
 ## Key points
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 Drivers in Essex are being asked to take care on Sunday 27 December after trees and debris came down on roads overnight.
 
-Essex County Fire and Rescue Service said it had been called to "multiple incidents" across the county. It put out the warning on Facebook shortly after 9am.
+Essex County Fire and Rescue Service said it had been called to "multiple incidents" across the county. Its website dates them from 8pm on Boxing Day, and it put out a warning on Facebook shortly after 9am today.
 
 The service has not said how many calls it took, which roads were affected or whether anyone was hurt. It shared a picture of a tree across a road in front of a fire engine, but did not say where or when it was taken.
 
@@ -38,17 +38,23 @@ Southend and Thurrock councils look after most of the roads in their own areas, 
 
 Stay well away from any fallen power lines. You can call UK Power Networks free on 105 or 0800 31 63 105. If people are in danger, call 999.
 
+## Watch for flooding on coast roads
+
+Some low roads by the sea could flood between 1pm and 3pm today. They include the Strood, the road on to Mersea Island. Our [flood alert story](https://theseax.com/story/essex-coast-flood-alerts-high-tide-27-december-trees-down/) lists the places named by the Environment Agency.
+
 ## Will it stay windy?
 
 The Met Office expects it to stay breezy in the East of England today, with most places dry. Winds are due to strengthen again tonight, and Monday is forecast to be windy with sunny spells.
 
-There were no weather warnings in force for Essex when The Seax checked at 9.45am.
+There were no Met Office weather warnings in force for Essex when The Seax checked at 9.45am. The flood alerts come from the Environment Agency.
 
 If you are travelling by train or bus, our [New Year guide](https://theseax.com/christmas-services/) lists the changes to services over the holidays.
 
 ## Sources
 
-- [Essex County Fire and Rescue Service](https://www.facebook.com/ECFRS)
+- [Essex County Fire and Rescue Service](https://www.essex-fire.gov.uk/incidents/multiple-trees-roads-across-essex-2026-12-26-20-00)
+- [Essex County Fire and Rescue Service on Facebook](https://www.facebook.com/ECFRS)
+- [Environment Agency: flood alert for the Clacton to St Peters Flat coast](https://check-for-flooding.service.gov.uk/target-area/051WACDV4C)
 - [Met Office: Andrewsfield readings](https://weather.metoffice.gov.uk/observations/u10r4r3u5)
 - [Met Office: Shoeburyness readings](https://weather.metoffice.gov.uk/observations/u10yejvp4)
 - [Met Office: weather warnings](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings)

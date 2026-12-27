@@ -14,23 +14,23 @@
  ],
  "items": [
   {
-   "id": "https://theseax.com/story/essex-coast-flood-alerts-high-tide-27-december-trees-down/",
-   "url": "https://theseax.com/story/essex-coast-flood-alerts-high-tide-27-december-trees-down/",
-   "title": "Essex coast flood alerts as high tides follow night of fallen trees",
-   "summary": "Flooding is possible on the Essex coast at lunchtime high tide. Firefighters cleared fallen trees from roads overnight.",
-   "content_text": "Flooding is possible on the Essex coast at lunchtime high tide. Firefighters cleared fallen trees from roads overnight.",
-   "date_published": "2026-12-27T09:50:00Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
    "id": "https://theseax.com/story/m11-harlow-stansted-j7a-j8-northbound-crash-reopened-27-december/",
    "url": "https://theseax.com/story/m11-harlow-stansted-j7a-j8-northbound-crash-reopened-27-december/",
    "title": "M11 crash closes motorway near Harlow for Sunday morning",
    "summary": "All lanes towards Stansted Airport were open again by 9am on Sunday 27 December, with no delays left.",
    "content_text": "All lanes towards Stansted Airport were open again by 9am on Sunday 27 December, with no delays left.",
    "date_published": "2026-12-27T09:50:00Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/essex-coast-flood-alerts-high-tide-27-december-trees-down/",
+   "url": "https://theseax.com/story/essex-coast-flood-alerts-high-tide-27-december-trees-down/",
+   "title": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "summary": "High tides are expected this afternoon, Sunday 27 December. The Strood to Mersea Island is one of the places named.",
+   "content_text": "High tides are expected this afternoon, Sunday 27 December. The Strood to Mersea Island is one of the places named.",
+   "date_published": "2026-12-27T09:46:16Z",
    "tags": [
     "News"
    ]

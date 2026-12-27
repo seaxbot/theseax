@@ -1,15 +1,14 @@
-# Essex coast flood alerts as high tides follow night of fallen trees
+# Essex coast flood alerts: low roads could flood from 1pm to 3pm
 
-**Flooding is possible on the Essex coast at lunchtime high tide. Firefighters cleared fallen trees from roads overnight.**
+**High tides are expected this afternoon, Sunday 27 December. The Strood to Mersea Island is one of the places named.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, West Mersea, Maldon, Hullbridge, Essex, England. Published: Sunday 27 December 2026, 09:50 (UK time). Section: News. Topic: Environment.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, West Mersea, Maldon, Hullbridge, Essex, England. Published: Sunday 27 December 2026, 09:46 (UK time). Section: News. Topic: Environment.
 
 ## Key points
 
-- Flooding possible 1pm to 3pm on Sunday 27 December
-- Places named include the Strood, Maldon Hythe and Hullbridge
-- Monday's high tide expected to be slightly higher
-- Report fallen trees to Essex Highways, or 999 if lives are at risk
+- Maldon Hythe, West Mersea and Hullbridge are also on the list
+- Monday's high tide is expected to be slightly higher
+- People are told not to walk or drive through flood water
 
 ## The story
 
@@ -23,11 +22,9 @@ Further south, tides will be high on the riversides at Battlesbridge and Hullbri
 
 Forecasters expect a peak of 2.96m at Clacton at 2pm, 0.65m above the normal tide tables, with a force 5 westerly wind. At Harwich the agency expects 2.78m, 0.61m above tide tables. It said Monday afternoon's high tide is expected to be slightly higher.
 
-## Trees down overnight
+## Fallen trees on the roads
 
-Essex County Fire and Rescue Service said crews went to several calls about trees and debris on roads across Essex from 8pm the night before. It asked drivers to take care.
-
-Fallen trees that do not put anyone in danger should be reported to Essex Highways, the fire service said. A tree on a road that is a risk to life should be reported on 999.
+Drivers are also being warned about trees and debris on roads after a windy Boxing Day. Read our [story on the fallen trees and who to call](https://theseax.com/story/essex-fallen-trees-debris-roads-fire-service-warning-27-december-2026/).
 
 ## What happens next
 
