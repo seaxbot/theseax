@@ -1247,3 +1247,11 @@ LIVE-CHECKED 20:03 TO 20:12, STILL PENDING (skip): OFFICIAL SPOTTED IN CLACTON, 
 POOL: nothing else fits; every other group has the day's stories, a pending Seax post, its daily or weekly limit used, or a topic rule against it. Halstead Community and Street Watch may take a post after 23:05.
 Groups today: 110 of 250; members reached 728,790.
 NEXT (21:02): new stories in edition.json first (M11 may update: check it is still current before any further M11 post); Brightlingsea approval; pending groups as they clear; Halstead after 23:05.
+
+# GROUPS DESK NOTE (26 Dec 21:10, 21:02 run, Boxing Day): NO POST CLICKS, POOL DRY, NO RATE LIMIT.
+NO LIMIT SEEN: no Post click this run. No block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since the M11 crash (19:54). Prebuilt queue offered only the derby results to The original City of Southend: not posted (sport results-only item, and that group already has 4 Seax posts today).
+LIVE-CHECKED 21:03 TO 21:08, STILL PENDING (skip): Brightlingsea and surrounding (Little Bromley; a "crossposted" notice shows but my_pending_content still lists it), Essex Traffic and Travel (4), Takeley and Canfield (1 + review), I Love Stansted Mountfitchet (1), Essex Is United (2), Epping Community Group (5 + review), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), South Ockendon News (1 + review), Wickford Chit Chat (1), Your Southend (1). So the M11 story could go nowhere new.
+POOL: rechecked in code: every on/caution group either has the day's fitting stories, a pending Seax post, a daily or weekly limit used, or an own-town or topic rule against the Essex-wide Lampard and recycling stories.
+Groups today: 110 of 250; members reached unchanged.
+NEXT (22:02): new stories in edition.json first (check M11 is still current before any M11 post); pending groups as they clear; Halstead Community and Street Watch after 23:05.
