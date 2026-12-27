@@ -2,7 +2,7 @@
 
 **A second Essex find, from Chelmsford, is up for the same prize. The public picks the winner.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester and Chelmsford, Essex, England. Published: Sunday 27 December 2026, 17:38 (UK time). Updated: Sunday 27 December 2026, 18:04. Section: News. Topic: Culture.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester and Chelmsford, Essex, England. Published: Sunday 27 December 2026, 17:38 (UK time). Updated: Sunday 27 December 2026, 18:21. Section: News. Topic: Culture.
 
 ## Key points
 
