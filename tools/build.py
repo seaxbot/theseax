@@ -1632,6 +1632,32 @@ def video_id(it):
     vid = str(it.get("video") or "")
     return vid if re.fullmatch(r"[A-Za-z0-9_-]{11}", vid) else ""
 
+def fb_top(it):
+    """The "embeds" entry marked "top": true (owner, 27 Dec 2026, 19:03: "put video at top of story"): a Facebook video
+    that takes the place of the main picture. The picture is still used on the front page and for sharing."""
+    for em in (it.get("embeds") or []):
+        if isinstance(em, dict) and em.get("type") == "fb" and em.get("top") is True and re.fullmatch(
+                r"https://www\.facebook\.com/reel/\d{5,25}", str(em.get("url") or "")):
+            return em
+    return None
+
+
+def fb_top_figure(em):
+    cap = E(str(em.get("caption") or "Video posted on Facebook"))
+    vert = em.get("vertical") is not False
+    src = ("https://www.facebook.com/plugins/video.php?href=" + quote(em["url"], safe="")
+           + f"&show_text=false&width={360 if vert else 560}&t=0")
+    box = "max-width:360px;aspect-ratio:9/16" if vert else "max-width:100%;aspect-ratio:16/9"
+    poster = str(em.get("poster") or "")
+    back = (f'<img src="{E(poster)}?v=1" width="1280" height="720" alt="" aria-hidden="true" loading="eager" '
+            'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">' if poster.startswith("/img/") else "")
+    return (f'<figure class="stock fbembed"><div style="position:relative;{box};margin:0 auto;background:#000;border-radius:10px;overflow:hidden">{back}'
+            f'<iframe src="{E(src)}" title="{cap}" scrolling="no" frameborder="0" allowfullscreen="true" '
+            'allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" '
+            'style="position:absolute;inset:0;width:100%;height:100%;border:0;overflow:hidden"></iframe></div>'
+            f'<figcaption>{cap}. <a href="{E(em["url"])}" target="_blank" rel="noopener">Watch on Facebook ↗</a></figcaption></figure>')
+
+
 def video_figure(it, fig):
     """Embedded YouTube video at the top of a story page (field "video": the 11-character YouTube id; optional
     "videoTitle" and "videoBy" for the caption). Owner's request, 18 Nov 2026 (Harlow Council's GTA 6 spoof): the video
@@ -2138,7 +2164,8 @@ def body_with_charts(it, body, opening=""):
         if fm:
             clean = (f"https://www.facebook.com/reel/{fm.group(1)}" if fm.group(1)
                      else f"https://www.facebook.com/{fm.group(2)}/videos/{fm.group(3)}")
-            fbembeds.append(dict(em, url=clean))
+            if em.get("top") is not True:  # shown at the top of the page instead
+                fbembeds.append(dict(em, url=clean))
     # Bold summarising opening paragraph on every story (owner, 23 Nov 2026: "Needs to be a bold summarising paragraph at
     # top of all stories with context and then into the story"; replaces the 20 and 21 Nov "straight into it" choice).
     # The summary sits first, after the picture, in bold; the body follows and must not repeat it (tools/repeats.py).
@@ -2552,6 +2579,8 @@ def story_page(sec, it, more):
                    + fig[len('<figure class="stock">'):]
                    + '<script>(function(){var f=document.querySelector(".flashfig");if(!f)return;var u=Date.parse(f.dataset.flashUntil);'
                    'function c(){if(Date.now()>=u){var b=f.querySelector(".flash");if(b)b.remove();return true}}if(!c())setInterval(c,60000)})();</script>')
+    if fb_top(it):  # a Facebook video leads the page (owner, 27 Dec 2026)
+        fig = fb_top_figure(fb_top(it))
     if video_id(it):  # the video leads the page (owner's request, 18 Nov 2026)
         fig = video_figure(it, fig)
         vo = {"@context": "https://schema.org", "@type": "VideoObject", "name": str(it.get("videoTitle") or title),
