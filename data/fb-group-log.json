@@ -14306,7 +14306,7 @@
    "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
    "t": 1798365954805,
    "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1227-1006-flood-tendring",
    "note": "10:02 run; flood alert, crosspost"
   },
@@ -14317,6 +14317,51 @@
    "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
    "result": "unconfirmed",
    "batch": "1227-1006-flood-tendring",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798366127506,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "live",
+   "batch": "1227-1008-flood-maldon-mersea",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798366127506,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "unconfirmed",
+   "batch": "1227-1008-flood-maldon-mersea",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798366127506,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "unconfirmed",
+   "batch": "1227-1008-flood-maldon-mersea",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798366127506,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "unconfirmed",
+   "batch": "1227-1008-flood-maldon-mersea",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "colchester-community-group-uk-11k-4215",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798366127506,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "unconfirmed",
+   "batch": "1227-1008-flood-maldon-mersea",
    "note": "10:02 run; flood alert, crosspost"
   }
  ],
