@@ -206,6 +206,7 @@ def apply(ed, pol=None):
         holder[key] = kept
     # front and lead must still point at stories that exist
     ids = {s.get("id") for s in ed.get("stories") or [] if isinstance(s, dict)}
+    ids |= {s.get("id") for s in (ed.get("sport") or {}).get("stories") or [] if isinstance(s, dict)}  # pinned sport stories (27 Dec 2026)
     if isinstance(ed.get("front"), list):
         ed["front"] = [i for i in ed["front"] if i in ids]
     return rep

@@ -266,7 +266,10 @@ def refresh_front(out):
     def score(s):
         return (s.get("weight") or 0) - (now - t(s)).total_seconds() / 3600 / FRONT_DECAY_H
     fresh.sort(key=score, reverse=True)
-    have = {s["id"] for s in stories}
+    # owner, 27 Dec 2026 21:46 ("if a quiet morning we can move sport previews up into main news top stories"): a pin may
+    # also name a sport story; it is shown from the sport list, so the story is never published twice.
+    sport_s = [s for s in ((out.get("sport") or {}).get("stories") or []) if isinstance(s, dict) and s.get("id")]
+    have = {s["id"] for s in stories} | {s["id"] for s in sport_s}
     # owner order (owner, 8 Dec 2026 20:18: "put sentencing first, fire second, Epping third"): edition.frontPin is a
     # list of {"id", "until"}; live pins go first, in that order, until their time passes.
     pins = [p.get("id") for p in out.get("frontPin") or [] if isinstance(p, dict) and p.get("id") in have and p.get("id") != lead
@@ -274,7 +277,7 @@ def refresh_front(out):
     # owner, 19 Dec 2026 00:11: "have a good mix of stories in front picker". Pins stay as the owner set them; the
     # rest are picked best-score first but at most 2 of one kind (crime and courts, politics and councils, health,
     # transport, ...) and at most 2 from one area, counting the lead and the pins. Gaps are then filled by score.
-    by = {s["id"]: s for s in stories}
+    by = {**{s["id"]: s for s in sport_s}, **{s["id"]: s for s in stories}}
     def fam(s):
         g = str(s.get("tag") or "").lower()
         for f, tags in FRONT_FAMILIES.items():
@@ -319,7 +322,7 @@ def refresh_front(out):
     for i in out.get("front") or []:
         if len(front) >= FRONT_N:
             break
-        if i in have and i not in front and i != lead and i not in drop:
+        if i in {s["id"] for s in stories} and i not in front and i != lead and i not in drop:
             front.append(i)
     out["front"] = front
 
