@@ -983,13 +983,11 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .clipbox .cb-bar{width:min(100%,1180px);display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:10px}
 .clipbox .cb-bar a{color:#fff;font-weight:700;font-size:15px;text-decoration:underline}
 .clipbox .cb-x{background:#fff;color:#1b2a44;border:0;border-radius:999px;font:inherit;font-weight:800;font-size:14px;padding:8px 16px;cursor:pointer}
-/* 24 Dec 2026 polish. Back to top (the front page is very long on a phone), a "New" flag on stories published since
-   the reader's last visit, and the Council Watch side panel no longer stretches into an empty block when few meetings are due. */
+/* 24 Dec 2026 polish. Back to top (the front page is very long on a phone), and the Council Watch side panel no longer stretches into an empty block when few meetings are due. */
 .totop{position:fixed;right:18px;bottom:18px;z-index:90;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font:700 21px/46px var(--sans);text-align:center;text-decoration:none;box-shadow:0 6px 20px rgba(14,27,48,.28);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
 .totop:hover{background:var(--red)}
 .totop:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-a.is-new h3::before{content:"New";display:inline-block;vertical-align:middle;position:relative;top:-2px;margin-right:7px;padding:3px 6px 3px;border-radius:4px;background:var(--red);color:#fff;font:800 10px/1 var(--sans);letter-spacing:.09em;text-transform:uppercase}
 @media (min-width:901px){.cw-side{align-self:start;position:sticky;top:16px}}
 @media (prefers-reduced-motion:reduce){.totop{transition:none}}
 @media print{.totop{display:none}}
@@ -6420,33 +6418,8 @@ function capList(containerSel, moreSel, limit, flag, label){
   kids.forEach((c,i) => c.style.display = (window[flag] || i < limit) ? "" : "none");
   more.innerHTML = total > limit ? `<button data-showall="${flag}">${window[flag] ? "Show fewer" : `Show all ${total} ${label}`}</button>` : "";
 }
-/* "New" flags (24 Dec 2026): a story first published since this reader's last visit gets a small New flag on its
-   headline. The last visit is kept on the reader's own device only. Nothing is flagged on a first visit, and the
-   flags stay put while the same tab is open. */
-const seaxSince = (function(){
-  try{
-    const now = Date.now();
-    if(sessionStorage.getItem("seax-since-set")) return +sessionStorage.getItem("seax-since") || 0;
-    const last = +localStorage.getItem("seax-last-visit") || 0;
-    const since = (last && now - last > 30 * 60000 && now - last < 14 * 864e5) ? last : 0;
-    sessionStorage.setItem("seax-since", String(since)); sessionStorage.setItem("seax-since-set", "1");
-    localStorage.setItem("seax-last-visit", String(now));
-    return since;
-  }catch(_){ return 0; }
-})();
-function markNew(){
-  if(!seaxSince || typeof ED === "undefined" || !ED) return;
-  try{
-    const when = {}, add = l => (Array.isArray(l) ? l : []).forEach(x => { if(x && x.id && x.time) when[x.id] = Date.parse(x.time); });
-    Object.keys(ED).forEach(k => { const v = ED[k]; if(Array.isArray(v)) add(v); else if(v && typeof v === "object" && Array.isArray(v.stories)) add(v.stories); });
-    const floor = Math.max(seaxSince, Date.now() - 36 * 3600000);
-    document.querySelectorAll('a[href^="/story/"]').forEach(a => {
-      if(a.closest("#leadPkg") || !a.querySelector("h3")) return;
-      const m = a.getAttribute("href").match(/^\/story\/([a-z0-9-]+)\//), t = m && when[m[1]];
-      a.classList.toggle("is-new", !!(t && t > floor && t <= Date.now() + 600000));
-    });
-  }catch(_){}
-}
+/* the red "New" flags on headlines were removed at the owner's request, 27 Dec 2026 */
+try{ localStorage.removeItem("seax-last-visit"); }catch(_){}
 function seaxToTop(){
   const b = document.getElementById("toTop"); if(!b || b.dataset.on) return; b.dataset.on = "1"; b.hidden = false; let on = false;
   const c = () => { const s = (window.scrollY || document.documentElement.scrollTop) > 1200; if(s !== on){ on = s; b.classList.toggle("show", s); } };
@@ -6462,7 +6435,6 @@ function fitClipLead(){
 }
 function afterRender(){
   fitClipLead();
-  markNew();
   fitLatest();
   renderAround();
   capList("#scores", "scoresMore", 5, "SEAX_SC_ALL", "sets of results");
