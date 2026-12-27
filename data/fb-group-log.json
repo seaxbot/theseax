@@ -15182,6 +15182,15 @@
    "result": "live",
    "batch": "1227-1220-trees-halsteadwatch",
    "note": "Scheduled 12:02 run 27 Dec; single, published at once, composer The Seax; Andrewsfield 42mph hook"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798374243036,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "pending",
+   "batch": "1227-1223-biz-tiptreecommunity",
+   "note": "Scheduled 12:02 run 27 Dec; single, composer The Seax; in my_pending_content (admin approval)"
   }
  ],
  "joins": [
