@@ -14216,9 +14216,9 @@
    "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
    "t": 1798358717380,
    "h": "Saffron Walden tops new ranking of the best places to live in Essex",
-   "result": "pending",
+   "result": "live",
    "batch": "1227-0816-lead-loughton",
-   "note": "Trial 2 Dec; 08:02 run Sun 27 Dec; single (other Epping Forest groups all have a Seax post pending); hook: Epping Forest best, North Weald, Matching and Sheering area (chart); ?ref=fbg-x-epping-forest; Saffron Walden story picture; composer The Seax; fbcheck OK; legal x3; submitted for admin approval, seen in my_pending_content 08:06"
+   "note": "Trial 2 Dec; 08:02 run Sun 27 Dec; single (other Epping Forest groups all have a Seax post pending); hook: Epping Forest best, North Weald, Matching and Sheering area (chart); ?ref=fbg-x-epping-forest; Saffron Walden story picture; composer The Seax; fbcheck OK; legal x3; submitted for admin approval, seen in my_pending_content 08:06; approved by admin, seen 09:05 27 Dec"
   },
   {
    "g": "our-southend-3387",
@@ -14237,6 +14237,24 @@
    "result": "live",
    "batch": "1227-0810-writtle-localsconnect",
    "note": "Trial 2 Dec; 08:02 run Sun 27 Dec; single; history feature (allowed on later days); sister Essex Locals Connected had it 26 Dec, not today; hook: Bruce family lords of Writtle from 1241, one historian believes he was born there, not everyone agrees; ?ref=fbg-x-chelmsford; statue picture; composer The Seax; fbcheck OK; legal x3; live at once in the feed 08:10"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798362345779,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "live",
+   "batch": "1227-0915-lazydays-canvey",
+   "note": "09:02 run; What's On, future event; crosspost"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
+   "t": 1798362345779,
+   "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
+   "result": "live",
+   "batch": "1227-0915-lazydays-canvey",
+   "note": "09:02 run; What's On, future event; crosspost"
   }
  ],
  "joins": [
