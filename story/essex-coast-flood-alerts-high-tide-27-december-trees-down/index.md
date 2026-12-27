@@ -1,26 +1,30 @@
-# Essex coast flood alerts: low roads could flood from 1pm to 3pm
+# Essex coast flood alerts stay in place for Monday's high tide
 
-**High tides are expected this afternoon, Sunday 27 December. The Strood to Mersea Island is one of the places named.**
+**Sunday afternoon's risk period has passed. The next one to watch is on Monday 28 December, when the tide may be higher.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, West Mersea, Maldon, Hullbridge, Essex, England. Published: Sunday 27 December 2026, 09:46 (UK time). Section: News. Topic: Environment.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, West Mersea, Maldon, Hullbridge, Essex, England. Published: Sunday 27 December 2026, 09:46 (UK time). Updated: Sunday 27 December 2026, 15:04. Section: News. Topic: Environment.
 
 ## Key points
 
-- Maldon Hythe, West Mersea and Hullbridge are also on the list
-- Monday's high tide is expected to be slightly higher
+- The alerts run from Clacton down to Shoeburyness
+- Roads at Maldon, West Mersea and Wallasea Island are at risk
 - People are told not to walk or drive through flood water
 
 ## The story
 
-Flood alerts cover most of the Essex coast on Sunday 27 December. The Environment Agency warned that high tides and the weather could flood low roads and seafronts between 1pm and 3pm.
+Flood alerts are still in place along the Essex coast after Sunday's high tide. The Environment Agency says the one on Monday afternoon is expected to be slightly higher.
+
+The agency had warned that low roads and seafronts could flood between 1pm and 3pm on Sunday 27 December. That time has now passed. Its alert pages had not been updated by 3pm, so they do not yet say whether any roads flooded.
 
 ## Where flooding is possible
 
-Places named by the agency include the Strood causeway to Mersea Island, Coast Road and the seafront car parks at West Mersea, and the Hythe and Promenade at Maldon. Clacton Promenade, Lee-over-Sands and Brightlingsea seafront may see waves breaking over and spray.
+Places named in the alerts include the Strood causeway to Mersea Island, Coast Road and the seafront car parks at West Mersea, and the Hythe and Promenade at Maldon. Waves may break over at Clacton Promenade, Lee-over-Sands and Brightlingsea seafront.
 
 Further south, tides will be high on the riversides at Battlesbridge and Hullbridge, and Creeksea Ferry Road onto Wallasea Island may flood. In the north of the county, water may reach the quay at Mistley.
 
-Forecasters expect a peak of 2.96m at Clacton at 2pm, 0.65m above the normal tide tables, with a force 5 westerly wind. At Harwich the agency expects 2.78m, 0.61m above tide tables. It said Monday afternoon's high tide is expected to be slightly higher.
+## When is the next high tide?
+
+High tide at West Mersea is due at about 3.10pm on Monday 28 December. Times differ along the coast, so check yours before you set off.
 
 ## Fallen trees on the roads
 
@@ -28,7 +32,9 @@ Drivers are also being warned about trees and debris on roads after a windy Boxi
 
 ## What happens next
 
-Locks and flood gates are being closed, the Environment Agency said, and its alerts will be updated by 10am on Monday 28 December or sooner if things change. It told people to avoid walking, cycling or driving through flood water. A flood alert is the lowest of its three levels and means flooding is possible.
+The Environment Agency said it would update the alerts by 10am on Monday, or sooner if things change. A flood alert is the lowest of its three levels and means flooding is possible.
+
+You can call its Floodline at any time on 0345 988 1188.
 
 ## Sources
 
@@ -36,6 +42,7 @@ Locks and flood gates are being closed, the Environment Agency said, and its ale
 - [Environment Agency: Crouch and Roach flood alert](https://check-for-flooding.service.gov.uk/target-area/051WACDV4D)
 - [Environment Agency: Felixstowe to Clacton flood alert](https://check-for-flooding.service.gov.uk/target-area/054WACDV4B)
 - [Essex County Fire and Rescue Service](https://www.essex-fire.gov.uk/incidents/multiple-trees-roads-across-essex-2026-12-26-20-00)
+- [The White Hart Inn, West Mersea: tide times](https://whitehartinnmersea.co.uk/tide-times/)
 
 ---
 Story page: https://theseax.com/story/essex-coast-flood-alerts-high-tide-27-december-trees-down/
