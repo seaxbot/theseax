@@ -2,7 +2,7 @@
 
 **Officers searched a house in Stanford-le-Hope on Christmas Eve. The 35-year-old from Tilbury is now back in prison.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Stanford-le-Hope, Essex, England. Published: Sunday 27 December 2026, 15:50 (UK time). Updated: Sunday 27 December 2026, 19:03. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Stanford-le-Hope, Essex, England. Published: Sunday 27 December 2026, 15:50 (UK time). Updated: Sunday 27 December 2026, 19:07. Section: News. Topic: Police.
 
 ## Key points
 
@@ -14,13 +14,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sta
 
 Essex Police has shared the moment its officers opened a wardrobe and found the wanted man they were looking for.
 
-The body camera footage was filmed at a house in Stanford-le-Hope just after 7am on Thursday 24 December. Officers can be seen looking around a bedroom before they find him crouched behind the wardrobe door.
+Body camera footage shows officers searching a bedroom at a house in Stanford-le-Hope, just after 7am on Thursday 24 December. Police said they found him crouched in the cupboard.
 
 ## Why was he wanted?
 
 The man, from Tilbury, had been let out of prison on licence. That means he had to follow certain rules after his release. Police said he broke them and had been trying to avoid officers.
 
-The force had reports that he was in the Stanford area and traced him to the house. Officers from its Operational Support Group carried out the search.
+Police had reports that he was in the Stanford area and traced him to the house. Officers from the Operational Support Group carried out the search.
 
 ## What happens to him now?
 
@@ -28,7 +28,7 @@ He was taken into custody and will serve the rest of his sentence in prison, Ess
 
 ## 'You can expect to see us'
 
-The force opened its Facebook post with the words "Knock, knock!" It said officers would be working through Christmas and New Year to find people who should be behind bars.
+"Knock, knock!" was how the force began its Facebook post. It said officers would be working through Christmas and New Year to find people who should be behind bars.
 
 If you know where a wanted person is, call Essex Police on 101. You can also call Crimestoppers on 0800 555 111 without giving your name.
 
