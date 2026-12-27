@@ -1303,3 +1303,11 @@ APPROVALS SEEN: Laindon residents (lead, 07:10), Tiptree Community Group (recycl
 Groups today: 76 of 250; members reached 458,631.
 NEXT (08:02): new stories in edition.json first; the lead is now in almost every group that can take it, so pending groups as they clear; Halstead Community and Street Watch after 23:05 only if a story fits.
 
+# GROUPS DESK NOTE (27 Dec 09:12, 09:02 run, Sun): 2 POST CLICKS, 3 GROUP POSTS (ALL LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: Post clicks 09:05 and 09:08 UK, 3 minutes apart; composer "The Seax" both times. No block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since the lead (StreetSuss, 05:29; edition.json last updated 07:07). POSTED: Lazydays 2027 line-up (What's On, future event) crossposted to All Things Canvey + Canvey Island chat (both LIVE, crosspost notice). Writtle Robert the Bruce history feature to SWF Locals Connected (LIVE).
+APPROVALS: Loughton Essex Mums and Dads lead (08:05) approved, logged live. Gosfield and Halstead and Maldon Burnham Chelmsford approvals were for posts already logged live.
+LIVE-CHECKED 09:04 TO 09:11, STILL PENDING (skip): Essex Is United (2: Coca-Cola truck, Southchurch library), Your Southend (1), Westcliff-on-Sea (1 + review), Colchester community page (3 + review), Essex 4539 (1 + review), We Are Southend (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Epping Community Group (5 + review), Braintree Essex Community (1), Wickford Chit Chat (1). Castle Point Community: nothing pending but Fridays only.
+NOT POSTED: yesterday's news (today-only rule) and the 25 Dec recycling investigation, as in earlier runs. Nothing else fits a group that is free: the desk is short of stories, not groups.
+Groups today: 78 of 250 (82 posts); members reached 478,966.
+NEXT (10:02): new stories in edition.json first; pending groups as they clear.
