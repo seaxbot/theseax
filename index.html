@@ -826,7 +826,14 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .ny-card p{margin:0;font-size:14.5px;font-weight:700}
 .ny-card p a,.ny-foot a{color:var(--red);text-decoration:underline;margin-right:14px;display:inline-block;padding:4px 0}
 .ny-foot{margin:14px 0 0;font-size:15px;font-weight:700}
-@media(max-width:760px){.ny-band{padding:16px}.ny-head h2{font-size:28px}.ny-cards{grid-template-columns:1fr}.ny-pick select{width:100%}}
+.ny-spon{display:flex;align-items:center;gap:16px;margin:16px 0 0;padding:12px;background:#fff;border:1px solid var(--hair);border-radius:10px;color:var(--ink);text-decoration:none}
+.ny-spon:hover{background:#fbf6ea}
+.ny-spon img{display:block;width:190px;height:auto;aspect-ratio:1200/655;object-fit:cover;border-radius:7px;flex:none}
+.ny-spon small{display:block;font-size:12.5px;font-weight:700;color:var(--muted);margin:0 0 4px}
+.ny-spon b{display:block;font-family:var(--serif);font-weight:800;font-size:19px;line-height:1.2;letter-spacing:-.015em}
+.ny-spon span span{display:block;font-size:15px;line-height:1.4;margin:4px 0 0}
+.ny-spon em{display:block;font-style:normal;font-weight:700;font-size:14.5px;color:var(--red);text-decoration:underline;margin:6px 0 0}
+@media(max-width:760px){.ny-spon{align-items:flex-start;gap:12px}.ny-spon img{width:112px}.ny-spon b{font-size:17px}.ny-band{padding:16px}.ny-head h2{font-size:28px}.ny-cards{grid-template-columns:1fr}.ny-pick select{width:100%}}
 /* ---------- Christmas in Essex (data/christmas-box.json, owner, 19 Dec 2026) ---------- */
 .xm-band{background:linear-gradient(160deg,#0f3d2a 0%,#14532d 55%,#1d6b3a 100%);border-top:6px solid #c8102e;border-radius:var(--r);padding:24px 24px 26px;color:#fff;position:relative;overflow:hidden;box-shadow:0 14px 34px -20px rgba(15,61,42,.75)}
 .xm-band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% 10%,rgba(255,214,102,.28),transparent 38%),radial-gradient(circle at 6% 95%,rgba(200,16,46,.22),transparent 40%);pointer-events:none}
@@ -5640,7 +5647,7 @@ fetch("/data/christmas-box.json", { cache: "no-store" }).then(r => r.ok ? r.json
 setInterval(() => { try{ renderXmas(); }catch(_){} }, 60000);
 /* New Year services box (owner, 27 Dec 2026): bin days by council, trains, buses, recycling centres and pharmacies, from
    data/newyear-box.json between its from and until times (UTC). Bin days come from data/xmas-services.json. */
-let NY = null, NYS = null;
+let NY = null, NYS = null, NYF = null; /* NYF: the sponsored feature from data/xmas-featured.json, shown at the foot of the box until its own end date (owner, 27 Dec 2026) */
 function nyBins(id){
   const c = ((NYS && NYS.councils) || []).find(x => x && x.id === id); if(!c) return "";
   const M = {Dec:[2026,11], Jan:[2027,0]}, t0 = new Date(); t0.setUTCHours(0,0,0,0);
@@ -5656,18 +5663,21 @@ function renderNewYear(){
   const now = Date.now(), x = NY, on = o => !o.until || now < +new Date(o.until);
   if(!(x && now >= +new Date(x.from) && now < +new Date(x.until))){ if(!el.hidden){ el.hidden = true; el.innerHTML = ""; } return; }
   const cards = (x.cards||[]).filter(on), also = (x.also||[]).filter(on), cs = (NYS && NYS.councils) || [];
-  const key = cards.length + "|" + also.length + "|" + cs.length + "|" + new Date().getUTCDate();
+  const sp = ((NYF && NYF.items) || []).filter(f => f && f.id && now >= +new Date(f.from) && now < +new Date(f.until))[0];
+  const key = (sp ? sp.id : "") + "|" + cards.length + "|" + also.length + "|" + cs.length + "|" + new Date().getUTCDate();
   if(!el.hidden && el.dataset.k === key) return;
   const was = (el.querySelector("select") || {}).value || "";
   el.dataset.k = key; el.hidden = false;
   el.innerHTML = `<div class="ny-band"><div class="ny-head"><h2>${esc(now >= +new Date(x.laterFrom) ? x.titleLater : x.title)}</h2><small>${esc(x.strap)}</small></div>
     ${cs.length ? `<div class="ny-bins"><div class="ny-pick"><label for="nySel">When is my bin day?</label><select id="nySel"><option value="">Choose your council</option>${cs.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("")}</select></div><div class="ny-out" id="nyOut" aria-live="polite"></div></div>` : ""}
     ${cards.length ? `<div class="ny-cards">${cards.map(c => `<div class="ny-card"><h3>${esc(c.title)}</h3><ul>${c.lines.map(l => `<li>${esc(l).replace(/&lt;(\/?)b&gt;/g,"<$1b>")}</li>`).join("")}</ul><p>${(c.links||[]).map(l => `<a href="${safeUrl(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a>`).join("")}</p></div>`).join("")}</div>` : ""}
-    <p class="ny-foot"><a href="${esc(x.guide)}">${esc(x.guideText)} →</a>${also.map(a => `<a href="/story/${encodeURIComponent(a.id)}/">${esc(a.text)}</a>`).join("")}</p></div>`;
+    <p class="ny-foot"><a href="${esc(x.guide)}">${esc(x.guideText)} →</a>${also.map(a => `<a href="/story/${encodeURIComponent(a.id)}/">${esc(a.text)}</a>`).join("")}</p>
+    ${sp ? `<a class="ny-spon" href="/story/${encodeURIComponent(sp.id)}/">${sp.image ? `<img src="${esc(sp.image)}" alt="${esc(sp.alt||"")}" width="1200" height="655" loading="lazy">` : ""}<span><small>Sponsored</small><b>${esc(sp.headline)}</b><span>${esc(sp.dek||"")}</span><em>${esc(sp.cta||"Read more")}</em></span></a>` : ""}</div>`;
   const sel = el.querySelector("select");
   if(sel){ sel.addEventListener("change", () => { document.getElementById("nyOut").innerHTML = nyBins(sel.value); }); if(was){ sel.value = was; document.getElementById("nyOut").innerHTML = nyBins(was); } }
 }
 fetch("/data/newyear-box.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(x => { NY = x; renderNewYear(); if(x && Date.now() < +new Date(x.until)) return fetch("/data/xmas-services.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => { NYS = d; renderNewYear(); }); }).catch(() => {});
+fetch("/data/xmas-featured.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(f => { NYF = f; renderNewYear(); }).catch(() => {});
 setInterval(() => { try{ renderNewYear(); }catch(_){} }, 60000);
 /* Competition box (owner, 30 Nov 2026: "should be it's own box"): a reader competition shown just below The Weekend,
    from data/competition.json between its from and until times (UTC). Hidden at all other times. */
