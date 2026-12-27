@@ -14696,6 +14696,51 @@
    "result": "unconfirmed",
    "batch": "1227-1030-trees-north",
    "note": "10:02 run; Essex-wide road warning, crosspost"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798367628282,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1034-business-chelmsford-county",
+   "note": "10:02 run; Essex-wide business story, crosspost"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798367628282,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "unconfirmed",
+   "batch": "1227-1034-business-chelmsford-county",
+   "note": "10:02 run; Essex-wide business story, crosspost"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798367628282,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "unconfirmed",
+   "batch": "1227-1034-business-chelmsford-county",
+   "note": "10:02 run; Essex-wide business story, crosspost"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798367628282,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "unconfirmed",
+   "batch": "1227-1034-business-chelmsford-county",
+   "note": "10:02 run; Essex-wide business story, crosspost"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798367628282,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "unconfirmed",
+   "batch": "1227-1034-business-chelmsford-county",
+   "note": "10:02 run; Essex-wide business story, crosspost"
   }
  ],
  "joins": [
