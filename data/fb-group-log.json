@@ -14264,6 +14264,60 @@
    "result": "live",
    "batch": "1227-0908-writtle-swf",
    "note": "09:02 run; history feature"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798365954805,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "live",
+   "batch": "1227-1006-flood-tendring",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798365954805,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "live",
+   "batch": "1227-1006-flood-tendring",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798365954805,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "unconfirmed",
+   "batch": "1227-1006-flood-tendring",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798365954805,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "unconfirmed",
+   "batch": "1227-1006-flood-tendring",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798365954805,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "unconfirmed",
+   "batch": "1227-1006-flood-tendring",
+   "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798365954805,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "unconfirmed",
+   "batch": "1227-1006-flood-tendring",
+   "note": "10:02 run; flood alert, crosspost"
   }
  ],
  "joins": [
