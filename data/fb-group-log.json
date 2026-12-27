@@ -15677,6 +15677,14 @@
    "result": "pending",
    "batch": "1227-1531-flood-swf",
    "note": "Scheduled 15:02 run 27 Dec; single; group clear (nothing pending, no declines); hook: Monday's tide slightly higher, high tides on the riverside at Battlesbridge; map picture; composer The Seax; fbcheck OK; legal x3; seen in my_pending_content (admin approval)"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798387518230,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "note": "Scheduled 16:02 run 27 Dec; single; seen live in group feed"
   }
  ],
  "joins": [
