@@ -13559,7 +13559,7 @@
    "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
    "t": 1798351550000,
    "h": "Saffron Walden tops new ranking of the best places to live in Essex",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1227-0605-streetsuss-southend",
    "note": "Sun 27 Dec 06:02 run; crosspost from The original City of Southend + Add groups; lead, Essex-wide, Southend hook (Leigh top in Southend, two in county top 20); ?ref=fbg-x-southend; Saffron Walden high street preview; composer The Seax; fbcheck OK; legal x3"
   },
@@ -13607,6 +13607,69 @@
    "result": "pending",
    "batch": "1227-0609-streetsuss-maldon",
    "note": "Sun 27 Dec 06:02 run; crosspost from MALDON + Add groups; Maldon hook (Maldon South top in district, 67.1); ?ref=fbg-x-maldon; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351928000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "live",
+   "batch": "1227-0612-streetsuss-tendring",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Frinton talk + Add groups; Tendring hook (Manningtree and Mistley top in Tendring); ?ref=fbg-x-tendring; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351928000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "live",
+   "batch": "1227-0612-streetsuss-tendring",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Frinton talk + Add groups; Tendring hook (Manningtree and Mistley top in Tendring); ?ref=fbg-x-tendring; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351928000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "live",
+   "batch": "1227-0612-streetsuss-tendring",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Frinton talk + Add groups; Tendring hook (Manningtree and Mistley top in Tendring); ?ref=fbg-x-tendring; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351928000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0612-streetsuss-tendring",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Frinton talk + Add groups; Tendring hook (Manningtree and Mistley top in Tendring); ?ref=fbg-x-tendring; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351928000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0612-streetsuss-tendring",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Frinton talk + Add groups; Tendring hook (Manningtree and Mistley top in Tendring); ?ref=fbg-x-tendring; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351928000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0612-streetsuss-tendring",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Frinton talk + Add groups; Tendring hook (Manningtree and Mistley top in Tendring); ?ref=fbg-x-tendring; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351928000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0612-streetsuss-tendring",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Frinton talk + Add groups; Tendring hook (Manningtree and Mistley top in Tendring); ?ref=fbg-x-tendring; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
   }
  ],
  "joins": [
