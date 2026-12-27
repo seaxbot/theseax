@@ -1,4 +1,5 @@
 ## OWNER RULE (17 Dec 2026, 14:50): ALWAYS USE THEIR PICTURE
+- READER CALL-OUT (owner, 27 Dec 2026): end every suitable new story with one short line asking readers to get in touch, e.g. "Were you there? Send your photos and memories to news@theseax.com." Plain address only, never a [link](mailto:...). Not on deaths, serious injury, police appeals, court, missing people, inquests, Lampard, asylum or held stories. Full rule at the top of ops/newsroom.md.
 "When you take email stories you must always use their pic!" Every story built from an email that came with a picture (attached or inline, or linked in the release) must use that picture as the main picture, cropped to 1200x655 (and 1200x630 og), credited as caption text to the sender. Pick the best one if there are several (people and the thing itself over logos and posters). Only use a map or library picture if the email truly had none. Never publish the story first and add the picture later.
 
 # Inbox desk: standing instructions (owner's request, Nov 2026)

@@ -1,4 +1,5 @@
 # OWNER RULE (Fri 18 Dec 2026, 22:13): "Constantly improve the site and your writing every time you post."
+- READER CALL-OUT (owner, 27 Dec 2026): end every suitable new story with one short line asking readers to get in touch, e.g. "Were you there? Send your photos and memories to news@theseax.com." Plain address only, never a [link](mailto:...). Not on deaths, serious injury, police appeals, court, missing people, inquests, Lampard, asylum or held stories. Full rule at the top of ops/newsroom.md.
 Every desk, every time it publishes:
 1. Before publishing, reread your story once as a reader would: cut any sentence that repeats, make the first line say the news plainly, check the headline is the best one you can write.
 2. After publishing, look at the live story page once: picture right, caption right, nothing cut off, links work. Fix anything wrong straight away.

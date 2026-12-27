@@ -126,6 +126,18 @@ def long_summaries(out, live):
     return bad
 
 
+def plain_emails(out):
+    """Story pages do not turn [name@site](mailto:name@site) into a link, so readers saw the raw code. Leave just the
+    address (owner, 27 Dec 2026)."""
+    fixed = []
+    for x in out.get("stories") or []:
+        if isinstance(x.get("body"), list):
+            b = [re.sub(r"\[([^\[\]]*)\]\(mailto:([^\s()?]+)[^\s()]*\)", r"\2", p) if isinstance(p, str) else p for p in x["body"]]
+            if b != x["body"]:
+                x["body"] = b; fixed.append(x.get("id"))
+    return fixed
+
+
 def list_bodies(out):
     """A story's body must be a list of paragraphs: the page builder skips a plain string, so the story page goes out
     blank (23 Nov 2026: the sport desk saved the Chelmsford v Maidstone report as one string and readers saw only the
@@ -445,6 +457,9 @@ def main():
         if dprobs:
             print("DIARY WARNINGS (fix next run):", " | ".join(dprobs[:8]))
         print("diary:", len(out["diary"]), "entries")
+        pe = plain_emails(out)
+        if pe:
+            print('EMAIL LINK CODE removed, type addresses as plain text:', ', '.join(pe))
         lb = list_bodies(out)
         if lb:
             print("BODY WAS A STRING, split into paragraphs (save body as a list):", ", ".join(lb))
