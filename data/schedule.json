@@ -127,6 +127,24 @@
    "cmd": "python3 data/scheduled/2026-12-26-recycling-lead.py",
    "done": "2026-12-26T05:31:07Z",
    "result": "ary\" appears in the summary and the point 1\nbuild: 934 story pages from this edition, 1661 in archive, 14 briefings, 14 files changed\nPUSHED 9516680 (attempt 1, remote was e5892bd)\n \n \nRECYCLING LEADS"
+  },
+  {
+   "id": "flood-lead-2026-12-27",
+   "at": "2026-12-27T12:00:00Z",
+   "until": "2026-12-27T14:30:00Z",
+   "repeat_until": "LEAD OK",
+   "cmd": "python3 data/scheduled/2026-12-27-leads.py flood",
+   "done": "",
+   "result": ""
+  },
+  {
+   "id": "business-lead-2026-12-27",
+   "at": "2026-12-27T15:00:00Z",
+   "until": "2026-12-27T19:00:00Z",
+   "repeat_until": "LEAD OK",
+   "cmd": "python3 data/scheduled/2026-12-27-leads.py business",
+   "done": "",
+   "result": ""
   }
  ]
 }
