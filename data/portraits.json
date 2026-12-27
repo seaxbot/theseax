@@ -8620,5 +8620,22 @@
   "licenseUrl": "",
   "source": "https://www.colchesterleisureworld.co.uk/",
   "addedBy": "owner supplied, 27 Dec 2026, 18:18 (\"use this for colchester health 20% story\")"
+ },
+ {
+  "ids": [
+   "colchester-lexden-lady-roman-coffin-current-archaeology-awards-2027"
+  ],
+  "match": "(?!x)x",
+  "name": "The decorated lead coffin of the Lexden Lady in a glass case at the exhibition From Burial to Biography",
+  "label": "Picture",
+  "plainCaption": "The Lexden Lady's lead coffin on show in Colchester. Picture: CATUK",
+  "wide": "/img/people/colchester-lexden-lady-roman-coffin-current-archaeology-awards-2027-wide.jpg",
+  "og": "/img/people/colchester-lexden-lady-roman-coffin-current-archaeology-awards-2027-og.jpg",
+  "creator": "CATUK",
+  "provider": "CATUK (Colchester Archaeological Trust)",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.thecolchesterarchaeologist.co.uk/",
+  "addedBy": "owner supplied, 27 Dec 2026, 18:21 (\"use this for the lexden lady story: credit: CATUK\")"
  }
 ]
