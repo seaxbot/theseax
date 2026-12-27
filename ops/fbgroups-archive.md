@@ -1311,3 +1311,11 @@ LIVE-CHECKED 09:04 TO 09:11, STILL PENDING (skip): Essex Is United (2: Coca-Cola
 NOT POSTED: yesterday's news (today-only rule) and the 25 Dec recycling investigation, as in earlier runs. Nothing else fits a group that is free: the desk is short of stories, not groups.
 Groups today: 78 of 250 (82 posts); members reached 478,966.
 NEXT (10:02): new stories in edition.json first; pending groups as they clear.
+
+# GROUPS DESK NOTE (27 Dec 10:40, 10:02 run, Sun): 11 POST CLICKS, 57 GROUP POSTS (54 LIVE, 3 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: Post clicks 10:05 to 10:36 UK, 3 minutes or more apart, at most 6 groups a click; composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins.
+NEW STORIES POSTED (all checked three times: official safety info and survey figures only, no people): Essex coast flood alerts (EA, 1pm to 3pm today) to 25 coast groups in Tendring, Mersea, Maldon, Burnham, Hullbridge/Rochford, Battlesbridge (Wickford Local, SWF Community Chat), each with its own named places; fallen trees warning (fire service) to 23 groups county-wide; East of England business confidence (Lloyds) to 9 groups. Maldon Burnham Chelmsford (flood), Halstead and the surrounding villages (trees) and Tiptree Community Group (trees) are PENDING admin approval.
+FACEBOOK DUPLICATED ONE CROSSPOST: the 10:11 trees batch (host The original City of Southend, one Post click) shows the post TWICE in Laindon residents, Essex UK Community, Thurrock and Essex traffic watch and Brentwood locals UK (second copy delivered about 10:23; host and Your East Tilbury have one). Not deleted (owner to decide). Logged in each post note. Every other batch checked in my_posted_content: one copy each. If it happens again, stop crossposting for that run.
+NOT POSTED: M11 J7a-J8 crash (weight 3, already reopened). Wickford Discussion Group not used: two groups of that name in the Add groups list.
+Groups today: 82 of 250 (139 posts); members reached 490,660. Most free groups had already had a post today, so new groups were few.
+NEXT (11:02): pending groups as they clear; the flood story only before 1pm (after 3pm it is past unless Monday's tide is the angle); the trees and business stories to groups still without them.
