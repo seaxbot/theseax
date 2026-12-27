@@ -2885,6 +2885,17 @@
   "none": "no road named",
   "sig": "[[], \"Saffron Walden\", null]"
  },
+ "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026": {
+  "after": 0,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-27T05:30:31Z",
+  "road": "Borough Lane",
+  "sig": "[[\"Borough Lane\"], \"Saffron Walden\", null]",
+  "src": "/img/maps/saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026.svg",
+  "town": "Saffron Walden",
+  "w": 1200
+ },
  "shenfield-priests-lane-97-homes-appeal-costs-brentwood-council": {
   "none": "no road called Priests Lane near Brentwood",
   "sig": "[[\"Priests Lane\"], \"Brentwood\", null]"
