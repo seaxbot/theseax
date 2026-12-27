@@ -1255,3 +1255,13 @@ LIVE-CHECKED 21:03 TO 21:08, STILL PENDING (skip): Brightlingsea and surrounding
 POOL: rechecked in code: every on/caution group either has the day's fitting stories, a pending Seax post, a daily or weekly limit used, or an own-town or topic rule against the Essex-wide Lampard and recycling stories.
 Groups today: 110 of 250; members reached unchanged.
 NEXT (22:02): new stories in edition.json first (check M11 is still current before any M11 post); pending groups as they clear; Halstead Community and Street Watch after 23:05.
+
+# GROUPS DESK NOTE (26 Dec 22:10, 22:02 run, Boxing Day): 1 POST CLICK, 1 GROUP POST (PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: one Post click at about 22:05 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since the M11 crash (19:54). M11 not posted again: last update 21:20 (one lane each way, 30-minute delays, easing), and every M11-fitting group is still pending.
+APPROVALS LOGGED LIVE: Braintree Essex Community (recycling exclusive, from 08:11) and Brightlingsea and surrounding (Little Bromley chimney fire).
+POSTED: Lampard Inquiry (Essex-wide, weight 6) to Braintree Essex Community & surrounding areas, single, PENDING admin approval (Lampard Inquiry logo preview). Brightlingsea now clear but has both of today's Tendring stories and takes Tendring stories only.
+LIVE-CHECKED 22:03 TO 22:09, STILL PENDING (skip): Essex Traffic and Travel (4), Takeley and Canfield (1 + review), I Love Stansted Mountfitchet (1), Essex Is United (2), Epping Community Group (5 + review), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), South Ockendon News (1 + review), Wickford Chit Chat (1), Your Southend (1), Essex breaking news (1 + review), Chelmsford Gossip (3), Westcliff (1 + review), What's on in Braintree (2), Colchester community page (3 + review), News Around Basildon (1), Thurrock- Essex (2).
+Groups today: 110 of 250; members reached 728,790.
+NEXT (23:02): new stories in edition.json first; pending groups as they clear; Halstead Community and Street Watch after 23:05.
+
