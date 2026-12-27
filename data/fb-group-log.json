@@ -14225,9 +14225,18 @@
    "s": "southend-lazydays-festival-2027-joel-corry-example-join-line-up",
    "t": 1798358899687,
    "h": "Southend's Lazydays Festival adds Joel Corry and Example for 2027",
-   "result": "pending",
+   "result": "live",
    "batch": "1227-0808-lazydays-oursouthend",
-   "note": "Trial 2 Dec; 08:02 run Sun 27 Dec; single; What's On for a July 2027 event (not dated news); hook: Corry and Example join, headliners, 23 to 25 July 2027; ?ref=fbg-x-southend; Joel Corry picture; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval' 08:08"
+   "note": "Trial 2 Dec; 08:02 run Sun 27 Dec; single; What's On for a July 2027 event (not dated news); hook: Corry and Example join, headliners, 23 to 25 July 2027; ?ref=fbg-x-southend; Joel Corry picture; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval' 08:08; admin approved, seen live in my_posted_content 08:11"
+  },
+  {
+   "g": "chelmsford-maldon-wickford-localsconnect-0934",
+   "s": "writtle-robert-the-bruce-essex-birthplace-christmas-feature",
+   "t": 1798359037087,
+   "h": "Writtle's royal riddle: was Robert the Bruce born in Essex?",
+   "result": "live",
+   "batch": "1227-0810-writtle-localsconnect",
+   "note": "Trial 2 Dec; 08:02 run Sun 27 Dec; single; history feature (allowed on later days); sister Essex Locals Connected had it 26 Dec, not today; hook: Bruce family lords of Writtle from 1241, one historian believes he was born there, not everyone agrees; ?ref=fbg-x-chelmsford; statue picture; composer The Seax; fbcheck OK; legal x3; live at once in the feed 08:10"
   }
  ],
  "joins": [
