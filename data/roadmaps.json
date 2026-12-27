@@ -1663,15 +1663,8 @@
   "sig": "[[], \"Southend\", null]"
  },
  "essex-coast-flood-alerts-high-tide-27-december-trees-down": {
-  "after": 2,
-  "h": 750,
-  "kicker": "Where it happened",
-  "made": "2026-12-27T09:37:48Z",
-  "road": "Coast Road",
-  "sig": "[[\"Coast Road\", \"Clacton Promenade\"], \"West Mersea\", null]",
-  "src": "/img/maps/essex-coast-flood-alerts-high-tide-27-december-trees-down.svg",
-  "town": "West Mersea",
-  "w": 1200
+  "none": "no road named",
+  "sig": "[[], \"West Mersea\", null]"
  },
  "essex-commissioner-roger-hirst-e-scooter-sales-should-be-banned": {
   "none": "no road named",
