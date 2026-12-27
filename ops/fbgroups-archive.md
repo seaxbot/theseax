@@ -1406,3 +1406,13 @@ POSTED: business confidence to UNITED THURROCK FORUM (single, submitted for admi
 LIVE-CHECKED 19:05, STILL PENDING (skip): Essex Is United (2), Epping Community Group (5 + review), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1). Halstead Community and Street Watch: one post per 24h, used 12:20 today.
 Groups today: 97 of 250 (247 posts).
 NEXT (20:02): new stories in edition.json first; pending groups as they clear.
+
+# GROUPS DESK NOTE (27 Dec 20:10, 20:02 run, Sun): NO POST CLICKS, NO FREE GROUP FOR TODAY'S STORIES.
+NO LIMIT SEEN: no Post click this run; no block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since 18:36 (Southminster Men's Shed, weight 4). Weight 6+ today: StreetSuss, business confidence, derby, Harlow Shifty (lead), fallen trees; flood alerts cancelled. Prebuilt queue (17:30) over 2 hours old, not used.
+APPROVALS LOGGED: business confidence in UNITED THURROCK FORUM (now live).
+LIVE-CHECKED 20:03 TO 20:09, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Epping Community Group (5 + review), Spotted in Southend (1), Your Southend (1), The Clacton On Sea Community Page (1), Colchester Community Notice Board (1), Wickford Chit Chat (1), Braintree Essex Community (1), Chelmsford Gossip (3), Thurrock- Essex (2), What's on in Braintree (2), My Southend on Sea (1), Kelvedon Hatch (1), Epping Forest Life (2), Rayleigh peoples group (1), Loughton Essex Group (1), News Around Basildon (1), Billericay discussion (1), Southend-on-Sea Notice Board (1), Chelmsford and Maldon Community (3). Participant review pending: South Ockendon News, Essex 4539, Waltham Abbey, Basildon and Surrounding areas, East Tilbury-Tilbury-Chadwell, Essex breaking news, Brentwood & Billericay Community Hub, Westcliff-on-Sea.
+LEFT OUT: every other on/caution group either has 3 Seax posts today, has had each fitting story, or is single-topic or own-town-only (Loughton Life, Ongar, Gosfield, Radwinter, Corringham: business confidence is a regional survey, not their town). Billericay Locals Connected left out of the derby (sister group 0934 has it today).
+Groups today: 97 of 250 (247 posts).
+NEXT (21:02): new stories in edition.json first; pending groups as they clear.
+
