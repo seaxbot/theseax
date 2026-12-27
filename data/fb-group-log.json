@@ -13814,6 +13814,42 @@
    "result": "unconfirmed",
    "batch": "1227-0624-streetsuss-chelmsford",
    "note": "Sun 27 Dec 06:02 run; crosspost from Chelmsford Community (UK) 3645 + Add groups; Chelmsford hook (eight of top 20, seven around Springfield, Springfield North third); ?ref=fbg-x-chelmsford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "colchester-community-group-uk-11k-4215",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798352871000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "pending",
+   "batch": "1227-0627-streetsuss-colchester",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Colchester Community Group (UK) + Add groups; Colchester hook (Abbey Field fourth in Essex, three in top 20); ?ref=fbg-x-colchester; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798352871000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0627-streetsuss-colchester",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Colchester Community Group (UK) + Add groups; Colchester hook (Abbey Field fourth in Essex, three in top 20); ?ref=fbg-x-colchester; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798352871000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0627-streetsuss-colchester",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Colchester Community Group (UK) + Add groups; Colchester hook (Abbey Field fourth in Essex, three in top 20); ?ref=fbg-x-colchester; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798352871000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0627-streetsuss-colchester",
+   "note": "Sun 27 Dec 06:02 run; crosspost from Colchester Community Group (UK) + Add groups; Colchester hook (Abbey Field fourth in Essex, three in top 20); ?ref=fbg-x-colchester; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
   }
  ],
  "joins": [
