@@ -336,5 +336,10 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Newland_Street,_Witham_-_geograph.org.uk_-_7167860.jpg",
   "commonsFile": "File:Newland_Street,_Witham_-_geograph.org.uk_-_7167860.jpg"
+ },
+ "wivenhoe": {
+  "what": "Wivenhoe and the River Colne",
+  "own": true,
+  "credit": "Visit Colchester"
  }
 }

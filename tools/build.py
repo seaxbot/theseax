@@ -1190,7 +1190,7 @@ TOWN_ALIAS = [(re.compile(r), k) for r, k in [
     (r"^(maldon|heybridge)$", "maldon"), (r"^burnham([- ]on[- ]crouch)?$", "burnham"), (r"^south woodham ferrers$", "swf"),
     (r"^rayleigh$", "rayleigh"), (r"^rochford$", "rochford"), (r"^canvey( island)?$", "canvey"), (r"^(south )?benfleet$", "benfleet"),
     (r"^clacton(-on-sea)?$", "clacton"), (r"^frinton(-on-sea)?$", "frinton"), (r"^walton(-on-the-naze)?$", "walton"),
-    (r"^(harwich|dovercourt)$", "harwich"), (r"^brightlingsea$", "brightlingsea"), (r"^((west|east) )?mersea( island)?$", "mersea")]]
+    (r"^(harwich|dovercourt)$", "harwich"), (r"^brightlingsea$", "brightlingsea"), (r"^wivenhoe$", "wivenhoe"), (r"^((west|east) )?mersea( island)?$", "mersea")]]
 DRAWN_SEASON_RX = re.compile(r"new year'?s? eve|new year celebrations|new year fireworks|hogmanay|new year'?s? day|bonfire|firework|guy fawkes|hallowe'?en|trick[- ]or[- ]treat|pumpkin|\beaster\b", re.I)
 SPORT_PHOTO_FILES = {"football": ["football", "football-2", "football-3", "football-4"], "cricket": ["cricket"], "tennis": ["tennis"],
                      "rugby": ["rugby"], "cycling": ["cycling"], "icehockey": ["icehockey"], "golf": ["golf"], "racing": ["racing"], "boxing": ["boxing"]}
@@ -1365,7 +1365,7 @@ def fallback_photo(it, sec, card):
     if cr.get("own"):  # the owner's own photo (Shoeburyness and Foulness, owner's rule, 14 Nov 2026): no credit line
         w, h = jpeg_size(os.path.join(ROOT, "img", "places", tk + ".jpg"))
         return (f'<figure class="stock"><img src="/img/places/{tk}.jpg?v=1" width="{w}" height="{h}" alt="Library photo: {E(cr.get("what"))}" loading="eager" fetchpriority="high">'
-                f'<figcaption><b>{E(cr.get("what"))}</b>. Library image, not the scene of this story.</figcaption></figure>',
+                f'<figcaption><b>{E(cr.get("what"))}</b>. Library image, not the scene of this story.{" Picture: " + E(cr["credit"]) + "." if cr.get("credit") else ""}</figcaption></figure>',
                 f"/img/og/place-{tk}.jpg")
     lic = cr.get("license") or ""
     licl = "public domain" if lic in ("Public domain", "CC0") else lic
