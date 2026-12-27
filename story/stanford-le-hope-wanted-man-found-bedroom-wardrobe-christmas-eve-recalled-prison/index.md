@@ -2,7 +2,7 @@
 
 **Police found the 35-year-old Tilbury man on Christmas Eve. He had broken his licence conditions and is now back in prison.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Stanford-le-Hope, Essex, England. Published: Sunday 27 December 2026, 15:50 (UK time). Updated: Sunday 27 December 2026, 18:16. Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Stanford-le-Hope, Essex, England. Published: Sunday 27 December 2026, 15:50 (UK time). Updated: Sunday 27 December 2026, 18:24. Section: News. Topic: Police.
 
 ## Key points
 
