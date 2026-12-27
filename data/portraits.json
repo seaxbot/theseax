@@ -8579,5 +8579,22 @@
   "licenseUrl": "",
   "source": "https://theseax.com/",
   "addedBy": "owner, 27 Dec 2026 (\"Use this for the business confidence story\")"
+ },
+ {
+  "ids": [
+   "old-leigh-thameside-mummers-boxing-day-play-dragon-crooked-billet-2026"
+  ],
+  "name": "Old Leigh, Leigh-on-Sea",
+  "label": "Picture",
+  "wide": "/img/people/leigh-ward-by-election-southend-10-december-eight-candidates-preview-wide.jpg",
+  "og": "/img/people/leigh-ward-by-election-southend-10-december-eight-candidates-preview-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner session, 27 Dec 2026",
+  "match": "(?!x)x",
+  "plainCaption": "Old Leigh, where the Thameside Mummers perform every Boxing Day. Picture: The Seax"
  }
 ]
