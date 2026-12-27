@@ -15542,6 +15542,33 @@
    "result": "pending",
    "batch": "1227-1329-streetsuss-utf",
    "note": "Scheduled 13:02 run 27 Dec; single; submitted for admin approval"
+  },
+  {
+   "g": "chelmsford-maldon-wickford-localsconnect-0934",
+   "s": "billericay-town-chelmsford-city-derby-sold-out-28-december-2026",
+   "t": 1798378828092,
+   "h": "Billericay v Chelmsford City sold out: do not travel without a ticket",
+   "result": "live",
+   "batch": "1227-1340-derby-billericay",
+   "note": "Scheduled 13:02 run 27 Dec; crosspost; host live"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "billericay-town-chelmsford-city-derby-sold-out-28-december-2026",
+   "t": 1798378828092,
+   "h": "Billericay v Chelmsford City sold out: do not travel without a ticket",
+   "result": "unconfirmed",
+   "batch": "1227-1340-derby-billericay",
+   "note": "Scheduled 13:02 run 27 Dec; crosspost; host live"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "billericay-town-chelmsford-city-derby-sold-out-28-december-2026",
+   "t": 1798378828092,
+   "h": "Billericay v Chelmsford City sold out: do not travel without a ticket",
+   "result": "unconfirmed",
+   "batch": "1227-1340-derby-billericay",
+   "note": "Scheduled 13:02 run 27 Dec; crosspost; host live"
   }
  ],
  "joins": [
