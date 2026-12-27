@@ -1284,3 +1284,13 @@ LEFT OUT FOR THE LEAD (Seax post pending): Maldon Essex Local, Braintree Essex C
 Groups today: 52 of 250; members reached 408,685.
 NEXT (07:02): new stories in edition.json first; the lead to groups still without it as pending posts clear (county groups, Clacton, Epping, Halstead after 23:05).
 
+
+# GROUPS DESK NOTE (27 Dec 07:35, 07:02 run, Sun): 10 POST CLICKS, 24 GROUP POSTS (ALL LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: Post clicks 07:05 to 07:30 UK, 3 minutes or more apart; composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since the lead (StreetSuss, 05:29). POSTED: the lead to groups that did not have it, by council area with that area's chart figure: Uttlesford (Saffron Walden Community, Bishops Stortford group), Basildon (Laindon residents, approved; Wickford Unhinged), Chelmsford (NEW Beaulieu, Chelmsford social, chelmsford community page, SWF Locals Connected), Braintree (Braintree Hub, Coggeshall essex), Tendring (Local Community Harwich, Holland on sea news, Frinton connect, DOVERCOURT NO RULES), Southend (Leigh-on-Sea 506, OUR SOUTHEND 287, Southend Benfleet and Rochford), Maldon (Burnham on Crouch, Burnham Juicy Gossip, Burnham Chit Chat), Essex-wide (Essex UK Community, OUR ESSEX, Now that's what I call an Essex community), Thurrock (Real Stanford Le Hope). All confirmed live by crosspost notice or my_posted_content.
+LEFT OUT: Wickford Local and SWF Community Chat (own-town-only rules, no local figure); Essex Locals Connected (sister of Billericay Locals Connected, which had it); Burnham UNCENSORED (one post every few days); Ongar (perWeek 1); North Chelmsford (rule 4: items that suit Chelmsford-wide groups get deleted); Chelmsford Community (UK) 3332 (Wednesdays only).
+STILL PENDING (live-checked 07:03 to 07:28, skip): Essex Is United (2), Epping Community Group (5 + review), OFFICIAL SPOTTED IN CLACTON (1), Maldon Essex Local (1), Braintree Essex Community (1, Lampard: NOT approved, despite the 23:02 note), Thurrock- Essex (2), South Ockendon News (1 + review), spotted in clacton and surrounding (4 + review), Rochford Area Community (1, the lead from 06:37).
+APPROVALS SEEN: Laindon residents (lead, 07:10), Tiptree Community Group (recycling exclusive, already logged live). "Welcome to North Chelmsford" and "Welcome to Rochford Area Community" notifications (both already members).
+Groups today: 76 of 250; members reached 458,631.
+NEXT (08:02): new stories in edition.json first; the lead is now in almost every group that can take it, so pending groups as they clear; Halstead Community and Street Watch after 23:05 only if a story fits.
+
