@@ -13760,6 +13760,24 @@
    "result": "unconfirmed",
    "batch": "1227-0618-streetsuss-braintree",
    "note": "Sun 27 Dec 06:02 run; crosspost from Braintree Hub - Community Group + Add groups; Braintree hook (Braintree West and Rayne top in district, 67.6); ?ref=fbg-x-braintree; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798352497000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "live",
+   "batch": "1227-0621-streetsuss-uttlesford",
+   "note": "Sun 27 Dec 06:02 run; crosspost from saffron walden residents + Add groups; Saffron Walden hook (top in Essex, six of top 20, Borough Lane fifth in England); ?ref=fbg-x-uttlesford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. Skipped LoveGreatDunmow, I Love Stansted, Takeley (Seax post pending)"
+  },
+  {
+   "g": "radwinter-saffron-walden-7353",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798352497000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0621-streetsuss-uttlesford",
+   "note": "Sun 27 Dec 06:02 run; crosspost from saffron walden residents + Add groups; Saffron Walden hook (top in Essex, six of top 20, Borough Lane fifth in England); ?ref=fbg-x-uttlesford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. Skipped LoveGreatDunmow, I Love Stansted, Takeley (Seax post pending)"
   }
  ],
  "joins": [
