@@ -14777,6 +14777,15 @@
    "result": "live",
    "batch": "1227-1036-business-wickford-loughton",
    "note": "10:02 run; Essex-wide business story, crosspost"
+  },
+  {
+   "g": "burnham-on-crouch-community-uncensored",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798369510925,
+   "h": "Essex coast flood alerts: low roads could flood from 1pm to 3pm",
+   "result": "live",
+   "batch": "1227-1104-flood-burnham",
+   "note": "Scheduled 11:02 run 27 Dec; single; hook: Creeksea Ferry Road onto Wallasea; seen in feed 'Just now'"
   }
  ],
  "joins": [
