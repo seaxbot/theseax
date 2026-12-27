@@ -134,8 +134,8 @@
    "until": "2026-12-27T14:30:00Z",
    "repeat_until": "LEAD OK",
    "cmd": "python3 data/scheduled/2026-12-27-leads.py flood",
-   "done": "",
-   "result": ""
+   "done": "2026-12-27T12:01:40Z",
+   "result": "ebruary-2027: paragraph 10 repeats paragraph 9\nbuild: 955 story pages from this edition, 1682 in archive, 14 briefings, 901 files changed\nPUSHED 47d3efa (attempt 1, remote was 73c8088)\n \n \nLEAD OK set"
   },
   {
    "id": "business-lead-2026-12-27",
