@@ -1265,3 +1265,13 @@ LIVE-CHECKED 22:03 TO 22:09, STILL PENDING (skip): Essex Traffic and Travel (4),
 Groups today: 110 of 250; members reached 728,790.
 NEXT (23:02): new stories in edition.json first; pending groups as they clear; Halstead Community and Street Watch after 23:05.
 
+
+# GROUPS DESK NOTE (26 Dec 23:08, 23:02 run, Boxing Day): 2 POST CLICKS, 2 GROUP POSTS (BOTH LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: Post clicks at about 23:04 and 23:06 UK; composer "The Seax" both times. No block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since the M11 crash (19:54). M11 has reopened (owner, 22:51): not posted.
+POSTED: Lampard Inquiry (Essex-wide, weight 6) to Halstead Community and Street Watch (single, LIVE; note: clicked about 25 seconds short of 24 hours after its 25 Dec 23:05 post, my clock misread) and Maldon juicy Gossip (single, LIVE). Both in Published.
+APPROVALS LOGGED LIVE: Braintree Essex Community (Lampard, from 22:05).
+LIVE-CHECKED 23:03 TO 23:06, STILL PENDING (skip): Basildon & surroundings crimewatch (1, Page launch post), Wickford Chit Chat (1), Your Southend (1), Essex Is United (2), News Around Basildon (1), Essex 4539 (1 + review), Rayleigh peoples group (1), Westcliff (1 + review), The Chelmsford and Maldon Community Group (3). So the A127 appeal could go nowhere new. Left out: Chelmsford-Maldon-Wickford LocalsConnect (sister network already had Lampard today), United Thurrock Forum (rats post pending), Castle Point Community (Fridays only), Burnham Uncensored (one post every few days; last 25 Dec).
+Groups today: 111 of 250; members reached 747,190.
+NEXT (Sun 27 Dec, 06:02): new day; StreetSuss best places to live story leads from 05:30; pending groups as they clear.
+
