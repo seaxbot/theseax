@@ -2,7 +2,7 @@
 
 **Colchester's council-run leisure centres have launched a New Year offer. It aims to get more people exercising in 2027.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Sunday 27 December 2026, 15:50 (UK time). Updated: Sunday 27 December 2026, 18:11. Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Sunday 27 December 2026, 15:50 (UK time). Updated: Sunday 27 December 2026, 18:18. Section: News. Topic: Community.
 
 ## Key points
 
