@@ -8584,17 +8584,17 @@
   "ids": [
    "old-leigh-thameside-mummers-boxing-day-play-dragon-crooked-billet-2026"
   ],
-  "name": "Old Leigh, Leigh-on-Sea",
+  "match": "(?!x)x",
+  "name": "A performer in costume with a tankard outside the Crooked Billet",
   "label": "Picture",
-  "wide": "/img/people/leigh-ward-by-election-southend-10-december-eight-candidates-preview-wide.jpg",
-  "og": "/img/people/leigh-ward-by-election-southend-10-december-eight-candidates-preview-og.jpg",
-  "creator": "The Seax",
-  "provider": "The Seax",
+  "plainCaption": "One of the performers outside the Crooked Billet on Boxing Day. Picture: Jack, Friends of Southend",
+  "wide": "/img/people/old-leigh-mummers-2026-main-wide.jpg",
+  "og": "/img/people/old-leigh-mummers-2026-main-og.jpg",
+  "creator": "Jack, Friends of Southend",
+  "provider": "Friends of Southend",
   "license": "",
   "licenseUrl": "",
-  "source": "",
-  "addedBy": "owner session, 27 Dec 2026",
-  "match": "(?!x)x",
-  "plainCaption": "Old Leigh, where the Thameside Mummers perform every Boxing Day. Picture: The Seax"
+  "source": "https://www.facebook.com/friendsofsouthend",
+  "addedBy": "owner, 27 Dec 2026, 10:40 (\"Use these pics from Friends of Southend ... with credit to: Jack\")"
  }
 ]
