@@ -14813,6 +14813,60 @@
    "result": "live",
    "batch": "1227-1110-mummers-southend",
    "note": "Scheduled 11:02 run 27 Dec; crosspost from The original City of Southend (host, seen in feed) + New Leigh (seen in my_posted_content); ref=fbg-x-southend; w5 today's community story"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798370096964,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1114-biz-frinton",
+   "note": "Scheduled 11:02 run 27 Dec; crosspost from Frinton talk (host, seen in feed); Laindon by crosspost notice, others seen in my_posted_content; ref=fbg-x-essex"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798370096964,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1114-biz-frinton",
+   "note": "Scheduled 11:02 run 27 Dec; crosspost from Frinton talk (host, seen in feed); Laindon by crosspost notice, others seen in my_posted_content; ref=fbg-x-essex"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798370096964,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1114-biz-frinton",
+   "note": "Scheduled 11:02 run 27 Dec; crosspost from Frinton talk (host, seen in feed); Laindon by crosspost notice, others seen in my_posted_content; ref=fbg-x-essex"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798370096964,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1114-biz-frinton",
+   "note": "Scheduled 11:02 run 27 Dec; crosspost from Frinton talk (host, seen in feed); Laindon by crosspost notice, others seen in my_posted_content; ref=fbg-x-essex"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798370096964,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1114-biz-frinton",
+   "note": "Scheduled 11:02 run 27 Dec; crosspost from Frinton talk (host, seen in feed); Laindon by crosspost notice, others seen in my_posted_content; ref=fbg-x-essex"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798370096964,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1114-biz-frinton",
+   "note": "Scheduled 11:02 run 27 Dec; crosspost from Frinton talk (host, seen in feed); Laindon by crosspost notice, others seen in my_posted_content; ref=fbg-x-essex"
   }
  ],
  "joins": [
