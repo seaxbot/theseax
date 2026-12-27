@@ -1,8 +1,8 @@
-# Old Leigh: dragon turns up for Boxing Day play after 'flu' appeal
+# Old Leigh Boxing Day tradition continues folk theme
 
 **The Thameside Mummers were back outside the Crooked Billet, weeks after asking the public to help find them a new dragon.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Sunday 27 December 2026, 10:38 (UK time). Updated: Sunday 27 December 2026, 10:47. Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Sunday 27 December 2026, 10:38 (UK time). Updated: Sunday 27 December 2026, 10:51. Section: News. Topic: Community.
 
 ## Key points
 
