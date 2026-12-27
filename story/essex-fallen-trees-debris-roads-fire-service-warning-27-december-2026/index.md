@@ -2,7 +2,7 @@
 
 **Firefighters were called to several incidents across the county. They are asking people to take care when driving today.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 09:39 (UK time). Updated: Sunday 27 December 2026, 10:47. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 09:39 (UK time). Updated: Sunday 27 December 2026, 18:32. Section: News. Topic: Travel.
 
 ## Key points
 
@@ -38,15 +38,15 @@ Southend and Thurrock councils look after most of the roads in their own areas, 
 
 Stay well away from any fallen power lines. You can call UK Power Networks free on 105 or 0800 31 63 105. If people are in danger, call 999.
 
-## Watch for flooding on coast roads
+## Flood alerts lifted
 
-Some low roads by the sea could flood between 1pm and 3pm today. They include the Strood, the road on to Mersea Island. Our [flood alert story](https://theseax.com/story/essex-coast-flood-alerts-high-tide-27-december-trees-down/) lists the places named by the Environment Agency.
+Flood alerts for the Essex coast were lifted on Sunday afternoon. The Environment Agency said there was no longer a threat of flooding. Read our [flood alert story](https://theseax.com/story/essex-coast-flood-alerts-high-tide-27-december-trees-down/).
 
 ## Will it stay windy?
 
 The Met Office expects it to stay breezy in the East of England today, with most places dry. Winds are due to strengthen again tonight, and Monday is forecast to be windy with sunny spells.
 
-There were no Met Office weather warnings in force for Essex when The Seax checked at 9.45am. The flood alerts come from the Environment Agency.
+There were no Met Office weather warnings in force for Essex when The Seax checked at 9.45am.
 
 If you are travelling by train or bus, our [New Year guide](https://theseax.com/christmas-services/) lists the changes to services over the holidays.
 
