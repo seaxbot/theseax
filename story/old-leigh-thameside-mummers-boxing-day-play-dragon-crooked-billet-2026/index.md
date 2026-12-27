@@ -2,7 +2,7 @@
 
 **The Thameside Mummers were back outside the Crooked Billet, weeks after asking the public to help find them a new dragon.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Sunday 27 December 2026, 10:38 (UK time). Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Sunday 27 December 2026, 10:38 (UK time). Updated: Sunday 27 December 2026, 10:41. Section: News. Topic: Community.
 
 ## Key points
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Lei
 
 A dragon made it to Old Leigh for a much-loved Boxing Day folk play, a month after the performers feared they would not have one.
 
-The Thameside Mummers perform outside the Crooked Billet pub in Leigh-on-Sea every year. Photos shared by the Friends of Southend page show this year's cast in costume on Saturday 26 December, with a dragon among them.
+The Thameside Mummers perform outside the Crooked Billet pub in Leigh-on-Sea every year. Photos taken by Jack, from the Friends of Southend Facebook page, show this year's cast in costume on Saturday 26 December, with a dragon among them.
 
 ## Why did they need a dragon?
 
