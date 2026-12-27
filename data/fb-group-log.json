@@ -15137,6 +15137,42 @@
    "result": "pending",
    "batch": "1227-1214-trees-tiptree",
    "note": "Scheduled 12:02 run 27 Dec; crosspost; in my_pending_content"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798373871651,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1217-biz-easttilbury",
+   "note": "Scheduled 12:02 run 27 Dec; host of crosspost, published at once, composer The Seax"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798373871651,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "unconfirmed",
+   "batch": "1227-1217-biz-easttilbury",
+   "note": "Scheduled 12:02 run 27 Dec; crosspost"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798373871651,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "unconfirmed",
+   "batch": "1227-1217-biz-easttilbury",
+   "note": "Scheduled 12:02 run 27 Dec; crosspost"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798373871651,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "unconfirmed",
+   "batch": "1227-1217-biz-easttilbury",
+   "note": "Scheduled 12:02 run 27 Dec; crosspost"
   }
  ],
  "joins": [
