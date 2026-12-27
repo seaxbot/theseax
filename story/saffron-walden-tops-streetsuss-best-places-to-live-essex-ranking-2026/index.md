@@ -1,15 +1,14 @@
-# Saffron Walden tops new ranking of the best places to live in Essex
+# Essex's best places to live: see the top spot near you
 
-**One corner of the town comes fifth in England. See which spot scores best in your council area.**
+**Saffron Walden comes first and Chelmsford has the most entries in a new ranking based on crime, schools, health and house prices.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Saffron Walden, Essex, England. Published: Sunday 27 December 2026, 05:29 (UK time). Section: News. Topic: Property.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Saffron Walden, Essex, England. Published: Sunday 27 December 2026, 05:29 (UK time). Updated: Sunday 27 December 2026, 09:26. Section: News. Topic: Property.
 
 ## Key points
 
-- Six of the top 20 Essex neighbourhoods are in the town
-- Chelmsford has the most, with eight
-- The score covers crime, schools, health, cost and more
-- It ranks small areas of about 1,500 people, not whole towns
+- Six of the top 20 neighbourhoods are in Saffron Walden
+- One part of the town is ranked fifth in England
+- It scores small areas of about 1,500 people, not whole towns
 
 ## The story
 
