@@ -14001,7 +14001,7 @@
    "t": 1798355123662,
    "h": "Saffron Walden tops new ranking of the best places to live in Essex",
    "result": "live",
-   "batch": "1227-0715-streetsuss-uttlesford",
+   "batch": "1227-0705-streetsuss-uttlesford",
    "note": "Sun 27 Dec 07:02 run; crosspost from Saffron Walden Community + Add groups; Uttlesford hook (StreetSuss puts Saffron Walden top in Essex, Borough Lane fifth of 31,433 in England, six of top 20); ?ref=fbg-x-uttlesford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
   },
   {
@@ -14009,9 +14009,27 @@
    "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
    "t": 1798355123662,
    "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "live",
+   "batch": "1227-0705-streetsuss-uttlesford",
+   "note": "Sun 27 Dec 07:02 run; crosspost from Saffron Walden Community + Add groups; Uttlesford hook (StreetSuss puts Saffron Walden top in Essex, Borough Lane fifth of 31,433 in England, six of top 20); ?ref=fbg-x-uttlesford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3; crosspost notification seen 07:06"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798355319185,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "pending",
+   "batch": "1227-0708-streetsuss-basildon",
+   "note": "Sun 27 Dec 07:02 run; crosspost from Laindon residents and community + Add groups; Basildon hook (Billericay Queen's Park top in borough, 69.4; Saffron Walden top in Essex); ?ref=fbg-x-basildon; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. Laindon held for admin approval. Wickford Local left out (Wickford-only rule, story has no Wickford figure)"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798355319185,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
    "result": "unconfirmed",
-   "batch": "1227-0715-streetsuss-uttlesford",
-   "note": "Sun 27 Dec 07:02 run; crosspost from Saffron Walden Community + Add groups; Uttlesford hook (StreetSuss puts Saffron Walden top in Essex, Borough Lane fifth of 31,433 in England, six of top 20); ?ref=fbg-x-uttlesford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+   "batch": "1227-0708-streetsuss-basildon",
+   "note": "Sun 27 Dec 07:02 run; crosspost from Laindon residents and community + Add groups; Basildon hook (Billericay Queen's Park top in borough, 69.4; Saffron Walden top in Essex); ?ref=fbg-x-basildon; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. Laindon held for admin approval. Wickford Local left out (Wickford-only rule, story has no Wickford figure)"
   }
  ],
  "joins": [
