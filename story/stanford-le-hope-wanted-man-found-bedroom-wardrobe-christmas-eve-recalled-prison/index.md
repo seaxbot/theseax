@@ -2,7 +2,7 @@
 
 **Police found the 35-year-old Tilbury man on Christmas Eve. He had broken his licence conditions and is now back in prison.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Stanford-le-Hope, Essex, England. Published: Sunday 27 December 2026, 15:50 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Stanford-le-Hope, Essex, England. Published: Sunday 27 December 2026, 15:50 (UK time). Updated: Sunday 27 December 2026, 18:16. Section: News. Topic: Police.
 
 ## Key points
 
@@ -18,7 +18,7 @@ The 35-year-old, from Tilbury, had broken the conditions of his licence from an 
 
 ## How he was found
 
-Officers from the force's Operational Support Group searched the property and found him in the cupboard. Essex Police said he was taken into custody and will now serve the rest of his sentence in prison. The force has not named him, and no new charge has been reported.
+Officers from the force's Operational Support Group searched the property and found him in the cupboard. The force shared body camera footage of the search on Facebook, with the man's face blurred. It said he was taken into custody and will now serve the rest of his sentence in prison. The force has not named him, and no new charge has been reported.
 
 ## Working through the holidays
 
@@ -26,8 +26,8 @@ A police spokesperson said officers would be "working all through the Christmas 
 
 ## Sources
 
-- [Your Thurrock](https://www.yourthurrock.com/2026/12/27/tilbury-man-found-by-police-in-cupboard-and-returned-to-prison/)
-- [BBC News](https://www.beloud.com/news/154323716)
+- [Essex Police](https://www.facebook.com/reel/1220155613680574/)
+- [Your Thurrock: report](https://www.yourthurrock.com/2026/12/27/tilbury-man-found-by-police-in-cupboard-and-returned-to-prison/)
 
 ---
 Story page: https://theseax.com/story/stanford-le-hope-wanted-man-found-bedroom-wardrobe-christmas-eve-recalled-prison/
