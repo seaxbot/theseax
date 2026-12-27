@@ -13374,8 +13374,8 @@
    "s": "thurrock-council-rat-infestations-action-plan-motion-eight-weeks",
    "t": 1798308935000,
    "h": "Thurrock council told to bring rat action plan within eight weeks",
-   "result": "pending",
-   "note": "18:02 run",
+   "result": "live",
+   "note": "18:02 run; approved by admin (notification seen 13:07 27 Dec; nothing pending 13:25)",
    "batch": "1226-1815-thurrock-rats-b"
   },
   {
@@ -15524,6 +15524,15 @@
    "result": "live",
    "batch": "1227-1323-trees-harlow",
    "note": "Scheduled 13:02 run 27 Dec; crosspost; host live; crosspost seen in my_posted_content"
+  },
+  {
+   "g": "wickford-discussion-group-3159",
+   "s": "essex-east-england-business-confidence-lowest-uk-lloyds-december-2026",
+   "t": 1798378013297,
+   "h": "Essex region drops from first to last for business confidence",
+   "result": "live",
+   "batch": "1227-1326-biz-wickforddiscussion",
+   "note": "Scheduled 13:02 run 27 Dec; single; live"
   }
  ],
  "joins": [
