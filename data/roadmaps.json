@@ -362,6 +362,10 @@
   "town": "Braintree",
   "w": 1200
  },
+ "braintree-town-captain-elliot-thorpe-joins-maidenhead-united-steve-pitt": {
+  "none": "roads called Cressing Road far apart near Braintree: not sure which",
+  "sig": "[[\"Cressing Road\"], \"Braintree\", null]"
+ },
  "braintree-town-chairman-lee-harding-resigns-players-unpaid-wages": {
   "none": "no road named",
   "sig": "[[], \"Braintree\", null]"
