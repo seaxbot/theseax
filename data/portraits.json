@@ -5316,7 +5316,8 @@
  {
   "ids": [
    "colchester-leisure-world-rebuild-ruled-out-cabinet-2-december",
-   "colchester-council-cabinet-leisure-world-budget-gap-december"
+   "colchester-council-cabinet-leisure-world-budget-gap-december",
+   "colchester-leisure-world-20-percent-off-memberships-new-year-2027"
   ],
   "name": "The fitness pool at Leisure World Colchester",
   "label": "Picture",
@@ -8613,5 +8614,22 @@
   "licenseUrl": "",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/harlow-repeat-drug-dealer-jailed-for-more-than-five-years/",
   "addedBy": "owner request 27 Dec 2026, 13:23 (owner's rule: pictures from the Essex Police website)"
+ },
+ {
+  "ids": [
+   "stanford-le-hope-wanted-man-found-bedroom-wardrobe-christmas-eve-recalled-prison"
+  ],
+  "match": "(?!x)x",
+  "name": "A man with his face blurred standing inside a wardrobe, lit by a police torch",
+  "label": "Picture",
+  "plainCaption": "The moment officers found the man in the wardrobe. His face was blurred by police. Picture: Essex Police body camera footage",
+  "wide": "/img/people/stanford-le-hope-wanted-man-found-bedroom-wardrobe-christmas-eve-recalled-prison-wide.jpg",
+  "og": "/img/people/stanford-le-hope-wanted-man-found-bedroom-wardrobe-christmas-eve-recalled-prison-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.facebook.com/reel/1220155613680574/",
+  "addedBy": "owner request 27 Dec 2026, 18:14; still taken from the force's own Facebook video, not from a broadcaster's copy"
  }
 ]
