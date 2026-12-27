@@ -367,9 +367,12 @@ Source: [c2c: festive travel 14 December to 4 January](https://www.c2c-online.co
 
 - First Bus in Essex: most routes run a Saturday service on Christmas Eve, with earlier last buses. No First buses on Christmas Day. On Boxing Day and New Year's Day there are no services in the Basildon and Hadleigh areas, only the X10 and X30 in the Chelmsford area, and the X20 plus a limited 51 and 54 around Colchester.
 - Sunday 27 and Monday 28 December run a Sunday service; 29 to 31 December mostly a Saturday service. Normal timetables return on Monday 4 January. Colchester gets a new First Bus network from 20 December.
-- Other operators, including Arriva, set their own Christmas timetables: check their websites or Traveline before you travel.
+- Arriva in Harlow, Southend and the rest of Essex: a Sunday service on 27 and 28 December, mostly a Saturday service from 29 to 31 December with an early finish on New Year's Eve, and no buses on New Year's Day.
+- Thurrock's 375 bus is free on Monday 28 December and Friday 1 January. Single bus fares are capped at £2 from 1 January.
+- For other operators, check their websites or Traveline before you travel.
 
 Source: [First Bus: Christmas and New Year travel in Essex](https://www.firstbus.co.uk/essex/plan-journey/christmas-new-year-travel-essex)
+Source: [Arriva: Christmas and New Year services in Herts and Essex](https://www.arrivabus.co.uk/christmas-service-information-herts-and-essex)
 
 ## Pharmacies, GPs and health
 
