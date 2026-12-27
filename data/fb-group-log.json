@@ -14651,6 +14651,51 @@
    "result": "unconfirmed",
    "batch": "1227-1027-flood-maldon-small",
    "note": "10:02 run; flood alert, crosspost"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "essex-fallen-trees-debris-roads-fire-service-warning-27-december-2026",
+   "t": 1798367460973,
+   "h": "Essex drivers warned as trees and debris fall on roads overnight",
+   "result": "pending",
+   "batch": "1227-1030-trees-north",
+   "note": "10:02 run; Essex-wide road warning, crosspost"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "essex-fallen-trees-debris-roads-fire-service-warning-27-december-2026",
+   "t": 1798367460973,
+   "h": "Essex drivers warned as trees and debris fall on roads overnight",
+   "result": "unconfirmed",
+   "batch": "1227-1030-trees-north",
+   "note": "10:02 run; Essex-wide road warning, crosspost"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "essex-fallen-trees-debris-roads-fire-service-warning-27-december-2026",
+   "t": 1798367460973,
+   "h": "Essex drivers warned as trees and debris fall on roads overnight",
+   "result": "unconfirmed",
+   "batch": "1227-1030-trees-north",
+   "note": "10:02 run; Essex-wide road warning, crosspost"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "essex-fallen-trees-debris-roads-fire-service-warning-27-december-2026",
+   "t": 1798367460973,
+   "h": "Essex drivers warned as trees and debris fall on roads overnight",
+   "result": "unconfirmed",
+   "batch": "1227-1030-trees-north",
+   "note": "10:02 run; Essex-wide road warning, crosspost"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "essex-fallen-trees-debris-roads-fire-service-warning-27-december-2026",
+   "t": 1798367460973,
+   "h": "Essex drivers warned as trees and debris fall on roads overnight",
+   "result": "unconfirmed",
+   "batch": "1227-1030-trees-north",
+   "note": "10:02 run; Essex-wide road warning, crosspost"
   }
  ],
  "joins": [
