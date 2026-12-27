@@ -2,7 +2,7 @@
 
 **The East of England was the UK's most confident region in October. By December it was at the bottom, Lloyds figures show.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 10:09 (UK time). Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 10:09 (UK time). Updated: Sunday 27 December 2026, 10:47. Section: News. Topic: Business.
 
 ## Key points
 
@@ -54,7 +54,7 @@ The published regional figures do not say why confidence fell. Across the UK, fi
 
 UK prices rose by 3.6% in the year to November. The British Chambers of Commerce says two thirds of firms are worried about rising prices.
 
-Do you run a business in Essex? Tell us how you feel about 2027 at [news@theseax.com](mailto:news@theseax.com).
+Do you run a business in Essex? Tell us how you feel about 2027 at news@theseax.com.
 
 ## Sources
 

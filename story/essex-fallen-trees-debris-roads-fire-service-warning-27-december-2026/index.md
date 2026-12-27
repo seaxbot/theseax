@@ -2,7 +2,7 @@
 
 **Firefighters were called to several incidents across the county. They are asking people to take care when driving today.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 09:39 (UK time). Updated: Sunday 27 December 2026, 09:46. Section: News. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 09:39 (UK time). Updated: Sunday 27 December 2026, 10:47. Section: News. Topic: Travel.
 
 ## Key points
 
@@ -49,6 +49,8 @@ The Met Office expects it to stay breezy in the East of England today, with most
 There were no Met Office weather warnings in force for Essex when The Seax checked at 9.45am. The flood alerts come from the Environment Agency.
 
 If you are travelling by train or bus, our [New Year guide](https://theseax.com/christmas-services/) lists the changes to services over the holidays.
+
+Has a tree come down near you? If it is safe, take a photo and send it to news@theseax.com. Please tell us where it is, who took the picture and that we can use it.
 
 ## Sources
 

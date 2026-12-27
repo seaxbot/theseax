@@ -2,7 +2,7 @@
 
 **Saffron Walden comes first and Chelmsford has the most entries in a new ranking based on crime, schools, health and house prices.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Saffron Walden, Essex, England. Published: Sunday 27 December 2026, 05:29 (UK time). Updated: Sunday 27 December 2026, 09:26. Section: News. Topic: Property.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Saffron Walden, Essex, England. Published: Sunday 27 December 2026, 05:29 (UK time). Updated: Sunday 27 December 2026, 10:47. Section: News. Topic: Property.
 
 ## Key points
 
@@ -55,6 +55,8 @@ StreetSuss tested its list by changing the weights 200 times. Saffron Walden sta
 Each entry is a small area, so other streets nearby can score lower. Twelve of the 1,111 Essex neighbourhoods could not be scored, mostly in the countryside.
 
 You can [look up your own postcode](https://streetsuss.co.uk/) for free. The next ranking is due in spring 2027.
+
+What makes your part of Essex a great place to live? Tell us at news@theseax.com.
 
 ## Sources
 

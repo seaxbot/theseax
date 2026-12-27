@@ -2,7 +2,7 @@
 
 **The Thameside Mummers were back outside the Crooked Billet, weeks after asking the public to help find them a new dragon.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Sunday 27 December 2026, 10:38 (UK time). Updated: Sunday 27 December 2026, 10:41. Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Sunday 27 December 2026, 10:38 (UK time). Updated: Sunday 27 December 2026, 10:47. Section: News. Topic: Community.
 
 ## Key points
 
@@ -40,7 +40,7 @@ Friends of Southend, which shared the [photos on Facebook](https://www.facebook.
 
 ## Did you go?
 
-Were you there, or were you the dragon? Send your photos and memories to [news@theseax.com](mailto:news@theseax.com). Please tell us who took the pictures and that we can use them.
+Were you there, or were you the dragon? Send your photos and memories to news@theseax.com. Please tell us who took the pictures and that we can use them.
 
 ## Sources
 
