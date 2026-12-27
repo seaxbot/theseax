@@ -15569,6 +15569,24 @@
    "result": "live",
    "batch": "1227-1340-derby-billericay",
    "note": "Scheduled 13:02 run 27 Dec; crosspost; host live; crosspost seen in my_posted_content"
+  },
+  {
+   "g": "spotted-in-harlow-1919",
+   "s": "harlow-shafique-khan-shifty-drug-line-jailed-december-2026",
+   "t": 1798379030407,
+   "h": "Harlow dealer who ran 'Shifty' drug line is back in prison",
+   "result": "live",
+   "batch": "1227-1343-khan-harlow",
+   "note": "Scheduled 13:02 run 27 Dec; crosspost; sentenced case, hook from police facts only; both seen live"
+  },
+  {
+   "g": "waltham-abbey-community-safety-4703",
+   "s": "harlow-shafique-khan-shifty-drug-line-jailed-december-2026",
+   "t": 1798379030407,
+   "h": "Harlow dealer who ran 'Shifty' drug line is back in prison",
+   "result": "live",
+   "batch": "1227-1343-khan-harlow",
+   "note": "Scheduled 13:02 run 27 Dec; crosspost; sentenced case, hook from police facts only; both seen live"
   }
  ],
  "joins": [
