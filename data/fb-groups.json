@@ -9086,6 +9086,20 @@
    "status": "off",
    "perWeek": 0,
    "note": "Vetted 26 Dec 2026 16:24: rule 5 'Local memories only ... please don't use the group for any other purpose'; no self-promotion. OFF."
+  },
+  {
+   "id": "1573974466258187",
+   "key": "newport-essex-business-services-8187",
+   "name": "Newport, Essex and surrounding villages - Business/Services",
+   "members": 3000,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "newport"
+   ],
+   "status": "off",
+   "perWeek": 0,
+   "note": "Join approved 27 Dec 2026 (notification 'Welcome to Newport, Essex and... Now you can post', seen 12:25 run; the join was made outside the desk). About read 12:26: a business group for local businesses in Newport and nearby villages, advertising up to 3 times a week. OFF: business-advert group, not a news or community group."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
