@@ -14030,6 +14030,42 @@
    "result": "unconfirmed",
    "batch": "1227-0708-streetsuss-basildon",
    "note": "Sun 27 Dec 07:02 run; crosspost from Laindon residents and community + Add groups; Basildon hook (Billericay Queen's Park top in borough, 69.4; Saffron Walden top in Essex); ?ref=fbg-x-basildon; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. Laindon held for admin approval. Wickford Local left out (Wickford-only rule, story has no Wickford figure)"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798355499881,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "live",
+   "batch": "1227-0711-streetsuss-chelmsford",
+   "note": "Sun 27 Dec 07:02 run; crosspost from NEW Beaulieu Residents Group + Add groups; Chelmsford hook (Springfield North third in Essex, 74.5; eight of top 20, seven around Springfield); ?ref=fbg-x-chelmsford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. SWF Community Chat left out (SWF issues only)"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798355499881,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0711-streetsuss-chelmsford",
+   "note": "Sun 27 Dec 07:02 run; crosspost from NEW Beaulieu Residents Group + Add groups; Chelmsford hook (Springfield North third in Essex, 74.5; eight of top 20, seven around Springfield); ?ref=fbg-x-chelmsford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. SWF Community Chat left out (SWF issues only)"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798355499881,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0711-streetsuss-chelmsford",
+   "note": "Sun 27 Dec 07:02 run; crosspost from NEW Beaulieu Residents Group + Add groups; Chelmsford hook (Springfield North third in Essex, 74.5; eight of top 20, seven around Springfield); ?ref=fbg-x-chelmsford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. SWF Community Chat left out (SWF issues only)"
+  },
+  {
+   "g": "swf-locals-connected-2508",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798355499881,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0711-streetsuss-chelmsford",
+   "note": "Sun 27 Dec 07:02 run; crosspost from NEW Beaulieu Residents Group + Add groups; Chelmsford hook (Springfield North third in Essex, 74.5; eight of top 20, seven around Springfield); ?ref=fbg-x-chelmsford; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3. SWF Community Chat left out (SWF issues only)"
   }
  ],
  "joins": [
