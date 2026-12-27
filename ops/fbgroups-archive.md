@@ -1356,3 +1356,14 @@ LIVE-CHECKED 14:03 TO 14:18, STILL PENDING (skip): Braintree Essex Community (1)
 Groups today: 95 of 250 (236 posts); members reached 598,607. The big groups are still blocked by old pending posts; free groups have had today's stories.
 NEXT (15:02): new stories in edition.json first; Kelvedon, Tiptree & Feering can take a second story (business confidence or StreetSuss) after 15:17; Loughton Mums and Dads can take trees after 15:08 (its third today); pending groups as they clear.
 
+
+# GROUPS DESK NOTE (27 Dec 15:33, 15:02 run, Sun): 3 POST CLICKS, 3 GROUP POSTS (2 LIVE, 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: Post clicks 15:18 to 15:27 UK, singles, at least 3 minutes apart; composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins.
+UPDATED STORY at 15:06: the flood story is now "Essex coast flood alerts stay in place for Monday's high tide" (Monday 28 Dec, high tide at West Mersea about 3.10pm). Same story id, so only groups that never had it: posted after its first 15 minutes.
+POSTED: business confidence to Kelvedon, Tiptree & Feering group (live). Monday flood alerts to Mersea Locals all things local (Strood and Coast Road hook; approved within 3 minutes, live) and South Woodham Ferrers Information Page (Battlesbridge hook; PENDING admin approval; the group was clear and has no declines).
+CORRECTIONS: Loughton Essex Mums and Dads: the 14:08 Shifty post is PENDING, not live (log corrected), so no trees post there. Halstead and the surrounding villages business confidence crosspost now live.
+NOW OFF: Clacton on Sea Community Hub (THE ORIGINAL): my_declined_content shows 3 earlier Seax link posts "automatically declined" for "reshared content from outside the group". Not posted.
+LIVE-CHECKED 15:04 TO 15:28, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Braintree Essex Community (1), Chelmsford Gossip (3), Wickford Chit Chat (1), Essex 4539 (1 + review), South Ockendon News (1 + review), Your Southend (1), Colchester community page (3 + review), Colchester Community Notice Board (1), Westcliff (1), The Clacton On Sea Community Page (1), Thurrock- Essex (2), Epping Forest Life (2), Halstead Things going on (1), Spotted in Southend (1), What's on in Braintree (2), Rochford Area Community (1), Loughton Mums and Dads (1).
+Groups today: 96 of 250 (239 posts); members reached 607,340. Every coastal group that can take the flood story now has it; the big groups are still blocked by old pending posts.
+NEXT (16:02): new stories in edition.json first; Rochford Area Community (Creeksea Ferry Road, Hullbridge) and Caring about Hullbridge can take the Monday flood story once their pending posts clear; the flood story stays useful until Monday's tide (about 3pm 28 Dec), so the 06:02 to 12:02 runs on Monday may use it in coastal groups that have not had it.
+
