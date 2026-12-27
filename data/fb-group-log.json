@@ -13571,6 +13571,42 @@
    "result": "unconfirmed",
    "batch": "1227-0605-streetsuss-southend",
    "note": "Sun 27 Dec 06:02 run; crosspost from The original City of Southend + Add groups; lead, Essex-wide, Southend hook (Leigh top in Southend, two in county top 20); ?ref=fbg-x-southend; Saffron Walden high street preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351740000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "live",
+   "batch": "1227-0609-streetsuss-maldon",
+   "note": "Sun 27 Dec 06:02 run; crosspost from MALDON + Add groups; Maldon hook (Maldon South top in district, 67.1); ?ref=fbg-x-maldon; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351740000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "live",
+   "batch": "1227-0609-streetsuss-maldon",
+   "note": "Sun 27 Dec 06:02 run; crosspost from MALDON + Add groups; Maldon hook (Maldon South top in district, 67.1); ?ref=fbg-x-maldon; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351740000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "unconfirmed",
+   "batch": "1227-0609-streetsuss-maldon",
+   "note": "Sun 27 Dec 06:02 run; crosspost from MALDON + Add groups; Maldon hook (Maldon South top in district, 67.1); ?ref=fbg-x-maldon; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "saffron-walden-tops-streetsuss-best-places-to-live-essex-ranking-2026",
+   "t": 1798351740000,
+   "h": "Saffron Walden tops new ranking of the best places to live in Essex",
+   "result": "pending",
+   "batch": "1227-0609-streetsuss-maldon",
+   "note": "Sun 27 Dec 06:02 run; crosspost from MALDON + Add groups; Maldon hook (Maldon South top in district, 67.1); ?ref=fbg-x-maldon; Saffron Walden preview; composer The Seax; fbcheck OK; legal x3"
   }
  ],
  "joins": [
