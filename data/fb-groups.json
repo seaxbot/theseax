@@ -9157,6 +9157,20 @@
    "match": [],
    "status": "off",
    "note": "Vetted 27 Dec 2026 (14:02 run), already joined (groups/joins). Lost, found and stolen animals only; no promotions, adverts or spam. Single-topic pets group: OFF."
+  },
+  {
+   "id": "483509597678757",
+   "key": "southminster-mens-shed-8757",
+   "name": "Southminster Mens Shed - Public Group",
+   "members": 95,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southminster"
+   ],
+   "status": "hold",
+   "perWeek": 0,
+   "note": "Join approved 27 Dec 2026 (notification 'Welcome to Southminster Mens... Admins have approved your request to join', seen 22:03 run; the join was made outside the desk). About read 22:04: the Shed's own public group (Mens Shed Network, supported by Maldon and District CVS), admin David, 95 members, no posts in the last month. HOLD: no post box for members on the Discussion tab (admin-only posting), so the Men's Shed Station House story could not be posted. Re-check monthly."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",

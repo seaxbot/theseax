@@ -1398,3 +1398,11 @@ LIVE-CHECKED 18:04 TO 18:06, STILL PENDING (skip): Colchester community page (3 
 Groups today: 97 of 250 (246 posts); members reached 611,940.
 NEXT (19:02): new stories in edition.json first; once theseax.com shows the Chelmsford part of the Lexden story, it may go to a Chelmsford group that is under 3 posts today and allows it; pending groups as they clear.
 
+
+# GROUPS DESK NOTE (27 Dec 19:14, 19:02 run, Sun): 1 POST CLICK, 1 GROUP POST (PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: one Post click at about 19:10 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY OF WEIGHT 5+ since 18:02: the only new one is Southminster Men's Shed (weight 4, 18:36). The lead is now the Harlow Shifty sentencing (local, already in every free Harlow-area group; Crimewatch Harlow and Epping Community Group still pending). Lexden (weight 4) is no longer the lead, so no Chelmsford post. Prebuilt queue (17:30) not used: its flood-alerts pair is cancelled (alerts lifted) and Essex Traffic and Travel still has 4 pending.
+POSTED: business confidence to UNITED THURROCK FORUM (single, submitted for admin approval, seen in my_pending_content). APPROVALS LOGGED: its StreetSuss post (live).
+LIVE-CHECKED 19:05, STILL PENDING (skip): Essex Is United (2), Epping Community Group (5 + review), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1). Halstead Community and Street Watch: one post per 24h, used 12:20 today.
+Groups today: 97 of 250 (247 posts).
+NEXT (20:02): new stories in edition.json first; pending groups as they clear.

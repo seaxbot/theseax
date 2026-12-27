@@ -248,6 +248,14 @@ At 12:14:55 a Post click (mild Christmas Day story, single from Spotted in Harlo
 This run before the block (4 Post clicks, 12:05 to 12:12, 3 minutes apart, fbcheck OK, composer The Seax): Christmas page single to Laindon residents (approved, live); Southend Christmas guide to The original City of Southend + Our Southend (both live; fact: Stock Road and Leigh Marshes tips shut 25, 26 Dec, 1 Jan); Wethersfield council leader letter from Your East Tilbury + Our Thurrock, West Thurrock, Spotted in Frinton (live, crosspost notices) and Frinton talk, Spotted St Osyth, Saffron Walden Community, Canvey Island chat (UNCONFIRMED: no crosspost notice by 12:16, possibly hit by the limit). Approvals logged: Our Southend Christmas page, Gosfield Wethersfield. KELLY still held (09:34 summary change, owner to confirm). Big pending-blocked groups re-checked 12:03 to 12:13: still pending in Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, South Ockendon News, Westcliff, Wickford Chit Chat, spotted in clacton and surrounding, East Tilbury-Tilbury-Chadwell, Epping Forest Life (2), Rayleigh peoples group, News Around Basildon.
 NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unconfirmed Wethersfield groups in my_posted_content, then post at the gentler pace set at the top of this file.
 
+# GROUPS DESK NOTE (27 Dec 22:10, 22:02 run, Sun): NO POST CLICKS, NO FREE GROUP FOR THE NEW STORY.
+NO LIMIT SEEN: no Post click this run; no block, freeze, restriction, security check or login screen. No joins.
+NEW SINCE 21:02: Braintree Town captain Elliot Thorpe to Maidenhead (weight 5, 21:25). Not posted: Braintree Essex Community (1) and What's on in Braintree (2) still pending at 22:05; Braintree Hub, Braintree Hub Community Group, Silver End groups and Coggeshall essex already have 3 today. If it goes out tomorrow, it is yesterday's news (22 Dec rule): do not post it.
+NEW GROUP: Southminster Mens Shed (95 members, the Shed's own group) approved the Page's join request (made outside the desk). No post box for members (admin-only), so added as "hold"; the Men's Shed story was not posted.
+LIVE-CHECKED 22:05 TO 22:08, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), The Clacton On Sea Community Page (1), Colchester Community Notice Board (1), Thurrock- Essex (2), Spotted in Southend (1), Wickford Chit Chat (1), South Ockendon News (1), Braintree Essex Community (1), What's on in Braintree (2).
+Groups today: 98 of 250 (248 posts).
+NEXT (23:02): new stories in edition.json first; pending groups as they clear. Last run of the day.
+
 # GROUPS DESK NOTE (27 Dec 21:12, 21:02 run, Sun): 1 POST CLICK, 1 GROUP POST (LIVE), NO RATE LIMIT.
 NO LIMIT SEEN: one Post click at about 21:04 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
 POSTED: "s-preview-southend-sutton-2026-12-28" (weight 6, 18:09, missed by the 19:02 and 20:02 runs) to Roots Hall Home Of Southend United FC (single, live at once). Southend town groups could not take it: The original City of Southend and Our Southend have 3 today; We Love Leigh and We Love Southend used their one a day; Your Southend, We Are Southend (2), My Southend on Sea, Spotted in Southend, Southend Community (+ review), Shoeburyness Q&A (review) still pending.
@@ -266,14 +274,6 @@ LIVE-CHECKED 20:03 TO 20:09, STILL PENDING (skip): Essex Is United (2), Maldon E
 LEFT OUT: every other on/caution group either has 3 Seax posts today, has had each fitting story, or is single-topic or own-town-only (Loughton Life, Ongar, Gosfield, Radwinter, Corringham: business confidence is a regional survey, not their town). Billericay Locals Connected left out of the derby (sister group 0934 has it today).
 Groups today: 97 of 250 (247 posts).
 NEXT (21:02): new stories in edition.json first; pending groups as they clear.
-
-# GROUPS DESK NOTE (27 Dec 19:14, 19:02 run, Sun): 1 POST CLICK, 1 GROUP POST (PENDING), NO RATE LIMIT.
-NO LIMIT SEEN: one Post click at about 19:10 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
-NO NEW STORY OF WEIGHT 5+ since 18:02: the only new one is Southminster Men's Shed (weight 4, 18:36). The lead is now the Harlow Shifty sentencing (local, already in every free Harlow-area group; Crimewatch Harlow and Epping Community Group still pending). Lexden (weight 4) is no longer the lead, so no Chelmsford post. Prebuilt queue (17:30) not used: its flood-alerts pair is cancelled (alerts lifted) and Essex Traffic and Travel still has 4 pending.
-POSTED: business confidence to UNITED THURROCK FORUM (single, submitted for admin approval, seen in my_pending_content). APPROVALS LOGGED: its StreetSuss post (live).
-LIVE-CHECKED 19:05, STILL PENDING (skip): Essex Is United (2), Epping Community Group (5 + review), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1). Halstead Community and Street Watch: one post per 24h, used 12:20 today.
-Groups today: 97 of 250 (247 posts).
-NEXT (20:02): new stories in edition.json first; pending groups as they clear.
 
 # STANDING, NOT A TRIAL (owner, Wed 2 Dec 2026, 23:07): "let's continue with the Facebook posting like today until I say stop." Everything in the section below now runs every day with no end date. Only the owner stops it (or a Facebook freeze/block, as before).
 
