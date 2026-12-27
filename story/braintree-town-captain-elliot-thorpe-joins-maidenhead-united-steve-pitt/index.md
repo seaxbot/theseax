@@ -1,14 +1,14 @@
 # Braintree Town captain Elliot Thorpe follows Pitt to Maidenhead
 
-**The midfielder has joined the manager who left Braintree two weeks ago. The club thanked him and wished him well.**
+**The midfielder has joined the manager who left Braintree two weeks ago. Top scorer Alfie Matthews is the new captain.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Sunday 27 December 2026, 21:25 (UK time). Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Sunday 27 December 2026, 21:25 (UK time). Updated: Sunday 27 December 2026, 21:29. Section: News. Topic: Football.
 
 ## Key points
 
 - Thorpe made 46 appearances for Braintree
 - He shared the players' statement on unpaid wages this month
-- Braintree are at home to Folkestone Invicta on Monday
+- Matthews has 11 goals this season
 
 ## The story
 
@@ -22,7 +22,13 @@ Braintree thanked Thorpe for his help and wished him all the best. The announcem
 
 Thorpe is a 26-year-old midfielder who came through the youth ranks at Tottenham Hotspur and has played for Wales Under-21s. He later spent time at Luton Town, Wealdstone and Solihull Moors.
 
-He joined Braintree on a free transfer in August 2025. He stayed on after the team were relegated from the National League last season, when most of the squad left, and Pitt made him captain.
+He joined Braintree on a free transfer in August 2025. He stayed on after the team were relegated from the National League last season, and was captain this season.
+
+## Who is the new captain?
+
+Alfie Matthews takes over the armband. The 25-year-old attacking midfielder came through the youth ranks at Arsenal and also played for Crystal Palace's under-23s.
+
+He is in his second spell at Cressing Road, having returned in July. He is the team's top scorer, and hit a hat-trick in the 3-3 draw with AFC Totton in their last home game.
 
 ## A month of upheaval
 
@@ -36,11 +42,11 @@ Chairman Lee Harding resigned the same day, and [vice chairman Vic Dixon](https:
 
 The two sides are close together in the lower half of National League South. Braintree are 16th with 25 points. Maidenhead are 21st with 20, but scored four in a win at Dorking Wanderers in Pitt's first game in charge.
 
-Braintree have had a lift of their own. They [beat Chelmsford City 3-2](https://theseax.com/story/s-preview-chelmsford-braintree-2026-12-26/) on Boxing Day, when Alfie Matthews was captain and scored a penalty.
+Braintree have had a lift of their own. They [beat Chelmsford City 3-2](https://theseax.com/story/s-preview-chelmsford-braintree-2026-12-26/) on Boxing Day, when Matthews led the side and scored a penalty.
 
 ## What is next?
 
-Braintree host [Folkestone Invicta](https://theseax.com/story/s-preview-braintree-folkestone-2026-12-28/) at 3pm on Monday 28 December.
+Braintree host [Folkestone Invicta](https://theseax.com/story/s-preview-braintree-folkestone-2026-12-28/) at 3pm on Monday 28 December. The visitors are two points behind them with a game in hand.
 
 Are you a Braintree fan? Tell us what you make of it at news@theseax.com.
 
@@ -50,6 +56,7 @@ Are you a Braintree fan? Tell us what you make of it at news@theseax.com.
 - [Football in Berkshire: Maidenhead confirm Steve Pitt](https://footballinberkshire.co.uk/news/club-news/96162/maidenhead-united-confirm-steve-pitt/)
 - [FotMob: Elliot Thorpe's career](https://www.fotmob.com/en-GB/players/1004996/elliot-thorpe)
 - [Maidenhead Advertiser: Maidenhead beat Dorking](https://www.maidenhead-advertiser.co.uk/gallery/maidenhead-utd-fc/711599/new-boss-new-belief-maidenhead-united-stun-promotion-chasing-dorking.html)
+- [Folkestone Invicta: match preview](https://folkestoneinvictafc.co.uk/2026/12/preview-braintree-town-v-folkestone-invicta-28-12-26/)
 
 ---
 Story page: https://theseax.com/story/braintree-town-captain-elliot-thorpe-joins-maidenhead-united-steve-pitt/
