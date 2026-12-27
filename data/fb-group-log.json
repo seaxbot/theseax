@@ -15668,6 +15668,15 @@
    "result": "live",
    "batch": "1227-1523-flood-mersea",
    "note": "Scheduled 15:02 run 27 Dec; single; updated story (Monday's tide, headline 15:06), posted after its first 15 minutes; hook: Strood, Coast Road, seafront car parks, high tide 3.10pm Monday; map picture; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval; approved by admin, notification seen 15:26"
+  },
+  {
+   "g": "south-woodham-ferrers-information-page",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798385242448,
+   "h": "Essex coast flood alerts stay in place for Monday's high tide",
+   "result": "pending",
+   "batch": "1227-1531-flood-swf",
+   "note": "Scheduled 15:02 run 27 Dec; single; group clear (nothing pending, no declines); hook: Monday's tide slightly higher, high tides on the riverside at Battlesbridge; map picture; composer The Seax; fbcheck OK; legal x3; seen in my_pending_content (admin approval)"
   }
  ],
  "joins": [
