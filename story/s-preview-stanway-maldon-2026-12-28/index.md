@@ -14,9 +14,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 Stanway Rovers host Maldon & Tiptree in the Isthmian Premier on Monday 28 December, with a 1pm kick-off.
 
-Stanway are 21st with 16 points. Maldon & Tiptree are 18th with 24 points.
+The hosts are 21st with 16 points. The visitors sit three places higher on 24 points.
 
-Maldon & Tiptree won their last match 1-0 at home to Cheshunt on 19 December. Stanway were beaten 1-0 at Chatham Town on the same day.
+Form is with the visitors. They edged out Cheshunt at home in their last outing, while Stanway came away from Kent with nothing.
 
 Neither club had published team news when we checked on Sunday evening.
 

@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## Key points
 
-- Four of the seven games kick off at 3pm
+- Four of the matches start at 3pm
 - Hashtag United are second and Redbridge third
 - Witham have 41 points from 21 games
 
