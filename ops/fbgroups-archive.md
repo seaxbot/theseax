@@ -1389,3 +1389,12 @@ LEFT OUT: Chelmsford Community (UK) 3332 (derby is not a public safety item; bus
 Groups today: 97 of 250 (245 posts); members reached 611,940.
 NEXT (18:02): new stories in edition.json first; pending groups as they clear (Burnham boccg and Rochford Area Community can take the Monday flood story: Creeksea Ferry Road and Hullbridge are named in it).
 
+
+# GROUPS DESK NOTE (27 Dec 18:07, 18:02 run, Sun): 1 POST CLICK, 1 GROUP POST (LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: one Post click at about 18:04 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
+NEW LEAD at 17:38: "colchester-lexden-lady-roman-coffin-current-archaeology-awards-2027" (weight 4, the lead, map picture). Posted as a single to Colchester Community Group (UK) 11k (its third today; admin approved within 2 minutes, live). Updated 18:04 to add the Chelmsford find (Traces of the Trinovantes); the live page did not yet show it at 18:05, so no Chelmsford post this run. Every free Chelmsford group already has 3 Seax posts today; Chelmsford Community (UK) 3332 keeps non-urgent posts to Wednesdays; North Chelmsford takes only North Chelmsford stories.
+NOT POSTED: queue pair "flood alerts to The original City of Southend" (it already has 3 Seax posts today); "fallen trees to Essex Traffic and Travel" (4 Seax posts still pending there). Essex UK History left out of the Lexden story (its rule: history features only, no news).
+LIVE-CHECKED 18:04 TO 18:06, STILL PENDING (skip): Colchester community page (3 + review), Colchester Community group 1832 (1), Colchester (Essex) 5409 (1), Colchester Community Notice Board (1), Stanway (1), All about Colchester (1 + review), The Real All Things Colchester (1 + review), Colchester Notice Board (1), Rochford Area Community (1), Caring about Hullbridge (1), Burnham boccg (2), Essex Traffic and Travel (4), Chelmsford Gossip (3), Brentwood & Billericay Community Hub (2 + review), Billericay discussion (1), Your Billericay (2 + review), Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Epping Community Group (5 + review), Wickford Chit Chat (1), Your Southend (1), Braintree Essex Community (1), The Clacton On Sea Community Page (1), Thurrock- Essex (2).
+Groups today: 97 of 250 (246 posts); members reached 611,940.
+NEXT (19:02): new stories in edition.json first; once theseax.com shows the Chelmsford part of the Lexden story, it may go to a Chelmsford group that is under 3 posts today and allows it; pending groups as they clear.
+
