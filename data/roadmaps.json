@@ -1658,6 +1658,17 @@
   "none": "no road named",
   "sig": "[[], \"Southend\", null]"
  },
+ "essex-coast-flood-alerts-high-tide-27-december-trees-down": {
+  "after": 2,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-27T09:37:48Z",
+  "road": "Coast Road",
+  "sig": "[[\"Coast Road\", \"Clacton Promenade\"], \"West Mersea\", null]",
+  "src": "/img/maps/essex-coast-flood-alerts-high-tide-27-december-trees-down.svg",
+  "town": "West Mersea",
+  "w": 1200
+ },
  "essex-commissioner-roger-hirst-e-scooter-sales-should-be-banned": {
   "none": "no road named",
   "sig": "[[], null, null]"
@@ -2557,6 +2568,10 @@
   "sig": "[[], \"Thurrock\", null]"
  },
  "m11-harlow-lorry-fire-hard-shoulder-junction-6-7-16-december": {
+  "none": "no road named",
+  "sig": "[[], \"Harlow\", null]"
+ },
+ "m11-harlow-stansted-j7a-j8-northbound-crash-reopened-27-december": {
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
