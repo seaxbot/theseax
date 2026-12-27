@@ -9102,6 +9102,61 @@
    "status": "off",
    "perWeek": 0,
    "note": "Join approved 27 Dec 2026 (notification 'Welcome to Newport, Essex and... Now you can post', seen 12:25 run; the join was made outside the desk). About read 12:26: a business group for local businesses in Newport and nearby villages, advertising up to 3 times a week. OFF: business-advert group, not a news or community group."
+  },
+  {
+   "id": "320921723630321",
+   "key": "horndon-orsett-stanford-local-businesses-0321",
+   "name": "Horndon, orsett Stanford,local businesses",
+   "members": 1945,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "Vetted 27 Dec 2026 (14:02 run), already joined (groups/joins). Local businesses group (name and About \"Any local group welcome\"); admin Nicola; 778 posts a month. Business-advert group, not news: OFF."
+  },
+  {
+   "id": "255202492534934",
+   "key": "car-crime-essex-4934",
+   "name": "Car crime - ESSEX",
+   "members": 3687,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "Vetted 27 Dec 2026 (14:02 run), already joined (groups/joins). Group by Auto Communications (not Essex Live); admins Nick and Auto Communications; 53 posts a month. Rules: car crime only; no promotions, spam or irrelevant links unless pre-approved by inboxing an admin. The desk never messages admins, so OFF unless the owner gets approval."
+  },
+  {
+   "id": "225334020845597",
+   "key": "new-harwich-dovercourt-trading-post-5597",
+   "name": "New Harwich & Dovercourt Trading Post",
+   "members": 3491,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "Vetted 27 Dec 2026 (14:02 run), already joined (groups/joins). Trading post (buy and sell) for Harwich and Dovercourt; no About text or rules. Selling group: OFF."
+  },
+  {
+   "id": "1237202193993579",
+   "key": "love-waltham-abbey-high-street-3579",
+   "name": "Love Waltham Abbey High Street",
+   "members": 2476,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "Vetted 27 Dec 2026 (14:02 run), already joined (groups/joins). Supports Waltham Abbey high street shops; rule 1: only high street shops may advertise. Shop-promotion group, not news: OFF."
+  },
+  {
+   "id": "483882385117360",
+   "key": "southend-pets-lost-found-7360",
+   "name": "Southend Leigh Westcliff, Canvey Island UK Pets lost & found",
+   "members": 6427,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [],
+   "status": "off",
+   "note": "Vetted 27 Dec 2026 (14:02 run), already joined (groups/joins). Lost, found and stolen animals only; no promotions, adverts or spam. Single-topic pets group: OFF."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
