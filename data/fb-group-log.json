@@ -15659,6 +15659,15 @@
    "result": "live",
    "batch": "1227-1519-business-kelvedon",
    "note": "Scheduled 15:02 run 27 Dec; single; hook: East of England down 20 points to 28%, lowest of 12, Lloyds' regional director quote; composer The Seax; fbcheck OK; legal x3; story picture in preview; live at once"
+  },
+  {
+   "g": "mersea-locals-all-things-local-7516",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798384965979,
+   "h": "Essex coast flood alerts stay in place for Monday's high tide",
+   "result": "pending",
+   "batch": "1227-1523-flood-mersea",
+   "note": "Scheduled 15:02 run 27 Dec; single; updated story (Monday's tide, headline 15:06), posted after its first 15 minutes; hook: Strood, Coast Road, seafront car parks, high tide 3.10pm Monday; map picture; composer The Seax; fbcheck OK; legal x3; submitted to group admins for approval"
   }
  ],
  "joins": [
