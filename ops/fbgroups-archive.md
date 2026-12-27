@@ -1275,3 +1275,12 @@ LIVE-CHECKED 23:03 TO 23:06, STILL PENDING (skip): Basildon & surroundings crime
 Groups today: 111 of 250; members reached 747,190.
 NEXT (Sun 27 Dec, 06:02): new day; StreetSuss best places to live story leads from 05:30; pending groups as they clear.
 
+
+# GROUPS DESK NOTE (27 Dec 06:48, 06:02 run, Sun): 14 POST CLICKS, 52 GROUP POSTS (50 LIVE, 2 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: Post clicks 06:05 to 06:46 UK, 3 minutes or more apart; composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins.
+POSTED: today's lead only (StreetSuss best places to live, weight 7, Essex-wide), crossposted by council area with that area's own top-scoring spot from the story's chart: Southend 5, Maldon 4, Tendring 7, Thurrock 5, Braintree 5, Uttlesford 2, Chelmsford 4, Colchester 4, Castle Point 3, Basildon 6, Rochford 3, Brentwood 1, Harlow 1, Epping Forest 2. Pending: Rochford Area Community, Little Thurrock News. Crossposts land a few minutes after the click ("Your post was crossposted to" notifications): log them unconfirmed, then confirm.
+APPROVALS LOGGED LIVE: Laindon residents (recycling exclusive, 26 Dec).
+LEFT OUT FOR THE LEAD (Seax post pending): Maldon Essex Local, Braintree Essex Community, LoveGreatDunmow, I Love Stansted, Takeley, Billericay discussion, All about Colchester, Real All Things Colchester, Waltham Abbey; also Halstead Community and Street Watch (one post per 24h, free after 23:05), Shenfield & Hutton and Hutton Brentwood discuss (once a week), Ongar (perWeek 1). Biggest still without the lead: Essex Is United, Epping Community Group, OFFICIAL SPOTTED IN CLACTON, Chelmsford Community (UK) 3332 (Wednesdays only), Essex-wide county groups.
+Groups today: 52 of 250; members reached 408,685.
+NEXT (07:02): new stories in edition.json first; the lead to groups still without it as pending posts clear (county groups, Clacton, Epping, Halstead after 23:05).
+
