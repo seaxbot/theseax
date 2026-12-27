@@ -1378,3 +1378,14 @@ LEFT OUT ON RULES: Gosfield what's going on, Corringham and SLH Together, Radwin
 Groups today: 96 of 250 (244 posts); members reached 607,340. Free groups have had today's stories; the big groups are still blocked by old pending posts.
 NEXT (17:02): new stories in edition.json first; Rochford Area Community and Caring about Hullbridge can take the Monday flood story once their pending posts clear; Loughton Essex Mums and Dads is now clear (two posts today: StreetSuss, Shifty).
 
+
+# GROUPS DESK NOTE (27 Dec 17:25, 17:02 run, Sun): 1 POST CLICK, 1 GROUP POST (LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: one Post click at 17:05 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since 15:50 (the two 15:50 stories are weight 4 and 3).
+POSTED: StreetSuss best places to live to Essex politics, planning and local democracy news (4.6k, Echo Essex group; Property is in its onlyTags; live at once, Saffron Walden picture).
+NOTIFICATIONS: nothing new to log (approvals already logged by earlier runs; Newport business group already set off).
+LIVE-CHECKED 17:03 TO 17:15, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Spotted in Southend (1, Mummers), Your Southend (1), The Clacton On Sea Community Page (1), Colchester Community Notice Board (1), Braintree Essex Community (1), Wickford Chit Chat (1), Rochford Area Community (1), Caring about Hullbridge (1), Chelmsford Gossip (3), Thurrock- Essex (2), Loughton Essex Group (1), Chelmsford and Maldon Community (3), Epping Forest Life (2), News Around Basildon (1), Spotted in Colchester (1), UNITED THURROCK FORUM (1), Burnham On Crouch Community Group boccg (2), Southend-on-Sea Notice Board (1). Participant review still pending: South Ockendon News, Westcliff-on-Sea, Chelmsford Community Group Essex, Essex 4539, Shoeburyness Q&A.
+LEFT OUT: Chelmsford Community (UK) 3332 (derby is not a public safety item; business posts Wednesdays); Loughton Essex Mums and Dads (already two today; business confidence is a poor fit for a family group); Billericay Locals Connected (derby already in its sister group 0934 today). groups/joins swept again: 88 joined groups not in the file after dropping selling, business and outside-Essex ones; all niche (history, yoga, cafes, churches, campaigns, events), none suitable for news.
+Groups today: 97 of 250 (245 posts); members reached 611,940.
+NEXT (18:02): new stories in edition.json first; pending groups as they clear (Burnham boccg and Rochford Area Community can take the Monday flood story: Creeksea Ferry Road and Hullbridge are named in it).
+
