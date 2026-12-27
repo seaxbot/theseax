@@ -15,20 +15,6 @@
   "addedBy": "photo desk 26 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
  },
  {
-  "ids": [],
-  "match": "Treelawn",
-  "name": "A car on its side in Treelawn Gardens, Leigh-on-Sea",
-  "plainCaption": "A car on its side in Treelawn Gardens, Leigh-on-Sea. Picture: Colin Shafer, via Facebook",
-  "wide": "/img/people/reserve-leigh-on-sea-treelawn-gardens-car-on-its-side-wide.jpg",
-  "og": "/img/people/reserve-leigh-on-sea-treelawn-gardens-car-on-its-side-og.jpg",
-  "creator": "Colin Shafer",
-  "provider": "Facebook",
-  "license": "",
-  "licenseUrl": "",
-  "source": "Facebook group post, Southend Benfleet and Rochford group, 26 Dec 2026 (screenshot sent by the owner at 12:27)",
-  "addedBy": "owner's session, 26 Dec 2026: RESERVE picture, owner approved its use once police, fire or ambulance confirm the incident. Number plates blurred."
- },
- {
   "ids": [
    "burnham-on-crouch-river-crouch-search-no-trace-person-in-difficulty-boxing-day"
   ],
@@ -3690,19 +3676,6 @@
   "addedBy": "owner, 2 Dec 2026 (from the vineyard's own website)"
  },
  {
-  "ids": [],
-  "match": "Thurrock [Cc]ouncil|Thurrock.*([Cc]ouncil|Local Plan|[Cc]abinet|[Cc]ouncillor)",
-  "name": "Thurrock Council civic offices",
-  "label": "Picture",
-  "wide": "/img/people/thurrock-civic-offices-wide.jpg",
-  "og": "/img/people/thurrock-civic-offices-og.jpg",
-  "creator": "Richard Kelly",
-  "provider": "Wikimedia Commons",
-  "license": "CC BY-SA 4.0",
-  "plainCaption": "Thurrock Council's civic offices in Grays. Picture: Richard Kelly, CC BY-SA 4.0, via Wikimedia Commons",
-  "addedBy": "owner, 2 Dec 2026 (picture for all Thurrock Council stories)"
- },
- {
   "ids": [
    "colchester-united-moses-sesay-alleged-racist-abuse-grimsby-fans-removed"
   ],
@@ -5316,8 +5289,7 @@
  {
   "ids": [
    "colchester-leisure-world-rebuild-ruled-out-cabinet-2-december",
-   "colchester-council-cabinet-leisure-world-budget-gap-december",
-   "colchester-leisure-world-20-percent-off-memberships-new-year-2027"
+   "colchester-council-cabinet-leisure-world-budget-gap-december"
   ],
   "name": "The fitness pool at Leisure World Colchester",
   "label": "Picture",
@@ -8631,5 +8603,22 @@
   "licenseUrl": "",
   "source": "https://www.facebook.com/reel/1220155613680574/",
   "addedBy": "owner request 27 Dec 2026, 18:14; still taken from the force's own Facebook video, not from a broadcaster's copy"
+ },
+ {
+  "ids": [
+   "colchester-leisure-world-20-percent-off-memberships-new-year-2027"
+  ],
+  "match": "(?!x)x",
+  "name": "Leisure World offer poster: It's your time, 20% off the first three months on all memberships, beside a woman in sportswear",
+  "label": "Picture",
+  "plainCaption": "The New Year offer runs until 31 January. Picture: Colchester City Council",
+  "wide": "/img/people/colchester-leisure-world-20-percent-off-memberships-new-year-2027-wide.jpg",
+  "og": "/img/people/colchester-leisure-world-20-percent-off-memberships-new-year-2027-og.jpg",
+  "creator": "Colchester City Council",
+  "provider": "Colchester City Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.colchesterleisureworld.co.uk/",
+  "addedBy": "owner supplied, 27 Dec 2026, 18:18 (\"use this for colchester health 20% story\")"
  }
 ]
