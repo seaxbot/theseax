@@ -1,4 +1,4 @@
-# Witham: runner dies after 5 mile road race on Monday morning
+# Witham: runner dies after Monday morning's 5 mile road race
 
 **Witham Running Club says it is deeply saddened by the death of a fellow runner.**
 
