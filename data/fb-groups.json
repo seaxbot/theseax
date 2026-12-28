@@ -9171,6 +9171,46 @@
    "status": "hold",
    "perWeek": 0,
    "note": "Join approved 27 Dec 2026 (notification 'Welcome to Southminster Mens... Admins have approved your request to join', seen 22:03 run; the join was made outside the desk). About read 22:04: the Shed's own public group (Mens Shed Network, supported by Maldon and District CVS), admin David, 95 members, no posts in the last month. HOLD: no post box for members on the Discussion tab (admin-only posting), so the Men's Shed Station House story could not be posted. Re-check monthly."
+  },
+  {
+   "id": "2092277927944300",
+   "key": "epping-community-group-uk-4300",
+   "name": "Epping community group UK",
+   "members": 7306,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "epping",
+    "epping forest",
+    "theydon",
+    "coopersale",
+    "north weald"
+   ],
+   "status": "caution",
+   "perWeek": null,
+   "note": "Vetted 28 Dec 2026 11:2x (groups desk, 250-a-day rule): already joined (groups/joins), not in this file before. Public, 7,306 members, created 9 April 2025 (name changed 17 March 2026), admin Andy, about 63 posts a day, no written rules or Group by banner shown, not Essex Live. Published list already holds 4 older Seax posts (not in the log). NOT the 40k Epping Community Group (Essex) (epping-community-group-essex-1187). Epping and Epping Forest stories plus Essex-wide practical items.",
+   "approval": "instant"
+  },
+  {
+   "id": "3075264682584058",
+   "key": "southminster-community-uncensored-4058",
+   "name": "Southminster Community Group UNCENSORED",
+   "members": 2765,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "southminster",
+    "dengie",
+    "burnham",
+    "bradwell",
+    "tillingham",
+    "steeple",
+    "asheldon",
+    "maldon"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "Vetted 28 Dec 2026 11:2x (groups desk, 250-a-day rule): already joined (groups/joins), not in this file before. Public, 2,765 members, created August 2020, admin Dee, about 23 posts a day, no Group by banner, not Essex Live. Rules: be kind; no hate; no promotions, spam or irrelevant links but content relevant to Southminster and surrounding areas is welcome; privacy; rule 5: when busy, limit posts to one every few days; adverts occasional and local; no character assassination. So: Southminster, Dengie and Maldon-district stories or Essex-wide practical items only, at most one Seax post every few days."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
