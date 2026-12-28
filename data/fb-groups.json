@@ -9306,6 +9306,43 @@
    "avoidTags": null,
    "days": null,
    "approval": "admin approval"
+  },
+  {
+   "id": "colchesterunitedfcnews",
+   "key": "colchester-united-fc-news-gazette",
+   "name": "Colchester United FC news",
+   "members": 5411,
+   "postsMonth": 148,
+   "privacy": "public",
+   "kind": "sport",
+   "match": [
+    "colchester united",
+    "u's"
+   ],
+   "status": "hold",
+   "perWeek": 2,
+   "note": "Vetted 28 Dec 2026 22:1x (groups desk, 22:02 run): Page shows Joined (owner session joined this evening). Run by the Daily Gazette / Newsquest (admins Jonathan and Colchester Gazette): another news outlet, not Essex Live. About: latest Colchester United news, interviews, match reports; not affiliated with the club. No written rules shown. my_pending_content shows 'Your review is still pending' (new-participant review, NOT answered): hold until it clears, then Colchester United stories only.",
+   "avoidTags": null,
+   "days": null,
+   "approval": null
+  },
+  {
+   "id": "700041387567688",
+   "key": "colchester-united-retro",
+   "name": "Colchester United Retro",
+   "members": 1942,
+   "postsMonth": 14,
+   "privacy": "public",
+   "kind": "history",
+   "match": [
+    "colchester united"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Vetted 28 Dec 2026 22:1x (groups desk, 22:02 run): joined this evening (owner session; 'Now you can post' notification). Group by Nick Sharpe (a person), not Essex Live. About: U's fans reminiscing about past players and matches. Rule 1: 'Stick to the past!', not for current performances and results. So ONLY Colchester United history or nostalgia features; never previews, results or club news.",
+   "avoidTags": null,
+   "days": null,
+   "approval": null
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
