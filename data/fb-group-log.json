@@ -16036,7 +16036,7 @@
    "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
    "t": 1798438620913,
    "h": "Essex shop theft up 15% as cases in Westcliff more than double",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-0602-theft-chelmsford",
    "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Chelmsford Community (UK) 3645 (+6); hook: North Chelmsford about 60 to 30, Essex up 15%; 3332 skipped (non-urgent posts Wednesdays only), North Chelmsford Community skipped (North Chelmsford-only stories); composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
   },
@@ -16354,6 +16354,33 @@
    "result": "live",
    "batch": "28dec-0602-theft-basildon",
    "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Laindon residents and community (+3); hook: Basildon hardly changed, Wickford about 20 to 50, Essex up 15%; Laindon held then approved within a minute; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439646904,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-essex2",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Coggeshall essex (+2); hook: 2,443 shop thefts vs 2,123, chart shows where they rose and fell; all three in Published; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439646905,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-essex2",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Coggeshall essex (+2); hook: 2,443 shop thefts vs 2,123, chart shows where they rose and fell; all three in Published; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439646906,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-essex2",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Coggeshall essex (+2); hook: 2,443 shop thefts vs 2,123, chart shows where they rose and fell; all three in Published; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [

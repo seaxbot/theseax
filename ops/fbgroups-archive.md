@@ -1416,3 +1416,13 @@ LEFT OUT: every other on/caution group either has 3 Seax posts today, has had ea
 Groups today: 97 of 250 (247 posts).
 NEXT (21:02): new stories in edition.json first; pending groups as they clear.
 
+
+# GROUPS DESK NOTE (27 Dec 21:12, 21:02 run, Sun): 1 POST CLICK, 1 GROUP POST (LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: one Post click at about 21:04 UK; composer "The Seax". No block, freeze, restriction, security check or login screen. No joins.
+POSTED: "s-preview-southend-sutton-2026-12-28" (weight 6, 18:09, missed by the 19:02 and 20:02 runs) to Roots Hall Home Of Southend United FC (single, live at once). Southend town groups could not take it: The original City of Southend and Our Southend have 3 today; We Love Leigh and We Love Southend used their one a day; Your Southend, We Are Southend (2), My Southend on Sea, Spotted in Southend, Southend Community (+ review), Shoeburyness Q&A (review) still pending.
+APPROVALS LOGGED: business confidence in Little Thurrock News; StreetSuss in Rochford Area Community (both live).
+OFF: Southend United (Echo) 5929: its 26 Dec Boxing Day results post is in neither Published nor Pending (treated as declined or removed).
+LIVE-CHECKED 21:06 TO 21:10, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), The Clacton On Sea Community Page (1), Colchester Community Notice Board (1), South Ockendon News (1 + review), Wickford Chit Chat (1), Braintree Essex Community (1), Thurrock- Essex (2), Spotted in Southend (1), What's on in Braintree (2).
+Weight 5 match previews (Braintree v Folkestone, Brentwood v Aveley, Stanway v Maldon, Isthmian North) not posted: every fitting town group is pending, at 3 today, or one-a-week.
+Groups today: 98 of 250 (248 posts).
+NEXT (22:02): new stories in edition.json first; pending groups as they clear.
