@@ -1,3 +1,5 @@
+# DO NOT POST (28 Dec 2026, 20:16): the Witham runner's death (witham-running-club-runner-dies-boxing-day-5-race-28-december-2026). The club asks for privacy and care on social media. No group posts unless the owner asks here.
+
 # OWNER PUSH (Mon 28 Dec 2026, 19:00: "This is a GREAT one for all Facebook groups"): BRIGHTLINGSEA DOGS SAVED FROM FIRE. FIRST IN EVERY RUN FROM NOW, TONIGHT AND TUE 29 DEC.
 - Story: https://theseax.com/story/brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026/ (add the usual ?ref tag).
 - ALL suitable groups, once each: Brightlingsea and Tendring first, then Colchester, pet, dog and community groups, Essex-wide, then every other town group that allows news. Goes ahead of the Wickford farm shop story, which carries on as second. The time-limited Billericay dispersal post still goes to its own town groups before 22:00.
