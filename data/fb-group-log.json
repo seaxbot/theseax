@@ -16957,6 +16957,96 @@
    "result": "live",
    "batch": "28dec-0902-weather-maldon",
    "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "rochford-area-community-8449",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449674367,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-west",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
