@@ -6,9 +6,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wit
 
 ## Key points
 
-- The runner has not been named
-- Club socials are off this week
-- The committee asks people to take care what they share
+- The five mile race started at 10.30am
+- The course begins in Blunts Hall Road and ends at Witham Rugby Club
+- Half of race profits go to charity
 
 ## The story
 
