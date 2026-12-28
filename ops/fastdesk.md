@@ -17,7 +17,7 @@ So: a story from a trusted source that passes every check below goes live straig
 - Order: missing people and live appeals, then time-limited orders, serious incidents, charges, court results, operations. An appeal, a dispersal order or a found missing person should be on the site in the run that sees it.
 - Police statements about someone arrested or charged: only what police state, never a name before charge. A police story counts towards the 4 a run, but never leave an urgent one behind.
 - Mark every police item you looked at as done with the id the script prints (police:<slug>). Close every tab you opened.
-- IF THE PAGE CANNOT BE READ: carry on with the queue, and start the summary "ALERT: police page not read". Send ONE email to news@theseax.com only, the first time in a day this happens: check for today's date under "policeAlert" in data/fast-status.json first, then write it there. Subject "ALERT: the fast desk could not read the Essex Police page", signed "The Seax", then label it INBOX and UNREAD.
+- IF THE PAGE CANNOT BE READ: carry on with the queue, and say so in the summary, and send ONE email to news@theseax.com only, the first time in a day this happens: check for today's date under "policeAlert" in data/fast-status.json first, then write it there. Subject "QUERY: the fast desk could not read the Essex Police page", signed "The Seax", then label it INBOX and UNREAD.
 
 ## 2. Choose
 - At most 4 stories a run, best first. Ask: would someone in that town tell a neighbour? Yes: decisions, money, homes, closures, roads, health services, safety, jobs, schools, court outcomes from official bodies, good local people stories. No: general advice, awareness days, seasonal greetings, corporate awards, recruitment adverts, promotions, national news with no Essex detail.
@@ -46,8 +46,11 @@ So: a story from a trusted source that passes every check below goes live straig
 - Accusations against a named person, business or public body that are not in an official finding or a published court result, or where they have not had the chance to answer.
 - Election and party political stories where only one side is available.
 - Any story you are not sure is safe. Doubt means hold.
-For a held item, mark it done and name it in one line of your final summary, starting "ALERT:". THIS REPOSITORY IS PUBLIC: never write a held item, an allegation or a name into any file here.
+For a held item: EMAIL THE OWNER (28 Dec 2026, 17:53: "Rather than alert email me to news@theseax.com if there's anything to query"), then mark it done.
+- One email a run at most, covering every query from that run, to news@theseax.com only. Subject "QUERY: <what it is about>". Each item: what it is, the source link, why it was held, and the exact decision needed, so he can answer in a word. Sign it "The Seax", clean links, no em dashes. Load the tools with ToolSearch "select:mcp__Gmail__send_message,mcp__Gmail__update_message_labels", then label the sent message INBOX and UNREAD.
+- Email only for a real decision or a fault he must fix. No email for quiet runs, routine skips or stories published normally. Never email the same query twice.
+-  THIS REPOSITORY IS PUBLIC: never write a held item, an allegation or a name into any file here.
 
 ## 6. Finish
 - `python3 tools/fastqueue.py done ID ...` for every item you looked at, commit data/fast-seen.json and push (pull --rebase first).
-- One-line summary: published (headline and source), skipped (number), held.
+- One-line summary: published (headline and source), skipped (number), queries emailed (number, no details). Do not start it with "ALERT:".
