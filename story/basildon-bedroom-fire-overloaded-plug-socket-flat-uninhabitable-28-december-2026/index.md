@@ -1,8 +1,8 @@
-# Overloaded plug sockets cause bedroom fire
+# Laindon: Overloaded plug sockets cause bedroom fire
 
 **A family got out safely after their smoke alarms sounded. Their flat has been left uninhabitable.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Laindon, Essex, England. Published: Monday 28 December 2026, 23:16 (UK time). Updated: Monday 28 December 2026, 23:22. Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Laindon, Essex, England. Published: Monday 28 December 2026, 23:16 (UK time). Updated: Monday 28 December 2026, 23:30. Section: News. Topic: Fire.
 
 ## Key points
 
