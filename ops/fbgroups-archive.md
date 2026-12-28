@@ -1595,3 +1595,15 @@ FARM SHOP: no new group (every clear group either has it, is at 3 today, or its 
 NOTIFICATIONS 19:13: crosspost notices only; no approvals, declines or removals.
 Groups today: 101 of 250 (249 posts).
 NEXT (20:02): dogs first in any group whose pending post clears (Tendring, Colchester, good-news, Essex-wide first); dispersal order until 22:00; then farm shop.
+
+# GROUPS DESK NOTE (28 Dec 20:1x, 20:02 run, Mon): 3 POST CLICKS, 3 GROUP POSTS (1 LIVE, 2 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 3 Post clicks (20:05, 20:11, 20:14 UK), composer "The Seax" each time. No block, freeze, restriction, security check or login screen. No joins, comments or reactions.
+BRIGHTLINGSEA DOGS (owner push): still 7 groups; Tiptree Community Group and Mersea Locals all things local APPROVED (now live in the log), so 5 live, 2 pending (Frinton connect, UNITED THURROCK FORUM). No new group cleared: live-checked 20:03 to 20:20, still pending or in review: Essex Is United (2), OFFICIAL SPOTTED IN CLACTON, Clacton On Sea Community Page, Colchester Community Notice Board, Spotted in Colchester, Good News Essex (review), Essex breaking news (review), Colchester community page (3 + review), Wivenhoe, spotted in clacton and surrounding (4 + review), Colchester Community group 1832, Colchester (Essex) 5409, Layer de la Haye, Stanway, Colchester Notice Board, Halstead Things going on, Maldon Essex Local, Everything Epping Forest (2), Braintree Essex Community, Chelmsford Gossip (3), Epping Community Group (review), Rayleigh peoples group, Caring about Hullbridge, South Ockendon News (review), Chigwell Row (review), Epping Forest Life (2), and every Southend group (Your Southend, We Are Southend (2), My Southend, Westcliff, Essex 4539, Southend Community, Southend Notice Board). Tendring groups at 3 today: dogs on Tuesday ("on Monday" wording).
+BILLERICAY DISPERSAL ORDER: + Crime Watch Pitsea Bas Laindon (its two older pending posts have cleared), owner's police wording exactly, map preview, PENDING. Now 2 groups. Every other Basildon, Billericay and Wickford group still pending at 20:0x. Nothing after 22:00.
+FARM SHOP: + South Woodham Ferrers Locals Connected (wording B varied, LIVE). Now 36 groups.
+COLCHESTER V CRAWLEY PREVIEW (weight 6, kick-off Tue 7.45pm): Colchester United FC Supporters (clear of pending posts), PENDING.
+ROUND TABLE (Southend): every Southend group still blocked.
+NOTIFICATIONS 20:0x: Tiptree and Mersea approvals; comments only otherwise (none on the Hovefields posts). No declines or removals.
+Groups today: 103 of 250 (252 posts).
+NEXT (21:02): dogs first in any group whose pending post clears; dispersal order until 22:00; then farm shop.
+
