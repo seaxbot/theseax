@@ -8576,6 +8576,33 @@
    "h": "Billericay dispersal order: police can move people on until midnight",
    "result": "live",
    "note": "Scheduled 16:02 run 28 Dec; owner's police wording; single"
+  },
+  {
+   "g": "frinton-connect-0016",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798484920000,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "pending",
+   "note": "Scheduled 19:02 run 28 Dec; owner push wording A; crosspost batch; held for admin approval",
+   "batch": "1228-1908-dogs-a"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798484920000,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "pending",
+   "note": "Scheduled 19:02 run 28 Dec; owner push wording A; crosspost batch; held for admin approval",
+   "batch": "1228-1908-dogs-a"
+  },
+  {
+   "g": "mersea-locals-all-things-local-7516",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798484920000,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "pending",
+   "note": "Scheduled 19:02 run 28 Dec; owner push wording A; crosspost batch; held for admin approval",
+   "batch": "1228-1908-dogs-a"
   }
  ],
  "joins": [
