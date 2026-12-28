@@ -17056,6 +17056,15 @@
    "result": "pending",
    "batch": "28dec-0902-theft-thurrock-essex",
    "note": "Scheduled 09:02 run 28 Dec; lead, single; pending posts had cleared (live check 09:2x); hook Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; picture card; composer The Seax; fbcheck OK; legal check x3; in my_pending_content"
+  },
+  {
+   "g": "we-love-shoeburyness-thorpe-bay",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798449983397,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0902-theft-shoebury",
+   "note": "Scheduled 09:02 run 28 Dec; lead, single; non-political Southend story; hook Westcliff about 70 to 160, biggest rise in Essex; picture card; composer The Seax; fbcheck OK; legal check x3; in my_posted_content"
   }
  ],
  "joins": [
