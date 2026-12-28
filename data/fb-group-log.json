@@ -17209,6 +17209,24 @@
    "result": "live",
    "note": "Scheduled 10:02 run 28 Dec; crosspost from Wickford Local, neutral hook: five pitches on green belt off Hovefields Drive, council says borough needs more pitches, decision due by 17 Feb; owner's illustration card; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content",
    "batch": "28dec-1002-hovefields-wickford"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798455928363,
+   "h": "Essex coast flood alerts return: low roads at risk from 1.45pm today",
+   "result": "live",
+   "batch": "28dec-1102-flood-thurrock",
+   "note": "Scheduled 11:02 run 28 Dec; crosspost from Your East Tilbury, Coalhouse Fort alert 2.15pm to 4.15pm (EA wording from story); composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798455928363,
+   "h": "Essex coast flood alerts return: low roads at risk from 1.45pm today",
+   "result": "live",
+   "batch": "28dec-1102-flood-thurrock",
+   "note": "Scheduled 11:02 run 28 Dec; crosspost from Your East Tilbury, Coalhouse Fort alert 2.15pm to 4.15pm (EA wording from story); composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
   }
  ],
  "joins": [
