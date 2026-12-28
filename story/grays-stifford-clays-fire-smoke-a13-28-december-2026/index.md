@@ -1,18 +1,20 @@
 # Grays: keep windows shut as fire sends smoke over A13
 
-**Firefighters are at an incident in Stifford Clays that is producing a lot of smoke. Drivers on the A13 should take care.**
+**Crews are tackling a fire in a small vehicle yard in Stifford Clays. Drivers on the A13 should take care.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Published: Monday 28 December 2026, 22:07 (UK time). Updated: Monday 28 December 2026, 22:23. Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Published: Monday 28 December 2026, 22:07 (UK time). Updated: Monday 28 December 2026, 23:37. Section: News. Topic: Fire.
 
 ## Key points
 
-- Incident is in Stifford Clays, Grays
+- Fire is in a small vehicle yard in Stifford Clays, Grays
 - People nearby should keep windows and doors shut
 - Drive carefully on the A13
 
 ## The story
 
-Firefighters are at an incident in Stifford Clays, Grays, which is producing a lot of smoke, Essex County Fire and Rescue Service said on Monday night.
+Firefighters are tackling a fire in a small vehicle yard in Stifford Clays, Grays, which is producing a lot of smoke, Essex County Fire and Rescue Service said on Monday night.
+
+The yard contains motorhomes, lorries and other vehicles.
 
 The Seax understands the blaze is near William Edward School.
 
@@ -22,7 +24,7 @@ People who live in the area are asked to keep their windows and doors shut.
 
 Anyone travelling on the A13 is asked to drive carefully.
 
-The fire service has not yet said what is on fire or whether anyone has been hurt.
+The fire service has not yet said how the fire started or whether anyone has been hurt.
 
 ## Sources
 
