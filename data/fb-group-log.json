@@ -8681,6 +8681,51 @@
    "result": "pending",
    "note": "22:02 run 28 Dec; first post in this newly vetted group (owner session joined it this evening; Essex cricket only); fixture facts only; preview cricket ground + headline; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval'",
    "batch": "1228-2212-cricket-a"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "grays-stifford-clays-fire-smoke-a13-28-december-2026",
+   "t": 1798496520000,
+   "h": "Grays: keep windows shut as fire sends smoke over A13",
+   "result": "live",
+   "note": "Owner asked for an immediate share; seen live in group.",
+   "batch": "1228-2222-owner-grays-fire"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "grays-stifford-clays-fire-smoke-a13-28-december-2026",
+   "t": 1798496520000,
+   "h": "Grays: keep windows shut as fire sends smoke over A13",
+   "result": "live",
+   "note": "Seen in Published.",
+   "batch": "1228-2222-owner-grays-fire"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "grays-stifford-clays-fire-smoke-a13-28-december-2026",
+   "t": 1798496520000,
+   "h": "Grays: keep windows shut as fire sends smoke over A13",
+   "result": "live",
+   "note": "Crosspost notification; not opened.",
+   "batch": "1228-2222-owner-grays-fire"
+  },
+  {
+   "g": "thurrock-essex-traffic-watch",
+   "s": "grays-stifford-clays-fire-smoke-a13-28-december-2026",
+   "t": 1798496520000,
+   "h": "Grays: keep windows shut as fire sends smoke over A13",
+   "result": "live",
+   "note": "Crosspost notification; not opened.",
+   "batch": "1228-2222-owner-grays-fire"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "grays-stifford-clays-fire-smoke-a13-28-december-2026",
+   "t": 1798496520000,
+   "h": "Grays: keep windows shut as fire sends smoke over A13",
+   "result": "pending",
+   "note": "Seen in Pending.",
+   "batch": "1228-2222-owner-grays-fire"
   }
  ],
  "joins": [
