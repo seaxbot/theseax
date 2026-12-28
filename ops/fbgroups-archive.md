@@ -1434,3 +1434,11 @@ NEW GROUP: Southminster Mens Shed (95 members, the Shed's own group) approved th
 LIVE-CHECKED 22:05 TO 22:08, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), The Clacton On Sea Community Page (1), Colchester Community Notice Board (1), Thurrock- Essex (2), Spotted in Southend (1), Wickford Chit Chat (1), South Ockendon News (1), Braintree Essex Community (1), What's on in Braintree (2).
 Groups today: 98 of 250 (248 posts).
 NEXT (23:02): new stories in edition.json first; pending groups as they clear. Last run of the day.
+
+# GROUPS DESK NOTE (27 Dec 23:08, 23:02 run, Sun): NO POST CLICKS, NOTHING FREE TO POST.
+NO LIMIT SEEN: no Post click this run; no block, freeze, restriction, security check or login screen. No joins.
+NO NEW STORY since 21:25 (Braintree Town captain Elliot Thorpe, weight 5). Still not posted: Braintree Essex Community (1, Lampard Inquiry) and What's on in Braintree (2) still pending at 23:04; the other Braintree town groups have 3 today. It is yesterday's news from midnight: do not post it.
+PREBUILT QUEUE (21:35) not used: the thank-you post is a Christmas Day post, and the flood alerts story is not to be posted again (top of this file).
+LIVE-CHECKED 23:04 TO 23:06, STILL PENDING (skip): Braintree Essex Community (1), What's on in Braintree (2), Essex Is United (2), Maldon Essex Local (1).
+Groups today: 98 of 250 (248 posts). Day ends short: almost every big group is blocked by a pending Seax post.
+NEXT (06:02 Mon 28 Dec): new stories first; live-check the pending big groups at the start of the run.
