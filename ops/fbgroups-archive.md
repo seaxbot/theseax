@@ -1584,3 +1584,14 @@ NO NEW WEIGHT 6+ STORY since the 15:37 dispersal order (Tendring year report at 
 Groups today: 100 of 250 (242 posts).
 NEXT (19:02): same order; recheck the Basildon-area groups for the dispersal order (until 22:00), then farm shop wherever a pending post clears.
 
+
+
+# GROUPS DESK NOTE (28 Dec 19:1x, 19:02 run, Mon): 2 POST CLICKS, 7 GROUP POSTS (3 LIVE, 4 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 2 Post clicks (19:08, 19:11 UK), composer "The Seax" both times. No block, freeze, restriction, security check or login screen. No joins, comments or reactions.
+BRIGHTLINGSEA DOGS (owner push, first): 7 groups. Preview checked first (two dogs, "Paws for relief" headline; Sharing Debugger fetched the ?ref link at 19:06). Batch 1228-1908-dogs-a, wording A, ?ref=fbg-x-tendring: Frinton connect, Tiptree Community Group, Mersea Locals all things local, all PENDING admin approval. Batch 1228-1911-dogs-b, wording C, ?ref=fbg-x-essex: Epping community group UK, Loughton Mums & Dads and Everyone, South Woodham Ferrers Locals Connected LIVE; UNITED THURROCK FORUM PENDING.
+NOT REACHED: Brightlingsea and surrounding and most Tendring groups (Frinton talk, Spotted in Frinton, Spotted St Osyth, Jaywick, Holland-on-Sea, the Clacton groups) are at 3 Seax posts today; give them the dogs on Tuesday ("on Monday" wording). Live-checked 19:03 to 19:30 and still pending or in participant review: OFFICIAL SPOTTED IN CLACTON, spotted in clacton and surrounding (4 + review), Colchester Community Notice Board, Spotted in Colchester, Colchester Community Page (3 + review), Wivenhoe, Colchester Essex 5409, Colchester Community group 1832, Real All Things Colchester and All About Colchester (review), Good News Essex (both), Essex Is United (2), Essex breaking news (review), Great Dunmow, Stansted, Chelmsford and Maldon Community (3), Waltham Abbey (review), plus every Southend, Chelmsford Gossip, Rayleigh, Hullbridge, Maldon Essex Local, Everything Epping Forest, Braintree Essex Community and Epping Forest Life.
+BILLERICAY DISPERSAL ORDER: still only Billericay Locals Connected. Rechecked 19:14: every other Billericay, Basildon and Wickford group still pending or in review. Nothing after 22:00.
+FARM SHOP: no new group (every clear group either has it, is at 3 today, or its own rules stop it; Loughton Mums & Dads and Everyone is the sister of LOUGHTON ESSEX MUMS AND DADS, which has it pending). ROUND TABLE (Southend): every Southend group still blocked.
+NOTIFICATIONS 19:13: crosspost notices only; no approvals, declines or removals.
+Groups today: 101 of 250 (249 posts).
+NEXT (20:02): dogs first in any group whose pending post clears (Tendring, Colchester, good-news, Essex-wide first); dispersal order until 22:00; then farm shop.
