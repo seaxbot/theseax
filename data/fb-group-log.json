@@ -15913,6 +15913,51 @@
    "result": "live",
    "batch": "28dec-0602-theft-tendring",
    "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Frinton talk (+9 groups); hook: Clacton about 60 to 100, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "billericay-laindon-road-250-green-belt-homes-vistry-start-january-2027",
+   "t": 1798438390446,
+   "h": "Billericay: work on 250 green belt homes to start in January",
+   "result": "live",
+   "batch": "28dec-0602-billericay-homes",
+   "note": "Scheduled 06:02 run 28 Dec; weight 7 Billericay planning story, crosspost batch from Billericay Community Support (+4); hook: work due January on 250 green belt homes off Laindon Road, half affordable, Vistry asked to change the kind; site layout plan in preview; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "billericay-laindon-road-250-green-belt-homes-vistry-start-january-2027",
+   "t": 1798438390447,
+   "h": "Billericay: work on 250 green belt homes to start in January",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-billericay-homes",
+   "note": "Scheduled 06:02 run 28 Dec; weight 7 Billericay planning story, crosspost batch from Billericay Community Support (+4); hook: work due January on 250 green belt homes off Laindon Road, half affordable, Vistry asked to change the kind; site layout plan in preview; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "billericay-laindon-road-250-green-belt-homes-vistry-start-january-2027",
+   "t": 1798438390448,
+   "h": "Billericay: work on 250 green belt homes to start in January",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-billericay-homes",
+   "note": "Scheduled 06:02 run 28 Dec; weight 7 Billericay planning story, crosspost batch from Billericay Community Support (+4); hook: work due January on 250 green belt homes off Laindon Road, half affordable, Vistry asked to change the kind; site layout plan in preview; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "billericay-laindon-road-250-green-belt-homes-vistry-start-january-2027",
+   "t": 1798438390449,
+   "h": "Billericay: work on 250 green belt homes to start in January",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-billericay-homes",
+   "note": "Scheduled 06:02 run 28 Dec; weight 7 Billericay planning story, crosspost batch from Billericay Community Support (+4); hook: work due January on 250 green belt homes off Laindon Road, half affordable, Vistry asked to change the kind; site layout plan in preview; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "billericay-laindon-road-250-green-belt-homes-vistry-start-january-2027",
+   "t": 1798438390450,
+   "h": "Billericay: work on 250 green belt homes to start in January",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-billericay-homes",
+   "note": "Scheduled 06:02 run 28 Dec; weight 7 Billericay planning story, crosspost batch from Billericay Community Support (+4); hook: work due January on 250 green belt homes off Laindon Road, half affordable, Vistry asked to change the kind; site layout plan in preview; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
