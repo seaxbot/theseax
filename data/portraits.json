@@ -8938,5 +8938,20 @@
   "provider": "Essex Police",
   "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/billericay-dispersal-order-in-place/",
   "addedBy": "editor, 28 Dec 2026"
+ },
+ {
+  "ids": [
+   "orsett-hospital-services-move-out-sewers-thurrock-january-2027"
+  ],
+  "name": "Orsett Hospital main entrance",
+  "label": "Picture",
+  "wide": "/img/people/orsett-hospital-main-entrance-wide.jpg",
+  "og": "/img/people/orsett-hospital-main-entrance-og.jpg",
+  "creator": "NHS Essex",
+  "provider": "NHS Essex",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.icb.nhs.uk/",
+  "addedBy": "owner 28 Dec 2026 (supplied the picture, credit NHS Essex)"
  }
 ]
