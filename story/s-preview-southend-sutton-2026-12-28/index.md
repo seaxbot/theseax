@@ -2,7 +2,7 @@
 
 **The Shrimpers finish the year second in the National League after a comfortable away win on Monday.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Monday 28 December 2026, 23:14. Section: Sport. Topic: Football.
 
 ## Key points
 
@@ -36,11 +36,12 @@ Kieron Dyer's side have 48 points from 25 games. They are four points clear of C
 
 Southend go to FC Halifax Town on Saturday 2 January, with a 3pm kick-off.
 
-The crowd was 3,775, and more than 1,200 Southend fans were expected. Were you one of them? Send your photos, with your name, to news@theseax.com.
+The Yellow Advertiser put the crowd at 3,773, with 1,416 of them from Southend. Were you one of them? Send your photos, with your name, to news@theseax.com.
 
 ## Sources
 
 - [Football Web Pages](https://www.footballwebpages.co.uk/national-league/fixtures-results)
+- [Yellow Advertiser: match report](https://yellowad.co.uk/blues-ease-to-victory-at-sutton)
 - [Dave.Sport: Sutton v Southend live blog](https://dave.sport/live/sutton-united-vs-southend-united-live/)
 - [Football Web Pages: National League table](https://www.footballwebpages.co.uk/national-league/league-table)
 

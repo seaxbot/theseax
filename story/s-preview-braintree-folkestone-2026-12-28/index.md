@@ -2,19 +2,25 @@
 
 **The Iron open up a five-point gap on the Kent side directly below them in the National League South.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Monday 28 December 2026, 23:14. Section: Sport. Topic: Football.
 
 ## Key points
 
-- Braintree led 1-0 at half-time
-- Nathan Jeche scored for the visitors
+- Goalkeeper Sam Howes saved a first-half penalty
+- Nathan Jeche scored his first Folkestone goal
 - Braintree are 16th with 28 points
 
 ## The story
 
 Braintree Town followed their Boxing Day win at Chelmsford City with another three points on Monday 28 December, this time at home at Cressing Road.
 
-They were in front at the break and had two goals to their name by the end. Jeche got Folkestone's goal after 81 minutes. Braintree's scorers had not been published when we checked.
+Louie Johnson gave them an early lead. Folkestone's own match report says he scored after six or seven minutes.
+
+Goalkeeper Sam Howes kept them in front with a save from Dubem Eze's penalty in the first half.
+
+Afi Adebayo doubled the lead after 70 minutes. His shot took a deflection on its way in.
+
+Nathan Jeche pulled one back for Folkestone after 81 minutes, his first goal for the club. It came from a long throw, and Braintree held on.
 
 Tom Austin has been in temporary charge since manager Steve Pitt left on 14 December. He has now won two league games in a row.
 
@@ -27,6 +33,7 @@ Were you there? Send your photos, with your name, to news@theseax.com.
 ## Sources
 
 - [Football Web Pages](https://www.footballwebpages.co.uk/match/2026-2027/national-league-south/braintree-town/folkestone-invicta/573809)
+- [Folkestone Invicta: match report](https://folkestoneinvictafc.co.uk/2026/12/report-invicta-return-from-essex-empty-handed/)
 - [Football Web Pages: National League South results](https://www.footballwebpages.co.uk/national-league-south/fixtures-results)
 - [Folkestone Invicta: match preview](https://folkestoneinvictafc.co.uk/2026/12/preview-braintree-town-v-folkestone-invicta-28-12-26/)
 
