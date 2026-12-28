@@ -1,8 +1,8 @@
 # Billericay Town beat Chelmsford City 3-0 in sold-out Essex derby
 
-**About 3,500 people saw three goals either side of half-time at New Lodge. Chelmsford have lost three league games in a row.**
+**A crowd of 3,500 saw three goals either side of half-time at New Lodge. Chelmsford have lost three league games in a row.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Billericay, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Monday 28 December 2026, 17:38. Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Billericay, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Monday 28 December 2026, 18:10. Section: Sport. Topic: Football.
 
 ## Key points
 
@@ -27,6 +27,8 @@ Daniel Isichei got the second four minutes after the break. He cut in from the l
 Long then scored one himself after 53 minutes. Chelmsford failed to clear a free-kick from the halfway line, and he raced in to finish.
 
 Chelmsford sent on three substitutes a minute later and saw more of the ball. They could not find a way back.
+
+Billericay goalkeeper Khari Ranson made several saves, one of them from substitute Jack Roles. At the other end, Macauley Bonne sent a half-volley over late on and Marriott dived to stop Jon Benton.
 
 ## What it means
 
