@@ -1463,3 +1463,16 @@ LIVE-CHECKED 07:03 TO 07:08, STILL PENDING (skip): Westcliff-on-Sea (1 + review)
 BILLERICAY green belt story: no more Billericay or Basildon group free (all pending). Derby preview not posted (yesterday's story).
 Groups today: 73 of 250 (76 posts).
 NEXT (08:02): new stories first; Halstead Community and Street Watch may take the lead after 12:20 (one post per 24h); live-check the pending big groups.
+
+# GROUPS DESK NOTE (28 Dec 08:15, 08:02 run, Mon): 5 POST CLICKS, 15 GROUP POSTS (14 LIVE, 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 5 Post clicks 08:06 to 08:13 UK (Mac clock), at least a minute apart; composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins, no comments.
+NO NEW STORY since 05:28. Queue (01:42) ignored: over 2 hours old.
+LEAD (shop theft): 13 more groups, now 84 in all (76 live, 8 pending). Tiptree Network + Braintree Hub, Halstead and the surrounding villages (pending), Saffron Walden Community, Radwinter (county figure 2,443 vs 2,123); Loughton Mums & Dads and Everyone + Loughton community, Ongar Community, Burnham Juicy Gossip, Burnham on Crouch (320 more thefts, Old Harlow 20 to 60); Rayleigh Group For Action + Billericay Locals Connected (31 of 56 neighbourhoods, Benfleet 10 to 40, Basildon hardly changed); Waltham abbey community safety (single, live with picture card).
+BILLERICAY green belt: Essex politics, planning and local democracy news (single, live). Now 6 groups.
+APPROVED: Little Thurrock News (lead, now live).
+DECLINED: Wickford Chat group declined the 26 Dec recycling exclusive (my_declined_content); group set OFF.
+LIVE-CHECKED 08:03 TO 08:15, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Your Southend (1), Clacton On Sea Community Page (1), Colchester Community Notice Board (1, was 2), Halstead Things going on (1), Chigwell Row (1 + review), Chelmsford and Maldon Community (3), Spotted in Colchester (1), SWF Information Page (1), Epping Community Group (5 + review), Chelmsford Gossip (3).
+NOT USED: Tiptree Community Group (business posts weekends only), Wickford Village Group (Kelly post still logged pending), Hutton/Brentwood discuss (one a week), Castle Point Community (Fridays), single-town groups with no figure in the story. Yesterday's stories not posted.
+Groups today: 86 of 250 (90 posts).
+NEXT (09:02): new stories in edition.json first; Halstead Community and Street Watch may take the lead after 12:20; live-check the pending big groups.
+
