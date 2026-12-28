@@ -1573,3 +1573,14 @@ NOTIFICATIONS 17:0x: two approvals in Halstead and the surrounding villages (alr
 NO NEW STORY since the 15:37 dispersal order. Round Table (Southend) still not placed: every Southend group blocked as at 15:02.
 Groups today: 100 of 250 (242 posts).
 NEXT (18:02): same order; recheck Wickford Chit Chat, Basildon crimewatch and News Around Basildon first for the dispersal order (until 22:00), then farm shop wherever a pending post clears.
+
+# GROUPS DESK NOTE (28 Dec 18:1x, 18:02 run, Mon): NO POST CLICKS. EVERY ELIGIBLE GROUP STILL BLOCKED BY A PENDING SEAX POST, A PARTICIPANT REVIEW OR ITS OWN RULES. NO RATE LIMIT.
+NO LIMIT SEEN: no Post click this run. No block, freeze, restriction, security check or login screen. No joins, no comments, no reactions.
+BILLERICAY DISPERSAL ORDER: still only Billericay Locals Connected. Live-checked 18:04 to 18:08 (my_pending_content), still pending: Wickford Chit Chat (1), Basildon & surroundings crimewatch (1), News Around Basildon (1), Wickford Chinwag (1), Billericay discussion (1), Wickford Village Group (1), Wickford & Basildon Updates (1), BASILDON NEWS (1), Crime Watch Pitsea Bas Laindon (2), ***Basildon and Surrounding areas*** (1, review), Brentwood & Billericay Hub (2, review), Your Billericay (2, review). Nothing after 22:00.
+FARM SHOP / 1P VEG (owner push): still 35 groups. Still pending 18:0x: Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Everything Epping Forest (2), Colchester Community Notice Board, Braintree Essex Community, Your Southend, We Are Southend (2), My Southend, Chelmsford Gossip (3), Rayleigh peoples group, Caring about Hullbridge, LOUGHTON ESSEX MUMS AND DADS (the farm shop post itself), Chigwell Row (1, review). Clear but held by their own rules: Witham Community Group (Thursdays only), Burnham Uncensored (one every few days, last 27 Dec), Chelmsford Community (UK) 3332 (Wednesdays), Greenstead (Greenstead news only).
+APPROVED: Maldon, Burnham, Chelmsford & Surrounding Areas (Poundstretcher), now live in the log.
+NOTIFICATIONS 18:0x: that approval, two Halstead approvals already logged; comments only otherwise. No declines or removals.
+NO NEW WEIGHT 6+ STORY since the 15:37 dispersal order (Tendring year report at 17:38 is weight 4).
+Groups today: 100 of 250 (242 posts).
+NEXT (19:02): same order; recheck the Basildon-area groups for the dispersal order (until 22:00), then farm shop wherever a pending post clears.
+

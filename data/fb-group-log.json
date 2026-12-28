@@ -8250,9 +8250,9 @@
    "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
    "t": 1798463820000,
    "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-1302-weather-halstead-things",
-   "note": "Scheduled 13:02 run 28 Dec; single; earlier pending posts had cleared (live-checked 13:2x); composer The Seax; fbcheck OK; legal check x3; fireworks preview; submitted for admin approval"
+   "note": "Scheduled 13:02 run 28 Dec; single; earlier pending posts had cleared (live-checked 13:2x); composer The Seax; fbcheck OK; legal check x3; fireworks preview; submitted for admin approval; APPROVED, live (21:02 run 28 Dec: notification or my_posted_content)"
   },
   {
    "g": "rayleigh-group-for-action",
@@ -8661,8 +8661,8 @@
    "s": "s-preview-colchester-crawley-2026-12-29",
    "t": 1798488737860,
    "h": "Colchester United host second-bottom Crawley Town in relegation battle",
-   "result": "pending",
-   "note": "Scheduled 20:02 run 28 Dec; weight 6 match preview (Tue 7.45pm kick-off); single; composer The Seax; football picture card; fbcheck OK; legal x3; group clear of pending Seax posts; ours in my_pending_content 20:1x"
+   "result": "live",
+   "note": "Scheduled 20:02 run 28 Dec; weight 6 match preview (Tue 7.45pm kick-off); single; composer The Seax; football picture card; fbcheck OK; legal x3; group clear of pending Seax posts; ours in my_pending_content 20:1x; APPROVED, live (21:02 run 28 Dec: notification or my_posted_content)"
   }
  ],
  "joins": [
