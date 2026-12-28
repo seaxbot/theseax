@@ -8559,6 +8559,15 @@
    "result": "live",
    "batch": "28dec-1402-farmshop-f-west",
    "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost, own balanced wording F (story facts only); composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798468145000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "pending",
+   "batch": "28dec-1402-farmshop-g-loughton-mums",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; single, wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; submitted for admin approval (sister group Loughton Mums & Dads and Everyone must not get it)"
   }
  ],
  "joins": [
