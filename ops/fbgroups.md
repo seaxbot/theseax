@@ -1,3 +1,6 @@
+# BILLERICAY DISPERSAL ORDER (Mon 28 Dec 2026, TODAY ONLY, NOTHING AFTER 22:00)
+- https://theseax.com/story/billericay-dispersal-order-antisocial-behaviour-28-december-2026/ to Billericay, Basildon and Wickford town and crime groups, once each, after the farm shop story. Police wording only: "Police can move people on in parts of Billericay until midnight tonight. Essex Police brought in a dispersal order after antisocial behaviour by groups of young people. The map shows the area covered." No opinions, no question, no guess at who was involved, no names.
+
 # OWNER PUSH (Mon 28 Dec 2026, 13:32: "build out and create social media buzz with this"): WICKFORD FARM SHOP AND 1P VEG. FIRST IN EVERY RUN FROM 14:02, TODAY AND TUE 29 DEC.
 - OWNER, 13:55: "Good story the veg one - could post to many groups". So send it to AS MANY suitable Essex groups as possible, biggest first, ahead of every other story, today and tomorrow. It suits general town, village, community, food, farming, gardening and Essex-wide groups. Still once per group, and still no crime, traffic, jobs, selling or business-promotion groups.
 - MORE WORDINGS, so no two neighbouring groups get the same text:
