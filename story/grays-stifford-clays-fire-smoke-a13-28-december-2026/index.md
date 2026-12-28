@@ -1,4 +1,4 @@
-# Grays: keep windows shut as fire sends smoke near A13
+# Grays: keep windows shut as fire sends smoke over A13
 
 **Firefighters are at an incident in Stifford Clays that is producing a lot of smoke. Drivers on the A13 should take care.**
 
