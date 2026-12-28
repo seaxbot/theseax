@@ -6,9 +6,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 ## Key points
 
-- Castle Park: Durham, Saturday 17 April
-- Garon Park: Somerset, Friday 3 September
 - Both games are due to start at 10.30am
+- The campaign opens against Surrey at Chelmsford on 14 April
+- The Colchester return follows success there last season
 
 ## The story
 
