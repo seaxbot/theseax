@@ -8109,6 +8109,42 @@
    "result": "live",
    "batch": "28dec-1202-weather-halstead",
    "note": "Scheduled 12:02 run 28 Dec; single, posted after 12:20 (group rule: one post per 24h); nothing pending there; composer The Seax; fbcheck OK; legal check x3; live in feed"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463580000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "live",
+   "batch": "28dec-1302-poundstretcher-a",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from The original City of Southend (Our Southend, Maldon Juicy Gossip Group, Maldon Burnham Chelmsford); composer The Seax; fbcheck OK; legal check x3 (Sky News attributed, no closures announced); shop picture preview; checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463580000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "live",
+   "batch": "28dec-1302-poundstretcher-a",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from The original City of Southend (Our Southend, Maldon Juicy Gossip Group, Maldon Burnham Chelmsford); composer The Seax; fbcheck OK; legal check x3 (Sky News attributed, no closures announced); shop picture preview; checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463580000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "live",
+   "batch": "28dec-1302-poundstretcher-a",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from The original City of Southend (Our Southend, Maldon Juicy Gossip Group, Maldon Burnham Chelmsford); composer The Seax; fbcheck OK; legal check x3 (Sky News attributed, no closures announced); shop picture preview; checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463580000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "pending",
+   "batch": "28dec-1302-poundstretcher-a",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from The original City of Southend (Our Southend, Maldon Juicy Gossip Group, Maldon Burnham Chelmsford); composer The Seax; fbcheck OK; legal check x3 (Sky News attributed, no closures announced); shop picture preview; checked in my_posted_content / my_pending_content"
   }
  ],
  "joins": [
