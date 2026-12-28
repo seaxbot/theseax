@@ -8968,5 +8968,20 @@
   "licenseUrl": "",
   "source": "https://www.essex-fire.gov.uk/",
   "addedBy": "owner 28 Dec 2026 (supplied with the fire service text)"
+ },
+ {
+  "ids": [
+   "feering-835-homes-crown-estate-parish-council-4-january-2027"
+  ],
+  "name": "Artist's impression of the proposed homes at Feering",
+  "label": "Picture",
+  "wide": "/img/people/feering-crown-estate-homes-wide.jpg",
+  "og": "/img/people/feering-crown-estate-homes-og.jpg",
+  "creator": "Artist's impression, The Crown Estate",
+  "provider": "Artist's impression, The Crown Estate",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.landatfeering.co.uk/",
+  "addedBy": "owner 28 Dec 2026 (supplied the picture)"
  }
 ]

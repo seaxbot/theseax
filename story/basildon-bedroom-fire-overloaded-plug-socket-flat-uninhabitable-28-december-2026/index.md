@@ -2,7 +2,7 @@
 
 **A family got out safely after their smoke alarms sounded. Their flat has been left uninhabitable.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Monday 28 December 2026, 23:16 (UK time). Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Laindon, Essex, England. Published: Monday 28 December 2026, 23:16 (UK time). Updated: Monday 28 December 2026, 23:22. Section: News. Topic: Fire.
 
 ## Key points
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bas
 
 ## The story
 
-Firefighters are giving electrical safety advice after an overloaded plug socket caught a bedroom alight in Basildon.
+Firefighters are giving electrical safety advice after an overloaded plug socket caught a bedroom alight in Laindon.
 
 Crews arrived to a flat full of smoke and found a fire in the bedroom.
 
