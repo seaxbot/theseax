@@ -2,7 +2,7 @@
 
 **Special constables have given over 1,500 hours to policing the county's roads this year. They do it in their own time.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Monday 28 December 2026, 19:30 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Monday 28 December 2026, 19:31 (UK time). Section: Courts. Topic: Police.
 
 ## Key points
 
