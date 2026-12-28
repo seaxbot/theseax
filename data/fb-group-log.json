@@ -16525,6 +16525,24 @@
    "result": "live",
    "batch": "28dec-0802-theft-west",
    "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Loughton Mums & Dads and Everyone (+4, county figure + Old Harlow 20 to 60); composer The Seax; fbcheck OK; legal check x3; all in my_posted_content"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445424462,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-south",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Rayleigh Group For Action (+1); hook: rose in 31 of 56 neighbourhoods, Benfleet 10 to 40, Basildon hardly changed; composer The Seax; fbcheck OK; legal check x3; both in my_posted_content"
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445424463,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-south",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Rayleigh Group For Action (+1); hook: rose in 31 of 56 neighbourhoods, Benfleet 10 to 40, Basildon hardly changed; composer The Seax; fbcheck OK; legal check x3; both in my_posted_content"
   }
  ],
  "joins": [
