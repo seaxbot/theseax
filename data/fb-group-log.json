@@ -8603,6 +8603,42 @@
    "result": "pending",
    "note": "Scheduled 19:02 run 28 Dec; owner push wording A; crosspost batch; held for admin approval",
    "batch": "1228-1908-dogs-a"
+  },
+  {
+   "g": "epping-community-group-uk-4300",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798485102000,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Scheduled 19:02 run 28 Dec; owner push wording C; crosspost batch",
+   "batch": "1228-1911-dogs-b"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798485102000,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "pending",
+   "note": "Scheduled 19:02 run 28 Dec; owner push wording C; crosspost batch",
+   "batch": "1228-1911-dogs-b"
+  },
+  {
+   "g": "loughton-mums-dads-everyone",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798485102000,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Scheduled 19:02 run 28 Dec; owner push wording C; crosspost batch",
+   "batch": "1228-1911-dogs-b"
+  },
+  {
+   "g": "swf-locals-connected-2508",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798485102000,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Scheduled 19:02 run 28 Dec; owner push wording C; crosspost batch",
+   "batch": "1228-1911-dogs-b"
   }
  ],
  "joins": [
