@@ -17254,6 +17254,51 @@
    "result": "live",
    "batch": "28dec-1102-hovefields-basildon",
    "note": "Scheduled 11:02 run 28 Dec; crosspost from Billericay Community Support (match basildon), owner's exact wording, owner's illustration card; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798456350221,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "pending",
+   "batch": "28dec-1102-weather-mixed",
+   "note": "Scheduled 11:02 run 28 Dec; crosspost from Maldon, Burnham, Chelmsford (submitted for admin approval there), Essex-wide hook (cold, mostly dry NYE, near freezing at midnight, rain more likely NYD); fireworks picture; composer The Seax; fbcheck OK; legal check x3; others checked in my_posted_content"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798456350221,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-1102-weather-mixed",
+   "note": "Scheduled 11:02 run 28 Dec; crosspost from Maldon, Burnham, Chelmsford (submitted for admin approval there), Essex-wide hook (cold, mostly dry NYE, near freezing at midnight, rain more likely NYD); fireworks picture; composer The Seax; fbcheck OK; legal check x3; others checked in my_posted_content"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798456350221,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-1102-weather-mixed",
+   "note": "Scheduled 11:02 run 28 Dec; crosspost from Maldon, Burnham, Chelmsford (submitted for admin approval there), Essex-wide hook (cold, mostly dry NYE, near freezing at midnight, rain more likely NYD); fireworks picture; composer The Seax; fbcheck OK; legal check x3; others checked in my_posted_content"
+  },
+  {
+   "g": "radwinter-saffron-walden-7353",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798456350221,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-1102-weather-mixed",
+   "note": "Scheduled 11:02 run 28 Dec; crosspost from Maldon, Burnham, Chelmsford (submitted for admin approval there), Essex-wide hook (cold, mostly dry NYE, near freezing at midnight, rain more likely NYD); fireworks picture; composer The Seax; fbcheck OK; legal check x3; others checked in my_posted_content"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798456350221,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-1102-weather-mixed",
+   "note": "Scheduled 11:02 run 28 Dec; crosspost from Maldon, Burnham, Chelmsford (submitted for admin approval there), Essex-wide hook (cold, mostly dry NYE, near freezing at midnight, rain more likely NYD); fireworks picture; composer The Seax; fbcheck OK; legal check x3; others checked in my_posted_content"
   }
  ],
  "joins": [
