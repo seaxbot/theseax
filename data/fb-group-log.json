@@ -17308,6 +17308,15 @@
    "result": "live",
    "batch": "28dec-1102-weather-harlow",
    "note": "Scheduled 11:02 run 28 Dec; single posted inside the 1.9K group (not the OFF 3360), hook: mostly dry NYE, near freezing in the breeze, NYD rain chance to 80% by late morning; fireworks picture; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "loughton-life",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798456504613,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-1102-weather-loughton",
+   "note": "Scheduled 11:02 run 28 Dec; single, practical hook (mainly dry NYE, feels like 0C, rain more likely NYD, £2 bus fares NYD); first Seax post there today; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
   }
  ],
  "joins": [
