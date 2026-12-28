@@ -8529,9 +8529,36 @@
    "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
    "t": 1798467620000,
    "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "28dec-1402-farmshop-e-towns",
-   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording E; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording E; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; confirmed live in my_posted_content 14:26"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467955000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-f-west",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost, own balanced wording F (story facts only); composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "spotted-in-harlow-1919",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467955000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-f-west",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost, own balanced wording F (story facts only); composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467955000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-f-west",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost, own balanced wording F (story facts only); composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
   }
  ],
  "joins": [
