@@ -8671,5 +8671,39 @@
   "licenseUrl": "",
   "source": "https://maldon.nub.news/news/local-news/latest-mens-shed-opens-in-the-maldon-district-to-tackle-loneliness",
   "addedBy": "owner supplied, 27 Dec 2026, 21:44"
+ },
+ {
+  "ids": [
+   "essex-shop-theft-september-october-2026-police-data-area-analysis"
+  ],
+  "match": "(?!x)x",
+  "name": "Illustration of a person hiding a jar of coffee inside a coat in a shop aisle",
+  "label": "",
+  "noCaption": true,
+  "wide": "/img/people/essex-shop-theft-september-october-2026-police-data-area-analysis-wide.jpg",
+  "og": "/img/people/essex-shop-theft-september-october-2026-police-data-area-analysis-og.jpg",
+  "creator": "The Seax",
+  "provider": "The Seax",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner supplied AI illustration, 27 Dec 2026, 18:40"
+ },
+ {
+  "ids": [
+   "billericay-laindon-road-250-green-belt-homes-vistry-start-january-2027"
+  ],
+  "match": "(?!x)x",
+  "name": "Plan of the 250 homes, with open space, trees and a pond, beside existing streets and a wood",
+  "label": "Picture",
+  "plainCaption": "The developer's plan for the 250 homes off Laindon Road. Image: Countryside",
+  "wide": "/img/people/billericay-laindon-road-250-green-belt-homes-vistry-start-january-2027-wide.jpg",
+  "og": "/img/people/billericay-laindon-road-250-green-belt-homes-vistry-start-january-2027-og.jpg",
+  "creator": "Countryside",
+  "provider": "Countryside",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://countryside-billericay.co.uk/",
+  "addedBy": "owner supplied, 27 Dec 2026, 18:30 (credit: Countryside)"
  }
 ]
