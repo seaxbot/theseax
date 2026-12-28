@@ -1,8 +1,8 @@
-# Brightlingsea: two unconscious dogs saved from house fire
+# Paws for relief: Brightlingsea dogs revived after house fire
 
 **Firefighters gave both pets oxygen after rescuing them from the kitchen. They are now home and well.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Brightlingsea, Essex, England. Published: Monday 28 December 2026, 17:27 (UK time). Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Brightlingsea, Essex, England. Published: Monday 28 December 2026, 17:27 (UK time). Updated: Monday 28 December 2026, 18:39. Section: News. Topic: Fire.
 
 ## Key points
 
