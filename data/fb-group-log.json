@@ -8244,6 +8244,15 @@
    "result": "live",
    "batch": "28dec-1302-poundstretcher-c",
    "note": "Scheduled 13:02 run 28 Dec; crosspost from Maldon juicy Gossip (Burnham Juicy Gossip, Burnham on Crouch, New Leigh on Sea Residents, Leigh-on-Sea 506, OUR SOUTHEND 287); composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "halstead-things-going-on",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798463820000,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "pending",
+   "batch": "28dec-1302-weather-halstead-things",
+   "note": "Scheduled 13:02 run 28 Dec; single; earlier pending posts had cleared (live-checked 13:2x); composer The Seax; fbcheck OK; legal check x3; fireworks preview; submitted for admin approval"
   }
  ],
  "joins": [
