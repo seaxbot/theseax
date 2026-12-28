@@ -283,7 +283,7 @@ FARM SHOP / 1P VEG (owner push): still 35 groups; LOUGHTON ESSEX MUMS AND DADS s
 APPROVED: Halstead and the surrounding villages (shop theft), now live in the log.
 ALSO STILL PENDING 16:1x: Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Clacton On Sea Community Page, Colchester Community Notice Board, Your Southend, We Are Southend (2), Chelmsford Gossip (3), Braintree Essex Community.
 HOVEFIELDS, POUNDSTRETCHER, POOLS, ROUND TABLE: no group cleared.
-Groups today: 101 of 250 (242 posts).
+Groups today: 100 of 250 (242 posts).
 NEXT (17:02): dispersal order to any Billericay, Basildon or Wickford group whose pending post clears (until 22:00 only); farm shop first wherever a pending post clears (today and tomorrow).
 
 # GROUPS DESK NOTE (28 Dec 15:2x, 15:02 run, Mon): NO POST CLICKS. EVERY ELIGIBLE GROUP IS BLOCKED BY A PENDING SEAX POST OR ITS OWN LIMIT. NO RATE LIMIT.
