@@ -32,6 +32,18 @@ def used():
         if isinstance(v, dict): out |= {norm(x) for x in v.get("src") or []}
     return out
 
+STOP = set("about after again ahead against council councils district borough essex police people local residents christmas community plans plan year years week that this with from have been will more than their they what when where which over into your first news update says said latest december january monday tuesday wednesday thursday friday saturday sunday launches launch across announces".split())
+def words(s):
+    return {re.sub(r"s$", "", w) for w in re.findall(r"[a-z0-9.]{4,}", str(s).lower().replace("\u2019", "'")) if w not in STOP}
+
+def maybe_covered(i, stories):
+    """Up to 2 earlier stories sharing distinctive words with the item's title: a hint to check, never a verdict."""
+    a = words(i.get("title")); hits = []
+    for sid, w in stories:
+        n = len(a & w)
+        if n >= 3 or (n == 2 and len(a) <= 4): hits.append((n, sid))
+    return [s for _, s in sorted(hits, reverse=True)[:2]]
+
 def queue(feed_dir):
     t = json.load(open(os.path.join(ROOT, "data", "trusted-sources.json"), encoding="utf-8"))
     items = load(os.path.join(feed_dir, "items.json"), {}).get("items") or {}
@@ -56,8 +68,11 @@ if __name__ == "__main__":
     elif len(sys.argv) > 2 and sys.argv[1] == "list":
         q = queue(sys.argv[2])
         if not q: print("QUEUE EMPTY")
+        arch = [(k, words(k.replace("-", " ") + " " + v.get("h", "") + " " + v.get("s", ""))) for k, v in load(os.path.join(ROOT, "data", "archive.json"), {}).items() if isinstance(v, dict)]
         for k, at, i in q:
             print(f"{k} | {i['id']} | first seen {at:%d %b %H:%M} | published {i.get('time') or 'no date given: check the page'} | {i['source']}\n   {i['title']}\n   {i['url']}")
+            m = maybe_covered(i, arch)
+            if m: print("   MAYBE COVERED, read first: " + ", ".join(m))
             x = i.get("text") or i.get("summary") or ""
             if x: print("   " + " ".join(x.split())[:260])
     else: sys.exit(__doc__)
