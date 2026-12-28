@@ -1,0 +1,47 @@
+{
+ "_about": "Fast desk (owner, 28 Dec 2026, 17:33). official: the body's own news, can be published from its own release after the three-pass check. outlets: trusted independent newsrooms; publish only when an official body or a second allowed outlet confirms the core facts. never: feeds the fast desk ignores.",
+ "officialGroups": [
+  "councils",
+  "emergency",
+  "health",
+  "official",
+  "transport",
+  "environment",
+  "planning"
+ ],
+ "officialNames": [
+  "Crown Prosecution Service news",
+  "HSE press releases (prosecutions)",
+  "Sentencing remarks (Judiciary)",
+  "HM Inspectorate of Prisons (HMP Chelmsford)",
+  "Housing Ombudsman",
+  "Environment Agency news mentioning Essex",
+  "Environment Agency flood warnings: Essex (live data)",
+  "Insolvency Service news mentioning Essex",
+  "Accident investigation reports (rail, air, marine) mentioning Essex",
+  "National Audit Office",
+  "Local Government Ombudsman"
+ ],
+ "officialPrefixes": [
+  "GOV.UK news mentioning"
+ ],
+ "outlets": [
+  "BBC News Essex",
+  "Your Harlow",
+  "Your Thurrock",
+  "Thurrock Nub News",
+  "Basildon Nub News",
+  "Maldon Nub News",
+  "Greatest Hits Radio Essex",
+  "Brentwood Online",
+  "Brightlingsea Info (independent town news)"
+ ],
+ "never": [
+  "Safer Essex Roads Partnership",
+  "Essex & Herts Air Ambulance missions",
+  "Essex Birdwatching Society"
+ ],
+ "neverReason": {
+  "Safer Essex Roads Partnership": "its news feed has been carrying casino and travel spam since at least 28 Dec 2026, so the site may be compromised: do not open its links until it is clean"
+ }
+}
