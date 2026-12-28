@@ -16318,6 +16318,42 @@
    "result": "live",
    "batch": "28dec-0602-theft-north-essex",
    "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Braintree Hub - Community Group (+2); Essex-wide hook (up 15%, every neighbourhood compared); all three in Published; composer The Seax; fbcheck OK; legal check x3. Halstead skipped (one post per 24h, last 27 Dec 12:20). Crime Watch Pitsea Bas Laindon skipped: shows 2 posts Pending admin approval"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439501585,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-basildon",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Laindon residents and community (+3); hook: Basildon hardly changed, Wickford about 20 to 50, Essex up 15%; Laindon held then approved within a minute; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439501586,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-basildon",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Laindon residents and community (+3); hook: Basildon hardly changed, Wickford about 20 to 50, Essex up 15%; Laindon held then approved within a minute; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439501587,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-basildon",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Laindon residents and community (+3); hook: Basildon hardly changed, Wickford about 20 to 50, Essex up 15%; Laindon held then approved within a minute; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439501588,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-basildon",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Laindon residents and community (+3); hook: Basildon hardly changed, Wickford about 20 to 50, Essex up 15%; Laindon held then approved within a minute; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
