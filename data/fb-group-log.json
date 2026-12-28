@@ -8726,6 +8726,15 @@
    "result": "pending",
    "note": "Seen in Pending.",
    "batch": "1228-2222-owner-grays-fire"
+  },
+  {
+   "g": "crimewatch-stanford-corringham",
+   "s": "grays-stifford-clays-fire-smoke-a13-28-december-2026",
+   "t": 1798499092708,
+   "h": "Grays: keep windows shut as fire sends smoke over A13",
+   "result": "live",
+   "note": "23:02 run 28 Dec; Thurrock safety story, story facts only, ?ref=fbg-x-thurrock, preview fire picture; seen live in group (Just now).",
+   "batch": "1228-2316-grays-fire"
   }
  ],
  "joins": [
