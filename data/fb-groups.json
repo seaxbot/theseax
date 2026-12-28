@@ -9343,6 +9343,24 @@
    "avoidTags": null,
    "days": null,
    "approval": null
+  },
+  {
+   "id": "1663943113863476",
+   "key": "stifford-clays-north-stifford-3476",
+   "name": "Stifford Clays & North Stifford",
+   "members": 552,
+   "postsMonth": 25,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "stifford clays",
+    "north stifford",
+    "stifford",
+    "grays"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "JOIN APPROVED 28 Dec 2026 about 23:05 (notification 'Welcome to Stifford Clays &... Admins have approved your request to join'; request made earlier, not by this desk). Vetted 23:02 run: created Nov 2015, admin Rob, no Group by banner, not Essex Live, no written rules shown, about 25 posts a month. Stifford Clays and North Stifford stories only, sparingly."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",

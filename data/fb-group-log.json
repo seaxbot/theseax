@@ -8582,8 +8582,8 @@
    "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
    "t": 1798484920000,
    "h": "Paws for relief: Brightlingsea dogs revived after house fire",
-   "result": "pending",
-   "note": "Scheduled 19:02 run 28 Dec; owner push wording A; crosspost batch; held for admin approval",
+   "result": "live",
+   "note": "Scheduled 19:02 run 28 Dec; owner push wording A; crosspost batch; held for admin approval Approved: notification \"An admin approved your post in Frinton connect\" seen 23:0x.",
    "batch": "1228-1908-dogs-a"
   },
   {
@@ -8723,8 +8723,8 @@
    "s": "grays-stifford-clays-fire-smoke-a13-28-december-2026",
    "t": 1798496520000,
    "h": "Grays: keep windows shut as fire sends smoke over A13",
-   "result": "pending",
-   "note": "Seen in Pending.",
+   "result": "live",
+   "note": "Seen in Pending. Approved: notification \"An admin approved your post in Little Thurrock News\" seen 23:0x.",
    "batch": "1228-2222-owner-grays-fire"
   },
   {
@@ -8735,6 +8735,15 @@
    "result": "live",
    "note": "23:02 run 28 Dec; Thurrock safety story, story facts only, ?ref=fbg-x-thurrock, preview fire picture; seen live in group (Just now).",
    "batch": "1228-2316-grays-fire"
+  },
+  {
+   "g": "stifford-clays-north-stifford-3476",
+   "s": "grays-stifford-clays-fire-smoke-a13-28-december-2026",
+   "t": 1798499276798,
+   "h": "Grays: keep windows shut as fire sends smoke over A13",
+   "result": "pending",
+   "note": "23:02 run 28 Dec; first post in this newly approved group (vetted this run); story facts only; preview fire picture; in participant review ('Your review is still pending'), seen in Pending.",
+   "batch": "1228-2308-grays-fire"
   }
  ],
  "joins": [
