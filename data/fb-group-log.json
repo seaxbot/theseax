@@ -8568,6 +8568,14 @@
    "result": "pending",
    "batch": "28dec-1402-farmshop-g-loughton-mums",
    "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; single, wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; submitted for admin approval (sister group Loughton Mums & Dads and Everyone must not get it)"
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "billericay-dispersal-order-antisocial-behaviour-28-december-2026",
+   "t": 1798473953575,
+   "h": "Billericay dispersal order: police can move people on until midnight",
+   "result": "live",
+   "note": "Scheduled 16:02 run 28 Dec; owner's police wording; single"
   }
  ],
  "joins": [
