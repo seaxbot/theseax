@@ -1,8 +1,8 @@
-# Witham: runner dies after Boxing Day 5 road race
+# Witham: runner dies after 5 mile race on Monday morning
 
 **Witham Running Club says it is deeply saddened. It has asked for the family's privacy to be respected.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Monday 28 December 2026, 20:17 (UK time). Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Monday 28 December 2026, 20:17 (UK time). Updated: Monday 28 December 2026, 20:19. Section: News. Topic: Community.
 
 ## Key points
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Wit
 
 ## The story
 
-A runner has died following the Boxing Day 5 road race in Witham on Monday, the organising club has said.
+A runner has died following a 5 mile race in Witham on Monday morning, the organising club has said.
 
 Witham Running Club announced the death in a statement from its committee on Monday evening. It did not name the runner or say how they died.
 
