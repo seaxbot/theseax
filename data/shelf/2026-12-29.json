@@ -12,13 +12,14 @@
    ],
    "place": "Orsett",
    "headline": "Orsett Hospital: more services move out as site problems grow",
-   "summary": "The hospital trust has confirmed further moves, with more due to be completed by the end of January.",
+   "summary": "More clinics are leaving the ageing Thurrock site for Grays, Tilbury and Basildon. The trust expects the moves to finish by the end of January.",
    "body": [
     "More services have moved out of Orsett Hospital and others are due to follow early in the new year, Thurrock Nub News reports.",
     "Interim chief executive Maimuna Mushabe says the site has deteriorated, with sewerage, drainage, heating and hot water problems, and the trust's priority is delivering services safely in a suitable environment.",
+    "It follows the [first round of moves announced in November](/story/orsett-hospital-services-move-failing-heating-winter/), when the trust said parts of the hospital could become too cold for patients and staff.",
     "## What has moved",
     "Anticoagulation and trauma and orthopaedic outpatient clinics have moved to the Community Diagnostic Centre at Thurrock Community Hospital in Grays. The X-ray service at Orsett has closed and is being reinstalled there.",
-    "The Minor Injuries Unit has also moved to Thurrock Community Hospital, a change NHS Essex had set for 2 November.",
+    "The [Minor Injuries Unit has also moved](/story/thurrock-minor-injuries-unit-moves-thurrock-hospital-john-tallack-centre/) to Thurrock Community Hospital, a change NHS Essex had set for 2 November.",
     "Ear, nose and throat outpatients and therapy have gone to Basildon Hospital. Musculoskeletal therapy is now offered at sites in Thurrock and at Brentwood Community Hospital, and midwifery outpatient support is through family hubs or at home.",
     "## What happens next",
     "The trust has found space at healthcare practices in Grays and Tilbury so remaining services and blood tests can stay in Thurrock. It expects those moves to be completed by the end of January 2027.",
@@ -33,26 +34,95 @@
    "points": [
     "X-ray at Orsett has closed",
     "Minor Injuries Unit now in Grays",
-    "More moves due by the end of January"
+    "Space found for blood tests to stay in Thurrock"
    ],
    "source": "Thurrock Nub News",
    "url": "https://thurrock.nub.news/news/local-news/is-the-end-for-orsett-hospital-moving-ever-nearer-319678",
    "also": [
     {
-     "source": "NHS Essex",
+     "name": "NHS Essex",
      "url": "https://www.essex.icb.nhs.uk/news/minor-injuries-service-moving-to-thurrock-community-hospital/"
     },
     {
-     "source": "Southend City Council papers",
-     "url": "https://democracy.southend.gov.uk/documents/s26647/CCGs in mid and south Essex agree proposals for hospital changes.pdf"
+     "name": "Your Thurrock",
+     "url": "https://www.yourthurrock.com/2026/11/16/nhs-bosses-moving-services-out-of-orsett-hospital-as-failing-heating-and-sewage-and-drainage-problems-raise-concerns/"
     },
     {
-     "source": "Parallel Parliament",
+     "name": "Mid and south Essex commissioners' paper",
+     "url": "https://democracy.southend.gov.uk/documents/s26647/CCGs%20in%20mid%20and%20south%20Essex%20agree%20proposals%20for%20hospital%20changes.pdf"
+    },
+    {
+     "name": "Parallel Parliament",
      "url": "https://www.parallelparliament.co.uk/question/1638/hospitals-essex"
     }
    ],
    "researched": true,
-   "researchNote": "Triple-checked 28 Dec 2026: writing, legal and editorial, accuracy against Nub News (28 Dec), the NHS Essex notice on the minor injuries move, the commissioners' decision paper and the 21 May 2026 written answer. Nub gives two destinations for the unit; used Thurrock Community Hospital, matching NHS Essex."
+   "researchNote": "Triple-checked 28 Dec 2026: writing, legal and editorial, accuracy against Nub News (28 Dec), the NHS Essex notice on the minor injuries move, the commissioners' decision paper and the 21 May 2026 written answer. Nub gives two destinations for the unit; used Thurrock Community Hospital, matching NHS Essex.",
+   "coverage": [
+    "orsett-hospital-services-move-failing-heating-winter",
+    "thurrock-minor-injuries-unit-moves-thurrock-hospital-john-tallack-centre"
+   ],
+   "followUp": "orsett-hospital-services-move-failing-heating-winter",
+   "newAngle": "Further services moving by the end of January 2027"
+  },
+  {
+   "section": "stories",
+   "time": "2026-12-28T22:04:31Z",
+   "weight": 6,
+   "id": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "tag": "Planning",
+   "icon": "planning",
+   "areas": [
+    "braintree"
+   ],
+   "place": "Feering",
+   "headline": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "summary": "Parish councillors will go over the outline plan again on Monday 4 January. A neighbouring village says local roads could not cope.",
+   "body": [
+    "A plan for up to 835 homes on Crown Estate land at Feering is back on the parish council's agenda in the new year.",
+    "Its planning working group will discuss the outline application on Monday 4 January at 2pm, in an online meeting. No decision will be made there. The clerk will send any comments to Braintree District Council, which decides the application.",
+    "The land is off Inworth Road, to the south and east of the village. Feering councillors first discussed the application in February.",
+    "## What is planned",
+    "The application covers homes to buy and affordable homes, a retirement or care home, shops and business space, and possibly a hotel.",
+    "It also lists a village hall, a nursery, sports pitches with a new pavilion, a burial ground and a two-form primary school. The Crown Estate's project website says land would be kept for a school if one is needed.",
+    "A new link road would join Inworth Road to London Road. The Crown Estate says 40% of the homes would be affordable, and that more than 40% of the site would stay as open space.",
+    "This is an outline application. If it is approved, the detailed design of each phase would need its own permission.",
+    "## What neighbours say",
+    "Messing-cum-Inworth Parish Council told Braintree the application should be refused. In a response published earlier this year it warned the area would become gridlocked.",
+    "It said Kelvedon High Street already has long queues, the station car park is full and local health services are over capacity. It also said the scheme would create a need for about 109 secondary school places, with 80 available locally.",
+    "The parish council pointed out that the A12 rebuild, including a new junction 24, was cancelled in 2025. It said some of the application's documents had not been updated to reflect that. We reported this month that the [A12 widening faces being formally scrapped](/story/a12-widening-chelmsford-marks-tey-consent-revocation-consultation/).",
+    "## The case for the homes",
+    "The Crown Estate says the plan would give people homes for every stage of life and support local jobs. It says it has worked with residents since early 2024.",
+    "The site is not new to planners. The Crown Estate says it is set aside for development in both the district's Local Plan and the Feering Neighbourhood Plan, adopted in January 2023.",
+    "The agenda does not say when Braintree councillors will decide. The reference to search for on the council's planning website is 26/00119/OUT.",
+    "Do you live in Feering, Kelvedon or Tiptree? Tell us what you think of the plan at news@theseax.com."
+   ],
+   "points": [
+    "Online meeting at 2pm, for discussion only",
+    "New link road between Inworth Road and London Road",
+    "Braintree District Council will decide"
+   ],
+   "source": "Feering Parish Council",
+   "url": "https://feeringparishcouncil.gov.uk/wp-content/uploads/2026/12/01-4-January-2027-Planning-Working-Party-Agenda-1.pdf",
+   "also": [
+    {
+     "name": "The Crown Estate: Land at Feering",
+     "url": "https://www.landatfeering.co.uk/"
+    },
+    {
+     "name": "Messing-cum-Inworth Parish Council",
+     "url": "https://messingcuminworth-pc.gov.uk/wp-content/uploads/2026/03/Crown-Estates-McIPC-submission-final-Feb-2026.pdf"
+    },
+    {
+     "name": "Feering Parish Council round-up, March 2026",
+     "url": "https://feeringparishcouncil.gov.uk/march-2026-parish-council-news-round-up/"
+    }
+   ],
+   "coverage": [
+    "a12-widening-chelmsford-marks-tey-consent-revocation-consultation"
+   ],
+   "researched": true,
+   "researchNote": "Triple-checked 28 Dec 2026: writing, legal and editorial, accuracy against the Feering Parish Council agenda of 23 December, The Crown Estate's project website and the Messing-cum-Inworth Parish Council response. The agenda lists a two-form primary school; the project website says land is safeguarded for one, so both are given."
   },
   {
    "section": "stories",
@@ -62,16 +132,17 @@
    "tag": "Days out",
    "icon": "culture",
    "areas": [
-    "essex"
+    "all"
    ],
    "place": "Essex",
    "headline": "Shania Twain, Norman history and seaside saunas: Essex in 2027",
    "summary": "Visit Essex has set out what's new and what's coming across the county next year.",
    "body": [
     "Visit Essex is encouraging people to try somewhere new in 2027, Your Thurrock reports.",
-    "Dates include the State Fayre at Hylands Park in Chelmsford from 18 to 20 June, headlined by Shania Twain, and the Colchester Castle concerts in August, with acts including Simply Red and James Blunt.",
-    "2027 is also the Year of the Normans, marking 1,000 years since the birth of William the Conqueror.",
-    "Newer attractions on the list include a seaside sauna at Osea Leisure Park, and new glamping tents and a woodland sauna at Houchins.",
+    "The State Fayre returns to Hylands Park in Chelmsford from 18 to 20 June. The Chicks headline on the Friday, Shania Twain on the Saturday and Kacey Musgraves on the Sunday.",
+    "The Colchester Castle concerts are back in August, with acts including Simply Red and James Blunt.",
+    "2027 is also the Year of the Normans, marking 1,000 years since the birth of William the Conqueror. Colchester Castle plans new displays, and will open parts of the building visitors have never been able to see.",
+    "Places on the list include a seaside sauna at Osea Leisure Park, and new glamping tents and a woodland sauna at Houchins.",
     "## Why it matters",
     "Tourism is big business for the county. Figures presented at Visit Essex's annual conference in October show visitors generated £3.75 billion in 2025, up 5% on the year before.",
     "The county recorded more than 52 million tourism trips, including 50 million day visits and 2.4 million overnight stays.",
@@ -90,16 +161,24 @@
    "url": "https://www.yourthurrock.com/2026/12/28/visit-essex-whats-new-across-the-county-in-2027/",
    "also": [
     {
-     "source": "Business Wire Essex",
+     "name": "Hylands Estate",
+     "url": "https://hylandsestate.co.uk/events/state-fayre/"
+    },
+    {
+     "name": "Business Wire Essex",
      "url": "https://www.businesswire-essex.co.uk/tourism-is-booming-as-visit-essex-reveals-latest-figures-at-annual-conference/"
     },
     {
-     "source": "Essex County Council",
+     "name": "Essex County Council",
      "url": "https://www.essex.gov.uk/news/2026/new-essex-county-council-cabinet-announced"
     }
    ],
    "researched": true,
-   "researchNote": "Triple-checked 28 Dec 2026: writing, legal and editorial, accuracy against Your Thurrock (28 Dec), Business Wire Essex tourism figures and the county council's cabinet list."
+   "researchNote": "Triple-checked 28 Dec 2026: writing, legal and editorial, accuracy against Your Thurrock (28 Dec), Business Wire Essex tourism figures and the county council's cabinet list.",
+   "noWhere": true,
+   "coverage": [
+    "colchester-castle-year-of-the-normans-2027-colchester-tapestry-new-areas"
+   ]
   }
  ],
  "lead": "orsett-hospital-services-move-out-sewers-thurrock-january-2027"
