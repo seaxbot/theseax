@@ -16603,9 +16603,99 @@
    "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
    "t": 1798448780909,
    "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "28dec-0902-weather-southend",
    "note": "Scheduled 09:02 run 28 Dec; crosspost, hook Southend fireworks 6pm and midnight, Met Office cold mostly dry, rain NYD; picture card (frosty night); composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "spotted-in-clacton-on-sea-1911",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448916464,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-tendring",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Frinton talk, hook Harwich quay fireworks, Met Office cold mostly dry NYE, rain NYD; picture card; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
