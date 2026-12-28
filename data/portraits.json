@@ -1,21 +1,6 @@
 [
  {
   "ids": [
-   "witham-running-club-runner-dies-boxing-day-5-race-28-december-2026"
-  ],
-  "name": "Witham Running Club's statement",
-  "label": "Picture",
-  "wide": "/img/people/witham-rc-statement-wide.jpg",
-  "og": "/img/people/witham-rc-statement-og.jpg",
-  "creator": "Witham Running Club",
-  "provider": "Witham Running Club",
-  "license": "",
-  "licenseUrl": "",
-  "source": "https://www.withamrc.org.uk/",
-  "addedBy": "owner 28 Dec 2026"
- },
- {
-  "ids": [
    "essex-roads-policing-special-constables-80-vehicles-seized-30-arrests-2026"
   ],
   "match": "(?!x)x",
