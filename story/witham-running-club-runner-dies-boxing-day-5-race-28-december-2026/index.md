@@ -1,8 +1,8 @@
 # Witham: runner dies after 5 mile road race on Monday morning
 
-**Witham Running Club says it is deeply saddened. It has asked for the family's privacy to be respected.**
+**Witham Running Club says it is deeply saddened by the death of a fellow runner.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Monday 28 December 2026, 20:17 (UK time). Updated: Monday 28 December 2026, 20:26. Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Monday 28 December 2026, 20:17 (UK time). Updated: Monday 28 December 2026, 20:32. Section: News. Topic: Community.
 
 ## Key points
 
