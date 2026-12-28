@@ -9249,6 +9249,43 @@
    "status": "caution",
    "perWeek": 1,
    "note": "Vetted 28 Dec 2026 11:2x (groups desk, 250-a-day rule): already joined (groups/joins), not in this file before. Public, 5,650 members, created March 2020, admins Kay and Lara, about 144 posts a month, no Group by banner, not Essex Live. Rules: be kind; no spam or irrelevant links; no business advertising (only local upcoming events in Steeple and the Star Inn); 'a small village that loves village news'; no hate; privacy. So ONLY stories specifically about Steeple or the next-door Dengie villages, sparingly; never county-wide stories. Not posted on 28 Dec (no Steeple story)."
+  },
+  {
+   "id": "46353827290",
+   "key": "everything-epping-forest-7290",
+   "name": "Everything Epping Forest",
+   "members": 30881,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "epping",
+    "epping forest",
+    "loughton",
+    "waltham abbey",
+    "chigwell",
+    "buckhurst hill",
+    "ongar",
+    "theydon",
+    "north weald"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "owner": "Everything Epping Forest (a local news and information service: another outlet, not Essex Live)",
+   "note": "Vetted 28 Dec 2026 11:3x (groups desk): already joined (groups/joins), not in this file before. Public, 30,881 members, created 2009, admin David, about 213 posts a month. About: a local news and information service covering Epping Forest district (another news outlet). No written rules shown. my_pending_content at 11:3x showed 2 Seax posts pending and none published (made outside the desk, not in the log): posts are admin-approved and may never be approved by a rival outlet. Skip until those clear; then Epping Forest district stories only, sparingly."
+  },
+  {
+   "id": "909921334567890",
+   "key": "dedham-essex-7890",
+   "name": "Dedham Essex",
+   "members": 1593,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "dedham"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "note": "Vetted 28 Dec 2026 11:3x (groups desk): already joined (groups/joins), not in this file before. Public, 1,593 members, created Nov 2024, Group by a Stoke-by-Nayland/Dedham Vale page, admins include a local firewood business, not Essex Live. About: 'Dedicated to Dedham village, Essex only. Strictly for village issues and village based businesses only.' So ONLY stories specifically about Dedham village; never county-wide stories."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
