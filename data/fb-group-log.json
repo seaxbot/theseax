@@ -8253,6 +8253,33 @@
    "result": "pending",
    "batch": "28dec-1302-weather-halstead-things",
    "note": "Scheduled 13:02 run 28 Dec; single; earlier pending posts had cleared (live-checked 13:2x); composer The Seax; fbcheck OK; legal check x3; fireworks preview; submitted for admin approval"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467000000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-a-rayleigh",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording A; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467000000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-a-rayleigh",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording A; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "chelmsford-maldon-wickford-localsconnect-0934",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467000000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-a-rayleigh",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording A; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
   }
  ],
  "joins": [
