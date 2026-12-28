@@ -460,8 +460,15 @@
   "w": 1200
  },
  "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026": {
-  "none": "no road named",
-  "sig": "[[], \"Brightlingsea\", null]"
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-28T22:19:47Z",
+  "road": "Tower Street",
+  "sig": "[[\"Tower Street\"], \"Brightlingsea\", \"Tower Street\"]",
+  "src": "/img/maps/brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026.svg",
+  "town": "Brightlingsea",
+  "w": 1200
  },
  "brightlingsea-promenade-first-phase-open-before-christmas": {
   "none": "no road named",
