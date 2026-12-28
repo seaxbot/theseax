@@ -16477,9 +16477,54 @@
    "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
    "t": 1798445238466,
    "h": "Essex shop theft up 15% as cases in Westcliff more than double",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "28dec-0802-theft-north",
-   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending"
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending | rechecked: live"
+  },
+  {
+   "g": "loughton-mums-dads-everyone",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445357455,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-west",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Loughton Mums & Dads and Everyone (+4, county figure + Old Harlow 20 to 60); composer The Seax; fbcheck OK; legal check x3; all in my_posted_content"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445357456,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-west",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Loughton Mums & Dads and Everyone (+4, county figure + Old Harlow 20 to 60); composer The Seax; fbcheck OK; legal check x3; all in my_posted_content"
+  },
+  {
+   "g": "ongar-community-group-essex-roup",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445357457,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-west",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Loughton Mums & Dads and Everyone (+4, county figure + Old Harlow 20 to 60); composer The Seax; fbcheck OK; legal check x3; all in my_posted_content"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445357458,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-west",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Loughton Mums & Dads and Everyone (+4, county figure + Old Harlow 20 to 60); composer The Seax; fbcheck OK; legal check x3; all in my_posted_content"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445357459,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-west",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Loughton Mums & Dads and Everyone (+4, county figure + Old Harlow 20 to 60); composer The Seax; fbcheck OK; legal check x3; all in my_posted_content"
   }
  ],
  "joins": [
