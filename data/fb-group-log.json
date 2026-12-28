@@ -7983,6 +7983,24 @@
    "result": "live",
    "batch": "28dec-1102-weather-leigh",
    "note": "Scheduled 11:02 run 28 Dec; crosspost from New Leigh on Sea Residents, hook: Southend fireworks 6pm and midnight, mostly dry but near freezing, Visit Southend says check before you go; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "epping-community-group-uk-4300",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798456890553,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-1102-weather-newgroups",
+   "note": "Scheduled 11:02 run 28 Dec; first desk posts in two newly vetted already-joined groups; crosspost from Epping community group UK; hook: cold mainly dry NYE, about 10% rain chance 9pm to early hours, NYD 80% by late morning; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "southminster-community-uncensored-4058",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798456890553,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-1102-weather-newgroups",
+   "note": "Scheduled 11:02 run 28 Dec; first desk posts in two newly vetted already-joined groups; crosspost from Epping community group UK; hook: cold mainly dry NYE, about 10% rain chance 9pm to early hours, NYD 80% by late morning; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
   }
  ],
  "joins": [
