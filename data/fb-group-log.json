@@ -17227,6 +17227,15 @@
    "result": "live",
    "batch": "28dec-1102-flood-thurrock",
    "note": "Scheduled 11:02 run 28 Dec; crosspost from Your East Tilbury, Coalhouse Fort alert 2.15pm to 4.15pm (EA wording from story); composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "spotted-in-clacton-on-sea-1911",
+   "s": "essex-coast-flood-alerts-high-tide-27-december-trees-down",
+   "t": 1798456043903,
+   "h": "Essex coast flood alerts return: low roads at risk from 1.45pm today",
+   "result": "live",
+   "batch": "28dec-1102-flood-clacton",
+   "note": "Scheduled 11:02 run 28 Dec; single, Clacton Promenade waves and spray, peak 2.45pm (EA wording from story); composer The Seax; fbcheck OK; legal check x3; live on group page"
   }
  ],
  "joins": [
