@@ -1,26 +1,24 @@
-# Stanway Rovers host Maldon & Tiptree in Monday lunchtime derby
+# Stanway Rovers beat Maldon & Tiptree 2-0 thanks to two own goals
 
-**The north Essex clubs are both in the bottom half of the Isthmian Premier, with Stanway eight points behind their visitors.**
+**The win lifts Stanway one place to 20th in the Isthmian Premier and closes the gap on their neighbours.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Sunday 27 December 2026, 18:09 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Maldon beat Cheshunt 1-0 in their last game
-- Stanway lost 1-0 at Chatham Town on 19 December
-- Both clubs have played 22 games
+- Both goals came in the space of three minutes
+- The crowd was 444
+- Maldon stay 18th
 
 ## The story
 
-Stanway Rovers host Maldon & Tiptree in the Isthmian Premier on Monday 28 December, with a 1pm kick-off.
+Stanway Rovers won their north Essex derby against Maldon & Tiptree on Monday 28 December, without one of their own players scoring.
 
-The hosts are 21st with 16 points. The visitors sit three places higher on 24 points.
+The game was goalless at half-time. Maldon then put the ball into their own net after 58 minutes, and did it again after 61.
 
-Form is with the visitors. They edged out Cheshunt at home in their last outing, while Stanway came away from Kent with nothing.
+Stanway now have 19 points from 23 games, five behind Maldon. It was only their fifth league win of the season.
 
-Neither club had published team news when we checked on Sunday evening.
-
-Going to the game? Send your photos, with your name, to news@theseax.com.
+There is another derby for both on Saturday 2 January. Stanway go to Aveley, and Maldon host Brentwood Town. Both games start at 3pm.
 
 ## Sources
 

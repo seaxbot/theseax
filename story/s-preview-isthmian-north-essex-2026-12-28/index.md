@@ -1,37 +1,28 @@
-# Isthmian North: three Essex derbies among seven games on Monday
+# Canvey Island win 4-3 at Concord Rangers in seven-goal derby
 
-**Concord Rangers play Canvey Island, Tilbury host Grays Athletic and Witham Town take on Brightlingsea Regent.**
+**Arrowsmith's hat-trick settled a lively Isthmian North game, while Tilbury beat Grays Athletic in another Essex derby.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Sunday 27 December 2026, 18:09 (UK time). Updated: Sunday 27 December 2026, 23:20. Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Four of the matches start at 3pm
-- Hashtag United are second and Redbridge third
-- Witham have 41 points from 21 games
+- Bowers & Pitsea beat promotion-chasing Hashtag United
+- Buckhurst Hill lost heavily at Redbridge
+- Takeley were held at home
 
 ## The story
 
-Ten Essex clubs play in the Isthmian North on Monday 28 December. Positions are from our table.
+Canvey Island raced into a 3-0 lead inside 20 minutes at Concord Rangers on Monday 28 December. They had to hold on for the win.
 
-Concord Rangers (16th) host Canvey Island (11th) at 1pm. Concord lost 5-2 at Hashtag United last time out, while Canvey beat AFC Sudbury 4-2.
+Arrowsmith scored after three and 17 minutes, and Cawley added the third two minutes later. Concord fought back to 3-3 through Green, McKenzie and Michael Jolaosho. Arrowsmith then scored the winner after 74 minutes. The crowd was 834.
 
-Tilbury (12th) host Grays Athletic at 3pm. Tilbury drew 2-2 at Mulbarton Wanderers on 19 December. Grays are in the bottom four.
+## Tilbury 3-0 Grays Athletic
 
-Witham Town (sixth) host Brightlingsea Regent (19th) at 3pm. Witham won 5-4 at Lowestoft Town, while Brightlingsea lost 1-0 at home to Gorleston.
-
-Bowers & Pitsea (eighth) host second-placed Hashtag United at 1pm. Bowers drew 1-1 at Little Oakley on 19 December after Sidibe gave them a first-half lead.
-
-Little Oakley (ninth) travel to seventh-placed Felixstowe & Walton United, also at 1pm. Hipkin's goal after 81 minutes earned Oakley that point against Bowers.
-
-Buckhurst Hill (10th) go to third-placed Redbridge at 3pm. Fernandez scored the only goal when Buckhurst Hill beat Wroxham last time out.
-
-Takeley (13th) host Walthamstow (15th) at 3pm. Dorling's goal after 88 minutes earned Takeley a 1-1 draw at leaders Cambridge City on 19 December.
+Elliott scored after nine and 59 minutes, with Salau getting the other just before the break. A crowd of 785 watched. Grays stay in the bottom four.
 
 ## Sources
 
-- [Football Web Pages](https://www.footballwebpages.co.uk/isthmian-football-league-north-division/20261228)
-- [Non League Matters: Isthmian North](https://www.nonleaguematters.co.uk/divisions/11/)
+- [Football Web Pages](https://www.footballwebpages.co.uk/isthmian-football-league-north-division/fixtures-results)
 
 ---
 Story page: https://theseax.com/story/s-preview-isthmian-north-essex-2026-12-28/

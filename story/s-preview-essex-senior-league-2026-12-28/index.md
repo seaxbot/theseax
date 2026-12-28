@@ -1,29 +1,30 @@
-# Hullbridge Sports host Great Wakering Rovers in Essex Senior League
+# Hullbridge Sports beat Great Wakering Rovers 3-0 in Essex derby
 
-**Two all-Essex games in the division, with White Ensign playing Benfleet later in the afternoon.**
+**White Ensign and Benfleet drew 2-2 in the day's other all-Essex game, with two goals in stoppage time.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Hullbridge, Essex, England. Published: Sunday 27 December 2026, 18:09 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Hullbridge, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Hullbridge beat West Essex 7-0 in their last league game
-- Great Wakering won 4-0 at Woodford Town in the Peter Butcher Trophy
-- White Ensign lost 3-1 to Hutton on 23 December
+- Trendall, Jones and Agyemang scored for Hullbridge
+- A crowd of 351 watched at Hullbridge
+- Benfleet had led at half-time
 
 ## The story
 
-Hullbridge Sports host Great Wakering Rovers in the Essex Senior League on Monday 28 December, with a 1pm kick-off.
+Hullbridge Sports were two up inside 20 minutes against Great Wakering Rovers in the Essex Senior League on Monday 28 December.
 
-Hullbridge are second, seven points behind leaders Heybridge Swifts. Great Wakering drew 3-3 with Romford in their last league game.
+Trendall scored after 13 minutes and Jones after 19. Agyemang finished it off three minutes from time.
 
-White Ensign host Benfleet at 3pm. Benfleet beat Frenford 1-0 on 19 December.
+The result cuts Heybridge Swifts' lead at the top. Hullbridge began the day second, seven points behind them, and Heybridge did not play.
 
-Going to either game? Send your photos, with your name, to news@theseax.com.
+## White Ensign 2-2 Benfleet
+
+Jobson put Benfleet ahead after 39 minutes, and Godfrey levelled after 76. Adelani thought he had won it for White Ensign in the third minute of stoppage time. Harris equalised a minute later.
 
 ## Sources
 
 - [Football Web Pages](https://www.footballwebpages.co.uk/essex-senior-league/fixtures-results)
-- [Great Wakering Rovers](https://www.gwrovers.co/)
 
 ---
 Story page: https://theseax.com/story/s-preview-essex-senior-league-2026-12-28/

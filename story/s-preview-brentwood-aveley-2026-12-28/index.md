@@ -1,31 +1,30 @@
-# Brentwood Town host Aveley in Isthmian Premier Essex derby
+# Aveley score three late goals to win 4-2 at Brentwood Town
 
-**Brentwood have lost three league games in a row, while eighth-placed Aveley won 3-0 in their last match.**
+**Brentwood led the Essex derby with a minute of normal time left, but were beaten in stoppage time.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Brentwood, Essex, England. Published: Sunday 27 December 2026, 18:09 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Brentwood, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Brentwood conceded 11 goals in their last three games
-- Aveley have 34 points from 23 games
-- Kick-off is 3pm
+- Aveley climb to seventh in the Isthmian Premier
+- The crowd was 1,158
+- Brentwood have lost four league games in a row
 
 ## The story
 
-Brentwood Town host Aveley in an all-Essex Isthmian Premier game at The Arena, Brentwood Centre, on Monday 28 December.
+Aveley were behind twice at Brentwood Town on Monday 28 December, and still won.
 
-Aveley are eighth, eight points above Brentwood, who are 17th with 26 points. Both have played 23 games.
+Cerulli gave Brentwood the lead from the penalty spot after 28 minutes. Aveley levelled seven minutes into the second half.
 
-Brentwood lost 2-1 at Welling United on 18 December, after a 5-1 defeat at St Albans City and a 4-3 home loss to Carshalton Athletic. Aveley beat Cray Wanderers 3-0 at Parkside on 19 December.
+Mardell put Brentwood back in front after 65 minutes. That looked like being enough until Jeffrey equalised in the 89th.
 
-Neither club had published team news when we checked on Sunday evening.
+Aveley were then given a penalty deep into stoppage time. Ngandu scored it in the sixth added minute, and Barrington got a fourth two minutes later.
 
-Going to the derby? Send your photos, with your name, to news@theseax.com.
+Aveley have 37 points from 24 games. Brentwood stay 17th with 26.
 
 ## Sources
 
-- [Isthmian League](https://www.isthmian.co.uk/clubs/brentwood-town)
-- [Football Web Pages: Isthmian Premier fixtures and results](https://www.footballwebpages.co.uk/isthmian-football-league-premier-division/fixtures-results)
+- [Football Web Pages](https://www.footballwebpages.co.uk/isthmian-football-league-premier-division/fixtures-results)
 
 ---
 Story page: https://theseax.com/story/s-preview-brentwood-aveley-2026-12-28/

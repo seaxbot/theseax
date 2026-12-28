@@ -1,64 +1,48 @@
-# Southend United face Sutton a day after manager's exit
+# Southend United win 3-0 at Sutton with Sahid Kamara scoring twice
 
-**Chris Agutter left Sutton by mutual consent on the eve of the game. Dean Hammond takes temporary charge at Gander Green Lane.**
+**The Shrimpers finish the year second in the National League after a comfortable away win on Monday.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Sunday 27 December 2026, 18:09 (UK time). Updated: Sunday 27 December 2026, 21:32. Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Sutton have won one of their last nine games in all competitions
-- Southend are second and won on Boxing Day
-- Defender Rayan Oyebade has a hamstring injury
+- Promise Omochere got the third from the penalty spot
+- Sutton's goalkeeper was named player of the match
+- Southend's next game is at FC Halifax Town on Saturday
 
 ## The story
 
-Southend United's opponents on Monday have lost their manager the night before the game.
+Southend United ended 2026 with a 3-0 win at Sutton United on Monday 28 December. Two goals in the first half put them in control at Gander Green Lane.
 
-Sutton United and Chris Agutter have parted company by mutual consent, the BBC reported on Sunday evening, 27 December. He leaves with immediate effect, and Dean Hammond has been put in temporary charge.
+Kamara had come back into the starting team for this game. He scored his first after about 18 minutes. Goalkeeper Spike Brits blocked Harry Cardwell's effort, and Kamara volleyed in the rebound.
 
-The National League game goes ahead at Gander Green Lane on Monday 28 December, with a 3pm kick-off.
+The second came after 34 minutes. Richards won the ball on the halfway line, ran forward and picked out Kamara, who fired low into the far corner.
 
-## Why now?
+It could have been more by half-time. Cardwell headed a good chance over the bar, and McAdam slipped as he shot.
 
-Sutton said both sides had agreed that a change was "in the best interests of the club". The board thanked Agutter for his commitment and wished him well.
+## Penalty ends the contest
 
-His last match was a 3-0 defeat at Yeovil Town on Boxing Day. He told the club's website afterwards that his side had been "completely outmanoeuvred and outfought".
+Brits kept Sutton in it early in the second half with a strong save from Richards.
 
-Sutton won their first four games this season and were top at the end of August. They have won only four of their 19 league games since.
+Southend were given a penalty with about 17 minutes left. Omochere's shot was blocked on the line by the arm of Sutton defender Will Nightingale. Omochere took the kick himself and rolled it down the middle.
 
-Agutter joined from Worthing in October 2025. He kept Sutton up last season, when they finished 19th.
+## A difficult two days for Sutton
 
-## What it means for Southend
+Sutton were playing a day after manager Chris Agutter left by mutual consent. Dean Hammond was in temporary charge. They have now lost four in a row in all competitions and are 17th.
 
-Kieron Dyer's side now face a team under new leadership, with little time to work out how Hammond may set them up.
+## What it means
 
-Southend are second with 45 points from 24 games, 11 behind leaders Boreham Wood, who have played a game fewer. They are one point ahead of Carlisle United. Sutton are 17th with 29 points.
+Kieron Dyer's side have 48 points from 25 games. They are four points clear of Carlisle United in third, who have played a game fewer. Leaders Boreham Wood won 3-0 at Hornchurch and stay 11 points ahead with a game in hand.
 
-## Form
+Southend go to FC Halifax Town on Saturday 2 January, with a 3pm kick-off.
 
-Southend beat Hornchurch 2-1 at Roots Hall on Boxing Day, after losing 2-1 at AFC Fylde on 18 December. Substitute Ryan Colclough scored the winner against Hornchurch.
-
-Sutton have lost their last three. Before Yeovil they were beaten 2-1 at home by Kidderminster Harriers on 19 December and 1-0 at Dagenham & Redbridge in the FA Trophy.
-
-## Team news
-
-Oyebade missed the Hornchurch game after pulling a hamstring in training. Goalkeeper Joe Duncan hurt his knee in the warm-up on Boxing Day but still played. Dyer has said he will make changes for this game.
-
-## Going to the game?
-
-Sutton have given Southend extra tickets because of high demand. Away fans will be in the SUFC Foundation Stand as well as their usual terraces.
-
-Send us your photos from the away end, with your name, at news@theseax.com.
+The crowd was 3,775, and more than 1,200 Southend fans were expected. Were you one of them? Send your photos, with your name, to news@theseax.com.
 
 ## Sources
 
-- [Southend United](https://www.southendunited.co.uk/news/2026/december/26/report--southend-united-2-1-hornchurch-fc/)
-- [Sutton United fixtures and results](https://www.suttonunited.net/first-team/fixtures/)
-- [Yeovil Town: Yeovil Town 3-0 Sutton United](https://ytfc.net/2026/12/match-report-yeovil-town-3-0-sutton-united/)
-- [Sky Sports: National League table](https://www.skysports.com/national-league-table)
-- [BBC Sport on Yahoo: Agutter departs as Sutton United manager](https://sports.yahoo.com/general/articles/agutter-departs-sutton-united-manager-203937844.html)
-- [Sutton United: Agutter on the Yeovil defeat](https://www.suttonunited.net/agutter-today-weve-produced-a-performance-i-absolutely-hate/)
-- [Sutton United: extra tickets for Southend fans](https://www.suttonunited.net/news-southend-supporters-receive-additional-allocation/)
+- [Football Web Pages](https://www.footballwebpages.co.uk/national-league/fixtures-results)
+- [Dave.Sport: Sutton v Southend live blog](https://dave.sport/live/sutton-united-vs-southend-united-live/)
+- [Football Web Pages: National League table](https://www.footballwebpages.co.uk/national-league/league-table)
 
 ---
 Story page: https://theseax.com/story/s-preview-southend-sutton-2026-12-28/
