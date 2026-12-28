@@ -8001,6 +8001,96 @@
    "result": "live",
    "batch": "28dec-1102-weather-newgroups",
    "note": "Scheduled 11:02 run 28 Dec; first desk posts in two newly vetted already-joined groups; crosspost from Epping community group UK; hook: cold mainly dry NYE, about 10% rain chance 9pm to early hours, NYD 80% by late morning; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "frinton-connect-0016",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "pending",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460010000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-tendring",
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
   }
  ],
  "joins": [
