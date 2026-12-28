@@ -8091,6 +8091,15 @@
    "result": "live",
    "batch": "28dec-1202-pools-tendring",
    "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798460220000,
+   "h": "Clacton and Walton swimming pools both closed by technical faults",
+   "result": "live",
+   "batch": "28dec-1202-pools-brightlingsea",
+   "note": "Scheduled 12:02 run 28 Dec; single, Tendring story; composer The Seax; fbcheck OK; legal check x3; shown in group feed straight after posting"
   }
  ],
  "joins": [
