@@ -16243,7 +16243,7 @@
    "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
    "t": 1798439016689,
    "h": "Essex shop theft up 15% as cases in Westcliff more than double",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-0602-theft-colchester",
    "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
   },
@@ -16282,6 +16282,15 @@
    "result": "pending",
    "batch": "28dec-0602-theft-colchester",
    "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439235610,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-brentwood",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), single; hook: Brentwood town centre about 50 to 30 against a 15% Essex rise; live at once; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
