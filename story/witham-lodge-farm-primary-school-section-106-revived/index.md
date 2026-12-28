@@ -2,7 +2,7 @@
 
 **Essex County Council plans to build the Witham school with developers' money instead. It still needs a consultation and a cabinet decision.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Wednesday 16 December 2026, 14:37 (UK time). Section: News. Topic: Education.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Witham, Essex, England. Published: Wednesday 16 December 2026, 14:37 (UK time). Updated: Monday 28 December 2026, 08:32. Section: News. Topic: Education.
 
 ## Key points
 
@@ -25,13 +25,27 @@ The government withdrew its funding earlier this year, halting the project. The 
 
 Council leader Peter Harris said the government had "let down children and families in Witham" and called the new route "fantastic news" for the town. Isi Rocha, cabinet member for education, SEND and skills, said the school would give families reassurance.
 
+## When was it meant to open?
+
+The school had been due to open in September 2027, Dame Priti said on her website last December. It was planned as part of Redrow's Mulberries housing development, and the developer was providing the land and money towards the cost.
+
+In July this year she wrote to the new education secretary, Lucy Powell, asking for the decision to be reviewed.
+
 ## What happens next
 
 The plan is subject to a public consultation and a formal decision by the county council's cabinet. The council says details of both will be announced in due course.
 
+## What we don't know yet
+
+The council has not given a new opening date, a cost, or the name of who would run the school. It has not said when parents can apply for places.
+
+Do you have young children in Witham? Tell us how hard it is to find a school place at news@theseax.com.
+
 ## Sources
 
 - [Essex County Council](https://www.essex.gov.uk/news/2026/new-primary-school-witham)
+- [Priti Patel MP: letter on the planned cancellation, December 2025](https://www.pritipatel.uk/news/under-labour-education-next-generation-local-children-now-risk)
+- [Priti Patel MP: call for a review, July 2026](https://www.pritipatel.uk/news/priti-calls-new-education-secretary-review-lodge-farm-school-cancellation)
 
 ---
 Story page: https://theseax.com/story/witham-lodge-farm-primary-school-section-106-revived/
