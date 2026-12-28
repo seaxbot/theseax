@@ -3873,6 +3873,17 @@
   "none": "no road named",
   "sig": "[[], \"Wickford\", null]"
  },
+ "wickford-hovefields-drive-five-traveller-pitches-green-belt-application-december-2026": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-28T10:18:24Z",
+  "road": "Hovefields Drive",
+  "sig": "[[\"Hovefields Drive\"], \"Wickford\", null]",
+  "src": "/img/maps/wickford-hovefields-drive-five-traveller-pitches-green-belt-application-december-2026.svg",
+  "town": "Wickford",
+  "w": 1200
+ },
  "wickford-mark-francois-felix-food-collection-tesco-shotgate-christmas": {
   "none": "no road named",
   "sig": "[[], \"Wickford\", null]"
