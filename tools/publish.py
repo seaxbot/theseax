@@ -41,7 +41,7 @@ import dupes
 import legal
 import verify
 import diary
-BOTS = {"The Seax newsroom", "The Seax sport desk", "The Seax council watch", "The Seax inquest desk", "The Seax scheduler", "The Seax photo desk", "The Seax policy"}
+BOTS = {"The Seax newsroom", "The Seax fast desk", "The Seax sport desk", "The Seax council watch", "The Seax inquest desk", "The Seax scheduler", "The Seax photo desk", "The Seax policy"}
 SPORT_KEYS = ("results", "fixtures", "tables")
 
 def git(*a, check=True):
@@ -192,7 +192,7 @@ def merge_sport_stories(live_sport, live_stories, mine):
     return newest_first(cur)
 
 INQ_KEEP_H = 72
-KEEP_DESKS = {"inquest", "owner"}  # desk items the newsroom keeps for INQ_KEEP_H hours
+KEEP_DESKS = {"inquest", "owner", "fast"}  # desk items the newsroom keeps for INQ_KEEP_H hours
 
 def merge_inquests(out, items, desk="inquest"):
     """Merge the inquest desk's items into stories or courts by id (replacing any copy in either list)."""
@@ -205,7 +205,7 @@ def merge_inquests(out, items, desk="inquest"):
             continue
         # owner rewrites of "official" and "community" items stay in their own section (owner, 22 Nov 2026: research
         # every short story, including the official and community lists)
-        okay = ("stories", "courts", "official", "community") if desk == "owner" else ("stories", "courts")
+        okay = ("stories", "courts", "official", "community") if desk in ("owner", "fast") else ("stories", "courts")
         sec = it.get("section") if it.get("section") in okay else "courts"
         it = {k: v for k, v in it.items() if k != "section"}
         it["desk"] = desk
@@ -346,7 +346,7 @@ def main():
     ap.add_argument("--sport", help="file with {results, fixtures, tables} from the sport desk")
     ap.add_argument("--councilwatch", help="file with the full Council Watch list (a JSON array, or {\"councilwatch\": [...]})")
     ap.add_argument("--inquests", "--items", dest="inquests", help="file with {\"items\": [...]} from the inquest desk (or a scheduled owner story with --desk owner)")
-    ap.add_argument("--desk", default="inquest", choices=["inquest", "owner"], help="desk name stamped on --items")
+    ap.add_argument("--desk", default="inquest", choices=["inquest", "owner", "fast"], help="desk name stamped on --items")
     ap.add_argument("--base", help="commit the newsroom started from (git rev-parse HEAD at the start of the run)")
     ap.add_argument("--force", action="store_true", help="publish even if a person edited edition.json since --base")
     ap.add_argument("--author", help="commit author name")
@@ -381,7 +381,7 @@ def main():
         if not isinstance(mine, list) or not all(isinstance(x, dict) and x.get("id") and x.get("headline") for x in mine):
             print("bad council watch file: needs a list of items with id and headline"); sys.exit(2)
     author = a.author or ("The Seax newsroom" if a.edition else "The Seax sport desk" if a.sport else
-                          ("The Seax scheduler" if a.desk == "owner" else "The Seax inquest desk") if a.inquests else "The Seax council watch")
+                          ("The Seax scheduler" if a.desk == "owner" else "The Seax fast desk" if a.desk == "fast" else "The Seax inquest desk") if a.inquests else "The Seax council watch")
 
     for attempt in range(1, 5):
         git("fetch", "--depth=60", "origin", "main")

@@ -35,7 +35,7 @@ So: a story from a trusted source that passes every check below goes live straig
 - Do the three passes on the finished copy: WRITING, LEGAL AND EDITORIAL (ops/newsroom.md 3b, find it with grep), ACCURACY (every name, number, date and place against the source). Then add the triple-checked note to researchNote.
 - PICTURE: the official body's own picture with credit. Never a private individual's.
 - Reader call-out as the last line where it suits (rule at the top of ops/newsroom.md).
-- Publish with `python3 tools/publish.py --items FILE --desk fast`. If it stops, fix the story, never the check. Look at the live page once.
+- Publish with `python3 tools/publish.py --items FILE --desk fast`. If it stops, fix the story, never the check. Never use --legal-ok: a legal hold means the story waits for the owner. Look at the live page once.
 - Do not change the lead or the pinned order, except for a confirmed major emergency.
 
 ## 5. HOLD: never publish these without the owner
