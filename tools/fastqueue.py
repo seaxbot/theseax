@@ -2,6 +2,7 @@
 """Fast desk queue: new items from trusted sources that the site has not used yet. No AI, no web requests.
 
   python3 tools/fastqueue.py list FEED_DATA_DIR          print the queue ("QUEUE EMPTY" if nothing to do)
+  python3 tools/fastqueue.py police URL [URL ...]        print the Essex Police articles not yet used or dealt with
   python3 tools/fastqueue.py done ID [ID ...]            mark items as dealt with (published, covered or not news)
 
 FEED_DATA_DIR is a clone of the feed-data branch. State: data/fast-seen.json, {item id: UTC time}.
@@ -65,6 +66,10 @@ if __name__ == "__main__":
         s = {k: v for k, v in s.items() if v > cut}
         s.update({k: now.strftime("%Y-%m-%dT%H:%M:%SZ") for k in sys.argv[2:]})
         json.dump(s, open(SEEN, "w"), indent=0, sort_keys=True); print("marked", len(sys.argv) - 2)
+    elif len(sys.argv) > 2 and sys.argv[1] == "police":
+        s, u = load(SEEN, {}), used(); slug = lambda x: norm(x).split("/")[-1]; have = {slug(x) for x in u if "police.uk" in x}
+        new = [x for x in sys.argv[2:] if "police:" + slug(x) not in s and slug(x) not in have]
+        print("\n".join(f"police:{slug(x)} | {x}" for x in new) or "NO NEW POLICE ITEMS")
     elif len(sys.argv) > 2 and sys.argv[1] == "list":
         q = queue(sys.argv[2])
         if not q: print("QUEUE EMPTY")

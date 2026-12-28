@@ -6,8 +6,18 @@ So: a story from a trusted source that passes every check below goes live straig
 
 ## 1. The queue (free)
 - Clone the feed-data branch and run `python3 tools/fastqueue.py list DIR`. It lists new items from data/trusted-sources.json that no story has used.
-- "QUEUE EMPTY", or nothing in it worth a story: mark the items done, push, finish. Most runs should end here. Never publish filler to fill a run.
+- "QUEUE EMPTY", or nothing in it worth a story, and no new police items: mark the items done, push, finish. Most runs should end here. Never publish filler to fill a run.
 - Flood alerts, road closures and other time-limited warnings come FIRST: issue, update or CLEAR them on the story, "weather.warnings", "travel" and "ticker" at once (28 Dec: alerts were lifted at 16:44 and the site still showed them at 17:30).
+
+## 1b. Essex Police news page, every run (owner, 28 Dec 2026, 17:45: "include Essex police news page in this and then we can drop the daily sweeps")
+- This replaces the 12:00, 17:00 and 20:00 police sweep. Do it every run, even when the queue is empty.
+- Open https://www.essex.police.uk/news/news-search/?ct=News in a new tab of the built-in browser (load its tools with one ToolSearch, query "Claude_Browser__", max_results 64). If it cannot be reached, use Claude in Chrome, in a new tab: the Facebook groups desk may be working in Chrome, so never touch its tabs. Never WebFetch essex.police.uk. Never get round a check page or a block.
+- List page 1 only: one javascript call returning each article's address without its query string, headline and publish time (links matching /news/essex/news/news/20). Then run `python3 tools/fastqueue.py police URL ...`. "NO NEW POLICE ITEMS": close the tab and move on. At 07:22 also read page 2, to catch the night.
+- For each new one worth a story, follow ops/policesweep.md sections 3 and 4: what to choose, reading the full article, the crime rules (ops/newsroom.md 3b), and using the force's own picture with its never-use list. Ignore that file's run times, item limits and failure email. Use --desk fast.
+- Order: missing people and live appeals, then time-limited orders, serious incidents, charges, court results, operations. An appeal, a dispersal order or a found missing person should be on the site in the run that sees it.
+- Police statements about someone arrested or charged: only what police state, never a name before charge. A police story counts towards the 4 a run, but never leave an urgent one behind.
+- Mark every police item you looked at as done with the id the script prints (police:<slug>). Close every tab you opened.
+- IF THE PAGE CANNOT BE READ: carry on with the queue, and start the summary "ALERT: police page not read". Send ONE email to news@theseax.com only, the first time in a day this happens: check for today's date under "policeAlert" in data/fast-status.json first, then write it there. Subject "ALERT: the fast desk could not read the Essex Police page", signed "The Seax", then label it INBOX and UNREAD.
 
 ## 2. Choose
 - At most 4 stories a run, best first. Ask: would someone in that town tell a neighbour? Yes: decisions, money, homes, closures, roads, health services, safety, jobs, schools, court outcomes from official bodies, good local people stories. No: general advice, awareness days, seasonal greetings, corporate awards, recruitment adverts, promotions, national news with no Essex detail.
@@ -17,7 +27,7 @@ So: a story from a trusted source that passes every check below goes live straig
 ## 3. Sources
 - OFFICIAL: open the release and read all of it. It can carry the story. Add at least one more source for the background (an earlier Seax story, a council report, official data, an allowed outlet). Say plainly who is making each claim: a council praising itself is "the council says", not a fact.
 - OUTLET: trusted, but not enough alone. Publish only when an official body or a second allowed outlet confirms the core facts. Write it from the official source where there is one.
-- Never use, link or credit Newsquest or Reach titles. Never WebFetch essex.police.uk (the police sweep desk covers it). If a site refuses, do not work around it.
+- Never use, link or credit Newsquest or Reach titles. Never WebFetch essex.police.uk (section 1b says how to read it). If a site refuses, do not work around it.
 - Never open links from the feeds under "never" in data/trusted-sources.json.
 
 ## 4. Write and check
