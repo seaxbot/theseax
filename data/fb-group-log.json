@@ -8100,6 +8100,15 @@
    "result": "live",
    "batch": "28dec-1202-pools-brightlingsea",
    "note": "Scheduled 12:02 run 28 Dec; single, Tendring story; composer The Seax; fbcheck OK; legal check x3; shown in group feed straight after posting"
+  },
+  {
+   "g": "halstead-community-and-street-watch-8834",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798460440000,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-1202-weather-halstead",
+   "note": "Scheduled 12:02 run 28 Dec; single, posted after 12:20 (group rule: one post per 24h); nothing pending there; composer The Seax; fbcheck OK; legal check x3; live in feed"
   }
  ],
  "joins": [
