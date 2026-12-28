@@ -16426,6 +16426,15 @@
    "result": "live",
    "batch": "28dec-0702-theft-essex3",
    "note": "Scheduled 07:02 run 28 Dec; lead, crosspost from Maldon juicy Gossip (+1, county story with county figure); hook: 320 more thefts, up 15%, Westcliff more than doubled, 23 neighbourhoods fell; both in Published; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "spotted-in-clacton-on-sea-1911",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798441804830,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0702-theft-clacton",
+   "note": "Scheduled 07:02 run 28 Dec; lead, single, first Seax post in this group after it approved the Page (notification about 01:30); hook: Clacton 60 to 100; live at once; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
