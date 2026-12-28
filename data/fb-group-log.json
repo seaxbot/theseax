@@ -8145,6 +8145,51 @@
    "result": "pending",
    "batch": "28dec-1302-poundstretcher-a",
    "note": "Scheduled 13:02 run 28 Dec; crosspost from The original City of Southend (Our Southend, Maldon Juicy Gossip Group, Maldon Burnham Chelmsford); composer The Seax; fbcheck OK; legal check x3 (Sky News attributed, no closures announced); shop picture preview; checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "colchester-community-group-uk-11k-4215",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463280000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "pending",
+   "batch": "28dec-1302-poundstretcher-b",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from Colchester Community Group (UK) 11K (Essex UK Community, Essex Locals Connected, Southend Benfleet and Rochford, The peoples of the Basildon); composer The Seax; fbcheck OK; legal check x3; nothing pending beforehand; checked in my_posted_content"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463280000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "live",
+   "batch": "28dec-1302-poundstretcher-b",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from Colchester Community Group (UK) 11K (Essex UK Community, Essex Locals Connected, Southend Benfleet and Rochford, The peoples of the Basildon); composer The Seax; fbcheck OK; legal check x3; nothing pending beforehand; checked in my_posted_content"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463280000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "live",
+   "batch": "28dec-1302-poundstretcher-b",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from Colchester Community Group (UK) 11K (Essex UK Community, Essex Locals Connected, Southend Benfleet and Rochford, The peoples of the Basildon); composer The Seax; fbcheck OK; legal check x3; nothing pending beforehand; checked in my_posted_content"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463280000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "live",
+   "batch": "28dec-1302-poundstretcher-b",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from Colchester Community Group (UK) 11K (Essex UK Community, Essex Locals Connected, Southend Benfleet and Rochford, The peoples of the Basildon); composer The Seax; fbcheck OK; legal check x3; nothing pending beforehand; checked in my_posted_content"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798463280000,
+   "h": "Eight Essex Poundstretcher shops at risk as chain nears collapse",
+   "result": "live",
+   "batch": "28dec-1302-poundstretcher-b",
+   "note": "Scheduled 13:02 run 28 Dec; crosspost from Colchester Community Group (UK) 11K (Essex UK Community, Essex Locals Connected, Southend Benfleet and Rochford, The peoples of the Basildon); composer The Seax; fbcheck OK; legal check x3; nothing pending beforehand; checked in my_posted_content"
   }
  ],
  "joins": [
