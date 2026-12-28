@@ -16237,6 +16237,51 @@
    "result": "unconfirmed",
    "batch": "28dec-0602-theft-county",
    "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Southend crime watch (+6); Essex-wide hook: up 15%, Westcliff more than doubled, Clacton, Old Harlow, Wickford rises; Southend crime watch showed a Participation review (NOT answered, closed) and the post went to admins; Crimewatch Harlow not offered in the Add groups list; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "colchester-community-group-uk-11k-4215",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439016689,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "pending",
+   "batch": "28dec-0602-theft-colchester",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439016690,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-colchester",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "mersea-locals-all-things-local-7516",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439016691,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-colchester",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "crimewatch-colchester-surrounding-areas",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439016692,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-colchester",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "community-crimewatch-colchester",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798439016693,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-colchester",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
