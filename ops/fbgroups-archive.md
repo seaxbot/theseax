@@ -1453,3 +1453,13 @@ NOTIFICATION: "Welcome to Spotted in... Now you can post" (about 01:30): a Spott
 Groups today: 68 of 250 (70 posts).
 NEXT (07:02): the lead can still go to groups that cleared or have no post yet (Halstead after 12:20; Kelvedon/Tiptree; Maldon groups only with a Maldon angle, which the story lacks); live-check the pending big groups; new stories in edition.json first.
 
+# GROUPS DESK NOTE (28 Dec 07:11, 07:02 run, Mon): 4 POST CLICKS, 6 GROUP POSTS (5 LIVE, 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 4 Post clicks 07:05 to 07:10 UK, at least a minute apart; composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins (membership forms left for the owner), no comments.
+NO NEW STORY since 05:28. Queue (01:42) ignored: over 2 hours old and its picks are yesterday's stories.
+LEAD (shop theft): 6 more groups, now 71 in all (63 live, 8 pending). Kelvedon, Tiptree & Feering (single, county figure, live); Wickford chat and views (live) + Maldon, Burnham, Chelmsford (pending), hook Wickford 20 to 50, SWF 10 to 40, North Chelmsford 60 to 30; Maldon juicy Gossip + Silver End News & Events (both live), hook 320 more thefts, up 15%; Spotted in Clacton-on-Sea (single, Clacton 60 to 100, live).
+NEW GROUP VETTED: Spotted in Clacton-on-Sea (1324785267551911, 5.7K) let the Page in (the "Welcome to Spotted in..." notification): no Group by, no written rules, not Essex Live; set to caution; first post live.
+APPROVED: Brightlingsea and surrounding (lead, now live). Seen as crossposted in notifications 07:06: Silver End, Maldon/Burnham/Chelmsford (still in Pending at 07:08).
+LIVE-CHECKED 07:03 TO 07:08, STILL PENDING (skip): Westcliff-on-Sea (1 + review), Your Southend (1), Essex 4539 (1 + review), South Ockendon News (1 + review), Thurrock- Essex (2), Southend Basildon and Canvey crime (1), OFFICIAL SPOTTED IN CLACTON (1), spotted in clacton and surrounding (4 + review), Wickford Chit Chat (1), Essex Is United (2), Crimewatch Harlow (1 + review), Colchester community page (3 + review), Stanway (1), Crime Watch Colchester (1), We Are Southend (2), Chelmsford Crime Watch (1), Halstead and surrounding villages (1), Billericay discussion (1), Brentwood & Billericay Hub (review), Your Billericay (review), News Around Basildon (1).
+BILLERICAY green belt story: no more Billericay or Basildon group free (all pending). Derby preview not posted (yesterday's story).
+Groups today: 73 of 250 (76 posts).
+NEXT (08:02): new stories first; Halstead Community and Street Watch may take the lead after 12:20 (one post per 24h); live-check the pending big groups.
