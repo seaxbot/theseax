@@ -17065,6 +17065,15 @@
    "result": "live",
    "batch": "28dec-0902-theft-shoebury",
    "note": "Scheduled 09:02 run 28 Dec; lead, single; non-political Southend story; hook Westcliff about 70 to 160, biggest rise in Essex; picture card; composer The Seax; fbcheck OK; legal check x3; in my_posted_content"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798450045811,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "pending",
+   "batch": "28dec-0902-weather-gosfield",
+   "note": "Scheduled 09:02 run 28 Dec; single; no Seax post pending (live check); hook NYE cold mostly dry, breeze, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3; in my_pending_content"
   }
  ],
  "joins": [
