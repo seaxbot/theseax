@@ -17155,6 +17155,24 @@
    "result": "live",
    "batch": "28dec-0902-weather-south-small",
    "note": "Scheduled 09:02 run 28 Dec; crosspost from Wickford Unhinged, hook NYE mostly dry, close to freezing by midnight, rain likely NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798452938863,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "note": "Scheduled 10:02 run 28 Dec; crosspost from MALDON, hook county 2,443 vs 2,123, SWF 10 to 40, North Chelmsford fell; shop picture card; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content",
+   "batch": "28dec-1002-lead-maldon"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798452938863,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "note": "Scheduled 10:02 run 28 Dec; crosspost from MALDON, hook county 2,443 vs 2,123, SWF 10 to 40, North Chelmsford fell; shop picture card; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content",
+   "batch": "28dec-1002-lead-maldon"
   }
  ],
  "joins": [
