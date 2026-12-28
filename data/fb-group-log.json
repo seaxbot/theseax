@@ -16876,6 +16876,87 @@
    "result": "live",
    "batch": "28dec-0902-weather-mid",
    "note": "Scheduled 09:02 run 28 Dec; crosspost from Kelvedon Tiptree Feering, hook Chelmsford 7C NYE, feels close to freezing at midnight, mostly dry, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content"
+  },
+  {
+   "g": "maldon-roup",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798449451089,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-maldon",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from MALDON, hook Mersea RNLI dip NYD rain about 6C, NYE cold mostly dry; fireworks picture card; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
