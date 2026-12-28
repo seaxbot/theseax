@@ -8334,6 +8334,69 @@
    "result": "live",
    "batch": "28dec-1402-farmshop-b-chelmsford",
    "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; host approved by admin within a minute"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467245000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-c-thurrock-essex",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording C; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467245000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-c-thurrock-essex",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording C; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467245000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "pending",
+   "batch": "28dec-1402-farmshop-c-thurrock-essex",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording C; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467245000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "pending",
+   "batch": "28dec-1402-farmshop-c-thurrock-essex",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording C; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467245000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-c-thurrock-essex",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording C; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467245000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-c-thurrock-essex",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording C; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467245000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-c-thurrock-essex",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording C; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
   }
  ],
  "joins": [
