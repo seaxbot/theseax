@@ -7116,9 +7116,9 @@
    "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
    "t": 1798445238465,
    "h": "Essex shop theft up 15% as cases in Westcliff more than double",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-0802-theft-north",
-   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending"
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending; approved (notification 28 Dec ~16:01, seen in my_posted_content 16:08)"
   },
   {
    "g": "radwinter-saffron-walden-7353",
