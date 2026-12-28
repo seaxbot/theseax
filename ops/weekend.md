@@ -62,7 +62,7 @@ calculation); a read-back of the final copy. Then publish with tools/publish.py 
 anything it refuses. Confirm the story page shows the charts and the look-up after the build.
 
 ## 6. Set the Weekend box
-Edit data/weekend.json: "from" this Friday 17:00 UK (in UTC), "until" Monday 07:00 UK (in UTC), keep "title" (no
+Edit data/weekend.json: "from" this Friday 17:00 UK (in UTC), "until" Monday 05:00 UK (in UTC; owner, 28 Dec 2026: "0500 off", replacing 07:00 everywhere, including the log entry), keep "title" (no
 "strap"), and set "feature": id, "kicker": "The big read", headline (the story's), image and alt, a one or two sentence
 "dek" inviting readers in, three "tiles" (figure, label, short context; none repeating the headline figure), "cta":
 "Read the full analysis", and "checker" plus "checkerType" if the story has a look-up. Push.

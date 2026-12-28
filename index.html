@@ -5707,7 +5707,9 @@ setInterval(() => { try{ renderComp(); }catch(_){} }, 60000);
 /* The Weekend (owner's section, 21 Nov 2026): a big weekend feature just below the lead, from data/weekend.json between its
    from and until times (UTC). Its story is not repeated in the lead slots or News grid while the section is up. */
 let WK = null;
-function weekendOn(){ const now = Date.now(), f = WK && WK.feature; return !!(f && f.id && now >= +new Date(WK.from) && now < +new Date(WK.until)); }
+/* owner, 28 Dec 2026: The Weekend Read always comes off at 05:00 UK time on Monday, even if "until" is later */
+function weekendCutoff(d){ const q = new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",weekday:"short",hour:"2-digit",hourCycle:"h23"}).formatToParts(d), g = k => (q.find(x => x.type === k)||{}).value; return g("weekday") === "Mon" && Number(g("hour")) >= 5; }
+function weekendOn(){ const now = Date.now(), f = WK && WK.feature; return !!(f && f.id && now >= +new Date(WK.from) && now < +new Date(WK.until) && !weekendCutoff(new Date(now))); }
 function weekendId(){ return weekendOn() ? WK.feature.id : null; }
 /* owner, 28 Nov 2026 ("it's ok to be on both"): a story the owner has put on top (lead "ownerUntil" still running) may lead
    the page and be The Weekend's feature at the same time; any other time the feature stays out of the lead slots */
