@@ -8639,6 +8639,14 @@
    "result": "live",
    "note": "Scheduled 19:02 run 28 Dec; owner push wording C; crosspost batch",
    "batch": "1228-1911-dogs-b"
+  },
+  {
+   "g": "crime-watch-pitsea-bas-laindon",
+   "s": "billericay-dispersal-order-antisocial-behaviour-28-december-2026",
+   "t": 1798488301183,
+   "h": "Billericay dispersal order: police can move people on until midnight",
+   "result": "pending",
+   "note": "Scheduled 20:02 run 28 Dec; owner's police wording exactly; single; composer The Seax; map preview; fbcheck OK; legal x3; group's earlier pending posts cleared (Samira appeal and hotspot patrols now published); ours in my_pending_content 20:1x"
   }
  ],
  "joins": [
