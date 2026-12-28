@@ -2,7 +2,7 @@
 
 **Firefighters gave Nelly and Arnie oxygen after rescuing them. Their owner says words can never be enough to thank the crews.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Brightlingsea, Essex, England. Published: Monday 28 December 2026, 17:27 (UK time). Updated: Monday 28 December 2026, 18:40. Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Brightlingsea, Essex, England. Published: Monday 28 December 2026, 17:27 (UK time). Updated: Monday 28 December 2026, 22:19. Section: News. Topic: Fire.
 
 ## Key points
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bri
 
 ## The story
 
-Two dogs found unconscious in a house fire in Brightlingsea are back with their owners after firefighters rescued them and gave them oxygen.
+Two dogs found unconscious in a house fire in Tower Street, Brightlingsea, are back with their owners after firefighters rescued them and gave them oxygen.
 
 Neighbours raised the alarm on Monday afternoon when they saw black smoke coming from the back of the house. Essex County Fire and Rescue Service logged the call at 2.06pm.
 
