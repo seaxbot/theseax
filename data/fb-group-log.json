@@ -16405,9 +16405,9 @@
    "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
    "t": 1798441619934,
    "h": "Essex shop theft up 15% as cases in Westcliff more than double",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-0702-theft-mid-south",
-   "note": "Scheduled 07:02 run 28 Dec; lead, crosspost from Wickford chat and views (+1); hook: Wickford 20 to 50, SWF 10 to 40, North Chelmsford 60 to 30; composer The Seax; fbcheck OK; legal check x3; held in my_pending_content"
+   "note": "Scheduled 07:02 run 28 Dec; lead, crosspost from Wickford chat and views (+1); hook: Wickford 20 to 50, SWF 10 to 40, North Chelmsford 60 to 30; composer The Seax; fbcheck OK; legal check x3; held in my_pending_content; approved by admin (notification seen 09:04 28 Dec)"
   },
   {
    "g": "maldon-juicy-gossip",
@@ -16561,6 +16561,51 @@
    "result": "live",
    "batch": "28dec-0802-theft-waltham",
    "note": "Scheduled 08:02 run 28 Dec; lead, single (police and safety group); hook: 2,443 thefts, up 15%, how shops can report; picture card published; composer The Seax; fbcheck OK; legal check x3; in my_posted_content"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448780909,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-0902-weather-southend",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost, hook Southend fireworks 6pm and midnight, Met Office cold mostly dry, rain NYD; picture card (frosty night); composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448780909,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-0902-weather-southend",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost, hook Southend fireworks 6pm and midnight, Met Office cold mostly dry, rain NYD; picture card (frosty night); composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448780909,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-0902-weather-southend",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost, hook Southend fireworks 6pm and midnight, Met Office cold mostly dry, rain NYD; picture card (frosty night); composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448780909,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "live",
+   "batch": "28dec-0902-weather-southend",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost, hook Southend fireworks 6pm and midnight, Met Office cold mostly dry, rain NYD; picture card (frosty night); composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798448780909,
+   "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
+   "result": "unconfirmed",
+   "batch": "28dec-0902-weather-southend",
+   "note": "Scheduled 09:02 run 28 Dec; crosspost, hook Southend fireworks 6pm and midnight, Met Office cold mostly dry, rain NYD; picture card (frosty night); composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
