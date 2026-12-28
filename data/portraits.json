@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "essex-roads-policing-special-constables-80-vehicles-seized-30-arrests-2026"
+  ],
+  "match": "(?!x)x",
+  "name": "An Essex Police officer at work",
+  "label": "Picture",
+  "wide": "/img/people/a130-rettendon-turnpike-drivers-wrong-way-slip-road-prosecuted-wide.jpg",
+  "og": "/img/people/a130-rettendon-turnpike-drivers-wrong-way-slip-road-prosecuted-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2026/december/motorists-to-be-prosecuted-driving-wrong-way/",
+  "plainCaption": "An Essex Police officer at work. Picture: Essex Police",
+  "addedBy": "Fast desk, 28 Dec 2026 (force's own roads policing picture, reused)"
+ },
+ {
+  "ids": [
    "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026"
   ],
   "name": "The two dogs after their rescue",
