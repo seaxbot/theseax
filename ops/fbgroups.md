@@ -1,3 +1,14 @@
+# OWNER PUSH (Mon 28 Dec 2026, 19:00: "This is a GREAT one for all Facebook groups"): BRIGHTLINGSEA DOGS SAVED FROM FIRE. FIRST IN EVERY RUN FROM NOW, TONIGHT AND TUE 29 DEC.
+- Story: https://theseax.com/story/brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026/ (add the usual ?ref tag).
+- ALL suitable groups, once each: Brightlingsea and Tendring first, then Colchester, pet, dog and community groups, Essex-wide, then every other town group that allows news. Goes ahead of the Wickford farm shop story, which carries on as second. The time-limited Billericay dispersal post still goes to its own town groups before 22:00.
+- BEFORE THE FIRST CLICK: the preview must show the two dogs and the "Paws for relief" headline. If it shows the fire crew picture or the old headline, scrape the exact link in the Sharing Debugger first.
+- WORDINGS (vary them), each then the link, then "Follow The Seax for Essex news":
+  A: "Nelly and Arnie were unresponsive when firefighters brought them out of a house fire in Brightlingsea. Now they are on the mend."
+  B: "“You guys saved our babies.” The owner of two dogs rescued from a Brightlingsea house fire has thanked the crews."
+  C: "A happy ending: firefighters gave two dogs oxygen after a house fire in Brightlingsea, and both are recovering."
+  D: "Meet Nelly and Arnie, saved by firefighters with oxygen masks made for pets. A good reminder to clean that tumble dryer filter."
+- On Tuesday say "on Monday", never "today" or "tonight". All standing rules apply (group rules, no pending Seax post, at most 3 Seax posts a group a day, spacing, stop on any Facebook warning). Give the story's group count in each run note.
+
 # BILLERICAY DISPERSAL ORDER (Mon 28 Dec 2026, TODAY ONLY, NOTHING AFTER 22:00)
 - https://theseax.com/story/billericay-dispersal-order-antisocial-behaviour-28-december-2026/ to Billericay, Basildon and Wickford town and crime groups, once each, after the farm shop story. Police wording only: "Police can move people on in parts of Billericay until midnight tonight. Essex Police brought in a dispersal order after antisocial behaviour by groups of young people. The map shows the area covered." No opinions, no question, no guess at who was involved, no names.
 
