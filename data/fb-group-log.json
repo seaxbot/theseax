@@ -15991,9 +15991,9 @@
    "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
    "t": 1798438480917,
    "h": "Essex shop theft up 15% as cases in Westcliff more than double",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-0602-theft-thurrock",
-   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3 | approved by admin (notification seen 08:1x 28 Dec)"
   },
   {
    "g": "united-thurrock-forum",
@@ -16435,6 +16435,51 @@
    "result": "live",
    "batch": "28dec-0702-theft-clacton",
    "note": "Scheduled 07:02 run 28 Dec; lead, single, first Seax post in this group after it approved the Page (notification about 01:30); hook: Clacton 60 to 100; live at once; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445238462,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-north",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445238463,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-north",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445238464,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0802-theft-north",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445238465,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "pending",
+   "batch": "28dec-0802-theft-north",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending"
+  },
+  {
+   "g": "radwinter-saffron-walden-7353",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798445238466,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0802-theft-north",
+   "note": "Scheduled 08:02 run 28 Dec; lead, crosspost from Tiptree Network (+4, county figure); hook: 2,443 vs 2,123, up 15%; composer The Seax; fbcheck OK; legal check x3; checked my_posted/my_pending"
   }
  ],
  "joins": [
