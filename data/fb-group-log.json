@@ -16381,6 +16381,15 @@
    "result": "live",
    "batch": "28dec-0602-theft-essex2",
    "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Coggeshall essex (+2); hook: 2,443 shop thefts vs 2,123, chart shows where they rose and fell; all three in Published; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798441540414,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0702-theft-kelvedon",
+   "note": "Scheduled 07:02 run 28 Dec; lead, single; hook: police recorded 2,443 shop thefts in Sep-Oct vs 2,123; live at once (Just now); composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
