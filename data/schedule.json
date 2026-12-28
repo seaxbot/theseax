@@ -145,6 +145,21 @@
    "cmd": "python3 data/scheduled/2026-12-27-leads.py business",
    "done": "2026-12-27T15:01:19Z",
    "result": "ebruary-2027: paragraph 10 repeats paragraph 9\nbuild: 957 story pages from this edition, 1684 in archive, 14 briefings, 894 files changed\nPUSHED ad904ee (attempt 1, remote was 0c15eff)\n \n \nLEAD OK set"
+  },
+  {
+   "id": "morning-shelf-summer",
+   "daily": "04:30",
+   "cmd": "python3 tools/shelf.py publish",
+   "done": "",
+   "result": ""
+  },
+  {
+   "id": "morning-shelf-winter",
+   "daily": "05:30",
+   "repeat_until": "SHELF DONE",
+   "cmd": "python3 tools/shelf.py publish",
+   "done": "",
+   "result": ""
   }
  ]
 }
