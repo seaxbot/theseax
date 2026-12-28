@@ -8708,23 +8708,6 @@
  },
  {
   "ids": [
-   "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast"
-  ],
-  "match": "(?!x)x",
-  "name": "A person wrapped up in a hat, scarf and gloves with a hot drink",
-  "label": "",
-  "noCaption": true,
-  "wide": "/img/people/frosty-night-hot-drink-wide.jpg",
-  "og": "/img/people/frosty-night-hot-drink-og.jpg",
-  "creator": "The Seax",
-  "provider": "",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
-  "addedBy": "owner's cold weather picture, reused 28 Dec 2026"
- },
- {
-  "ids": [
    "essex-nhs-chief-tom-abell-thanks-brilliant-staff-christmas-new-year-2026"
   ],
   "match": "(?!x)x",
@@ -8739,5 +8722,22 @@
   "licenseUrl": "",
   "source": "",
   "addedBy": "owner, 28 Dec 2026, 08:31: use one of the Christmas NHS workers pictures"
+ },
+ {
+  "ids": [
+   "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast"
+  ],
+  "match": "(?!x)x",
+  "name": "Fireworks bursting over the sea beside Southend Pier, with the lit seafront behind",
+  "label": "Picture",
+  "plainCaption": "Fireworks over Southend seafront. Picture: Matthew Woolner Photography",
+  "wide": "/img/people/essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast-wide.jpg",
+  "og": "/img/people/essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast-og.jpg",
+  "creator": "Matthew Woolner Photography",
+  "provider": "Matthew Woolner Photography",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner supplied, 28 Dec 2026, 09:07. Keep the photographer's name on the picture"
  }
 ]
