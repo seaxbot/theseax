@@ -15958,6 +15958,78 @@
    "result": "unconfirmed",
    "batch": "28dec-0602-billericay-homes",
    "note": "Scheduled 06:02 run 28 Dec; weight 7 Billericay planning story, crosspost batch from Billericay Community Support (+4); hook: work due January on 250 green belt homes off Laindon Road, half affordable, Vistry asked to change the kind; site layout plan in preview; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798438480914,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0602-theft-thurrock",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798438480915,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-thurrock",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798438480916,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-thurrock",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798438480917,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-thurrock",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798438480918,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-thurrock",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798438480919,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-thurrock",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798438480920,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-thurrock",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "crimewatch-stanford-corringham",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798438480921,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "unconfirmed",
+   "batch": "28dec-0602-theft-thurrock",
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Your East Tilbury (+7); hook: Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
