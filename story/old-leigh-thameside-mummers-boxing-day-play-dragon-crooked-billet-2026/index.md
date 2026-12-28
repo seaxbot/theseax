@@ -1,13 +1,13 @@
 # Old Leigh Boxing Day tradition continues folk theme
 
-**Mummers and a dragon were back at the Crooked Billet, in a town with its own folk festival.**
+**Potter and folk musician Richard Baxter was the dragon as the Mummers returned to the Crooked Billet.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Sunday 27 December 2026, 10:38 (UK time). Updated: Sunday 27 December 2026, 10:52. Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Leigh-on-Sea, Essex, England. Published: Sunday 27 December 2026, 10:38 (UK time). Updated: Monday 28 December 2026, 23:29. Section: News. Topic: Community.
 
 ## Key points
 
 - The Boxing Day play has been going for about 50 years
-- People then go into the pub to sing folk songs
+- Richard Baxter volunteered to be this year's dragon
 - Leigh Folk Festival returns in June 2027 for its 35th anniversary
 
 ## The story
@@ -22,7 +22,11 @@ About four weeks ago, the group posted a tongue-in-cheek appeal on Facebook. It 
 
 The Mummers joked that they had searched caves from Witham to Canvey without finding another. They offered beer and training to anyone willing to "stand in the dragon's claws" for shows in December, including Boxing Day.
 
-The group has not said who was inside the costume.
+The answer was Richard Baxter, who works in Old Leigh making pottery at Old Leigh Studios Gallery. He told The Seax he volunteered to take on the role of the dragon this year.
+
+Mr Baxter has been a folk musician for many years and has enjoyed watching the Thameside Mummers since the late 1970s.
+
+He and his brother Keith are part of the Famous Potatoes band. It is well known for playing at Leigh Folk Festival, and at ceilidhs and barn dances all over Essex for almost 50 years.
 
 ## What is a mummers' play?
 
@@ -54,7 +58,7 @@ The shanty festival is listed for 14 to 16 May 2027. The [Leigh Folk Festival](h
 
 ## Did you go?
 
-Were you there, or were you the dragon? Send your photos and memories to news@theseax.com. Please tell us who took the pictures and that we can use them.
+Were you there? Send your photos and memories to news@theseax.com. Please tell us who took the pictures and that we can use them.
 
 ## Sources
 
