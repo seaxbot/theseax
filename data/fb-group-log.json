@@ -16390,6 +16390,24 @@
    "result": "live",
    "batch": "28dec-0702-theft-kelvedon",
    "note": "Scheduled 07:02 run 28 Dec; lead, single; hook: police recorded 2,443 shop thefts in Sep-Oct vs 2,123; live at once (Just now); composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798441619897,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "live",
+   "batch": "28dec-0702-theft-mid-south",
+   "note": "Scheduled 07:02 run 28 Dec; lead, crosspost from Wickford chat and views (+1); hook: Wickford 20 to 50, SWF 10 to 40, North Chelmsford 60 to 30; composer The Seax; fbcheck OK; legal check x3; live (Just now)"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
+   "t": 1798441619934,
+   "h": "Essex shop theft up 15% as cases in Westcliff more than double",
+   "result": "pending",
+   "batch": "28dec-0702-theft-mid-south",
+   "note": "Scheduled 07:02 run 28 Dec; lead, crosspost from Wickford chat and views (+1); hook: Wickford 20 to 50, SWF 10 to 40, North Chelmsford 60 to 30; composer The Seax; fbcheck OK; legal check x3; held in my_pending_content"
   }
  ],
  "joins": [
