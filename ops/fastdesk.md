@@ -53,4 +53,5 @@ For a held item: EMAIL THE OWNER (28 Dec 2026, 17:53: "Rather than alert email m
 
 ## 6. Finish
 - `python3 tools/fastqueue.py done ID ...` for every item you looked at, commit data/fast-seen.json and push (pull --rebase first).
+- Every run, even a quiet one that reads the police page: write data/fast-status.json {"at": UTC time, "policeRead": true or false, "newestPolice": publish time of the newest item, "published": [ids], "policeAlert": last alert date} and push it with fast-seen.json, so a silent miss can be spotted.
 - One-line summary: published (headline and source), skipped (number), queries emailed (number, no details). Do not start it with "ALERT:".

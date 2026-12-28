@@ -624,7 +624,7 @@ def main():
         git("add", "-A")
         if not git("status", "--porcelain"):
             print("NOTHING TO PUSH (identical to live)"); return
-        msg = ("Edition " if a.edition else "Sport desk " if a.sport else ("Scheduled story " if a.desk == "owner" else "Inquest desk ") if a.inquests else "Council Watch ") + out.get("updatedAt", "")
+        msg = ("Edition " if a.edition else "Sport desk " if a.sport else ("Scheduled story " if a.desk == "owner" else "Fast desk " if a.desk == "fast" else "Inquest desk ") if a.inquests else "Council Watch ") + out.get("updatedAt", "")
         git("-c", f"user.name={author}", "-c", "user.email=seaxbot@users.noreply.github.com", "commit", "-q", "-m", msg)
         r = subprocess.run(["git", "-C", ROOT, "push", "origin", "HEAD:main"], capture_output=True, text=True)
         if r.returncode == 0:
