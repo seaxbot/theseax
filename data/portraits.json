@@ -8799,5 +8799,22 @@
   "og": "/img/people/wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables-og.jpg",
   "creator": "Morrisons",
   "addedBy": "owner, 28 Dec 2026"
+ },
+ {
+  "ids": [
+   "southend-round-table-106-new-members-appeal-big-beach-bang-fireworks"
+  ],
+  "match": "(?!x)x",
+  "name": "The Round Table logo, a black and white wheel with a red and gold rose at its centre",
+  "label": "Picture",
+  "plainCaption": "The Round Table logo. Image: Round Table",
+  "wide": "/img/people/southend-round-table-106-new-members-appeal-big-beach-bang-fireworks-wide.jpg",
+  "og": "/img/people/southend-round-table-106-new-members-appeal-big-beach-bang-fireworks-og.jpg",
+  "creator": "Round Table",
+  "provider": "Round Table",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://southendroundtable.com/",
+  "addedBy": "owner supplied, 27 Dec 2026, 22:00"
  }
 ]
