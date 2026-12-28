@@ -1,6 +1,6 @@
 # Overloaded plug sockets cause bedroom fire
 
-**Firefighters are giving electrical safety advice after an overloaded plug socket caught a bedroom alight in Basildon.**
+**A family got out safely after their smoke alarms sounded. Their flat has been left uninhabitable.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Monday 28 December 2026, 23:16 (UK time). Section: News. Topic: Fire.
 
