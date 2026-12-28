@@ -1554,3 +1554,13 @@ HOVEFIELDS, POUNDSTRETCHER, POOLS: no group cleared. No flood post (after 15:00)
 Groups today: 100 of 250 (241 posts). The 250 target is out of reach today: the limit is pending posts, not pace.
 NEXT (16:02): farm shop still first (today and tomorrow) in any Wickford, Basildon, Billericay, Rayleigh, Rochford or Southend group whose pending post clears; recheck Loughton Mums and Dads.
 
+
+# GROUPS DESK NOTE (28 Dec 16:1x, 16:02 run, Mon): 1 POST CLICK, 1 GROUP POST (LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: 1 Post click (16:06 UK); composer "The Seax". No block, freeze, restriction, security check or login screen. No joins, no comments, no reactions.
+BILLERICAY DISPERSAL ORDER (lead, 15:37): owner's police wording word for word, map preview. LIVE in Billericay Locals Connected (single). Every other Billericay, Basildon and Wickford town or crime group was blocked: a Seax post still pending (live-checked 16:03 to 16:05) in Crime Watch Pitsea Bas Laindon (2), Basildon & surroundings crimewatch, Southend Basildon and Canvey crime watch, Wickford Chit Chat, CrimeWatch Essex (2), News Around Basildon, Wickford Chinwag, Brentwood & Billericay Hub (2), Billericay discussion, Wickford Village Group, Wickford & Basildon Updates, Your Billericay (2), BASILDON NEWS, ***Basildon and Surrounding areas***; or already at 3 Seax posts today (Wickford Local, Wickford Unhinged, Wickford chat and views, Wickford Discussion, Basildon LocalsConnect, Laindon residents, Billericay Community Support, peoples of Basildon, Basildon laindon); Crimewatch Basildon Pitsea needs the owner to message its admins. Nothing after 22:00 and it lapses at midnight.
+FARM SHOP / 1P VEG (owner push): still 35 groups; LOUGHTON ESSEX MUMS AND DADS still pending. No new group could take it (Rayleigh peoples, Caring about Hullbridge still pending; the remaining clear groups' own rules stop it: Castle Point Fridays only, Hutton one a week used 26 Dec, Halstead villages one a day used, single-village groups).
+APPROVED: Halstead and the surrounding villages (shop theft), now live in the log.
+ALSO STILL PENDING 16:1x: Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Clacton On Sea Community Page, Colchester Community Notice Board, Your Southend, We Are Southend (2), Chelmsford Gossip (3), Braintree Essex Community.
+HOVEFIELDS, POUNDSTRETCHER, POOLS, ROUND TABLE: no group cleared.
+Groups today: 100 of 250 (242 posts).
+NEXT (17:02): dispersal order to any Billericay, Basildon or Wickford group whose pending post clears (until 22:00 only); farm shop first wherever a pending post clears (today and tomorrow).
