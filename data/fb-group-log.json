@@ -6909,9 +6909,9 @@
    "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
    "t": 1798439016691,
    "h": "Essex shop theft up 15% as cases in Westcliff more than double",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-0602-theft-colchester",
-   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3"
+   "note": "Scheduled 06:02 run 28 Dec; lead (Seax Investigates), crosspost batch from Colchester Community Group (UK) 11K (+4); hook: Colchester Rural North about 20 to 60, Essex up 15%; composer The Seax; shop-theft picture; fbcheck OK; legal check x3; admin approved (notification seen 14:1x run)"
   },
   {
    "g": "crimewatch-colchester-surrounding-areas",
@@ -7611,9 +7611,9 @@
    "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
    "t": 1798449674367,
    "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-0902-weather-west",
-   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3; in my_pending_content"
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3; in my_pending_content; admin approved (notification seen 14:1x run)"
   },
   {
    "g": "loughton-community-2998",
@@ -8070,9 +8070,9 @@
    "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
    "t": 1798460010000,
    "h": "Clacton and Walton swimming pools both closed by technical faults",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-1202-pools-tendring",
-   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content"
+   "note": "Scheduled 12:02 run 28 Dec; crosspost from Frinton talk (10 groups), checked in my_posted_content / my_pending_content; admin approved (notification seen 14:1x run)"
   },
   {
    "g": "dovercourt-harwich-clacton-colchester-no-rules",
@@ -8280,6 +8280,60 @@
    "result": "live",
    "batch": "28dec-1402-farmshop-a-rayleigh",
    "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording A; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467045000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-b-chelmsford",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; host approved by admin within a minute"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467045000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-b-chelmsford",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; host approved by admin within a minute"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467045000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-b-chelmsford",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; host approved by admin within a minute"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467045000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-b-chelmsford",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; host approved by admin within a minute"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467045000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-b-chelmsford",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; host approved by admin within a minute"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798467045000,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "batch": "28dec-1402-farmshop-b-chelmsford",
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; crosspost wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; host approved by admin within a minute"
   }
  ],
  "joins": [
