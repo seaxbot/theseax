@@ -9286,6 +9286,26 @@
    "status": "caution",
    "perWeek": 1,
    "note": "Vetted 28 Dec 2026 11:3x (groups desk): already joined (groups/joins), not in this file before. Public, 1,593 members, created Nov 2024, Group by a Stoke-by-Nayland/Dedham Vale page, admins include a local firewood business, not Essex Live. About: 'Dedicated to Dedham village, Essex only. Strictly for village issues and village based businesses only.' So ONLY stories specifically about Dedham village; never county-wide stories."
+  },
+  {
+   "id": "636408516441696",
+   "key": "everything-essex-cricket",
+   "name": "Everything Essex Cricket",
+   "members": 4941,
+   "postsMonth": 28,
+   "privacy": "public",
+   "kind": "sport",
+   "match": [
+    "cricket",
+    "essex women",
+    "essex cricket"
+   ],
+   "status": "caution",
+   "perWeek": 2,
+   "note": "Vetted 28 Dec 2026 22:1x (groups desk, 22:02 run): joined by the owner's session this evening (notification 'Welcome to Everything Essex... Now you can post', about 21:10). Public, 4,941 members, created April 2014, 28 posts a month. About: 'all the news and views on Essex cricket'; run by David Jackman, owner of the Everything Epping Forest and Everything Harlow hyperlocal news outlets (another news outlet, not Essex Live), also on BBC Essex cricket commentary. No written rules shown. Essex cricket stories ONLY. my_pending_content empty at vetting. First Seax post (Essex Women 2027 outgrounds) 28 Dec 22:12, held for admin approval.",
+   "avoidTags": null,
+   "days": null,
+   "approval": "admin approval"
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",

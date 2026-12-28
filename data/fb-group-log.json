@@ -8672,6 +8672,15 @@
    "result": "live",
    "note": "22:02 run 28 Dec; owner push dogs, wording D, ?ref=fbg-x-essex; preview two dogs + Paws for relief headline; composer The Seax; fbcheck OK; legal x3; my_pending_content empty before; seen live in group feed 22:06",
    "batch": "1228-2206-dogs-c"
+  },
+  {
+   "g": "everything-essex-cricket",
+   "s": "s-essex-women-castle-park-colchester-garon-park-southend-2027",
+   "t": 1798495559172,
+   "h": "Essex Women are heading to Colchester and Southend in 2027",
+   "result": "pending",
+   "note": "22:02 run 28 Dec; first post in this newly vetted group (owner session joined it this evening; Essex cricket only); fixture facts only; preview cricket ground + headline; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval'",
+   "batch": "1228-2212-cricket-a"
   }
  ],
  "joins": [
