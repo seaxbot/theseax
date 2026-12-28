@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "grays-stifford-clays-fire-smoke-a13-28-december-2026"
+  ],
+  "name": "Firefighters at the scene in Stifford Clays",
+  "label": "Picture",
+  "wide": "/img/people/grays-stifford-clays-fire-wide.jpg",
+  "og": "/img/people/grays-stifford-clays-fire-og.jpg",
+  "creator": "Essex County Fire and Rescue Service",
+  "provider": "Facebook",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex-fire.gov.uk/",
+  "addedBy": "owner 28 Dec 2026"
+ },
+ {
+  "ids": [
    "anglia-ruskin-women-veterans-oral-history-250k-imperial-war-museum"
   ],
   "name": "A female British soldier",

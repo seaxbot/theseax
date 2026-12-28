@@ -14,6 +14,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Gra
 
 Firefighters are at an incident in Stifford Clays, Grays, which is producing a lot of smoke, Essex County Fire and Rescue Service said on Monday night.
 
+A picture shared by the service shows crews working among burnt-out vehicles as thick smoke rises into the night sky.
+
 People who live in the area are asked to keep their windows and doors shut.
 
 Anyone travelling on the A13 is asked to drive carefully.
