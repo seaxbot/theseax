@@ -9211,6 +9211,27 @@
    "status": "caution",
    "perWeek": 2,
    "note": "Vetted 28 Dec 2026 11:2x (groups desk, 250-a-day rule): already joined (groups/joins), not in this file before. Public, 2,765 members, created August 2020, admin Dee, about 23 posts a day, no Group by banner, not Essex Live. Rules: be kind; no hate; no promotions, spam or irrelevant links but content relevant to Southminster and surrounding areas is welcome; privacy; rule 5: when busy, limit posts to one every few days; adverts occasional and local; no character assassination. So: Southminster, Dengie and Maldon-district stories or Essex-wide practical items only, at most one Seax post every few days."
+  },
+  {
+   "id": "858152695197019",
+   "key": "witham-community-group-7019",
+   "name": "Witham Community Group",
+   "members": 29995,
+   "privacy": "Public",
+   "kind": "town",
+   "match": [
+    "witham",
+    "hatfield peverel",
+    "rivenhall",
+    "silver end",
+    "braintree"
+   ],
+   "status": "caution",
+   "perWeek": 1,
+   "days": [
+    4
+   ],
+   "note": "Vetted 28 Dec 2026 11:2x (groups desk, 250-a-day rule): already joined (groups/joins), not in this file before. NOT the 8.3k 'Witham Community' (witham-community-6255, hold). Public, 29,995 members, created Nov 2022, admin Nadine and 2 others, about 525 posts a month, no Group by banner, not Essex Live. Rules: no swearing; be kind; no hate; no promotions, spam or irrelevant links; privacy; no sales; political posts once a week only; rule 9: business posts (incl. charities, clubs, events and similar) only once, on a Thursday, at admins' discretion; rule 10: no anonymous flags or immigration posts. Treat Seax posts like business posts: ONE Witham or Braintree-district story on a Thursday only, never politics or immigration. Not posted on Mon 28 Dec."
   }
  ],
  "ownersChecked": "2026-11-20: 'Group by' banner read on all ready and strict-rules groups.",
