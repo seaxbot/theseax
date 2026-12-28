@@ -1426,3 +1426,11 @@ LIVE-CHECKED 21:06 TO 21:10, STILL PENDING (skip): Essex Is United (2), Maldon E
 Weight 5 match previews (Braintree v Folkestone, Brentwood v Aveley, Stanway v Maldon, Isthmian North) not posted: every fitting town group is pending, at 3 today, or one-a-week.
 Groups today: 98 of 250 (248 posts).
 NEXT (22:02): new stories in edition.json first; pending groups as they clear.
+
+# GROUPS DESK NOTE (27 Dec 22:10, 22:02 run, Sun): NO POST CLICKS, NO FREE GROUP FOR THE NEW STORY.
+NO LIMIT SEEN: no Post click this run; no block, freeze, restriction, security check or login screen. No joins.
+NEW SINCE 21:02: Braintree Town captain Elliot Thorpe to Maidenhead (weight 5, 21:25). Not posted: Braintree Essex Community (1) and What's on in Braintree (2) still pending at 22:05; Braintree Hub, Braintree Hub Community Group, Silver End groups and Coggeshall essex already have 3 today. If it goes out tomorrow, it is yesterday's news (22 Dec rule): do not post it.
+NEW GROUP: Southminster Mens Shed (95 members, the Shed's own group) approved the Page's join request (made outside the desk). No post box for members (admin-only), so added as "hold"; the Men's Shed story was not posted.
+LIVE-CHECKED 22:05 TO 22:08, STILL PENDING (skip): Essex Is United (2), Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), The Clacton On Sea Community Page (1), Colchester Community Notice Board (1), Thurrock- Essex (2), Spotted in Southend (1), Wickford Chit Chat (1), South Ockendon News (1), Braintree Essex Community (1), What's on in Braintree (2).
+Groups today: 98 of 250 (248 posts).
+NEXT (23:02): new stories in edition.json first; pending groups as they clear. Last run of the day.
