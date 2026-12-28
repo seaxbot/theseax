@@ -2,21 +2,21 @@
 
 **The Environment Agency will give its next update by 10am on Tuesday. It expects that afternoon's tide to be slightly higher.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, West Mersea, Maldon, Hullbridge, Essex, England. Published: Sunday 27 December 2026, 09:46 (UK time). Updated: Monday 28 December 2026, 15:29. Section: News. Topic: Environment.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, West Mersea, Maldon, Hullbridge, Essex, England. Published: Sunday 27 December 2026, 09:46 (UK time). Updated: Monday 28 December 2026, 16:25. Section: News. Topic: Environment.
 
 ## Key points
 
 - The Strood at Mersea was at risk until 3.45pm
-- Coalhouse Fort is at risk until 4.15pm
+- Coalhouse Fort was at risk until 4.15pm
 - Do not walk, cycle or drive through flood water
 
 ## The story
 
 Monday's highest tide was due at about 2.45pm along most of the Essex coast, and at 3.15pm near Coalhouse Fort in East Tilbury.
 
-Four flood alerts remain in place from Harwich to East Tilbury. An alert means flooding is possible and people should be prepared. There were no flood warnings, which are more serious, for Essex at 3.30pm.
+Four flood alerts remain in place from Harwich to East Tilbury. An alert means flooding is possible and people should be prepared. There were no flood warnings, which are more serious, for Essex at 4.25pm.
 
-The Environment Agency put the main risk between 1.45pm and 3.45pm. At Coalhouse Fort it runs a little later, from 2.15pm to 4.15pm.
+The Environment Agency put the main risk between 1.45pm and 3.45pm. At Coalhouse Fort it was a little later, from 2.15pm to 4.15pm.
 
 ## What happens on Tuesday?
 
@@ -28,7 +28,7 @@ Around Mersea and Maldon, the alert names the Strood causeway, Coast Road and th
 
 Spray could come over the sea wall at Clacton Promenade, Lee-over-Sands and Brightlingsea. On the Stour, water may come onto the quay at Mistley.
 
-Creeksea Ferry Road onto Wallasea Island may flood. Water levels are also high along the riversides at Battlesbridge and Hullbridge.
+Creeksea Ferry Road onto Wallasea Island is also named, along with the riversides at Battlesbridge and Hullbridge.
 
 The fort at East Tilbury, its car park and the low land towards Coalhouse Point are covered by a separate alert.
 
