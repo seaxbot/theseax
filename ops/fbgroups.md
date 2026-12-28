@@ -1,4 +1,9 @@
-# DO NOT POST (28 Dec 2026, 20:16): the Witham runner's death (witham-running-club-runner-dies-boxing-day-5-race-28-december-2026). The club asks for privacy and care on social media. No group posts unless the owner asks here.
+# OWNER PUSH (Mon 28 Dec 2026, 20:22: "You can share to witham groups on Facebook"): WITHAM RUNNER DIES. WITHAM GROUPS ONLY, FROM THE 21:02 RUN, ONCE EACH. Replaces the 20:16 do-not-post note.
+- Story: https://theseax.com/story/witham-running-club-runner-dies-boxing-day-5-race-28-december-2026/ (add the usual ?ref tag).
+- Only Witham town groups that allow news. No other towns, no running, sport or Essex-wide groups. Group rules and all standing limits apply.
+- A death: use these words only, no question, no emoji, nothing about who the runner was or how they died: "Witham Running Club says a runner has died following its 5 mile road race on Monday morning. The club asks that the family's privacy is respected." Then the link, then "Follow The Seax for Essex news".
+- Preview must show the Witham map and the "5 mile road race" headline; if not, scrape the link in the Sharing Debugger first.
+- Do not reply to comments that guess at a name or cause; note them in the run note for the owner.
 
 # OWNER PUSH (Mon 28 Dec 2026, 19:00: "This is a GREAT one for all Facebook groups"): BRIGHTLINGSEA DOGS SAVED FROM FIRE. FIRST IN EVERY RUN FROM NOW, TONIGHT AND TUE 29 DEC.
 - Story: https://theseax.com/story/brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026/ (add the usual ?ref tag).
