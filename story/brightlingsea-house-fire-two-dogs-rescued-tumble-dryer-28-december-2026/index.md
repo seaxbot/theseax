@@ -1,8 +1,8 @@
 # Paws for relief: Brightlingsea dogs revived after house fire
 
-**Firefighters gave both pets oxygen after rescuing them from the kitchen. They are now home and well.**
+**Firefighters gave Nelly and Arnie oxygen after rescuing them. Their owner says words can never be enough to thank the crews.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Brightlingsea, Essex, England. Published: Monday 28 December 2026, 17:27 (UK time). Updated: Monday 28 December 2026, 18:39. Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Brightlingsea, Essex, England. Published: Monday 28 December 2026, 17:27 (UK time). Updated: Monday 28 December 2026, 18:40. Section: News. Topic: Fire.
 
 ## Key points
 
@@ -25,6 +25,14 @@ Both were treated with Smokey Paws kit, which is oxygen equipment for pets. Once
 Watch Manager Brenden Cardy said: "Crews did a great job of locating the dogs quickly."
 
 The service says both dogs have since left the vet "happy and healthy".
+
+## "You guys saved our babies"
+
+The dogs are called Nelly and Arnie. Their owner, Stacey Mcewen, thanked the crews in a comment on Facebook on Monday evening.
+
+She wrote: "You guys saved our babies tonight. They were both completely unresponsive when the men brought them out and somehow they managed to get them breathing again!"
+
+She said the two "mean the world to all of us" and that both are on the mend.
 
 ## How did it start?
 
