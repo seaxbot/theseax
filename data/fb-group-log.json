@@ -9400,6 +9400,51 @@
    "result": "live",
    "note": "Trial 2 Dec; 07:02 run",
    "batch": "1229-0726-farm"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798529448658,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0730-dogs"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798529448658,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0730-dogs"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798529448658,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0730-dogs"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798529448658,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "pending",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0730-dogs"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798529448658,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0730-dogs"
   }
  ],
  "joins": [
