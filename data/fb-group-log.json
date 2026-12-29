@@ -8771,8 +8771,8 @@
    "s": "colchester-leisure-world-leisure-pool-first-look-mid-january-reopening",
    "t": 1798553790000,
    "h": "Colchester's Leisure Pool set to reopen by mid-January",
-   "result": "pending",
-   "note": "Trial 2 Dec; 14:02 run; crosspost from Tiptree Community Group (submitted for approval) + mersea locals (live); pool picture preview",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; crosspost from Tiptree Community Group (submitted for approval) + mersea locals (live); pool picture preview; approved (notification seen 19:0x 29 Dec)",
    "batch": "1229-1416-leisurepool"
   },
   {
@@ -9422,6 +9422,15 @@
    "result": "live",
    "batch": "1229-1813-stansted",
    "note": "Trial 2 Dec, 18:02 run"
+  },
+  {
+   "g": "essex-politics-planning-and-news",
+   "s": "castle-point-council-budget-plan-4-5m-overspend-grass-cutting-in-house",
+   "t": 1798571146310,
+   "h": "Castle Point Council plans to bring grass cutting back in-house",
+   "result": "live",
+   "batch": "1229-1915-castlepoint",
+   "note": "Trial 2 Dec, 19:02 run; single; politics group (onlyTags Politics); council offices preview; composer The Seax; fbcheck OK; legal x3; live at once (shown Just now in feed)"
   }
  ],
  "joins": [
