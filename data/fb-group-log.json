@@ -8978,8 +8978,26 @@
    "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
    "t": 1798558344692,
    "h": "Essex drink and drug driving arrests pass 500 in December",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1229-1532-drinkdrive",
+   "note": "Trial 2 Dec, 15:02 run"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798558527736,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1535-drinkdrive",
+   "note": "Trial 2 Dec, 15:02 run"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798558527736,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1535-drinkdrive",
    "note": "Trial 2 Dec, 15:02 run"
   }
  ],
