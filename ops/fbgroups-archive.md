@@ -1780,3 +1780,14 @@ groups/joins re-checked: the not-yet-listed joined groups seen are buy-and-sell,
 Groups today: 97 of 250 (238 posts).
 NEXT (19:02): drink-drive or the dogs and farm shop stories wherever a pending post clears (Essex Is United first); check Canvey Crime NW approval; dogs and farm shop pushes end tonight.
 
+
+# GROUPS DESK NOTE (29 Dec 19:1x, 19:02 run, Tue): 2 POST CLICKS, 2 GROUP POSTS (1 LIVE, 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 2 Post clicks (19:05 and 19:08 UK, 3 minutes apart, singles), composer "The Seax" both times. No block, freeze, restriction, security check or login screen. No joins, comments or reactions. Each group's posts today counted before posting (none over 3). Previews checked (council offices; breath-test picture).
+CASTLE POINT BUDGET (new, weight 6, 17:40; council's own figures, attributed, no one named): Essex politics, planning and local democracy news (live). No Castle Point town group free: Canvey Island Friendly Page already had its "sparing" post today (perWeek 1), Castle Point Community is Fridays only, All Things Canvey, Canvey Island chat, Rayleigh Rochford CastlePoint Streetlife and Southend Benfleet Rochford are at 3 or more today, Canvey crime NW is crime only.
+DRINK AND DRUG DRIVING 500: Tiptree Community Group (PENDING; its 3rd today). Now 55 groups.
+APPROVALS LOGGED: Tiptree Community Group (Colchester pool). Loughton Essex Mums and Dads approval seen again (no pending Seax post logged there). No declines or removals in notifications.
+DOGS, FARM SHOP, WITHAM, FLITCH GREEN: no new group. Every remaining suitable group is pending-blocked, at 3 today, a sister group that already had the story, or ruled out by its own rules (Radwinter sparingly; Witham Community Thursdays only).
+STILL PENDING 19:0x to 19:1x (live check, skipped): Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Epping Community Group (5, review), Everything Epping Forest (2), Wickford Chit Chat, Braintree Essex Community, Your Southend, Chelmsford Gossip (3), Colchester Community Notice Board, Spotted in Colchester, Uttlesford Area Crime Alert, LoveGreatDunmow, South Ockendon News (review), Chigwell Row (review), Westcliff (review).
+Groups today: 98 of 250 (240 posts).
+NEXT (20:02): dogs and farm shop pushes end tonight; drink-drive or the dogs story wherever a pending post clears (Essex Is United first); check Tiptree and Canvey crime NW approvals.
+
