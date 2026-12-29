@@ -1,40 +1,32 @@
-# Clacton and Walton swimming pools both closed by technical faults
+# Walton swimming pool open again but Clacton's still closed
 
-**Neither pool can be kept warm enough. Dovercourt is the only Tendring council pool still open to swimmers.**
+**Water temperatures at Walton are back to normal. Clacton's main pool remains shut, with an update due on Thursday.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton and Walton-on-the-Naze, Essex, England. Published: Monday 28 December 2026, 11:58 (UK time). Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton and Walton-on-the-Naze, Essex, England. Published: Monday 28 December 2026, 11:58 (UK time). Updated: Tuesday 29 December 2026, 09:14. Section: News. Topic: Community.
 
 ## Key points
 
-- Clacton's pool has been shut since 23 December
-- Walton's closed on Monday morning after a sudden drop in temperature
-- Members can swim at Dovercourt at no extra cost
+- Walton's pool is fully working again
+- Clacton's main pool has been shut since 23 December
+- Update on Clacton promised on Thursday 31 December
 
 ## The story
 
-Two of the three swimming pools run by Tendring council are closed because of problems with their equipment.
+The swimming pool at Walton-on-the-Naze Lifestyles is open again after a fault closed it on Monday.
 
-Walton-on-the-Naze Lifestyles shut its pool on Monday 28 December. Tendring Leisure Centres said a fault with the pool plant, the machinery that heats and treats the water, had caused "a sudden loss in temperature".
+The centre said on Tuesday that the pool was now fully operational and water temperatures were normal. It thanked customers for their patience and apologised for the inconvenience.
 
-Clacton Leisure Centre's main pool closed on 23 December. It also has a fault that means the water cannot be kept warm enough for the public.
+Walton shut the pool on 28 December, when Tendring Leisure Centres said a fault with the pool plant, the machinery that heats and treats the water, had caused "a sudden loss in temperature".
 
-## Are the two linked?
+## Clacton still closed
 
-The leisure centres have not said so. The Seax has asked Tendring District Council whether there is a connection, and when each pool is likely to reopen. We will add its answer here.
+The main pool at Clacton Leisure Centre has been shut since 23 December because of a technical issue that means the water is too cool for public swimming. The spa and all other services remain open.
 
-## When will they reopen?
-
-No date has been given for either. Engineers are working on Clacton's, and customers have been promised an update on Thursday 31 December. It could open sooner if the repair is finished.
-
-Walton's swimmers will be told as soon as the problem is fixed.
+No reopening date has been given. Customers have been promised an update on Thursday 31 December.
 
 ## Where can I swim?
 
-Dovercourt Bay Lifestyles has a 25-metre pool. Walton members can use it even if they pay for a single site only. Clacton members with swimming in their package do not need to change anything.
-
-On Sunday, Clacton's swimmers had been told they could use Walton too. That is no longer possible.
-
-The gym at Walton is open, as are the spa and all other services at Clacton.
+Swimmers can use Walton again, or Dovercourt Bay Lifestyles. Clacton members with swimming in their package do not need to change anything.
 
 ## Trouble with Clacton's heating
 
