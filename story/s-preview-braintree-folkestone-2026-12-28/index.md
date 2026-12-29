@@ -2,7 +2,7 @@
 
 **The Iron open up a five-point gap on the Kent side directly below them in the National League South.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Tuesday 29 December 2026, 07:20. Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Tuesday 29 December 2026, 18:08. Section: Sport. Topic: Football.
 
 ## Key points
 
@@ -21,6 +21,8 @@ Goalkeeper Sam Howes kept them in front with a save from Dubem Eze's penalty in 
 Afi Adebayo doubled the lead after 70 minutes. Alfie Matthews set him up, and the shot took a big deflection off Ben Mason on its way in.
 
 Nathan Jeche pulled one back for Folkestone after 81 minutes, his first goal for the club. It came from a long throw, and Braintree held on.
+
+Football Web Pages put the crowd at 809.
 
 Tom Austin has been in temporary charge since manager Steve Pitt left on 14 December. He has now won two league games in a row.
 

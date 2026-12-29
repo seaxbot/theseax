@@ -2,7 +2,7 @@
 
 **A crowd of 3,500 saw three goals either side of half-time at New Lodge. Chelmsford have lost three league games in a row.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Billericay, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Monday 28 December 2026, 18:10. Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Billericay, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Tuesday 29 December 2026, 18:08. Section: Sport. Topic: Football.
 
 ## Key points
 
@@ -38,6 +38,8 @@ Mark Cooper's Chelmsford side have 36 points from 24 games. They had been beaten
 
 The game was [sold out for home and away fans](https://theseax.com/story/billericay-town-chelmsford-city-derby-sold-out-28-december-2026/). Billericay's last home match, against AFC Totton on 19 December, drew 1,211.
 
+Phoenix FM said about 600 of the crowd were Chelmsford fans. It called the 3,500 the biggest crowd for a league match at New Lodge.
+
 ## What is next?
 
 Billericay are at home to Folkestone Invicta at 3pm on Saturday 2 January. Chelmsford go to Dagenham & Redbridge at the same time.
@@ -48,6 +50,7 @@ Were you there? Send your photos, with your name, to news@theseax.com.
 
 - [Football Web Pages](https://www.footballwebpages.co.uk/match/2026-2027/national-league-south/billericay-town/chelmsford-city/573808)
 - [Chelmsford City: match report](https://chelmsfordcityfc.com/news/billericay-town-fc-3-0-chelmsford-city-fc/)
+- [Phoenix FM: match report](https://phoenixfm.com/2026/12/29/bragging-rights-for-billericay-on-derby-day/)
 - [Football Web Pages: National League South results](https://www.footballwebpages.co.uk/national-league-south/fixtures-results)
 - [Football Web Pages: National League South table](https://www.footballwebpages.co.uk/national-league-south/league-table)
 
