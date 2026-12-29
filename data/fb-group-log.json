@@ -8761,6 +8761,51 @@
    "h": "Witham: runner dies after Monday morning's 5 mile road race",
    "result": "live",
    "note": "06:02 run 29 Dec; owner push 28 Dec 20:22, owner's exact wording, ?ref=fbg-silver-end-witham-community, preview Witham map + '5 mile road race' headline; seen in Published. Composer The Seax."
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524553265,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "pending",
+   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Pending.",
+   "batch": "1229-0608-dogs"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524553339,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0608-dogs"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524553402,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0608-dogs"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524553463,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0608-dogs"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524553523,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "unconfirmed",
+   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Not in Published or Pending at 06:12; recheck.",
+   "batch": "1229-0608-dogs"
   }
  ],
  "joins": [
