@@ -1,38 +1,33 @@
-# Billericay dispersal order: police can move people on until midnight
+# Billericay dispersal order over antisocial behaviour has ended
 
-**Essex Police brought it in on Monday after groups of young people behaved antisocially towards members of the public.**
+**Police had extra powers to move people on until midnight on Monday. Groups of young people had behaved antisocially towards members of the public.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Billericay, Essex, England. Published: Monday 28 December 2026, 15:37 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Billericay, Essex, England. Published: Monday 28 December 2026, 15:37 (UK time). Updated: Tuesday 29 December 2026, 07:30. Section: News. Topic: Police.
 
 ## Key points
 
-- It covers the town centre, Gooseberry Green and Tye Common
-- Officers can tell people suspected of involvement to leave
-- Anyone who refuses could be arrested
+- It covered the town centre, Gooseberry Green and Tye Common
+- No extension was listed on the police news page on Tuesday morning
 
 ## The story
 
-Police have extra powers to move people on in Billericay tonight. A dispersal order is in place until midnight at the end of Monday 28 December.
+A police order giving officers extra powers to move people on in Billericay has ended. It ran out at midnight at the end of Monday 28 December.
 
-Essex Police announced it at 2.44pm. The force said it followed incidents involving groups of young people behaving antisocially towards members of the public. It has not said how many incidents there were, or where they happened.
+Essex Police announced it at 2.44pm on Monday. The force said it followed incidents involving groups of young people behaving antisocially towards members of the public. It did not say how many incidents there were, or where they happened.
 
-## Where does it cover?
+There was no extension on the force's news page when The Seax checked at about 7.25am on Tuesday.
 
-The police map shows a large part of the town. It takes in the town centre and High Street, Gooseberry Green, Tye Common and part of London Road.
+## Where did it cover?
 
-## What can officers do?
+The police map showed a large part of the town. It took in the town centre and High Street, Gooseberry Green, Tye Common and part of London Road.
 
-Officers can direct anyone they suspect of being involved in antisocial behaviour to leave the area. The force says the aim is to prevent more disruption and crime.
+## What could officers do?
+
+While it was in place, officers could tell anyone they suspected of being involved in antisocial behaviour to leave the area. The force said the aim was to prevent more disruption and crime.
 
 The powers come from the Anti-social Behaviour, Crime and Policing Act 2014. An officer of at least the rank of inspector has to approve them, and they can last for up to 48 hours.
 
-If an officer believes someone is under 16, they can take them home or to a safe place. Officers can also make people hand over items likely to be used to harass or alarm others.
-
-## What happens if you refuse?
-
 Ignoring a direction to leave without a reasonable excuse is an offence. The maximum penalty is three months in prison or a fine.
-
-The order does not stop people from going into town. The law also says nobody can be kept away from their own home, or from work at the times they need to be there.
 
 Police used the same kind of order [around Lakeside](https://theseax.com/story/lakeside-dispersal-order-christmas-weekend-18-december-parents-warned/) on the last weekend before Christmas.
 
