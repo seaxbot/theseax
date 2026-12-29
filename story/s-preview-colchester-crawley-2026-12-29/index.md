@@ -1,28 +1,40 @@
-# Colchester United beat ten-man Crawley Town 3-0 to climb to 19th
+# Jack Payne scores twice as Colchester United beat 10-man Crawley 3-0
 
-**Jack Payne scored twice in Colchester as the Us moved five points clear of League Two's relegation places.**
+**The U's climb to 19th in League Two and move five points clear of the relegation places.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 29 December 2026, 21:52 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 29 December 2026, 22:18 (UK time). Section: Sport. Topic: Football.
 
 ## Key points
 
-- Payne's second goal came on 74 minutes, Fox Sports' match feed shows
-- The crowd was 4,694, with 360 from Crawley
-- Emily Heaslip was the referee
+- Ben Perry headed the opener after 35 minutes
+- Crawley's Connor Wickham was sent off before half-time
+- Bottom side Rotherham visit on New Year's Day
 
 ## The story
 
-Colchester United beat Crawley Town in League Two at the JobServe Community Stadium on Tuesday 29 December. Ben Perry headed the first goal 10 minutes before half-time.
+Colchester United beat 10-man Crawley Town 3-0 at the JobServe Community Stadium on Tuesday night, with Jack Payne scoring twice.
 
-Payne struck 10 minutes after the restart, then added a third after good work by Beryly Lubala. Crawley's Connor Wickham was sent off for a challenge on Kane Vincent-Young. Bottom club Rotherham United visit on Friday 1 January at 3pm.
+Ben Perry headed the U's in front after 35 minutes. Six minutes later, Crawley's Connor Wickham was sent off.
 
-Were you there? Send your photos to news@theseax.com.
+Payne made it 2-0 in the 55th minute and added his second after 74 minutes. The Yellow Advertiser reported that Beryly Lubala set up the third goal and put the crowd at 4,694.
+
+## Up to 19th
+
+The win lifts Danny Cowley's side from 20th to 19th, with 24 points from 22 matches. They are five points clear of Crawley, who are in the relegation places with a game in hand.
+
+It was a welcome result after successive defeats by Fleetwood Town and leaders Barnet.
+
+## Next up
+
+Bottom club Rotherham United visit on Friday 1 January, with a 3pm kick-off.
+
+Were you there? Send your photos, with your name, to news@theseax.com.
 
 ## Sources
 
-- [Yellow Advertiser](https://www.yellowad.co.uk/us-move-clear-of-the-dropzone-after-crushing-crawley/)
-- [Fox Sports: match feed](https://www.foxsports.com/soccer/english-league-two-colchester-utd-vs-crawley-town-dec-29-2026-game-boxscore-901357)
-- [Colchester United: match preview](https://www.cu-fc.com/news/2026/december/28/u-s-clash-with-crawley-next/)
+- [Colchester United](https://www.cu-fc.com/matches/mens-team/2026/g2648607/)
+- [Yellow Advertiser: match report](https://www.yellowad.co.uk/us-move-clear-of-the-dropzone-after-crushing-crawley/)
+- [Colchester United: League Two table](https://www.cu-fc.com/matches/table/)
 
 ---
 Story page: https://theseax.com/story/s-preview-colchester-crawley-2026-12-29/
