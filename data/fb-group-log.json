@@ -9517,6 +9517,33 @@
    "result": "live",
    "note": "Trial 2 Dec; 07:02 run",
    "batch": "1229-0737-orsett"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798530090873,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0740-dogs"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798530090873,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0740-dogs"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798530090873,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0740-dogs"
   }
  ],
  "joins": [
