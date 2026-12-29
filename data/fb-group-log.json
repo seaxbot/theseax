@@ -8639,6 +8639,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 13:02 run; crosspost (Add groups) from Our Thurrock; Thurrock view preview; analysis attributed, no home named",
    "batch": "1229-1308-thurrock-care"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "brentwood-a12-litter-eight-tonnes-cleared-december-2026",
+   "t": 1798549915947,
+   "h": "Over eight tonnes of litter cleared from the A12 in Brentwood",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; single; map preview; live in feed; Kelvedon Hatch still 1 pending (skipped)",
+   "batch": "1229-1311-brentwood-a12"
   }
  ],
  "joins": [
