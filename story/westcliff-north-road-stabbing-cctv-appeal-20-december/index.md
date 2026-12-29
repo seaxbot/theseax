@@ -2,7 +2,7 @@
 
 **Police want to identify a man as they investigate an attack in North Road on 20 December. The injured man is still in hospital.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Westcliff, Essex, England. Published: Tuesday 29 December 2026, 09:55 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Westcliff, Essex, England. Published: Tuesday 29 December 2026, 09:55 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
