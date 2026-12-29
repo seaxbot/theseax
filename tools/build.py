@@ -2093,11 +2093,13 @@ def ilinks(escaped):
 XLINK_RE = re.compile(r"\[([^\[\]]{1,200})\]\((https://[^\s()<>\"]{5,300})\)")
 
 
-def xlinks(escaped, allowed):
+def xlinks(escaped, allowed, nofollow=()):
     """Clickable links inside story text to the story's OWN source links only ("url" and "also"), written
     "[words](https://...)" (owner, 22 Nov 2026: "make the gofundme page clickable"). Any other address stays as words."""
     def rep(m):
         href = m.group(2).replace("&amp;", "&")
+        if href in nofollow:  # a link a supplier asked for as a condition of coverage
+            return f'<a class="slink" href="{E(href)}" target="_blank" rel="nofollow noopener">{m.group(1)}</a>'
         if href in allowed:
             return f'<a class="slink" href="{E(href)}" target="_blank" rel="noopener">{m.group(1)}</a>'
         return m.group(1)
@@ -2175,7 +2177,7 @@ def body_with_charts(it, body, opening=""):
         out.insert(0, f'<p class="cwarn" role="note" style="background:#fdf1f1;border-left:5px solid #c8102e;padding:12px 14px;border-radius:6px;font-size:.95em;margin:0 0 1.2em"><b>Warning:</b> {E(str(it["warning"]).strip())}</p>')
     for i, p in enumerate(paras):
         # a paragraph starting "## " is a subheading, for long stories (owner, 20 Nov 2026: Brentwood School review)
-        out.append(f'<h2 class="bsub" style="font-size:1.25em;line-height:1.25;margin:1.6em 0 .4em">{E(p[3:].strip())}</h2>' if p.startswith("## ") else f"<p>{emph(xlinks(ilinks(E(p)), allowed))}</p>")
+        out.append(f'<h2 class="bsub" style="font-size:1.25em;line-height:1.25;margin:1.6em 0 .4em">{E(p[3:].strip())}</h2>' if p.startswith("## ") else f"<p>{emph(xlinks(ilinks(E(p)), allowed, it.get("reqLinks") or []))}</p>")
         for c in charts:
             if int(c.get("after", len(paras) - 1)) == i or (i == len(paras) - 1 and int(c.get("after", 0)) >= len(paras)):
                 if c.get("kind") == "youtube" and re.fullmatch(r"[A-Za-z0-9_-]{11}", str(c.get("vid") or "")):

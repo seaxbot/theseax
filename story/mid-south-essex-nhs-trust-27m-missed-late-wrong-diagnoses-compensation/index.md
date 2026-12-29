@@ -20,7 +20,7 @@ Most of that extra sum, more than £8m, went on the costs of lawyers acting for 
 
 ## Where the figures come from
 
-NHS Resolution, the body that handles negligence claims for hospitals in England, supplied them under the Freedom of Information Act. The request was made for Medical Negligence Assist, a firm that deals with such claims.
+NHS Resolution, the body that handles negligence claims for hospitals in England, supplied them under the Freedom of Information Act. The request was made for [Medical Negligence Assist](https://www.medicalnegligenceassist.co.uk/), a firm that deals with such claims.
 
 Its senior solicitor, Rachel Donovan, called the figures "deeply concerning". She said a quick and accurate diagnosis can be critical to a patient's chances of recovery.
 
