@@ -9080,6 +9080,33 @@
    "result": "live",
    "batch": "1229-1612-drinkdrive",
    "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798560962000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1616-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798560962000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1616-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798560962000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1616-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
   }
  ],
  "joins": [
