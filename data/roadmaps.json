@@ -409,6 +409,17 @@
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
  },
+ "brentwood-a12-litter-eight-tonnes-cleared-december-2026": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-29T12:31:20Z",
+  "road": "Brook Street",
+  "sig": "[[\"Brook Street\", \"Weald Road\", \"Wigley Bush Lane\"], \"Brentwood\", null]",
+  "src": "/img/maps/brentwood-a12-litter-eight-tonnes-cleared-december-2026.svg",
+  "town": "Brentwood",
+  "w": 1200
+ },
  "brentwood-council-london-level-parking-fines-government-review-vote": {
   "after": 0,
   "h": 750,
@@ -1291,6 +1302,10 @@
   "sig": "[[], \"Colchester\", null]"
  },
  "colchester-leisure-world-8m-repairs-approved-temporary-closures": {
+  "none": "no road named",
+  "sig": "[[], \"Colchester\", null]"
+ },
+ "colchester-leisure-world-leisure-pool-first-look-mid-january-reopening": {
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
