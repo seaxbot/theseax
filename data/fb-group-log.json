@@ -9553,6 +9553,51 @@
    "result": "live",
    "note": "Trial 2 Dec; 07:02 run",
    "batch": "1229-0744-farm"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798535170330,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 09:02 run; hook: wording A, on Monday",
+   "batch": "1229-0907-dogs"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798535170330,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: wording A, on Monday",
+   "batch": "1229-0907-dogs"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798535170330,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: wording A, on Monday",
+   "batch": "1229-0907-dogs"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798535170330,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: wording A, on Monday",
+   "batch": "1229-0907-dogs"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798535170330,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: wording A, on Monday",
+   "batch": "1229-0907-dogs"
   }
  ],
  "joins": [
