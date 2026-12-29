@@ -9143,6 +9143,33 @@
    "result": "live",
    "batch": "1229-1619-drinkdrive",
    "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561351000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "pending",
+   "batch": "1229-1622-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561351000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1622-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561351000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1622-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
   }
  ],
  "joins": [
