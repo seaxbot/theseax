@@ -1768,3 +1768,15 @@ STILL PENDING 17:0x (skipped): Essex Is United (2, Coca-Cola truck), Maldon Esse
 Groups today: 95 of 250 (233 posts).
 NEXT (18:02): give drink-drive, dogs or farm shop only to groups with fewer than 3 Seax posts today and none in the last hour (Wickford Local, Corringham together and Maldon Juicy Gossip 36k are now at 3); check UTF, Essex Parents, Little Thurrock, Halstead, Tiptree and Chelmsford Community 3645 approvals; dogs and farm shop pushes end tonight.
 
+
+# GROUPS DESK NOTE (29 Dec 18:1x, 18:02 run, Tue): 3 POST CLICKS, 5 GROUP POSTS (4 LIVE, 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 3 Post clicks (18:06, 18:10, 18:13 UK, at least 3 minutes apart, at most 2 added groups a click), composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins, comments or reactions. Each group's posts today counted BEFORE ticking it (none over 3). Previews checked (breath-test picture; Stansted terminal picture).
+DRINK AND DRUG DRIVING 500 (police figures only, "suspected" kept): Billericay Community Support (live), Crimewatch Stanford-le-Hope & Corringham (live), Canvey Island Crime and Neighbourhood watch (PENDING). Now 54 groups (3 pending).
+STANSTED RYANAIR OSLO (weight 5, 17:20; Ryanair's reason attributed, Avinor's dispute noted): Bishops Stortford-Sawbridgeworth-Stansted-Dunmow and Saffron Walden Community (both live). I Love Stansted Mountfitchet pending-blocked; Radwinter left out ("sparingly", already had one today).
+APPROVALS LOGGED: Halstead Things going on and Little Thurrock News (drink-drive). No declines or removals in notifications.
+WITHAM, DOGS, FARM SHOP: no new group. Witham Community Group is Thursdays only; the other Witham groups are off, hold, crime-only or done. Dogs and farm shop: every remaining suitable group is pending-blocked, at 3 today or barred by its rules.
+STILL PENDING 18:0x to 18:1x (skipped): Essex Is United (2), Epping Community Group (5, review), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Everything Epping Forest (2), South Ockendon News (review, since 15 Dec), Wickford Chit Chat, Essex 4539 (review), Braintree Essex Community, Your Southend, Westcliff (review), Spotted in Colchester, Colchester community page (3, review), Chelmsford Gossip (3), Chigwell Row (review), Crimewatch Harlow (review), I Love Stansted Mountfitchet.
+groups/joins re-checked: the not-yet-listed joined groups seen are buy-and-sell, business-advert, free-stuff and recommendations groups; none added.
+Groups today: 97 of 250 (238 posts).
+NEXT (19:02): drink-drive or the dogs and farm shop stories wherever a pending post clears (Essex Is United first); check Canvey Crime NW approval; dogs and farm shop pushes end tonight.
+
