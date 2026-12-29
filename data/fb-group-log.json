@@ -9337,6 +9337,33 @@
    "result": "live",
    "note": "Trial 2 Dec; 07:02 run",
    "batch": "1229-0719-dogs"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "t": 1798528980237,
+   "h": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0722-feering"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "t": 1798528980237,
+   "h": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0722-feering"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "t": 1798528980237,
+   "h": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0722-feering"
   }
  ],
  "joins": [
