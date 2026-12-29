@@ -9085,6 +9085,51 @@
    "result": "live",
    "note": "06:02 run 29 Dec; owner push farm shop, wording C, crosspost from Maldon juicy Gossip, ?ref=fbg-x-essex, preview 1p sprouts + headline; composer The Seax. Seen in Published.",
    "batch": "1229-0633-farmshop"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "orsett-hospital-services-move-out-sewers-thurrock-january-2027",
+   "t": 1798526236888,
+   "h": "Orsett Hospital: more services move out as site problems grow",
+   "result": "live",
+   "note": "06:02 run 29 Dec; today's lead (weight 5, Thurrock health, useful info), story facts only, crosspost from Our Thurrock Community, ?ref=fbg-x-thurrock, preview Orsett Hospital entrance + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0636-orsett"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "orsett-hospital-services-move-out-sewers-thurrock-january-2027",
+   "t": 1798526236957,
+   "h": "Orsett Hospital: more services move out as site problems grow",
+   "result": "live",
+   "note": "06:02 run 29 Dec; today's lead (weight 5, Thurrock health, useful info), story facts only, crosspost from Our Thurrock Community, ?ref=fbg-x-thurrock, preview Orsett Hospital entrance + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0636-orsett"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "orsett-hospital-services-move-out-sewers-thurrock-january-2027",
+   "t": 1798526237024,
+   "h": "Orsett Hospital: more services move out as site problems grow",
+   "result": "live",
+   "note": "06:02 run 29 Dec; today's lead (weight 5, Thurrock health, useful info), story facts only, crosspost from Our Thurrock Community, ?ref=fbg-x-thurrock, preview Orsett Hospital entrance + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0636-orsett"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "orsett-hospital-services-move-out-sewers-thurrock-january-2027",
+   "t": 1798526237084,
+   "h": "Orsett Hospital: more services move out as site problems grow",
+   "result": "live",
+   "note": "06:02 run 29 Dec; today's lead (weight 5, Thurrock health, useful info), story facts only, crosspost from Our Thurrock Community, ?ref=fbg-x-thurrock, preview Orsett Hospital entrance + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0636-orsett"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "orsett-hospital-services-move-out-sewers-thurrock-january-2027",
+   "t": 1798526237145,
+   "h": "Orsett Hospital: more services move out as site problems grow",
+   "result": "pending",
+   "note": "06:02 run 29 Dec; today's lead (weight 5, Thurrock health, useful info), story facts only, crosspost from Our Thurrock Community, ?ref=fbg-x-thurrock, preview Orsett Hospital entrance + headline; composer The Seax. Seen in Pending.",
+   "batch": "1229-0636-orsett"
   }
  ],
  "joins": [
