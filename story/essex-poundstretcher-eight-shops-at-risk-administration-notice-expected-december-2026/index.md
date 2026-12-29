@@ -1,24 +1,26 @@
-# Eight Essex Poundstretcher shops at risk as chain nears collapse
+# Poundstretcher files notice: eight Essex shops face uncertainty
 
-**Sky News says the company could start the process of calling in administrators as early as Tuesday. No closures have been announced.**
+**The discount chain has taken a formal step towards administration. Shops have not been named for closure.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Colchester, Southend, Maldon and Frinton, Essex, England. Published: Monday 28 December 2026, 12:36 (UK time). Section: News. Topic: Business.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Colchester, Southend, Maldon and Frinton, Essex, England. Published: Monday 28 December 2026, 12:36 (UK time). Updated: Tuesday 29 December 2026, 12:11. Section: News. Topic: Business.
 
 ## Key points
 
 - There are two shops each in Basildon, Colchester and Southend
 - Maldon and Frinton have one each
-- About 3,000 jobs across the UK are affected
+- No Essex closures have been announced
 
 ## The story
 
-The future of eight Poundstretcher shops in Essex is in doubt after reports that the discount chain is close to going under.
+Poundstretcher, which has eight shops in Essex, has filed a notice to appoint administrators, the company said on Tuesday.
 
-Directors are expected to file what is known as a notice of intention to appoint administrators, Sky News reported on Monday 28 December. It said that could happen on Tuesday.
+It is not yet in administration. The notice gives it 10 working days of protection from the people it owes money to, while it looks for a rescue.
 
-Poundstretcher is not in administration now. The notice would give it about 10 working days of protection from the people it owes money to, while it tries to find a rescue.
+"This is not a decision the board has taken lightly," the company said. It added that it was focused on protecting stores and jobs, and that the sale process was continuing.
 
-## Which Essex shops are affected?
+About 3,000 jobs and around 300 shops across the UK are affected.
+
+## Where are the Essex shops?
 
 The company's own store finder lists these branches:
 
@@ -36,24 +38,24 @@ None of them has been named for closure. There is also a branch just over the bo
 
 ## What has gone wrong?
 
-The chain has around 300 shops. It avoided administration in June, when the High Court approved a rescue plan that cut the rent on some of them.
+The chain avoided administration in June, when the High Court approved a rescue plan that cut the rent on some of its shops.
 
 Its owner, the American investment firm Fortress, put it up for sale on 30 November. Chief executive Andy Atkinson told staff that costs were rising and customers had less to spend.
 
-Sky News said no buyer had yet come forward with a fully funded offer that would avoid administration. Talks are continuing. Fortress declined to comment to the broadcaster.
+City AM reports that the advisory firm Teneo, which has been running the sale, has not yet found a fully funded offer. Talks are continuing.
 
 ## Another blow for the high street
 
 Rival Poundland went into administration on 25 November, and its [Essex shops stayed open](https://theseax.com/story/essex-poundland-stores-keep-trading-administration-alixpartners/) while a rescue deal was agreed.
 
-The Seax will update this story when Poundstretcher makes an announcement.
+The Seax will update this story as the sale process goes on.
 
 Do you work at one of these shops, or rely on one? Tell us in confidence at news@theseax.com.
 
 ## Sources
 
-- [Poundstretcher store finder](https://poundstretcher.co.uk/pages/find-a-store)
-- [365 Retail: Poundstretcher close to administration, Sky News reports](https://365retail.co.uk/poundstretcher-close-to-administration/)
+- [City AM](https://www.cityam.com/poundstretcher-files-notice-to-appoint-administrators-with-thousands-of-jobs-at-risk/)
+- [Poundstretcher: find a store](https://poundstretcher.co.uk/pages/find-a-store)
 - [Retail Gazette: Poundstretcher up for sale](https://www.retailgazette.co.uk/blog/2026/12/poundstretcher-tells-staff-it-is-up-for-sale-less-than-six-months-after-rescue-deal/)
 - [Grocery Gazette: Poundstretcher seeks buyer](https://www.grocerygazette.co.uk/2026/12/02/poundstretcher-up-for-sale/)
 
