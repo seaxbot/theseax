@@ -9087,5 +9087,24 @@
   "source": "",
   "addedBy": "owner 29 Dec 09:55",
   "plainCaption": "Police want to identify this man. Picture: Essex Police"
+ },
+ {
+  "generic": true,
+  "ids": [
+   "aveley-ravel-road-closures-water-pipe-replacement-january-2027"
+  ],
+  "match": "\\b([Rr]eplac\\w*|[Rr]enew\\w*|[Uu]pgrad\\w*|[Nn]ew|[Ww]ork|[Ww]orks)\\b.*\\b[Ww]ater[ -](mains?|pipes?|pipework|pipelines?)\\b|\\b[Ww]ater[ -](mains?|pipes?|pipework|pipelines?)\\b.*\\b([Rr]eplac\\w*|[Rr]enew\\w*|[Uu]pgrad\\w*|[Nn]ew|[Ww]ork|[Ww]orks)\\b",
+  "notMatch": "\\b([Bb]urst|[Ff]lood\\w*|[Ll]eak\\w*|[Gg]as|[Ff]ire|[Dd]ied|[Dd]ies|[Dd]eath|[Cc]ourt)\\b",
+  "name": "A new blue water pipe being laid in a trench beside a rusty old one",
+  "label": "Picture",
+  "wide": "/img/people/water-pipe-replacement-wide.jpg",
+  "og": "/img/people/water-pipe-replacement-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "noCaption": true,
+  "addedBy": "owner, 29 Dec 2026 22:55: use this picture for water pipe replacement stories (his picture, AI content credentials, so no caption)"
  }
 ]
