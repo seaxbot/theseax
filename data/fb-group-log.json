@@ -8612,6 +8612,33 @@
    "result": "live",
    "note": "Trial 2 Dec; 13:02 run; single; submitted to admins for approval; pool picture preview; composer The Seax; approved (notification seen 13:0x 29 Dec)",
    "batch": "1229-1314-colch-pool"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026",
+   "t": 1798549751208,
+   "h": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; crosspost (Add groups) from Our Thurrock; Thurrock view preview; analysis attributed, no home named",
+   "batch": "1229-1308-thurrock-care"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026",
+   "t": 1798549751208,
+   "h": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; crosspost (Add groups) from Our Thurrock; Thurrock view preview; analysis attributed, no home named",
+   "batch": "1229-1308-thurrock-care"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026",
+   "t": 1798549751208,
+   "h": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; crosspost (Add groups) from Our Thurrock; Thurrock view preview; analysis attributed, no home named",
+   "batch": "1229-1308-thurrock-care"
   }
  ],
  "joins": [
