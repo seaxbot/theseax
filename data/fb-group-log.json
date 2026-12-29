@@ -8513,6 +8513,51 @@
    "result": "pending",
    "batch": "1229-1212-orsett",
    "note": "Trial 2 Dec; 12:02 run; single; first post in group; family angle (midwifery via family hubs, check letter); preview Orsett Hospital photo; submitted for admin approval"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798546550071,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "batch": "1229-1215-pound",
+   "note": "Trial 2 Dec; 12:02 run; crosspost start group; new headline (notice filed), rescraped in Sharing Debugger 12:1x; shopfront preview; live"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798546550118,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "batch": "1229-1215-pound",
+   "note": "Trial 2 Dec; 12:02 run; crosspost (Add groups); crosspost notice"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798546550163,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "batch": "1229-1215-pound",
+   "note": "Trial 2 Dec; 12:02 run; crosspost (Add groups); crosspost notice"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798546550207,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "batch": "1229-1215-pound",
+   "note": "Trial 2 Dec; 12:02 run; crosspost (Add groups); seen in my_posted_content"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798546550250,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "unconfirmed",
+   "batch": "1229-1215-pound",
+   "note": "Trial 2 Dec; 12:02 run; crosspost (Add groups); not in posted or pending at 12:18, recheck"
   }
  ],
  "joins": [
