@@ -8905,6 +8905,42 @@
    "result": "live",
    "note": "06:02 run 29 Dec; owner push dogs, wording B ('on Monday'), single, ?ref=fbg-the-original-city-of-southen-9185, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
    "batch": "1229-0618-dogs"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "t": 1798525299506,
+   "h": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "result": "live",
+   "note": "06:02 run 29 Dec; weight 6 today, Feering planning; both sides (Messing-cum-Inworth gridlock warning, Crown Estate 40% affordable); crosspost from Kelvedon, Tiptree & Feering group, ?ref=fbg-x-braintree, preview artist's impression + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0621-feering"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "t": 1798525299573,
+   "h": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "result": "pending",
+   "note": "06:02 run 29 Dec; weight 6 today, Feering planning; both sides (Messing-cum-Inworth gridlock warning, Crown Estate 40% affordable); crosspost from Kelvedon, Tiptree & Feering group, ?ref=fbg-x-braintree, preview artist's impression + headline; composer The Seax. Seen in Pending.",
+   "batch": "1229-0621-feering"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "t": 1798525299655,
+   "h": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "result": "live",
+   "note": "06:02 run 29 Dec; weight 6 today, Feering planning; both sides (Messing-cum-Inworth gridlock warning, Crown Estate 40% affordable); crosspost from Kelvedon, Tiptree & Feering group, ?ref=fbg-x-braintree, preview artist's impression + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0621-feering"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "t": 1798525299721,
+   "h": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "result": "live",
+   "note": "06:02 run 29 Dec; weight 6 today, Feering planning; both sides (Messing-cum-Inworth gridlock warning, Crown Estate 40% affordable); crosspost from Kelvedon, Tiptree & Feering group, ?ref=fbg-x-braintree, preview artist's impression + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0621-feering"
   }
  ],
  "joins": [
