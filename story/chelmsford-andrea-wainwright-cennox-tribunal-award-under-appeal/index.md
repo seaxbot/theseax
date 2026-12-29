@@ -2,7 +2,7 @@
 
 **Andrea Wainwright says she has received only a small part of her tribunal award while Cennox appeals.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Monday 21 December 2026, 09:30 (UK time). Section: News. Topic: Courts.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Monday 21 December 2026, 09:30 (UK time). Updated: Tuesday 29 December 2026, 14:49. Section: News. Topic: Courts.
 
 ## Key points
 
@@ -46,6 +46,8 @@ Cennox was asked for a response before publication. A spokesperson said: "As thi
 ## Crowdfunder
 
 The family has set up a crowdfunder to help pay for the cost of continuing the case. It is titled Discrimination during chemo: Andrea's 7-year fight.
+
+You can [read more or donate on Andrea's crowdfunder page](https://www.crowdfunder.co.uk/p/discrimination-during-chemo-andreas-7-year-fight).
 
 ## Sources
 
