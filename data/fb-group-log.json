@@ -8565,9 +8565,9 @@
    "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
    "t": 1798468145000,
    "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
-   "result": "pending",
+   "result": "unconfirmed",
    "batch": "28dec-1402-farmshop-g-loughton-mums",
-   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; single, wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; submitted for admin approval (sister group Loughton Mums & Dads and Everyone must not get it)"
+   "note": "Scheduled 14:02 run 28 Dec; OWNER PUSH farm shop; single, wording B; composer The Seax; fbcheck OK; legal check x3; sprouts 1p picture; submitted for admin approval (sister group Loughton Mums & Dads and Everyone must not get it) | 29 Dec 07:42: not in Pending, Published or Declined lists; logged unconfirmed."
   },
   {
    "g": "billericay-locals-connected-4746",
@@ -9544,6 +9544,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 07:02 run",
    "batch": "1229-0740-dogs"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798530256749,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0744-farm"
   }
  ],
  "joins": [
