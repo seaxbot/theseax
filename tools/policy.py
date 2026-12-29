@@ -52,7 +52,9 @@ OFFICIAL_HOSTS = {"gov.uk", "basildonmeetings.info", "parliament.uk",  # gov.uk 
                   "essexpoliceuk.substack.com", "content.govdelivery.com", "metoffice.gov.uk",
                   "essexprepared.co.uk", "essex-fire.gov.uk",
                   # London Stansted's own press office, like the rail and bus operators above (21 Nov 2026)
-                  "stanstedairport.com"}
+                  "stanstedairport.com",
+                  # the health and care regulator: an official body, so its reports are not cut to 100 words (29 Dec 2026)
+                  "cqc.org.uk", "www.cqc.org.uk"}
 
 
 def load_policy():

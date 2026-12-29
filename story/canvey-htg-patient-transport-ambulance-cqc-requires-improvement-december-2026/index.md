@@ -20,6 +20,36 @@ The service takes people to and from hospital appointments, kidney dialysis and 
 
 ## What the figures show
 
+Data from the service showed 34,174 patient journeys were completed in July and August. A further 16,070 were cancelled or aborted, which is about one in three of the total. The report does not say how many of those were down to the company.
+
+It had missed 10 of the 12 performance targets set by the NHS commissioner in the previous year. On planned discharges, 24% of collections were on time on average, against a target of 85%.
+
+There were 309 complaints between March and August: 190 from health professionals and 119 from patients and families. About 98% of the patients' complaints were about transport arriving late or not at all.
+
+## Effect on patients
+
+Some people needing regular dialysis were left stressed and anxious by repeated delays and poor communication, inspectors said. Some had bookings cancelled a few hours before hospital appointments.
+
+Patients and partner organisations reported long waits to get through by phone, including one patient who waited more than 90 minutes. Managers said they were bringing in an AI phone system to help.
+
+## Safety and management
+
+The CQC said lessons from incidents were not always learnt. It asked for evidence that vehicles were serviced, had MOTs and had daily checks, but received records for only one ambulance station, so could not be assured all vehicles complied.
+
+Some staff said they were worried about speaking up. Inspectors found the service in breach of the regulation on good governance, and said some problems raised at an earlier inspection had not been fixed. The CQC has asked for an action plan.
+
+## What was praised
+
+The service was rated good for caring. Patients said ambulance crews were kind, compassionate and professional.
+
+Inspectors also found there were enough trained staff, safeguarding was handled well and 98% of mandatory training was up to date.
+
+## Background
+
+The inspection took place on 16 September after the CQC received information of concern. The service was also rated requires improvement at its previous inspection, published in 2023.
+
+You can [read the full CQC report](https://www.cqc.org.uk/location/1-217265480/reports/LAP-03052/overall) on the regulator's website.
+
 ## Sources
 
 - [Care Quality Commission](https://www.cqc.org.uk/location/1-217265480/reports/LAP-03052/overall)
