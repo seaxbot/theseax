@@ -1,8 +1,8 @@
-# Grays: late-night vehicle yard fire sparked smoke warning
+# Stifford Clays: late-night vehicle yard fire sparked smoke warning
 
 **Firefighters were called to a fire at a small vehicle yard in Stifford Clays on Monday night. Neighbours were urged to keep windows and doors shut.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Published: Monday 28 December 2026, 22:07 (UK time). Updated: Tuesday 29 December 2026, 00:15. Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Stifford Clays, Essex, England. Published: Monday 28 December 2026, 22:07 (UK time). Updated: Tuesday 29 December 2026, 00:15. Section: News. Topic: Fire.
 
 ## Key points
 
