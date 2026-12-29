@@ -1,5 +1,8 @@
 # Essex-angle leads email: standing instructions (owner's request, 21 Nov 2026)
 
+NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
+
+
 HOUSE STYLE (owner, 23 Nov 2026): read ops/style.md at the start of every run and write every word readers see to it. It wins over older rules in this file on how to write (length, insight, sources, sentences, attribution, dates, quotes), never over the legal, copyright or accuracy rules.
 
 

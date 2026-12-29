@@ -1,4 +1,7 @@
 # OWNER PUSH (Mon 28 Dec 2026, 20:22: "You can share to witham groups on Facebook"): WITHAM RUNNER DIES. WITHAM GROUPS ONLY, FROM THE 21:02 RUN, ONCE EACH. Replaces the 20:16 do-not-post note.
+
+NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
+
 - Story: https://theseax.com/story/witham-running-club-runner-dies-boxing-day-5-race-28-december-2026/ (add the usual ?ref tag).
 - Only Witham town groups that allow news. No other towns, no running, sport or Essex-wide groups. Group rules and all standing limits apply.
 - A death: use these words only, no question, no emoji, nothing about who the runner was or how they died: "Witham Running Club says a runner has died following its 5 mile road race on Monday morning. The club asks that the family's privacy is respected." Then the link, then "Follow The Seax for Essex news".

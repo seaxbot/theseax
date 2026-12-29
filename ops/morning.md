@@ -1,5 +1,8 @@
 # NOT A STOPPED DESK (owner, Thu 24 Dec 2026, 21:14): the council video desk is paused on purpose until councils meet again in January 2027 ("Pause council video transcribe/story generation until they get going in the new year again"). Do not flag it as stopped, do not restart it, and do not fix it. No council video emails are expected until the week of Mon 4 Jan 2027 at the earliest.
 
+NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
+
+
 # OWNER RULE (Wed 16 Dec 2026, 23:21, STANDING): FIX WHAT THE BRIEF FLAGS
 Owner: "I also want you to check and fix any issues that are flagged on the Seax morning brief too."
 This OVERRIDES "This desk ADVISES ONLY" below and in the scheduled task's prompt, for fixes only. After the email is sent (never let fixing delay the 06:58 send):

@@ -1,5 +1,8 @@
 # CURRENT NOTES. Tidied Mon 28 Dec 2026 (owner: trim the expired instructions). Finished notes are in ops/newsroom-archive.md, which no run needs to read. Three parts: A rules that always apply, B holds, C watches with an end date. When a note in C ends, move it to the archive in the same run. New owner notes go in the right part, one line where possible.
 
+NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
+
+
 ## A. RULES THAT ALWAYS APPLY (every desk, every story; they beat older rules further down)
 - TRUSTED SOURCES GO LIVE WITHOUT ASKING (owner, 28 Dec 2026, 17:33: "ensure the trusted sources get pieces written quickly and on the site without the need for me to check. As long as triple check, properly attributed, legally sound etc"). EVERY newsroom run: after step 1-F, run `python3 tools/fastqueue.py list <feed-data folder>` and follow ops/fastdesk.md for what it lists: up to 4 good stories a run, three-pass check, HOLD list respected, then mark the items done. Do not leave a sound official story for the owner to find.
 - MORNING SHELF (owner, 28 Dec 2026): the 18:35 and 21:35 runs prepare two or three strong stories, planning first, to go live at 05:30, and the 21:35 run emails him the list. Follow ops/morningshelf.md. This is part of those runs, not an extra: give it 15 minutes of the run, on top of the usual 20.

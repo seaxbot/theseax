@@ -1,5 +1,8 @@
 # The morning shelf: strong stories ready for 05:30
 
+NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
+
+
 OWNER, Mon 28 Dec 2026, 17:55: "Is our planning desk doing enough to generate stories for the 0530?" It was not. 17:57: "Ok" to this plan. Done by the 18:35 and 21:35 newsroom runs. No em dashes.
 
 ## 1. What to shelve
