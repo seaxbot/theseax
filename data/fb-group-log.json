@@ -8855,6 +8855,33 @@
    "result": "live",
    "batch": "1229-1508-flitch",
    "note": "Trial 2 Dec, 15:02 run"
+  },
+  {
+   "g": "canvey-island-friendly-page-2762",
+   "s": "canvey-htg-patient-transport-ambulance-cqc-requires-improvement-december-2026",
+   "t": 1798557346260,
+   "h": "Patients missed NHS appointments as transport failed, inspectors find",
+   "result": "pending",
+   "batch": "1229-1515-htg",
+   "note": "Trial 2 Dec, 15:02 run"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "canvey-htg-patient-transport-ambulance-cqc-requires-improvement-december-2026",
+   "t": 1798557346260,
+   "h": "Patients missed NHS appointments as transport failed, inspectors find",
+   "result": "live",
+   "batch": "1229-1515-htg",
+   "note": "Trial 2 Dec, 15:02 run"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "canvey-htg-patient-transport-ambulance-cqc-requires-improvement-december-2026",
+   "t": 1798557346260,
+   "h": "Patients missed NHS appointments as transport failed, inspectors find",
+   "result": "unconfirmed",
+   "batch": "1229-1515-htg",
+   "note": "Trial 2 Dec, 15:02 run"
   }
  ],
  "joins": [
