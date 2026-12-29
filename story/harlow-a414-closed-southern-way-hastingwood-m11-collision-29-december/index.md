@@ -1,14 +1,14 @@
 # Harlow: pedestrian in his 50s dies after A414 collision
 
-**Essex Police are appealing for witnesses and footage. The M11-bound side of the road remains closed.**
+**The A414 is reported to have reopened after an early-morning closure. Essex Police are appealing for witnesses and footage.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Tuesday 29 December 2026, 08:28 (UK time). Updated: Tuesday 29 December 2026, 11:56. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Tuesday 29 December 2026, 08:28 (UK time). Updated: Tuesday 29 December 2026, 14:56. Section: News. Topic: Transport.
 
 ## Key points
 
 - Police were called at about 4.10am
-- M11-bound carriageway still closed
-- Harlow-bound carriageway has reopened
+- Road reported reopened, according to Your Harlow
+- Police are appealing for witnesses and footage
 
 ## The story
 
@@ -20,7 +20,7 @@ The man suffered serious injuries and was pronounced dead at the scene. His fami
 
 ## Road latest
 
-The carriageway towards the M11 remains closed while investigative work continues. The carriageway towards Harlow has since reopened.
+The road has reopened, according to an update from Your Harlow timed at 11.30am. Essex Police's own statement, published at 11.45am, said the Harlow-bound carriageway had reopened but the M11-bound side was still closed. The force had not updated it by 3pm.
 
 ## Can you help?
 
