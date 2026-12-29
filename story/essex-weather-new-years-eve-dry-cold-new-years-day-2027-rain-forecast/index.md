@@ -1,30 +1,52 @@
-# Essex weather: cold and mostly dry for New Year's Eve, then rain
+# Cold health alert for Essex as temperatures drop for New Year
 
-**Wrap up for the midnight fireworks. New Year's Day looks wetter, with the highest chance of rain around the middle of the day.**
+**The alert runs from 8pm on Wednesday until Monday morning. New Year's Eve looks cold, with heavy rain on New Year's Day.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Monday 28 December 2026, 08:32 (UK time). Section: News. Topic: Weather.
 
 ## Key points
 
-- No weather warnings are in force for Essex
-- It will feel close to freezing at midnight
-- Tuesday is the last mild day of the year
+- Over-65s and people with long-term illnesses are most at risk
+- It will feel like freezing at midnight on New Year's Eve
+- Sunday morning could feel as cold as -3C
 
 ## The story
 
-Essex should see in 2027 with a cold but mainly dry night, the Met Office forecast suggests. The rain is more likely to arrive once the party is over.
+Older people and those with health conditions are being urged to keep warm as a cold spell arrives in Essex in time for New Year.
+
+The UK Health Security Agency has issued a yellow cold health alert for the East of England, which includes Essex. It starts at 8pm on Wednesday 30 December and ends at 8am on Monday 4 January.
+
+## What the alert means
+
+Yellow is the lowest level of warning. The agency expects only a minor effect on health services overall, but says the cold brings a "greater risk to life of vulnerable people".
+
+Those most at risk include people aged 65 and over, young children, pregnant women and anyone with a long-term illness such as heart or lung disease.
+
+## How to stay well
+
+The official advice is to heat the rooms you use most to at least 18C if you can. Wear several thin layers and keep bedroom windows closed at night.
+
+Check on older neighbours and relatives, and ask if they need food or medicine. If you feel unwell, speak to a pharmacist, your GP or NHS 111. Call 999 in an emergency.
 
 ## New Year's Eve, Thursday
 
-Expect sunny spells and the odd shower by day, with a top temperature of 7C in Chelmsford. That is colder than Christmas, when it was unusually mild.
+The Met Office expects some sunshine and the chance of a shower, with a top temperature of 6C in Chelmsford. Showers are most likely between noon and 5pm.
 
-By the evening it will be about 4C. A breeze with gusts of nearly 20mph will make it feel more like 0C. The chance of rain is only about 10% from 9pm through to the early hours.
+By midnight it will be about 4C, but the wind will make it feel like 0C. The chance of rain falls to about 10% by then.
 
 ## New Year's Day, Friday
 
-The first morning of the year starts dry. The chance of rain then climbs quickly, from 30% at 6am to 80% at 11am and midday. It stays above 50% until mid-afternoon.
+The year should start dry. Rain is likely from about 8am in Chelmsford, and heavy at times from 9am until midday. It should clear by mid-afternoon, with a high of just 5C.
 
-Temperatures creep up to 7C or 8C in the afternoon. It will still feel cold, at about 5C in the wind.
+## Will it snow?
+
+It might, but it is far from certain. The Met Office's forecast for the East of England now mentions a band of rain "and potentially snow" on Friday. Its hourly forecast for Chelmsford shows only rain.
+
+The Met Office says the track of the weather system is still uncertain. No snow or ice warning covers Essex.
+
+## The weekend
+
+Saturday and Sunday look mostly dry with some sunshine, but cold. Highs will be 4C or 5C. With the wind it could feel like -3C early on Sunday, so watch for frost and icy patches.
 
 ## What it means for your plans
 
@@ -32,25 +54,19 @@ Southend's seafront fireworks are due at 6pm, for families, and again at midnigh
 
 [Harwich is also having fireworks](https://theseax.com/story/o-harwich-town-council-new-year-fireworks-quay-2026/) on the quay. The town council has details.
 
-Swimmers taking part in the RNLI charity dip at Mersea Water Park at 11am on New Year's Day should be ready for rain and about 6C.
+Swimmers taking part in the RNLI charity dip at Mersea Water Park at 11am on New Year's Day should be ready for heavy rain and about 5C.
 
 If you are out late, [most street lights will stay on all night](https://theseax.com/story/essex-street-lights-all-night-christmas-eve-new-years-eve-2026/). [Single bus fares drop to £2](https://theseax.com/story/essex-bus-single-fares-fall-to-2-pounds-1-january-2027/) on New Year's Day.
 
-## Before then
-
-Today is mostly dry and bright after a few early showers. Tuesday could reach 11C, but heavier rain is likely overnight into Wednesday. It then turns colder.
-
-## Will it snow?
-
-There is no snow in the Met Office's forecast for the East of England up to Friday. Its longer outlook says some is possible in early January, mainly over hills in the north.
-
-Forecasts for later in the week can change. We will update this story.
+Forecasts can change, and we will update this story.
 
 Send us your New Year sunrise, fireworks and dip photos, with your name and where you took them, at news@theseax.com.
 
 ## Sources
 
-- [Met Office](https://weather.metoffice.gov.uk/forecast/regional/ee)
+- [UK Health Security Agency](https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/cold/east-of-england)
+- [Met Office: East of England forecast](https://weather.metoffice.gov.uk/forecast/regional/ee)
+- [GOV.UK: staying safe in cold weather](https://www.gov.uk/government/publications/keeping-warm-and-well-staying-safe-in-cold-weather/top-tips-for-keeping-warm-and-well-this-winter)
 - [Met Office: Chelmsford forecast](https://weather.metoffice.gov.uk/forecast/u10q6cgzm)
 - [Met Office: UK weather warnings](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings)
 - [Visit Southend: New Year's Eve fireworks](https://www.visitsouthend.co.uk/whats-on/nye-fireworks)
