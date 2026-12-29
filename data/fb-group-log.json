@@ -8765,6 +8765,24 @@
    "result": "pending",
    "note": "Trial 2 Dec; 14:02 run; single; analysis attributed, no home named; submitted for approval",
    "batch": "1229-1412-carehomes"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "colchester-leisure-world-leisure-pool-first-look-mid-january-reopening",
+   "t": 1798553790000,
+   "h": "Colchester's Leisure Pool set to reopen by mid-January",
+   "result": "pending",
+   "note": "Trial 2 Dec; 14:02 run; crosspost from Tiptree Community Group (submitted for approval) + mersea locals (live); pool picture preview",
+   "batch": "1229-1416-leisurepool"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "colchester-leisure-world-leisure-pool-first-look-mid-january-reopening",
+   "t": 1798553790000,
+   "h": "Colchester's Leisure Pool set to reopen by mid-January",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; crosspost from Tiptree Community Group (submitted for approval) + mersea locals (live); pool picture preview",
+   "batch": "1229-1416-leisurepool"
   }
  ],
  "joins": [
