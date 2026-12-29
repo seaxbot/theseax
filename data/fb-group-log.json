@@ -8999,6 +8999,33 @@
    "result": "live",
    "batch": "1229-1535-drinkdrive",
    "note": "Trial 2 Dec, 15:02 run"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "canvey-htg-patient-transport-ambulance-cqc-requires-improvement-december-2026",
+   "t": 1798560399000,
+   "h": "Patients missed NHS appointments as transport failed, inspectors find",
+   "result": "live",
+   "batch": "1229-1606-htg",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "canvey-htg-patient-transport-ambulance-cqc-requires-improvement-december-2026",
+   "t": 1798560399000,
+   "h": "Patients missed NHS appointments as transport failed, inspectors find",
+   "result": "live",
+   "batch": "1229-1606-htg",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "swf-locals-connected-2508",
+   "s": "canvey-htg-patient-transport-ambulance-cqc-requires-improvement-december-2026",
+   "t": 1798560399000,
+   "h": "Patients missed NHS appointments as transport failed, inspectors find",
+   "result": "live",
+   "batch": "1229-1606-htg",
+   "note": "Trial 2 Dec, 16:02 run"
   }
  ],
  "joins": [
