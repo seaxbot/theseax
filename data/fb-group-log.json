@@ -8675,6 +8675,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 13:02 run; crosspost from United Thurrock Forum (submitted for approval) + Real Stanford Le Hope (live); wording 2",
    "batch": "1229-1317-thurrock-care"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798550478081,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; crosspost (Add groups) from Kelvedon Tiptree Feering + Tiptree Network, both live; Colchester shops angle; 3rd Seax post today in each",
+   "batch": "1229-1320-poundstretcher"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798550478081,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; crosspost (Add groups) from Kelvedon Tiptree Feering + Tiptree Network, both live; Colchester shops angle; 3rd Seax post today in each",
+   "batch": "1229-1320-poundstretcher"
   }
  ],
  "joins": [
