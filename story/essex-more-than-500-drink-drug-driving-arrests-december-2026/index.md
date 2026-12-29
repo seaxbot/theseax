@@ -2,7 +2,7 @@
 
 **Nearly 300 of those held were suspected drug drivers. Police want people to plan their journeys before New Year's Eve.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 29 December 2026, 12:40 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Tuesday 29 December 2026, 12:40 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
