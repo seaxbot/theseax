@@ -9359,6 +9359,15 @@
    "result": "live",
    "batch": "1229-1712-drinkdrive",
    "note": "Trial 2 Dec, 17:02 run"
+  },
+  {
+   "g": "halstead-things-going-on",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798564540000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "pending",
+   "batch": "1229-1715-drinkdrive",
+   "note": "Trial 2 Dec, 17:02 run; submitted for admin approval"
   }
  ],
  "joins": [
