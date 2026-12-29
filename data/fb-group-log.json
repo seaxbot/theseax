@@ -9706,6 +9706,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 09:02 run; hook: wording D, on Monday",
    "batch": "1229-0918-dogs"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "orsett-hospital-services-move-out-sewers-thurrock-january-2027",
+   "t": 1798536081344,
+   "h": "Orsett Hospital: more services move out as site problems grow",
+   "result": "live",
+   "note": "Trial 2 Dec; 09:02 run; hook: clinics moving to Grays, Tilbury, Basildon by end of January",
+   "batch": "1229-0921-orsett"
   }
  ],
  "joins": [
