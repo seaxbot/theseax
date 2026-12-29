@@ -8459,6 +8459,15 @@
    "result": "pending",
    "note": "Trial 2 Dec; 11:02 run; single; wording E variant, both sides; submitted for admin approval (approves within minutes usually)",
    "batch": "1229-1116-farm"
+  },
+  {
+   "g": "burnham-on-crouch-community-uncensored",
+   "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
+   "t": 1798543185056,
+   "h": "Maldon: free outdoor gym opens at Promenade Park",
+   "result": "live",
+   "note": "Trial 2 Dec; 11:02 run; single; hook: New Year resolution, codes on machines; shown in feed at once",
+   "batch": "1229-1119-gym"
   }
  ],
  "joins": [
