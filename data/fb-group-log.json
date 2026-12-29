@@ -9433,8 +9433,8 @@
    "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
    "t": 1798529448658,
    "h": "Paws for relief: Brightlingsea dogs revived after house fire",
-   "result": "pending",
-   "note": "Trial 2 Dec; 07:02 run",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run; approved (notification 10:0x)",
    "batch": "1229-0730-dogs"
   },
   {
@@ -9724,6 +9724,33 @@
    "result": "live",
    "note": "Trial 2 Dec; 09:02 run; hook: 4 Jan parish meeting; 40% affordable vs roads warning",
    "batch": "1229-0924-feering"
+  },
+  {
+   "g": "epping-community-group-uk-4300",
+   "s": "harlow-a414-closed-southern-way-hastingwood-m11-collision-29-december",
+   "t": 1798538731992,
+   "h": "A414 still closed between Harlow and the M11 after serious collision",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; hook: still closed, police expect all morning, other routes",
+   "batch": "1229-1005-a414"
+  },
+  {
+   "g": "ongar-community-group-essex-roup",
+   "s": "harlow-a414-closed-southern-way-hastingwood-m11-collision-29-december",
+   "t": 1798538731992,
+   "h": "A414 still closed between Harlow and the M11 after serious collision",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; hook: still closed, police expect all morning, other routes",
+   "batch": "1229-1005-a414"
+  },
+  {
+   "g": "local-support-north-weald-epping",
+   "s": "harlow-a414-closed-southern-way-hastingwood-m11-collision-29-december",
+   "t": 1798538731992,
+   "h": "A414 still closed between Harlow and the M11 after serious collision",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 10:02 run; hook: still closed, police expect all morning, other routes",
+   "batch": "1229-1005-a414"
   }
  ],
  "joins": [
