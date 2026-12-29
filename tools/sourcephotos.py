@@ -429,6 +429,19 @@ def main():
             except Exception as e:
                 print("failed", sid, e)
                 continue
+            if r.get("url2"):   # two small upright pictures side by side as one (owner, 29 Dec 2026: Brentwood A12)
+                if not allowed(str(r["url2"]), r):
+                    print("refused host", sid, str(r["url2"])[:80])
+                    continue
+                try:
+                    im2 = Image.open(io.BytesIO(fetch(str(r["url2"])))).convert("RGB")
+                except Exception as e:
+                    print("failed", sid, e)
+                    continue
+                pair = Image.new("RGB", SIZES["wide"], "white")
+                pair.paste(crop(im, (597, 655), "centre"), (0, 0))
+                pair.paste(crop(im2, (597, 655), "centre"), (603, 0))
+                im = pair
             if im.size[0] < 500:
                 print("too small", sid, im.size)
                 continue
