@@ -1,30 +1,30 @@
-# Grays: keep windows shut as fire sends smoke over A13
+# Grays: late-night vehicle yard fire sparked smoke warning
 
-**Crews are tackling a fire in a small vehicle yard containing motorhomes, lorries and other vehicles.**
+**Firefighters were called to a fire at a small vehicle yard in Stifford Clays on Monday night. Neighbours were urged to keep windows and doors shut.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Published: Monday 28 December 2026, 22:07 (UK time). Updated: Monday 28 December 2026, 23:47. Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Grays, Essex, England. Published: Monday 28 December 2026, 22:07 (UK time). Updated: Tuesday 29 December 2026, 00:15. Section: News. Topic: Fire.
 
 ## Key points
 
-- Fire is in a small vehicle yard in Stifford Clays, Grays
-- People nearby should keep windows and doors shut
-- Drive carefully on the A13
+- The yard contained motorhomes, lorries and other vehicles
+- People nearby were asked to keep windows and doors shut
+- Drivers on the A13 were asked to take care
 
 ## The story
 
-Crews are tackling a fire in a small vehicle yard containing motorhomes, lorries and other vehicles, Essex County Fire and Rescue Service said on Monday night.
+Firefighters were called to a fire at a small vehicle yard in Stifford Clays, Grays, on Monday night.
 
-The yard is in Stifford Clays, Grays, and the fire is producing a lot of smoke.
+The yard contained motorhomes, lorries and other vehicles, Essex County Fire and Rescue Service said.
 
-The Seax understands the blaze is near William Edward School.
+The Seax understands the blaze was near William Edward School.
 
-A picture shared by the service shows crews working among burnt-out vehicles as thick smoke rises into the night sky.
+A picture shared by the service showed crews working among burnt-out vehicles as thick smoke rose into the night sky.
 
-People who live in the area are asked to keep their windows and doors shut.
+While crews tackled the fire, people living nearby were asked to keep their windows and doors shut.
 
-Anyone travelling on the A13 is asked to drive carefully.
+Drivers using the A13 were asked to take care.
 
-The fire service has not yet said how the fire started or whether anyone has been hurt.
+When it gave those details on Monday night, the service had not said how the fire started or whether anyone was hurt.
 
 ## Sources
 
