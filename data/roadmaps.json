@@ -104,6 +104,10 @@
   "town": "Aveley",
   "w": 1200
  },
+ "aveley-ravel-road-closures-water-pipe-replacement-january-2027": {
+  "none": "no road called Ravel Road near Aveley",
+  "sig": "[[\"Ravel Road\"], \"Aveley\", null]"
+ },
  "basildon-a127-serious-crash-pound-lane-closed-boxing-day-police-appeal": {
   "after": 2,
   "h": 750,
@@ -1424,6 +1428,10 @@
  "cold-norton-barn-cannabis-farm-500-plants": {
   "none": "no road named",
   "sig": "[[], \"Cold Norton\", null]"
+ },
+ "coryton-refinery-cold-store-warehouse-thames-enterprise-park-306-jobs": {
+  "none": "no road named",
+  "sig": "[[], \"Corringham\", null]"
  },
  "crays-hill-ramsden-bellhouse-post-offices-gita-kishori-raval-30-years": {
   "none": "no town to search near",
