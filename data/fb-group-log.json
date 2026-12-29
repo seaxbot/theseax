@@ -8933,9 +8933,9 @@
    "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
    "t": 1798557961717,
    "h": "Paws for relief: Brightlingsea dogs revived after house fire",
-   "result": "pending",
+   "result": "live",
    "batch": "1229-1525-dogs",
-   "note": "Trial 2 Dec, 15:02 run"
+   "note": "Trial 2 Dec, 15:02 run; approved, notification seen 16:26 (16:02 run)"
   },
   {
    "g": "rayleigh-group-for-action",
@@ -9169,6 +9169,33 @@
    "h": "Essex drink and drug driving arrests pass 500 in December",
    "result": "live",
    "batch": "1229-1622-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "waltham-abbey-community-safety-4703",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561542000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1625-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561542000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1625-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561542000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1625-drinkdrive",
    "note": "Trial 2 Dec, 16:02 run"
   }
  ],
