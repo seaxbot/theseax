@@ -6229,9 +6229,9 @@
    "s": "essex-shop-theft-september-october-2026-police-data-area-analysis",
    "t": 1798449930830,
    "h": "Essex shop theft up 15% as cases in Westcliff more than double",
-   "result": "pending",
+   "result": "unconfirmed",
    "batch": "28dec-0902-theft-thurrock-essex",
-   "note": "Scheduled 09:02 run 28 Dec; lead, single; pending posts had cleared (live check 09:2x); hook Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; picture card; composer The Seax; fbcheck OK; legal check x3; in my_pending_content"
+   "note": "Scheduled 09:02 run 28 Dec; lead, single; pending posts had cleared (live check 09:2x); hook Aveley and Ockendon about 140 to 180, Chafford Hundred and Grays down 90 to 60; picture card; composer The Seax; fbcheck OK; legal check x3; in my_pending_content; 29 Dec 14:10 live check: not in Pending or Published (treated as declined)"
   },
   {
    "g": "we-love-shoeburyness-thorpe-bay",
@@ -8420,8 +8420,8 @@
    "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
    "t": 1798542372230,
    "h": "Paws for relief: Brightlingsea dogs revived after house fire",
-   "result": "pending",
-   "note": "Trial 2 Dec; 11:02 run; single; wording D on Monday; submitted for admin approval",
+   "result": "live",
+   "note": "Trial 2 Dec; 11:02 run; single; wording D on Monday; submitted for admin approval; approved, notification 14:10",
    "batch": "1229-1106-dogs"
   },
   {
@@ -8756,6 +8756,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 14:02 run; crosspost; Essex-wide practical; police figures only",
    "batch": "1229-1409-drinkdrive"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026",
+   "t": 1798553530000,
+   "h": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
+   "result": "pending",
+   "note": "Trial 2 Dec; 14:02 run; single; analysis attributed, no home named; submitted for approval",
+   "batch": "1229-1412-carehomes"
   }
  ],
  "joins": [
