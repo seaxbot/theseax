@@ -18,6 +18,8 @@ The Care Quality Commission (CQC) rated HTG (UK), based in Charfleets Service Ro
 
 The service takes people to and from hospital appointments, kidney dialysis and chemotherapy, and home after hospital stays. It is free NHS transport for patients who qualify, and is not an emergency 999 service.
 
+The Seax has approached HTG (UK) for comment.
+
 ## What the figures show
 
 Data from the service showed 34,174 patient journeys were completed in July and August. A further 16,070 were cancelled or aborted, which is about one in three of the total. The report does not say how many of those were down to the company.
