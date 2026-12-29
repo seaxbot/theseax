@@ -7665,9 +7665,9 @@
    "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
    "t": 1798449674367,
    "h": "Essex weather: cold and mostly dry for New Year's Eve, then rain",
-   "result": "pending",
+   "result": "live",
    "batch": "28dec-0902-weather-west",
-   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3; in my_pending_content"
+   "note": "Scheduled 09:02 run 28 Dec; crosspost from Loughton Essex Mums and Dads, hook NYE cold mostly dry, close to freezing by midnight, rain NYD; fireworks picture card; composer The Seax; fbcheck OK; legal check x3; in my_pending_content; approved 29 Dec ~10:19 (notification)"
   },
   {
    "g": "rayleigh-group-for-action",
@@ -9805,6 +9805,42 @@
    "result": "live",
    "note": "Trial 2 Dec; 10:02 run; single; no sister LocalsConnect group has this story",
    "batch": "1229-1022-gym"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
+   "t": 1798539949609,
+   "h": "Westcliff stabbing: do you recognise this man?",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording only (identify, could help, 101 ref); no mention of charged man; CCTV picture",
+   "batch": "1229-1025-westcliff"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
+   "t": 1798539949609,
+   "h": "Westcliff stabbing: do you recognise this man?",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording only (identify, could help, 101 ref); no mention of charged man; CCTV picture",
+   "batch": "1229-1025-westcliff"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
+   "t": 1798539949609,
+   "h": "Westcliff stabbing: do you recognise this man?",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording only (identify, could help, 101 ref); no mention of charged man; CCTV picture",
+   "batch": "1229-1025-westcliff"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
+   "t": 1798539949609,
+   "h": "Westcliff stabbing: do you recognise this man?",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording only (identify, could help, 101 ref); no mention of charged man; CCTV picture",
+   "batch": "1229-1025-westcliff"
   }
  ],
  "joins": [
