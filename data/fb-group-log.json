@@ -8702,6 +8702,42 @@
    "result": "live",
    "note": "Trial 2 Dec; 13:02 run; single; Maldon shop angle (Maldon district info); live in feed",
    "batch": "1229-1324-poundstretcher"
+  },
+  {
+   "g": "harwich-dovercourt-crime-group",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798553165000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; crosspost; Essex-wide; police figures only",
+   "batch": "1229-1406-drinkdrive"
+  },
+  {
+   "g": "crimewatch-colchester-surrounding-areas",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798553165000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; crosspost; Essex-wide; police figures only",
+   "batch": "1229-1406-drinkdrive"
+  },
+  {
+   "g": "crimewatch-chelmsford-local-areas",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798553165000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; crosspost; Essex-wide; police figures only",
+   "batch": "1229-1406-drinkdrive"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798553165000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; crosspost; Essex-wide; police figures only",
+   "batch": "1229-1406-drinkdrive"
   }
  ],
  "joins": [
