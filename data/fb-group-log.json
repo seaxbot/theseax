@@ -9859,6 +9859,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 10:02 run; police appeal wording (recognise, could help, 101 ref); neighbouring Leigh and Rayleigh/Rochford",
    "batch": "1229-1028-westcliff"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
+   "t": 1798540268108,
+   "h": "Westcliff stabbing: do you recognise this man?",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording (CCTV, identify, could help, 101 ref); Castle Point neighbours",
+   "batch": "1229-1030-westcliff"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
+   "t": 1798540268108,
+   "h": "Westcliff stabbing: do you recognise this man?",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording (CCTV, identify, could help, 101 ref); Castle Point neighbours",
+   "batch": "1229-1030-westcliff"
   }
  ],
  "joins": [
