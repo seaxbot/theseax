@@ -1,6 +1,6 @@
 # Castle Point Council plans to bring grass cutting back in-house
 
-**Castle Point Borough Council has set out how it will balance its books after finding a £4.46m overspend earlier this year.**
+**Castle Point Borough Council has a plan to balance its books. It found a £4.46m overspend in October.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Benfleet, Castle Point, Essex, England. Published: Tuesday 29 December 2026, 17:40 (UK time). Section: News. Topic: Politics.
 
