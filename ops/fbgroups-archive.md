@@ -1791,3 +1791,15 @@ STILL PENDING 19:0x to 19:1x (live check, skipped): Essex Is United (2), Maldon 
 Groups today: 98 of 250 (240 posts).
 NEXT (20:02): dogs and farm shop pushes end tonight; drink-drive or the dogs story wherever a pending post clears (Essex Is United first); check Tiptree and Canvey crime NW approvals.
 
+
+# GROUPS DESK NOTE (29 Dec 20:1x, 20:02 run, Tue): 2 POST CLICKS, 7 GROUP POSTS (5 LIVE, 2 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 2 Post clicks (about 20:07 and 20:10:40 UK, at least 3 minutes apart, crossposts with Add groups), composer "The Seax" both times. No block, freeze, restriction, security check or login screen. No joins, comments or reactions. Each group's posts today counted before ticking (none over 3). Previews checked (breath-test picture; HTG ambulance picture).
+DRINK AND DRUG DRIVING 500 (the lead, so the location check is lifted; police figures only, "suspected" kept): Holland on sea community news (live), Brightlingsea and surrounding (PENDING), Frinton connect (PENDING). Now 58 groups.
+HTG PATIENT TRANSPORT (weight 7, CQC findings attributed): Rayleigh Group For Action, Chelmsford social, chelmsford community page (all live), Maldon Burnham Chelmsford (PENDING). Now 17 groups. Locals Connected sisters left out (SWF Locals Connected had it today).
+APPROVALS LOGGED: Canvey Island Crime NW and Tiptree Community Group (drink-drive). No declines or removals in notifications.
+DOGS, FARM SHOP, WITHAM, CASTLE POINT, FLITCH GREEN, FEERING: no new group. Pending-blocked, at 3 today, own rules, or a sister group already had the story. Flitch Green appeal suits Uttlesford Area Crime Alert, still pending (Operation Limit post).
+CHELMSFORD COMMUNITY (UK) 3332 (21,100, no post today): business posts Wednesdays only, so the drink-drive New Year's Eve warning is left for a Wednesday 30 Dec run (public safety angle, before New Year's Eve).
+STILL PENDING 20:0x to 20:1x (live check, skipped): Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Epping Community Group (5, review), Everything Epping Forest (2), Wickford Chit Chat, Braintree Essex Community, Your Southend, Colchester Community Notice Board, Uttlesford Area Crime Alert, Crime Watch Colchester, LoveGreatDunmow, Takeley (review), Wickford Village Group, Good News Essex (review), Good News Essex!, Chelmsford Gossip (3), Spotted in Colchester, Essex 4539 (review), We Are Southend (2), Chelmsford Community Group Essex (3, review), Chelmsford and Maldon Community (3), Westcliff (review), Colchester community page (3, review).
+Groups today: 99 of 250 (247 posts).
+NEXT (21:02): dogs and farm shop pushes end tonight; re-check Brightlingsea, Frinton and Maldon Burnham Chelmsford approvals; drink-drive or dogs wherever a pending post clears (Essex Is United first).
+
