@@ -2123,6 +2123,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "feering-835-homes-crown-estate-parish-council-4-january-2027": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-29T07:15:36Z",
+  "road": "Inworth Road",
+  "sig": "[[\"Inworth Road\"], \"Feering\", null]",
+  "src": "/img/maps/feering-835-homes-crown-estate-parish-council-4-january-2027.svg",
+  "town": "Feering",
+  "w": 1200
+ },
  "felsted-health-centre-building-complete-keys-handed-over-gp-patients-2027": {
   "none": "no town to search near",
   "sig": "[[\"Station Road\", \"Braintree Road\"], null, null]"
@@ -2827,6 +2838,10 @@
  "operation-vanguard-survey-one-in-five-feel-safer-essex-county-council-research": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "orsett-hospital-services-move-out-sewers-thurrock-january-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Orsett\", null]"
  },
  "pitsea-community-diagnostic-centre-one-year-on-mps-tour-opening-summer": {
   "none": "no road named",
