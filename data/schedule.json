@@ -158,8 +158,8 @@
    "daily": "05:30",
    "repeat_until": "SHELF DONE",
    "cmd": "python3 tools/shelf.py publish",
-   "done": "",
-   "result": ""
+   "done": "2026-12-29T05:30:54Z",
+   "result": "\": split them, one idea per sentence\nbuild: 991 story pages from this edition, 1719 in archive, 14 briefings, 16 files changed\nPUSHED ee62420 (attempt 1, remote was 908c54c)\n \n\nSHELF DONE: 2 of 2 live"
   }
  ]
 }
