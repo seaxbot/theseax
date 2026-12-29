@@ -9751,6 +9751,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 10:02 run; hook: still closed, police expect all morning, other routes; crosspost notice seen",
    "batch": "1229-1005-a414"
+  },
+  {
+   "g": "the-clacton-on-sea-community-page-0627",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798539183741,
+   "h": "Walton swimming pool open again but Clacton's still closed",
+   "result": "pending",
+   "note": "Trial 2 Dec; 10:02 run; re-headlined 09:14 (Walton open, Clacton shut, update Thu); Walton Lifestyles picture",
+   "batch": "1229-1013-pools"
+  },
+  {
+   "g": "spotted-in-clacton-on-sea-1911",
+   "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
+   "t": 1798539183741,
+   "h": "Walton swimming pool open again but Clacton's still closed",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; re-headlined 09:14 (Walton open, Clacton shut, update Thu); Walton Lifestyles picture",
+   "batch": "1229-1013-pools"
   }
  ],
  "joins": [
