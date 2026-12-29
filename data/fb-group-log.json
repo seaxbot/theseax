@@ -8024,8 +8024,8 @@
    "s": "orsett-hospital-services-move-out-sewers-thurrock-january-2027",
    "t": 1798529881188,
    "h": "Orsett Hospital: more services move out as site problems grow",
-   "result": "pending",
-   "note": "Trial 2 Dec; 07:02 run",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run; approved (notification seen 13:0x 29 Dec)",
    "batch": "1229-0737-orsett"
   },
   {
@@ -8483,9 +8483,9 @@
    "s": "harlow-a414-closed-southern-way-hastingwood-m11-collision-29-december",
    "t": 1798545939305,
    "h": "Harlow: pedestrian in his 50s dies after A414 collision",
-   "result": "pending",
+   "result": "live",
    "batch": "1229-1214-a414",
-   "note": "Trial 2 Dec; 12:02 run; crosspost start group; fatal update, police wording only; submitted for admin approval"
+   "note": "Trial 2 Dec; 12:02 run; crosspost start group; fatal update, police wording only; submitted for admin approval; approved (notification seen 13:0x 29 Dec)"
   },
   {
    "g": "waltham-abbey-community-safety-4703",
@@ -8609,8 +8609,8 @@
    "s": "colchester-leisure-world-leisure-pool-first-look-mid-january-reopening",
    "t": 1798549528955,
    "h": "Colchester's Leisure Pool set to reopen by mid-January",
-   "result": "pending",
-   "note": "Trial 2 Dec; 13:02 run; single; submitted to admins for approval; pool picture preview; composer The Seax",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; single; submitted to admins for approval; pool picture preview; composer The Seax; approved (notification seen 13:0x 29 Dec)",
    "batch": "1229-1314-colch-pool"
   }
  ],
