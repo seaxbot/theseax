@@ -8927,6 +8927,15 @@
    "result": "live",
    "batch": "1229-1521-farmshop",
    "note": "Trial 2 Dec, 15:02 run"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798557961717,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "pending",
+   "batch": "1229-1525-dogs",
+   "note": "Trial 2 Dec, 15:02 run"
   }
  ],
  "joins": [
