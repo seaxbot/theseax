@@ -1,18 +1,22 @@
-# Stifford Clays: late-night vehicle yard fire sparked smoke warning
+# Stifford Clays: yard fire out, investigation due today
 
-**Firefighters were called to a fire at a small vehicle yard in Stifford Clays on Monday night. Neighbours were urged to keep windows and doors shut.**
+**The fire at a small vehicle yard was put out at around midnight. Damage was limited to the vehicles there, the fire service says.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Stifford Clays, Essex, England. Published: Monday 28 December 2026, 22:07 (UK time). Updated: Tuesday 29 December 2026, 00:15. Section: News. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Stifford Clays, Essex, England. Published: Monday 28 December 2026, 22:07 (UK time). Updated: Tuesday 29 December 2026, 09:08. Section: News. Topic: Fire.
 
 ## Key points
 
-- The yard contained motorhomes, lorries and other vehicles
-- People nearby were asked to keep windows and doors shut
-- Drivers on the A13 were asked to take care
+- Fire put out at around midnight
+- Damage was just to the vehicles in the yard
+- Fire investigation due at some point on Tuesday
 
 ## The story
 
-Firefighters were called to a fire at a small vehicle yard in Stifford Clays, Grays, on Monday night.
+A fire at a small vehicle yard in Stifford Clays, Grays, was put out at around midnight on Monday.
+
+The damage was just to the vehicles in the yard, Essex County Fire and Rescue Service said on Tuesday.
+
+A fire investigation will take place at some point today (Tuesday 29 December).
 
 The yard contained motorhomes, lorries and other vehicles, Essex County Fire and Rescue Service said.
 
@@ -23,8 +27,6 @@ A picture shared by the service showed crews working among burnt-out vehicles as
 While crews tackled the fire, people living nearby were asked to keep their windows and doors shut.
 
 Drivers using the A13 were asked to take care.
-
-When it gave those details on Monday night, the service had not said how the fire started or whether anyone was hurt.
 
 ## Sources
 
