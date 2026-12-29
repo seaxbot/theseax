@@ -9796,6 +9796,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 10:02 run; single; police page re-checked 10:17 still closed; Harlow map",
    "batch": "1229-1019-a414"
+  },
+  {
+   "g": "chelmsford-maldon-wickford-localsconnect-0934",
+   "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
+   "t": 1798539739667,
+   "h": "Maldon: free outdoor gym opens at Promenade Park",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; single; no sister LocalsConnect group has this story",
+   "batch": "1229-1022-gym"
   }
  ],
  "joins": [
