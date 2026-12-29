@@ -396,14 +396,13 @@
   "name": "The official opening of the outdoor gym at Promenade Park",
   "source": "https://www.maldon.gov.uk/news/article/7051/new_outdoor_gym_officially_opened_at_maldons_promenade_park"
  },
- "colchester-leisure-world-leisure-pool-first-look-mid-january-reopening": {
-  "page": "https://www.new.colchester.gov.uk/news/2026/first-look-leisure-worlds-improved-leisure-pool-reopening-draws-closer",
-  "creator": "Colchester City Council",
-  "name": "The Leisure Pool at Leisure World Colchester during its refurbishment"
- },
  "brentwood-a12-litter-eight-tonnes-cleared-december-2026": {
-  "page": "https://www.brentwood.gov.uk/major-a12-clean-up-sees-over-eight-tonnes-of-litter-removed",
+  "url": "https://content.govdelivery.com/attachments/fancy_images/UKBRENTBC/2026/12/14940624/a12-litter-picking_original.png",
+  "via": "email",
+  "senderDomain": "public.govdelivery.com",
   "creator": "Brentwood Borough Council",
-  "name": "The A12 clean-up in Brentwood"
+  "name": "The A12 clean-up in Brentwood",
+  "source": "https://www.brentwood.gov.uk/major-a12-clean-up-sees-over-eight-tonnes-of-litter-removed",
+  "anchor": "centre"
  }
 }
