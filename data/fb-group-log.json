@@ -9634,6 +9634,42 @@
    "result": "pending",
    "note": "Trial 2 Dec; 09:02 run; hook: wording C variant, on Monday",
    "batch": "1229-0912-dogs"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
+   "t": 1798535715878,
+   "h": "Maldon: free outdoor gym opens at Promenade Park",
+   "result": "live",
+   "note": "Trial 2 Dec; 09:02 run; hook: gym beside games area, QR workouts",
+   "batch": "1229-0915-gym"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
+   "t": 1798535715878,
+   "h": "Maldon: free outdoor gym opens at Promenade Park",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: gym beside games area, QR workouts",
+   "batch": "1229-0915-gym"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
+   "t": 1798535715878,
+   "h": "Maldon: free outdoor gym opens at Promenade Park",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: gym beside games area, QR workouts",
+   "batch": "1229-0915-gym"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
+   "t": 1798535715878,
+   "h": "Maldon: free outdoor gym opens at Promenade Park",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: gym beside games area, QR workouts",
+   "batch": "1229-0915-gym"
   }
  ],
  "joins": [
