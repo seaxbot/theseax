@@ -1,6 +1,18 @@
 [
  {
   "ids": [
+   "colchester-hospital-alison-richardson-coroner-report-gallbladder-surgery-december-2026"
+  ],
+  "match": "(?!x)x",
+  "name": "Colchester Hospital",
+  "label": "",
+  "wide": "/img/people/colchester-hospital-entrance-wide.jpg",
+  "og": "/img/people/colchester-hospital-entrance-og.jpg",
+  "noCaption": true,
+  "addedBy": "owner 29 Dec 2026 20:24: 'use Colchester hospital pic' (beats the coroner logo rule for this story)"
+ },
+ {
+  "ids": [
    "canvey-htg-patient-transport-ambulance-cqc-requires-improvement-december-2026"
   ],
   "name": "An HTG UK patient transport ambulance",
@@ -7141,8 +7153,7 @@
  {
   "ids": [
    "esneft-critical-incident-stepped-down-colchester-ipswich-hospitals",
-   "colchester-hospital-trust-corridor-care-nearly-triples-mid-south-essex-november",
-   "colchester-hospital-alison-richardson-coroner-report-gallbladder-surgery-december-2026"
+   "colchester-hospital-trust-corridor-care-nearly-triples-mid-south-essex-november"
   ],
   "name": "Colchester Hospital",
   "label": "",
