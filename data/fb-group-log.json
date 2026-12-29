@@ -8767,8 +8767,8 @@
    "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
    "t": 1798524553265,
    "h": "Paws for relief: Brightlingsea dogs revived after house fire",
-   "result": "pending",
-   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Pending.",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Pending. | APPROVED (notification seen 07:15 29 Dec).",
    "batch": "1229-0608-dogs"
   },
   {
@@ -9247,6 +9247,51 @@
    "result": "live",
    "note": "Trial 2 Dec; 07:02 run",
    "batch": "1229-0712-farm"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798528644303,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0716-farm"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798528644303,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0716-farm"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798528644303,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0716-farm"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798528644303,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0716-farm"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798528644303,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "Trial 2 Dec; 07:02 run",
+   "batch": "1229-0716-farm"
   }
  ],
  "joins": [
