@@ -9384,7 +9384,7 @@
    "t": 1798567571250,
    "h": "Essex drink and drug driving arrests pass 500 in December",
    "result": "live",
-   "batch": "1229-1808-drinkdrive",
+   "batch": "1229-1806-drinkdrive",
    "note": "Trial 2 Dec, 18:02 run"
   },
   {
@@ -9393,7 +9393,7 @@
    "t": 1798567571250,
    "h": "Essex drink and drug driving arrests pass 500 in December",
    "result": "pending",
-   "batch": "1229-1808-drinkdrive",
+   "batch": "1229-1806-drinkdrive",
    "note": "Trial 2 Dec, 18:02 run"
   },
   {
@@ -9402,7 +9402,7 @@
    "t": 1798567571250,
    "h": "Essex drink and drug driving arrests pass 500 in December",
    "result": "live",
-   "batch": "1229-1808-drinkdrive",
+   "batch": "1229-1806-drinkdrive",
    "note": "Trial 2 Dec, 18:02 run"
   },
   {
@@ -9411,7 +9411,16 @@
    "t": 1798567800843,
    "h": "Stansted: Ryanair to stop Oslo Gardermoen flights at the end of March",
    "result": "live",
-   "batch": "1229-1823-stansted",
+   "batch": "1229-1810-stansted",
+   "note": "Trial 2 Dec, 18:02 run"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "stansted-ryanair-oslo-gardermoen-flights-end-march-2027",
+   "t": 1798567988953,
+   "h": "Stansted: Ryanair to stop Oslo Gardermoen flights at the end of March",
+   "result": "live",
+   "batch": "1229-1813-stansted",
    "note": "Trial 2 Dec, 18:02 run"
   }
  ],
