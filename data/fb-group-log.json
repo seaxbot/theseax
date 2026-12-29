@@ -9107,6 +9107,42 @@
    "result": "live",
    "batch": "1229-1616-drinkdrive",
    "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561157000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "pending",
+   "batch": "1229-1619-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561157000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1619-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561157000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1619-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798561157000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "batch": "1229-1619-drinkdrive",
+   "note": "Trial 2 Dec, 16:02 run"
   }
  ],
  "joins": [
