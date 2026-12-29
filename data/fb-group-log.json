@@ -8837,6 +8837,24 @@
    "result": "pending",
    "note": "Trial 2 Dec; 14:02 run; single; family angle; submitted for approval",
    "batch": "1229-1432-drinkdrive"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "flitch-green-assault-co-op-hallett-road-police-appeal-december-2026",
+   "t": 1798556910809,
+   "h": "Flitch Green: man punched outside Co-op, police appeal for witnesses",
+   "result": "live",
+   "batch": "1229-1508-flitch",
+   "note": "Trial 2 Dec, 15:02 run"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "flitch-green-assault-co-op-hallett-road-police-appeal-december-2026",
+   "t": 1798556910809,
+   "h": "Flitch Green: man punched outside Co-op, police appeal for witnesses",
+   "result": "live",
+   "batch": "1229-1508-flitch",
+   "note": "Trial 2 Dec, 15:02 run"
   }
  ],
  "joins": [
