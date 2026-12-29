@@ -6309,12 +6309,18 @@ function renderToday(){
 function isTodayStory(s){ const age = Date.now() - newsTime(s); return age >= 0 && age < 24*60*60*1000; } /* owner, 22 Dec 2026: keep the latest 24 hours of news visible across midnight; older stories remain in the archive */
 function renderNews(){
   const pid = pinnedId();
-  const all = ED.stories.filter(inArea).filter(isTodayStory).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId()).slice().sort(byTime);
+  /* owner, 29 Dec 2026: edition.morePin puts a story at the top of More Essex News until its time; edition.frontDrop stories go to the end */
+  const liveIds = k => (ED[k] || []).filter(p => p && Date.parse(p.until) > Date.now()).map(p => p.id);
+  const morePins = liveIds("morePin"), lowIds = new Set(liveIds("frontDrop"));
+  const all = ED.stories.filter(inArea).filter(s => isTodayStory(s) || morePins.includes(s.id)).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId()).slice().sort(byTime);
   /* stories in the special report box are not repeated in the grid or More Essex news (owner, 9 Dec 2026) */
   const used = new Set([...heroList.map(s => s && s.id), ...pkgIds()]);
-  const ranked = rankStories(all.filter(s => !used.has(s.id)), Date.now());
-  const topIds = new Set(ranked.slice(0, 5).map(s => s.id));
-  const list = [...ranked.slice(0, 5), ...all.filter(s => !used.has(s.id) && !topIds.has(s.id))];
+  const free = all.filter(s => !used.has(s.id));
+  const pinned = morePins.map(id => free.find(s => s.id === id)).filter(Boolean);
+  const normal = free.filter(s => !pinned.includes(s) && !lowIds.has(s.id));
+  const ranked = rankStories(normal, Date.now()).slice(0, 5);
+  const topIds = new Set(ranked.map(s => s.id));
+  const list = [...pinned, ...ranked, ...normal.filter(s => !topIds.has(s.id)), ...free.filter(s => lowIds.has(s.id) && !pinned.includes(s))];
   const n = new Set(allStories().flatMap(s => [s.source, ...(s.also||[]).map(a=>a.name)])).size;
   $("#newsCount").textContent = AREA==="all" ? `${ED.stories.length} stories · ${n} sources` : `${all.length} for ${AREAS.find(a=>a[0]===AREA)[1]}`;
   const slots = Math.max(1, NEWS_SLOTS - newsExtraCount());
