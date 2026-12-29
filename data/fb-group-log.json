@@ -8186,8 +8186,8 @@
    "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
    "t": 1798535715878,
    "h": "Maldon: free outdoor gym opens at Promenade Park",
-   "result": "live",
-   "note": "Trial 2 Dec; 09:02 run; hook: gym beside games area, QR workouts",
+   "result": "pending",
+   "note": "Trial 2 Dec; 09:02 run; hook: gym beside games area, QR workouts; 14:20 live check: still in my_pending_content (was logged live)",
    "batch": "1229-0915-gym"
   },
   {
@@ -8801,6 +8801,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 14:02 run; crosspost; Basildon and Southend shops angle, facts only; shopfront preview; live, crosspost notice",
    "batch": "1229-1419-poundstretcher"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798554170000,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; single; wording C, on Monday; dogs preview and Paws for relief headline checked; live",
+   "batch": "1229-1422-dogs"
   }
  ],
  "joins": [
