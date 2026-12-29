@@ -8803,9 +8803,54 @@
    "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
    "t": 1798524553523,
    "h": "Paws for relief: Brightlingsea dogs revived after house fire",
-   "result": "unconfirmed",
-   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Not in Published or Pending at 06:12; recheck.",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording A, crosspost from Brightlingsea group, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Not in Published or Pending at 06:12; recheck. Seen in Published at 06:13.",
    "batch": "1229-0608-dogs"
+  },
+  {
+   "g": "spotted-in-clacton-on-sea-1911",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524733333,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording C ('on Monday'), crosspost from Spotted in Clacton-on-Sea, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0611-dogs"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524733395,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording C ('on Monday'), crosspost from Spotted in Clacton-on-Sea, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0611-dogs"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524733451,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording C ('on Monday'), crosspost from Spotted in Clacton-on-Sea, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0611-dogs"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524733507,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording C ('on Monday'), crosspost from Spotted in Clacton-on-Sea, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0611-dogs"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798524733563,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, wording C ('on Monday'), crosspost from Spotted in Clacton-on-Sea, ?ref=fbg-x-tendring, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0611-dogs"
   }
  ],
  "joins": [
