@@ -9130,6 +9130,33 @@
    "result": "pending",
    "note": "06:02 run 29 Dec; today's lead (weight 5, Thurrock health, useful info), story facts only, crosspost from Our Thurrock Community, ?ref=fbg-x-thurrock, preview Orsett Hospital entrance + headline; composer The Seax. Seen in Pending.",
    "batch": "1229-0636-orsett"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798526399487,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, own variation (story facts and summary only, 'on Monday'), crosspost from All Things Canvey, ?ref=fbg-x-essex, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0639-dogs"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798526399547,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, own variation (story facts and summary only, 'on Monday'), crosspost from All Things Canvey, ?ref=fbg-x-essex, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0639-dogs"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798526399603,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, own variation (story facts and summary only, 'on Monday'), crosspost from All Things Canvey, ?ref=fbg-x-essex, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published.",
+   "batch": "1229-0639-dogs"
   }
  ],
  "joins": [
