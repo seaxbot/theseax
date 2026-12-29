@@ -2300,6 +2300,17 @@
   "none": "no road named",
   "sig": "[[], \"Hanningfield\", null]"
  },
+ "harlow-a414-closed-southern-way-hastingwood-m11-collision-29-december": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-29T09:30:10Z",
+  "road": "Southern Way",
+  "sig": "[[\"Southern Way\"], \"Harlow\", null]",
+  "src": "/img/maps/harlow-a414-closed-southern-way-hastingwood-m11-collision-29-december.svg",
+  "town": "Harlow",
+  "w": 1200
+ },
  "harlow-clacton-brentwood-tg-jones-post-office-counters-close": {
   "none": "no road named",
   "sig": "[[], \"Brentwood\", null]"
