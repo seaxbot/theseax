@@ -8657,6 +8657,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 13:02 run; single; Colchester shops angle; shopfront preview; submitted for admin approval; facts only, not in administration yet; approved within 3 min",
    "batch": "1229-1314-poundstretcher"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026",
+   "t": 1798550293608,
+   "h": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
+   "result": "pending",
+   "note": "Trial 2 Dec; 13:02 run; crosspost from United Thurrock Forum (submitted for approval) + Real Stanford Le Hope (live); wording 2",
+   "batch": "1229-1317-thurrock-care"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026",
+   "t": 1798550293608,
+   "h": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; crosspost from United Thurrock Forum (submitted for approval) + Real Stanford Le Hope (live); wording 2",
+   "batch": "1229-1317-thurrock-care"
   }
  ],
  "joins": [
