@@ -9757,8 +9757,8 @@
    "s": "tendring-clacton-walton-swimming-pools-closed-heating-faults-december-2026",
    "t": 1798539183741,
    "h": "Walton swimming pool open again but Clacton's still closed",
-   "result": "pending",
-   "note": "Trial 2 Dec; 10:02 run; re-headlined 09:14 (Walton open, Clacton shut, update Thu); Walton Lifestyles picture",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; re-headlined 09:14 (Walton open, Clacton shut, update Thu); Walton Lifestyles picture; approved within 3 min",
    "batch": "1229-1013-pools"
   },
   {
@@ -9769,6 +9769,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 10:02 run; re-headlined 09:14 (Walton open, Clacton shut, update Thu); Walton Lifestyles picture",
    "batch": "1229-1013-pools"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
+   "t": 1798539372099,
+   "h": "Maldon: free outdoor gym opens at Promenade Park",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; hook: free workout by the Blackwater; opening picture",
+   "batch": "1229-1016-gym"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
+   "t": 1798539372099,
+   "h": "Maldon: free outdoor gym opens at Promenade Park",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; hook: free workout by the Blackwater; opening picture",
+   "batch": "1229-1016-gym"
   }
  ],
  "joins": [
