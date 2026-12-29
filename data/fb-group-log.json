@@ -8504,6 +8504,15 @@
    "result": "live",
    "batch": "1229-1208-a414",
    "note": "Trial 2 Dec; 12:02 run; single; fatal update, police wording only; preview Harlow map + new headline; live in my_posted_content"
+  },
+  {
+   "g": "east-tilbury-linford-parents-3047",
+   "s": "orsett-hospital-services-move-out-sewers-thurrock-january-2027",
+   "t": 1798546328267,
+   "h": "Orsett Hospital: more services move out as site problems grow",
+   "result": "pending",
+   "batch": "1229-1212-orsett",
+   "note": "Trial 2 Dec; 12:02 run; single; first post in group; family angle (midwifery via family hubs, check letter); preview Orsett Hospital photo; submitted for admin approval"
   }
  ],
  "joins": [
