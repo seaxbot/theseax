@@ -8555,9 +8555,36 @@
    "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
    "t": 1798546550250,
    "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1229-1215-pound",
-   "note": "Trial 2 Dec; 12:02 run; crosspost (Add groups); not in posted or pending at 12:18, recheck"
+   "note": "Trial 2 Dec; 12:02 run; crosspost (Add groups); not in posted or pending at 12:18, recheck; live in my_posted_content at 12:19 (crosspost notice)"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798546737457,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "batch": "1229-1218-pound",
+   "note": "Trial 2 Dec; 12:02 run; crosspost start group; Basildon shops hook; shopfront preview; live in feed"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798546737504,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "batch": "1229-1218-pound",
+   "note": "Trial 2 Dec; 12:02 run; crosspost (Add groups); crosspost notice"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798546737549,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "live",
+   "batch": "1229-1218-pound",
+   "note": "Trial 2 Dec; 12:02 run; crosspost (Add groups); seen in my_posted_content"
   }
  ],
  "joins": [
