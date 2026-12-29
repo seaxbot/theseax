@@ -2,7 +2,7 @@
 
 **The Environment Agency says there is no longer a threat of flooding, from Harwich to East Tilbury.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, West Mersea, Maldon, Hullbridge, Essex, England. Published: Sunday 27 December 2026, 09:46 (UK time). Updated: Monday 28 December 2026, 17:35. Section: News. Topic: Environment.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Clacton, West Mersea, Maldon, Hullbridge, Essex, England. Published: Sunday 27 December 2026, 09:46 (UK time). Updated: Tuesday 29 December 2026, 10:06. Section: News. Topic: Environment.
 
 ## Key points
 
@@ -26,7 +26,7 @@ The highest tide was due at about 2.45pm on most of the coast.
 
 ## What about Tuesday?
 
-In its morning message, the agency said Tuesday afternoon's tide would probably be slightly higher. No Essex alert was in force for it at 5.35pm on Monday. If you plan to cross to Mersea, it is worth checking before you go.
+No Essex flood alert or warning was in force when The Seax checked the agency's website at about 10.10am on Tuesday 29 December. On Monday morning the agency had said Tuesday afternoon's tide would probably be slightly higher. If you plan to cross to Mersea, check before you go.
 
 ## How to check
 
