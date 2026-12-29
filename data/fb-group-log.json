@@ -9715,6 +9715,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 09:02 run; hook: clinics moving to Grays, Tilbury, Basildon by end of January",
    "batch": "1229-0921-orsett"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "feering-835-homes-crown-estate-parish-council-4-january-2027",
+   "t": 1798536264399,
+   "h": "Feering: Crown Estate plan for 835 homes back before parish council",
+   "result": "live",
+   "note": "Trial 2 Dec; 09:02 run; hook: 4 Jan parish meeting; 40% affordable vs roads warning",
+   "batch": "1229-0924-feering"
   }
  ],
  "joins": [
