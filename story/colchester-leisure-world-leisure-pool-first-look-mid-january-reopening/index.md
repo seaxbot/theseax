@@ -2,7 +2,7 @@
 
 **Colchester City Council has shared a first look at the refurbished pool at Leisure World, which has been shut since September.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 29 December 2026, 12:50 (UK time). Section: News. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Tuesday 29 December 2026, 12:30 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
