@@ -1690,3 +1690,16 @@ NEW GROUPS: groups/joins lists 737 groups; the 171 not in data/fb-groups.json ar
 Groups today: 76 of 250 (126 posts).
 NEXT (11:02): A414 only if police still say closed; Westcliff appeal to any Southend group whose pending post clears; keep checking the big pending-blocked groups.
 
+
+# GROUPS DESK NOTE (29 Dec 11:3x, 11:02 run, Tue): 6 POST CLICKS, 7 GROUP POSTS (ALL LIVE BUT 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 6 Post clicks (11:05 to 11:22 UK, at least 3 minutes apart), composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins, comments or reactions. Previews checked before every click. No new story published since 09:55.
+DOGS ("on Monday", wordings D and B): + Little Thurrock News (PENDING), Leigh-on-Sea 506 (live). Now 67 (66 live, 1 pending). Halstead. Things going on was clear but left out (adverts must benefit Halstead people; Brightlingsea dogs not local).
+FARM SHOP (wordings B and E variant, supermarkets' side in each): + Rochford Area Community (approved), Basildon laindon (crosspost, live), The Clacton On Sea Community Page (approved). Now 69 (67 live, 1 pending, 1 unconfirmed).
+WESTCLIFF CCTV APPEAL (police wording only, charged man not mentioned): + We Love Shoeburyness and Thorpe Bay (live). Still pending, not used: Southend crime watch (2), Southend Community (review), Westcliff-on-Sea (review), My Southend on Sea, Your Southend, Spotted in Southend, Southend Basildon and Canvey crime watch, CrimeWatch Essex (2). Canvey Island Friendly Page is clear but its note says Castle Point stories only.
+MALDON GYM: + Burnham-on-Crouch Community Group UNCENSORED (live; its last Seax post was 27 Dec).
+A414 HARLOW: no new group. Police page at 11:04 and 11:24 still "remains closed" (no newer post). Every remaining Harlow and Epping group is pending-blocked (Epping Community Group review, Everything Epping Forest 2, Epping Forest Life 2, Crimewatch Harlow review). NEXT RUN: police page first; it was expected closed "all morning", so post nothing more on it if reopened or if no newer police word by 12:30.
+APPROVALS LOGGED: Little Thurrock News (Orsett), Canvey Island Friendly Page (28 Dec shop theft, now in Published), Rochford and Clacton farm shop posts.
+STILL PENDING 11:0x to 11:2x (skipped): Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Spotted in Southend, Colchester Community Notice Board, Braintree Essex Community, Chelmsford Gossip (3), Wickford Chit Chat, Your Southend, Colchester community page (review), Everything Epping Forest (2), Thurrock- Essex, South Ockendon News (review), Spotted in Colchester, South Woodham Ferrers Information Page, Rayleigh peoples group, Caring about Hullbridge, News Around Basildon, Wickford Chinwag, Basildon and Surrounding areas (review), Brentwood & Billericay Hub (review), Wickford Village Group, Billericay discussion, BASILDON NEWS.
+Groups today: 79 of 250 (133 posts).
+NEXT (12:02): dogs to Rochford Area Community is NOT suitable (Rochford stories only); dogs to Basildon laindon after 12:10; keep checking the big pending-blocked groups; any new story from today first.
+
