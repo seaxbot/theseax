@@ -8974,8 +8974,8 @@
    "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
    "t": 1798525501759,
    "h": "Paws for relief: Brightlingsea dogs revived after house fire",
-   "result": "unconfirmed",
-   "note": "06:02 run 29 Dec; owner push dogs, own variation of wording A ('on Monday', story facts only), crosspost from We Love Leigh-on-Sea, ?ref=fbg-x-essex, preview two dogs + 'Paws for relief'; composer The Seax. Not in Published or Pending at 06:26; recheck.",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, own variation of wording A ('on Monday', story facts only), crosspost from We Love Leigh-on-Sea, ?ref=fbg-x-essex, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published at 06:28 (crosspost lag).",
    "batch": "1229-0624-dogs"
   },
   {
@@ -8983,9 +8983,45 @@
    "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
    "t": 1798525501827,
    "h": "Paws for relief: Brightlingsea dogs revived after house fire",
-   "result": "unconfirmed",
-   "note": "06:02 run 29 Dec; owner push dogs, own variation of wording A ('on Monday', story facts only), crosspost from We Love Leigh-on-Sea, ?ref=fbg-x-essex, preview two dogs + 'Paws for relief'; composer The Seax. Not in Published or Pending at 06:26; recheck.",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push dogs, own variation of wording A ('on Monday', story facts only), crosspost from We Love Leigh-on-Sea, ?ref=fbg-x-essex, preview two dogs + 'Paws for relief'; composer The Seax. Seen in Published at 06:28 (crosspost lag).",
    "batch": "1229-0624-dogs"
+  },
+  {
+   "g": "wickford-local",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798525681067,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push farm shop, wording A (Wickford), crosspost from Wickford Local, ?ref=fbg-x-wickford, preview 1p sprouts + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0627-farmshop"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798525681131,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push farm shop, wording A (Wickford), crosspost from Wickford Local, ?ref=fbg-x-wickford, preview 1p sprouts + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0627-farmshop"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798525681217,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push farm shop, wording A (Wickford), crosspost from Wickford Local, ?ref=fbg-x-wickford, preview 1p sprouts + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0627-farmshop"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798525681281,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "live",
+   "note": "06:02 run 29 Dec; owner push farm shop, wording A (Wickford), crosspost from Wickford Local, ?ref=fbg-x-wickford, preview 1p sprouts + headline; composer The Seax. Seen in Published.",
+   "batch": "1229-0627-farmshop"
   }
  ],
  "joins": [
