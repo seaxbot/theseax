@@ -8186,8 +8186,8 @@
    "s": "maldon-promenade-park-free-outdoor-gym-opens-december-2026",
    "t": 1798535715878,
    "h": "Maldon: free outdoor gym opens at Promenade Park",
-   "result": "pending",
-   "note": "Trial 2 Dec; 09:02 run; hook: gym beside games area, QR workouts; 14:20 live check: still in my_pending_content (was logged live)",
+   "result": "live",
+   "note": "Trial 2 Dec; 09:02 run; hook: gym beside games area, QR workouts; 14:20 live check: still in my_pending_content (was logged live); approved (seen 15:21)",
    "batch": "1229-0915-gym"
   },
   {
@@ -8861,7 +8861,7 @@
    "s": "canvey-htg-patient-transport-ambulance-cqc-requires-improvement-december-2026",
    "t": 1798557346260,
    "h": "Patients missed NHS appointments as transport failed, inspectors find",
-   "result": "pending",
+   "result": "live",
    "batch": "1229-1515-htg",
    "note": "Trial 2 Dec, 15:02 run"
   },
