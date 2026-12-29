@@ -9598,6 +9598,33 @@
    "result": "unconfirmed",
    "note": "Trial 2 Dec; 09:02 run; hook: wording A, on Monday",
    "batch": "1229-0907-dogs"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798535352932,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "pending",
+   "note": "Trial 2 Dec; 09:02 run; hook: wording B",
+   "batch": "1229-0908-farm"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798535352932,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: wording B",
+   "batch": "1229-0908-farm"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "wickford-nanny-kays-farm-shop-letter-mark-francois-1p-christmas-vegetables",
+   "t": 1798535352932,
+   "h": "Wickford farm shop to MP: “We cannot compete with 1p vegetables”",
+   "result": "unconfirmed",
+   "note": "Trial 2 Dec; 09:02 run; hook: wording B",
+   "batch": "1229-0908-farm"
   }
  ],
  "joins": [
