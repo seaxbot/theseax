@@ -26,7 +26,7 @@ The highest tide was due at about 2.45pm on most of the coast.
 
 ## What about Tuesday?
 
-No Essex flood alert or warning was in force when The Seax checked the agency's website at about 10.10am on Tuesday 29 December. On Monday morning the agency had said Tuesday afternoon's tide would probably be slightly higher. If you plan to cross to Mersea, check before you go.
+No Essex flood alert or warning was in force when The Seax checked the agency's website at about 10.05am on Tuesday 29 December. On Monday morning the agency had said Tuesday afternoon's tide would probably be slightly higher. If you plan to cross to Mersea, check before you go.
 
 ## How to check
 
