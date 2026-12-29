@@ -9877,6 +9877,15 @@
    "result": "unconfirmed",
    "note": "Trial 2 Dec; 10:02 run; police appeal wording (CCTV, identify, could help, 101 ref); Castle Point neighbours",
    "batch": "1229-1030-westcliff"
+  },
+  {
+   "g": "epping-newbies",
+   "s": "harlow-a414-closed-southern-way-hastingwood-m11-collision-29-december",
+   "t": 1798540396161,
+   "h": "A414 still closed between Harlow and the M11 after serious collision",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; single; police page re-checked 10:31 still closed; attributed to police",
+   "batch": "1229-1033-a414"
   }
  ],
  "joins": [
