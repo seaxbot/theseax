@@ -5556,6 +5556,8 @@ function fixturesNewsStory(){
      second card in News from the morning until kick-off; ids are "s-preview-...-<UK date>" with "kickoff" as ISO time */
   const key = ukDayKey(now);
   const inNews = new Set((ED.stories || []).map(x => x && x.id));   /* already a News story (e.g. an owner-chosen lead): no second card */
+  /* owner, 29 Dec 2026: a preview already pinned in the top stories gets no second card in More Essex News */
+  (ED.frontPin || []).forEach(p => { if(p && p.id && !(Date.parse(p.until || "") <= now)) inNews.add(p.id); });
   return st.filter(x => x && x.headline && /^s-preview-/.test(x.id||"") && (x.id||"").endsWith(key) && x.kickoff && now < new Date(x.kickoff) && !inNews.has(x.id))
            .sort((a,b) => new Date(a.kickoff) - new Date(b.kickoff))[0] || null;
 }
