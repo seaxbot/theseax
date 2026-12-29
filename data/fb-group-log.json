@@ -9404,6 +9404,15 @@
    "result": "live",
    "batch": "1229-1808-drinkdrive",
    "note": "Trial 2 Dec, 18:02 run"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "stansted-ryanair-oslo-gardermoen-flights-end-march-2027",
+   "t": 1798567800843,
+   "h": "Stansted: Ryanair to stop Oslo Gardermoen flights at the end of March",
+   "result": "live",
+   "batch": "1229-1823-stansted",
+   "note": "Trial 2 Dec, 18:02 run"
   }
  ],
  "joins": [
