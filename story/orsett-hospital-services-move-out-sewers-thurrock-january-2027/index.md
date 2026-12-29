@@ -2,7 +2,7 @@
 
 **More clinics are leaving the ageing Thurrock site for Grays, Tilbury and Basildon. The trust expects the moves to finish by the end of January.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Orsett, Essex, England. Published: Tuesday 29 December 2026, 05:30 (UK time). Section: News. Topic: Health.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Orsett, Essex, England. Published: Tuesday 29 December 2026, 05:32 (UK time). Section: News. Topic: Health.
 
 ## Key points
 
