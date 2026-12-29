@@ -42,6 +42,7 @@ So: a story from a trusted source that passes every check below goes live straig
 - Do not change the lead or the pinned order, except for a confirmed major emergency.
 
 ## 5. HOLD: never publish these without the owner
+- CORYTON cold store at Thames Enterprise Park (owner, 29 Dec 2026 22:28: "Take this off the site as it's for tomorrow"): his own version is published by his own task at 05:30 on 30 Dec. No desk writes, updates or posts its own copy. Remove this line after 30 Dec.
 - Kelly Turkeys; Richard Taylor; anything naming Terrence Hill; any other story marked as an owner hold in ops/newsroom.md.
 - Asylum accommodation and Wethersfield; Gypsy and Traveller sites; the Lampard Inquiry, unless it is only a date or a venue.
 - A death, unless an official body has confirmed it. Suicide. Anything that could identify a child or a victim of a sexual offence.
