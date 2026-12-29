@@ -58,6 +58,8 @@ Do you work at one of these shops, or rely on one? Tell us in confidence at news
 - [Poundstretcher: find a store](https://poundstretcher.co.uk/pages/find-a-store)
 - [Retail Gazette: Poundstretcher up for sale](https://www.retailgazette.co.uk/blog/2026/12/poundstretcher-tells-staff-it-is-up-for-sale-less-than-six-months-after-rescue-deal/)
 - [Grocery Gazette: Poundstretcher seeks buyer](https://www.grocerygazette.co.uk/2026/12/02/poundstretcher-up-for-sale/)
+- [BBC News](https://www.bbc.com/news/articles/cq999y8ezkxxo)
+- [BusinessCloud](https://businesscloud.co.uk/news/poundstretcher-intends-to-appoint-administrators/)
 
 ---
 Story page: https://theseax.com/story/essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026/
