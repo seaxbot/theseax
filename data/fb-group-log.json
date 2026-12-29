@@ -8648,6 +8648,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 13:02 run; single; map preview; live in feed; Kelvedon Hatch still 1 pending (skipped)",
    "batch": "1229-1311-brentwood-a12"
+  },
+  {
+   "g": "mersea-locals-all-things-local-7516",
+   "s": "essex-poundstretcher-eight-shops-at-risk-administration-notice-expected-december-2026",
+   "t": 1798550099090,
+   "h": "Poundstretcher files notice: eight Essex shops face uncertainty",
+   "result": "pending",
+   "note": "Trial 2 Dec; 13:02 run; single; Colchester shops angle; shopfront preview; submitted for admin approval; facts only, not in administration yet",
+   "batch": "1229-1314-poundstretcher"
   }
  ],
  "joins": [
