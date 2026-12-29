@@ -8762,8 +8762,8 @@
    "s": "thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026",
    "t": 1798553530000,
    "h": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
-   "result": "pending",
-   "note": "Trial 2 Dec; 14:02 run; single; analysis attributed, no home named; submitted for approval",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; single; analysis attributed, no home named; submitted for approval; approved, seen 14:27",
    "batch": "1229-1412-carehomes"
   },
   {
@@ -8819,6 +8819,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 14:02 run; single; child-safety angle (police: drivers over the limit with children in the car); live",
    "batch": "1229-1426-drinkdrive"
+  },
+  {
+   "g": "essex-parents",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798554560000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "pending",
+   "note": "Trial 2 Dec; 14:02 run; single; parents angle (children in the car, plan the lift home); submitted for approval",
+   "batch": "1229-1429-drinkdrive"
   }
  ],
  "joins": [
