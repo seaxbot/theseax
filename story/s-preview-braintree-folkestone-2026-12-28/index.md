@@ -2,7 +2,7 @@
 
 **The Iron open up a five-point gap on the Kent side directly below them in the National League South.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Monday 28 December 2026, 23:14. Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Monday 28 December 2026, 17:16 (UK time). Updated: Tuesday 29 December 2026, 07:20. Section: Sport. Topic: Football.
 
 ## Key points
 
@@ -14,17 +14,17 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 Braintree Town followed their Boxing Day win at Chelmsford City with another three points on Monday 28 December, this time at home at Cressing Road.
 
-Louie Johnson gave them an early lead. Folkestone's own match report says he scored after six or seven minutes.
+Louie Johnson gave them the lead after about seven minutes. A long kick from goalkeeper Sam Howes was misjudged in midfield, and Johnson rounded Ted Collins to roll the ball into an empty net.
 
 Goalkeeper Sam Howes kept them in front with a save from Dubem Eze's penalty in the first half.
 
-Afi Adebayo doubled the lead after 70 minutes. His shot took a deflection on its way in.
+Afi Adebayo doubled the lead after 70 minutes. Alfie Matthews set him up, and the shot took a big deflection off Ben Mason on its way in.
 
 Nathan Jeche pulled one back for Folkestone after 81 minutes, his first goal for the club. It came from a long throw, and Braintree held on.
 
 Tom Austin has been in temporary charge since manager Steve Pitt left on 14 December. He has now won two league games in a row.
 
-Alfie Matthews captained the side. He took over after [Elliot Thorpe followed Pitt to Maidenhead United](https://theseax.com/story/braintree-town-captain-elliot-thorpe-joins-maidenhead-united-steve-pitt/).
+Matthews captained the side. He took over after [Elliot Thorpe followed Pitt to Maidenhead United](https://theseax.com/story/braintree-town-captain-elliot-thorpe-joins-maidenhead-united-steve-pitt/).
 
 Braintree have a much harder test next. They host leaders Ebbsfleet United at 3pm on Saturday 2 January.
 

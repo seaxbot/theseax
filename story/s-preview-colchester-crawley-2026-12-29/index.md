@@ -2,7 +2,7 @@
 
 **Colchester are only two points above League Two's drop zone before Tuesday night's home game against a struggling Crawley side.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Monday 28 December 2026, 18:10 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Monday 28 December 2026, 18:10 (UK time). Updated: Tuesday 29 December 2026, 07:20. Section: Sport. Topic: Football.
 
 ## Key points
 
@@ -24,7 +24,9 @@ Crawley drew 2-2 at home to Gillingham in their last game, according to The Stat
 
 ## Team news
 
-Neither club had put injury news in writing by Monday evening, as far as we could find. Milton Oni and Sean Raggett were both taken off after 57 minutes at Barnet.
+Colchester said on 18 December that Teddy Bishop and Jay Williams would be out for a spell with injuries. Milton Oni and Sean Raggett were both taken off after 57 minutes at Barnet.
+
+Crawley had not put any injury news in writing, as far as we could find.
 
 Former Colchester striker Ray Crawford told the Yellow Advertiser the games against Crawley and Rotherham were "must-wins".
 
@@ -37,6 +39,8 @@ Going to the game? Send your photos, with your name, to news@theseax.com.
 ## Sources
 
 - [Yellow Advertiser](https://www.yellowad.co.uk/ray-crawford-previews-colchester-uniteds-festive-fixtures/)
+- [Colchester United: match preview](https://www.cu-fc.com/news/2026/december/28/u-s-clash-with-crawley-next/)
+- [Colchester United: Bishop and Williams injury news](https://www.cu-fc.com/news/2026/december/18/bad-news-for-u-s-duo/)
 - [The Stats Zone: Colchester v Crawley preview](https://www.thestatszone.com/colchester-vs-crawley-preview-team-news-prediction-256512)
 - [Crawley Town: Kevin Blackwell appointed](https://www.crawleytownfc.com/news/2026/november/19/kevin-blackwell-appointed-as-manager-until-the-end-of-the-season)
 - [Sky Sports: League Two table](https://www.skysports.com/league-2-table)
