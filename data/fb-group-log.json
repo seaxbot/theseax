@@ -8414,6 +8414,15 @@
    "result": "live",
    "note": "Trial 2 Dec; 10:02 run; single; police page re-checked 10:31 still closed; attributed to police",
    "batch": "1229-1033-a414"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "brightlingsea-house-fire-two-dogs-rescued-tumble-dryer-28-december-2026",
+   "t": 1798542372230,
+   "h": "Paws for relief: Brightlingsea dogs revived after house fire",
+   "result": "pending",
+   "note": "Trial 2 Dec; 11:02 run; single; wording D on Monday; submitted for admin approval",
+   "batch": "1229-1106-dogs"
   }
  ],
  "joins": [
