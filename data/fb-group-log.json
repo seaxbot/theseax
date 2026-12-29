@@ -9838,9 +9838,27 @@
    "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
    "t": 1798539949609,
    "h": "Westcliff stabbing: do you recognise this man?",
-   "result": "unconfirmed",
-   "note": "Trial 2 Dec; 10:02 run; police appeal wording only (identify, could help, 101 ref); no mention of charged man; CCTV picture",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording only (identify, could help, 101 ref); no mention of charged man; CCTV picture; seen in Published 10:29",
    "batch": "1229-1025-westcliff"
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
+   "t": 1798540115925,
+   "h": "Westcliff stabbing: do you recognise this man?",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording (recognise, could help, 101 ref); neighbouring Leigh and Rayleigh/Rochford",
+   "batch": "1229-1028-westcliff"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "westcliff-north-road-stabbing-cctv-appeal-20-december",
+   "t": 1798540115925,
+   "h": "Westcliff stabbing: do you recognise this man?",
+   "result": "live",
+   "note": "Trial 2 Dec; 10:02 run; police appeal wording (recognise, could help, 101 ref); neighbouring Leigh and Rayleigh/Rochford",
+   "batch": "1229-1028-westcliff"
   }
  ],
  "joins": [
