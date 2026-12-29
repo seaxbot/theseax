@@ -8663,8 +8663,8 @@
    "s": "thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026",
    "t": 1798550293608,
    "h": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
-   "result": "pending",
-   "note": "Trial 2 Dec; 13:02 run; crosspost from United Thurrock Forum (submitted for approval) + Real Stanford Le Hope (live); wording 2",
+   "result": "live",
+   "note": "Trial 2 Dec; 13:02 run; crosspost from United Thurrock Forum (submitted for approval) + Real Stanford Le Hope (live); wording 2; approved, seen live 14:08",
    "batch": "1229-1317-thurrock-care"
   },
   {
@@ -8738,6 +8738,24 @@
    "result": "live",
    "note": "Trial 2 Dec; 14:02 run; crosspost; Essex-wide; police figures only",
    "batch": "1229-1406-drinkdrive"
+  },
+  {
+   "g": "epping-community-group-uk-4300",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798553352000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; crosspost; Essex-wide practical; police figures only",
+   "batch": "1229-1409-drinkdrive"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798553352000,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "note": "Trial 2 Dec; 14:02 run; crosspost; Essex-wide practical; police figures only",
+   "batch": "1229-1409-drinkdrive"
   }
  ],
  "joins": [
