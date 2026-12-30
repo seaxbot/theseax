@@ -10026,9 +10026,45 @@
    "s": "thurrock-by-elections-cost-31697-new-councillors-quit-grays-july-2026",
    "h": "Thurrock by-elections cost £31,697 after two new councillors quit",
    "t": 1798625205059,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-1008-byelections",
    "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-thurrock), polling station picture, figures only, no names or parties, composer The Seax"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "maldon-osea-leisure-park-visitengland-gold-award-december-2026",
+   "h": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
+   "t": 1798625369468,
+   "result": "live",
+   "batch": "1230-1009-osea",
+   "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-maldon), award photo preview, composer The Seax"
+  },
+  {
+   "g": "burnham-on-crouch-community-uncensored",
+   "s": "maldon-osea-leisure-park-visitengland-gold-award-december-2026",
+   "h": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
+   "t": 1798625369468,
+   "result": "live",
+   "batch": "1230-1009-osea",
+   "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-maldon), award photo preview, composer The Seax"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "maldon-osea-leisure-park-visitengland-gold-award-december-2026",
+   "h": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
+   "t": 1798625369468,
+   "result": "unconfirmed",
+   "batch": "1230-1009-osea",
+   "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-maldon), award photo preview, composer The Seax"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "maldon-osea-leisure-park-visitengland-gold-award-december-2026",
+   "h": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
+   "t": 1798625369468,
+   "result": "unconfirmed",
+   "batch": "1230-1009-osea",
+   "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-maldon), award photo preview, composer The Seax"
   }
  ],
  "joins": [
