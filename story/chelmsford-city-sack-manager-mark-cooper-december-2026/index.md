@@ -1,28 +1,52 @@
-# Chelmsford City sack manager Mark Cooper after three straight defeats
+# Chelmsford City appoint Josh Wright hours after sacking Mark Cooper
 
-**He was in the job for eight months. The Clarets are tenth, two points outside the National League South play-off places.**
+**Wright leaves league leaders Ebbsfleet United to take over the tenth-placed Clarets. His assistant David Kerslake is joining too.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 30 December 2026, 12:31 (UK time). Section: News. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Chelmsford, Essex, England. Published: Wednesday 30 December 2026, 12:31 (UK time). Updated: Wednesday 30 December 2026, 20:34. Section: News. Topic: Football.
 
 ## Key points
 
-- The club has not given a reason
-- No replacement has been named yet
-- Next game: Dagenham & Redbridge away on Saturday
+- Wright and Kerslake take charge from Monday 4 January
+- Ricky Holmes leads the team at Dagenham & Redbridge on Saturday
+- Wright's first game is at home to Chesham United on 9 January
 
 ## The story
 
-Chelmsford City have sacked manager Mark Cooper, two days after a 3-0 defeat at Essex rivals Billericay Town.
+Chelmsford City have named Josh Wright as their new manager, just hours after sacking Mark Cooper.
 
-The club announced it on Wednesday 30 December. It said he had been "relieved of his duties".
+Wright, 37, has left Ebbsfleet United, who are top of the National League South. Chelmsford are tenth in the same division, 10 points behind them.
 
-It ends a run of three defeats in 10 days, with nine goals let in. Before that, the Clarets had lost only one of their 21 league games this season.
+His assistant, David Kerslake, is moving with him. Both clubs confirmed the news on Wednesday 30 December.
 
-## What did the club say?
+## When does he start?
 
-Chelmsford thanked Cooper for his hard work, and mentioned the "significant injury challenges" he dealt with earlier in the season. They wished him well for the future.
+Wright and Kerslake will meet the players on Thursday and take charge from Monday. Their first match is at home to Chesham United at 3pm on 9 January.
 
-The statement did not give a reason. It did not say who will pick the team next, and the club said it would not comment further for now.
+Player-coach Ricky Holmes will lead the team at Dagenham & Redbridge this Saturday, the club said. The two sides are level on points.
+
+## What have they said?
+
+Wright said he had weighed up several offers. "I can't wait to get started," he said.
+
+Chairman Spencer Gore said the club had "wasted absolutely no time" once it knew it could bring the pair in. "We want promotion, we want to become a Football League club," he said.
+
+Ebbsfleet said they were "extremely disappointed" to lose the pair after an approach from another club, but wished them well.
+
+## Who is Josh Wright?
+
+Wright took over at Ebbsfleet in December 2024. They have lost only two of their 24 league games this season, and lead the table despite having six points taken off them.
+
+He was a midfielder who played more than 500 league games, and his clubs included Southend United, Gillingham and Leyton Orient. He also had a spell as player-coach at Billericay Town.
+
+In 2023 he won this division as a player with Ebbsfleet, who finished on 103 points.
+
+He may be a familiar face away from football too. He is the younger brother of Mark Wright, who found fame on The Only Way Is Essex.
+
+## Why did Cooper go?
+
+Chelmsford announced earlier on Wednesday that Cooper had been "relieved of his duties", two days after a 3-0 defeat at Essex rivals Billericay Town. The club thanked him for his hard work, and mentioned the injuries he had to deal with. It did not give a reason.
+
+It ended a run of three defeats in 10 days, with nine goals let in. Before that, the Clarets had lost only one of their 21 league games this season.
 
 ## The three defeats
 
@@ -46,21 +70,18 @@ Chelmsford lost 1-0 at Wimborne Town in the last qualifying round of the FA Cup 
 
 They went out of the FA Trophy in November, beaten 6-5 on penalties at AFC Telford United after a 1-1 draw.
 
-## Who is Mark Cooper?
+## Cooper's time in charge
 
 Cooper, 58, was given the job on 20 April after Angelo Harrop left. John Still joined as head of football on the same day.
 
-Owner and chairman Spencer Gore called Cooper "a proven winner" at the time. Cooper said he wanted to win another promotion.
-
 He has also managed Swindon Town, Forest Green Rovers and Yeovil Town.
-
-## What is next?
-
-Chelmsford go to Dagenham & Redbridge at 3pm on Saturday 2 January. The two clubs are level on points. Chesham United visit a week later.
 
 ## Sources
 
-- [Chelmsford City FC](https://chelmsfordcityfc.com/news/club-statement-mark-cooper/)
+- [Chelmsford City FC](https://chelmsfordcityfc.com/news/chelmsford-city-appoint-josh-wright-as-manager/)
+- [Ebbsfleet United: management duo depart](https://ebbsfleetunited.co.uk/fleet-management-duo-depart/)
+- [Chelmsford City FC: Mark Cooper statement](https://chelmsfordcityfc.com/news/club-statement-mark-cooper/)
+- [Ebbsfleet United: Wright profile, 2022](https://ebbsfleetunited.co.uk/wright-of-passage-as-fleet-land-new-midfield-man)
 - [Football Web Pages: Chelmsford City results 2026-27](https://www.footballwebpages.co.uk/chelmsford-city/fixtures-results)
 - [Football Web Pages: National League South table](https://www.footballwebpages.co.uk/national-league-south/league-table)
 - [The National League: Cooper's appointment](https://www.thenationalleague.org.uk/news/2026/april/20/cooper-s-a-claret--chelmsford-name-new-manager-as-still-arrives/)
