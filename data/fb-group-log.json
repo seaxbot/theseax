@@ -9948,6 +9948,69 @@
    "result": "live",
    "note": "Groups desk 20:02 run; single; panel-finding wording, nobody identified; composer The Seax, police picture card; live at once",
    "batch": "1230-2021-z"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "t": 1798664760000,
+   "h": "Braintree households in bands A to D due £100 energy payment",
+   "result": "live",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "batch": "1230-2106-braintree100"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "t": 1798664760000,
+   "h": "Braintree households in bands A to D due £100 energy payment",
+   "result": "live",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "batch": "1230-2106-braintree100"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "t": 1798664760000,
+   "h": "Braintree households in bands A to D due £100 energy payment",
+   "result": "live",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "batch": "1230-2106-braintree100"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "t": 1798664760000,
+   "h": "Braintree households in bands A to D due £100 energy payment",
+   "result": "live",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "batch": "1230-2106-braintree100"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "t": 1798664760000,
+   "h": "Braintree households in bands A to D due £100 energy payment",
+   "result": "live",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "batch": "1230-2106-braintree100"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "t": 1798664760000,
+   "h": "Braintree households in bands A to D due £100 energy payment",
+   "result": "pending",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "batch": "1230-2106-braintree100"
+  },
+  {
+   "g": "halstead-things-going-on",
+   "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "t": 1798664760000,
+   "h": "Braintree households in bands A to D due £100 energy payment",
+   "result": "pending",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "batch": "1230-2106-braintree100"
   }
  ],
  "joins": [
