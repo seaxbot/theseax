@@ -9351,8 +9351,8 @@
    "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
    "t": 1798654603104,
    "h": "Essex County Council lines up £518m of street car charger deals",
-   "result": "pending",
-   "note": "Groups desk 18:02 run; crosspost batch (Epping Forest); composer The Seax, County Hall picture card",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (Epping Forest); composer The Seax, County Hall picture card; approved (notification seen 20:0x)",
    "batch": "1230-1816-ev-epping"
   },
   {
@@ -9531,8 +9531,8 @@
    "s": "essex-yellow-snow-warning-new-years-day-2027",
    "t": 1798655287204,
    "h": "Storm Eric: snow warning for west Essex on New Year's Day",
-   "result": "pending",
-   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground, most of county heavy rain); composer The Seax, story picture card",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground, most of county heavy rain); composer The Seax, story picture card; approved (notification seen 20:0x)",
    "batch": "1230-1828-snow-tiptree"
   },
   {
@@ -9840,6 +9840,15 @@
    "result": "live",
    "note": "Groups desk 19:02 run; single; panel-finding wording, nobody identified; composer The Seax, police picture card; live at once",
    "batch": "1230-1938-z"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "t": 1798661248534,
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "result": "pending",
+   "note": "Groups desk 20:02 run; single; panel-finding wording, nobody identified; composer The Seax, police picture card; submitted to admins for approval",
+   "batch": "1230-2008-z"
   }
  ],
  "joins": [
