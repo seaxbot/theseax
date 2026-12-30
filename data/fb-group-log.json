@@ -9849,6 +9849,24 @@
    "result": "pending",
    "note": "Groups desk 20:02 run; single; panel-finding wording, nobody identified; composer The Seax, police picture card; submitted to admins for approval",
    "batch": "1230-2008-z"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798661423961,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 20:02 run; crosspost batch; Basildon named in first lot, £518m over 15 years; composer The Seax, County Hall picture card",
+   "batch": "1230-2012-ev"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798661423961,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 20:02 run; crosspost batch; Basildon named in first lot, £518m over 15 years; composer The Seax, County Hall picture card",
+   "batch": "1230-2012-ev"
   }
  ],
  "joins": [
