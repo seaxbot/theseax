@@ -2,7 +2,7 @@
 
 **Graham Pink admitted 21 shop thefts and was jailed for 10 months. A court order bans him from every Co-op store in the county.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Wednesday 30 December 2026, 08:41 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Wednesday 30 December 2026, 08:41 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
