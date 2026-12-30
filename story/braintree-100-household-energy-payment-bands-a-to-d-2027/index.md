@@ -6,9 +6,8 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 ## Key points
 
-- £100 for eligible homes in council tax bands A to D
-- Direct debit payers should be paid automatically
-- Others get a letter on giving bank details from 5 January to 31 March
+- People with a council tax discount or exemption may still qualify
+- Extra help may be available for those facing hardship
 
 ## The story
 
@@ -25,6 +24,8 @@ The council says people may still qualify if they get a council tax discount or 
 Extra help may also be available for residents facing financial hardship, it added.
 
 Colchester City Council has already written to thousands of its own households about the same £100 payment, and warned people to watch out for scams.
+
+Had your letter or payment? Tell us how it went at news@theseax.com.
 
 ## Sources
 
