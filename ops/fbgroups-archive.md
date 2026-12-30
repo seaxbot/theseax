@@ -1812,3 +1812,14 @@ STILL PENDING 20:0x to 20:1x (live check, skipped): Essex Is United (2), Maldon 
 Groups today: 99 of 250 (247 posts).
 NEXT (21:02): dogs and farm shop pushes end tonight; re-check Brightlingsea, Frinton and Maldon Burnham Chelmsford approvals; drink-drive or dogs wherever a pending post clears (Essex Is United first).
 
+# GROUPS DESK NOTE (29 Dec 22:0x, 22:02 run, Tue): 2 POST CLICKS, 2 GROUP POSTS (BOTH LIVE), NO RATE LIMIT.
+NO LIMIT SEEN: 2 Post clicks (22:04 and about 22:06 UK, singles), composer "The Seax" both times. No block, freeze, restriction, security check or login screen. No joins, comments or reactions.
+AVELEY RAVEL ROAD CLOSURES (new 21:30, weight 6, map preview): Thurrock and Essex traffic watch (live). South Ockendon News still has the Seax unemployment post pending (review), so skipped.
+DRINK AND DRUG DRIVING 500 (lead): Chelmsford Community (UK) 3645 (live, approved within a minute; its 3rd today). Now 59 groups.
+CORYTON COLD STORE (new 21:30, weight 6, Planning): NOT POSTED, no eligible group. Corringham and Stanford-le-Hope together and Real Stanford-le-Hope are at 3 today; Stanford and Corringham families is family stories only; Crimewatch Stanford Corringham is crime only; the other Stanford and Corringham groups are hold or off; Essex politics group takes Politics, Council and Property tags only. It is today's news, so it lapses at midnight under the 22 Dec rule.
+APPROVALS LOGGED: HTG patient transport now live in Chelmsford Community (UK) 3645. Brightlingsea and surrounding still not approved. No declines or removals in notifications.
+DOGS, FARM SHOP, WITHAM: no new group (pushes end at midnight).
+STILL PENDING 22:0x (live check, skipped): Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, Your Southend, Braintree Essex Community, Wickford Chit Chat, Spotted in Colchester, Southend crime watch (2), Everything Epping Forest (2), Uttlesford Area Crime Alert, CrimeWatch Essex (2), Westcliff (review), Chelmsford Gossip (3), South Ockendon News (review).
+Groups today: 100 of 250 (249 posts).
+NEXT (23:02): last run of the day; drink-drive wherever a pending post clears (Essex Is United first). From Wed 30 Dec: Chelmsford Community (UK) 3332 business day (drink-drive New Year's Eve warning); NO honours material from any desk (see the note at the top).
+
