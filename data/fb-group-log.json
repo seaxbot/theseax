@@ -9155,7 +9155,7 @@
    "h": "Storm Eric: snow warning for west Essex on New Year's Day",
    "result": "live",
    "batch": "1230-1607-snow-west",
-   "note": "16:02 run 30 Dec; crosspost batch started in Radwinter, 4 added groups; west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground); ?ref=fbg-x-west-essex; snowy church card; crosspost notice seen"
+   "note": "16:02 run 30 Dec; crosspost batch started in Radwinter, 4 added groups; west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground); ?ref=fbg-x-west-essex; snowy church card; crosspost notice seen; my_pending_content empty at 16:3x"
   },
   {
    "g": "loughton-life",
@@ -9164,7 +9164,7 @@
    "h": "Storm Eric: snow warning for west Essex on New Year's Day",
    "result": "live",
    "batch": "1230-1607-snow-west",
-   "note": "16:02 run 30 Dec; crosspost batch started in Radwinter, 4 added groups; west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground); ?ref=fbg-x-west-essex; snowy church card; crosspost notice seen"
+   "note": "16:02 run 30 Dec; crosspost batch started in Radwinter, 4 added groups; west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground); ?ref=fbg-x-west-essex; snowy church card; crosspost notice seen; my_pending_content empty at 16:3x"
   },
   {
    "g": "loughton-mums-dads-everyone",
@@ -9173,7 +9173,7 @@
    "h": "Storm Eric: snow warning for west Essex on New Year's Day",
    "result": "live",
    "batch": "1230-1607-snow-west",
-   "note": "16:02 run 30 Dec; crosspost batch started in Radwinter, 4 added groups; west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground); ?ref=fbg-x-west-essex; snowy church card; crosspost notice seen"
+   "note": "16:02 run 30 Dec; crosspost batch started in Radwinter, 4 added groups; west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground); ?ref=fbg-x-west-essex; snowy church card; crosspost notice seen; my_pending_content empty at 16:3x"
   },
   {
    "g": "crimewatch-colchester-surrounding-areas",
@@ -9191,16 +9191,16 @@
    "h": "Essex Police sergeant demoted after misconduct hearing",
    "result": "live",
    "batch": "1230-1610-z",
-   "note": "16:02 run 30 Dec; crosspost batch started in Crimewatch Colchester & Surrounding Areas, 2 added groups; panel-finding wording only, no identification; ?ref=fbg-x-essex; police lights card; crosspost notice seen"
+   "note": "16:02 run 30 Dec; crosspost batch started in Crimewatch Colchester & Surrounding Areas, 2 added groups; panel-finding wording only, no identification; ?ref=fbg-x-essex; police lights card; crosspost notice seen; my_pending_content empty at 16:3x"
   },
   {
    "g": "united-thurrock-forum",
    "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
    "t": 1798647003290,
    "h": "Essex Police sergeant demoted after misconduct hearing",
-   "result": "live",
+   "result": "pending",
    "batch": "1230-1610-z",
-   "note": "16:02 run 30 Dec; crosspost batch started in Crimewatch Colchester & Surrounding Areas, 2 added groups; panel-finding wording only, no identification; ?ref=fbg-x-essex; police lights card; crosspost notice seen"
+   "note": "16:02 run 30 Dec; crosspost batch started in Crimewatch Colchester & Surrounding Areas, 2 added groups; panel-finding wording only, no identification; ?ref=fbg-x-essex; police lights card; crosspost notice seen but my_pending_content at 16:3x shows it Pending admin approval"
   },
   {
    "g": "spotted-in-colchester-7014",
@@ -9227,7 +9227,7 @@
    "h": "Storm Eric: snow warning for west Essex on New Year's Day",
    "result": "live",
    "batch": "1230-1616-snow-harlow-epping",
-   "note": "16:02 run 30 Dec; crosspost batch started in Spotted in Harlow 1919 (by group id, not the 19.7k off group), 3 added groups; west Essex wording; ?ref=fbg-x-harlow-epping; snowy church card; crosspost notice seen"
+   "note": "16:02 run 30 Dec; crosspost batch started in Spotted in Harlow 1919 (by group id, not the 19.7k off group), 3 added groups; west Essex wording; ?ref=fbg-x-harlow-epping; snowy church card; crosspost notice seen; my_pending_content empty at 16:3x"
   },
   {
    "g": "local-support-north-weald-epping",
@@ -9236,7 +9236,7 @@
    "h": "Storm Eric: snow warning for west Essex on New Year's Day",
    "result": "live",
    "batch": "1230-1616-snow-harlow-epping",
-   "note": "16:02 run 30 Dec; crosspost batch started in Spotted in Harlow 1919 (by group id, not the 19.7k off group), 3 added groups; west Essex wording; ?ref=fbg-x-harlow-epping; snowy church card; crosspost notice seen"
+   "note": "16:02 run 30 Dec; crosspost batch started in Spotted in Harlow 1919 (by group id, not the 19.7k off group), 3 added groups; west Essex wording; ?ref=fbg-x-harlow-epping; snowy church card; crosspost notice seen; my_pending_content empty at 16:3x"
   },
   {
    "g": "epping-newbies",
@@ -9245,7 +9245,7 @@
    "h": "Storm Eric: snow warning for west Essex on New Year's Day",
    "result": "live",
    "batch": "1230-1616-snow-harlow-epping",
-   "note": "16:02 run 30 Dec; crosspost batch started in Spotted in Harlow 1919 (by group id, not the 19.7k off group), 3 added groups; west Essex wording; ?ref=fbg-x-harlow-epping; snowy church card; crosspost notice seen"
+   "note": "16:02 run 30 Dec; crosspost batch started in Spotted in Harlow 1919 (by group id, not the 19.7k off group), 3 added groups; west Essex wording; ?ref=fbg-x-harlow-epping; snowy church card; crosspost notice seen; my_pending_content empty at 16:3x"
   },
   {
    "g": "peoples-of-basildon-3155",
