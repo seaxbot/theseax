@@ -9819,7 +9819,7 @@
    "s": "maldon-osea-leisure-park-visitengland-gold-award-december-2026",
    "h": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
    "t": 1798621818000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0910-osea",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 5 from Maldon Juicy Gossip Group (?ref=fbg-x-maldon), story's own award picture, composer The Seax"
   },
@@ -9828,7 +9828,7 @@
    "s": "maldon-osea-leisure-park-visitengland-gold-award-december-2026",
    "h": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
    "t": 1798621818000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0910-osea",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 5 from Maldon Juicy Gossip Group (?ref=fbg-x-maldon), story's own award picture, composer The Seax"
   },
@@ -9837,7 +9837,7 @@
    "s": "maldon-osea-leisure-park-visitengland-gold-award-december-2026",
    "h": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
    "t": 1798621818000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0910-osea",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 5 from Maldon Juicy Gossip Group (?ref=fbg-x-maldon), story's own award picture, composer The Seax"
   },
@@ -9846,9 +9846,27 @@
    "s": "maldon-osea-leisure-park-visitengland-gold-award-december-2026",
    "h": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
    "t": 1798621818000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0910-osea",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 5 from Maldon Juicy Gossip Group (?ref=fbg-x-maldon), story's own award picture, composer The Seax"
+  },
+  {
+   "g": "essex-politics-planning-and-news",
+   "s": "thurrock-by-elections-cost-31697-new-councillors-quit-grays-july-2026",
+   "h": "Thurrock by-elections cost £31,697 after two new councillors quit",
+   "t": 1798621908000,
+   "result": "live",
+   "batch": "1230-0911-byelections",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost from Essex politics, planning and local democracy news (?ref=fbg-x-thurrock), story's own polling station picture, figures only, no party comment, composer The Seax"
+  },
+  {
+   "g": "flowers-estate-ockendon",
+   "s": "thurrock-by-elections-cost-31697-new-councillors-quit-grays-july-2026",
+   "h": "Thurrock by-elections cost £31,697 after two new councillors quit",
+   "t": 1798621908000,
+   "result": "unconfirmed",
+   "batch": "1230-0911-byelections",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost from Essex politics, planning and local democracy news (?ref=fbg-x-thurrock), story's own polling station picture, figures only, no party comment, composer The Seax"
   }
  ],
  "joins": [
