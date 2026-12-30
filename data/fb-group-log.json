@@ -9624,6 +9624,51 @@
    "result": "live",
    "note": "Groups desk 18:02 run; crosspost batch, panel-finding wording, nobody identified; composer The Seax, police light picture card",
    "batch": "1230-1835-z-tendring"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655801771,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording with Met Office 10% to 25% disruption chance; composer The Seax, story picture card",
+   "batch": "1230-1838-snow-mid"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655801771,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording with Met Office 10% to 25% disruption chance; composer The Seax, story picture card",
+   "batch": "1230-1838-snow-mid"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655801771,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording with Met Office 10% to 25% disruption chance; composer The Seax, story picture card",
+   "batch": "1230-1838-snow-mid"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655801771,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording with Met Office 10% to 25% disruption chance; composer The Seax, story picture card",
+   "batch": "1230-1838-snow-mid"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655801771,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording with Met Office 10% to 25% disruption chance; composer The Seax, story picture card",
+   "batch": "1230-1838-snow-mid"
   }
  ],
  "joins": [
