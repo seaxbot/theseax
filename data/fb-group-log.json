@@ -8904,6 +8904,15 @@
    "result": "live",
    "batch": "1230-1427-snow-h",
    "note": "14:02 run 30 Dec; single, Wickford wording; seen in my_posted_content; ?ref=fbg-wickford-local; snowy church card"
+  },
+  {
+   "g": "halstead-things-going-on",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798641040398,
+   "h": "Essex snow warning issued for New Year's Day morning",
+   "result": "pending",
+   "batch": "1230-1430-snow-i",
+   "note": "14:02 run 30 Dec; single, early start wording; my_pending_content shows 1 post (admin approval); ?ref=fbg-halstead-things-going-on; snowy church card"
   }
  ],
  "joins": [
