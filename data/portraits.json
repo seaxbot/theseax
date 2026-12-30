@@ -1,7 +1,44 @@
 [
- {"ids": ["essex-year-in-review-2026-biggest-stories"], "match": "(?!x)x", "name": "Essex in 2026: the stories that made the year, from The Seax", "label": "Picture", "wide": "/img/people/essex-year-in-review-2026-biggest-stories-wide.jpg", "og": "/img/people/essex-year-in-review-2026-biggest-stories-og.jpg", "noCaption": true, "addedBy": "owner 30 Dec 2026: year in review picture, drawn by The Seax"},
-{"ids": ["big-essex-quiz-50-questions-new-years-eve-party"], "match": "(?!x)x", "name": "The Big Essex Quiz: 10 rounds, 50 questions, with fireworks, balloons and an Essex skyline", "label": "Picture", "wide": "/img/people/big-essex-quiz-50-questions-new-years-eve-party-wide.jpg", "og": "/img/people/big-essex-quiz-50-questions-new-years-eve-party-og.jpg", "noCaption": true, "addedBy": "owner 30 Dec 2026: quiz picture, drawn by The Seax"},
-{
+ {
+  "ids": [
+   "southend-south-essex-college-students-help-injured-woman-high-street-street-rangers"
+  ],
+  "name": "Picture supplied by South Essex Colleges Group",
+  "label": "Picture",
+  "wide": "/img/people/southend-south-essex-college-students-help-injured-woman-high-street-street-rangers-wide.jpg",
+  "og": "/img/people/southend-south-essex-college-students-help-injured-woman-high-street-street-rangers-og.jpg",
+  "creator": "South Essex Colleges Group",
+  "provider": "South Essex Colleges Group",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.southessex.ac.uk/news-events/news/young-heroes-step-up-south-essex-colleges-group-students-praised-for-helping-elderly-woman-in-distress",
+  "addedBy": "photo desk 30 Dec 2026 (owner's rule: official bodies' own pictures, credited)"
+ },
+ {
+  "ids": [
+   "essex-year-in-review-2026-biggest-stories"
+  ],
+  "match": "(?!x)x",
+  "name": "Essex in 2026: the stories that made the year, from The Seax",
+  "label": "Picture",
+  "wide": "/img/people/essex-year-in-review-2026-biggest-stories-wide.jpg",
+  "og": "/img/people/essex-year-in-review-2026-biggest-stories-og.jpg",
+  "noCaption": true,
+  "addedBy": "owner 30 Dec 2026: year in review picture, drawn by The Seax"
+ },
+ {
+  "ids": [
+   "big-essex-quiz-50-questions-new-years-eve-party"
+  ],
+  "match": "(?!x)x",
+  "name": "The Big Essex Quiz: 10 rounds, 50 questions, with fireworks, balloons and an Essex skyline",
+  "label": "Picture",
+  "wide": "/img/people/big-essex-quiz-50-questions-new-years-eve-party-wide.jpg",
+  "og": "/img/people/big-essex-quiz-50-questions-new-years-eve-party-og.jpg",
+  "noCaption": true,
+  "addedBy": "owner 30 Dec 2026: quiz picture, drawn by The Seax"
+ },
+ {
   "ids": [
    "essex-youth-work-in-hospital-project-mental-health-award-december-2026"
   ],
