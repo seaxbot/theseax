@@ -41,7 +41,6 @@ We will update this story when police give more details or the road reopens.
 ## Sources
 
 - [Essex Police](https://www.essex.police.uk/news/essex/news/news/2026/december/colchester-investigation-into-fatal-collision/)
-- [Crimestoppers](https://crimestoppers-uk.org/)
 
 ---
 Story page: https://theseax.com/story/colchester-st-andrews-avenue-closed-fatal-collision-pedestrian-30-december-2026/
