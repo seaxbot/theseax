@@ -1452,6 +1452,10 @@
   "none": "no road named",
   "sig": "[[], \"Corringham\", null]"
  },
+ "coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Thurrock\", null]"
+ },
  "crays-hill-ramsden-bellhouse-post-offices-gita-kishori-raval-30-years": {
   "none": "no town to search near",
   "sig": "[[\"Crays Hill\"], null, null]"
@@ -2797,6 +2801,17 @@
  "maldon-missing-boy-13-james-pennock-police-appeal": {
   "none": "no road named",
   "sig": "[[], \"Maldon\", null]"
+ },
+ "maldon-osea-leisure-park-visitengland-gold-award-december-2026": {
+  "after": 1,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-30T08:11:29Z",
+  "road": "Goldhanger Road",
+  "sig": "[[\"Goldhanger Road\"], \"Maldon\", null]",
+  "src": "/img/maps/maldon-osea-leisure-park-visitengland-gold-award-december-2026.svg",
+  "town": "Maldon",
+  "w": 1200
  },
  "maldon-promenade-park-free-outdoor-gym-opens-december-2026": {
   "none": "no road named",
