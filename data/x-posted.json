@@ -4879,6 +4879,14 @@
    "at": "2026-12-30T21:10:44Z",
    "update": true,
    "buffer": "6b3573542d966fc1e3d44e19"
+  },
+  {
+   "id": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "kind": "story",
+   "headline": "Braintree households in bands A to D due £100 energy payment",
+   "at": "2026-12-30T21:37:22Z",
+   "update": false,
+   "buffer": "6b357992897ea29066ba76b8"
   }
  ]
 }
