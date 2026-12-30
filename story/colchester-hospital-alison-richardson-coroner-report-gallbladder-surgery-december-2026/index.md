@@ -36,7 +36,7 @@ The death had not been raised at the trust's usual meetings where doctors review
 
 ## What the hospital trust says
 
-East Suffolk and North Essex NHS Foundation Trust, which runs Colchester and Ipswich hospitals, offered its "sincerest condolences" to the family. Its chief executive replied to the coroner on 30 November.
+East Suffolk and North Essex NHS Foundation Trust, which runs Colchester and Ipswich hospitals, offered its "sincerest condolences" to the family. Its chief executive [replied to the coroner](https://www.judiciary.uk/wp-content/uploads/2026/12/2026-0520-Response-from-East-Suffolk-and-North-Essex-NHS-Foundation-Trust-ESNEFT.pdf) on 30 November.
 
 The trust says dietitians discussed the case in July 2026 and surgeons reviewed it on 15 October. Lessons included raising concerns quickly and making sure nutrition plans are followed.
 
@@ -48,9 +48,9 @@ Patients and families will also be able to ask for a review by a different team 
 
 ## What the Government and NHS England say
 
-The health minister responsible for hospital care said it was "unacceptable" for patients to be put at risk by long waits for urgent care. The Government wants 92% of patients to start treatment within 18 weeks of referral by March 2029.
+The health minister responsible for hospital care [said it was](https://www.judiciary.uk/wp-content/uploads/2026/12/2026-0520-Response-from-Department-of-Health-and-social-care.pdf) "unacceptable" for patients to be put at risk by long waits for urgent care. The Government wants 92% of patients to start treatment within 18 weeks of referral by March 2029.
 
-NHS England offered its condolences. It said waiting lists and waiting times for planned gallbladder surgery had grown since the pandemic. It added that hospital trusts are responsible for providing the operations, and local health boards for arranging them.
+NHS England [offered its condolences](https://www.judiciary.uk/wp-content/uploads/2026/12/2026-0520-Response-from-NHS-England.pdf). It said waiting lists and waiting times for planned gallbladder surgery had grown since the pandemic. It added that hospital trusts are responsible for providing the operations, and local health boards for arranging them.
 
 ## What is not known
 
@@ -59,9 +59,6 @@ None of the three replies says how long patients in Colchester now wait for gall
 ## Sources
 
 - [Courts and Tribunals Judiciary](https://www.judiciary.uk/prevention-of-future-death-reports/alison-richardson-prevention-of-future-deaths-report/)
-- [Hospital trust's reply to the coroner](https://www.judiciary.uk/wp-content/uploads/2026/12/2026-0520-Response-from-East-Suffolk-and-North-Essex-NHS-Foundation-Trust-ESNEFT.pdf)
-- [Department of Health and Social Care's reply](https://www.judiciary.uk/wp-content/uploads/2026/12/2026-0520-Response-from-Department-of-Health-and-social-care.pdf)
-- [NHS England's reply](https://www.judiciary.uk/wp-content/uploads/2026/12/2026-0520-Response-from-NHS-England.pdf)
 
 ---
 Story page: https://theseax.com/story/colchester-hospital-alison-richardson-coroner-report-gallbladder-surgery-december-2026/
