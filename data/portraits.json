@@ -1,6 +1,18 @@
 [
  {
   "ids": [
+   "essex-yellow-snow-warning-new-years-day-2027"
+  ],
+  "match": "(?!x)x",
+  "name": "Snow falling on a church roof and tower",
+  "label": "Library image",
+  "plainCaption": "Library picture: snow on a church roof",
+  "wide": "/img/people/essex-yellow-snow-warning-new-years-day-2027-wide.jpg",
+  "og": "/img/people/essex-yellow-snow-warning-new-years-day-2027-og.jpg",
+  "addedBy": "owner 30 Dec 2026 13:57 (own picture, for the snow story)"
+ },
+ {
+  "ids": [
    "braintree-witham-free-weekend-parking-extended-january-2027"
   ],
   "name": "George Yard car park in Braintree, one of the car parks with free weekend parking in January",
