@@ -7439,9 +7439,9 @@
    "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
    "t": 1798561157000,
    "h": "Essex drink and drug driving arrests pass 500 in December",
-   "result": "pending",
+   "result": "live",
    "batch": "1229-1619-drinkdrive",
-   "note": "Trial 2 Dec, 16:02 run"
+   "note": "Trial 2 Dec, 16:02 run; approved (notification seen 30 Dec 12:0x run)"
   },
   {
    "g": "our-essex-8000",
@@ -8019,9 +8019,9 @@
    "s": "colchester-st-andrews-avenue-closed-fatal-collision-pedestrian-30-december-2026",
    "h": "Colchester: woman dies after being hit by car on St Andrew's Avenue",
    "t": 1798618434408,
-   "result": "pending",
+   "result": "live",
    "batch": "1230-0813-standrews",
-   "note": "Trial 2 Dec; 30 Dec 08:02 run, crosspost batch of 3 (?ref=fbg-x-colchester), Essex Police picture, police wording only, composer The Seax, held for admin approval"
+   "note": "Trial 2 Dec; 30 Dec 08:02 run, crosspost batch of 3 (?ref=fbg-x-colchester), Essex Police picture, police wording only, composer The Seax, held for admin approval; approved (notification seen 30 Dec 12:0x run)"
   },
   {
    "g": "greenstead-community-news-and-views-3310",
@@ -8589,6 +8589,15 @@
    "result": "live",
    "batch": "1230-1126-officerz-d",
    "note": "11:02 run 30 Dec; single (group name not identifiable in Add groups list); new hook (panel: intimidating, deliberate and targeted), officer not named; police picture in preview; ?ref=fbg-x-essex; composer The Seax; fbcheck OK; legal check x3; live at once"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "t": 1798632334781,
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "result": "live",
+   "batch": "1230-1206-oz-a",
+   "note": "12:02 run 30 Dec; single, panel findings only, officer anonymous; ?ref=fbg-beaulieu-springfield-community-1517; police picture card"
   }
  ],
  "joins": [
