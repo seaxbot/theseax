@@ -8910,9 +8910,9 @@
    "s": "essex-yellow-snow-warning-new-years-day-2027",
    "t": 1798641040398,
    "h": "Essex snow warning issued for New Year's Day morning",
-   "result": "pending",
+   "result": "live",
    "batch": "1230-1430-snow-i",
-   "note": "14:02 run 30 Dec; single, early start wording; my_pending_content shows 1 post (admin approval); ?ref=fbg-halstead-things-going-on; snowy church card"
+   "note": "14:02 run 30 Dec; single, early start wording; my_pending_content shows 1 post (admin approval); ?ref=fbg-halstead-things-going-on; snowy church card; admin approved (notification seen 17:0x)"
   },
   {
    "g": "spotted-in-holland-on-sea-8313",
@@ -9255,6 +9255,42 @@
    "result": "live",
    "batch": "1230-1619-tjwebb",
    "note": "16:02 run 30 Dec; single; police facts only (name, age, Wickford area, description, 101/999); EPBasildon checked 16:1x, no found update; ?ref=fbg-peoples-of-basildon-3155; police photo card"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798650420000,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "batch": "1230-1707-snow-county",
+   "note": "17:02 run 30 Dec; crosspost batch started in Essex UK Community, 3 added groups; west Essex wording; ?ref=fbg-x-essex; snowy church card; my_posted_content checked 17:08"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798650420000,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "batch": "1230-1707-snow-county",
+   "note": "17:02 run 30 Dec; crosspost batch started in Essex UK Community, 3 added groups; west Essex wording; ?ref=fbg-x-essex; snowy church card; my_posted_content checked 17:08"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798650420000,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "batch": "1230-1707-snow-county",
+   "note": "17:02 run 30 Dec; crosspost batch started in Essex UK Community, 3 added groups; west Essex wording; ?ref=fbg-x-essex; snowy church card; my_posted_content checked 17:08"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798650420000,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "unconfirmed",
+   "batch": "1230-1707-snow-county",
+   "note": "17:02 run 30 Dec; crosspost batch started in Essex UK Community, 3 added groups; west Essex wording; ?ref=fbg-x-essex; snowy church card; my_posted_content checked 17:08"
   }
  ],
  "joins": [
