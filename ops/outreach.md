@@ -46,14 +46,12 @@ ALREADY SENDING us releases or newsletters without a reply (not chased): Basildo
 Tendring, Epping Forest, Thurrock and Brentwood councils, Essex County Fire and Rescue, PFCC, Essex Cricket,
 Farleigh Hospice, Havens Hospices, Stansted Airport, NHS Essex ICB, Affinity Water, First Bus, MCA, most Essex MPs.
 
-SOUTHEND-ON-SEA CITY COUNCIL: NOT ON THE MEDIA LIST (found 23 Dec 2026, owner: "Work out why Southend city council not
-sending me stuff? Email them And chase"). It was wrongly listed above as already sending. What we get is the PUBLIC
-newsletter from news@updates.southend.gov.uk (signed up 12 Nov): a round-up on Fridays, a planning list on Saturdays
-and a monthly "Our Southend", so releases reach us up to a week late. Our 4 Dec request to media@southend.gov.uk got
-only the automatic reply. CHASER SENT 23 Dec 15:02 as a reply in that thread (1a241bf7c7d26d18). The inbox desk
-watches for an answer; the editor session checks on Wed 30 Dec and sends ONE more chaser then if there is still
-nothing (the owner asked for the chase). Until they add us, the newsroom reads https://www.southend.gov.uk/news once a
-day (owner rule, ops/newsroom.md).
+SOUTHEND-ON-SEA CITY COUNCIL: CONFIRMED, WILL ADD US IN THE NEW YEAR (checked 30 Dec 2026). The media team replied at
+16:48 on 23 Dec in thread 1a241bf7c7d26d18: it is updating its media contact list in the new year and will make sure The
+Seax is on it. DO NOT CHASE AGAIN; no chaser was sent on 30 Dec. No direct release had arrived by 10:00 on 30 Dec. The
+emails from news@updates.southend.gov.uk are the PUBLIC newsletter and planning list, not press releases. When the first
+direct release arrives, the inbox desk notes it here. If none has arrived by Mon 18 Jan 2027, tell the owner and leave
+the next step to him. Until then the newsroom still reads https://www.southend.gov.uk/news once a day (owner rule).
 
 FOLLOW-UP SENT 22 Dec (31, each as a reply in the original thread): University of Essex (comms@, with the Clacton
 sunfish story), Anglia Ruskin, c2c, Greater Anglia, Network Rail Anglia, East of England Ambulance, Princess Alexandra
