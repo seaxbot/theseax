@@ -9588,6 +9588,24 @@
    "result": "live",
    "note": "Groups desk 18:02 run; crosspost batch, west Essex wording; composer The Seax, story picture card",
    "batch": "1230-1831-snow-mersea"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655562890,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, warning-for-the-west wording; composer The Seax, story picture card",
+   "batch": "1230-1834-snow-tendring"
+  },
+  {
+   "g": "spotted-in-clacton-on-sea-1911",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655562890,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, warning-for-the-west wording; composer The Seax, story picture card",
+   "batch": "1230-1834-snow-tendring"
   }
  ],
  "joins": [
