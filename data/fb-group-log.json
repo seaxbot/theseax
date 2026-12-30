@@ -9557,8 +9557,16 @@
    "s": "colchester-hospital-alison-richardson-coroner-report-gallbladder-surgery-december-2026",
    "t": 1798610984858,
    "h": "Colchester Hospital patient's fatal illness was avoidable, coroner finds",
-   "result": "unconfirmed",
-   "note": "Trial 2 Dec; 30 Dec 06:02 run, batch 1230-0609-coroner crosspost; not in posted or pending at 06:11, recheck"
+   "result": "live",
+   "note": "Trial 2 Dec; 30 Dec 06:02 run, batch 1230-0609-coroner crosspost; not in posted or pending at 06:11, recheck; admin approved (notification 06:12)"
+  },
+  {
+   "g": "chelmsford-community-uk-3332",
+   "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
+   "t": 1798611148951,
+   "h": "Essex drink and drug driving arrests pass 500 in December",
+   "result": "live",
+   "note": "Trial 2 Dec; 30 Dec 06:02 run single, Wednesday business day (planned by 23:02 note), police breath-test picture, composer The Seax"
   }
  ],
  "joins": [
