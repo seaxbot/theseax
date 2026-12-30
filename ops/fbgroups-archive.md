@@ -1912,3 +1912,15 @@ LOG FIXES: Tiptree Community Group and Mersea Locals cold-alert posts approved (
 NOTIFICATIONS: comments only otherwise; no declines or removals.
 Groups today: 82 of 250 (112 posts).
 NEXT (14:02): Mark Cooper to any of the pending-blocked groups above that has cleared (live check first); then collision and coroner to Spotted in Colchester and any other Colchester group whose pending post clears (check the Essex Police page first; if the road has reopened, say "was closed").
+
+# GROUPS DESK NOTE (30 Dec 14:4x, 14:02 run, Wed): 15 POST CLICKS, 15 GROUP POSTS (14 LIVE, 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 15 single Post clicks 14:05 to 14:48 UK, 3 minutes or more apart, composer "The Seax" every time, snowy church picture card on every post. No block, freeze, restriction, security check or login screen. No joins, comments or reactions. No honours material touched.
+CHELMSFORD CITY / MARK COOPER OWNER PUSH: still 14 groups, no new post. Live check 14:0x: every group left on its list still has a Seax post pending: Chelmsford Gossip (3), Chelmsford Community Group Essex (4, participant review), Chelmsford and Maldon Community (3), Braintree Essex Community (1), What's on in Braintree (2), Billericay discussion (1), Essex Is United (2), Essex breaking news (1, review), Maldon Burnham Chelmsford (1). No Chelmsford City or non-league football group is in data/fb-groups.json.
+ESSEX SNOW WARNING (new 13:22, weight 7, Essex-wide, Met Office yellow warning 3am to 3pm Fri 1 Jan): 15 groups. The original City of Southend, Maldon Juicy Gossip, Halstead Community and Street Watch, Your East Tilbury (Thurrock Council wording), Canvey Island Friendly Page (admin approved), The Hutton Brentwood Discussion, Epping community group UK, Wickford Local, Spotted In Holland On Sea, Our Southend (admin approved), Spotted in Jaywick, Brentwood locals UK, Kelvedon Tiptree & Feering (its 3rd today), Burnham Chit Chat (all live); Halstead. Things going on (pending). Treated as a new story, not a repeat of the cold-weather story: it is a new Met Office warning. Facts only from the story, no "today".
+HELD ON LEGAL GROUNDS: Henry Nowak killer's mother hearing (weight 8, Court, 13:41): live tribunal proceedings about a named person's deportation, and a story that draws heated comments in groups. Not posted anywhere; owner may decide.
+NOT POSTED: Burnham-on-Crouch Uncensored (one post every few days, had one at 10:09); Southminster Uncensored (one every few days).
+LOG FIXES: Brightlingsea and surrounding areas drink-drive post approved (notification), now live.
+NOTIFICATIONS: comments only otherwise; no declines or removals.
+Groups today: 88 of 250 (127 posts).
+NEXT (15:02): Mark Cooper to any pending-blocked group above that has cleared (live check first); snow warning to big groups not yet reached (Essex Is United, Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Epping Community Group Essex, Colchester groups) as their pending posts clear; collision and coroner to Colchester groups whose pending post clears.
+
