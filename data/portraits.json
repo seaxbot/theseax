@@ -1,5 +1,6 @@
 [
- {
+ {"ids": ["big-essex-quiz-50-questions-new-years-eve-party"], "match": "(?!x)x", "name": "The Big Essex Quiz: 10 rounds, 50 questions, with fireworks, balloons and an Essex skyline", "label": "Picture", "wide": "/img/people/big-essex-quiz-50-questions-new-years-eve-party-wide.jpg", "og": "/img/people/big-essex-quiz-50-questions-new-years-eve-party-og.jpg", "noCaption": true, "addedBy": "owner 30 Dec 2026: quiz picture, drawn by The Seax"},
+{
   "ids": [
    "essex-youth-work-in-hospital-project-mental-health-award-december-2026"
   ],

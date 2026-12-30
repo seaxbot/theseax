@@ -2061,7 +2061,7 @@ def story_markdown(sec, it):
     if body:
         out += ["## The story", ""]
         for para in body:
-            out += [md_abs(para), ""]
+            out += [md_abs(para[2:].strip() if para.startswith("^ ") else para), ""]
     srcs = []
     if safe_url(it.get("url")):
         srcs.append(f"- [{it.get('source') or host(it['url'])}]({it['url']})")
@@ -2177,7 +2177,8 @@ def body_with_charts(it, body, opening=""):
         out.insert(0, f'<p class="cwarn" role="note" style="background:#fdf1f1;border-left:5px solid #c8102e;padding:12px 14px;border-radius:6px;font-size:.95em;margin:0 0 1.2em"><b>Warning:</b> {E(str(it["warning"]).strip())}</p>')
     for i, p in enumerate(paras):
         # a paragraph starting "## " is a subheading, for long stories (owner, 20 Nov 2026: Brentwood School review)
-        out.append(f'<h2 class="bsub" style="font-size:1.25em;line-height:1.25;margin:1.6em 0 .4em">{E(p[3:].strip())}</h2>' if p.startswith("## ") else f"<p>{emph(xlinks(ilinks(E(p)), allowed, it.get("reqLinks") or []))}</p>")
+        # a paragraph starting "^ " is small print (owner, 30 Dec 2026: quiz answers in small text under the quiz)
+        out.append(f'<h2 class="bsub" style="font-size:1.25em;line-height:1.25;margin:1.6em 0 .4em">{E(p[3:].strip())}</h2>' if p.startswith("## ") else f'<p class="bsmall" style="font-size:.74em;line-height:1.45;margin:0 0 .7em;opacity:.8">{emph(E(p[2:].strip()))}</p>' if p.startswith("^ ") else f"<p>{emph(xlinks(ilinks(E(p)), allowed, it.get("reqLinks") or []))}</p>")
         for c in charts:
             if int(c.get("after", len(paras) - 1)) == i or (i == len(paras) - 1 and int(c.get("after", 0)) >= len(paras)):
                 if c.get("kind") == "youtube" and re.fullmatch(r"[A-Za-z0-9_-]{11}", str(c.get("vid") or "")):
