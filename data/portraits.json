@@ -4,12 +4,12 @@
    "essex-most-popular-baby-names-by-area-ons-2025"
   ],
   "match": "(?!x)x",
-  "name": "Essex's top baby names: colourful baby vests on a washing line, marked Mabel, George, Lily, Leo, Florence and Noah",
+  "name": "A sleeping newborn baby in a striped hat, held in a man's arms",
   "label": "Picture",
-  "wide": "/img/people/essex-most-popular-baby-names-by-area-ons-2025-wide.jpg",
-  "og": "/img/people/essex-most-popular-baby-names-by-area-ons-2025-og.jpg",
-  "noCaption": true,
-  "addedBy": "owner 30 Dec 2026: baby names picture, drawn by The Seax"
+  "wide": "/img/people/essex-most-popular-baby-names-by-area-ons-2025-photo-wide.jpg",
+  "og": "/img/people/essex-most-popular-baby-names-by-area-ons-2025-photo-og.jpg",
+  "plainCaption": "Picture: Kimberly Vardeman, CC BY 2.0 (cropped, wristband blurred)",
+  "addedBy": "owner 30 Dec 2026: supplied picture, Wikimedia Commons, The newborn baby in men.jpg"
  },
  {"generic": true, "ids": ["essex-county-council-518m-street-ev-charger-concessions-believ-qwello"], "match": "\\b([Cc]hargers?|[Cc]harge ?points?|[Cc]harging (points?|hubs?|bays?|stations?|network|sites?))\\b.*\\b([Cc]ars?|[Ss]treets?|[Vv]ehicles?|[Ee]lectric|EVs?|[Kk]erb\\w*|[Dd]rivers?|[Pp]arking)\\b|\\b([Cc]ars?|[Ss]treets?|[Vv]ehicles?|[Ee]lectric|EVs?|[Kk]erb\\w*|[Dd]rivers?|[Pp]arking)\\b.*\\b([Cc]hargers?|[Cc]harge ?points?|[Cc]harging)\\b", "notMatch": "\\b(died|dies|death|dead|killed|fatal|fires?|blaze|explosion|crash|collision|court|jailed|sentenced|arrest\\w*|murder|theft|stolen|cable thefts?|phone|buses|bus|scooters?|e-bikes?|congestion|ulez)\\b", "name": "An electric car plugged in at a street charging point", "label": "Picture", "wide": "/img/people/ev-street-charger-wide.jpg", "og": "/img/people/ev-street-charger-og.jpg", "creator": "", "provider": "", "license": "", "licenseUrl": "", "source": "", "noCaption": true, "addedBy": "owner, 30 Dec 2026 21:13: use this picture for the street car charging story and similar stories going forward (his picture, AI content credentials, so no caption or credit)"},
 {
