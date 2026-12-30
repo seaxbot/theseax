@@ -9759,6 +9759,51 @@
    "result": "live",
    "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (2cm to 5cm on higher ground, lower areas may only get rain); composer The Seax, story picture card",
    "batch": "1230-1842-snow-beaulieu"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656242287,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording plus cold health alert; composer The Seax, story picture card; Dovercourt group not yet showing at 18:45, recheck",
+   "batch": "1230-1844-snow-mixed"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656242287,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording plus cold health alert; composer The Seax, story picture card; Dovercourt group not yet showing at 18:45, recheck",
+   "batch": "1230-1844-snow-mixed"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656242287,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording plus cold health alert; composer The Seax, story picture card; Dovercourt group not yet showing at 18:45, recheck",
+   "batch": "1230-1844-snow-mixed"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656242287,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording plus cold health alert; composer The Seax, story picture card; Dovercourt group not yet showing at 18:45, recheck",
+   "batch": "1230-1844-snow-mixed"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656242287,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "unconfirmed",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording plus cold health alert; composer The Seax, story picture card; Dovercourt group not yet showing at 18:45, recheck",
+   "batch": "1230-1844-snow-mixed"
   }
  ],
  "joins": [
