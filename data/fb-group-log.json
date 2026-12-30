@@ -9999,8 +9999,8 @@
    "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
    "t": 1798664760000,
    "h": "Braintree households in bands A to D due £100 energy payment",
-   "result": "pending",
-   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "result": "live",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending; approved (notification 23:2x), live in my_posted_content 23:3x",
    "batch": "1230-2106-braintree100"
   },
   {
@@ -10315,6 +10315,15 @@
    "result": "pending",
    "batch": "1230-honours-horkesley",
    "note": "Groups desk 23:02 run; honours owner push; Colchester-area wording (Great Horkesley listed; Horkesley Manor is in Great Horkesley per story); single; grid preview; submitted to admins for approval"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
+   "t": 1798673439863,
+   "h": "Essex cricket pioneer who ran record World Cup made MBE",
+   "result": "pending",
+   "batch": "1230-honours-gosfield",
+   "note": "Groups desk 23:02 run; honours owner push; Braintree/Silver End wording; single; grid preview; earlier pending post cleared; held for admin approval (my_pending_content)"
   }
  ],
  "joins": [
