@@ -9867,6 +9867,42 @@
    "result": "unconfirmed",
    "batch": "1230-0911-byelections",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost from Essex politics, planning and local democracy news (?ref=fbg-x-thurrock), story's own polling station picture, figures only, no party comment, composer The Seax"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026",
+   "h": "Coryton: more than 300 jobs in plan for giant cold store on old oil refinery",
+   "t": 1798622056000,
+   "result": "live",
+   "batch": "1230-0914-coryton-b",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, second crosspost batch (neighbouring Canvey and Basildon) from Canvey Island chat (?ref=fbg-x-southessex), story's own render, composer The Seax"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026",
+   "h": "Coryton: more than 300 jobs in plan for giant cold store on old oil refinery",
+   "t": 1798622056000,
+   "result": "unconfirmed",
+   "batch": "1230-0914-coryton-b",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, second crosspost batch (neighbouring Canvey and Basildon) from Canvey Island chat (?ref=fbg-x-southessex), story's own render, composer The Seax"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026",
+   "h": "Coryton: more than 300 jobs in plan for giant cold store on old oil refinery",
+   "t": 1798622056000,
+   "result": "unconfirmed",
+   "batch": "1230-0914-coryton-b",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, second crosspost batch (neighbouring Canvey and Basildon) from Canvey Island chat (?ref=fbg-x-southessex), story's own render, composer The Seax"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026",
+   "h": "Coryton: more than 300 jobs in plan for giant cold store on old oil refinery",
+   "t": 1798622056000,
+   "result": "unconfirmed",
+   "batch": "1230-0914-coryton-b",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, second crosspost batch (neighbouring Canvey and Basildon) from Canvey Island chat (?ref=fbg-x-southessex), story's own render, composer The Seax"
   }
  ],
  "joins": [
