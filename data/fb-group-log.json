@@ -9111,6 +9111,15 @@
    "result": "live",
    "batch": "1230-1533-snow-v",
    "note": "15:02 run 30 Dec; single, Saffron Walden / East of England wording; shown live in the group feed at once; ?ref=fbg-saffron-walden-residents-1720; snowy church card"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798645019836,
+   "h": "Essex snow warning issued for New Year's Day morning",
+   "result": "live",
+   "batch": "1230-1536-snow-w",
+   "note": "15:02 run 30 Dec; single, Rayleigh travel wording; shown live in the group feed at once; ?ref=fbg-rayleigh-group-for-action; snowy church card"
   }
  ],
  "joins": [
