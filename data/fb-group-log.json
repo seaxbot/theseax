@@ -10008,8 +10008,8 @@
    "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
    "t": 1798664760000,
    "h": "Braintree households in bands A to D due £100 energy payment",
-   "result": "pending",
-   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
+   "result": "live",
+   "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending; crosspost notice seen 22:1x 30 Dec",
    "batch": "1230-2106-braintree100"
   },
   {
@@ -10071,8 +10071,8 @@
    "s": "thurrock-by-elections-cost-31697-new-councillors-quit-grays-july-2026",
    "t": 1798665258263,
    "h": "Thurrock by-elections cost £31,697 after two new councillors quit",
-   "result": "pending",
-   "note": "Groups desk 21:02 run; single; figures only, no names or parties; composer The Seax; polling station picture card; submitted for admin approval",
+   "result": "live",
+   "note": "Groups desk 21:02 run; single; figures only, no names or parties; composer The Seax; polling station picture card; submitted for admin approval; approved by admin (notification seen 22:1x 30 Dec)",
    "batch": "1230-2116-thurrock-byelections"
   },
   {
