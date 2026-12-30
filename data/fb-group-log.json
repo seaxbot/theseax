@@ -8415,9 +8415,9 @@
    "s": "colchester-zoo-young-chimpanzee-put-to-sleep-arm-fracture-december-2026",
    "h": "Colchester Zoo puts young chimpanzee to sleep after arm fracture",
    "t": 1798625551392,
-   "result": "pending",
+   "result": "live",
    "batch": "1230-1012-zoo",
-   "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-colchester), Colchester Zoo picture, zoo statement only, composer The Seax; weight 5 under 16 Dec rule"
+   "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-colchester), Colchester Zoo picture, zoo statement only, composer The Seax; weight 5 under 16 Dec rule; approved (notification seen 11:04 run)"
   },
   {
    "g": "mersea-locals-1004",
@@ -8436,6 +8436,51 @@
    "result": "live",
    "batch": "1230-1012-zoo",
    "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-colchester), Colchester Zoo picture, zoo statement only, composer The Seax; weight 5 under 16 Dec rule"
+  },
+  {
+   "g": "chelmsford-community-uk-3332",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798628860000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1107-cold",
+   "note": "11:02 run 30 Dec; crosspost from Chelmsford Community (UK) 3332 (Wednesday, its business day) + Add groups; hook: yellow cold health alert 8pm tonight to 8am Monday, check on older neighbours, feels like 0C at midnight NYE; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; all seen in my_posted_content"
+  },
+  {
+   "g": "shenfield-hutton-discussion-page",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798628860000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1107-cold",
+   "note": "11:02 run 30 Dec; crosspost from Chelmsford Community (UK) 3332 (Wednesday, its business day) + Add groups; hook: yellow cold health alert 8pm tonight to 8am Monday, check on older neighbours, feels like 0C at midnight NYE; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; all seen in my_posted_content"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798628860000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1107-cold",
+   "note": "11:02 run 30 Dec; crosspost from Chelmsford Community (UK) 3332 (Wednesday, its business day) + Add groups; hook: yellow cold health alert 8pm tonight to 8am Monday, check on older neighbours, feels like 0C at midnight NYE; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; all seen in my_posted_content"
+  },
+  {
+   "g": "essex-kids",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798628860000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1107-cold",
+   "note": "11:02 run 30 Dec; crosspost from Chelmsford Community (UK) 3332 (Wednesday, its business day) + Add groups; hook: yellow cold health alert 8pm tonight to 8am Monday, check on older neighbours, feels like 0C at midnight NYE; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; all seen in my_posted_content"
+  },
+  {
+   "g": "halstead-mummies",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798628860000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1107-cold",
+   "note": "11:02 run 30 Dec; crosspost from Chelmsford Community (UK) 3332 (Wednesday, its business day) + Add groups; hook: yellow cold health alert 8pm tonight to 8am Monday, check on older neighbours, feels like 0C at midnight NYE; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; all seen in my_posted_content"
   }
  ],
  "joins": [
