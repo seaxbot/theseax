@@ -8868,6 +8868,15 @@
    "result": "live",
    "batch": "1230-1414-snow-d",
    "note": "14:02 run 30 Dec; single, Thurrock Council wording; seen in my_posted_content; ?ref=fbg-your-east-tilbury-8475; snowy church card"
+  },
+  {
+   "g": "canvey-island-friendly-page-2762",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798640291645,
+   "h": "Essex snow warning issued for New Year's Day morning",
+   "result": "pending",
+   "batch": "1230-1417-snow-e",
+   "note": "14:02 run 30 Dec; single, Canvey wording; my_pending_content shows 1 post (admin approval); ?ref=fbg-canvey-island-friendly-page-2762; snowy church card"
   }
  ],
  "joins": [
