@@ -2,12 +2,12 @@
 
 **A woman in her 40s was hit by a car on St Andrew's Avenue in the early hours of Wednesday.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Wednesday 30 December 2026, 07:57 (UK time). Updated: Wednesday 30 December 2026, 12:46. Section: News. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Wednesday 30 December 2026, 07:57 (UK time). Updated: Wednesday 30 December 2026, 12:50. Section: News. Topic: Transport.
 
 ## Key points
 
 - Police were called just after 2am
-- She was pronounced dead at the scene
+- St Andrew's Avenue has now reopened
 - Officers also want footage and witnesses
 
 ## The story
@@ -32,9 +32,7 @@ To stay anonymous, contact the independent charity Crimestoppers on 0800 555 111
 
 ## What about the road?
 
-Police closed St Andrew's Avenue between Harwich Road and the Magic Roundabout. It was still shut when they issued their appeal at 7.28am.
-
-They have not updated that notice since, so check before you travel.
+St Andrew's Avenue has reopened. Police had closed it between Harwich Road and the Magic Roundabout, and it was still shut at 7.28am.
 
 We will update this story when police give more details.
 
