@@ -2142,7 +2142,7 @@ def body_with_charts(it, body, opening=""):
     "This story needs visualisations to make it clear")."""
     paras = [str(p) for p in body if str(p).strip()]
     allowed = {str(u) for u in [it.get("url")] + [a.get("url") for a in (it.get("also") or []) if isinstance(a, dict)] if u}
-    charts = [c for c in (it.get("charts") or []) if isinstance(c, dict) and (str(c.get("src") or "").startswith(("/img/", "/video/")) or c.get("kind") in ("table", "youtube"))]  # youtube kept (19 Dec 2026: in-body videos had stopped showing)
+    charts = [c for c in (it.get("charts") or []) if isinstance(c, dict) and (str(c.get("src") or "").startswith(("/img/", "/video/")) or c.get("kind") in ("table", "youtube", "gallery"))]  # youtube kept (19 Dec 2026: in-body videos had stopped showing)
     rmap = roadmap_of(it)
     # interactive look-ups (owner, 20 Nov 2026: "a selector [so] people could select any one of their 56 neighbourhoods")
     # house price look-up (owner, 24 Nov 2026: "a dropdown to select your area"), same shape, type "price-lookup"
@@ -2189,6 +2189,23 @@ def body_with_charts(it, body, opening=""):
                                f'style="position:relative;display:block;border-radius:10px;overflow:hidden"><img src="https://i.ytimg.com/vi/{yv}/hqdefault.jpg" width="480" height="360" alt="{E(c.get("alt") or "Play video")}" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block">'
                                '<span aria-hidden="true" style="position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;background:rgba(204,0,0,.92);border-radius:14px"><span style="position:absolute;left:30px;top:15px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff"></span></span></a>'
                                f'<figcaption><b>Video</b>: {E(c.get("caption") or "")} <a href="{yu}" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>')
+                    continue
+                if c.get("kind") == "gallery" and isinstance(c.get("items"), list):
+                    # honours special (owner, 30 Dec 2026): a grid of faces in a round-up story, "with all the pics". Each item is
+                    # {"src" (under /img/), "name", "sub", "id" (an anchor the front-page tiles link to)}.
+                    one = c["items"][0] if len(c["items"]) == 1 and isinstance(c["items"][0], dict) else None
+                    if c.get("wide") and one and str(one.get("src") or "").startswith("/img/"):
+                        out.append(f'<figure class="stock"{(' id="' + E(one["id"]) + '"') if re.fullmatch(r"[a-z0-9-]{1,80}", str(one.get("id") or "")) else ""} style="scroll-margin-top:96px">'
+                                   f'<img src="{E(one["src"])}?v=1" width="{int(one.get("w") or 1200)}" height="{int(one.get("h") or 900)}" alt="{E(one.get("name") or "")}" loading="lazy" decoding="async">'
+                                   f'<figcaption>{E(one.get("caption") or one.get("name") or "")}</figcaption></figure>')
+                        continue
+                    cells = "".join(
+                        f'<figure{(' id="' + E(g["id"]) + '"') if re.fullmatch(r"[a-z0-9-]{1,80}", str(g.get("id") or "")) else ""} style="margin:0;scroll-margin-top:96px">'
+                        f'<img src="{E(g["src"])}?v=1" width="400" height="400" alt="{E(g.get("name") or "")}" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:10px">'
+                        f'<figcaption style="padding:6px 0 0;font-size:.9em;line-height:1.3;text-align:left"><b>{E(g.get("name") or "")}</b>{"<br>" + E(g["sub"]) if g.get("sub") else ""}</figcaption></figure>'
+                        for g in c["items"] if isinstance(g, dict) and str(g.get("src") or "").startswith("/img/"))
+                    if cells:
+                        out.append(f'<div class="hgal" style="display:grid;grid-template-columns:{"minmax(0,300px)" if len(c["items"]) == 1 else "repeat(auto-fill,minmax(min(140px,45%),1fr))"};gap:14px;margin:1.2em 0 1.4em">{cells}</div>')
                     continue
                 if c.get("kind") == "table" and isinstance(c.get("rows"), list):
                     # a small data table inside the story (owner, 14 Dec 2026: corridor care by trust)

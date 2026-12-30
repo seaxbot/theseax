@@ -862,6 +862,53 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .xm-more h3{margin:0;font-family:var(--serif);font-weight:800;font-size:18px;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
 @media(max-width:760px){.xm-feat{grid-template-columns:1fr}.xm-feat img{height:auto}.xm-more{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.xm-more h3{font-size:15.5px}.xm-band{padding:16px}.xm-head h2{font-size:30px}}
 @media (prefers-reduced-motion:reduce){.xm-star{animation:none}}
+/* ---------- New Year Honours box: honours special (owner, 30 Dec 2026), drawn in the pinned slot when data/pinned.json has "style":"honours" ---------- */
+.hn-band{background:linear-gradient(135deg,#14213d 0%,#1d2f55 60%,#27406e 100%);border-top:6px solid #e9b33c;border-radius:var(--r);padding:30px 30px 34px;position:relative;overflow:hidden;color:#fff}
+.hn-band::before{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(247,207,90,.55) 0%,rgba(247,207,90,.18) 45%,rgba(247,207,90,0) 70%);pointer-events:none}
+.hn-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin:0 0 24px;position:relative}
+.hn-medal{width:40px;height:52px;flex:none;animation:hnswing 3.2s ease-in-out infinite;transform-origin:50% 0}
+@keyframes hnswing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){.hn-medal{animation:none}}
+.hn-head h2{margin:0;font-family:var(--serif);font-weight:900;font-size:clamp(34px,4.4vw,56px);line-height:1;letter-spacing:-.03em;color:#fff}
+.hn-head small{font-size:16px;font-weight:600;color:#f3dfa6;flex-basis:100%;padding-left:58px;margin-top:-4px}
+.hn-top{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:24px;position:relative}
+.hn-feat,.hn-side a{background:#fff;color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 14px 36px -18px rgba(0,0,0,.6);text-decoration:none}
+.hn-feat{display:flex;flex-direction:column}
+.hn-feat img{display:block;width:100%;height:auto;flex:1 1 auto;min-height:0;aspect-ratio:880/620;object-fit:cover;object-position:50% 20%;background:#2a2d36}
+.hn-text{display:block;padding:22px 26px 26px;flex:none}
+.hn-kick{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#a8781a;margin:0 0 8px}
+.hn-feat h3{margin:0 0 10px;font-family:var(--serif);font-weight:800;font-size:clamp(27px,3vw,42px);line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
+.hn-feat p{margin:0 0 18px;font-size:18px;line-height:1.5;color:var(--ink2)}
+.hn-go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800;font-size:15px}
+.hn-feat:hover .hn-go{background:#e9b33c;color:#1c1400}
+.hn-feat:hover h3,.hn-side a:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.hn-side{display:grid;grid-template-rows:1fr 1fr;gap:24px}
+.hn-side a{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.hn-side img{display:block;width:100%;height:100%;min-height:190px;object-fit:cover;background:#2a2d36}
+.hn-side .hn-text{padding:16px 20px 20px}
+.hn-side h3{margin:0;font-family:var(--serif);font-weight:800;font-size:22px;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.hn-sub{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 20px;margin:34px 0 16px;position:relative}
+.hn-sub h3{margin:0;font-family:var(--serif);font-weight:900;font-size:28px;letter-spacing:-.02em;color:#fff}
+.hn-chips{display:flex;flex-wrap:wrap;gap:8px}
+.hn-chips button{font:inherit;font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer}
+.hn-chips button[aria-pressed=true]{background:#e9b33c;border-color:#e9b33c;color:#1c1400}
+.hn-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;position:relative}
+.hp{display:flex;flex-direction:column;background:#fff;color:var(--ink);border-radius:10px;overflow:hidden;box-shadow:0 10px 26px -18px rgba(0,0,0,.6);text-decoration:none}
+.hp[hidden]{display:none}
+.hp-pic{display:block;aspect-ratio:1/1;background:#1d2f55;overflow:hidden}
+.hp-pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.hp:hover .hp-pic img{transform:scale(1.05)}
+.hp-txt{display:flex;flex-direction:column;gap:2px;padding:12px 14px 16px}
+.hp-txt b{font-family:var(--serif);font-weight:800;font-size:18px;line-height:1.15;letter-spacing:-.01em}
+.hp-txt i{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hp-txt span{font-size:14px;line-height:1.35;color:var(--ink2);margin-top:4px}
+.hn-g{align-self:flex-start;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.1em;border-radius:4px;padding:2px 7px;margin-bottom:6px;color:#fff;background:#14213d}
+.hn-g.g-obe{background:#c8102e}.hn-g.g-bem{background:#a8781a}.hn-g.g-kpm{background:#1f7a78}
+.hn-foot{margin:26px 0 0;text-align:center;position:relative}
+.hn-foot a{display:inline-flex;align-items:center;min-height:52px;padding:0 30px;border-radius:999px;background:#e9b33c;color:#1c1400;font-weight:800;font-size:16px;text-decoration:none}
+@media (max-width:1000px){.hn-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:820px){.hn-top{grid-template-columns:1fr}.hn-side{grid-template-rows:none;grid-template-columns:1fr 1fr}.hn-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.hn-band{padding:20px 14px 24px;margin:0 -8px}.hn-head small{padding-left:0}.hn-side{grid-template-columns:1fr}.hn-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hn-text{padding:16px 16px 20px}.hp-txt b{font-size:16px}.hn-feat p{font-size:16px}}
 /* ---------- The Weekend (data/weekend.json, owner's section, 21 Nov 2026) ---------- */
 #weekend{--pillar:#d79f2b}
 .wk-band{background:linear-gradient(180deg,#fbf3dc 0%,#fffaf0 100%);border:1px solid #ecdcae;border-top:6px solid #d79f2b;border-radius:var(--r);padding:26px 26px 28px;position:relative;overflow:hidden}
@@ -5500,6 +5547,23 @@ function renderCouncilWatch(){
 let PIN = null;
 /* while a full pinned card is up, its story is not shown again in the lead slots or the News grid (owner, 21 Nov 2026) */
 function pinnedId(){ const now = Date.now(); return (PIN && PIN.id && PIN.style !== "notice" && PIN.headline && PIN.url && now >= +new Date(PIN.from) && now < +new Date(PIN.until)) ? PIN.id : null; }
+/* honours special (owner, 30 Dec 2026): the New Year Honours picture box. The lead picture loads first; the tiles load as the
+   reader reaches them. Tiles link to each person's place in the story (#p-<slug>). */
+function honoursBox(P){
+  const H = P.honours || {}, L = H.lead || {}, u = String(P.url || "#");
+  const side = (H.side||[]).slice(0,2).map(s => `<a href="${esc(s.href || u)}"><img src="${esc(s.i)}" alt="${esc(s.alt || "")}" width="640" height="400" loading="lazy" decoding="async"><span class="hn-text"><span class="hn-kick">${esc(s.kicker || "")}</span><h3>${esc(s.headline || "")}</h3></span></a>`).join("");
+  const kinds = [["all","All"],["OBE","OBE"],["MBE","MBE"],["BEM","BEM"],["KPM","Police medal"]].filter(k => k[0] === "all" || (H.people||[]).some(p => p.g === k[0]));
+  const chips = kinds.map((k, i) => `<button type="button" aria-pressed="${i ? "false" : "true"}" data-hnf="${k[0]}">${k[1]}</button>`).join("");
+  const tiles = (H.people||[]).map(p => `<a class="hp" href="${esc(u)}#p-${esc(p.s)}" data-g="${esc(p.g)}"><span class="hp-pic"><img src="${esc(p.i)}" alt="${esc(/medal-/.test(p.i) ? p.g + " medal" : p.n)}" width="400" height="400" loading="lazy" decoding="async"></span><span class="hp-txt"><em class="hn-g g-${esc(String(p.g).toLowerCase())}">${esc(p.g)}</em><b>${esc(p.n)}</b><i>${esc(p.t)}</i><span>${esc(p.l)}</span></span></a>`).join("");
+  return `<section class="hn-band" aria-label="${esc(H.title || "New Year Honours")}">
+  <div class="hn-head"><svg class="hn-medal" viewBox="0 0 40 52" aria-hidden="true"><path d="M9 0h8l5 16h-8z" fill="#c8102e"/><path d="M31 0h-8l-5 16h8z" fill="#27406e" stroke="#e9b33c" stroke-width="1"/><circle cx="20" cy="33" r="15" fill="#e9b33c"/><circle cx="20" cy="33" r="11" fill="none" stroke="#fff4cf" stroke-width="1.6"/><path d="M20 24l2.6 5.6 6.1.7-4.5 4.1 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.1 6.1-.7z" fill="#fff4cf"/></svg><h2>${esc(H.title || "New Year Honours")}</h2>${H.strap ? `<small>${esc(H.strap)}</small>` : ""}</div>
+  <div class="hn-top"><a class="hn-feat" href="${esc(u)}"><img src="${esc(P.image)}" alt="${esc(P.alt || "")}" width="880" height="620" loading="eager" fetchpriority="high" decoding="async"><span class="hn-text"><span class="hn-kick">${esc(L.kicker || P.kicker || "")}</span><h3>${esc(P.headline)}</h3>${L.dek ? `<p>${esc(L.dek)}</p>` : ""}<span class="hn-go">${esc(L.cta || "Read the full story")}</span></span></a>${side ? `<div class="hn-side">${side}</div>` : ""}</div>
+  ${tiles ? `<div class="hn-sub"><h3>${esc(H.sub || "")}</h3><div class="hn-chips" role="group" aria-label="Show by honour">${chips}</div></div><div class="hn-grid">${tiles}</div>` : ""}
+  ${H.foot ? `<p class="hn-foot"><a href="${esc(u)}">${esc(H.foot)}</a></p>` : ""}</section>`;
+}
+document.addEventListener("click", e => { const b = e.target.closest && e.target.closest(".hn-chips button"); if(!b) return; const band = b.closest(".hn-band"), f = b.dataset.hnf;
+  band.querySelectorAll(".hn-chips button").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+  band.querySelectorAll(".hp").forEach(c => { c.hidden = !(f === "all" || c.dataset.g === f); }); });
 function renderPinned(){
   const el = document.getElementById("pinned"); if(!el) return;
   const now = Date.now(), on = PIN && PIN.headline && PIN.url && now >= +new Date(PIN.from) && now < +new Date(PIN.until);
@@ -5507,6 +5571,7 @@ function renderPinned(){
   const pinHas = (typeof ED !== "undefined" && ED && (ED.stories||[]).some(x => x && x.id === PIN.id)) ? "+" : "";
   if(!el.hidden && el.dataset.id === PIN.id + pinHas) return;
   el.dataset.id = PIN.id + pinHas; el.hidden = false;
+  if(PIN.style === "honours" && PIN.honours){ el.innerHTML = honoursBox(PIN); return; } /* honours special (owner, 30 Dec 2026) */
   if(PIN.style === "notice"){ el.innerHTML = `<a class="pin-notice" href="${esc(PIN.url)}"><i aria-hidden="true"></i><b>${esc(PIN.kicker || "Site notice")}</b><span>Read more →</span></a>`; return; }
   /* our own reporting keeps its "Seax Investigates" banner and EXCLUSIVE kicker when pinned (owner, 21 Nov 2026) */
   const pinStory = (typeof ED !== "undefined" && ED && (ED.stories||[]).find(x => x && x.id === PIN.id)) || null;
