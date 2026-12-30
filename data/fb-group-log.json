@@ -9318,6 +9318,24 @@
    "result": "pending",
    "batch": "1230-1717-z",
    "note": "17:02 run 30 Dec; single; panel-finding wording, nobody identified; ?ref=fbg-little-thurrock-news-6966; police lights library card; submitted for admin approval"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "chelmsford-city-sack-manager-mark-cooper-december-2026",
+   "t": 1798654275000,
+   "h": "Chelmsford City sack manager Mark Cooper after three straight defeats",
+   "result": "live",
+   "note": "Groups desk 18:02 run, owner push (Mark Cooper); crosspost batch, composer The Seax, Mark Cooper photo card",
+   "batch": "1230-1811-cooper"
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "chelmsford-city-sack-manager-mark-cooper-december-2026",
+   "t": 1798654275000,
+   "h": "Chelmsford City sack manager Mark Cooper after three straight defeats",
+   "result": "live",
+   "note": "Groups desk 18:02 run, owner push (Mark Cooper); crosspost batch, composer The Seax, Mark Cooper photo card",
+   "batch": "1230-1811-cooper"
   }
  ],
  "joins": [
