@@ -8343,9 +8343,9 @@
    "s": "thurrock-by-elections-cost-31697-new-councillors-quit-grays-july-2026",
    "h": "Thurrock by-elections cost £31,697 after two new councillors quit",
    "t": 1798625205059,
-   "result": "pending",
+   "result": "live",
    "batch": "1230-1008-byelections",
-   "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-thurrock), polling station picture, figures only, no names or parties, composer The Seax"
+   "note": "Trial 2 Dec; 30 Dec 10:02 run, crosspost (?ref=fbg-x-thurrock), polling station picture, figures only, no names or parties, composer The Seax; published (my_posted_content 30 Dec 17:1x)"
   },
   {
    "g": "real-stanford-le-hope-2564",
@@ -9309,6 +9309,15 @@
    "result": "pending",
    "batch": "1230-1714-tjwebb",
    "note": "17:02 run 30 Dec; single; police facts only; EPBasildon checked 17:0x, no found update; earlier farm shop post now published so group free; ?ref=fbg-laindon-residents-community; police photo card; submitted for admin approval"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "t": 1798651020000,
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "result": "pending",
+   "batch": "1230-1717-z",
+   "note": "17:02 run 30 Dec; single; panel-finding wording, nobody identified; ?ref=fbg-little-thurrock-news-6966; police lights library card; submitted for admin approval"
   }
  ],
  "joins": [
