@@ -8499,6 +8499,51 @@
    "result": "live",
    "batch": "1230-1111-officerz",
    "note": "11:02 run 30 Dec; crosspost from Harwich/dovercourt Crime Group (county police story) + NEW Beaulieu Residents Group; panel findings only, officer not named; ?ref=fbg-x-essex; preview card removed to keep the added group; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "waltham-abbey-community-safety-4703",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798629249000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1114-cold-b",
+   "note": "11:02 run 30 Dec; crosspost from Waltham abbey community safety + Add groups; hook: UKHSA yellow cold weather alert 8pm tonight to 8am Monday, heat rooms to 18C, check on older relatives; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "local-support-north-weald-epping",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798629249000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1114-cold-b",
+   "note": "11:02 run 30 Dec; crosspost from Waltham abbey community safety + Add groups; hook: UKHSA yellow cold weather alert 8pm tonight to 8am Monday, heat rooms to 18C, check on older relatives; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798629249000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1114-cold-b",
+   "note": "11:02 run 30 Dec; crosspost from Waltham abbey community safety + Add groups; hook: UKHSA yellow cold weather alert 8pm tonight to 8am Monday, heat rooms to 18C, check on older relatives; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "epping-newbies",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798629249000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "live",
+   "batch": "1230-1114-cold-b",
+   "note": "11:02 run 30 Dec; crosspost from Waltham abbey community safety + Add groups; hook: UKHSA yellow cold weather alert 8pm tonight to 8am Monday, heat rooms to 18C, check on older relatives; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content / my_pending_content"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798629249000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "pending",
+   "batch": "1230-1114-cold-b",
+   "note": "11:02 run 30 Dec; crosspost from Waltham abbey community safety + Add groups; hook: UKHSA yellow cold weather alert 8pm tonight to 8am Monday, heat rooms to 18C, check on older relatives; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; checked in my_posted_content / my_pending_content"
   }
  ],
  "joins": [
