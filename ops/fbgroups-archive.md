@@ -1853,3 +1853,12 @@ NOTIFICATIONS: comments only; no new approvals, declines or removals.
 Groups today: 21 of 250 (21 posts).
 NEXT (08:02): post any new weight 6+ story from today first; coroner lead to any Colchester or Tendring group whose pending post clears.
 
+
+# GROUPS DESK NOTE (30 Dec 08:1x, 08:02 run, Wed): 1 POST CLICK, 3 GROUP POSTS (1 LIVE, 2 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 1 Post click at 08:13 UK (after the story's first 15 minutes), composer "The Seax". No block, freeze, restriction, security check or login screen. No joins, comments or reactions. No honours material touched.
+NEW LEAD, ST ANDREW'S AVENUE FATAL COLLISION (weight 9, 07:57): crosspost batch 1230-0813-standrews, police wording only (woman in her 40s, just after 2am, road closed Harwich Road to Magic Roundabout, witnesses and the white Fiesta driver asked to get in touch), no name, nothing on why police want the driver. Crimewatch Colchester & Surrounding Areas (live); Colchester Crimewatch! (the Blocked Group) 28.7k and Greenstead Community News and Views (both held for admin approval). Essex Police page checked 08:0x: no update, road still listed as closed.
+STILL PENDING 08:0x (live check, skipped): Spotted in Colchester, Colchester community page (3), Colchester Community Notice Board, Community Crimewatch Colchester (2), Crime Watch Colchester (1), CrimeWatch Essex (2), Essex Traffic and Travel (4), Colchester (Essex) 5409, Colchester Community group 1832, Real All Things Colchester, Wivenhoe, Stanway, Colchester Community Group (UK) 11k.
+NOT USED: Tendring town groups for the collision (Colchester road, no Tendring angle; they had the coroner story today); coroner lead has no free Colchester or Tendring group left. Prebuilt queue built 01:49Z, over 2 hours old, ignored.
+NOTIFICATIONS: comments only; no new approvals, declines or removals.
+Groups today: 24 of 250 (24 posts).
+NEXT (09:02): collision story to any Colchester town or crime group whose pending post clears (check the Essex Police page first; if the road has reopened, say "was closed"). Coroner lead likewise.
