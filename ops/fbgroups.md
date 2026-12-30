@@ -297,6 +297,15 @@ At 12:14:55 a Post click (mild Christmas Day story, single from Spotted in Harlo
 This run before the block (4 Post clicks, 12:05 to 12:12, 3 minutes apart, fbcheck OK, composer The Seax): Christmas page single to Laindon residents (approved, live); Southend Christmas guide to The original City of Southend + Our Southend (both live; fact: Stock Road and Leigh Marshes tips shut 25, 26 Dec, 1 Jan); Wethersfield council leader letter from Your East Tilbury + Our Thurrock, West Thurrock, Spotted in Frinton (live, crosspost notices) and Frinton talk, Spotted St Osyth, Saffron Walden Community, Canvey Island chat (UNCONFIRMED: no crosspost notice by 12:16, possibly hit by the limit). Approvals logged: Our Southend Christmas page, Gosfield Wethersfield. KELLY still held (09:34 summary change, owner to confirm). Big pending-blocked groups re-checked 12:03 to 12:13: still pending in Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, South Ockendon News, Westcliff, Wickford Chit Chat, spotted in clacton and surrounding, East Tilbury-Tilbury-Chadwell, Epping Forest Life (2), Rayleigh peoples group, News Around Basildon.
 NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unconfirmed Wethersfield groups in my_posted_content, then post at the gentler pace set at the top of this file.
 
+# GROUPS DESK NOTE (30 Dec 08:1x, 08:02 run, Wed): 1 POST CLICK, 3 GROUP POSTS (1 LIVE, 2 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 1 Post click at 08:13 UK (after the story's first 15 minutes), composer "The Seax". No block, freeze, restriction, security check or login screen. No joins, comments or reactions. No honours material touched.
+NEW LEAD, ST ANDREW'S AVENUE FATAL COLLISION (weight 9, 07:57): crosspost batch 1230-0813-standrews, police wording only (woman in her 40s, just after 2am, road closed Harwich Road to Magic Roundabout, witnesses and the white Fiesta driver asked to get in touch), no name, nothing on why police want the driver. Crimewatch Colchester & Surrounding Areas (live); Colchester Crimewatch! (the Blocked Group) 28.7k and Greenstead Community News and Views (both held for admin approval). Essex Police page checked 08:0x: no update, road still listed as closed.
+STILL PENDING 08:0x (live check, skipped): Spotted in Colchester, Colchester community page (3), Colchester Community Notice Board, Community Crimewatch Colchester (2), Crime Watch Colchester (1), CrimeWatch Essex (2), Essex Traffic and Travel (4), Colchester (Essex) 5409, Colchester Community group 1832, Real All Things Colchester, Wivenhoe, Stanway, Colchester Community Group (UK) 11k.
+NOT USED: Tendring town groups for the collision (Colchester road, no Tendring angle; they had the coroner story today); coroner lead has no free Colchester or Tendring group left. Prebuilt queue built 01:49Z, over 2 hours old, ignored.
+NOTIFICATIONS: comments only; no new approvals, declines or removals.
+Groups today: 24 of 250 (24 posts).
+NEXT (09:02): collision story to any Colchester town or crime group whose pending post clears (check the Essex Police page first; if the road has reopened, say "was closed"). Coroner lead likewise.
+
 # GROUPS DESK NOTE (30 Dec 07:0x, 07:02 run, Wed): 1 POST CLICK, 1 GROUP POST (PENDING), NO RATE LIMIT.
 NO LIMIT SEEN: 1 Post click about 07:06 UK, composer "The Seax". No block, freeze, restriction, security check or login screen. No joins, comments or reactions. No honours material touched.
 COLCHESTER CORONER LEAD: Frinton connect (single, hospital picture, held for admin approval; its 27 Dec pending posts have cleared). Now 17 groups. Still pending from 06:0x: Colchester Community Group (UK) 11k, Clacton On Sea Community Page.
@@ -315,16 +324,6 @@ STILL PENDING 06:0x-06:2x (live check, skipped): Colchester community page (3), 
 NOTIFICATIONS: approvals only (Mersea Locals all things local; earlier Tiptree Community Group, Maldon Burnham Chelmsford). No declines or removals.
 Groups today: 20 of 250 (20 posts).
 NEXT (07:02): no other weight 6+ story from today yet; yesterday's news stays unposted under the 22 Dec rule. Coroner lead may still go to any Colchester-area group whose pending post clears.
-
-# GROUPS DESK NOTE (29 Dec 23:1x, 23:02 run, Tue): NO POST CLICKS. NO ELIGIBLE GROUP FREE. NO RATE LIMIT.
-NO LIMIT SEEN: Facebook reachable, signed in as The Seax; no block, freeze, restriction, security check or login screen. No joins, comments or reactions.
-NO NEW WEIGHT 6+ STORY since the 22:02 run. Prebuilt queue was over 2 hours old (built 20:53Z), so ignored (it also paired a drink-drive hook with the Tendring pools link and used non-owner Witham wording).
-STILL PENDING 23:0x (live check, skipped): Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, Wickford Chit Chat, Braintree Essex Community, Your Southend, South Ockendon News (review), Essex Traffic and Travel (4), East Tilbury-Tilbury-Chadwell-Grays (review).
-DRINK-DRIVE LEAD: no free eligible group (the rest are pending, at 3 today, or barred by their own days or rules). Chelmsford Community (UK) 3332 kept for its Wednesday business day.
-AVELEY ROAD CLOSURES and CASTLE POINT BUDGET: no free group (Thurrock and Canvey groups pending, at 3 or more today, Fridays only, or perWeek 1 already used).
-NOTIFICATIONS: no new approvals, declines or removals beyond those already logged.
-Groups today: 100 of 250 (249 posts). Day ends short: about 40 big groups hold old Seax posts pending.
-NEXT (06:02 Wed 30 Dec): NO honours material from any desk (note at the top). Chelmsford Community (UK) 3332 business day (drink-drive New Year's Eve warning). Re-check the pending-blocked big groups first.
 
 # STANDING, NOT A TRIAL (owner, Wed 2 Dec 2026, 23:07): "let's continue with the Facebook posting like today until I say stop." Everything in the section below now runs every day with no end date. Only the owner stops it (or a Facebook freeze/block, as before).
 

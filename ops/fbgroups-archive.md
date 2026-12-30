@@ -1823,3 +1823,13 @@ STILL PENDING 22:0x (live check, skipped): Essex Is United (2), Maldon Essex Loc
 Groups today: 100 of 250 (249 posts).
 NEXT (23:02): last run of the day; drink-drive wherever a pending post clears (Essex Is United first). From Wed 30 Dec: Chelmsford Community (UK) 3332 business day (drink-drive New Year's Eve warning); NO honours material from any desk (see the note at the top).
 
+
+# GROUPS DESK NOTE (29 Dec 23:1x, 23:02 run, Tue): NO POST CLICKS. NO ELIGIBLE GROUP FREE. NO RATE LIMIT.
+NO LIMIT SEEN: Facebook reachable, signed in as The Seax; no block, freeze, restriction, security check or login screen. No joins, comments or reactions.
+NO NEW WEIGHT 6+ STORY since the 22:02 run. Prebuilt queue was over 2 hours old (built 20:53Z), so ignored (it also paired a drink-drive hook with the Tendring pools link and used non-owner Witham wording).
+STILL PENDING 23:0x (live check, skipped): Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, Wickford Chit Chat, Braintree Essex Community, Your Southend, South Ockendon News (review), Essex Traffic and Travel (4), East Tilbury-Tilbury-Chadwell-Grays (review).
+DRINK-DRIVE LEAD: no free eligible group (the rest are pending, at 3 today, or barred by their own days or rules). Chelmsford Community (UK) 3332 kept for its Wednesday business day.
+AVELEY ROAD CLOSURES and CASTLE POINT BUDGET: no free group (Thurrock and Canvey groups pending, at 3 or more today, Fridays only, or perWeek 1 already used).
+NOTIFICATIONS: no new approvals, declines or removals beyond those already logged.
+Groups today: 100 of 250 (249 posts). Day ends short: about 40 big groups hold old Seax posts pending.
+NEXT (06:02 Wed 30 Dec): NO honours material from any desk (note at the top). Chelmsford Community (UK) 3332 business day (drink-drive New Year's Eve warning). Re-check the pending-blocked big groups first.
