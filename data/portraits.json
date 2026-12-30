@@ -1,6 +1,18 @@
 [
  {
   "ids": [
+   "ct-braintree-graham-pink-jailed-banned-coop-shop-theft-december-2026"
+  ],
+  "match": "(?!x)x",
+  "name": "Graham Pink",
+  "label": "Picture",
+  "wide": "/img/people/braintree-graham-pink-custody-wide.jpg",
+  "og": "/img/people/braintree-graham-pink-custody-og.jpg",
+  "plainCaption": "Graham Pink. Picture: Essex Police",
+  "addedBy": "owner 30 Dec 2026 14:04; Essex Police custody photo released after sentence"
+ },
+ {
+  "ids": [
    "essex-yellow-snow-warning-new-years-day-2027"
   ],
   "match": "(?!x)x",
