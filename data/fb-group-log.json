@@ -9516,6 +9516,15 @@
    "result": "unconfirmed",
    "note": "Groups desk 18:02 run; crosspost batch (county); composer The Seax, County Hall picture card; OUR ESSEX not yet showing, recheck",
    "batch": "1230-1825-ev-county"
+  },
+  {
+   "g": "spotted-in-harlow-1919",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798655121165,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; single, opened by group id; composer The Seax, County Hall picture card",
+   "batch": "1230-1826-ev-harlow"
   }
  ],
  "joins": [
