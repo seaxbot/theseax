@@ -9561,6 +9561,33 @@
    "result": "pending",
    "note": "Groups desk 18:02 run; single; submitted for admin approval (admins usually approve within minutes); composer The Seax, chimpanzee picture card",
    "batch": "1230-1830-zoo"
+  },
+  {
+   "g": "mersea-locals-all-things-local-7516",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655447859,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording; composer The Seax, story picture card",
+   "batch": "1230-1831-snow-mersea"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655447859,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording; composer The Seax, story picture card",
+   "batch": "1230-1831-snow-mersea"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655447859,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording; composer The Seax, story picture card",
+   "batch": "1230-1831-snow-mersea"
   }
  ],
  "joins": [
