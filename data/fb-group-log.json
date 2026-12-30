@@ -9174,6 +9174,33 @@
    "result": "live",
    "batch": "1230-1607-snow-west",
    "note": "16:02 run 30 Dec; crosspost batch started in Radwinter, 4 added groups; west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground); ?ref=fbg-x-west-essex; snowy church card; crosspost notice seen"
+  },
+  {
+   "g": "crimewatch-colchester-surrounding-areas",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "t": 1798647003190,
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "result": "live",
+   "batch": "1230-1610-z",
+   "note": "16:02 run 30 Dec; crosspost batch started in Crimewatch Colchester & Surrounding Areas, 2 added groups; panel-finding wording only, no identification; ?ref=fbg-x-essex; police lights card"
+  },
+  {
+   "g": "waltham-abbey-community-safety-4703",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "t": 1798647003240,
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "result": "unconfirmed",
+   "batch": "1230-1610-z",
+   "note": "16:02 run 30 Dec; crosspost batch started in Crimewatch Colchester & Surrounding Areas, 2 added groups; panel-finding wording only, no identification; ?ref=fbg-x-essex; police lights card"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "t": 1798647003290,
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "result": "unconfirmed",
+   "batch": "1230-1610-z",
+   "note": "16:02 run 30 Dec; crosspost batch started in Crimewatch Colchester & Surrounding Areas, 2 added groups; panel-finding wording only, no identification; ?ref=fbg-x-essex; police lights card"
   }
  ],
  "joins": [
