@@ -62,7 +62,15 @@ Assistant Chief Constable Glen Pavelin, who grew up in the village, has said Mr 
 
 **Joanne Harrison, of Colchester, OBE.** She is co-chair of the National Network of Parent Carer Forums, the national voice for more than 150 local groups of parents of children with special educational needs and disabilities. She became involved through Essex Family Forum in 2019, chaired the Eastern Region forum and became the network's East of England director in 2023 and co-chair in 2024. She has given evidence to MPs on the Education Committee.
 
-**Diane Gilson-Butler, of Harlow, MBE.** She is Young Person's Officer at Epping Forest District Council, where she has guided Epping Forest Youth Council and its members' projects on safety, scams and the cost of living. It brings together 23 young people from eight secondary schools and a college. The Jack Petchey Foundation has also given her a long-service award for more than 15 years as a coordinator of its achievement scheme. Her honour is for services to young people in Harlow and Epping Forest.
+**Diane Gilson-Butler, of Harlow, MBE.** She is Young Person's Officer at Epping Forest District Council and has spent more than 40 years working with young people, as a teacher, tutor and youth worker. Her honour is for services to young people in Harlow and Epping Forest.
+
+She spent 20 years at Harlow District Council. A town-wide survey she ran there in 1989 found young people wanted a skatepark and a youth café, and both later opened. She helped set up Harlow Youth Council in 2002.
+
+At Epping Forest she runs the youth council, which brings together 23 young people from eight secondary schools and a college. Its mental health awareness project won a National Crimebeat Award in 2018. During the pandemic its members ran a campaign called Keep Grannies Safe, urging people to wear masks.
+
+She said negative attitudes to young people were common when she started out. "They needed to be given opportunities to prove themselves," she said. She added that she had loved every moment of her career.
+
+Kira-Anne Pelican, a parent who nominated her, said she had transformed young people's lives over nearly four decades. Council leader Chris Whitbread said her work had enriched the lives of countless young people. The Jack Petchey Foundation gave her a long-service award in 2026, and she also holds a High Sheriff's Award.
 
 **Tony Parfett, of Basildon, MBE.** He is chief executive of Catalyst Academies Trust, which runs five primary schools in Thurrock: Aveley, Benyon, Dilkes, Quarry Hill and Somers Heath. He became chief executive while executive headteacher of Dilkes and Quarry Hill. In a statement to a Department for Education election, he said Quarry Hill was rated outstanding within a year of his arrival. Benyon, he said, went from inadequate to good at its first full inspection in the trust. His honour is for services to education.
 
@@ -140,6 +148,7 @@ Do you know someone on the list? Send your photos and memories to news@theseax.c
 - [CleanupUK](https://www.cleanupuk.org.uk/news/tendring-community)
 - [The British Hat Guild](https://www.thebritishhatguild.org.uk/carole-denford)
 - [London School of Economics](https://www.lse.ac.uk/people/nicola-ranger)
+- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/young-persons-officer-awarded-mbe-for-work-with-young-people/)
 - [Oracle Publications](https://oraclepublications.co.uk/general-interest/community-champion-julie-cushion-chosen-as-conservative-candidate-for-chalkwell/)
 - [Stapleford Flight Centre](https://flysfc.com/wp-content/uploads/2026/03/Take-Off-79.pdf)
 - [The Witham Hub](https://www.withamhub.co.uk/hub-chair-wins-pride-of-essex-community-champion-award/)
