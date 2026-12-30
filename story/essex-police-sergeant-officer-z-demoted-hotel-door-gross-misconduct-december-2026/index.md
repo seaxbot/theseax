@@ -1,36 +1,38 @@
-# Essex Police sergeant demoted after knocking on colleague's hotel door
+# Essex sergeant demoted for telling colleague he could see her undressed
 
-**A misconduct panel found he wanted to be let in, then sent a junior officer hostile messages. He cannot be named.**
+**He made the comment at a junior officer's hotel room door on a work trip. A misconduct panel found he had a sexual motive.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Published: Wednesday 30 December 2026, 08:14 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- Reduced in rank from sergeant to constable
-- The panel found it was gross misconduct
+- He knocked more than once, then sent hostile messages
+- The panel ruled it was gross misconduct, but he keeps his job
 - Other allegations against him were not proven
 
 ## The story
 
-An Essex Police sergeant has been demoted to constable over his behaviour towards a junior female officer during an overnight hotel stay for work.
+An Essex Police sergeant told a junior female officer he could see her undressed through the peephole of her hotel room door, a misconduct panel has found.
 
-A misconduct panel found he knocked more than once on her door and made a comment about seeing her undressed. He then sent her confrontational and disrespectful messages.
+He has been demoted to constable. The panel said there was a sexual motive and that his behaviour was intimidating, deliberate and targeted.
 
-The panel's report, published by the force, says this was gross misconduct. The officer keeps his job but loses his rank.
+He was her supervisor on a police operation that involved an overnight stay. The panel ruled that his actions were gross misconduct.
 
 ## What happened at the hotel?
 
-The two had been in a brief relationship, which was over by then. Both were sent on the same police operation, and he was her supervisor.
+The two had been in a brief relationship, which was over by then. After going to bed, he messaged her asking for "a spoon" and then for toothpaste, and went to her room.
 
-After going to bed, he messaged her asking for "a spoon" and then for toothpaste. He told the hearing he had knocked only once, but the panel did not believe him.
+She sent him a message saying she was not dressed and could not open the door. The panel found his remark about seeing her was his reply, made from outside the room.
 
-It also found he suggested he could see her through the door's peephole. She accepted that was not possible, but the panel was satisfied he had said it.
+She accepted that he could not really have seen her through the peephole. The panel was satisfied that he had said it.
 
-He accepted that he then insulted her in a long exchange of messages. The panel said his conduct caused her considerable distress.
+He told the hearing he knocked only once. The panel did not believe him, and he reluctantly admitted he had partly hoped to be let in.
+
+A long exchange of messages followed, in which he accepted that he insulted her. The panel said his conduct caused her considerable distress.
 
 ## Why was he not sacked?
 
-The panel said his behaviour was deliberate and intimidating, and that it could have justified dismissal. It rated his blame as high and the harm caused as medium.
+The panel said the misconduct was serious enough that it could have justified dismissal. It rated his blame as high and the harm caused as medium.
 
 But it found no malign intent, noting that he left her door when he was turned down. It also said the misconduct did not last long and that he had shown some remorse.
 
