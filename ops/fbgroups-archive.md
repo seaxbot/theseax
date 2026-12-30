@@ -1843,3 +1843,13 @@ AVELEY ROAD CLOSURES and CASTLE POINT BUDGET: no free group (Thurrock and Canvey
 NOTIFICATIONS: no new approvals, declines or removals beyond those already logged.
 Groups today: 100 of 250 (249 posts). Day ends short: about 40 big groups hold old Seax posts pending.
 NEXT (06:02 Wed 30 Dec): NO honours material from any desk (note at the top). Chelmsford Community (UK) 3332 business day (drink-drive New Year's Eve warning). Re-check the pending-blocked big groups first.
+
+# GROUPS DESK NOTE (30 Dec 07:0x, 07:02 run, Wed): 1 POST CLICK, 1 GROUP POST (PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 1 Post click about 07:06 UK, composer "The Seax". No block, freeze, restriction, security check or login screen. No joins, comments or reactions. No honours material touched.
+COLCHESTER CORONER LEAD: Frinton connect (single, hospital picture, held for admin approval; its 27 Dec pending posts have cleared). Now 17 groups. Still pending from 06:0x: Colchester Community Group (UK) 11k, Clacton On Sea Community Page.
+STILL PENDING 07:0x (live check, skipped): Colchester community page (3, participant review), Spotted in Colchester, Colchester Community Notice Board, Colchester (Essex) 5409, Wivenhoe, Colchester Community group 1832, Stanway, Community Crimewatch Colchester (2), Brightlingsea and surrounding, Layer de la Haye, Real All Things Colchester, OFFICIAL SPOTTED IN CLACTON, Essex Is United (2), Spotted in Clacton & surrounding (participant review).
+NOT USED: Greenstead group (Greenstead news only); Coggeshall and Halstead groups (own-town rules, and Mid Essex hospitals); cold health alert stays Southend-area only (Southend fireworks picture), no free group left there. No other story from today; prebuilt queue over 2 hours old, ignored.
+NOTIFICATIONS: comments only; no new approvals, declines or removals.
+Groups today: 21 of 250 (21 posts).
+NEXT (08:02): post any new weight 6+ story from today first; coroner lead to any Colchester or Tendring group whose pending post clears.
+
