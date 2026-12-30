@@ -9417,6 +9417,69 @@
    "result": "live",
    "note": "Groups desk 18:02 run; crosspost batch (Basildon and Brentwood); composer The Seax, County Hall picture card",
    "batch": "1230-1819-ev-basildon"
+  },
+  {
+   "g": "canvey-island-friendly-page-2762",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654951199,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "pending",
+   "note": "Groups desk 18:02 run; crosspost batch (Castle Point and Rochford); composer The Seax, County Hall picture card",
+   "batch": "1230-1821-ev-castlepoint"
+  },
+  {
+   "g": "rochford-area-community-8449",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654951199,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "pending",
+   "note": "Groups desk 18:02 run; crosspost batch (Castle Point and Rochford); composer The Seax, County Hall picture card",
+   "batch": "1230-1821-ev-castlepoint"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654951199,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (Castle Point and Rochford); composer The Seax, County Hall picture card",
+   "batch": "1230-1821-ev-castlepoint"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654951199,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (Castle Point and Rochford); composer The Seax, County Hall picture card",
+   "batch": "1230-1821-ev-castlepoint"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654951199,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (Castle Point and Rochford); composer The Seax, County Hall picture card",
+   "batch": "1230-1821-ev-castlepoint"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654951199,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (Castle Point and Rochford); composer The Seax, County Hall picture card",
+   "batch": "1230-1821-ev-castlepoint"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654951199,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (Castle Point and Rochford); composer The Seax, County Hall picture card",
+   "batch": "1230-1821-ev-castlepoint"
   }
  ],
  "joins": [
