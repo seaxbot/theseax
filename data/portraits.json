@@ -1,6 +1,22 @@
 [
  {
   "ids": [
+   "colchester-st-andrews-avenue-closed-fatal-collision-pedestrian-30-december-2026"
+  ],
+  "match": "(?!x)x",
+  "name": "An Essex Police officer and patrol car (library picture)",
+  "label": "Picture",
+  "wide": "/img/people/colchester-st-andrews-avenue-closed-fatal-collision-pedestrian-30-december-2026-wide.jpg",
+  "og": "/img/people/colchester-st-andrews-avenue-closed-fatal-collision-pedestrian-30-december-2026-og.jpg",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner 30 Dec 2026 07:55 (picture on the force's own post)"
+ },
+ {
+  "ids": [
    "colchester-hospital-alison-richardson-coroner-report-gallbladder-surgery-december-2026"
   ],
   "match": "(?!x)x",
