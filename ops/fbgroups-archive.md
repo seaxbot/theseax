@@ -1,5 +1,15 @@
 # Archived from ops/fbgroups.md on 18 Dec 2026. Finished pushes and old desk notes; history only.
 
+# GROUPS DESK NOTE (30 Dec 06:2x, 06:02 run, Wed): 6 POST CLICKS, 20 GROUP POSTS (18 LIVE, 2 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 6 Post clicks 06:06 to 06:24 UK, at least 3 minutes apart, composer "The Seax" every time. No block, freeze, restriction, security check or login screen. No joins, comments or reactions. Every crosspost checked in my_posted_content / my_pending_content. No honours material touched.
+COLCHESTER CORONER LEAD (new 05:31, weight 9; facts only, no question, woman not named in hooks): 16 groups. Colchester Community Group (UK) 11k (pending, single, one at a time); Kelvedon Tiptree Feering + Tiptree Network, mersea locals, Mersea Locals all things local (all live, Mersea approved 06:12); Clacton On Sea Community Page (pending) + Spotted St Osyth, Spotted in Jaywick, Spotted In Holland On Sea, Frinton talk, Spotted in Clacton-on-Sea; Spotted in Clacton (UNFILTERED) + Spotted in Frinton, Holland on sea community news, Local Community (Harwich & Dovercourt), DOVERCOURT no rules (all live). Tendring used because Colchester Hospital is its acute hospital. Tiptree Community Group left out (rule: no posts complaining about public services).
+DRINK-DRIVE: Chelmsford Community (UK) 3332 Wednesday slot, live (New Year's Eve warning, as planned).
+COLD HEALTH ALERT (re-headlined 29 Dec 23:16; alert from 20:00 tonight; preview is the Southend fireworks picture, so Southend-area groups only): We Love Leigh-on-Sea + We Love Southend-on-Sea, We Love Shoeburyness and Thorpe Bay (all live). Every other Southend and Castle Point group already has it or has a Seax post pending.
+STILL PENDING 06:0x-06:2x (live check, skipped): Colchester community page (3), Spotted in Colchester, Colchester Community Notice Board, Stanway, Wivenhoe, Colchester (Essex) 5409, Colchester Community group 1832, Real All Things Colchester (review), Essex Is United (2), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Everything Epping Forest (2), Your Southend, Westcliff (review), My Southend on Sea, Southend-on-Sea Notice Board, Rayleigh peoples group, Layer de la Haye, Brightlingsea and surrounding.
+NOTIFICATIONS: approvals only (Mersea Locals all things local; earlier Tiptree Community Group, Maldon Burnham Chelmsford). No declines or removals.
+Groups today: 20 of 250 (20 posts).
+NEXT (07:02): no other weight 6+ story from today yet; yesterday's news stays unposted under the 22 Dec rule. Coroner lead may still go to any Colchester-area group whose pending post clears.
+
 # GROUPS DESK NOTE (29 Dec 21:1x, 21:02 run, Tue): NO POST CLICKS. NO ELIGIBLE GROUP FREE. NO RATE LIMIT.
 NO LIMIT SEEN: Facebook reachable, signed in as The Seax; no block, freeze, restriction, security check or login screen. No joins, comments or reactions.
 APPROVALS LOGGED: Frinton connect (drink-drive) and Maldon Burnham Chelmsford (HTG) now live. Brightlingsea and surrounding still pending. No declines or removals in notifications.
