@@ -8877,6 +8877,15 @@
    "result": "pending",
    "batch": "1230-1417-snow-e",
    "note": "14:02 run 30 Dec; single, Canvey wording; my_pending_content shows 1 post (admin approval); ?ref=fbg-canvey-island-friendly-page-2762; snowy church card"
+  },
+  {
+   "g": "the-hutton-brentwood-discuss-7770",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798640476342,
+   "h": "Essex snow warning issued for New Year's Day morning",
+   "result": "live",
+   "batch": "1230-1421-snow-f",
+   "note": "14:02 run 30 Dec; single, New Year's Eve travel wording; seen in my_posted_content; ?ref=fbg-the-hutton-brentwood-discuss-7770; snowy church card"
   }
  ],
  "joins": [
