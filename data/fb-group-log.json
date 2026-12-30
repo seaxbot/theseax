@@ -10011,6 +10011,15 @@
    "result": "pending",
    "note": "Groups desk 21:02 run; crosspost batch of 7; composer The Seax; gas hob picture card; checked in my_posted/my_pending",
    "batch": "1230-2106-braintree100"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "braintree-100-household-energy-payment-bands-a-to-d-2027",
+   "t": 1798664941201,
+   "h": "Braintree households in bands A to D due £100 energy payment",
+   "result": "live",
+   "note": "Groups desk 21:02 run; single (two groups called Braintree Hub, posted from the group page by id); composer The Seax; gas hob picture card; live",
+   "batch": "1230-2112-braintree100-hub"
   }
  ],
  "joins": [
