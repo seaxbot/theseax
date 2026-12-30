@@ -1413,9 +1413,9 @@
   "after": 1,
   "h": 750,
   "kicker": "Where it happened",
-  "made": "2026-12-30T07:59:06Z",
+  "made": "2026-12-30T12:47:08Z",
   "road": "St Andrew's Avenue",
-  "sig": "[[\"St Andrew's Avenue\", \"Harwich Road\"], \"Colchester\", null]",
+  "sig": "[[\"St Andrew's Avenue\"], \"Colchester\", null]",
   "src": "/img/maps/colchester-st-andrews-avenue-closed-fatal-collision-pedestrian-30-december-2026.svg",
   "town": "Colchester",
   "w": 1200
