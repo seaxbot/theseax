@@ -8562,6 +8562,15 @@
    "result": "live",
    "batch": "1230-1117-officerz-b",
    "note": "11:02 run 30 Dec; crosspost from Coggeshall essex + Rayleigh, Rochford and CastlePoint Streetlife; new hook, panel findings only, officer not named; ?ref=fbg-x-essex; preview card removed to keep the added group; composer The Seax; fbcheck OK; legal check x3; both seen live"
+  },
+  {
+   "g": "essex-parents",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798629627000,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "pending",
+   "batch": "1230-1120-cold-c",
+   "note": "11:02 run 30 Dec; single (family group: young children among those most at risk, heat rooms to 18C); fireworks story picture in preview; ?ref=fbg-x-essex; composer The Seax; fbcheck OK; legal check x3; 'submitted to group admins for approval'"
   }
  ],
  "joins": [
