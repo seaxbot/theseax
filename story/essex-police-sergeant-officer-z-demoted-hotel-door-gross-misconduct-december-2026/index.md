@@ -1,12 +1,12 @@
-# Essex Police sergeant demoted after saying he could see colleague undressed
+# Essex Police sergeant demoted after conduct hearing
 
-**He made the comment at a junior officer's hotel room door on a work trip. A misconduct panel found he had a sexual motive.**
+**He told a junior officer he could see her undressed through her hotel room door. He also sent her hostile messages.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Published: Wednesday 30 December 2026, 08:14 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- He knocked more than once, then sent hostile messages
+- He knocked more than once, partly hoping to be let in
 - The panel ruled it was gross misconduct, but he keeps his job
 - Other allegations against him were not proven
 
@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Published:
 
 An Essex Police sergeant told a junior female officer he could see her undressed through the peephole of her hotel room door, a misconduct panel has found.
 
-He has been demoted to constable. The panel said there was a sexual motive and that his behaviour was intimidating, deliberate and targeted.
+He has been demoted to constable over his conduct as a whole, which the panel called intimidating, deliberate and targeted. It said he had a sexual motive in wanting to be let into her room.
 
 He was her supervisor on a police operation that involved an overnight stay. The panel ruled that his actions were gross misconduct.
 
