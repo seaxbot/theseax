@@ -9113,9 +9113,9 @@
    "s": "essex-more-than-500-drink-drug-driving-arrests-december-2026",
    "t": 1798561157000,
    "h": "Essex drink and drug driving arrests pass 500 in December",
-   "result": "pending",
+   "result": "live",
    "batch": "1229-1619-drinkdrive",
-   "note": "Trial 2 Dec, 16:02 run"
+   "note": "Trial 2 Dec, 16:02 run; live (comments notification seen 30 Dec 09:1x)"
   },
   {
    "g": "our-essex-8000",
@@ -9685,8 +9685,8 @@
    "s": "colchester-hospital-alison-richardson-coroner-report-gallbladder-surgery-december-2026",
    "t": 1798614304822,
    "h": "Colchester Hospital patient's fatal illness was avoidable, coroner finds",
-   "result": "pending",
-   "note": "Trial 2 Dec; 30 Dec 07:02 run, single, hospital picture, composer The Seax, held for admin approval"
+   "result": "live",
+   "note": "Trial 2 Dec; 30 Dec 07:02 run, single, hospital picture, composer The Seax, held for admin approval; live (comments notification seen 30 Dec 09:1x)"
   },
   {
    "g": "colchester-crimewatch-the-blocked-group-8472",
@@ -9747,7 +9747,7 @@
    "s": "coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026",
    "h": "Coryton: more than 300 jobs in plan for giant cold store on old oil refinery",
    "t": 1798621520000,
-   "result": "pending",
+   "result": "live",
    "batch": "1230-0905-coryton",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 6 from Your East Tilbury (?ref=fbg-x-thurrock), story's own render picture, composer The Seax, checked my_posted_content/my_pending_content"
   },
@@ -9765,9 +9765,45 @@
    "s": "coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026",
    "h": "Coryton: more than 300 jobs in plan for giant cold store on old oil refinery",
    "t": 1798621520000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0905-coryton",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 6 from Your East Tilbury (?ref=fbg-x-thurrock), story's own render picture, composer The Seax, checked my_posted_content/my_pending_content"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "t": 1798621695000,
+   "result": "live",
+   "batch": "1230-0908-officerz",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 4 from Essex UK Community (?ref=fbg-x-essex), police lights library picture, panel findings only, officer anonymous as in the report, composer The Seax, crosspost notifications checked"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "t": 1798621695000,
+   "result": "live",
+   "batch": "1230-0908-officerz",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 4 from Essex UK Community (?ref=fbg-x-essex), police lights library picture, panel findings only, officer anonymous as in the report, composer The Seax, crosspost notifications checked"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "t": 1798621695000,
+   "result": "live",
+   "batch": "1230-0908-officerz",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 4 from Essex UK Community (?ref=fbg-x-essex), police lights library picture, panel findings only, officer anonymous as in the report, composer The Seax, crosspost notifications checked"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "t": 1798621695000,
+   "result": "unconfirmed",
+   "batch": "1230-0908-officerz",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 4 from Essex UK Community (?ref=fbg-x-essex), police lights library picture, panel findings only, officer anonymous as in the report, composer The Seax, crosspost notifications checked"
   }
  ],
  "joins": [
