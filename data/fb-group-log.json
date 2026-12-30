@@ -9669,6 +9669,33 @@
    "result": "live",
    "note": "Groups desk 18:02 run; crosspost batch, west Essex wording with Met Office 10% to 25% disruption chance; composer The Seax, story picture card",
    "batch": "1230-1838-snow-mid"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655902858,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording; composer The Seax, story picture card",
+   "batch": "1230-1840-snow-maldon"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655902858,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording; composer The Seax, story picture card",
+   "batch": "1230-1840-snow-maldon"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655902858,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording; composer The Seax, story picture card",
+   "batch": "1230-1840-snow-maldon"
   }
  ],
  "joins": [
