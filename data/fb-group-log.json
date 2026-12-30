@@ -8913,6 +8913,15 @@
    "result": "pending",
    "batch": "1230-1430-snow-i",
    "note": "14:02 run 30 Dec; single, early start wording; my_pending_content shows 1 post (admin approval); ?ref=fbg-halstead-things-going-on; snowy church card"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798641217708,
+   "h": "Essex snow warning issued for New Year's Day morning",
+   "result": "live",
+   "batch": "1230-1433-snow-j",
+   "note": "14:02 run 30 Dec; single, Tendring seafront wording; seen in my_posted_content; ?ref=fbg-spotted-in-holland-on-sea-8313; snowy church card"
   }
  ],
  "joins": [
