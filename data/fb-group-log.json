@@ -9903,6 +9903,33 @@
    "result": "live",
    "note": "Groups desk 20:02 run; crosspost batch; panel-finding wording, nobody identified; composer The Seax, police picture card",
    "batch": "1230-2015-z"
+  },
+  {
+   "g": "chelmsford-maldon-wickford-localsconnect-0934",
+   "s": "wickford-missing-boy-tj-webb-15-police-appeal-december-2026",
+   "t": 1798661831313,
+   "h": "Wickford: Police appeal to find missing 15-year-old TJ Webb",
+   "result": "live",
+   "note": "Groups desk 20:02 run; crosspost batch; police facts only; EPBasildon checked 20:1x, appeal still latest, no found update; composer The Seax, police photo card; Rayleigh groups confirmed by crosspost notices",
+   "batch": "1230-2017-tj"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "wickford-missing-boy-tj-webb-15-police-appeal-december-2026",
+   "t": 1798661831313,
+   "h": "Wickford: Police appeal to find missing 15-year-old TJ Webb",
+   "result": "live",
+   "note": "Groups desk 20:02 run; crosspost batch; police facts only; EPBasildon checked 20:1x, appeal still latest, no found update; composer The Seax, police photo card; Rayleigh groups confirmed by crosspost notices",
+   "batch": "1230-2017-tj"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "wickford-missing-boy-tj-webb-15-police-appeal-december-2026",
+   "t": 1798661831313,
+   "h": "Wickford: Police appeal to find missing 15-year-old TJ Webb",
+   "result": "live",
+   "note": "Groups desk 20:02 run; crosspost batch; police facts only; EPBasildon checked 20:1x, appeal still latest, no found update; composer The Seax, police photo card; Rayleigh groups confirmed by crosspost notices",
+   "batch": "1230-2017-tj"
   }
  ],
  "joins": [
