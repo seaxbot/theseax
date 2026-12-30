@@ -9345,6 +9345,33 @@
    "result": "pending",
    "note": "Groups desk 18:02 run; single; submitted to admins for approval; composer The Seax, CGI warehouse picture card",
    "batch": "1230-1815-coryton"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654603104,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "pending",
+   "note": "Groups desk 18:02 run; crosspost batch (Epping Forest); composer The Seax, County Hall picture card",
+   "batch": "1230-1816-ev-epping"
+  },
+  {
+   "g": "epping-community-group-uk-4300",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654603104,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (Epping Forest); composer The Seax, County Hall picture card",
+   "batch": "1230-1816-ev-epping"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798654603104,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (Epping Forest); composer The Seax, County Hall picture card",
+   "batch": "1230-1816-ev-epping"
   }
  ],
  "joins": [
