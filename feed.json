@@ -14,6 +14,17 @@
  ],
  "items": [
   {
+   "id": "https://theseax.com/story/essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast/",
+   "url": "https://theseax.com/story/essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast/",
+   "title": "Cold health alert for Essex as temperatures drop for New Year",
+   "summary": "The alert runs from 8pm on Wednesday until Monday morning. New Year's Eve looks cold, with heavy rain on New Year's Day.",
+   "content_text": "The alert runs from 8pm on Wednesday until Monday morning. New Year's Eve looks cold, with heavy rain on New Year's Day.",
+   "date_published": "2026-12-30T08:10:03Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
    "id": "https://theseax.com/story/colchester-st-andrews-avenue-closed-fatal-collision-pedestrian-30-december-2026/",
    "url": "https://theseax.com/story/colchester-st-andrews-avenue-closed-fatal-collision-pedestrian-30-december-2026/",
    "title": "Colchester: woman dies after being hit by car on St Andrew's Avenue",
@@ -31,6 +42,28 @@
    "summary": "Alison Richardson, 54, died in December 2024 after waiting for gallbladder surgery. The coroner's report has now been published.",
    "content_text": "Alison Richardson, 54, died in December 2024 after waiting for gallbladder surgery. The coroner's report has now been published.",
    "date_published": "2026-12-30T05:31:18Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/maldon-osea-leisure-park-visitengland-gold-award-december-2026/",
+   "url": "https://theseax.com/story/maldon-osea-leisure-park-visitengland-gold-award-december-2026/",
+   "title": "Maldon's Osea Leisure Park strikes gold with VisitEngland award",
+   "summary": "The family-run holiday park, which already has a five-star rating, is heading into 2027 with a Gold Award as well.",
+   "content_text": "The family-run holiday park, which already has a five-star rating, is heading into 2027 with a Gold Award as well.",
+   "date_published": "2026-12-30T05:30:00Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026/",
+   "url": "https://theseax.com/story/coryton-thames-enterprise-park-refrigerated-warehouse-plan-300-jobs-december-2026/",
+   "title": "Coryton: more than 300 jobs in plan for giant cold store on old oil refinery",
+   "summary": "A temperature-controlled warehouse almost 50 metres tall is proposed for Thames Enterprise Park. Thurrock Council has yet to decide.",
+   "content_text": "A temperature-controlled warehouse almost 50 metres tall is proposed for Thames Enterprise Park. Thurrock Council has yet to decide.",
+   "date_published": "2026-12-30T05:30:00Z",
    "tags": [
     "News"
    ]
@@ -454,17 +487,6 @@
    ]
   },
   {
-   "id": "https://theseax.com/story/essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast/",
-   "url": "https://theseax.com/story/essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast/",
-   "title": "Cold health alert for Essex as temperatures drop for New Year",
-   "summary": "The alert runs from 8pm on Wednesday until Monday morning. New Year's Eve looks cold, with heavy rain on New Year's Day.",
-   "content_text": "The alert runs from 8pm on Wednesday until Monday morning. New Year's Eve looks cold, with heavy rain on New Year's Day.",
-   "date_published": "2026-12-28T08:32:36Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
    "id": "https://theseax.com/story/essex-nhs-chief-tom-abell-thanks-brilliant-staff-christmas-new-year-2026/",
    "url": "https://theseax.com/story/essex-nhs-chief-tom-abell-thanks-brilliant-staff-christmas-new-year-2026/",
    "title": "Essex NHS chief thanks 'brilliant' staff working over the holidays",
@@ -649,28 +671,6 @@
    "date_published": "2026-12-27T05:29:15Z",
    "tags": [
     "News"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/s-preview-southend-hornchurch-2026-12-26/",
-   "url": "https://theseax.com/story/s-preview-southend-hornchurch-2026-12-26/",
-   "title": "Southend beat Hornchurch 2-1 as substitute Colclough hits winner",
-   "summary": "Lewys Twamley's opener was Southend United's 100th league goal of 2026. More than 10,500 people were at Roots Hall.",
-   "content_text": "Lewys Twamley's opener was Southend United's 100th league goal of 2026. More than 10,500 people were at Roots Hall.",
-   "date_published": "2026-12-26T23:16:13Z",
-   "tags": [
-    "Sport"
-   ]
-  },
-  {
-   "id": "https://theseax.com/story/s-preview-colchester-barnet-2026-12-26/",
-   "url": "https://theseax.com/story/s-preview-colchester-barnet-2026-12-26/",
-   "title": "Colchester United lose 2-0 at Barnet and drop to 20th in League Two",
-   "summary": "Goals either side of half-time gave the leaders the win. The U's are now two points above the relegation places.",
-   "content_text": "Goals either side of half-time gave the leaders the win. The U's are now two points above the relegation places.",
-   "date_published": "2026-12-26T23:16:13Z",
-   "tags": [
-    "Sport"
    ]
   }
  ]
