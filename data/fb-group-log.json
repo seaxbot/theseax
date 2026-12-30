@@ -8634,6 +8634,15 @@
    "result": "live",
    "batch": "1230-1217-oz-d",
    "note": "12:02 run 30 Dec; single, panel findings only, officer anonymous; seen 'Just now' on the group feed; ?ref=fbg-silver-end-news-and-events; police picture card"
+  },
+  {
+   "g": "mersea-locals-all-things-local-7516",
+   "s": "essex-weather-new-years-eve-dry-cold-new-years-day-2027-rain-forecast",
+   "t": 1798633255690,
+   "h": "Cold health alert for Essex as temperatures drop for New Year",
+   "result": "pending",
+   "batch": "1230-1220-wx-b",
+   "note": "12:02 run 30 Dec; single; 'submitted to group admins for approval'; ?ref=fbg-mersea-locals-all-things-local-7516; story picture (fireworks)"
   }
  ],
  "joins": [
