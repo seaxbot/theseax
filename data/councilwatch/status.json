@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:07:31.377133+00:00",
+ "at": "2026-12-30T21:39:33.732716+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -41,10 +41,10 @@
    "name": "Tendring District Council",
    "system": "mg",
    "base": "https://tdcdemocracy.tendringdc.gov.uk",
-   "meetings": 4,
+   "meetings": 0,
    "changed": 0,
-   "state": "ok",
-   "note": ""
+   "state": "unreachable",
+   "note": "calendar 502 HTTP Error 502: Bad Gateway"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -88,8 +88,8 @@
    "base": "https://cmis.essex.gov.uk/essexcmis5",
    "meetings": 0,
    "changed": 0,
-   "state": "refused",
-   "note": "robots.txt disallows"
+   "state": "unreachable",
+   "note": "committees 502 HTTP Error 502: Bad Gateway"
   },
   "colchester": {
    "name": "Colchester City Council",
@@ -142,11 +142,12 @@
   "southend": 2,
   "epping": 2,
   "maldon": 6,
-  "tendring": 6,
+  "tendring": 2,
   "harlow": 2,
   "basildon": 2,
   "brentwood": 2,
   "uttlesford": 2,
+  "essex": 1,
   "rochford": 1,
   "chelmsford": 7
  }
