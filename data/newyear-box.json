@@ -12,7 +12,7 @@
   {"kind": "trains", "title": "Trains", "until": "2027-01-04T00:00:00Z",
    "lines": ["<b>Greater Anglia:</b> buses replace trains between Shenfield or Ingatestone and Newbury Park until the end of Sunday 3 January.",
              "Trains still run between Shenfield and Southend Victoria, Colchester and Clacton.",
-             "<b>c2c:</b> London trains use Fenchurch Street only. Buses replace trains on the Rainham line until the end of Tuesday 29 December."],
+             "<b>c2c:</b> London trains use Fenchurch Street only."],
    "links": [["Greater Anglia", "https://www.greateranglia.co.uk/about-us/news-desk/news-articles/christmas-engineering-work-improve-reliability-great-eastern-main"], ["c2c", "https://www.c2c-online.co.uk/media-centre/latest-news/festive-travel-from-14-december-4-january/"]]},
   {"kind": "buses", "title": "Buses", "until": "2027-01-04T00:00:00Z",
    "lines": ["<b>27 and 28 December:</b> First and Arriva run a Sunday service.",
