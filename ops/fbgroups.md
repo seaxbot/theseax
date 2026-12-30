@@ -1,3 +1,11 @@
+# OWNER PUSH (Wed 30 Dec 2026, 12:33: "Put into top stories and Facebook groups"): CHELMSFORD CITY SACK MARK COOPER. TODAY ONLY, FIRST FROM THE 13:02 RUN, ONCE PER GROUP.
+
+- Story: "chelmsford-city-sack-manager-mark-cooper-december-2026", https://theseax.com/story/chelmsford-city-sack-manager-mark-cooper-december-2026/ (add the usual ?ref tag).
+- WHERE: every Chelmsford-area group that allows news first, biggest first, then football and sport groups, then Billericay and Braintree groups (both beat Chelmsford this week), then Essex-wide news groups. Not other town groups. Each group's rules, off and hold groups, pending posts and all standing limits apply.
+- HOOK, a different one for each batch, ONLY from these checked facts: the club announced it on Wednesday; three defeats in 10 days (3-2 at Truro, 3-2 at home to Braintree, 3-0 at Billericay); only one defeat in the 21 league games before that; tenth, two points off the play-offs; eight months in the job; next game Dagenham & Redbridge away on Saturday. A neutral question is fine ("Clarets fans, is it the right call?").
+- The club gave NO reason: never say he was sacked "because of" or "over" the results. No replacement is known: no names.
+- Preview must show the photo of Mark Cooper, not the club badge. If it shows the badge, scrape the link in the Sharing Debugger first.
+
 # OWNER PUSH (Mon 28 Dec 2026, 20:22: "You can share to witham groups on Facebook"): WITHAM RUNNER DIES. WITHAM GROUPS ONLY, FROM THE 21:02 RUN, ONCE EACH. Replaces the 20:16 do-not-post note.
 
 NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
