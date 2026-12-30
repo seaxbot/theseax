@@ -14,7 +14,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Cha
 
 The mother of the man who murdered Chafford Hundred student Henry Nowak will have another chance to fight her deportation.
 
-The Upper Tribunal, which deals with immigration cases, confirmed on Wednesday 30 December that a hearing will take place on 6 January, BBC News reports. It is due to be held at Field House in London.
+The Upper Tribunal, which deals with immigration cases, confirmed on Wednesday 30 December that a hearing will take place on 6 January. It is due to be held at Field House in London.
 
 ## What will the hearing decide?
 
