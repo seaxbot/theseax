@@ -10065,6 +10065,15 @@
    "result": "live",
    "note": "Groups desk 21:02 run; crosspost batch of 5 (groups with no weather story today); cold health alert county-wide plus west Essex snow wording only; composer The Seax; story picture card; all live",
    "batch": "1230-2118-snow"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "thurrock-by-elections-cost-31697-new-councillors-quit-grays-july-2026",
+   "t": 1798665258263,
+   "h": "Thurrock by-elections cost £31,697 after two new councillors quit",
+   "result": "pending",
+   "note": "Groups desk 21:02 run; single; figures only, no names or parties; composer The Seax; polling station picture card; submitted for admin approval",
+   "batch": "1230-2116-thurrock-byelections"
   }
  ],
  "joins": [
