@@ -314,7 +314,7 @@ COLD HEALTH ALERT (weight 7, Essex-wide): 3 more, now 17. Ongar Community Group 
 NOT POSTED: collision (lead) and coroner story: live check 12:1x, Colchester Community Notice Board (1), Spotted in Colchester (1), Community Crimewatch (2), Stanway (1), Wivenhoe (1), Colchester community page (3) all still pending; Greenstead takes Greenstead news only (it has the collision). Essex Traffic and Travel still has 4 old Seax posts pending. Also still pending 12:1x: My Southend on Sea, News Around Basildon, Rayleigh peoples group, Loughton Essex Group. No new weight 6+ story since 08:57. Prebuilt queue was over 2 hours old (built 01:49 UTC), so ignored.
 LOG FIXES: Colchester Crimewatch (the Blocked Group) collision post and UNITED THURROCK FORUM drink-drive post approved (notifications), both now live. Greenstead collision post approval seen again (already live).
 NOTIFICATIONS: comments only otherwise; no declines or removals.
-Groups today: 84 of 250 (98 posts).
+Groups today: 79 of 250 (98 posts).
 NEXT (13:02): the Chelmsford City / Mark Cooper OWNER PUSH at the top of this file first; then collision and coroner to any Colchester group whose pending post clears (check the Essex Police page first; if the road has reopened, say "was closed").
 
 # GROUPS DESK NOTE (30 Dec 11:2x, 11:02 run, Wed): 7 POST CLICKS, 17 GROUP POSTS (15 LIVE, 2 PENDING), NO RATE LIMIT.
