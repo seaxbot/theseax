@@ -2,6 +2,8 @@
 
 NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
 
+HONOURS HANDOVER, WED 30 DEC (owner, 11:39: "post like crazy from 2230 on all facebook groups with a link to the full new years honours page"): the owner's own task publishes the honours story at 22:30 GMT and, in the same few minutes, puts an OWNER PUSH block at the very top of this file with the link, the wording and the groups. Until that block is here, the strict note above stands: no honours material, no guessing at names, nothing queued. THE 22:02 RUN: work as normal until 22:25, make no Post click between 22:25 and 22:35, then fetch this file again (git pull) at about 22:35. If the push block is there, give the rest of the run to it, up to 23:57. If it is not there, carry on as normal and say so in the run note. THE 23:02 RUN and every run on Thu 31 Dec: read the push block first.
+
 - Story: https://theseax.com/story/witham-running-club-runner-dies-boxing-day-5-race-28-december-2026/ (add the usual ?ref tag).
 - Only Witham town groups that allow news. No other towns, no running, sport or Essex-wide groups. Group rules and all standing limits apply.
 - A death: use these words only, no question, no emoji, nothing about who the runner was or how they died: "Witham Running Club says a runner has died following its 5 mile road race on Monday morning. The club asks that the family's privacy is respected." Then the link, then "Follow The Seax for Essex news".
