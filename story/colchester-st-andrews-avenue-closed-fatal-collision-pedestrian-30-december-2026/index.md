@@ -1,6 +1,6 @@
 # Colchester: woman dies after being hit by car on St Andrew's Avenue
 
-**The road is closed between Harwich Road and the Magic Roundabout. Police want to hear from the driver of a white Fiesta.**
+**The road is closed between Harwich Road and the Magic Roundabout.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Wednesday 30 December 2026, 07:57 (UK time). Section: News. Topic: Transport.
 
