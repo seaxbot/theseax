@@ -1,14 +1,202 @@
 {
- "_note": "Pinned at the top of the front page between 'from' and 'until' (UTC), then shown as a card in the News section until 'newsUntil'. Owner's story. \"style\": \"notice\" (owner's choice, 13 Nov 2026) shows only a slim site-notice strip linking to the story, and no big card or News card. The newsroom never edits this file. Owner removed the site-notice strip at 19:31 on 13 Nov 2026. 21 Nov 2026: owner pinned the Brentwood School review story as a weekend special report; while a full card is pinned its story is not repeated in the lead slots or News grid. 22 Nov 2026: the pin ended at 06:00 and the story now sits first under the lead (edition \"front\"), so the extra News card was switched off (newsUntil brought back to 06:00) after the owner saw the story on the page twice.",
- "id": "brentwood-school-safeguarding-review-british-fencing-own-review",
- "from": "2026-11-21T08:55:00Z",
- "until": "2026-11-22T06:00:00Z",
- "newsUntil": "2026-11-22T06:00:00Z",
- "kicker": "Special report",
- "place": "Brentwood",
- "headline": "Brentwood School coach Gareth Stafford Bull likely abused pupils, review finds",
- "summary": "The school's own independent review says the fencing coach probably harmed a number of boys through the 1980s and 1990s, and that former pupils who came forward years later were brushed off. British Fencing is now launching its own inquiry.",
- "image": "/img/people/brentwood-school-tower-wide.jpg?v=1",
- "alt": "Picture: Brentwood School",
- "url": "/story/brentwood-school-safeguarding-review-british-fencing-own-review/"
+ "_note": "Owner's New Year Honours special (30 Dec 2026): a big picture box that leads the front page from 22:30 GMT on Wed 30 Dec, drawn by renderPinned() when \"style\" is \"honours\". While it is up its story is not repeated in the lead slots or News grid. The newsroom never edits this file.",
+ "id": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
+ "from": "2026-12-30T22:30:00Z",
+ "until": "2026-12-31T22:30:00Z",
+ "newsUntil": "2026-12-31T22:30:00Z",
+ "style": "honours",
+ "kicker": "New Year Honours",
+ "place": "Essex",
+ "headline": "Essex cricket pioneer who ran record World Cup made MBE",
+ "summary": "Cricket boss Beth Barrett-Wild leads 24 Essex names in the New Year Honours. A husband and wife and a care home breakfast assistant join her.",
+ "image": "/img/honours/beth-barrett-wild-lead.webp",
+ "alt": "Beth Barrett-Wild",
+ "url": "/story/essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured/",
+ "honours": {
+  "title": "New Year Honours",
+  "strap": "24 Essex people honoured by the King",
+  "lead": {
+   "kicker": "MBE for services to cricket",
+   "dek": "Beth Barrett-Wild was the only girl at her village club. This summer she ran a Women's T20 World Cup watched by 245,815 fans.",
+   "cta": "Read the full story"
+  },
+  "side": [
+   {
+    "i": "/img/honours/stephen-and-denise-burke-side.webp",
+    "alt": "Stephen and Denise Burke",
+    "kicker": "Husband and wife",
+    "headline": "Couple who bring generations together both become OBEs"
+   },
+   {
+    "i": "/img/honours/leone-scot-simmonds-side.webp",
+    "alt": "Leone Scot Simmonds",
+    "kicker": "British Empire Medal",
+    "headline": "Care home breakfast assistant honoured for nursing"
+   }
+  ],
+  "sub": "Meet the rest of the Essex 24",
+  "foot": "Read about all 24 Essex people honoured",
+  "people": [
+   {
+    "s": "derek-hopkins",
+    "n": "Derek Hopkins",
+    "g": "KPM",
+    "t": "Essex Police",
+    "l": "Police volunteer for more than four decades",
+    "i": "/img/honours/derek-hopkins.webp"
+   },
+   {
+    "s": "sonia-shaljean",
+    "n": "Sonia Shaljean",
+    "g": "MBE",
+    "t": "Brightlingsea",
+    "l": "Founder of Lads Need Dads",
+    "i": "/img/honours/sonia-shaljean.webp"
+   },
+   {
+    "s": "roy-whitehead",
+    "n": "Roy Whitehead",
+    "g": "MBE",
+    "t": "Billericay",
+    "l": "Led Chelmsford City Council for 16 years",
+    "i": "/img/honours/roy-whitehead.webp"
+   },
+   {
+    "s": "carole-denford",
+    "n": "Carole Denford",
+    "g": "MBE",
+    "t": "Maldon",
+    "l": "Pioneer of the hat trade",
+    "i": "/img/honours/carole-denford.webp"
+   },
+   {
+    "s": "naman-julka-anderson",
+    "n": "Naman Julka-Anderson",
+    "g": "MBE",
+    "t": "Billericay",
+    "l": "Radiographer and equity campaigner",
+    "i": "/img/honours/naman-julka-anderson.webp"
+   },
+   {
+    "s": "joanne-harrison",
+    "n": "Joanne Harrison",
+    "g": "OBE",
+    "t": "Colchester",
+    "l": "National voice for SEND families",
+    "i": "/img/honours/joanne-harrison.webp"
+   },
+   {
+    "s": "ken-porter",
+    "n": "Ken Porter",
+    "g": "BEM",
+    "t": "Basildon",
+    "l": "Basildon's local historian",
+    "i": "/img/honours/ken-porter.webp"
+   },
+   {
+    "s": "ellamy-fraser",
+    "n": "Ellamy Fraser",
+    "g": "BEM",
+    "t": "Clacton",
+    "l": "Founder of a Tendring recycling scheme",
+    "i": "/img/honours/ellamy-fraser.webp"
+   },
+   {
+    "s": "sharon-nicholson",
+    "n": "Sharon Nicholson",
+    "g": "MBE",
+    "t": "Braintree",
+    "l": "Flight instructor and champion of women pilots",
+    "i": "/img/honours/sharon-nicholson.webp"
+   },
+   {
+    "s": "diane-gilson-butler",
+    "n": "Diane Gilson-Butler",
+    "g": "MBE",
+    "t": "Harlow",
+    "l": "Guide to Epping Forest's young councillors",
+    "i": "/img/honours/diane-gilson-butler.webp"
+   },
+   {
+    "s": "nicola-ranger",
+    "n": "Nicola Ranger",
+    "g": "OBE",
+    "t": "Chelmsford",
+    "l": "LSE climate and nature finance expert",
+    "i": "/img/honours/nicola-ranger.webp"
+   },
+   {
+    "s": "annette-cracknell",
+    "n": "Annette Cracknell",
+    "g": "MBE",
+    "t": "Chelmsford",
+    "l": "Leader in cancer pharmacy",
+    "i": "/img/honours/annette-cracknell.webp"
+   },
+   {
+    "s": "tina-townsend",
+    "n": "Tina Townsend",
+    "g": "BEM",
+    "t": "Witham",
+    "l": "Witham community champion",
+    "i": "/img/honours/tina-townsend.webp"
+   },
+   {
+    "s": "julie-cushion",
+    "n": "Julie Cushion",
+    "g": "MBE",
+    "t": "Southend",
+    "l": "Southend community volunteer",
+    "i": "/img/honours/julie-cushion.webp"
+   },
+   {
+    "s": "tony-parfett",
+    "n": "Tony Parfett",
+    "g": "MBE",
+    "t": "Basildon",
+    "l": "Leads five Thurrock primary schools",
+    "i": "/img/honours/tony-parfett.webp"
+   },
+   {
+    "s": "navaratnam-ramanan",
+    "n": "Navaratnam Ramanan",
+    "g": "OBE",
+    "t": "Purfleet",
+    "l": "Ministry of Justice technology chief",
+    "i": "/img/honours/navaratnam-ramanan.webp"
+   },
+   {
+    "s": "gillian-thumpston",
+    "n": "Gillian Thumpston",
+    "g": "BEM",
+    "t": "Witham",
+    "l": "School trust chair",
+    "i": "/img/honours/gillian-thumpston.webp"
+   },
+   {
+    "s": "graham-catton",
+    "n": "Graham Catton",
+    "g": "OBE",
+    "t": "Leigh-on-Sea",
+    "l": "HM Revenue and Customs team leader",
+    "i": "/img/honours/medal-obe.svg"
+   },
+   {
+    "s": "claire-sanderson",
+    "n": "Claire Sanderson",
+    "g": "MBE",
+    "t": "Southend",
+    "l": "Leads a science talent scheme",
+    "i": "/img/honours/medal-mbe.svg"
+   },
+   {
+    "s": "billy-whitfield",
+    "n": "Billy Whitfield",
+    "g": "BEM",
+    "t": "Harlow",
+    "l": "Government security manager",
+    "i": "/img/honours/medal-bem.svg"
+   }
+  ]
+ }
 }

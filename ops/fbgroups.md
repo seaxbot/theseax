@@ -1,3 +1,32 @@
+# OWNER PUSH (Wed 30 Dec 2026, 11:39: "post like crazy from 2230 on all facebook groups with a link to the full new years honours page - with all the pics"): NEW YEAR HONOURS, THE ESSEX 24. FIRST IN EVERY RUN FROM 22:35 TONIGHT AND ALL DAY THU 31 DEC.
+THE EMBARGO LIFTED AT 22:30 GMT ON WED 30 DEC. For the groups desk this block replaces the strict "no honours material" note and the handover note below. Other desks: the story is the owner's and is live; do not rewrite it.
+- Story: https://theseax.com/story/essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured/ (add the usual ?ref tag). It is the full page: all 24 people, with every picture.
+- FIRST JOB of the first run after 22:35: post it once on The Seax Page itself (check the Page first; skip if it is already there). Page wording: "24 people from Essex are in the King's New Year Honours tonight. A cricket boss who ran a record-breaking World Cup, a husband and wife honoured together, a police volunteer of more than four decades and a care home breakfast assistant are among them. Meet them all, with pictures. Do you know someone on the list? Tell us below."
+- BEFORE THE FIRST CLICK: the preview must show the grid of faces and the headline "Essex cricket pioneer who ran record World Cup made MBE". If it shows a map, the branded card or nothing, scrape the exact link in the Sharing Debugger first.
+- WHERE: ALL suitable groups that allow news, once each, biggest first. Essex-wide groups first, then every town below with ITS OWN wording, so each post names that town's own people. A town group gets its town wording, never the Essex-wide one. Skip crime, traffic, jobs, selling and business-promotion groups.
+- ESSEX-WIDE WORDINGS (vary them):
+  A: "24 people from Essex are in the King's New Year Honours, from the woman who ran cricket's record-breaking World Cup to a care home breakfast assistant. Meet them all, with pictures."
+  B: "A husband and wife, a police volunteer of more than four decades and a pioneer of the hat trade. Here is everyone from Essex in the New Year Honours."
+  C: "Do you know any of them? These are the 24 Essex people honoured by the King, and what each of them did."
+- TOWN WORDINGS (use the one for that town; each is true to the story, do not add to it):
+  Colchester, Wivenhoe, Great Horkesley, Kelvedon: "Five people from the Colchester area are in the New Year Honours: cricket's Beth Barrett-Wild, Joanne Harrison, Stephen and Denise Burke, and Leone Scot Simmonds of Horkesley Manor care home."
+  Chelmsford: "Former council leader Roy Whitehead, cricket boss Beth Barrett-Wild, who was born in Chelmsford, Professor Nicola Ranger and cancer pharmacist Netty Cracknell are all in the New Year Honours."
+  Billericay: "Two Billericay names are in the New Year Honours: Roy Whitehead, who led Chelmsford City Council for 16 years, and cancer radiographer Naman Julka-Anderson."
+  Witham: "Witham has two names in the New Year Honours: Tina Townsend, for services to the community, and Gillian Thumpston, for services to education. Congratulations to both."
+  Braintree, Silver End: "Silver End's Derek Hopkins, a police volunteer for more than four decades, receives the King's Police Medal, and Braintree flight instructor Sharon Nicholson becomes an MBE."
+  Basildon, Laindon, Langdon Hills: "Local historian Ken Porter, chairman of Basildon Heritage, receives the British Empire Medal in the New Year Honours. Tony Parfett, of Basildon, becomes an MBE for services to education."
+  Thurrock, South Ockendon, Aveley, Purfleet: "Tony Parfett, who leads five Thurrock primary schools, becomes an MBE in the New Year Honours. Navaratnam Ramanan, of Purfleet, becomes an OBE for public service."
+  Southend, Leigh-on-Sea: "Julie Cushion is made an MBE for services to the community in Southend. Claire Sanderson, of Southend, and Graham Catton, of Leigh-on-Sea, are also in the New Year Honours."
+  Clacton, Tendring: "Ellamy Fraser, whose recycling scheme began with baby wipe packets and now has 25 drop-off points across Tendring, receives the British Empire Medal."
+  Brightlingsea: "Sonia Shaljean, of Brightlingsea, who founded Lads Need Dads to mentor boys growing up without a father figure, becomes an MBE in the New Year Honours."
+  Maldon: "Carole Denford, of Maldon, who opened The Hat Shop in Covent Garden and founded The Hat Magazine, becomes an MBE for services to the hat industry."
+  Harlow, Epping Forest: "Diane Gilson-Butler, who has guided Epping Forest's youth councillors for years, becomes an MBE. Billy Whitfield, of Harlow, receives the British Empire Medal."
+  Cricket and sport groups: "Beth Barrett-Wild, who played for Essex Women and ran this summer's record-breaking Women's T20 World Cup, becomes an MBE in the New Year Honours."
+- Each post: the wording, then the link, then "Follow The Seax for Essex news".
+- KEEP IT FAIR AND KIND: this is good news about private people. Facts only from the story. Do not tag anyone, do not add ages, addresses or anything not in the story, and do not guess at what an honour was "really" for. No politics: Roy Whitehead led the council, nothing about parties. Never like or reply to a comment. If a comment says we have a fact wrong, name the group in the run note and start the summary with "ALERT:".
+- DATE: tonight say "tonight" or nothing. On Thursday 31 Dec never say "today" or "tonight": say "in the New Year Honours".
+- All standing rules apply: group rules read, no Seax post pending, never twice in a group, at most 3 Seax posts in a group a day, at least 1 minute between Post clicks, post as the Page only, never before 06:00 or after 23:59, and stop the run at once on any Facebook warning or rate-limit message (then log it and email the owner). Reach is not worth a block. Give this story's group count in each run note.
+
 # OWNER PUSH (Wed 30 Dec 2026, 12:33: "Put into top stories and Facebook groups"): CHELMSFORD CITY SACK MARK COOPER. TODAY ONLY, FIRST FROM THE 13:02 RUN, ONCE PER GROUP.
 
 - Story: "chelmsford-city-sack-manager-mark-cooper-december-2026", https://theseax.com/story/chelmsford-city-sack-manager-mark-cooper-december-2026/ (add the usual ?ref tag).
