@@ -1,4 +1,4 @@
-# Essex Police sergeant demoted after conduct hearing
+# Essex Police sergeant demoted after misconduct hearing
 
 **He told a junior officer he could see her undressed through her hotel room door. He also sent her hostile messages.**
 
