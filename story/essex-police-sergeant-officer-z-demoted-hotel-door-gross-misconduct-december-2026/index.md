@@ -1,4 +1,4 @@
-# Essex sergeant demoted for telling colleague he could see her undressed
+# Essex Police sergeant demoted after saying he could see colleague undressed
 
 **He made the comment at a junior officer's hotel room door on a work trip. A misconduct panel found he had a sexual motive.**
 
