@@ -8481,6 +8481,24 @@
    "result": "live",
    "batch": "1230-1107-cold",
    "note": "11:02 run 30 Dec; crosspost from Chelmsford Community (UK) 3332 (Wednesday, its business day) + Add groups; hook: yellow cold health alert 8pm tonight to 8am Monday, check on older neighbours, feels like 0C at midnight NYE; ?ref=fbg-x-essex; preview card removed to keep the added groups; composer The Seax; fbcheck OK; legal check x3; all seen in my_posted_content"
+  },
+  {
+   "g": "harwich-dovercourt-crime-group",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "t": 1798629060000,
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "result": "live",
+   "batch": "1230-1111-officerz",
+   "note": "11:02 run 30 Dec; crosspost from Harwich/dovercourt Crime Group (county police story) + NEW Beaulieu Residents Group; panel findings only, officer not named; ?ref=fbg-x-essex; preview card removed to keep the added group; composer The Seax; fbcheck OK; legal check x3"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "t": 1798629060000,
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "result": "live",
+   "batch": "1230-1111-officerz",
+   "note": "11:02 run 30 Dec; crosspost from Harwich/dovercourt Crime Group (county police story) + NEW Beaulieu Residents Group; panel findings only, officer not named; ?ref=fbg-x-essex; preview card removed to keep the added group; composer The Seax; fbcheck OK; legal check x3"
   }
  ],
  "joins": [
