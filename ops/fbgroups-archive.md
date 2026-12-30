@@ -1937,3 +1937,19 @@ NOTIFICATIONS: approvals only (Chelmsford Community (UK), Wickford Chinwag x2, S
 Groups today: 97 of 250 (145 posts).
 NEXT (16:02): Mark Cooper to any pending-blocked group above that has cleared (live check first); TJ Webb to Wickford, Basildon and Billericay groups whose pending post clears, ONLY after checking he is still missing; snow warning to bigger groups as their pending posts clear.
 
+
+# GROUPS DESK NOTE (30 Dec 16:3x, 16:02 run, Wed): 6 POST CLICKS, 14 GROUP POSTS (13 LIVE, 1 PENDING), NO RATE LIMIT.
+NO LIMIT SEEN: 6 Post clicks 16:06 to 16:19 UK (3 crosspost batches, 3 singles), 3 minutes or more apart, composer "The Seax" every time, story picture card on every post. No block, freeze, restriction, security check or login screen. No joins, comments or reactions. No honours material touched.
+LESSON: a "Your post was crossposted to X" notification does NOT mean live. UNITED THURROCK FORUM showed the notice but my_pending_content held the post. Check my_pending_content for every added group before logging it live.
+CHELMSFORD CITY / MARK COOPER OWNER PUSH: still 14 groups. Live check 16:0x: Chelmsford Gossip (3), Chelmsford and Maldon Community (3), Braintree Essex Community (1), Essex Is United (2) still pending; no other Chelmsford, football, Billericay or Braintree town group is free.
+STORM ERIC SNOW WARNING (headline now "west Essex"): 9 more, now 33, all live, west Essex wording only (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground, most of the county more likely heavy rain). Batch from Radwinter + Saffron Walden Community, Ongar Community Group, Loughton Life, Loughton Mums & Dads and Everyone; batch from Spotted in Harlow 1919 (opened by group id: the Add groups list shows two "Spotted in Harlow", never tick by name) + Loughton community, Local support North Weald & Epping, Epping Newbies.
+OFFICER Z DEMOTION: 3 more, now 31. Crimewatch Colchester & Surrounding Areas and Waltham abbey community safety (live); UNITED THURROCK FORUM (pending). Panel-finding wording, nobody identified.
+CORONER REPORT (lead): Spotted in Colchester (approved within a minute, live). Now 18.
+TJ WEBB, 15, MISSING: The peoples of the Basildon (live), police facts only; EPBasildon checked 16:1x, no "found" update. Now 9. Still pending-blocked: Wickford Village Group (1), Basildon & surroundings crimewatch (1). Rayleigh groups left out (Rayleigh and Rochford district stories only).
+STILL PENDING-BLOCKED (live check 16:0x to 16:2x): Maldon Essex Local (1), OFFICIAL SPOTTED IN CLACTON (1), Wickford Chit Chat (1), South Ockendon News (1, review), United Thurrock Forum (1, today's Z post).
+POOL RUNNING DRY: every free group has had today's fitting stories; the rest are pending-blocked. A scan of groups/joins found no unvetted Essex town or news group worth adding (the unlisted ones are buy-and-sell, business, school, nostalgia, outside Essex or single-interest).
+HELD ON LEGAL GROUNDS: Henry Nowak killer's mother hearing (as before; owner may decide).
+NOTIFICATIONS: approvals and crossposts only; comments otherwise; no declines or removals.
+Groups today: 103 of 250 (159 posts).
+NEXT (17:02): live-check the pending-blocked big groups above and post the best story the moment one clears; TJ Webb only after checking EPBasildon; Coryton to UNITED THURROCK FORUM once its Z post clears; any new weight 6+ story first.
+
