@@ -8895,6 +8895,15 @@
    "result": "live",
    "batch": "1230-1424-snow-g",
    "note": "14:02 run 30 Dec; single, Essex-wide early start wording; seen in my_posted_content; ?ref=fbg-epping-community-group-uk-4300; snowy church card"
+  },
+  {
+   "g": "wickford-local",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798640845201,
+   "h": "Essex snow warning issued for New Year's Day morning",
+   "result": "live",
+   "batch": "1230-1427-snow-h",
+   "note": "14:02 run 30 Dec; single, Wickford wording; seen in my_posted_content; ?ref=fbg-wickford-local; snowy church card"
   }
  ],
  "joins": [
