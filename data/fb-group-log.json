@@ -9801,7 +9801,7 @@
    "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
    "h": "Essex Police sergeant demoted after misconduct hearing",
    "t": 1798621695000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0908-officerz",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost batch of 4 from Essex UK Community (?ref=fbg-x-essex), police lights library picture, panel findings only, officer anonymous as in the report, composer The Seax, crosspost notifications checked"
   },
@@ -9864,7 +9864,7 @@
    "s": "thurrock-by-elections-cost-31697-new-councillors-quit-grays-july-2026",
    "h": "Thurrock by-elections cost £31,697 after two new councillors quit",
    "t": 1798621908000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0911-byelections",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, crosspost from Essex politics, planning and local democracy news (?ref=fbg-x-thurrock), story's own polling station picture, figures only, no party comment, composer The Seax"
   },
@@ -9918,7 +9918,7 @@
    "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
    "h": "Essex Police sergeant demoted after misconduct hearing",
    "t": 1798622160000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0916-officerz-b",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, second batch (biggest free town groups for an Essex-wide story) from The original City of Southend On Sea Group (?ref=fbg-x-essex), police lights library picture, panel findings only, composer The Seax; NOTE only 1m44s after the previous click (clock misread)"
   },
@@ -9927,9 +9927,45 @@
    "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
    "h": "Essex Police sergeant demoted after misconduct hearing",
    "t": 1798622160000,
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "1230-0916-officerz-b",
    "note": "Trial 2 Dec; 30 Dec 09:02 run, second batch (biggest free town groups for an Essex-wide story) from The original City of Southend On Sea Group (?ref=fbg-x-essex), police lights library picture, panel findings only, composer The Seax; NOTE only 1m44s after the previous click (clock misread)"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "t": 1798622348000,
+   "result": "pending",
+   "batch": "1230-0919-officerz-c",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, third batch (big free town groups, Essex-wide story) from Chelmsford Community (UK) 3645, the ENGLAND badge group, not the 114k one (?ref=fbg-x-essex), police lights library picture, panel findings only, composer The Seax"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "t": 1798622348000,
+   "result": "live",
+   "batch": "1230-0919-officerz-c",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, third batch (big free town groups, Essex-wide story) from Chelmsford Community (UK) 3645, the ENGLAND badge group, not the 114k one (?ref=fbg-x-essex), police lights library picture, panel findings only, composer The Seax"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "t": 1798622348000,
+   "result": "live",
+   "batch": "1230-0919-officerz-c",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, third batch (big free town groups, Essex-wide story) from Chelmsford Community (UK) 3645, the ENGLAND badge group, not the 114k one (?ref=fbg-x-essex), police lights library picture, panel findings only, composer The Seax"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "essex-police-sergeant-officer-z-demoted-hotel-door-gross-misconduct-december-2026",
+   "h": "Essex Police sergeant demoted after misconduct hearing",
+   "t": 1798622348000,
+   "result": "live",
+   "batch": "1230-0919-officerz-c",
+   "note": "Trial 2 Dec; 30 Dec 09:02 run, third batch (big free town groups, Essex-wide story) from Chelmsford Community (UK) 3645, the ENGLAND badge group, not the 114k one (?ref=fbg-x-essex), police lights library picture, panel findings only, composer The Seax"
   }
  ],
  "joins": [
