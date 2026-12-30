@@ -64,9 +64,9 @@ Assistant Chief Constable Glen Pavelin, who grew up in the village, has said Mr 
 
 **Diane Gilson-Butler, of Harlow, MBE.** She is Young Person's Officer at Epping Forest District Council, where she has guided Epping Forest Youth Council and its members' projects on safety, scams and the cost of living. It brings together 23 young people from eight secondary schools and a college. The Jack Petchey Foundation has also given her a long-service award for more than 15 years as a coordinator of its achievement scheme. Her honour is for services to young people in Harlow and Epping Forest.
 
-**Tony Parfett, of Basildon, MBE.** He is chief executive of Catalyst Academies Trust, which runs five primary schools in Thurrock: Aveley, Benyon, Dilkes, Quarry Hill and Somers Heath. His honour is for services to education.
+**Tony Parfett, of Basildon, MBE.** He is chief executive of Catalyst Academies Trust, which runs five primary schools in Thurrock: Aveley, Benyon, Dilkes, Quarry Hill and Somers Heath. He became chief executive while executive headteacher of Dilkes and Quarry Hill. In a statement to a Department for Education election, he said Quarry Hill was rated outstanding within a year of his arrival. Benyon, he said, went from inadequate to good at its first full inspection in the trust. His honour is for services to education.
 
-**Gillian Thumpston, of Witham, BEM.** She chairs the trustees of Hornchurch Academy Trust and has served on its board since it was set up in 2017. Her medal is for services to education.
+**Gillian Thumpston, of Witham, BEM.** The honours list names her as chair of trustees of Hornchurch Academy Trust, which runs six infant and junior schools, most of them in Upminster and Rainham. She has been a member of the trust since it was formed in 2017. She chaired its board when Ofsted inspected Whybridge Junior School in 2025. Her medal is for services to education.
 
 ## Fairer cancer care
 
@@ -94,15 +94,15 @@ Away from work he has finished a full-distance Ironman, a 66-mile ultramarathon 
 
 **Ellamy Fraser, of Clacton, BEM.** She started the Tendring Primary Recycle Scheme after her youngest child was born, when she noticed that baby wipe packets could be recycled. After a few years collecting alone she set up a Facebook group, which now has about 7,500 members. Volunteers sort items left at 25 drop-off points across Tendring. The scheme has raised about £15,000 for the village school and charities, and a further £5,000 for school laptops. It also passes goods to hygiene banks and an animal rescue. Her medal is for services to environmental stewardship.
 
-**Tina Townsend, of Witham, BEM.** She was named Community Champion at the 2025 Pride of Essex Awards. Her medal is for services to the community in Witham.
+**Tina Townsend, of Witham, BEM.** She founded the Witham and Braintree Hubs and chairs their trustees. She was named Community Champion at the 2025 Pride of Essex Awards, held at Anglia Ruskin University. In 2023 the Witham Hub won the community award at the Witham Town Mayor's civic awards. Her medal is for services to the community in Witham.
 
-**Julie Cushion, of Southend, MBE.** Her honour is for services to the community in Southend.
+**Julie Cushion, of Southend, MBE.** She is a director of the Music Man Project, the Southend music charity for people with learning disabilities. Its performers have played the London Palladium and the Royal Albert Hall. She worked for many years in the Southend West constituency office, as parliamentary assistant to the late Sir David Amess and then to Anna Firth. She has also been a school governor and has supported Southend Citizens Advice and the Royal British Legion, Oracle Publications has reported. Her honour is for services to the community in Southend.
 
 ## Hats, flight and finance
 
 **Carole Denford, of Maldon, MBE.** She and her husband Nigel opened The Hat Shop in Neal Street, Covent Garden, in 1983, when hats were out of fashion. It stocked new British and international designers, drew customers including Annie Lennox, Boy George and Kim Wilde, and had queues outside. The couple built it into six shops before rising London rents drove them out. In 1999, with their daughter Alice, they founded The Hat Magazine, the industry's trade journal, and ran it for 18 years. In 2017 she called the meeting in a London pub that revived the British Hat Guild, and she is now its secretary. Her honour is for services to the international hat industry.
 
-**Sharon Nicholson, of Braintree, MBE.** A flight instructor since the early 1990s, she chaired the British Women Pilots' Association for six years. Her honour is for services to women in aviation.
+**Sharon Nicholson, of Braintree, MBE.** A flight instructor since the early 1990s, she chaired the British Women Pilots' Association for six years from December 2019. Membership almost doubled in her first 18 months, according to Stapleford Flight Centre, where she taught. She set up regional groups across the UK and simplified the scholarships that help women gain a first licence. A former corporate airline captain, she later became a senior flight safety inspector at the Civil Aviation Authority. Her honour is for services to women in aviation.
 
 **Professor Nicola Ranger, of Chelmsford, OBE.** She leads Earth Capital Nexus at the London School of Economics, launched in 2025 to make the value of nature count in financial decisions. She advises bodies including the World Bank and the Bank of England's climate risk forum. Her honour is for services to climate resilience, nature and international development.
 
@@ -140,6 +140,10 @@ Do you know someone on the list? Send your photos and memories to news@theseax.c
 - [CleanupUK](https://www.cleanupuk.org.uk/news/tendring-community)
 - [The British Hat Guild](https://www.thebritishhatguild.org.uk/carole-denford)
 - [London School of Economics](https://www.lse.ac.uk/people/nicola-ranger)
+- [Oracle Publications](https://oraclepublications.co.uk/general-interest/community-champion-julie-cushion-chosen-as-conservative-candidate-for-chalkwell/)
+- [Stapleford Flight Centre](https://flysfc.com/wp-content/uploads/2026/03/Take-Off-79.pdf)
+- [The Witham Hub](https://www.withamhub.co.uk/hub-chair-wins-pride-of-essex-community-champion-award/)
+- [Get Information about Schools](https://get-information-schools.service.gov.uk/Groups/Group/Details/16795)
 - [National Network of Parent Carer Forums speaker profile](https://igpp.org.uk/event/Special_Educational_Needs_and_Disabilities_conference_2026/speaker/11319)
 
 ---
