@@ -9513,8 +9513,8 @@
    "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
    "t": 1798655067130,
    "h": "Essex County Council lines up £518m of street car charger deals",
-   "result": "unconfirmed",
-   "note": "Groups desk 18:02 run; crosspost batch (county); composer The Seax, County Hall picture card; OUR ESSEX not yet showing, recheck",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (county); composer The Seax, County Hall picture card; OUR ESSEX not yet showing, recheck Showed in my_posted_content at 18:29.",
    "batch": "1230-1825-ev-county"
   },
   {
@@ -9525,6 +9525,33 @@
    "result": "live",
    "note": "Groups desk 18:02 run; single, opened by group id; composer The Seax, County Hall picture card",
    "batch": "1230-1826-ev-harlow"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655287204,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "pending",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground, most of county heavy rain); composer The Seax, story picture card",
+   "batch": "1230-1828-snow-tiptree"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655287204,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground, most of county heavy rain); composer The Seax, story picture card",
+   "batch": "1230-1828-snow-tiptree"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798655287204,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (yellow warning 3am to 3pm Fri, 2cm to 5cm on higher ground, most of county heavy rain); composer The Seax, story picture card",
+   "batch": "1230-1828-snow-tiptree"
   }
  ],
  "joins": [
