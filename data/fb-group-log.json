@@ -9723,6 +9723,42 @@
    "result": "live",
    "note": "Groups desk 18:02 run; crosspost batch, west Essex wording plus cold health alert from 8pm Wed; composer The Seax, story picture card",
    "batch": "1230-1841-snow-tendring2"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656126042,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (2cm to 5cm on higher ground, lower areas may only get rain); composer The Seax, story picture card",
+   "batch": "1230-1842-snow-beaulieu"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656126042,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (2cm to 5cm on higher ground, lower areas may only get rain); composer The Seax, story picture card",
+   "batch": "1230-1842-snow-beaulieu"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656126042,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (2cm to 5cm on higher ground, lower areas may only get rain); composer The Seax, story picture card",
+   "batch": "1230-1842-snow-beaulieu"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798656126042,
+   "h": "Storm Eric: snow warning for west Essex on New Year's Day",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch, west Essex wording (2cm to 5cm on higher ground, lower areas may only get rain); composer The Seax, story picture card",
+   "batch": "1230-1842-snow-beaulieu"
   }
  ],
  "joins": [
