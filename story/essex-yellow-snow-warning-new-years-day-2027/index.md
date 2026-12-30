@@ -1,18 +1,18 @@
 # Essex snow warning issued for New Year's Day morning
 
-**The Met Office yellow warning for snow covers Essex from 3am to 3pm on Friday 1 January.**
+**Snow could fall from the early hours of Friday until mid-afternoon, the Met Office says.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Wednesday 30 December 2026, 13:22 (UK time). Section: News. Topic: Weather.
 
 ## Key points
 
 - Yellow warning, the lowest of three levels
-- Runs from 3am to 3pm on Friday 1 January
+- Thurrock Council passed it on to residents on Wednesday
 - Also covers Hertfordshire, Cambridgeshire, Bedfordshire and Luton
 
 ## The story
 
-The Met Office has issued a yellow warning for snow across Essex for New Year's Day, from 3am to 3pm on Friday 1 January.
+Essex could wake up to snow on New Year's Day after the Met Office issued a yellow warning running from 3am to 3pm on Friday 1 January.
 
 The warning covers the East of England, including Essex, Hertfordshire, Cambridgeshire, Bedford, Central Bedfordshire and Luton. Thurrock Council passed it on to residents on Wednesday.
 

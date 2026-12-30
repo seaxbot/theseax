@@ -42,7 +42,7 @@ The year should start dry. Rain is likely from about 8am in Chelmsford, and heav
 
 It might, but it is far from certain. The Met Office's outlook for the East of England says there is potential for rain and snow on Friday. Its hourly forecast for Chelmsford shows only rain.
 
-No snow or ice warning covers Essex.
+Update, 30 December: the Met Office has since issued a [yellow warning for snow](https://theseax.com/story/essex-yellow-snow-warning-new-years-day-2027/) covering Essex from 3am to 3pm on New Year's Day.
 
 ## The weekend
 

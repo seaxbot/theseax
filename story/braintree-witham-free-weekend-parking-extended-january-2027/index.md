@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bra
 
 ## Key points
 
-- Free every Saturday and Sunday from 2 to 31 January
+- Free weekends run from 2 and 3 January to 30 and 31 January
 - Covers eight council car parks in Braintree and Witham
 - The council has no public car parks in Halstead
 
@@ -28,7 +28,7 @@ The council does not own any public car parks in Halstead, so the offer does not
 
 ## Why the council is doing it
 
-Kevin Bowers, the council's deputy leader and cabinet member for finance, said: "We know January can be a challenging time for both households and local businesses, so we're pleased to extend our free weekend parking offer throughout the month."
+Kevin Bowers is the council's deputy leader and cabinet member for finance. He said: "We know January can be a challenging time for both households and local businesses, so we're pleased to extend our free weekend parking offer throughout the month."
 
 He said the council hoped it would make it "that little bit easier for residents to visit their town centres, shop locally and support the businesses that are so important to our communities".
 
