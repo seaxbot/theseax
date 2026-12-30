@@ -29,7 +29,7 @@
    "id": "morning-lead-daily",
    "daily": "05:56",
    "cmd": "python3 tools/morninglead.py",
-   "done": "2026-12-29T06:01:25Z",
+   "done": "2026-12-30T06:01:21Z",
    "result": "fresh lead already set this morning"
   },
   {
