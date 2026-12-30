@@ -9480,6 +9480,42 @@
    "result": "live",
    "note": "Groups desk 18:02 run; crosspost batch (Castle Point and Rochford); composer The Seax, County Hall picture card",
    "batch": "1230-1821-ev-castlepoint"
+  },
+  {
+   "g": "essex-politics-planning-and-news",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798655067130,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (county); composer The Seax, County Hall picture card; OUR ESSEX not yet showing, recheck",
+   "batch": "1230-1825-ev-county"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798655067130,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (county); composer The Seax, County Hall picture card; OUR ESSEX not yet showing, recheck",
+   "batch": "1230-1825-ev-county"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798655067130,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "live",
+   "note": "Groups desk 18:02 run; crosspost batch (county); composer The Seax, County Hall picture card; OUR ESSEX not yet showing, recheck",
+   "batch": "1230-1825-ev-county"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "essex-county-council-518m-street-ev-charger-concessions-believ-qwello",
+   "t": 1798655067130,
+   "h": "Essex County Council lines up £518m of street car charger deals",
+   "result": "unconfirmed",
+   "note": "Groups desk 18:02 run; crosspost batch (county); composer The Seax, County Hall picture card; OUR ESSEX not yet showing, recheck",
+   "batch": "1230-1825-ev-county"
   }
  ],
  "joins": [
