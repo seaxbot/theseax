@@ -8931,6 +8931,15 @@
    "result": "pending",
    "batch": "1230-1436-snow-k",
    "note": "14:02 run 30 Dec; single, Southend wording; my_pending_content shows 1 post (admin approval); ?ref=fbg-our-southend-3387; snowy church card"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "essex-yellow-snow-warning-new-years-day-2027",
+   "t": 1798641587293,
+   "h": "Essex snow warning issued for New Year's Day morning",
+   "result": "live",
+   "batch": "1230-1439-snow-l",
+   "note": "14:02 run 30 Dec; single, Jaywick wording; seen in my_posted_content; ?ref=fbg-spotted-in-jaywick-wick; snowy church card"
   }
  ],
  "joins": [
