@@ -1,6 +1,21 @@
 [
  {
   "ids": [
+   "braintree-witham-free-weekend-parking-extended-january-2027"
+  ],
+  "name": "George Yard car park in Braintree, one of the car parks with free weekend parking in January",
+  "label": "Picture",
+  "wide": "/img/people/braintree-witham-free-weekend-parking-extended-january-2027-wide.jpg",
+  "og": "/img/people/braintree-witham-free-weekend-parking-extended-january-2027-og.jpg",
+  "creator": "Braintree District Council",
+  "provider": "Braintree District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "inbox desk 30 Dec 2026 (owner's rule, 20 Nov 2026: use the pictures emailed with stories, credited)"
+ },
+ {
+  "ids": [
    "chelmsford-city-sack-manager-mark-cooper-december-2026"
   ],
   "match": "(?!x)x",
