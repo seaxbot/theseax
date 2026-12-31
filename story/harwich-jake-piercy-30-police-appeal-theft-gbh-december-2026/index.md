@@ -2,7 +2,7 @@
 
 **Officers are investigating theft, a breached court order and GBH. He has links to Dovercourt and Ipswich.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harwich, Essex, England. Published: Thursday 31 December 2026, 16:24 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harwich, Essex, England. Published: Thursday 31 December 2026, 16:24 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
