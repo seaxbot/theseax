@@ -2154,3 +2154,15 @@ LEFT BY RULE: Castle Point Community (free, nothing pending, but Seax posts Frid
 HELD ON LEGAL GROUNDS: none. NOTIFICATIONS 08:35: crossposts, approvals and comments only (comments not read); no Facebook warnings.
 Groups today (Thu 31 Dec): 90 of 250 (223 posts), 482,911 members reached.
 NEXT (09:02): honours live check first; Halstead Community and Street Watch honours (Braintree wording) after 14:13; AI predictions or quiz to Coggeshall essex and Halstead and the surrounding villages (each has 2 today, last post about 08:12 to 08:15); Loughton Life, Ongar and Billericay Community Support only with practical own-area items. Most open groups now have 3 Seax posts today, so the 250 depends on pending posts clearing.
+
+# GROUPS DESK NOTE (31 Dec 09:1x, 09:02 run, Thu): 3 POST CLICKS (3 SINGLES), 3 GROUP POSTS, NO RATE LIMIT.
+NO WARNING SEEN: no block, freeze, restriction, security check or login screen. No joins, comments or reactions. Composer read "The Seax" every time; fbcheck OK before every click; at least 1 minute between Post clicks.
+HONOURS: Maldon, Burnham, Chelmsford & Surrounding Areas 7393 cleared (its Osea post was approved about 08:51), so it got the Maldon wording (Carole Denford): PENDING approval. Live check 09:0x to 09:15 of 40 pending-blocked groups (every group in the 07:02 and 08:02 lists, plus The Clacton-on-Sea Community Page 0627, Chigwell Row, Colchester 11k, Canvey friendly, Bard Finch & Wethersfield, Essex breaking news, Takeley, Layer de la Haye, Kelvedon Hatch, Wivenhoe, Waltham Abbey, Basildon and surrounding 3589): ALL STILL PENDING. STORY TOTAL: 76 groups logged (69 live, 5 pending, 1 unconfirmed, 1 declined).
+POSTED THIS RUN: honours to Maldon, Burnham, Chelmsford 7393 (pending); QUIZ to Coggeshall essex (live, its third today); YEAR IN REVIEW to Tiptree Community Group (pending; hook without politics).
+NOT POSTED, PICTURE: baby names was drafted for Tiptree Community Group but the link preview is a photo of a newborn and that group's rules bar pictures of other people's children, so the draft was cleared and closed unposted. Check the baby names preview against any group with a similar rule before posting it.
+LOG FIXES: Brightlingsea NO RULES baby names approved (live); Maldon, Burnham, Chelmsford Osea post approved (live). Notifications 09:05: approvals, crossposts and comments only (comments not read).
+LEFT BY RULE: LocalsConnect network (Essex, Basildon, Chelmsford-Maldon-Wickford, Billericay and SWF Locals Connected are one network and between them have had all six of today's stories); Loughton Essex Mums and Dads (its sister has had baby names, year in review and AI predictions); Wickford Village Group (Wickford stories only); Essex Kids and Halstead Mummies (family or own-town only); plus the 08:02 list.
+HELD ON LEGAL GROUNDS: none.
+Groups today (Thu 31 Dec): 91 of 250 (226 posts), 484,382 members reached.
+NEXT (10:02): honours live check first; Halstead Community and Street Watch honours (Braintree wording) after 14:13; nearly every open group now has 3 Seax posts or a pending post, so new groups depend on pending posts clearing.
+
