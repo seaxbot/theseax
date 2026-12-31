@@ -30,6 +30,15 @@
    "charts": [
     {
      "kind": "photo",
+     "after": 2,
+     "src": "/img/castle-hedingham-hunt-saboteurs.webp",
+     "w": 1220,
+     "h": 730,
+     "alt": "Five people with their faces covered standing beside a yellow Land Rover on a village road",
+     "caption": "South Cambs Hunt Saboteurs say they will be at the protest. Picture: South Cambs Hunt Saboteurs"
+    },
+    {
+     "kind": "photo",
      "after": 3,
      "src": "/img/castle-hedingham-hunt-poster.webp",
      "w": 900,
