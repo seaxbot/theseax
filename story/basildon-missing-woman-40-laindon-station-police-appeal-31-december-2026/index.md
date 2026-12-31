@@ -2,7 +2,7 @@
 
 **She was last seen at Laindon train station on Thursday. Anyone who sees her is asked to call 999.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 15:30 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 15:30 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
