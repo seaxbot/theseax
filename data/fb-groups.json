@@ -5232,8 +5232,8 @@
    "match": [
     "chelmsford"
    ],
-   "status": "caution",
-   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Rules: respect admins, no bullying, one advertising post per person per day, 'Feel free to share local news and events as often as you like'. 23 Dec 15:0x-15:29 live check: my_pending_content shows 2 pending + review pending; skip until it clears. 26 Dec 16:09: Post click opened a 'Participation review' with admin questions (Do you understand this is Chelmsford UK?; one buy and sell or business post...); not answered, post held pending; header says 1 post a day. 30 Dec 19:0x: pinned admin post now says ONE POST PER DAY PER PERSON (and one buy/sell or business post a day): at most one Seax post a day. Cooper post held for new-participant review."
+   "status": "off",
+   "note": "added for 250-a-day rule (16 Dec 2026, 08:41 run). Already joined. Rules: respect admins, no bullying, one advertising post per person per day, 'Feel free to share local news and events as often as you like'. 23 Dec 15:0x-15:29 live check: my_pending_content shows 2 pending + review pending; skip until it clears. 26 Dec 16:09: Post click opened a 'Participation review' with admin questions (Do you understand this is Chelmsford UK?; one buy and sell or business post...); not answered, post held pending; header says 1 post a day. 30 Dec 19:0x: pinned admin post now says ONE POST PER DAY PER PERSON (and one buy/sell or business post a day): at most one Seax post a day. Cooper post held for new-participant review. OFF 31 Dec 2026 02:1x (groups desk): both Seax posts (Writtle 26 Dec, Cooper 30 Dec) show in neither Published nor Pending, so treated as declined or removed."
   },
   {
    "id": "1408355226046376",
