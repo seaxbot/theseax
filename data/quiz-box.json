@@ -1,7 +1,7 @@
 {
  "_note": "Quiz box (owner, 31 Dec 2026 09:45: 'Put the quiz article in a little box on its own out of news'). A small strip on the front page just under the six stories below the lead, shown between 'from' and 'until' (UTC), then it hides itself. While it shows, its story is kept out of the lead slots and the News list (quizSkipId in index.html). The newsroom never edits this file. Owner, 31 Dec 10:00: 'Quiz can say new year party instead of New Year's Eve party', so it stays up through New Year's Day.",
  "from": "2026-12-31T09:45:00Z",
- "until": "2027-01-02T00:00:00Z",
+ "until": "2027-01-02T00:01:00Z",
  "id": "big-essex-quiz-50-questions-new-years-eve-party",
  "tag": "Quiz",
  "headline": "The big Essex quiz: 50 questions for your New Year party",
