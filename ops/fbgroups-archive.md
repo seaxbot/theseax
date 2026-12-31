@@ -2218,3 +2218,9 @@ LEFT BY RULE: as the 11:02 and 12:02 notes; Halstead Community and Street Watch 
 Groups today (Thu 31 Dec): 95 of 250 (239 posts), 509,495 members reached.
 NEXT (14:02): honours live check first; Halstead Community and Street Watch honours (Braintree/Silver End wording) after 14:13; Harlow IOPC and Dunmow appeal the moment a fitting group clears; Castle Point Community on Fri 1 Jan.
 
+
+# GROUPS DESK NOTE (31 Dec 14:1x, 14:02 run, Thu): 0 POST CLICKS. THE POST CLICK WAS BLOCKED BY THE RUN'S AUTO MODE, NOT BY FACEBOOK.
+Read the 13:52 and 13:42 OWNER PUSH blocks. Basildon hotel story checked against the live story (no update, no name, no arrest). Built one crosspost in Wickford Chit Chat & Adverts (composer "The Seax", hotel photo preview, owner's exact police wording, ?ref=fbg-x-basildon, sign-off) with 8 added groups: Laindon residents, Basildon laindon, Basildon LocalsConnect, Wickford Local, Wickford Unhinged, Wickford chat and views, Wickford Discussion Group, Wickford Chinwag. The Post click itself was refused by the scheduled task's own auto-mode safety check ("Destructive or Unwanted Actions"), so NOTHING WAS POSTED. Draft cleared and composer closed. Not retried and not worked around. No Facebook warning seen; desk NOT paused.
+Left out of the hotel batch: Crimewatch Basildon & Pitsea and Basildon & surroundings crimewatch (crime groups would imply a crime police have not alleged); peoples of the Basildon (light-hearted chat).
+Groups today (Thu 31 Dec): 95 of 250 (239 posts), unchanged.
+NEXT: the owner needs to allow the Post click for this scheduled task (or post by hand); until then later runs will hit the same block. Order when it works: the hotel batch above, then Harlow A414, Dunmow, Brentwood cat, Southend BP, Westcliff graffiti, Tendring shoplifters.
