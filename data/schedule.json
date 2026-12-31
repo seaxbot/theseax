@@ -167,6 +167,13 @@
    "cmd": "python3 tools/shelf.py publish",
    "done": "2026-12-31T05:31:15Z",
    "result": "SHELF DONE: 4 of 4 live"
+  },
+  {
+   "id": "hunt-second-2027-01-01",
+   "at": "2027-01-01T05:30:00Z",
+   "until": "2027-01-01T10:00:00Z",
+   "repeat_until": "SECOND DONE",
+   "cmd": "python3 data/scheduled/2027-01-01-hunt-second.py"
   }
  ]
 }

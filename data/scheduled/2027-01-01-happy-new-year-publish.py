@@ -1,9 +1,9 @@
-"""Owner, Thu 31 Dec 2026 15:01: Happy New Year picture and story lead the site from 00:00 on Fri 1 Jan 2027 (held until 05:30: owner, 31 Dec 21:24, the Castle Hedingham hunt story leads from then).
+"""Owner, Thu 31 Dec 2026 15:01: Happy New Year picture and story lead the site from 00:00 on Fri 1 Jan 2027 (held until 12:00).
 Safe to run twice."""
 import json, os, subprocess, sys, datetime
 n = datetime.datetime.now(datetime.timezone.utc)
-if not ("202701010000" <= n.strftime("%Y%m%d%H%M") < "202701010525"):
-    sys.exit("outside 00:00-05:25 Fri 1 Jan window, skipping")
+if not ("202701010000" <= n.strftime("%Y%m%d%H%M") <= "202701010900"):
+    sys.exit("outside 00:00-09:00 Fri 1 Jan window, skipping")
 F = "data/scheduled/2027-01-01-happy-new-year.json"
 ID = "happy-new-year-2027-from-the-seax-essex-dates-diary"
 env = dict(os.environ, SEAX_NO_BRIEFING="1")
@@ -23,6 +23,6 @@ if not any(s.get("id") == ID for s in ed.get("stories", [])):
     ed = json.load(open("edition.json"))
 if (ed.get("lead") or {}).get("id") == ID:
     print("LEAD SET (already)"); sys.exit(0)
-r = subprocess.run(["python3", "tools/setlead.py", ID, "2027-01-01T05:30:00Z"], capture_output=True, text=True, env=env, timeout=900)
+r = subprocess.run(["python3", "tools/setlead.py", ID, "2027-01-01T12:00:00Z"], capture_output=True, text=True, env=env, timeout=900)
 print(r.stdout[-600:], r.stderr[-300:])
 print("LEAD SET" if "PUSHED" in r.stdout else "STOP: lead not set")
