@@ -12412,6 +12412,15 @@
    "result": "live",
    "batch": "1231-1016-ai-southend-utd",
    "note": "Groups desk 10:02 run Thu 31 Dec; single; Southend United prediction (play-offs in 90 of 100,000 runs, promotion in about 20), labelled as guesses to be marked in a year; AI predicts card; composer The Seax; fbcheck OK; legal x3; live at once"
+  },
+  {
+   "g": "colchester-united-fc-supporters-6033",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798711890839,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "pending",
+   "batch": "1231-1018-ai-colchester-utd",
+   "note": "Groups desk 10:02 run Thu 31 Dec; single; Colchester United prediction (92 out of 100 to stay up), labelled as guesses to be marked in a year; AI predicts card; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval'"
   }
  ],
  "joins": [
