@@ -12403,6 +12403,15 @@
    "result": "pending",
    "batch": "1231-1014-babynames-gosfield",
    "note": "Groups desk 10:02 run Thu 31 Dec; single; Braintree district names (Amelia 20, Luca 18); story picture (newborn; this group has no rule on pictures of children); composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval' (group usually approves within minutes)"
+  },
+  {
+   "g": "roots-hall-southend-united-2564",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798711847713,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "1231-1016-ai-southend-utd",
+   "note": "Groups desk 10:02 run Thu 31 Dec; single; Southend United prediction (play-offs in 90 of 100,000 runs, promotion in about 20), labelled as guesses to be marked in a year; AI predicts card; composer The Seax; fbcheck OK; legal x3; live at once"
   }
  ],
  "joins": [
