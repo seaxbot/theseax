@@ -128,6 +128,10 @@ She said she was "incredibly honoured and humbled". With more people living long
 
 **Billy Whitfield, of Harlow, BEM.** He is senior security manager at the Government Legal Department. His medal is for public service and services to the law.
 
+## Also honoured: Essex hospitals' chief nurse
+
+**Louise Crosby, of London, MBE.** She is not among the 24, but she now works in the county. She became chief nursing officer at Mid and South Essex NHS Foundation Trust, which runs Basildon, Broomfield and Southend hospitals, in October. Her honour is for services to nursing, leadership and patient experience, and the list gives her last post as chief nurse at Lewisham and Greenwich NHS Trust. It comes 40 years after she began her nurse training. "I am extremely proud of being a nurse," she said.
+
 ## The national picture
 
 Across the UK, 1,171 people are on the list. Paralympian Dame Sarah Storey receives one of the highest honours, Wallace and Gromit creator Nick Park is knighted, and Formula One driver Lando Norris and comedian Sarah Millican become MBEs.
@@ -158,7 +162,6 @@ Do you know someone on the list? Send your photos and memories to news@theseax.c
 - [The Witham Hub](https://www.withamhub.co.uk/hub-chair-wins-pride-of-essex-community-champion-award/)
 - [Get Information about Schools](https://get-information-schools.service.gov.uk/Groups/Group/Details/16795)
 - [National Network of Parent Carer Forums speaker profile](https://igpp.org.uk/event/Special_Educational_Needs_and_Disabilities_conference_2026/speaker/11319)
-- [NHS Essex](https://www.essex.icb.nhs.uk/news/essex-cancer-lead-awarded-mbe/)
 
 ---
 Story page: https://theseax.com/story/essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured/
