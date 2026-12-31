@@ -1,7 +1,9 @@
 {
- "at": "2026-12-31T14:28:49Z",
+ "at": "2026-12-31T15:32:51Z",
  "policeRead": true,
  "newestPolice": "2026-12-31T13:13:00Z",
- "published": [],
+ "published": [
+  "braintree-pods-brook-road-closure-january-april-2027-bus-70"
+ ],
  "policeAlert": ""
 }
