@@ -1531,6 +1531,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "ct-colchester-brandon-scott-charged-haven-road-pursuit-202612": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-31T11:54:35Z",
+  "road": "Haven Road",
+  "sig": "[[\"Haven Road\"], \"Colchester\", null]",
+  "src": "/img/maps/ct-colchester-brandon-scott-charged-haven-road-pursuit-202612.svg",
+  "town": "Colchester",
+  "w": 1200
+ },
  "ct-grays-oksana-antanaitiene-prison-tutor-sentenced-hmp-chelmsford": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
