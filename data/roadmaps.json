@@ -3330,6 +3330,17 @@
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
  },
+ "southend-bp-west-street-shop-theft-cctv-appeal-december-2026": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-31T13:01:10Z",
+  "road": "West Street",
+  "sig": "[[\"West Street\"], \"Southend\", null]",
+  "src": "/img/maps/southend-bp-west-street-shop-theft-cctv-appeal-december-2026.svg",
+  "town": "Southend",
+  "w": 1200
+ },
  "southend-broomfield-hospitals-two-more-surgical-robots-512000": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
