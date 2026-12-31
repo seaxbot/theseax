@@ -2,7 +2,7 @@
 
 **Officers want to hear from anyone who saw someone acting suspiciously around Warley Hill on the night of 2 December.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Brentwood, Essex, England. Published: Thursday 31 December 2026, 12:31 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Brentwood, Essex, England. Published: Thursday 31 December 2026, 12:31 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
