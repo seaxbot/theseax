@@ -39,6 +39,10 @@
   "none": "no road named",
   "sig": "[[], \"Colchester\", null]"
  },
+ "ai-predicts-essex-2027-claude-20-predictions": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "anglia-ruskin-chancellor-sue-black-installed-chelmsford": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
@@ -280,6 +284,10 @@
  "benfleet-twins-ella-freya-ward-midwives-basildon-hospital-aru": {
   "none": "no road named",
   "sig": "[[], \"Basildon\", null]"
+ },
+ "big-essex-quiz-50-questions-new-years-eve-party": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
  },
  "billericay-barleylands-jamie-oliver-barn-owl-meet-and-greet": {
   "none": "no road named",
@@ -739,6 +747,10 @@
   "sig": "[[], \"Chelmsford\", null]"
  },
  "chelmsford-bishop-guli-christmas-message-2026": {
+  "none": "no road named",
+  "sig": "[[], \"Chelmsford\", null]"
+ },
+ "chelmsford-bishop-guli-new-year-message-2027-sorry-forgive": {
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
@@ -2020,6 +2032,10 @@
   "none": "no road named",
   "sig": "[[], null, null]"
  },
+ "essex-most-popular-baby-names-by-area-ons-2025": {
+  "none": "no road named",
+  "sig": "[[], null, null]"
+ },
  "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured": {
   "none": "no road named",
   "sig": "[[], null, null]"
@@ -2223,6 +2239,10 @@
  "essex-will-never-forget-fund-battlefield-visits-schools-veterans-village": {
   "none": "no road named",
   "sig": "[[], null, null]"
+ },
+ "essex-year-in-review-2026-biggest-stories": {
+  "none": "no road named",
+  "sig": "[[], \"Clacton\", null]"
  },
  "essex-yellow-snow-warning-new-years-day-2027": {
   "none": "no road named",
