@@ -756,7 +756,8 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 
 .slink{color:#c8102e;font-weight:650;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.slink:hover{color:#8f0b20} /* links to our own earlier stories (owner, 21 Nov 2026) */
 /* ---------- pinned story (data/pinned.json, shown only between its from and until times) ---------- */
-.pinned{margin:0 0 26px;padding-bottom:26px;border-bottom:8px solid var(--navy)} /* thick rule between the pinned special and the lead (owner, 21 Nov 2026) */
+.pinned{margin:0 0 26px;padding-bottom:26px;border-bottom:8px solid var(--navy)}
+.pinned.pin-below{margin:26px 0 0;padding-bottom:0;border-bottom:0} /* thick rule between the pinned special and the lead (owner, 21 Nov 2026) */
 .pin-notice{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;padding:12px 18px;background:#fff6dc;border:1px solid #f0d27a;border-left:5px solid #e0a800;color:#3d2e00;text-decoration:none;font-size:15px}
 .pin-notice i{width:9px;height:9px;border-radius:50%;background:#e0a800;flex:none}
 .pin-notice b{font-weight:800}
@@ -5589,7 +5590,10 @@ function renderPinned(){
   const pinHas = (typeof ED !== "undefined" && ED && (ED.stories||[]).some(x => x && x.id === PIN.id)) ? "+" : "";
   if(!el.hidden && el.dataset.id === PIN.id + pinHas) return;
   el.dataset.id = PIN.id + pinHas; el.hidden = false;
-  if(PIN.style === "honours" && PIN.honours){ el.innerHTML = honoursBox(PIN); return; } /* honours special (owner, 30 Dec 2026) */
+  if(PIN.style === "honours" && PIN.honours){ el.innerHTML = honoursBox(PIN);
+    /* owner, 31 Dec 2026 20:31: with "below" set, the box sits under the top news section (lead and the stories under it), above More Essex News */
+    if(PIN.below){ const sec = document.getElementById("seconds"); if(sec && el.previousElementSibling !== sec) sec.after(el); el.classList.add("pin-below"); }
+    return; } /* honours special (owner, 30 Dec 2026) */
   if(PIN.style === "notice"){ el.innerHTML = `<a class="pin-notice" href="${esc(PIN.url)}"><i aria-hidden="true"></i><b>${esc(PIN.kicker || "Site notice")}</b><span>Read more →</span></a>`; return; }
   /* our own reporting keeps its "Seax Investigates" banner and EXCLUSIVE kicker when pinned (owner, 21 Nov 2026) */
   const pinStory = (typeof ED !== "undefined" && ED && (ED.stories||[]).find(x => x && x.id === PIN.id)) || null;
