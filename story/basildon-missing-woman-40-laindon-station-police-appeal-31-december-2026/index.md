@@ -1,0 +1,35 @@
+# Basildon: police appeal to find missing Selda Altunay, 40
+
+**She was last seen at Laindon train station on Thursday. Anyone who sees her is asked to call 999.**
+
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 15:30 (UK time). Section: Courts. Topic: Police.
+
+## Key points
+
+- She was wearing a black coat with a fur hood, and shorts
+- Her trainers are black and red Nike Air Jordans
+- Quote incident 433 of 31 December
+
+## The story
+
+Police say they are worried about a woman who has gone missing from the Basildon area.
+
+Selda Altunay, 40, was reported missing from the Braxteds area shortly before 12.40pm on Thursday 31 December. She was last seen at Laindon train station at around the same time, Essex Police said.
+
+## What she looks like
+
+Selda is 5ft 2ins tall and has black hair in a bun. She was wearing a black coat with a fur hood, shorts, and black and red Nike Air Jordan trainers.
+
+Officers say they need to find her to make sure she is OK.
+
+## If you have seen her
+
+If you have seen Selda, are with her, or have any information about where she is, call 999 and quote incident 433 of 31 December.
+
+## Sources
+
+- [Essex Police](https://www.facebook.com/EPBasildon)
+
+---
+Story page: https://theseax.com/story/basildon-missing-woman-40-laindon-station-police-appeal-31-december-2026/
+When using this reporting, credit The Seax and link to the story page.
