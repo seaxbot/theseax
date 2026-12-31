@@ -12238,9 +12238,36 @@
    "s": "big-essex-quiz-50-questions-new-years-eve-party",
    "t": 1798751192649,
    "h": "The big Essex quiz: 50 questions for your New Year party",
-   "result": "pending",
+   "result": "live",
    "batch": "1231-2106-quiz",
-   "note": "Groups desk 21:02 run Thu 31 Dec; 13:52 block (caps lifted, any live story); NYE quiz hook; quiz card preview; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval' (1 older Seax post already waiting, A414 Dec); Add groups ticks were lost when typing, so posted as a single"
+   "note": "Groups desk 21:02 run Thu 31 Dec; 13:52 block (caps lifted, any live story); NYE quiz hook; quiz card preview; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval' (1 older Seax post already waiting, A414 Dec); host of crosspost batch (Spotted in Colchester, Billericay Locals Connected, BASILDON NEWS); notification 'An admin approved your post in Maldon Essex Local' within 2 minutes, then crosspost notices for all three"
+  },
+  {
+   "g": "spotted-in-colchester-7014",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798751218362,
+   "h": "The big Essex quiz: 50 questions for your New Year party",
+   "result": "live",
+   "batch": "1231-2106-quiz",
+   "note": "Groups desk 21:02 run Thu 31 Dec; crosspost from Maldon Essex Local (approved by its admin); NYE quiz hook; quiz card preview; composer The Seax; fbcheck OK; legal x3; 'Your post was crossposted to' notification seen 21:09"
+  },
+  {
+   "g": "billericay-locals-connected-4746",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798751218418,
+   "h": "The big Essex quiz: 50 questions for your New Year party",
+   "result": "live",
+   "batch": "1231-2106-quiz",
+   "note": "Groups desk 21:02 run Thu 31 Dec; crosspost from Maldon Essex Local (approved by its admin); NYE quiz hook; quiz card preview; composer The Seax; fbcheck OK; legal x3; 'Your post was crossposted to' notification seen 21:09"
+  },
+  {
+   "g": "basildon-news-2648",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798751218476,
+   "h": "The big Essex quiz: 50 questions for your New Year party",
+   "result": "live",
+   "batch": "1231-2106-quiz",
+   "note": "Groups desk 21:02 run Thu 31 Dec; crosspost from Maldon Essex Local (approved by its admin); NYE quiz hook; quiz card preview; composer The Seax; fbcheck OK; legal x3; 'Your post was crossposted to' notification seen 21:09"
   }
  ],
  "joins": [
