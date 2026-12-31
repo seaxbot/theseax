@@ -390,6 +390,17 @@
   "none": "no road named",
   "sig": "[[], \"Braintree\", null]"
  },
+ "braintree-pods-brook-road-closure-january-april-2027-bus-70": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-31T15:33:33Z",
+  "road": "Pods Brook Road",
+  "sig": "[[\"Pods Brook Road\"], \"Braintree\", null]",
+  "src": "/img/maps/braintree-pods-brook-road-closure-january-april-2027-bus-70.svg",
+  "town": "Braintree",
+  "w": 1200
+ },
  "braintree-pupils-try-green-careers-at-town-hall-workshops": {
   "none": "no road named",
   "sig": "[[], \"Braintree\", null]"
