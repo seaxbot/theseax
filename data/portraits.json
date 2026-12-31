@@ -1,6 +1,18 @@
 [
  {
   "ids": [
+   "westcliff-chalkwell-beach-lifeguard-hut-graffiti-police-appeal-december-2026"
+  ],
+  "match": "(?!x)x",
+  "name": "The graffiti tag, and a person in a hood spraying paint on a wall",
+  "label": "Picture",
+  "plainCaption": "The graffiti tag, left, and the person police want to identify. Pictures: Essex Police",
+  "wide": "/img/people/westcliff-chalkwell-beach-lifeguard-hut-graffiti-police-appeal-december-2026-wide.jpg",
+  "og": "/img/people/westcliff-chalkwell-beach-lifeguard-hut-graffiti-police-appeal-december-2026-og.jpg",
+  "addedBy": "owner 31 Dec 2026 13:09, images released by Essex Police; remove if police say the person has been identified"
+ },
+ {
+  "ids": [
    "southend-bp-west-street-shop-theft-cctv-appeal-december-2026"
   ],
   "match": "(?!x)x",
