@@ -802,6 +802,16 @@ h1,h2,h3,h4,.story h1,.lead h2,.card h3,.drow h4{letter-spacing:-.022em}
 .cp-go{display:inline-block;background:#ffd666;color:#2b1055;font-weight:800;padding:11px 18px;border-radius:999px}
 @media(max-width:760px){.cp-grid{grid-template-columns:1fr}.cp-band{padding:16px}}
 @media (prefers-reduced-motion:reduce){.cp-tag svg{animation:none}}
+/* ---------- Quiz box (data/quiz-box.json, owner, 31 Dec 2026: "a little box on its own out of news") ---------- */
+.qz-box{display:flex;align-items:center;gap:16px;max-width:640px;background:var(--card,#fffdf7);border:1px solid var(--hair);border-left:6px solid #e0a526;border-radius:var(--r);padding:12px 16px 12px 12px;color:inherit;text-decoration:none}
+.qz-box img{flex:0 0 auto;display:block;width:132px;height:auto;aspect-ratio:1200/655;border-radius:8px;object-fit:cover}
+.qz-text{min-width:0;font-family:var(--sans)}
+.qz-tag{display:inline-block;background:#14233f;color:#ffd666;font-weight:900;font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:4px 9px;border-radius:999px;margin:0 0 6px}
+.qz-text h3{margin:0 0 4px;font-family:var(--serif);font-weight:800;font-size:19px;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+.qz-text p{margin:0;font-size:14px;line-height:1.4;color:var(--muted)}
+.qz-go{font-weight:800;color:var(--ink);white-space:nowrap}
+.qz-box:hover h3{text-decoration:underline}
+@media(max-width:560px){.qz-box{gap:12px;padding:10px 12px 10px 10px}.qz-box img{width:96px}.qz-text h3{font-size:17px}}
 /* ---------- New Year services box (data/newyear-box.json, owner, 27 Dec 2026) ---------- */
 .ny-band{background:var(--card,#fffdf7);border:1px solid var(--hair);border-top:6px solid #14233f;border-radius:var(--r);padding:22px 24px 22px}
 .ny-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:0 0 16px}
@@ -1649,6 +1659,8 @@ apply();setInterval(apply,300000)}catch(e){}})();</script>
     <!-- Christmas services box removed (owner, 19 Dec 2026 23:02); the guide stays in the Christmas in Essex box as "Plan ahead". That box sits below the six stories under the lead, before The Weekend (owner, 23:08). -->
     <section class="pkg" id="pkgBox" hidden></section>
     <div class="seconds" id="seconds"></div>
+    <!-- Quiz box (owner, 31 Dec 2026): data/quiz-box.json, a little box of its own, shown only between its from and until times -->
+    <section id="quizbox" hidden aria-label="Quiz" style="margin-top:22px"></section>
     <section id="xmas" hidden aria-label="Christmas in Essex" style="margin-top:26px"></section>
     <section id="nybox" hidden aria-label="New Year bin days and travel" style="margin-top:26px"></section>
   </div>
@@ -5745,6 +5757,26 @@ function renderNewYear(){
 fetch("/data/newyear-box.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(x => { NY = x; renderNewYear(); if(x && Date.now() < +new Date(x.until)) return fetch("/data/xmas-services.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => { NYS = d; renderNewYear(); }); }).catch(() => {});
 fetch("/data/xmas-featured.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(f => { NYF = f; renderNewYear(); }).catch(() => {});
 setInterval(() => { try{ renderNewYear(); }catch(_){} }, 60000);
+/* Quiz box (owner, 31 Dec 2026: "Put the quiz article in a little box on its own out of news"): a small strip under the
+   six stories below the lead, from data/quiz-box.json between its from and until times (UTC). Hidden at all other times.
+   Its story is kept out of the lead slots and the News list while the box shows. */
+let QZ = null;
+function quizSkipId(){ const q = QZ; return (q && q.id && Date.now() >= +new Date(q.from) && Date.now() < +new Date(q.until)) ? q.id : null; }
+function renderQuiz(){
+  const el = document.getElementById("quizbox"); if(!el) return;
+  const q = QZ;
+  if(!quizSkipId()){ if(!el.hidden){ el.hidden = true; el.innerHTML = ""; } return; }
+  const s = (typeof ED !== "undefined" && ED && (ED.stories||[]).find(x => x && x.id === q.id)) || null;
+  const href = s ? storyHref(s) : "/story/" + encodeURIComponent(q.id) + "/";
+  const key = q.id + "|" + (q.headline||"") + "|" + (s ? 1 : 0);
+  if(!el.hidden && el.dataset.k === key) return;
+  el.dataset.k = key; el.hidden = false;
+  el.innerHTML = `<a class="qz-box" href="${esc(href)}">${q.image ? `<img src="${esc(q.image)}" alt="${esc(q.alt||"")}" width="1200" height="655" loading="lazy">` : ""}
+    <div class="qz-text"><span class="qz-tag">${esc(q.tag || "Quiz")}</span><h3>${esc(q.headline || (s && s.headline) || "")}</h3>
+    <p>${q.dek ? esc(q.dek) + " " : ""}<span class="qz-go">${esc(q.cta || "Play the quiz")} →</span></p></div></a>`;
+}
+fetch("/data/quiz-box.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(q => { QZ = q; renderQuiz(); if(quizSkipId()){ try{ (typeof seaxRenderSoon === "function") ? seaxRenderSoon() : (typeof render === "function" && render()); }catch(_){} } }).catch(() => {});
+setInterval(() => { try{ renderQuiz(); }catch(_){} }, 60000);
 /* Competition box (owner, 30 Nov 2026: "should be it's own box"): a reader competition shown just below The Weekend,
    from data/competition.json between its from and until times (UTC). Hidden at all other times. */
 let CP = null;
@@ -6024,7 +6056,7 @@ function frontPicks(){
   const ownPin = new Set((ED.frontPin||[]).filter(p => p && p.id && !(Date.parse(p.until||"") <= now)).map(p => p.id));
   /* owner, 27 Dec 2026: a pinned sport story (a match preview on a quiet morning) can sit in the top stories; it stays in Sport too */
   const sportPins = ((ED.sport && ED.sport.stories) || []).filter(s => s && ownPin.has(s.id) && !ED.stories.some(x => x.id === s.id));
-  const list = [...ED.stories, ...sportPins].filter(inArea).filter(isTodayStory).filter(s => s.id !== pid && (s.id !== weekendSkipId() || ownPin.has(s.id)) && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId());
+  const list = [...ED.stories, ...sportPins].filter(inArea).filter(isTodayStory).filter(s => s.id !== pid && (s.id !== weekendSkipId() || ownPin.has(s.id)) && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== quizSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId());
   const ranked = rankStories(list, now);
   let lead = null;
   const L = ED.lead || {};
@@ -6379,7 +6411,7 @@ function renderNews(){
   /* owner, 29 Dec 2026: edition.morePin puts a story at the top of More Essex News until its time; edition.frontDrop stories go to the end */
   const liveIds = k => (ED[k] || []).filter(p => p && Date.parse(p.until) > Date.now()).map(p => p.id);
   const morePins = liveIds("morePin"), lowIds = new Set(liveIds("frontDrop"));
-  const all = ED.stories.filter(inArea).filter(s => isTodayStory(s) || morePins.includes(s.id)).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId()).slice().sort(byTime);
+  const all = ED.stories.filter(inArea).filter(s => isTodayStory(s) || morePins.includes(s.id)).filter(s => s.id !== pid && s.id !== weekendId() && !weekendKeepOut(s.id) && s.id !== compSkipId() && s.id !== quizSkipId() && s.id !== sponSkipId() && s.id !== xmasSkipId()).slice().sort(byTime);
   /* stories in the special report box are not repeated in the grid or More Essex news (owner, 9 Dec 2026) */
   const used = new Set([...heroList.map(s => s && s.id), ...pkgIds()]);
   const free = all.filter(s => !used.has(s.id));
