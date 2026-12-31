@@ -1,6 +1,18 @@
 [
  {
   "ids": [
+   "halstead-braintree-councillor-malcolm-fincken-labour-suspended-posts-december-2026"
+  ],
+  "match": "(?!x)x",
+  "name": "Councillor Malcolm Fincken",
+  "label": "Picture",
+  "plainCaption": "Councillor Malcolm Fincken",
+  "wide": "/img/people/halstead-braintree-councillor-malcolm-fincken-labour-suspended-posts-december-2026-wide.jpg",
+  "og": "/img/people/halstead-braintree-councillor-malcolm-fincken-labour-suspended-posts-december-2026-og.jpg",
+  "addedBy": "owner 31 Dec 2026 17:57, picture supplied; source not given"
+ },
+ {
+  "ids": [
    "harwich-jake-piercy-30-police-appeal-theft-gbh-december-2026"
   ],
   "match": "(?!x)x",
