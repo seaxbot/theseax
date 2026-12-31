@@ -2849,6 +2849,17 @@
   "none": "no road named",
   "sig": "[[], \"Stanford-le-Hope\", null]"
  },
+ "loughton-car-meet-dispersal-order-oakwood-hill-langston-road-until-6am-1-january-2027": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-31T22:49:27Z",
+  "road": "Oakwood Hill",
+  "sig": "[[\"Oakwood Hill\"], \"Loughton\", null]",
+  "src": "/img/maps/loughton-car-meet-dispersal-order-oakwood-hill-langston-road-until-6am-1-january-2027.svg",
+  "town": "Loughton",
+  "w": 1200
+ },
  "loughton-moyin-odeniran-bake-off-final-church-watch-party": {
   "none": "no road named",
   "sig": "[[], \"Loughton\", null]"
