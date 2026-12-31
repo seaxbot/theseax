@@ -11575,6 +11575,24 @@
    "result": "unconfirmed",
    "batch": "1231-0710-babynames-chelmsford",
    "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Chelmsford social (2 groups); Chelmsford figure (Leo, Florence); baby photo card; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "essex-parents",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701042948,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "pending",
+   "batch": "1231-0712-babynames-family",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Essex Parents (2 groups, family groups); Essex-wide hook (George top in four areas, Lily in three); baby photo card; composer The Seax; fbcheck OK; legal x3"
+  },
+  {
+   "g": "essex-kids",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701042948,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0712-babynames-family",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Essex Parents (2 groups, family groups); Essex-wide hook (George top in four areas, Lily in three); baby photo card; composer The Seax; fbcheck OK; legal x3"
   }
  ],
  "joins": [
