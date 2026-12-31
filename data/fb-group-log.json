@@ -10413,16 +10413,16 @@
    "s": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
    "t": 1798730148330,
    "h": "Essex cricket pioneer who ran record World Cup made MBE",
-   "result": "pending",
-   "note": "Groups desk 15:02 run Thu 31 Dec; honours owner push, Witham wording (Thursday, its posting day); faces grid preview; composer The Seax; participation review asked 'Do you live in or are associated to Witham?': NOT answered (closed); post pending (2 waiting, review pending); 15:19 notification: admins approved the Page to post and comment in Witham"
+   "result": "live",
+   "note": "Groups desk 15:02 run Thu 31 Dec; honours owner push, Witham wording (Thursday, its posting day); faces grid preview; composer The Seax; participation review asked 'Do you live in or are associated to Witham?': NOT answered (closed); post pending (2 waiting, review pending); 15:19 notification: admins approved the Page to post and comment in Witham; admin approved within minutes (notification)"
   },
   {
    "g": "maldon-essex-local-4675",
    "s": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
    "t": 1798730222516,
    "h": "Essex cricket pioneer who ran record World Cup made MBE",
-   "result": "pending",
-   "note": "Groups desk 15:02 run Thu 31 Dec; honours owner push, Maldon wording; faces grid preview; composer The Seax; submitted for admin approval (2 waiting)"
+   "result": "live",
+   "note": "Groups desk 15:02 run Thu 31 Dec; honours owner push, Maldon wording; faces grid preview; composer The Seax; submitted for admin approval (2 waiting); admin approved within minutes (notification)"
   },
   {
    "g": "official-spotted-in-clacton-7531",
@@ -10438,9 +10438,27 @@
    "s": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
    "t": 1798730262506,
    "h": "Essex cricket pioneer who ran record World Cup made MBE",
-   "result": "pending",
+   "result": "live",
    "batch": "1231-1520-honours-clacton",
-   "note": "Groups desk 15:02 run Thu 31 Dec; honours owner push, Clacton/Tendring wording; crosspost; faces grid preview; composer The Seax; submitted for admin approval (2 waiting)"
+   "note": "Groups desk 15:02 run Thu 31 Dec; honours owner push, Clacton/Tendring wording; crosspost; faces grid preview; composer The Seax; submitted for admin approval (2 waiting); admin approved within minutes (notification)"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
+   "t": 1798730292099,
+   "h": "Essex cricket pioneer who ran record World Cup made MBE",
+   "result": "live",
+   "batch": "1231-1522-honours-braintree",
+   "note": "Groups desk 15:02 run Thu 31 Dec; honours owner push, Braintree/Silver End wording; crosspost from Braintree Essex Community; faces grid preview; composer The Seax; admin approved within a minute"
+  },
+  {
+   "g": "halstead-community-and-street-watch-8834",
+   "s": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
+   "t": 1798730292099,
+   "h": "Essex cricket pioneer who ran record World Cup made MBE",
+   "result": "live",
+   "batch": "1231-1522-honours-braintree",
+   "note": "Groups desk 15:02 run Thu 31 Dec; honours owner push, Braintree/Silver End wording; crosspost from Braintree Essex Community; faces grid preview; composer The Seax; crosspost notification seen (one a day per business: last post 30 Dec 14:12)"
   }
  ],
  "joins": [
