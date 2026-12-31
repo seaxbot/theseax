@@ -1089,6 +1089,11 @@ def portrait_credit(p):
         return f'<li>{E(p["name"])}: picture by {E(p["creator"])}{via}</li>'
     if not p.get("creator"):
         return ""
+    if not (p.get("license") and safe_url(p.get("licenseUrl"))):  # 31 Dec 2026: no licence recorded, so never print licence wording
+        if p.get("creator") == "The Seax":
+            return ""
+        via = f', <a href="{E(p["source"])}" rel="noopener">source</a>' if safe_url(p.get("source")) else ""
+        return f'<li>{E(p["name"])}: picture by {E(p["creator"])}{via}</li>'
     return (f'<li>{E(p["name"])} (file photo): photo by {E(p["creator"])}, <a href="{E(p["licenseUrl"])}" rel="license noopener">{E(p["license"])}</a>, '
             f'via <a href="{E(p["source"])}" rel="noopener">{E(p.get("provider") or "source")}</a>; set on a blurred background and shared under the same licence</li>')
 
@@ -3552,7 +3557,7 @@ def about_page():
 
 <h2>How The Seax works</h2>
 <p>We watch more than 780 sources across Essex and beyond, day and night: Essex Police, the fire and ambulance services, councils, the NHS, courts, the coroner, regulators, charities, clubs and venues, along with local radio, independent and hyperlocal newsrooms, and national and specialist outlets when they report on Essex.</p>
-<p>The Seax is produced with the help of AI. Automated research tools gather the latest reports through the day, and AI writes our headlines, summaries and stories in our own words, following our editorial rules. We go to the official source wherever there is one, such as a police statement, a council paper or a court result, and add background so a story makes sense on its own. Every story names its main source and links to it. When another newsroom got there first, we say so and point you to its report.</p>
+<p>The Seax is produced with the help of AI. Automated research tools gather the latest reports through the day, and AI writes our headlines, summaries and stories in our own words, following our editorial rules. We go to the official source wherever there is one, such as a police statement, a council paper or a court result, and add background so a story makes sense on its own. Every story names its main source and links to it. When a story draws on another newsroom's own reporting, we aim to credit it.</p>
 <p>Stories change as the facts do. When we update one, the page says when it was updated and when it was first published.</p>
 <p>We do not copy articles, take photographs from other publishers, or publish anything that is not reported by a named source or set out in a public document.</p>
 <h3 id="pictures">Our pictures</h3>
