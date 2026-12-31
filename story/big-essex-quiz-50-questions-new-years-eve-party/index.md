@@ -1,4 +1,4 @@
-# The big Essex quiz: 50 questions for your New Year's Eve party
+# The big Essex quiz: 50 questions for your New Year party
 
 **Ten rounds on Essex places, history, telly, food and sport. Read them out at your party, with the answers in small print below.**
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## The story
 
-Pens out, phones down. Here are 50 questions about our county for your New Year's Eve party, or any night when the family needs a nudge away from the television.
+Pens out, phones down. Here are 50 questions about our county for your New Year party, or any night when the family needs a nudge away from the television.
 
 There are 10 rounds of five, with one point for each right answer. Where a question asks for two names, you need both. The answers are in small print at the very bottom, so quizmasters should do the scrolling.
 
