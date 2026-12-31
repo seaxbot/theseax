@@ -368,9 +368,17 @@ def main():
         else:
             print(f"no suitable photo for {sid} ({cm or kw})")
     # forget photos for stories gone for more than 30 days from the archive and the edition
+    # 31 Dec 2026: a story waiting on the morning shelf or in data/scheduled is not live yet, so its picture must stay
+    # (the Castle Hedingham hunt picture was being deleted before its story went out, and the job failed each time).
     arch = load(os.path.join(ROOT, "data", "archive.json"), {})
+    waiting = ""
+    for d in ("shelf", "scheduled"):
+        for base, _, names in os.walk(os.path.join(ROOT, "data", d)):
+            for n_ in names:
+                if n_.endswith((".json", ".py")):
+                    waiting += open(os.path.join(base, n_), encoding="utf-8", errors="ignore").read()
     for sid in list(photos):
-        if sid not in live_ids and sid not in arch:
+        if sid not in live_ids and sid not in arch and f'"{sid}"' not in waiting:
             for p in {os.path.join(ROOT, "img", "stock", f"{sid}.jpg"), os.path.join(ROOT, (photos[sid].get("file") or "").lstrip("/"))}:
                 if p.endswith(".jpg") and os.path.exists(p):
                     os.remove(p)
