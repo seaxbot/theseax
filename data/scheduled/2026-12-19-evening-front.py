@@ -1,7 +1,7 @@
 """Owner, 19 Dec 2026 17:28: "Refresh page for 1900 - recency plus Harlow Xmas video fun - rewrite headlines if needed."
 Owner, 17:30: "No keep flu jab story as lead and then bring up a few new police stories then whatever you like plus harlow".
 At 19:00 on Sat 19 Dec: EPUT flu jab story stays lead (held overnight); under it the newest police stories (any police
-story published after 17:25 first, then Joanna Reynolds, South Woodham Ferrers crash, Alexander Smith), then Harlow
+story published after 17:25 first, then [name removed], South Woodham Ferrers crash, Alexander Smith), then Harlow
 Alone, Great Dunmow mayor tribute, Waltham Abbey panther.
 Held until 05:45 Sun so the morning lead job takes over."""
 import json, os, subprocess, sys, datetime
