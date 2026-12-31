@@ -4124,6 +4124,17 @@
   "none": "no road named",
   "sig": "[[], \"West Mersea\", null]"
  },
+ "westcliff-chalkwell-beach-lifeguard-hut-graffiti-police-appeal-december-2026": {
+  "after": 2,
+  "h": 750,
+  "kicker": "On the map",
+  "made": "2026-12-31T13:11:21Z",
+  "road": "Chalkwell Esplanade",
+  "sig": "[[\"Chalkwell Esplanade\"], \"Westcliff\", null]",
+  "src": "/img/maps/westcliff-chalkwell-beach-lifeguard-hut-graffiti-police-appeal-december-2026.svg",
+  "town": "Westcliff",
+  "w": 1200
+ },
  "westcliff-doris-jones-home-care-rated-outstanding-cqc-december-2026": {
   "none": "no road named",
   "sig": "[[], \"Westcliff\", null]"
