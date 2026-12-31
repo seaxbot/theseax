@@ -6,7 +6,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Col
 
 ## Key points
 
-- Rotherham have one win in their last six league games
+- The U's start the day five points clear of the bottom two
 - Jack Payne scored twice against Crawley on Tuesday
 - Rotherham came back from 2-0 down at Accrington
 
