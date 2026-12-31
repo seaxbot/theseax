@@ -479,6 +479,17 @@
   "none": "roads called London Road far apart near Brentwood: not sure which",
   "sig": "[[\"London Road\"], \"Brentwood\", null]"
  },
+ "brentwood-tabby-cat-killed-warley-hill-police-appeal-december-2026": {
+  "after": 1,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-31T12:34:38Z",
+  "road": "Warley Hill",
+  "sig": "[[\"Warley Hill\"], \"Brentwood\", null]",
+  "src": "/img/maps/brentwood-tabby-cat-killed-warley-hill-police-appeal-december-2026.svg",
+  "town": "Brentwood",
+  "w": 1200
+ },
  "brentwood-third-of-black-bag-rubbish-is-food-ingatestone-leaflet-challenge": {
   "none": "no road named",
   "sig": "[[], \"Ingatestone\", null]"
