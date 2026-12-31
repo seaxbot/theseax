@@ -12097,6 +12097,15 @@
    "result": "unconfirmed",
    "batch": "1231-0735-ai-a",
    "note": "Groups desk 07:02 run Thu 31 Dec; first groups for this story; crosspost from Basildon LocalsConnect (7 groups); hook says plainly it is an AI's guesses, not facts (hosepipe ban by May, 70 of 100 in the story); AI predicts card; composer The Seax; fbcheck OK; legal x3; group notes checked for AI bans (Southend discussion group bars AI content, not used); sister LocalsConnect groups not given it"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798702535811,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "1231-0737-ai-uttlesford",
+   "note": "Groups desk 07:02 run Thu 31 Dec; single; Stansted prediction (60 out of 100), labelled as an AI's guesses, not facts; AI predicts card; composer The Seax; fbcheck OK; legal x3; live at once"
   }
  ],
  "joins": [
