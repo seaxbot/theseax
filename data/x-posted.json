@@ -4927,6 +4927,14 @@
    "at": "2026-12-31T10:29:43Z",
    "update": false,
    "buffer": "6b362e97897ea29066013a3e"
+  },
+  {
+   "id": "ai-predicts-essex-2027-claude-20-predictions",
+   "kind": "story",
+   "headline": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "at": "2026-12-31T11:03:31Z",
+   "update": false,
+   "buffer": "6b363683897ea2906604b9f8"
   }
  ]
 }
