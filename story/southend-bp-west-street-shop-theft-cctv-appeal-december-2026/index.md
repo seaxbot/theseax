@@ -2,7 +2,7 @@
 
 **Police want to speak to a woman in connection with the theft in West Street on 26 November.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Thursday 31 December 2026, 13:00 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Thursday 31 December 2026, 13:00 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
