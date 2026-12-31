@@ -1,20 +1,22 @@
-# Basildon: police appeal to find missing Selda Altunay, 40
+# Basildon: police believe missing Selda Altunay took train to London
 
-**She was last seen at Laindon train station on Thursday. Anyone who sees her is asked to call 999.**
+**Officers think she was heading towards Fenchurch Street. Anyone who sees her is asked to call 999.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 15:30 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 21:28 (UK time). Section: Courts. Topic: Police.
 
 ## Key points
 
+- Police now believe she got on a train towards Fenchurch Street
 - She was wearing a black coat with a fur hood, and shorts
-- Her trainers are black and red Nike Air Jordans
-- Quote incident 433 of 31 December
+- Call 999 and quote incident 433 of 31 December
 
 ## The story
 
-Police say they are worried about a woman who has gone missing from the Basildon area.
+Police now believe a woman missing from the Basildon area got on a train to London.
 
-Selda Altunay, 40, was reported missing from the Braxteds area shortly before 12.40pm on Thursday 31 December. She was last seen at Laindon train station at around the same time, Essex Police said.
+Officers looking for Selda Altunay, 40, think she was heading in the direction of Fenchurch Street station. Essex Police gave the update on Thursday evening, 31 December.
+
+Selda was reported missing from the Braxteds area shortly before 12.40pm on Thursday. She was last seen at Laindon train station at around the same time.
 
 ## What she looks like
 
