@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T21:39:33.732716+00:00",
+ "at": "2026-12-31T13:27:08.624202+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -32,7 +32,7 @@
    "name": "Maldon District Council",
    "system": "mg",
    "base": "https://democracy.maldon.gov.uk",
-   "meetings": 4,
+   "meetings": 3,
    "changed": 0,
    "state": "ok",
    "note": ""
@@ -44,7 +44,7 @@
    "meetings": 0,
    "changed": 0,
    "state": "unreachable",
-   "note": "calendar 502 HTTP Error 502: Bad Gateway"
+   "note": "calendar 0 TimeoutError('The read operation timed out')"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -88,8 +88,8 @@
    "base": "https://cmis.essex.gov.uk/essexcmis5",
    "meetings": 0,
    "changed": 0,
-   "state": "unreachable",
-   "note": "committees 502 HTTP Error 502: Bad Gateway"
+   "state": "refused",
+   "note": "robots.txt disallows"
   },
   "colchester": {
    "name": "Colchester City Council",
@@ -141,13 +141,12 @@
   "thurrock": 2,
   "southend": 2,
   "epping": 2,
-  "maldon": 6,
+  "maldon": 5,
   "tendring": 2,
   "harlow": 2,
   "basildon": 2,
   "brentwood": 2,
   "uttlesford": 2,
-  "essex": 1,
   "rochford": 1,
   "chelmsford": 7
  }
