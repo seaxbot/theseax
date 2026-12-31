@@ -12259,6 +12259,15 @@
    "result": "unconfirmed",
    "batch": "1231-0815-quiz-southend",
    "note": "Groups desk 08:02 run; crosspost batch of 5 from Our Southend (submitted for admin approval there); composer The Seax; quiz card; fbcheck OK"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798705141021,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "pending",
+   "batch": "1231-0818-names-brightlingsea",
+   "note": "Groups desk 08:02 run; single, Tendring names; composer The Seax; story's baby picture; submitted for admin approval; fbcheck OK"
   }
  ],
  "joins": [
