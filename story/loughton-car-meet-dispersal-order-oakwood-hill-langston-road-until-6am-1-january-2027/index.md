@@ -1,12 +1,12 @@
-# Loughton: police order drivers to leave car meet or face arrest
+# Loughton car meet: police given power to clear 100 vehicles
 
-**About 100 vehicles have gathered at an industrial estate. A dispersal order runs until 6am on New Year's Day.**
+**Drivers have gathered at an industrial estate. A dispersal order runs until 6am on New Year's Day.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Loughton, Essex, England. Published: Thursday 31 December 2026, 22:48 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
-- Police have information that drifting is taking place
+- People who refuse to leave could be arrested
 - The order covers Langston Road and Lenthall Road
 
 ## The story
