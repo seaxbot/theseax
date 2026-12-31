@@ -1,0 +1,68 @@
+{
+ "items": [
+  {
+   "id": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "section": "stories",
+   "tag": "Community",
+   "icon": "community",
+   "areas": [
+    "braintree"
+   ],
+   "place": "Castle Hedingham",
+   "weight": 6,
+   "official": false,
+   "researched": true,
+   "headline": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "summary": "The Puckeridge and Essex Hunts are due on the High Street on Friday. Campaigners plan to be there first.",
+   "points": [
+    "Protesters plan to meet at 10.15am, with the parade advertised for 10.45am",
+    "Trail hunting is legal, but the government plans to ban it"
+   ],
+   "body": [
+    "When the Puckeridge and Essex Hunts ride into Castle Hedingham on New Year's Day, they will not have the High Street to themselves.",
+    "Campaigners from Action Against Foxhunting plan to gather outside the Old Moot House Tea Rooms from 10.15am on Friday, half an hour before the hunt's parade is due to start. They say the protest will be peaceful, and have asked supporters to keep swear words off their placards.",
+    "By Thursday evening 13 people had said on Facebook that they would go, and another 126 were interested. South Cambs Hunt Saboteurs say they will be there too.",
+    "The hunt wants a turnout of its own. Its poster gives the Wheatsheaf pub as the location for the 10.45am parade and invites people to join on horseback or on foot. A trail hunt is also planned, and that is where the argument lies.",
+    "Hunting foxes with dogs has been banned in England and Wales since February 2005, with some exemptions. Trail hunting, in which hounds follow a scent laid for them instead of a live animal, is still legal.",
+    "Action Against Foxhunting is among the groups who say it is used as a cover for illegal hunting. Supporters reject that. The Countryside Alliance calls it a lawful activity that many people enjoy, and says big crowds on Boxing Day showed the strength of support.",
+    "The government plans to ban trail hunting in England and Wales. Its consultation in 2026 drew 184,000 responses, and ministers are expected to publish their reply in 2027. A ban would need a new law, so for now the hunts can carry on."
+   ],
+   "charts": [
+    {
+     "kind": "photo",
+     "after": 3,
+     "src": "/img/castle-hedingham-hunt-poster.webp",
+     "w": 900,
+     "h": 1138,
+     "alt": "Poster for the Puckeridge and Essex Hunts' New Year's Day parade and trail hunt in Castle Hedingham at 10.45am on Friday 1 January 2027",
+     "caption": "The poster for the parade. Picture: Puckeridge and Essex Hunts"
+    }
+   ],
+   "source": "Defra",
+   "url": "https://consult.defra.gov.uk/defra/trail-hunting-consultation/consultation",
+   "also": [
+    {
+     "name": "Action Against Foxhunting",
+     "url": "https://www.actionagainstfoxhunting.org/"
+    },
+    {
+     "name": "Hunting Act 2004",
+     "url": "https://www.legislation.gov.uk/ukpga/2004/37"
+    },
+    {
+     "name": "Shooting Times",
+     "url": "https://www.shootinguk.co.uk/news/boxing-day-hunts-burnham-poll/"
+    },
+    {
+     "name": "Countryside Alliance view, West Somerset Free Press",
+     "url": "https://www.wsfp.co.uk/news/boxing-day-hunt-meets-crowds-support-countryside-alliance-league-against-cruel-sports-strengthen-hunting-laws-ban-1668166"
+    }
+   ],
+   "coverage": [],
+   "researchNote": "Triple-checked 31 Dec 2026: parade from the hunt's own public poster (supplied by the owner), protest from the organiser's public event page, law and consultation from legislation.gov.uk and Defra. Rider parking place and contact number left out. Owner asked for 05:30 on 1 Jan 2027.",
+   "hideSource": true,
+   "noNote": true
+  }
+ ],
+ "lead": ""
+}
