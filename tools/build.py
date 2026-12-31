@@ -3551,16 +3551,31 @@ def about_page():
 <p class="standfirst">The Seax is a free, independent website for the people of Essex: the county's news, sport, weather, public services, community life and what's on in one place, updated through the day, plus our own investigations and data journalism.</p>
 
 <h2>How The Seax works</h2>
-<p>We watch hundreds of trusted sources across Essex and beyond: local newspapers and radio, hyperlocal and independent newsrooms, Essex Police, the fire and ambulance services, councils, the NHS, courts, charities, clubs and venues, plus national and specialist outlets when they report on Essex.</p>
-<p>The Seax is produced with the help of AI. Automated research tools gather the latest reports each hour, and AI writes our headlines, summaries and short story pages in our own words, following our editorial rules. Every story names the outlet that reported it and links directly to the original, so you can always read the full report and support the journalists who did the work. When only one outlet has reported a story, our summary is deliberately short and points you to theirs.</p>
+<p>We watch more than 780 sources across Essex and beyond, day and night: Essex Police, the fire and ambulance services, councils, the NHS, courts, the coroner, regulators, charities, clubs and venues, along with local radio, independent and hyperlocal newsrooms, and national and specialist outlets when they report on Essex.</p>
+<p>The Seax is produced with the help of AI. Automated research tools gather the latest reports through the day, and AI writes our headlines, summaries and stories in our own words, following our editorial rules. We go to the official source wherever there is one, such as a police statement, a council paper or a court result, and add background so a story makes sense on its own. Every story names its main source and links to it. When another newsroom got there first, we say so and point you to its report.</p>
+<p>Stories change as the facts do. When we update one, the page says when it was updated and when it was first published.</p>
 <p>We do not copy articles, take photographs from other publishers, or publish anything that is not reported by a named source or set out in a public document.</p>
+<h3 id="pictures">Our pictures</h3>
+<p>We use pictures released by police, councils and other organisations, photographs shared under open licences, our own photographs and our own maps and graphics. Some are library pictures or illustrations, and some illustrations are made with AI.</p>
 <h2 id="our-journalism">Our own journalism</h2>
 <p>As well as bringing Essex's news together, The Seax does its own reporting. You can spot it by the gold banner on the story.</p>
 <ul>
 <li><b>Seax Investigates</b> is our original reporting. We go to the primary source, such as a published independent review, an official register or a government list, and report what it means for Essex, often before anyone else has.</li>
-<li><b>Seax Analysis</b> is our data journalism. We take official figures, such as police recorded crime, and work them out for Essex and its towns and neighbourhoods, with our own charts, maps and look-up tools like the neighbourhood crime checker.</li>
+<li><b>Seax Analysis</b> is our data journalism. We take official figures and work them out for Essex and its towns and neighbourhoods, with our own charts, maps and look-up tools.</li>
 <li><b>Exclusive</b>: a red Exclusive tag means The Seax was first to report the story.</li>
 <li><b>The Weekend</b> is our home for longer reads and analysis to take your time over, at the top of the front page every weekend.</li>
+</ul>
+<h3 id="look-up">Look up your area</h3>
+<p>Several of our analysis pieces let you check your own street, school or neighbourhood:</p>
+<ul>
+<li><a href="/story/essex-recorded-crime-september-2026-police-data/">Neighbourhood crime</a></li>
+<li><a href="/story/essex-house-prices-september-2026-maldon-tendring/">House prices</a></li>
+<li><a href="/story/essex-gcse-results-2026-every-school-analysis/">GCSE results for every school</a></li>
+<li><a href="/story/essex-food-hygiene-ratings-takeaways-november-2026/">Food hygiene ratings</a></li>
+<li><a href="/story/essex-road-deaths-2025-highest-since-2016-analysis/">Road casualties</a></li>
+<li><a href="/story/essex-long-term-empty-homes-october-2026-analysis/">Empty homes</a></li>
+<li><a href="/story/essex-recycling-rates-fly-tipping-council-areas-analysis-2026/">Recycling and fly-tipping</a></li>
+<li><a href="/story/essex-street-names-chase-christmas-analysis-2026/">Street names</a></li>
 </ul>
 <p>Every piece of our own reporting names and links the documents and data it is based on, so you can check it yourself. All of it is collected on the <a href="/investigates/">Seax Investigates</a> page.</p>
 
@@ -3574,17 +3589,18 @@ def about_page():
 <p>If any check fails, the story is held back until it is fixed. If a single word changes afterwards, all three checks are done again. Our own reporting is researched and written with the help of AI, working only from public documents and data, and is chosen and directed by our editor.</p>
 
 <h3 id="council-watch">Council Watch</h3>
-<p><a href="/council-watch/">Council Watch</a> is also The Seax's own reporting. Twice a day we read the public meeting papers of Essex's councils (agendas, reports, decisions and minutes), politely and within each website's published rules, and write short stories about the decisions that matter to residents. Every Council Watch story links to the council documents, and the pages, it is based on, passes the same three checks, and is written with the help of AI from those documents only.</p>
+<p><a href="/council-watch/">Council Watch</a> is also The Seax's own reporting. We read the public meeting papers of Essex's councils (agendas, reports, decisions and minutes), politely and within each website's published rules, and go through recordings of meetings that councils put online. We then write short stories about the decisions that matter to residents. Each one links to the council documents or recording it is based on, passes the same three checks, and is written with the help of AI from that material only.</p>
 <p>Know something we should look into? Email {mlink("news", "Story idea")}. We never publish anything about a person from a tip alone.</p>
 
 <h2 id="on-the-site">What you will find on The Seax</h2>
 <ul>
 <li><b>News</b> from across the county, with a live Latest ticker, and <b>My Essex</b> to show just your area, from Harlow to Harwich and Saffron Walden to Southend.</li>
-<li><b>Sport</b>: fixtures, results, tables, previews and match reports for Essex clubs.</li>
+<li><b>Sport</b>: fixtures, results, tables, match previews and reports for Essex clubs, from Colchester United and Southend United to non-league, cricket and more.</li>
 <li><b>Public Services</b>: straight from Essex Police, Essex County Fire and Rescue, the ambulance service, the courts, the NHS and every council.</li>
 <li><b>Community</b>: charities, appeals, volunteering and local groups.</li>
 <li><b>Weather</b> from the Met Office, with warnings when they are in force, and live <b>Webcams</b> from the Essex coast and the Thames.</li>
 <li><b><a href="/whats-on/">What's On</a></b>, <b>Culture</b> (panto, theatre, exhibitions and screenings) and <b>Deals and freebies</b>.</li>
+<li><b>Town and topic pages</b>: all our <a href="/news/">news by area</a>, by subject and by running story, such as the Lower Thames Crossing or Southend Airport.</li>
 <li><b>Vital Info</b>: numbers, travel and services worth bookmarking, and <b>Essex History</b>: on this day in the county, all month.</li>
 </ul>
 
@@ -3597,13 +3613,17 @@ def about_page():
 <li><b>Feeds:</b> every story as it is published, in our <a href="/feed.xml">RSS feed</a>.</li>
 </ul>
 
+<h2 id="funding">Sponsored features</h2>
+<p>The Seax is free to read, with no paywall and no pop-up adverts. From time to time we run a paid feature. It is always labelled Sponsored, so you can tell it apart from our news. To ask about one, email {mlink("info", "Sponsored feature")}.</p>
+
 <h2>Our editorial rules</h2>
 <ul>
 <li>Facts only as the source states them. No invented quotes, figures, scores or details.</li>
 <li>Crime and court reporting is limited to what police and courts have said. People who have been arrested or charged are presumed innocent, and we do not report anything that could prejudice a trial.</li>
-<li>We never name victims of sexual offences or identify children involved in criminal cases.</li>
+<li>We never name victims of sexual offences.</li>
 <li>We do not report suicide or self-harm.</li>
-<li>We report inquests only where there is a clear public interest, from the Essex Coroner's published court list and official or established sources. We never speculate about how someone died and never name children.</li>
+<li>We report inquests only where there is a clear public interest, from the Essex Coroner's published court list and official or established sources. We never speculate about how someone died.</li>
+<li>We do not name children in crime or inquest stories unless an official body has named them, for example in a missing person appeal.</li>
 <li>We never identify a survivor of abuse. Stories about abuse carry a warning at the top and support lines at the end.</li>
 <li>Every party and every MP is treated the same way, and where a story makes a serious claim about a person or organisation we include their published response where there is one.</li>
 </ul>
