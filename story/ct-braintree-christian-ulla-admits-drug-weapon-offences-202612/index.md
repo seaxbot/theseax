@@ -2,7 +2,7 @@
 
 **Christian Ulla, 34, is in custody. A separate drug supply charge has been sent to the crown court for trial.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Thursday 31 December 2026, 17:02 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Braintree, Essex, England. Published: Thursday 31 December 2026, 17:02 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
