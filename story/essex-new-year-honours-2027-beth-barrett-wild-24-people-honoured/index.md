@@ -158,6 +158,7 @@ Do you know someone on the list? Send your photos and memories to news@theseax.c
 - [The Witham Hub](https://www.withamhub.co.uk/hub-chair-wins-pride-of-essex-community-champion-award/)
 - [Get Information about Schools](https://get-information-schools.service.gov.uk/Groups/Group/Details/16795)
 - [National Network of Parent Carer Forums speaker profile](https://igpp.org.uk/event/Special_Educational_Needs_and_Disabilities_conference_2026/speaker/11319)
+- [NHS Essex](https://www.essex.icb.nhs.uk/news/essex-cancer-lead-awarded-mbe/)
 
 ---
 Story page: https://theseax.com/story/essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured/
