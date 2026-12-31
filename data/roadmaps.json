@@ -1562,6 +1562,17 @@
   "none": "no road named",
   "sig": "[[], \"Chelmsford\", null]"
  },
+ "ct-maldon-tony-pelling-charged-marks-spencer-theft-202612": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-31T12:27:40Z",
+  "road": "High Street",
+  "sig": "[[\"High Street\"], \"Maldon\", null]",
+  "src": "/img/maps/ct-maldon-tony-pelling-charged-marks-spencer-theft-202612.svg",
+  "town": "Maldon",
+  "w": 1200
+ },
  "ct-margaretting-a12-104mph-dangerous-driver-harwich-sentenced": {
   "none": "no road named",
   "sig": "[[], \"Harwich\", null]"
@@ -1580,6 +1591,10 @@
  "ct-southend-alan-fitzgerald-conman-jailed-nine-years-202612": {
   "none": "no road named",
   "sig": "[[], \"Southend-on-Sea\", null]"
+ },
+ "ct-stambridge-david-cribb-charged-rochford-assault-202612": {
+  "none": "no road named",
+  "sig": "[[], \"Rochford\", null]"
  },
  "ct-stansted-hgv-driver-nicolae-paraschiv-drink-driving-banned-m11-202612": {
   "none": "no road named",
