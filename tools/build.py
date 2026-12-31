@@ -1146,6 +1146,9 @@ def portrait_figure(p):
         return (f'<figure class="stock{" tall" if p.get("tall") else ""}"><img src="{E(p["wide"])}?v=1" width="{E(p.get("w") or 1200) if p.get("tall") else 1200}" height="{E(p.get("h") or 655) if p.get("tall") else 655}" alt="{E(p["name"])}" loading="eager" fetchpriority="high">'
                 f'<figcaption>{E(p["plainCaption"])}</figcaption></figure>')
     if p.get("noCaption"):  # no caption or credit at all (owner's choice, 17 Nov 2026)
+        if re.fullmatch(r"/img/[\w/.-]+\.svg", str(p.get("animated") or "")):  # a moving version (owner, 31 Dec 2026: New Year fireworks); the still one for readers who ask for less motion
+            return (f'<figure class="stock"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{E(p["wide"])}?v=1">'
+                    f'<img src="{E(p["animated"])}?v=1" width="1200" height="655" alt="{E(p["name"])}" loading="eager" fetchpriority="high"></picture></figure>')
         return (f'<figure class="stock"><img src="{E(p["wide"])}?v=1" width="1200" height="655" alt="{E(p["name"])}" loading="eager" fetchpriority="high"></figure>')
     if p.get("label"):  # short caption for labelled images such as a mock-up (owner's choice, 11 Nov 2026)
         # "tall": a portrait picture (e.g. a traffic map screenshot) shown whole at its own shape (owner, 23 Nov 2026)
@@ -2641,7 +2644,7 @@ def story_page(sec, it, more):
   {share_bar(url, title)}
   {fig}
   {link_box(it)}
-  {body_with_charts(it, body, opening=summary)}{fig_more}
+  {body_with_charts(it, body, opening="" if it.get("leadBare") else summary)}{fig_more}
   {link_box(it)}
   {('<h2>Key points</h2><ul class="points">' + ''.join(f'<li>{E(p)}</li>' for p in points) + '</ul>') if points else ''}
   <!-- Article End -->
@@ -4017,7 +4020,8 @@ def patch_index(latest_briefing, ed=None):
                         else '<i class="hotdot"></i>Developing' if lit.get("developing") else E(lit.get("tag") or "Top story"))
                 pts = [x for x in (lit.get("points") or []) if x][:3]
                 lead_html = (f'<div class="lp-text" style="--c:{E(col)}"><span class="lp-kick">{kick}<em>{E(lit.get("place") or "Essex")}</em></span>'
-                             f'<h2><a href="{href}">{E(lit["headline"])}</a></h2><p class="lp-stand">{E(lit.get("summary") or "")}</p>'
+                             f'<h2><a href="{href}">{E(lit["headline"])}</a></h2>'
+                             + ("" if lit.get("leadBare") else f'<p class="lp-stand">{E(lit.get("summary") or "")}</p>')
                              + (('<ul class="lp-pts">' + "".join(f"<li>{E(x)}</li>" for x in pts) + "</ul>") if pts else "")
                              + f'<div class="lp-meta"><a class="lp-read" href="{href}">Read the story</a></div></div>'
                              + (f'<a class="lp-map" data-static="{E(lit["id"])}" href="{href}" style="--c:{E(col)}" aria-label="Photo: {E(lit["headline"])}">'

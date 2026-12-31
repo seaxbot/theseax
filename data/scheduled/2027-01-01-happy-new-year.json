@@ -11,66 +11,25 @@
    "place": "Essex",
    "weight": 8,
    "official": false,
-   "headline": "Happy New Year from The Seax: what Essex can look forward to",
-   "summary": "Thank you for reading. Here are the changes that start on 1 January, and some dates to put in your 2027 diary.",
-   "points": [
-    "Chelmsford's first men's Test match is in May",
-    "Southend and Hylands Park have big summer festivals",
-    "We want to know what you'd like us to look into"
-   ],
+   "headline": "Happy New Year from The Seax",
+   "summary": "Wishing everyone in Essex a happy and healthy 2027.",
+   "points": [],
    "body": [
-    "Happy New Year, Essex! Whether you saw it in at a party, on a night shift or fast asleep on the sofa, we hope 2027 is kind to you.",
-    "The Seax has only been here since 9 November. In that time you have helped us tell more than 1,500 stories, from council meetings to cup ties. Thank you for reading them, sharing them and telling us when we got something wrong.",
-    "Here is some of what the year has in store.",
-    "## Heading out on New Year's Day?",
-    "Buses are scarce on Friday 1 January. Arriva is not running, and First has only a few routes. On the railway, buses replace Greater Anglia trains between Shenfield or Ingatestone and Newbury Park until the end of Sunday 3 January.",
-    "Essex County Council's recycling centres are shut for the day. The New Year box on our front page has bin dates for every council.",
-    "Rain is forecast, and snow is possible in the west of the county. Please check [the latest weather](/story/essex-yellow-snow-warning-new-years-day-2027/) before you travel.",
-    "## What changes on 1 January",
-    "Single bus fares on routes in the government's scheme are [capped at £2](/story/essex-bus-single-fares-fall-to-2-pounds-1-january-2027/), down from £3.",
-    "The [energy price cap goes up](/story/essex-energy-bills-price-cap-rise-26-percent-january-2027/). Ofgem says a typical home's yearly bill will be £2,166, unless it has a fixed deal.",
-    "Anyone born in 2009 or later [can never legally be sold tobacco](/story/essex-smoke-free-generation-tobacco-law-born-2009-1-january-2027/).",
-    "## Dates for your diary",
-    "**6 March:** Southend holds its [third City Day](/story/southend-city-day-6-march-2027-council-call-events-third-year/).",
-    "**Easter:** ghostly sculptures move into Colchester Castle for its Year of the Normans.",
-    "**Spring:** Clacton Pier [unveils a new ride](/story/clacton-pier-155th-year-one-million-visitors-new-ride-2027/).",
-    "**19 to 22 May:** Chelmsford hosts its [first men's Test match](/story/chelmsford-test-match-ireland-bangladesh-10000-ticket-requests-ballot/), as Ireland play Bangladesh.",
-    "**18 to 20 June:** Shania Twain, The Chicks and Kacey Musgraves top the bill at [State Fayre](/story/chelmsford-state-fayre-2027-all-female-headliners/) in Hylands Park.",
-    "**22 to 25 July:** Madness open a long weekend of music at Southend's [Lazydays Festival](/story/southend-lazydays-festival-2027-ella-eyre-kt-tunstall-pixie-lott/).",
-    "## Our New Year promise",
-    "We will keep The Seax free, with no paywall and no pop-ups. We will keep asking questions, and we will put mistakes right when we make them.",
-    "The Seax is produced with the help of AI, working to rules set by our editor.",
-    "Now it's your turn. What are you looking forward to, and what should we look into in 2027? Email news@theseax.com.",
+    "Happy New Year, Essex!",
+    "Whether you saw it in at a party, on a night shift or fast asleep on the sofa, we hope 2027 is kind to you.",
+    "Thank you for reading The Seax, for sharing our stories and for telling us what matters where you live.",
     "From all of us at The Seax, have a happy and healthy New Year."
    ],
    "source": "The Seax",
    "url": "https://theseax.com/about/",
-   "researched": true,
+   "researched": false,
    "hideSource": true,
    "noNote": true,
-   "also": [
-    {
-     "name": "The Seax: New Year bin days and travel",
-     "url": "https://theseax.com/christmas-services/"
-    },
-    {
-     "name": "Ofgem: energy price cap",
-     "url": "https://www.ofgem.gov.uk/energy-price-cap"
-    }
-   ],
-   "coverage": [
-    "essex-yellow-snow-warning-new-years-day-2027",
-    "essex-bus-single-fares-fall-to-2-pounds-1-january-2027",
-    "essex-energy-bills-price-cap-rise-26-percent-january-2027",
-    "essex-smoke-free-generation-tobacco-law-born-2009-1-january-2027",
-    "southend-city-day-6-march-2027-council-call-events-third-year",
-    "clacton-pier-155th-year-one-million-visitors-new-ride-2027",
-    "chelmsford-test-match-ireland-bangladesh-10000-ticket-requests-ballot",
-    "chelmsford-state-fayre-2027-all-female-headliners",
-    "southend-lazydays-festival-2027-ella-eyre-kt-tunstall-pixie-lott"
-   ],
+   "also": [],
+   "coverage": [],
    "time": "2027-01-01T00:00:00Z",
-   "researchNote": "Owner, 31 Dec 2026 15:01: Happy New Year picture and story to lead from midnight. Every date and figure comes from our own live stories and the New Year services box, re-read on 31 December. Triple-checked: writing, legal and editorial, accuracy"
+   "researchNote": "Owner, 31 Dec 2026 15:01 and 15:18: Happy New Year picture (animated) and a short greeting, headline only in the lead box, no bold opening paragraph. Triple-checked: writing, legal and editorial, accuracy",
+   "leadBare": true
   }
  ]
 }
