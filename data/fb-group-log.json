@@ -11359,6 +11359,42 @@
    "result": "pending",
    "batch": "1231-1824-pred-single",
    "note": "Groups desk 18:02 run Thu 31 Dec; Stansted hook from the story only (60 and 80 out of 100; guesses, not facts), predictions card in preview, composer The Seax; submitted to admins (now 2 waiting there, older ECC budget post still pending); find it at https://www.facebook.com/groups/603623975020423/my_pending_content"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798741041606,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "1231-1827-pred-thurrock",
+   "note": "Groups desk 18:02 run Thu 31 Dec; Thurrock hook from the story only (Lower Thames Crossing toll law 85 out of 100, launch chamber planned for East Tilbury in 2027; guesses, not facts), predictions card in preview, composer The Seax; Little Thurrock and United Thurrock show it pending; Real Stanford in neither list just after (not reposted); find it at https://www.facebook.com/groups/302973719838475/my_posted_content"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798741041606,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "pending",
+   "batch": "1231-1827-pred-thurrock",
+   "note": "Groups desk 18:02 run Thu 31 Dec; Thurrock hook from the story only (Lower Thames Crossing toll law 85 out of 100, launch chamber planned for East Tilbury in 2027; guesses, not facts), predictions card in preview, composer The Seax; Little Thurrock and United Thurrock show it pending; Real Stanford in neither list just after (not reposted); find it at https://www.facebook.com/groups/210956752256966/my_pending_content"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798741041606,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "pending",
+   "batch": "1231-1827-pred-thurrock",
+   "note": "Groups desk 18:02 run Thu 31 Dec; Thurrock hook from the story only (Lower Thames Crossing toll law 85 out of 100, launch chamber planned for East Tilbury in 2027; guesses, not facts), predictions card in preview, composer The Seax; Little Thurrock and United Thurrock show it pending; Real Stanford in neither list just after (not reposted); find it at https://www.facebook.com/groups/1049330541786570/my_pending_content"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798741041606,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "unconfirmed",
+   "batch": "1231-1827-pred-thurrock",
+   "note": "Groups desk 18:02 run Thu 31 Dec; Thurrock hook from the story only (Lower Thames Crossing toll law 85 out of 100, launch chamber planned for East Tilbury in 2027; guesses, not facts), predictions card in preview, composer The Seax; Little Thurrock and United Thurrock show it pending; Real Stanford in neither list just after (not reposted); find it at https://www.facebook.com/groups/171456093052564/my_pending_content"
   }
  ],
  "joins": [
