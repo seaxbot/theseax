@@ -1,6 +1,6 @@
 # Halstead: Labour suspends councillor Malcolm Fincken over social media posts
 
-**Labour has removed the whip from a Braintree district councillor. The party is investigating his posts about Jewish people and Israel.**
+**Labour has removed the whip from a Braintree district councillor. The party is investigating posts he is alleged to have made about Jewish people and Israel.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Halstead, Essex, England. Published: Thursday 31 December 2026, 17:38 (UK time). Section: News. Topic: Politics.
 
