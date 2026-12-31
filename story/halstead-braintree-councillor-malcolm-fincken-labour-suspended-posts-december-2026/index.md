@@ -2,7 +2,7 @@
 
 **Labour has removed the whip from a Braintree district councillor. The party is investigating his posts about Jewish people and Israel.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Halstead, Essex, England. Published: Thursday 31 December 2026, 18:10 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Halstead, Essex, England. Published: Thursday 31 December 2026, 17:38 (UK time). Section: News. Topic: Politics.
 
 ## Key points
 
