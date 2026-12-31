@@ -11512,6 +11512,33 @@
    "result": "live",
    "batch": "1231-1856-fincken-c",
    "note": "Groups desk extra run 18:49 Thu 31 Dec (owner push); owner's 'everywhere else' wording exactly, alleged, no question or hook, legal check x3, his picture and headline in preview, composer The Seax, crosspost host Essex politics planning and local democracy news (Echo Essex group); all confirmed in my_posted_content; find it at https://www.facebook.com/groups/116528648180002/my_posted_content"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "halstead-braintree-councillor-malcolm-fincken-labour-suspended-posts-december-2026",
+   "t": 1798743870000,
+   "h": "Halstead: Labour suspends councillor Malcolm Fincken over social media posts",
+   "result": "live",
+   "batch": "1231-1904-fincken-d",
+   "note": "Groups desk 19:02 run Thu 31 Dec (owner push); owner's 'everywhere else' wording exactly, alleged, no question or hook, legal check x3, his picture (grey) and headline in preview, composer The Seax, fbcheck OK, crosspost host Braintree Hub 2264; live at once; find it at https://www.facebook.com/groups/505613434942264/my_posted_content"
+  },
+  {
+   "g": "braintree-essex-community",
+   "s": "halstead-braintree-councillor-malcolm-fincken-labour-suspended-posts-december-2026",
+   "t": 1798743870000,
+   "h": "Halstead: Labour suspends councillor Malcolm Fincken over social media posts",
+   "result": "pending",
+   "batch": "1231-1904-fincken-d",
+   "note": "Groups desk 19:02 run Thu 31 Dec (owner push); owner's 'everywhere else' wording exactly, alleged, no question or hook, legal check x3, his picture (grey) and headline in preview, composer The Seax, fbcheck OK, crosspost host Braintree Hub 2264; now 2 waiting; find it at https://www.facebook.com/groups/BraintreeEssexCommunity/my_pending_content"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "halstead-braintree-councillor-malcolm-fincken-labour-suspended-posts-december-2026",
+   "t": 1798743870000,
+   "h": "Halstead: Labour suspends councillor Malcolm Fincken over social media posts",
+   "result": "unconfirmed",
+   "batch": "1231-1904-fincken-d",
+   "note": "Groups desk 19:02 run Thu 31 Dec (owner push); owner's 'everywhere else' wording exactly, alleged, no question or hook, legal check x3, his picture (grey) and headline in preview, composer The Seax, fbcheck OK, crosspost host Braintree Hub 2264; crosspost notice received, not yet in posted or pending at 19:05; find it at https://www.facebook.com/groups/1485408005070210/my_posted_content"
   }
  ],
  "joins": [
