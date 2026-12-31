@@ -2,7 +2,7 @@
 
 **About 100 vehicles have gathered at an industrial estate. A dispersal order runs until 6am on New Year's Day.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Loughton, Essex, England. Published: Thursday 31 December 2026, 22:48 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Loughton, Essex, England. Published: Thursday 31 December 2026, 22:48 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
