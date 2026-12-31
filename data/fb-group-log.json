@@ -11350,6 +11350,15 @@
    "result": "live",
    "batch": "1231-1821-pred",
    "note": "Groups desk 18:02 run Thu 31 Dec; hook from the story only (Queensway 55 out of 100; guesses, not facts), predictions card in preview, composer The Seax; seen in group feed, crosspost notice or my_posted_content; find it at https://www.facebook.com/groups/1457094431245482/my_posted_content"
+  },
+  {
+   "g": "i-love-stansted-mountfitchet-0423",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798740923764,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "pending",
+   "batch": "1231-1824-pred-single",
+   "note": "Groups desk 18:02 run Thu 31 Dec; Stansted hook from the story only (60 and 80 out of 100; guesses, not facts), predictions card in preview, composer The Seax; submitted to admins (now 2 waiting there, older ECC budget post still pending); find it at https://www.facebook.com/groups/603623975020423/my_pending_content"
   }
  ],
  "joins": [
