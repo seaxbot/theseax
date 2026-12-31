@@ -6,15 +6,13 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Har
 
 ## Key points
 
-- The force has not said what the contact was
+- The watchdog will decide whether to investigate
 - The law requires a referral in cases like this
 - Witnesses can still come forward on 101
 
 ## The story
 
-Essex Police have reported themselves to the police watchdog after a man was hit by a car and killed on the A414 near Harlow.
-
-The force says officers had contact with the man, who was in his 50s, before the collision on Tuesday 29 December. It has not said what that contact was, or how long before his death it took place.
+The man, who was in his 50s, was killed on the A414 near Harlow in the early hours of Tuesday 29 December. The force has not said what the contact was, or how long before his death it took place.
 
 A spokesperson said the force had made "a mandatory referral to the IOPC" over the contact. The IOPC is the Independent Office for Police Conduct, which oversees the police complaints system in England and Wales. The force said it could not comment further while the process was under way.
 
