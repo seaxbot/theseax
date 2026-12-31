@@ -12322,6 +12322,15 @@
    "result": "live",
    "batch": "1231-0834-quiz-burnham",
    "note": "Groups desk 08:02 run; crosspost batch of 4 from Burnham Juicy Gossip; composer The Seax; quiz card; fbcheck OK | crosspost notice seen"
+  },
+  {
+   "g": "loughton-mums-dads-everyone",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798706249620,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "1231-0837-ai-loughton",
+   "note": "Groups desk 08:02 run; single; hook says the AI's guesses, not facts; composer The Seax; AI predicts card; fbcheck OK"
   }
  ],
  "joins": [
