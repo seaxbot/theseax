@@ -92,7 +92,11 @@ He is also a clinical adviser at Macmillan Cancer Support. In 2024 he won seven 
 
 Away from work he has finished a full-distance Ironman, a 66-mile ultramarathon and two marathons a week apart. He says his proudest achievement is becoming a father. Adam Sewell-Jones, the trust's chief executive, said it was thrilled for him and praised his commitment to fairer cancer care.
 
-**Annette Cracknell, of Chelmsford, MBE.** Known as Netty, she is Cancer Clinical Lead for NHS Essex and principal pharmacist for cancer services at Lewisham and Greenwich NHS Trust. She was president of the International Society of Oncology Pharmacy Practitioners from 2024 to 2026 and has co-chaired the UK board that oversees cancer drug treatment. Her honour is for services to cancer pharmacy.
+**Annette Cracknell, of Chelmsford, MBE.** Known as Netty, she is a primary care cancer lead for NHS Essex and principal pharmacist for cancer services at Lewisham and Greenwich NHS Trust. She has spent more than 20 years in cancer pharmacy. Her honour is for services to the field.
+
+She led the creation of a UK training passport that spares cancer pharmacy staff from repeating specialist training when they change employer, NHS Essex said. She was president of the International Society of Oncology Pharmacy Practitioners from 2024 to 2026 and has co-chaired the UK board that oversees cancer drug treatment.
+
+She said she was "incredibly honoured and humbled". With more people living longer with cancer, she wants specialist care moved closer to patients' homes. Dr James Hickling, deputy medical director of NHS Essex, called the honour richly deserved.
 
 ## Serving their towns
 
