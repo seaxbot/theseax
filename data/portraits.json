@@ -1,5 +1,17 @@
 [
  {
+ "ids": [
+  "ai-predicts-essex-2027-claude-20-predictions"
+ ],
+ "match": "(?!x)x",
+ "name": "AI predicts Essex in 2027: a crystal ball showing the sun, a plane, pylons, a football and the sea",
+ "label": "Picture",
+ "wide": "/img/people/ai-predicts-essex-2027-claude-20-predictions-wide.jpg",
+ "og": "/img/people/ai-predicts-essex-2027-claude-20-predictions-og.jpg",
+ "noCaption": true,
+ "addedBy": "owner 31 Dec 2026: AI predictions picture, drawn by The Seax"
+},
+ {
   "ids": [
    "southend-south-essex-college-students-help-injured-woman-high-street-street-rangers"
   ],
