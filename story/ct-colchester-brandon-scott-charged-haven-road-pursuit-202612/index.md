@@ -2,7 +2,7 @@
 
 **Brandon Scott, 32, is accused of dangerous driving and having an offensive weapon. He is due before magistrates on Monday.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 31 December 2026, 10:52 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 31 December 2026, 10:52 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
