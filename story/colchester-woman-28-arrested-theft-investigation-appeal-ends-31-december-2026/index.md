@@ -2,7 +2,7 @@
 
 **Officers have stopped looking for someone they had wanted to speak to. Essex Police thanked everyone who shared their request.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 31 December 2026, 16:03 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 31 December 2026, 16:03 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
