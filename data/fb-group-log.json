@@ -12214,6 +12214,51 @@
    "result": "live",
    "batch": "1231-0816-yir-epping",
    "note": "Groups desk 08:02 run; crosspost batch of 3 from Epping community group UK; hook without politics; composer The Seax; Essex in 2026 card; fbcheck OK. Spotted in Harlow left out: two groups of that name in the Add groups list | crosspost notice seen"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704952879,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "pending",
+   "batch": "1231-0815-quiz-southend",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Our Southend (submitted for admin approval there); composer The Seax; quiz card; fbcheck OK"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704952879,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "unconfirmed",
+   "batch": "1231-0815-quiz-southend",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Our Southend (submitted for admin approval there); composer The Seax; quiz card; fbcheck OK"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704952879,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "unconfirmed",
+   "batch": "1231-0815-quiz-southend",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Our Southend (submitted for admin approval there); composer The Seax; quiz card; fbcheck OK"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704952879,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "unconfirmed",
+   "batch": "1231-0815-quiz-southend",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Our Southend (submitted for admin approval there); composer The Seax; quiz card; fbcheck OK"
+  },
+  {
+   "g": "swf-locals-connected-2508",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704952879,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "unconfirmed",
+   "batch": "1231-0815-quiz-southend",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Our Southend (submitted for admin approval there); composer The Seax; quiz card; fbcheck OK"
   }
  ],
  "joins": [
