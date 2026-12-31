@@ -188,7 +188,7 @@ It has been a grim season for the Us. They are 19th in League Two with 24 points
 
 I ran the same test for them, with 100,000 pretend seasons. Colchester finished in the bottom two, and went down, in about 8 out of every 100. The typical finish was 18th, with 54 points.
 
-What saves them is the gap. They are five points clear of the relegation places, and bottom side Rotherham have won only three league games all season. A late run to the play-offs happened in only 1 in 200. The 1-0 win on 29 December was a good place to start.
+What saves them is the gap. They are five points clear of the relegation places, and bottom side Rotherham have won only three league games all season. A late run to the play-offs happened in only 1 in 200. The 3-0 win over Crawley on 29 December was a good place to start.
 
 ## 18. More councils are swamped by AI complaints
 
