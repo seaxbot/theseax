@@ -2,7 +2,7 @@
 
 **Robin Brown admitted 28 thefts and got a suspended jail term. Christopher Fisher repeatedly stole meat and cleaning products from one shop.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Tendring, Essex, England. Published: Thursday 31 December 2026, 12:24 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Tendring, Essex, England. Published: Thursday 31 December 2026, 12:24 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
@@ -26,7 +26,7 @@ For two years he cannot go into any Co-op, Morrisons, Asda or Iceland store in t
 
 ## Christopher Fisher
 
-Fisher was at Colchester Magistrates' Court five days earlier. He admitted a number of shop thefts, and had repeatedly targeted the Co-op in Main Road, Dovercourt, during December.
+Fisher was at Colchester Magistrates' Court five days earlier. He admitted several shop thefts, and had repeatedly targeted the Co-op in Main Road, Dovercourt, during December.
 
 He was given a community order and must complete drug rehabilitation. His ban lasts five years and covers every Co-op, Tesco, Asda and Morrisons in the district.
 
