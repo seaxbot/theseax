@@ -2,7 +2,7 @@
 
 **Officers think she was heading towards Fenchurch Street. Anyone who sees her is asked to call 999.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 21:28 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 21:28 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
