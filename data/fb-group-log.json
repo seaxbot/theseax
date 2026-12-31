@@ -12142,6 +12142,51 @@
    "result": "live",
    "batch": "1231-0741-ai-castlepoint",
    "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from All Things Canvey (4 groups); Southend United prediction (70 out of 100), labelled as an AI's guesses, not facts; AI predicts card; composer The Seax; fbcheck OK; legal x3 | 08:0x check: shows in my_posted_content, live"
+  },
+  {
+   "g": "wickford-local",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704675589,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "live",
+   "batch": "1231-0827-quiz-wickford",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Wickford Local; composer The Seax; quiz card preview; fbcheck OK"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704675589,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "unconfirmed",
+   "batch": "1231-0827-quiz-wickford",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Wickford Local; composer The Seax; quiz card preview; fbcheck OK"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704675589,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "unconfirmed",
+   "batch": "1231-0827-quiz-wickford",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Wickford Local; composer The Seax; quiz card preview; fbcheck OK"
+  },
+  {
+   "g": "wickford-discussion-group-3159",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704675589,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "unconfirmed",
+   "batch": "1231-0827-quiz-wickford",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Wickford Local; composer The Seax; quiz card preview; fbcheck OK"
+  },
+  {
+   "g": "wickford-chinwag-6275",
+   "s": "big-essex-quiz-50-questions-new-years-eve-party",
+   "t": 1798704675589,
+   "h": "The big Essex quiz: 50 questions for your New Year's Eve party",
+   "result": "unconfirmed",
+   "batch": "1231-0827-quiz-wickford",
+   "note": "Groups desk 08:02 run; crosspost batch of 5 from Wickford Local; composer The Seax; quiz card preview; fbcheck OK"
   }
  ],
  "joins": [
