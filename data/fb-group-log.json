@@ -10300,6 +10300,24 @@
    "h": "Dunmow: man told to hand over wallet and watch in attempted robbery",
    "result": "pending",
    "note": "Groups desk 15:02 run Thu 31 Dec; single (Takeley and Canfield Matters not offered in Add groups); police appeal facts only, no description; composer The Seax; submitted for admin approval (its second waiting)"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "brentwood-tabby-cat-killed-warley-hill-police-appeal-december-2026",
+   "t": 1798729842119,
+   "h": "Brentwood: Police investigate after tabby cat killed near Tesco",
+   "result": "live",
+   "batch": "1231-1512-cat",
+   "note": "Groups desk 15:02 run Thu 31 Dec; crosspost from Brentwood locals UK; police appeal facts only; added 'picture is an illustration, not the cat involved' (owner's illustration, per story caption); composer The Seax"
+  },
+  {
+   "g": "kelvedon-hatch-and-the-brent-6209",
+   "s": "brentwood-tabby-cat-killed-warley-hill-police-appeal-december-2026",
+   "t": 1798729842119,
+   "h": "Brentwood: Police investigate after tabby cat killed near Tesco",
+   "result": "unconfirmed",
+   "batch": "1231-1512-cat",
+   "note": "Groups desk 15:02 run Thu 31 Dec; crosspost from Brentwood locals UK; police appeal facts only; added 'picture is an illustration, not the cat involved' (owner's illustration, per story caption); composer The Seax"
   }
  ],
  "joins": [
