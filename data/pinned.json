@@ -7,10 +7,10 @@
  "style": "honours",
  "kicker": "New Year Honours",
  "place": "Essex",
- "headline": "Essex cricket pioneer who ran record World Cup made MBE",
- "summary": "Cricket boss Beth Barrett-Wild leads 24 Essex names in the New Year Honours. A husband and wife and a care home breakfast assistant join her.",
- "image": "/img/honours/beth-barrett-wild-lead.webp",
- "alt": "Beth Barrett-Wild",
+ "headline": "24 Essex people honoured, from cricket and cancer care to hats",
+ "summary": "A police volunteer, a care home breakfast assistant and a husband and wife are on the King's list. Read all their stories.",
+ "image": "/img/honours/carole-denford-card.webp",
+ "alt": "Carole Denford in a black hat, holding a camera",
  "url": "/story/essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured/",
  "honours": {
   "title": "New Year Honours",
@@ -18,7 +18,10 @@
   "lead": {
    "kicker": "MBE for services to cricket",
    "dek": "Beth Barrett-Wild was the only girl at her village club. This summer she ran a Women's T20 World Cup watched by 245,815 fans.",
-   "cta": "Read the full story"
+   "cta": "Read the full story",
+   "headline": "Essex cricket pioneer who ran record World Cup made MBE",
+   "i": "/img/honours/beth-barrett-wild-lead.webp",
+   "alt": "Beth Barrett-Wild"
   },
   "side": [
    {
