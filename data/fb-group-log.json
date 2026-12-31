@@ -11827,6 +11827,69 @@
    "result": "live",
    "batch": "1231-0720-babynames-brentwood",
    "note": "Groups desk 07:02 run Thu 31 Dec; single; Brentwood figure (Elsie, George; seven Elsies); baby photo card; composer The Seax; fbcheck OK; legal x3; Hutton Brentwood and Shenfield & Hutton left out (one post a week, used 30 Dec)"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701620687,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "live",
+   "batch": "1231-0721-babynames-tendring",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Frinton talk (7 groups); Tendring figure (Freya, Lottie, Mabel; Noah); baby photo card; composer The Seax; fbcheck OK; legal x3; OFFICIAL SPOTTED IN CLACTON left out (Seax post pending)"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701620687,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0721-babynames-tendring",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Frinton talk (7 groups); Tendring figure (Freya, Lottie, Mabel; Noah); baby photo card; composer The Seax; fbcheck OK; legal x3; OFFICIAL SPOTTED IN CLACTON left out (Seax post pending)"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701620687,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0721-babynames-tendring",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Frinton talk (7 groups); Tendring figure (Freya, Lottie, Mabel; Noah); baby photo card; composer The Seax; fbcheck OK; legal x3; OFFICIAL SPOTTED IN CLACTON left out (Seax post pending)"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701620687,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0721-babynames-tendring",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Frinton talk (7 groups); Tendring figure (Freya, Lottie, Mabel; Noah); baby photo card; composer The Seax; fbcheck OK; legal x3; OFFICIAL SPOTTED IN CLACTON left out (Seax post pending)"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701620687,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0721-babynames-tendring",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Frinton talk (7 groups); Tendring figure (Freya, Lottie, Mabel; Noah); baby photo card; composer The Seax; fbcheck OK; legal x3; OFFICIAL SPOTTED IN CLACTON left out (Seax post pending)"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701620687,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0721-babynames-tendring",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Frinton talk (7 groups); Tendring figure (Freya, Lottie, Mabel; Noah); baby photo card; composer The Seax; fbcheck OK; legal x3; OFFICIAL SPOTTED IN CLACTON left out (Seax post pending)"
+  },
+  {
+   "g": "spotted-in-clacton-on-sea-1911",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701620687,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0721-babynames-tendring",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Frinton talk (7 groups); Tendring figure (Freya, Lottie, Mabel; Noah); baby photo card; composer The Seax; fbcheck OK; legal x3; OFFICIAL SPOTTED IN CLACTON left out (Seax post pending)"
   }
  ],
  "joins": [
