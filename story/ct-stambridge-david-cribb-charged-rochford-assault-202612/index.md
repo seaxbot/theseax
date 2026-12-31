@@ -1,8 +1,8 @@
-# Stambridge man charged with GBH with intent after Rochford incident
+# Stambridge man faces GBH with intent charge over Rochford incident
 
 **David Cribb, 49, has also been charged with having a knife in a public place. He is due at Basildon Crown Court in January.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Rochford, Essex, England. Published: Thursday 31 December 2026, 10:20 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Rochford, Essex, England. Published: Thursday 31 December 2026, 10:20 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
@@ -16,9 +16,9 @@ A 49-year-old man has been charged with causing grievous bodily harm (GBH) with 
 
 David Cribb, of Stambridge, is also charged with possession of a knife in a public place.
 
-Police said officers were called to St Clare Meadow shortly after midnight on Wednesday 9 December. It had been reported that a man in his 40s was injured.
+Police said officers were called to St Clare Meadow shortly after midnight on 9 December. It had been reported that a man in his 40s was injured.
 
-Mr Cribb was arrested and later charged. He appeared at Chelmsford Magistrates' Court on Saturday 12 December. Police announced the charges on Thursday 31 December.
+Mr Cribb was arrested and later charged. He appeared at Chelmsford Magistrates' Court three days later. Police announced the charges on Thursday.
 
 ## What happens next
 

@@ -2,7 +2,7 @@
 
 **Tony Pelling, 44, from Basildon, was due in court on Thursday, the day after the reported theft.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Maldon, Essex, England. Published: Thursday 31 December 2026, 10:38 (UK time). Section: Courts. Topic: Court.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Maldon, Essex, England. Published: Thursday 31 December 2026, 10:38 (UK time). Section: News. Topic: Court.
 
 ## Key points
 
