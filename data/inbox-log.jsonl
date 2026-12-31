@@ -199,3 +199,4 @@
 {"at":"2026-12-31T13:21:13Z","stage":"inbox","unhandled":4}
 {"at":"2026-12-31T13:26:34Z","stage":"done","handled":3,"stories":[],"events":0,"flags":0,"left":1}
 {"at":"2026-12-31T17:21:27Z","stage":"started"}
+{"at":"2026-12-31T17:21:47Z","stage":"inbox","unhandled":8}
