@@ -1605,6 +1605,17 @@
   "none": "no road named",
   "sig": "[[], \"Great Dunmow\", null]"
  },
+ "dunmow-attempted-robbery-woodlands-park-drive-police-appeal-december-2026": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2026-12-31T11:40:29Z",
+  "road": "Woodlands Park Drive",
+  "sig": "[[\"Woodlands Park Drive\"], \"Dunmow\", null]",
+  "src": "/img/maps/dunmow-attempted-robbery-woodlands-park-drive-police-appeal-december-2026.svg",
+  "town": "Dunmow",
+  "w": 1200
+ },
  "east-hanningfield-highlands-farm-explosion-21-firefighters-hurt-six-still-off-work": {
   "none": "no road named",
   "sig": "[[], \"Hanningfield\", null]"
