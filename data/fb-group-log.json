@@ -11638,6 +11638,51 @@
    "result": "unconfirmed",
    "batch": "1231-0713-babynames-southend",
    "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from The original City of Southend (5 groups); Southend figure (Lily, Noah); baby photo card; composer The Seax; fbcheck OK; legal x3; We Love Southend and We Love Leigh left out (one post a day, used)"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701206985,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "live",
+   "batch": "1231-0715-babynames-maldon",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Maldon Juicy Gossip Group (5 groups); Maldon district figure (Freya; George, Oliver, Oscar, Theodore); baby photo card; composer The Seax; fbcheck OK; legal x3; Burnham Uncensored and Southminster left out (one post every few days)"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701206985,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0715-babynames-maldon",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Maldon Juicy Gossip Group (5 groups); Maldon district figure (Freya; George, Oliver, Oscar, Theodore); baby photo card; composer The Seax; fbcheck OK; legal x3; Burnham Uncensored and Southminster left out (one post every few days)"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701206985,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0715-babynames-maldon",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Maldon Juicy Gossip Group (5 groups); Maldon district figure (Freya; George, Oliver, Oscar, Theodore); baby photo card; composer The Seax; fbcheck OK; legal x3; Burnham Uncensored and Southminster left out (one post every few days)"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701206985,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0715-babynames-maldon",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Maldon Juicy Gossip Group (5 groups); Maldon district figure (Freya; George, Oliver, Oscar, Theodore); baby photo card; composer The Seax; fbcheck OK; legal x3; Burnham Uncensored and Southminster left out (one post every few days)"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701206985,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0715-babynames-maldon",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Maldon Juicy Gossip Group (5 groups); Maldon district figure (Freya; George, Oliver, Oscar, Theodore); baby photo card; composer The Seax; fbcheck OK; legal x3; Burnham Uncensored and Southminster left out (one post every few days)"
   }
  ],
  "joins": [
