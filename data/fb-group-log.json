@@ -10144,6 +10144,15 @@
    "result": "pending",
    "batch": "1231-1018-ai-colchester-utd",
    "note": "Groups desk 10:02 run Thu 31 Dec; single; Colchester United prediction (92 out of 100 to stay up), labelled as guesses to be marked in a year; AI predicts card; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval'"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798715267463,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "live",
+   "batch": "1231-1110-babynames-stortford",
+   "note": "Groups desk 11:02 run Thu 31 Dec; single; Uttlesford figures (Isla, Lily, Matilda; Luca, Oliver, Theodore); newborn photo card; group has no rule on children's pictures; composer The Seax; fbcheck OK; legal x3; seen in my_posted_content"
   }
  ],
  "joins": [
