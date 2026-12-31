@@ -2179,3 +2179,17 @@ HELD ON LEGAL GROUNDS: none.
 Groups today (Thu 31 Dec): 95 of 250 (233 posts), 509,495 members reached.
 NEXT (11:02): honours live check first; check the four new pending posts (Halstead villages, Gosfield and Halstead, CUFC Supporters) and log approvals; Halstead Community and Street Watch honours (Braintree wording) after 14:13; Castle Point Community on Fri 1 Jan. Almost every open group now has 3 Seax posts or a pending post, so new groups depend on pending posts clearing.
 
+
+# GROUPS DESK NOTE (31 Dec 11:1x, 11:02 run, Thu): 3 POST CLICKS (3 SINGLES), 3 GROUP POSTS, NO RATE LIMIT.
+NO WARNING SEEN: no block, freeze, restriction, security check or login screen. No joins, comments or reactions. Composer read "The Seax" every time; fbcheck OK before every click; well over 1 minute between Post clicks.
+HONOURS: live check 11:0x to 11:1x of 47 pending-blocked groups (every group in the 10:02 list, plus Witham Community Group 7019, Braintree Essex Community, Your Southend, Westcliff, Chigwell Row, Essex 4539, Wickford Chit Chat, Colchester Community Notice Board, Earls Colne, Stanford and Corringham families): ALL STILL PENDING. Witham Community Group (30k, Thursdays only) has a Seax post pending (Witham speed checks), so it could not take the Witham wording today. NEW: Coggeshall essex 4914 (Braintree/Silver End wording, as the Halstead groups; cap lifted for honours), LIVE. STORY TOTAL: 77 groups logged (70 live, 5 pending, 1 unconfirmed, 1 declined).
+POSTED THIS RUN:
+- BABY NAMES: Bishops Stortford-Sawbridgeworth-Stansted-Dunmow (Uttlesford: Isla, Lily, Matilda; Luca, Oliver, Theodore), LIVE.
+- BISHOP'S NEW YEAR MESSAGE: Loughton Essex Mums and Dads (diocese line; its sister has not had this story), PENDING admin approval.
+- HONOURS: Coggeshall essex 4914, LIVE.
+STILL PENDING (checked 11:0x): Halstead and the surrounding villages (AI predictions), What's going on in Gosfield and Halstead (baby names), Colchester United FC Supporters (AI predictions), Maldon, Burnham, Chelmsford 7393 (honours), Boxted/Great Horkesley, Chelmsford Community (UK) 3645, Laindon residents, Mersea Locals (honours), Spotted in Colchester (YIR), Frinton connect, Essex Parents, Rochford Area Community (baby names).
+COMMENTS: Silver End - News & Events honours post has a congratulations comment (no fact disputed). Other comment notifications (Spotted in Jaywick, Frinton talk) not read.
+LEFT BY RULE: Burnham uncensored (one every few days; last 30 Dec); Wickford groups (no Wickford honours wording; earlier runs also left them); LocalsConnect network (as before); Radwinter (sparingly, 2 today); Coggeshall Essex 11.2k and Coggeshall going on (Coggeshall-only); Essex UK History (history only); plus the 10:02 list.
+HELD ON LEGAL GROUNDS: none.
+Groups today (Thu 31 Dec): 95 of 250 (236 posts), 509,495 members reached.
+NEXT (12:02): honours live check first; log Loughton Essex Mums and Dads (bishop) approval; Halstead Community and Street Watch honours (Braintree wording) after 14:13; Castle Point Community on Fri 1 Jan. New groups still depend on pending posts clearing.
