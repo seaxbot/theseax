@@ -3,6 +3,7 @@
 - ORDER: Basildon hotel (13:42 block below), Harlow A414 watchdog referral, Dunmow appeal, Brentwood cat appeal, Southend BP CCTV appeal, Westcliff graffiti appeal, Tendring shoplifters, then the rest of today's stories. Local stories go to their own area's groups, most followed first.
 - NOT OURS TO LIFT, SO THEY STAY: each group's own rules (including its own limits on how often to post, and bans on links, news or Pages); groups marked off or hold; Facebook's limits. Never the same story twice in a group. Post as the Page only.
 - LEGAL CHECK STAYS on every post: charged people are "charged" only, police appeals say "want to speak to", no comment-bait on crime or deaths. Colchester pursuit, Rochford GBH and Maldon theft charges stay out of groups (active cases, open comments).
+- SAVING YOUR LOG (31 Dec, 15:35, standing): commit after every post as now, but PUSH at most once every 5 minutes, and once at the end of the run. A push after every post restarted the website's build each time, so an urgent missing person appeal took over four minutes to go live and the site stood still for much of the 15:02 run.
 - PACE: at least 1 minute between Post clicks. If Facebook shows any warning, limit or "try again later", stop the run at once, log it and email the owner.
 
 # OWNER PUSH (Thu 31 Dec 2026, 13:42, TODAY ONLY): BASILDON HOTEL DEATH. Owner: "hotel story push". This LIFTS the 13:02 run's legal hold on this one story: basildon-woman-found-dead-hotel-burches-a127-30-december-2026. Post it first from the 14:02 run.
