@@ -2,7 +2,7 @@
 
 **Officers were called over concerns for her welfare. Essex Police say her death is being treated as unexpected.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 12:46 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 12:46 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
