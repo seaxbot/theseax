@@ -12700,6 +12700,15 @@
    "result": "pending",
    "batch": "1231-2220-names-loughton",
    "note": "Groups desk 22:02 run Thu 31 Dec; 13:52 block; single; parents group, Epping Forest's own top names from the story (Olivia; George and Jude); story picture; composer The Seax; fbcheck OK; 'submitted to group admins for approval'"
+  },
+  {
+   "g": "loughton-life",
+   "s": "loughton-car-meet-dispersal-order-oakwood-hill-langston-road-until-6am-1-january-2027",
+   "t": 1798758315473,
+   "h": "Loughton car meet: police given power to clear 100 vehicles",
+   "result": "live",
+   "batch": "1231-2307-carmeet",
+   "note": "Groups desk 23:02 run Thu 31 Dec; 13:52 block; single (no crosspost option in composer); police facts only; story picture (blue lights); composer The Seax; fbcheck OK; live at once"
   }
  ],
  "joins": [
