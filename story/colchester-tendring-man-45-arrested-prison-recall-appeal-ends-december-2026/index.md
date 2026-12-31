@@ -2,7 +2,7 @@
 
 **Essex Police have called off their search in Colchester and Tendring. The arrest was made two days before Christmas.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester and Tendring, Essex, England. Published: Thursday 31 December 2026, 16:55 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester and Tendring, Essex, England. Published: Thursday 31 December 2026, 16:55 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
