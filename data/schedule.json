@@ -89,8 +89,8 @@
    "until": "2026-12-31T06:00:00Z",
    "repeat_until": "LEAD SET",
    "cmd": "python3 data/scheduled/2026-12-31-bishop-new-year-publish.py",
-   "done": "",
-   "result": ""
+   "done": "2026-12-31T00:01:31Z",
+   "result": "40 women\" appears in the headline and the point 2\nbuild: 1025 story pages from this edition, 1753 in archive, 14 briefings, 17 files changed\nPUSHED a6a49fa (attempt 1, remote was f38e05f)\n \n \nLEAD SET"
   },
   {
    "id": "morning-two-2026-12-23",
