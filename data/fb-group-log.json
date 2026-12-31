@@ -11926,6 +11926,24 @@
    "result": "pending",
    "batch": "1231-0724-babynames-rochford",
    "note": "Groups desk 07:02 run Thu 31 Dec; single; Rochford figure (Harper, 23rd nationally; Oliver); baby photo card; composer The Seax; fbcheck OK; legal x3; submitted for admin approval"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701825516,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "pending",
+   "batch": "1231-0724-babynames-halstead",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Halstead and the surrounding villages (2 groups); Braintree district figure (Amelia, Luca); baby photo card; composer The Seax; fbcheck OK; legal x3; main post submitted for admin approval"
+  },
+  {
+   "g": "halstead-mummies",
+   "s": "essex-most-popular-baby-names-by-area-ons-2025",
+   "t": 1798701825516,
+   "h": "Leo, Lily or Mabel? Essex's favourite baby names, area by area",
+   "result": "unconfirmed",
+   "batch": "1231-0724-babynames-halstead",
+   "note": "Groups desk 07:02 run Thu 31 Dec; crosspost from Halstead and the surrounding villages (2 groups); Braintree district figure (Amelia, Luca); baby photo card; composer The Seax; fbcheck OK; legal x3; main post submitted for admin approval"
   }
  ],
  "joins": [
