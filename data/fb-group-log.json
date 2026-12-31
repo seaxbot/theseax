@@ -5532,8 +5532,8 @@
    "s": "s-essex-women-castle-park-colchester-garon-park-southend-2027",
    "t": 1798495559172,
    "h": "Essex Women are heading to Colchester and Southend in 2027",
-   "result": "pending",
-   "note": "22:02 run 28 Dec; first post in this newly vetted group (owner session joined it this evening; Essex cricket only); fixture facts only; preview cricket ground + headline; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval'",
+   "result": "declined",
+   "note": "22:02 run 28 Dec; first post in this newly vetted group (owner session joined it this evening; Essex cricket only); fixture facts only; preview cricket ground + headline; composer The Seax; fbcheck OK; legal x3; 'submitted to group admins for approval' | 08:2x 31 Dec: shown in my_declined_content (Declined 2), no feedback text",
    "batch": "1228-2212-cricket-a"
   },
   {
@@ -10294,9 +10294,9 @@
    "s": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
    "t": 1798670970448,
    "h": "Essex cricket pioneer who ran record World Cup made MBE",
-   "result": "pending",
+   "result": "unconfirmed",
    "batch": "1230-honours-braintree",
-   "note": "Groups desk 22:02 run; honours owner push; Braintree/Silver End wording; crosspost from Halstead Things going on; grid preview; both held for admin approval"
+   "note": "Groups desk 22:02 run; honours owner push; Braintree/Silver End wording; crosspost from Halstead Things going on; grid preview; both held for admin approval | 08:2x 31 Dec: not in pending, published, declined or removed lists; treated as removed"
   },
   {
    "g": "halstead-surrounding-villages-2712",
@@ -10708,9 +10708,9 @@
    "s": "essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured",
    "t": 1798676581176,
    "h": "Essex cricket pioneer who ran record World Cup made MBE",
-   "result": "pending",
+   "result": "declined",
    "batch": "1231-0026-honours-cricket",
-   "note": "Groups desk 00:02 run Thu 31 Dec; honours owner push; cricket wording; single"
+   "note": "Groups desk 00:02 run Thu 31 Dec; honours owner push; cricket wording; single | 08:2x 31 Dec: shown in my_declined_content (Declined 2), no feedback text"
   },
   {
    "g": "chelmsford-community-hub-7158",
