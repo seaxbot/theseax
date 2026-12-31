@@ -12277,6 +12277,24 @@
    "result": "live",
    "batch": "1231-2112-piercy",
    "note": "Groups desk 21:02 run Thu 31 Dec; queue pair (Spotted in Frinton) widened to Tendring groups; police wording ('want to speak to', crime ref), police photo in preview, legal check x3, composer The Seax, fbcheck OK; crosspost host (+ Spotted in Frinton, Brightlingsea NO RULES); live at once ('Just now' in feed)"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "harwich-jake-piercy-30-police-appeal-theft-gbh-december-2026",
+   "t": 1798751315100,
+   "h": "Harwich: police want to speak to Jake Piercy, 30",
+   "result": "live",
+   "batch": "1231-2112-piercy",
+   "note": "Groups desk 21:02 run Thu 31 Dec; crosspost from Holland on Sea community news; police wording, police photo preview, legal x3, composer The Seax, fbcheck OK; 'Your post was crossposted to' notification 21:13"
+  },
+  {
+   "g": "brightlingsea-and-surrounding-8530",
+   "s": "harwich-jake-piercy-30-police-appeal-theft-gbh-december-2026",
+   "t": 1798751315164,
+   "h": "Harwich: police want to speak to Jake Piercy, 30",
+   "result": "live",
+   "batch": "1231-2112-piercy",
+   "note": "Groups desk 21:02 run Thu 31 Dec; crosspost from Holland on Sea community news; police wording, police photo preview, legal x3, composer The Seax, fbcheck OK; 'Your post was crossposted to' notification 21:13"
   }
  ],
  "joins": [
