@@ -1,6 +1,6 @@
-# Essex cricket pioneer who ran record World Cup made MBE
+# 24 Essex people honoured, from cricket and cancer care to hats
 
-**Cricket boss Beth Barrett-Wild leads 24 Essex names in the New Year Honours. A husband and wife and a care home breakfast assistant join her.**
+**A police volunteer, a care home breakfast assistant and a husband and wife are on the King's list. Read all their stories.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Published: Wednesday 30 December 2026, 22:30 (UK time). Section: News. Topic: Community.
 
@@ -8,7 +8,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Published:
 
 - Stephen and Denise Burke, founders of United for All Ages, both become OBEs
 - Leone Scot Simmonds, of Horkesley Manor care home, receives the British Empire Medal for nursing
-- Read about every Essex person honoured, from a police volunteer to a hat trade pioneer
+- Beth Barrett-Wild, who ran this summer's record Women's T20 World Cup, becomes an MBE
 
 ## The story
 
