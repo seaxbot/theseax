@@ -2,7 +2,7 @@
 
 **Images show a person spraying paint on a wall at the Chalkwell Beach lifeguard hut.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Westcliff, Essex, England. Published: Thursday 31 December 2026, 13:12 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Westcliff, Essex, England. Published: Thursday 31 December 2026, 13:12 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
