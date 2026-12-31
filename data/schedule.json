@@ -1,6 +1,13 @@
 {
  "jobs": [
   {
+   "id": "happy-new-year-lead-2027-01-01",
+   "at": "2027-01-01T00:00:00Z",
+   "until": "2027-01-01T06:00:00Z",
+   "repeat_until": "LEAD SET",
+   "cmd": "python3 data/scheduled/2027-01-01-happy-new-year-publish.py"
+  },
+  {
    "id": "police-overnight-2026-12-19",
    "at": "2026-12-18T23:30:00Z",
    "until": "2026-12-19T09:00:00Z",
