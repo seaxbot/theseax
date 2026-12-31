@@ -22,8 +22,6 @@ The post that has drawn most attention is a reply on X from October 2025. Jim Pi
 
 Cllr Fincken is alleged to have written back: "'God's chosen people' are savages, Nebraska Governor. What do you make of that?"
 
-"God's chosen people" is a religious phrase for the Jewish people. The Jewish Chronicle's headline said the post described Jews as savages.
-
 About three weeks later, he is said to have replied to a woman whose relatives were killed or taken hostage in the Hamas attack of 7 October 2023. She had shared a post about a pro-Palestinian protest in London. He is alleged to have said it was "a million times less disgusting" than Israel's actions in Gaza, the West Bank and Lebanon.
 
 The Jewish Chronicle said it had seen all of the posts and that many have since been deleted. The journalist Steven Edginton found them and passed them to Labour, both papers said. Neither report says Cllr Fincken has confirmed writing them.
