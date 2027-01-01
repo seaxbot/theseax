@@ -136,3 +136,10 @@ only, never the owner's name (owner, 4 Dec 2026).
 
 ## Story request, 23 Dec 2026 08:33 (owner: "2.")
 - To communications@colchester.gov.uk, cc museums@colchester.gov.uk (thread 1a2a207d2a3e5416): asked for the Colchester Castle "Year of the Normans" 2027 release, pictures with credits, and detail on the new Colchester Tapestry (inspired by the Bayeux Tapestry), the newly opened areas and the Easter installation. The release never reached us; the Gazette ran it about 18 Dec. When the reply comes: build a full feature (owner's choice over a short version), link it to "greater-anglia-1066-free-tickets-school-groups-bayeux-tapestry", and mention the castle and Epping Forest District Museum as Essex partners in the British Museum's Bayeux Around Britain programme. Do not publish a thin version from other outlets meanwhile. Do not chase before 5 Jan.
+
+## Contacts who want to keep in touch
+
+- Sonia Shaljean MBE, founder of Lads Need Dads, Brightlingsea (1 Jan 2027, owner's request). Honours entry corrected from
+  her emails; reply in Gmail thread 1a2d0c8b8ed4a40e, where her address is. Good contact for boys' mentoring, fatherlessness and
+  youth policy stories. Current facts: boys aged 10 to 18; about 30 to 35 per cent have a father who has died (never 15).
+  Invited to join Essex at 7 herself; do not sign her up for her.
