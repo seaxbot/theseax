@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T18:28:54Z",
+ "at": "2027-01-01T19:28:46Z",
  "policeRead": true,
  "newestPolice": "2027-01-01T12:19:00Z",
  "published": [],
  "policeAlert": "",
- "note": "Left in the queue, pages could not be opened (fetch permission timed out again) and no official confirmation found: M5ffc6, Mf9975. Owner already emailed about this at 15:30 on 1 Jan. Flood check 18:28: no Essex alert (GOV.UK's Thurrock page shows one for the River Darent in Kent)."
+ "note": "19:22 run: pages again could not be opened (fetch permission timed out). Left in the queue, no official confirmation found: M5ffc6, Mf9975. Five official items skipped as already covered, old or outside Essex, judged from titles and search results only. Flood alerts NOT checked this run. Owner already emailed about the fetch problem at 15:30 on 1 Jan."
 }
