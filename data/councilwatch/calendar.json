@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T13:55:31.045586+00:00",
+ "at": "2027-01-01T21:49:30.201642+00:00",
  "meetings": [
   {
    "council": "",
@@ -44,6 +44,32 @@
    "items": []
   },
   {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Budget Scrutiny, Resources and Services Overview and Scrutiny Committee",
+   "date": "2027-01-13",
+   "time": "7.30 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=326&MId=2878",
+   "items": [
+    "Reference from Cabinet - A.2 - Executive's Initial Budget Proposals for 2027/28 (General Fund and Housing Revenue Account)",
+    "Reference from Cabinet - A.3 - Local Council Tax Support Scheme 2027/28",
+    "Reference from Cabinet - A.1 - Quarter 2 Financial Performance Update 2026/27"
+   ]
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Grants Spending Scrutiny, Community Leadership Overview and Scrutiny Committee",
+   "date": "2027-01-14",
+   "time": "7.30 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=325&MId=2847",
+   "items": [
+    "Report of the Assistant Director (Sport, Culture and Health) - A.1 Grant Funding Overview and Update On The External Funding Policy"
+   ]
+  },
+  {
    "council": "chelmsford",
    "councilName": "Chelmsford City Council",
    "area": "chelmsford",
@@ -72,6 +98,16 @@
    "date": "2027-01-19",
    "time": "",
    "url": "https://www.chelmsford.gov.uk/committee-meetings/planning-committee-19-january-2027/",
+   "items": []
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Licensing and Registration Committee",
+   "date": "2027-01-20",
+   "time": "6.30 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=160&MId=2858",
    "items": []
   },
   {
@@ -105,6 +141,46 @@
    "items": []
   },
   {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Council",
+   "date": "2027-01-26",
+   "time": "7.30 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=130&MId=2838",
+   "items": []
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Premises / Personal Licences Sub-Committee",
+   "date": "2027-01-27",
+   "time": "10.30 am",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=329&MId=3013",
+   "items": []
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Audit Committee",
+   "date": "2027-01-28",
+   "time": "10.30 am",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=135&MId=2817",
+   "items": []
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Planning Committee",
+   "date": "2027-01-28",
+   "time": "5.00 pm",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=162&MId=2865",
+   "items": []
+  },
+  {
    "council": "maldon",
    "councilName": "Maldon District Council",
    "area": "maldon",
@@ -112,6 +188,16 @@
    "date": "2027-01-28",
    "time": "7.30 pm",
    "url": "https://democracy.maldon.gov.uk/ieListDocuments.aspx?CId=285&MId=4737",
+   "items": []
+  },
+  {
+   "council": "tendring",
+   "councilName": "Tendring District Council",
+   "area": "tendring",
+   "committee": "Cabinet",
+   "date": "2027-01-29",
+   "time": "10.30 am",
+   "url": "https://tdcdemocracy.tendringdc.gov.uk/ieListDocuments.aspx?CId=134&MId=2824",
    "items": []
   }
  ]
