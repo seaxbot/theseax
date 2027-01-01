@@ -1,5 +1,21 @@
 [
  {
+  "ids": [
+   "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027"
+  ],
+  "name": "Map: share of adults who smoke in each Essex council area, 2023 to 2025",
+  "label": "",
+  "noCaption": true,
+  "wide": "/img/people/essex-health-check-2027-wide.jpg",
+  "og": "/img/people/essex-health-check-2027-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "1 Jan 2027: weekend desk, Seax Analysis New Year health check; the feature's map chart as the main picture"
+ },
+ {
   "match": "\\bAudley End\\b",
   "notMatch": "\\b(station|train\\w*|rail\\w*|line|Greater Anglia|bus|buses|Miniature|died|dies|death|dead|body|drown\\w*|killed|fatal\\w*|crash\\w*|collision|injur\\w*|court|jailed|charged|arrest\\w*|assault\\w*|stabb\\w*|murder\\w*|fire|blaze|police|missing|theft|burgl\\w*)\\b",
   "name": "Audley End House in winter sunshine under a dark sky",
