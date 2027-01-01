@@ -13436,8 +13436,8 @@
    "t": 1798790953222,
    "h": "Basildon: police believe missing Selda Altunay took train to London",
    "result": "live",
-   "batch": "0101-0820-selda-a",
-   "note": "Groups desk 08:02 run Fri 1 Jan; MISSING SELDA push, exact police wording, her picture in preview, composer The Seax; still missing on EPBasildon at 08:14 (no found update); crosspost from Castle Point Community (Friday, its posting day); fbcheck OK; find them at /groups/castlepointcommunity and /groups/weloveshoeburynessandthorpebay my_posted_content"
+   "batch": "0101-0808-selda-a",
+   "note": "Groups desk 08:02 run Fri 1 Jan; MISSING SELDA push, exact police wording, her picture in preview, composer The Seax; still missing on EPBasildon at 08:06 (no found update); crosspost from Castle Point Community (Friday, its posting day); fbcheck OK; find them at /groups/castlepointcommunity and /groups/weloveshoeburynessandthorpebay my_posted_content"
   },
   {
    "g": "we-love-shoeburyness-thorpe-bay",
@@ -13445,8 +13445,62 @@
    "t": 1798790953222,
    "h": "Basildon: police believe missing Selda Altunay took train to London",
    "result": "live",
-   "batch": "0101-0820-selda-a",
-   "note": "Groups desk 08:02 run Fri 1 Jan; MISSING SELDA push, exact police wording, her picture in preview, composer The Seax; still missing on EPBasildon at 08:14 (no found update); crosspost from Castle Point Community (Friday, its posting day); fbcheck OK; find them at /groups/castlepointcommunity and /groups/weloveshoeburynessandthorpebay my_posted_content"
+   "batch": "0101-0808-selda-a",
+   "note": "Groups desk 08:02 run Fri 1 Jan; MISSING SELDA push, exact police wording, her picture in preview, composer The Seax; still missing on EPBasildon at 08:06 (no found update); crosspost from Castle Point Community (Friday, its posting day); fbcheck OK; find them at /groups/castlepointcommunity and /groups/weloveshoeburynessandthorpebay my_posted_content"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798791238662,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "0101-0812-ai-a",
+   "note": "Groups desk 08:02 run Fri 1 Jan; feature (31 Dec, still timely on New Year's Day), groups that had only the hunt post today and nothing pending (checked live); story graphic in preview; composer The Seax; fbcheck OK; crosspost from Kelvedon, Tiptree & Feering; Chelmsford Community (UK) 3645 = round badge, held for approval"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798791238662,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "0101-0812-ai-a",
+   "note": "Groups desk 08:02 run Fri 1 Jan; feature (31 Dec, still timely on New Year's Day), groups that had only the hunt post today and nothing pending (checked live); story graphic in preview; composer The Seax; fbcheck OK; crosspost from Kelvedon, Tiptree & Feering; Chelmsford Community (UK) 3645 = round badge, held for approval"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798791238662,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "0101-0812-ai-a",
+   "note": "Groups desk 08:02 run Fri 1 Jan; feature (31 Dec, still timely on New Year's Day), groups that had only the hunt post today and nothing pending (checked live); story graphic in preview; composer The Seax; fbcheck OK; crosspost from Kelvedon, Tiptree & Feering; Chelmsford Community (UK) 3645 = round badge, held for approval"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798791238662,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "0101-0812-ai-a",
+   "note": "Groups desk 08:02 run Fri 1 Jan; feature (31 Dec, still timely on New Year's Day), groups that had only the hunt post today and nothing pending (checked live); story graphic in preview; composer The Seax; fbcheck OK; crosspost from Kelvedon, Tiptree & Feering; Chelmsford Community (UK) 3645 = round badge, held for approval"
+  },
+  {
+   "g": "spotted-in-jaywick-wick",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798791238662,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "live",
+   "batch": "0101-0812-ai-a",
+   "note": "Groups desk 08:02 run Fri 1 Jan; feature (31 Dec, still timely on New Year's Day), groups that had only the hunt post today and nothing pending (checked live); story graphic in preview; composer The Seax; fbcheck OK; crosspost from Kelvedon, Tiptree & Feering; Chelmsford Community (UK) 3645 = round badge, held for approval"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "ai-predicts-essex-2027-claude-20-predictions",
+   "t": 1798791238662,
+   "h": "AI predicts Essex in 2027: 20 things it thinks will happen",
+   "result": "pending",
+   "batch": "0101-0812-ai-a",
+   "note": "Groups desk 08:02 run Fri 1 Jan; feature (31 Dec, still timely on New Year's Day), groups that had only the hunt post today and nothing pending (checked live); story graphic in preview; composer The Seax; fbcheck OK; crosspost from Kelvedon, Tiptree & Feering; Chelmsford Community (UK) 3645 = round badge, held for approval"
   }
  ],
  "joins": [
