@@ -454,17 +454,6 @@
    ]
   },
   {
-   "id": "https://theseax.com/story/essex-yellow-snow-warning-new-years-day-2027/",
-   "url": "https://theseax.com/story/essex-yellow-snow-warning-new-years-day-2027/",
-   "title": "Storm Eric: snow warning for west Essex on New Year's Day",
-   "summary": "Most of the county is more likely to get heavy rain, the forecast suggests. A cold health alert also starts at 8pm on Wednesday.",
-   "content_text": "Most of the county is more likely to get heavy rain, the forecast suggests. A cold health alert also starts at 8pm on Wednesday.",
-   "date_published": "2026-12-30T13:22:13Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
    "id": "https://theseax.com/story/braintree-witham-free-weekend-parking-extended-january-2027/",
    "url": "https://theseax.com/story/braintree-witham-free-weekend-parking-extended-january-2027/",
    "title": "Braintree and Witham weekend parking stays free through January",
@@ -671,6 +660,17 @@
    "date_published": "2026-12-29T14:53:29Z",
    "tags": [
     "Courts"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026/",
+   "url": "https://theseax.com/story/thurrock-care-homes-48-percent-no-cqc-visit-five-years-december-2026/",
+   "title": "Thurrock: nearly half of care homes have had no inspector visit in 5 years",
+   "summary": "Thurrock care homes go longer without inspector visits than most of England. An analysis of watchdog records shows the gap.",
+   "content_text": "Thurrock care homes go longer without inspector visits than most of England. An analysis of watchdog records shows the gap.",
+   "date_published": "2026-12-29T12:50:00Z",
+   "tags": [
+    "News"
    ]
   }
  ]
