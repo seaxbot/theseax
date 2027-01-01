@@ -2,7 +2,7 @@
 - DONE ALREADY: The Seax Page (21:23). An owner session is posting to groups from 21:24 to about 21:58: every group it reached is in the log (batch "0101-traitors-..."). Do not start before 22:02 and never post where the log shows it.
 - WHERE: biggest general town, county and chat groups first. OUT: crime, traffic, jobs, selling, missing people and village-only groups, groups off or hold, groups with a Seax post waiting, and any group whose own rules bar it (one post a day, local stories only, set business days).
 - PACE: at least 4 minutes between Post clicks, at most 5 groups a crosspost. Stop at once on any Facebook warning or limit.
-- NO SPOILERS in the post: never say whether she is a Traitor or a Faithful, or who leaves. Check the live story on Saturday: episode two is at 8pm and this wording is out of date after that.
+- NEVER WRITE "no spoilers" in a post (owner, 21:27). Also never say whether she is a Traitor or a Faithful, or who leaves. Check the live story on Saturday: episode two is at 8pm and this wording is out of date after that.
 - HER WORDS, NOT OURS: never call her a "typical Essex girl", blonde or similar. Only "she says people underestimate her". Never guess or ask where she lives.
 - WORDS (vary): "There's an Essex player in The Traitors castle this year. Maddy, 24, has a law degree and says people underestimate her when they first meet. Will you be rooting for her?" Epping groups may add that Epping's Maia Gouveia played in 2025; Uttlesford groups that Hatfield Heath's Jack Butler reached last January's final. Then the link, then "Follow The Seax for Essex news".
 - Never reply to comments. If comments turn abusive about her, log the group and start the summary "ALERT: Traitors comments".
