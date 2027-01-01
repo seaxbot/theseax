@@ -11339,6 +11339,51 @@
    "result": "unconfirmed",
    "batch": "0101-1120-health-braintree",
    "note": "Groups desk 11:02 run Fri 1 Jan; Braintree wording (75.3% overweight, highest in Essex); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "epping-community-group-uk-4300",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802433569,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1123-health-mixed",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (only Brentwood beats England on all four, Thurrock worse on three); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802433569,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1123-health-mixed",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (only Brentwood beats England on all four, Thurrock worse on three); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802433569,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1123-health-mixed",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (only Brentwood beats England on all four, Thurrock worse on three); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "ongar-community-group-essex-roup",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802433569,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1123-health-mixed",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (only Brentwood beats England on all four, Thurrock worse on three); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "rochford-area-community-8449",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802433569,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1123-health-mixed",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (only Brentwood beats England on all four, Thurrock worse on three); crosspost; composer The Seax; cigarette picture"
   }
  ],
  "joins": [
