@@ -5169,7 +5169,7 @@ function renderNews(){
   const lead = all.find(s => s.breaking) || all[0];
   const list = all.filter(s => s !== lead);
   const n = new Set(allStories().flatMap(s => [s.source, ...(s.also||[]).map(a=>a.name)])).size;
-  $("#newsCount").textContent = AREA==="all" ? `${ED.stories.length} stories · ${n} sources` : `${all.length} for ${AREAS.find(a=>a[0]===AREA)[1]}`;
+  $("#newsCount").textContent = AREA==="all" ? "" : `${all.length} for ${AREAS.find(a=>a[0]===AREA)[1]}`;
   $("#newsGrid").innerHTML = list.length ? list.map((s,i) => cardHtml(s, i===0 && list.length > 3)).join("") : `<div class="empty">No fresh stories tagged for this area right now. Try All Essex, or check back after the next newsroom refresh.</div>`;
 }
 
@@ -6434,7 +6434,7 @@ function renderNews(){
   const topIds = new Set(ranked.map(s => s.id));
   const list = [...pinned, ...ranked, ...normal.filter(s => !topIds.has(s.id)), ...free.filter(s => lowIds.has(s.id) && !pinned.includes(s))];
   const n = new Set(allStories().flatMap(s => [s.source, ...(s.also||[]).map(a=>a.name)])).size;
-  $("#newsCount").textContent = AREA==="all" ? `${ED.stories.length} stories · ${n} sources` : `${all.length} for ${AREAS.find(a=>a[0]===AREA)[1]}`;
+  $("#newsCount").textContent = AREA==="all" ? "" : `${all.length} for ${AREAS.find(a=>a[0]===AREA)[1]}`;
   const slots = Math.max(1, NEWS_SLOTS - newsExtraCount());
   const top = list.slice(0, slots), rest = list.slice(slots);
   $("#newsGrid").innerHTML = top.length ? top.map((s,i) => cardHtml(s, i===0)).join("") : `<div class="empty">No more stories tagged for this area right now. Try All Essex, or check back after the next newsroom refresh.</div>`;
