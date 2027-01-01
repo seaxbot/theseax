@@ -2,7 +2,7 @@
 
 **The Clacton MP is said to have wed Laure Ferrari on New Year's Eve. Their guests thought they were coming to a party.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: St Osyth, Essex, England. Published: Friday 1 January 2027, 15:34 (UK time). Updated: Friday 1 January 2027, 15:46. Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: St Osyth, Essex, England. Published: Friday 1 January 2027, 15:34 (UK time). Updated: Friday 1 January 2027, 15:48. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -32,13 +32,17 @@ The wedding venue is on Mr Farage's own patch. St Osyth is part of the Clacton c
 
 ## A priory fit for a queen
 
-St Osyth Priory was founded for Augustinian canons in about 1120, and Henry VIII's government closed it in 1539. The first Lord Darcy then built himself a mansion among the monastic buildings, which is where Darcy House gets its name.
+St Osyth Priory was founded for Augustinian canons in about 1120 and grew into one of the largest religious houses in Essex. Henry VIII's government closed it in 1539. The first Lord Darcy then built himself a mansion among the monastic buildings, which is where Darcy House gets its name.
 
 Elizabeth I came to stay twice, in July 1561 and August 1579.
 
 In 1948 the estate was sold to a friendly society, the Loyal and Ancient Order of Shepherds, which opened a convalescent home there. The Sargeant family bought it in 1999 and has been restoring it since.
 
-Today it has 350 acres of parkland and 16 listed buildings, several of them Grade I, the highest grade. Darcy House is its main wedding venue, with a Great Hall licensed for civil ceremonies and two function suites that each seat 110.
+Today it stands in 350 acres of parkland on the Tendring peninsula, with 16 listed buildings that are still being restored. Several are Grade I, the highest grade.
+
+It is also a licensed wedding venue. The Great Hall in Darcy House seats up to 110 for a ceremony, and the same number can sit down to eat in the restored Gallery. Couples can also say their vows in the ruins of the Abbot's Tower.
+
+Newlyweds can spend the night in the Gatehouse, while family and friends stay elsewhere on the estate, from Darcy West to the Bailiff's Cottage.
 
 Did you get married at St Osyth Priory? Send your photos and memories to news@theseax.com.
 
