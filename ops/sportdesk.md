@@ -1,4 +1,6 @@
 
+
+POSTPONED (1 Jan 2027, 13:25, club Facebook): Colchester United v Rotherham United on 1 Jan is OFF, waterlogged pitch. Do not put it back in fixtures, write no result or report for it. Add the new date when the club gives one.
 NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
 
 - DONE 28 DEC, 17:20 (owner session, he asked for a 5.15pm sport desk): all 14 Essex results from Monday 28 December, all tables except League Two, and 7 reports are live. LATER RUNS TODAY: do not write them again. Only ADD to the same ids when club reports come out: s-preview-southend-sutton-2026-12-28 (Dyer reaction), s-billericay-chelmsford-2026-12-28 (how the goals came, crowd), s-preview-braintree-folkestone-2026-12-28 (Braintree's two scorers and crowd), s-preview-brentwood-aveley-2026-12-28 (first names). Colchester United v Crawley Town is Tue 29 Dec, 7.45pm: preview needed.
