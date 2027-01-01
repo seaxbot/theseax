@@ -13509,6 +13509,78 @@
    "result": "unconfirmed",
    "batch": "0101-1706-farage-g",
    "note": "17:02 run, owner push 16:18, crosspost, owner wording A reordered, priory picture"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798823305000,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "live",
+   "batch": "0101-1708-farage-h",
+   "note": "17:02 run, owner push 16:18, crosspost, owner wording A, priory picture"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798823305000,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "unconfirmed",
+   "batch": "0101-1708-farage-h",
+   "note": "17:02 run, owner push 16:18, crosspost, owner wording A, priory picture"
+  },
+  {
+   "g": "maldon-burnham-chelmsford-7393",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798823305000,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "unconfirmed",
+   "batch": "0101-1708-farage-h",
+   "note": "17:02 run, owner push 16:18, crosspost, owner wording A, priory picture"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798823305000,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "unconfirmed",
+   "batch": "0101-1708-farage-h",
+   "note": "17:02 run, owner push 16:18, crosspost, owner wording A, priory picture"
+  },
+  {
+   "g": "basildon-laindon-3863",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798823305000,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "unconfirmed",
+   "batch": "0101-1708-farage-h",
+   "note": "17:02 run, owner push 16:18, crosspost, owner wording A, priory picture"
+  },
+  {
+   "g": "chelmsford-community-page-0684",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798823305000,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "unconfirmed",
+   "batch": "0101-1708-farage-h",
+   "note": "17:02 run, owner push 16:18, crosspost, owner wording A, priory picture"
+  },
+  {
+   "g": "leigh-on-sea-506",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798823305000,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "unconfirmed",
+   "batch": "0101-1708-farage-h",
+   "note": "17:02 run, owner push 16:18, crosspost, owner wording A, priory picture"
+  },
+  {
+   "g": "our-southend-caps-1628",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798823305000,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "unconfirmed",
+   "batch": "0101-1708-farage-h",
+   "note": "17:02 run, owner push 16:18, crosspost, owner wording A, priory picture"
   }
  ],
  "joins": [
