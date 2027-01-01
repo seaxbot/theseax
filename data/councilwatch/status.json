@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T21:31:08.746371+00:00",
+ "at": "2027-01-01T13:55:31.045586+00:00",
  "councils": {
   "thurrock": {
    "name": "Thurrock Council",
@@ -32,8 +32,8 @@
    "name": "Maldon District Council",
    "system": "mg",
    "base": "https://democracy.maldon.gov.uk",
-   "meetings": 3,
-   "changed": 0,
+   "meetings": 6,
+   "changed": 6,
    "state": "ok",
    "note": ""
   },
@@ -41,10 +41,10 @@
    "name": "Tendring District Council",
    "system": "mg",
    "base": "https://tdcdemocracy.tendringdc.gov.uk",
-   "meetings": 4,
+   "meetings": 0,
    "changed": 0,
-   "state": "ok",
-   "note": ""
+   "state": "unreachable",
+   "note": "calendar 0 TimeoutError('The read operation timed out')"
   },
   "harlow": {
    "name": "Harlow Council",
@@ -141,8 +141,8 @@
   "thurrock": 2,
   "southend": 2,
   "epping": 2,
-  "maldon": 5,
-  "tendring": 6,
+  "maldon": 8,
+  "tendring": 2,
   "harlow": 2,
   "basildon": 2,
   "brentwood": 2,

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T21:31:08.746371+00:00",
+ "at": "2027-01-01T13:55:31.045586+00:00",
  "meetings": [
   {
    "council": "",
@@ -31,6 +31,16 @@
    "date": "2027-01-13",
    "time": "",
    "url": "https://www.chelmsford.gov.uk/committee-meetings/governance-committee-january-2027/",
+   "items": []
+  },
+  {
+   "council": "maldon",
+   "councilName": "Maldon District Council",
+   "area": "maldon",
+   "committee": "Planning Committee",
+   "date": "2027-01-13",
+   "time": "7.00 pm",
+   "url": "https://democracy.maldon.gov.uk/ieListDocuments.aspx?CId=390&MId=4939",
    "items": []
   },
   {
@@ -75,6 +85,16 @@
    "items": []
   },
   {
+   "council": "maldon",
+   "councilName": "Maldon District Council",
+   "area": "maldon",
+   "committee": "Performance, Governance and Audit Committee",
+   "date": "2027-01-21",
+   "time": "7.30 pm",
+   "url": "https://democracy.maldon.gov.uk/ieListDocuments.aspx?CId=284&MId=4735",
+   "items": []
+  },
+  {
    "council": "chelmsford",
    "councilName": "Chelmsford City Council",
    "area": "chelmsford",
@@ -82,6 +102,16 @@
    "date": "2027-01-26",
    "time": "",
    "url": "https://www.chelmsford.gov.uk/committee-meetings/cabinet-january-2027/",
+   "items": []
+  },
+  {
+   "council": "maldon",
+   "councilName": "Maldon District Council",
+   "area": "maldon",
+   "committee": "Strategy and Resources Committee",
+   "date": "2027-01-28",
+   "time": "7.30 pm",
+   "url": "https://democracy.maldon.gov.uk/ieListDocuments.aspx?CId=285&MId=4737",
    "items": []
   }
  ]
