@@ -12263,9 +12263,99 @@
    "s": "essex-police-reform-joel-charles-new-year-message-2027",
    "t": 1798809658025,
    "h": "Police shake-up should not distract from keeping Essex safe, deputy says",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-1319-reform-a",
-   "note": "Groups desk 13:02 run Fri 1 Jan; weight 6 Essex-wide Politics; neutral wording (what he says, commissioners due to be scrapped May 2028), no question, no side; crosspost; composer The Seax; story picture; checked my_posted_content"
+   "note": "Groups desk 13:02 run Fri 1 Jan; weight 6 Essex-wide Politics; neutral wording (what he says, commissioners due to be scrapped May 2028), no question, no side; crosspost; composer The Seax; story picture; checked my_posted_content; seen live 13:31"
+  },
+  {
+   "g": "chelmsford-community-uk-3645",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "pending",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "great-waltham-grapevine-7605",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "swf-discussion-page-9192",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "uttlesford-area-crime-alert",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "pending",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "silver-end-witham-community",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "unconfirmed",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810020587,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "unconfirmed",
+   "batch": "0101-1327-ellen-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
   }
  ],
  "joins": [
