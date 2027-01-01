@@ -13357,6 +13357,33 @@
    "result": "live",
    "batch": "0101-0714-hunt-j",
    "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; single; owner Maldon wording; hounds picture; composer The Seax; fbcheck OK; live at once"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798787273060,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "pending",
+   "batch": "0101-0718-hunt-k",
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; host of crosspost batch (3 groups); submitted for admin approval"
+  },
+  {
+   "g": "real-stanford-le-hope-2564",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798787273097,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "live",
+   "batch": "0101-0718-hunt-k",
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; crosspost from Our Southend; my_posted_content shows it"
+  },
+  {
+   "g": "little-thurrock-news-6966",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798787273143,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0718-hunt-k",
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; crosspost from Our Southend; not yet in my_posted_content at 07:20, recheck"
   }
  ],
  "joins": [
