@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T10:29:09Z",
+ "at": "2027-01-01T11:28:50Z",
  "policeRead": true,
  "newestPolice": "2026-12-31T16:00:00Z",
  "published": [],
  "policeAlert": "",
- "note": "M356e5 (Thurrock Nub News, three vehicle crash) left in the queue: page could not be opened at 10:22 and no official confirmation found. If it fails again next run, mark it done. Snow warning to 3pm today checked: no change reported, clear it after 3pm."
+ "note": "M3a4e4 (Thurrock Nub News, driver left scene) left in the queue: page fetch was blocked by an unanswered permission prompt and no official confirmation found. If it fails again next run, mark it done. M356e5 failed twice, marked done unread. Snow warning to 3pm today: no change found in search, clear it after 3pm."
 }
