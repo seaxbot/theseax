@@ -167,8 +167,8 @@
    "daily": "05:30",
    "repeat_until": "SHELF DONE",
    "cmd": "python3 tools/shelf.py publish",
-   "done": "2026-12-31T05:31:15Z",
-   "result": "SHELF DONE: 4 of 4 live"
+   "done": "2027-01-01T05:31:07Z",
+   "result": "SHELF DONE: 1 of 1 live"
   },
   {
    "id": "hunt-second-2027-01-01",
