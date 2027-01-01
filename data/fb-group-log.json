@@ -12868,27 +12868,99 @@
    "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
    "t": 1798783844398,
    "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
-   "result": "pending",
+   "result": "live",
    "batch": "0101-0610-hunt-c",
-   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Burnham UNCENSORED; group holds posts for approval (1 earlier Seax post waiting before this)"
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Burnham UNCENSORED; group holds posts for approval (1 earlier Seax post waiting before this); 06:14 crosspost notification seen / admin approved"
   },
   {
    "g": "burnham-juicy-gossip-2997",
    "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
    "t": 1798783844435,
    "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-0610-hunt-c",
-   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Burnham UNCENSORED; no crosspost notification yet at 06:11, recheck"
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Burnham UNCENSORED; no crosspost notification yet at 06:11, recheck; 06:14 crosspost notification seen / admin approved"
   },
   {
    "g": "burnham-on-crouch-6166",
    "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
    "t": 1798783844470,
    "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-0610-hunt-c",
-   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Burnham UNCENSORED; no crosspost notification yet at 06:11, recheck"
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Burnham UNCENSORED; no crosspost notification yet at 06:11, recheck; 06:14 crosspost notification seen / admin approved"
+  },
+  {
+   "g": "saffron-walden-residents-1720",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784057083,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "live",
+   "batch": "0101-0613-hunt-d",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; host of crosspost batch (7 groups); owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; live at once"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784057113,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0613-hunt-d",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "spotted-in-colchester-7014",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784057142,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0613-hunt-d",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "colchester-essex-5409",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784057175,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0613-hunt-d",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "colchester-community-group-1832",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784057208,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0613-hunt-d",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784057242,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0613-hunt-d",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "bishops-stortford-sawbridgew-8575",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784057277,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0613-hunt-d",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784057310,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0613-hunt-d",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
   }
  ],
  "joins": [
