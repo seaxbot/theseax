@@ -11141,6 +11141,51 @@
    "result": "pending",
    "batch": "0101-1112-health-southend",
    "note": "Groups desk 11:02 run Fri 1 Jan; Southend wording (overweight 58.2%); crosspost; composer The Seax; cigarette picture (scraped 11:07)"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798801918349,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1117-health-maldon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798801918349,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1117-health-maldon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "steeple-village-essex-community",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798801918349,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "pending",
+   "batch": "0101-1117-health-maldon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798801918349,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1117-health-maldon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "southminster-community-uncensored-4058",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798801918349,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1117-health-maldon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture"
   }
  ],
  "joins": [
