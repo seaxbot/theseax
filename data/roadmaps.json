@@ -648,6 +648,10 @@
   "none": "no road named",
   "sig": "[[], \"Canvey Island\", null]"
  },
+ "castle-hedingham-new-years-day-hunt-parade-protest-2027": {
+  "none": "no town to search near",
+  "sig": "[[\"High Street\"], null, null]"
+ },
  "castle-point-council-budget-plan-4-5m-overspend-grass-cutting-in-house": {
   "none": "no road named",
   "sig": "[[], \"Benfleet\", null]"
