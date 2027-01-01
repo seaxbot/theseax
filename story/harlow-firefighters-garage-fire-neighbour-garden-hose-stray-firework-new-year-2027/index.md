@@ -2,7 +2,7 @@
 
 **The family were warned and most of the flames were out by the time firefighters got there, just after midnight on New Year's Day.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Friday 1 January 2027, 10:53 (UK time). Section: Courts. Topic: Fire.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Harlow, Essex, England. Published: Friday 1 January 2027, 10:53 (UK time). Section: News. Topic: Fire.
 
 ## Key points
 

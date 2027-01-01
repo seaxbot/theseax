@@ -2,7 +2,7 @@
 
 **Priory Brass had been due to play in Priory Park at 2pm on Friday. The band will now perform on Saturday 9 January.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 1 January 2027, 10:53 (UK time). Section: Courts. Topic: What's On.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend, Essex, England. Published: Friday 1 January 2027, 10:53 (UK time). Section: News. Topic: What's On.
 
 ## Key points
 
