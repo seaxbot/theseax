@@ -13321,6 +13321,33 @@
    "result": "unconfirmed",
    "batch": "0101-0627-hunt-h",
    "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Wickford chat and views; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "loughton-community-2998",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784836014,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "live",
+   "batch": "0101-0627-hunt-i",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; host of crosspost batch (2 groups); owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; live at once"
+  },
+  {
+   "g": "my-southend-on-sea-1291",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784836052,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0627-hunt-i",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Loughton community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "billericay-discussion",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784836088,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0627-hunt-i",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Loughton community; awaiting crosspost notification, recheck"
   }
  ],
  "joins": [
