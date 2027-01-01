@@ -612,6 +612,15 @@ def main():
                 out["front"] = [i for i in out["front"] if i not in tkn]
         refresh_weather(out)
         refresh_front(out)
+        # owner, 1 Jan 2027 00:37: the masthead says "Last Updated xx:xx", so any real change, from any desk, must move the time
+        # (edition publishes used to keep the old one). Weather-only changes do not count.
+        try:
+            with open(os.path.join(ROOT, "edition.json"), encoding="utf-8") as f:
+                was = json.load(f)
+            if {k: v for k, v in was.items() if k not in ("updatedAt", "weather")} != {k: v for k, v in out.items() if k not in ("updatedAt", "weather")}:
+                out["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        except (OSError, ValueError):
+            pass
         dump(out, os.path.join(ROOT, "edition.json"))
         built = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build.py")], capture_output=True, text=True)
         if built.returncode:

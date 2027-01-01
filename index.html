@@ -5414,7 +5414,7 @@ function renderSources(){
 
 function renderMeta(){
   const now = new Date(), d = new Date(ED.updatedAt);
-  $("#mhLeft").innerHTML = `<strong>${fmt(now,{weekday:"long", day:"numeric", month:"long", year:"numeric"})}</strong><br>Edition ${fmt(d,{hour:"2-digit",minute:"2-digit"})} · ${esc(allStories().length)} stories`;
+  $("#mhLeft").innerHTML = `<strong>${fmt(now,{weekday:"long", day:"numeric", month:"long", year:"numeric"})}</strong><br>Last Updated ${fmt(d,{hour:"2-digit",minute:"2-digit"})}`;
   $("#mhRight").innerHTML = `<strong>All of Essex, in one place</strong><br><span class="nw">${SOURCE_COUNT} sources watched 24/7</span>`;
   const srcs = Array.from(new Set(allStories().flatMap(s => [s.source, ...(s.also||[]).map(a=>a.name)]).filter(Boolean)));
   $("#sourcesList").textContent = srcs.join(" · ");
