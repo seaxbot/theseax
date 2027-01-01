@@ -13381,9 +13381,36 @@
    "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
    "t": 1798787273143,
    "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
-   "result": "unconfirmed",
+   "result": "pending",
    "batch": "0101-0718-hunt-k",
-   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; crosspost from Our Southend; not yet in my_posted_content at 07:20, recheck"
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; crosspost from Our Southend; 07:29 my_pending_content shows it (held for admin approval)"
+  },
+  {
+   "g": "wickford-and-basildon-update-8797",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798787413766,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "pending",
+   "batch": "0101-0726-hunt-l",
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording (word order varied); hounds picture; composer The Seax; fbcheck OK; host of crosspost batch (3 groups); submitted for admin approval (now 2 Seax posts waiting)"
+  },
+  {
+   "g": "basildon-news-2648",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798787413801,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "live",
+   "batch": "0101-0726-hunt-l",
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording (word order varied); hounds picture; composer The Seax; fbcheck OK; crosspost from Wickford & Basildon Updates; my_posted_content shows it"
+  },
+  {
+   "g": "kelvedon-hatch-and-the-brent-6209",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798787413802,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "live",
+   "batch": "0101-0726-hunt-l",
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording (word order varied); hounds picture; composer The Seax; fbcheck OK; crosspost from Wickford & Basildon Updates; my_posted_content shows it"
   }
  ],
  "joins": [
