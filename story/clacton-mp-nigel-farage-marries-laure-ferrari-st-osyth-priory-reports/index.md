@@ -7,7 +7,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: St 
 ## Key points
 
 - The Sun says about 60 people saw the ceremony in Darcy House
-- St Osyth is in Mr Farage's Clacton constituency
+- The couple met in Strasbourg in 2007
 - Elizabeth I visited the priory twice
 
 ## The story
