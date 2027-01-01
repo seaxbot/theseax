@@ -12969,6 +12969,33 @@
    "result": "live",
    "batch": "0101-1537-charges-d",
    "note": "Groups desk 15:02 run Fri 1 Jan; today's lead, Essex-wide; wording A (48 a day, up 11%, recorded crime also rose); crosspost of 4 (OWNER TIMING 14:23); composer The Seax; legal check x3; checked my_posted/my_pending_content"
+  },
+  {
+   "g": "rochford-area-community-8449",
+   "s": "rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january",
+   "t": 1798819542898,
+   "h": "Three-weekly bins? Rochford council says 3-2-1 idea is only an option",
+   "result": "pending",
+   "batch": "0101-1612-rochford-a",
+   "note": "16:02 run, crosspost, 4-minute pace"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january",
+   "t": 1798819542898,
+   "h": "Three-weekly bins? Rochford council says 3-2-1 idea is only an option",
+   "result": "live",
+   "batch": "0101-1612-rochford-a",
+   "note": "16:02 run, crosspost, 4-minute pace"
+  },
+  {
+   "g": "southend-benfleet-rochford-7481",
+   "s": "rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january",
+   "t": 1798819542898,
+   "h": "Three-weekly bins? Rochford council says 3-2-1 idea is only an option",
+   "result": "unconfirmed",
+   "batch": "0101-1612-rochford-a",
+   "note": "16:02 run, crosspost, 4-minute pace"
   }
  ],
  "joins": [
