@@ -34,6 +34,10 @@ def load(p, d):
     except Exception:
         return d
 
+def no_facebook():
+    """Stories the owner wants kept off Facebook from now on (data/no-facebook.json; owner, 1 Jan 2027)."""
+    return set((load(os.path.join(ROOT, "data", "no-facebook.json"), {}) or {}).get("ids") or {})
+
 def parse_t(s):
     try:
         return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
@@ -62,7 +66,10 @@ def candidates(ed, now):
         if isinstance(it, dict) and it.get("id") and it.get("headline"):
             pool.append(it)
     out = []
+    stop = no_facebook()
     for it in pool:
+        if it.get("id") in stop:
+            continue
         ts = [t for t in (parse_t(it.get("time")), parse_t(it.get("updated")), parse_t(it.get("headlineAt"))) if t]
         if not ts:
             continue

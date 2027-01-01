@@ -1,3 +1,8 @@
+# OWNER STOP (Fri 1 Jan 2027, 11:55, STANDING): NO MORE FACEBOOK POSTS ON SELDA ALTUNAY OR THE NEW YEAR HONOURS. Owner: "No more Facebook posts on selda and honours".
+- Stories: basildon-missing-woman-40-laindon-station-police-appeal-31-december-2026 and essex-new-year-honours-2027-beth-barrett-wild-24-people-honoured. No group post, crosspost, share, repost, Page post or comment about either, in any run, whatever an older block below says. This ends the 31 Dec 15:42 (Selda) and 30 Dec 11:39 (honours) pushes.
+- Do NOT delete the posts already up: the owner said no to that at 11:32. Leave ones waiting for approval alone too.
+- The full list of stories barred from Facebook is data/no-facebook.json: check it before every post.
+
 # OWNER PUSH (FRI 1 JAN 2027, FROM THE 06:02 RUN, AHEAD OF EVERY OTHER STORY EXCEPT A LIVE MISSING PERSON APPEAL): CASTLE HEDINGHAM HUNT PARADE AND PROTEST. Owner, Thu 31 Dec 21:55: "Hunt story will do well in all groups so make sure that's posted everywhere in the morning." Story: castle-hedingham-new-years-day-hunt-parade-protest-2027 , https://theseax.com/story/castle-hedingham-new-years-day-hunt-parade-protest-2027/ (usual ?ref tag)
 - FIRST CHECK: the story goes live at 05:30. Open the live page before the first post and before each run. If it is missing, post nothing about it and start the summary "ALERT: hunt story not live". If it has changed, follow the live version.
 - DEADLINE: the protest starts at 10.15am and the parade at 10.45am, so finish by 10:15. Use crossposting and fill each run. At 10:15 STOP using this wording: it is a preview. After that post only if the live story has been updated, using the updated headline and facts.

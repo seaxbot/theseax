@@ -60,8 +60,9 @@ def pick(ed, now, slot, full=False):
         pool += [x for x in ed.get(sec) or [] if isinstance(x, dict)]
     pool += [x for x in (ed.get("sport") or {}).get("stories") or [] if isinstance(x, dict)]
     seen, out = set(), []
+    stop = fbpage.no_facebook()
     for it in pool:
-        if not it.get("id") or it["id"] in seen or not it.get("headline"):
+        if not it.get("id") or it["id"] in stop or it["id"] in seen or not it.get("headline"):
             continue
         seen.add(it["id"])
         # News at 9 counts only stories first published or genuinely updated today, not reworded headlines
