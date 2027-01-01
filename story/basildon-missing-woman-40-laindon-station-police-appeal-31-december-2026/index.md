@@ -1,22 +1,24 @@
 # Basildon woman reported missing on New Year's Eve is found
 
-**Essex Police say the 40-year-old, missing from the Basildon area since New Year's Eve, is safe.**
+**Essex Police have thanked people for sharing their appeal to find the 40-year-old.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Basildon, Essex, England. Published: Thursday 31 December 2026, 15:30 (UK time). Updated: Friday 1 January 2027, 08:25. Section: News. Topic: Police.
 
 ## Key points
 
-- Update posted by Basildon District police at about 8.25am
-- Last seen at Laindon station on the afternoon of the 31st
-- The appeal for information has now ended
+- Police posted the news on Friday morning
+- She was last seen at Laindon station on 31 December
+- The appeal is over
 
 ## The story
 
-Good news came from Basildon District officers at about 8.25am on Friday 1 January: the woman they had been searching for overnight has been traced.
+A 40-year-old woman reported missing from the Basildon area on New Year's Eve has been found.
 
-They shared the update in a post on the force's Basildon Facebook page, less than a day after first asking the public for help.
+Basildon District officers shared the news on Facebook at about 8.25am on Friday 1 January. They thanked people for "sharing and supporting our appeal".
 
-Police had asked the public to look out for her after she was last seen at Laindon station on the afternoon of 31 December. The appeal is now closed.
+She was last seen at Laindon station on the afternoon of 31 December. Police had said they were worried about her and asked the public to look out for her.
+
+The Seax has removed her name and picture now that she has been found.
 
 ## Sources
 
