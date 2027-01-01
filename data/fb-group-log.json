@@ -12344,18 +12344,63 @@
    "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
    "t": 1798810020587,
    "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-1327-ellen-c",
-   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner); seen live 13:3x"
   },
   {
    "g": "silver-end-news-and-events",
    "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
    "t": 1798810020587,
    "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-1327-ellen-c",
-   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner)"
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; EPChelmsford and live story checked 13:22, still missing; crosspost; composer The Seax; two police pictures in preview; 3-a-day cap lifted for this story (owner); seen live 13:3x"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810155699,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1331-ellen-d",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, tier 3 Braintree/Maldon area; crosspost; composer The Seax; police pictures in preview; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "burnham-juicy-gossip-2997",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810155699,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1331-ellen-d",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, tier 3 Braintree/Maldon area; crosspost; composer The Seax; police pictures in preview; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "maldon-juicy-gossip",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810155699,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1331-ellen-d",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, tier 3 Braintree/Maldon area; crosspost; composer The Seax; police pictures in preview; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810155699,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1331-ellen-d",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, tier 3 Braintree/Maldon area; crosspost; composer The Seax; police pictures in preview; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "burnham-on-crouch-6166",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810155699,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1331-ellen-d",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, tier 3 Braintree/Maldon area; crosspost; composer The Seax; police pictures in preview; all seen in my_posted_content (live)"
   }
  ],
  "joins": [
