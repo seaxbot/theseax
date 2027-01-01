@@ -5,7 +5,9 @@
    "at": "2027-01-01T00:00:00Z",
    "until": "2027-01-01T06:00:00Z",
    "repeat_until": "LEAD SET",
-   "cmd": "python3 data/scheduled/2027-01-01-happy-new-year-publish.py"
+   "cmd": "python3 data/scheduled/2027-01-01-happy-new-year-publish.py",
+   "done": "2027-01-01T00:01:21Z",
+   "result": " \"endeavour\" (use everyday words, ops/style.md 0)\nbuild: 1048 story pages from this edition, 1776 in archive, 14 briefings, 17 files changed\nPUSHED 08b9b32 (attempt 1, remote was 5e9897c)\n \n \nLEAD SET"
   },
   {
    "id": "police-overnight-2026-12-19",
