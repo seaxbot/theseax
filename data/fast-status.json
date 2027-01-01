@@ -1,8 +1,10 @@
 {
- "at": "2027-01-01T11:28:50Z",
+ "at": "2027-01-01T12:30:12Z",
  "policeRead": true,
- "newestPolice": "2026-12-31T16:00:00Z",
- "published": [],
+ "newestPolice": "2027-01-01T12:19:00Z",
+ "published": [
+  "essex-police-17545-charges-2026-rachel-nolan"
+ ],
  "policeAlert": "",
- "note": "M3a4e4 (Thurrock Nub News, driver left scene) left in the queue: page fetch was blocked by an unanswered permission prompt and no official confirmation found. If it fails again next run, mark it done. M356e5 failed twice, marked done unread. Snow warning to 3pm today: no change found in search, clear it after 3pm."
+ "note": "M3a4e4 page fetch refused a second time, no official confirmation: marked done unread. Snow warning to 3pm today: clear it after 3pm."
 }
