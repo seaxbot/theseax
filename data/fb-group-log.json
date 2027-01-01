@@ -11123,6 +11123,24 @@
    "result": "live",
    "batch": "0101-1108-harlowfire-a",
    "note": "Groups desk 11:02 run Fri 1 Jan; single; composer The Seax; fire crew picture in preview; seen in my_posted_content (live)"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798801778524,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1112-health-southend",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Southend wording (overweight 58.2%); crosspost; composer The Seax; cigarette picture (scraped 11:07)"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798801778524,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "pending",
+   "batch": "0101-1112-health-southend",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Southend wording (overweight 58.2%); crosspost; composer The Seax; cigarette picture (scraped 11:07)"
   }
  ],
  "joins": [
