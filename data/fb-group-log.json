@@ -13680,6 +13680,42 @@
    "result": "live",
    "batch": "0101-1809-laindon-a",
    "note": "18:02 run"
+  },
+  {
+   "g": "maldon-essex-local-4675",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798827266817,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1817-charges-x",
+   "note": "18:02 run"
+  },
+  {
+   "g": "wickford-chit-chat-adverts-0922",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798827266817,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1817-charges-x",
+   "note": "18:02 run"
+  },
+  {
+   "g": "your-southend-3912",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798827266817,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1817-charges-x",
+   "note": "18:02 run"
+  },
+  {
+   "g": "colchester-essex-5409",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798827266817,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1817-charges-x",
+   "note": "18:02 run"
   }
  ],
  "joins": [
