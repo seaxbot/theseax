@@ -11456,6 +11456,42 @@
    "result": "unconfirmed",
    "batch": "0101-1126-health-basildon",
    "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "canvey-island-friendly-page-2762",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802650643,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "pending",
+   "batch": "0101-1129-health-castlepoint",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Castle Point wording (69.6% overweight); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802650643,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1129-health-castlepoint",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Castle Point wording (69.6% overweight); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802650643,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1129-health-castlepoint",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Castle Point wording (69.6% overweight); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "castle-point-community-ntty",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802650643,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1129-health-castlepoint",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Castle Point wording (69.6% overweight); crosspost; composer The Seax; cigarette picture"
   }
  ],
  "joins": [
