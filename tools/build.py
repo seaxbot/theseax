@@ -2513,7 +2513,7 @@ def story_page(sec, it, more):
         org = f'<div class="org">{E(SECTION_LABEL[sec])} · {E(it["org"])}</div>'
     readfull = ""
     if surl:
-        readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else ("See the figures for yourself" if (it.get("original") == "data" or it.get("credit") == "analysis") else "See the source for yourself") if it.get("original") in ("report", "data", "full") else "Read the original report" if it.get("researched") is True else "Read the full story"}</div><div class="src">{E(src or host(surl))}</div></div>
+        readfull = f"""<div class="readfull"><div><div class="k">{"Find out more" if it.get("hideSource") is True else ("See the figures for yourself" if (it.get("original") == "data" or it.get("credit") == "analysis") else "See the source for yourself") if it.get("original") in ("report", "data", "full") else "Find out more"}</div><div class="src">{E(src or host(surl))}</div></div>
 <a class="go" href="{E(surl)}" target="_blank" rel="noopener">Open at {E(dhost(surl) or src)} ↗</a></div>"""
     if it.get("hideSource") is True and surl and any(f"]({surl})" in str(x) for x in (it.get("body") or [])):
         readfull = ""  # owner, 22 Nov 2026: the appeal link is already in the story text, so don't repeat it in a box
