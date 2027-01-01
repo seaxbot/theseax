@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "essex-maddy-24-the-traitors-series-five-bbc-one-law-degree"
+  ],
+  "match": "(?!x)x",
+  "name": "Maddy, a contestant in The Traitors, in front of a castle and two hooded figures",
+  "label": "Picture",
+  "plainCaption": "Maddy, 24, from Essex, is one of 23 players in the new series. Image: Cody Burridge/Studio Lambert/BBC/Press Association",
+  "wide": "/img/people/traitors-maddy-essex-wide.jpg",
+  "og": "/img/people/traitors-maddy-essex-og.jpg",
+  "creator": "Cody Burridge/Studio Lambert/BBC/Press Association",
+  "provider": "Press Association",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 1 Jan 2027 20:26, with the credit wording"
+ },
+ {
+  "ids": [
    "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports"
   ],
   "match": "(?!x)x",
@@ -16,7 +33,23 @@
   "source": "St Osyth Priory wedding brochure 2026, page 2, supplied by the owner",
   "addedBy": "owner, 1 Jan 2027 15:48 (\"Use this pic as the main pic headline\")"
  },
- {"ids": ["rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january"], "match": "(?!x)x", "name": "A television presenter leaning on a smiling dustbin character with a red nose", "label": "Picture", "plainCaption": "Three, two, one... a nod to the 1980s. Know who they are? See the bottom of the story.", "wide": "/img/people/rochford-3-2-1-bin-80s-v2-wide.jpg", "og": "/img/people/rochford-3-2-1-bin-80s-v2-og.jpg", "creator": "", "provider": "", "license": "", "licenseUrl": "", "source": "", "addedBy": "owner, 1 Jan 2027 16:25: 'Use this pic for the Rochford 3-2-1 story'. Do not name the pair in the caption or alt text: it is the quiz answer. Replaces the Norse garden bin picture."},
+ {
+  "ids": [
+   "rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january"
+  ],
+  "match": "(?!x)x",
+  "name": "A television presenter leaning on a smiling dustbin character with a red nose",
+  "label": "Picture",
+  "plainCaption": "Three, two, one... a nod to the 1980s. Know who they are? See the bottom of the story.",
+  "wide": "/img/people/rochford-3-2-1-bin-80s-v2-wide.jpg",
+  "og": "/img/people/rochford-3-2-1-bin-80s-v2-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 1 Jan 2027 16:25: 'Use this pic for the Rochford 3-2-1 story'. Do not name the pair in the caption or alt text: it is the quiz answer. Replaces the Norse garden bin picture."
+ },
  {
   "ids": [
    "s-preview-colchester-rotherham-2027-01-01"
