@@ -2,7 +2,7 @@
 
 **The Clacton MP is said to have wed Laure Ferrari on New Year's Eve. Their guests thought they were coming to a party.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: St Osyth, Essex, England. Published: Friday 1 January 2027, 15:34 (UK time). Section: News. Topic: Politics.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: St Osyth, Essex, England. Published: Friday 1 January 2027, 15:34 (UK time). Updated: Friday 1 January 2027, 15:46. Section: News. Topic: Politics.
 
 ## Key points
 
@@ -17,6 +17,8 @@ The invitation was to a black-tie New Year's Eve party at St Osyth Priory. Guest
 The newspaper, which [broke the story on Friday](https://www.thesun.co.uk/news/41578257/nigel-farage-marries-laure-ferrari-secret-wedding/), says the Clacton MP and Reform UK leader, 62, married his long-term partner Laure Ferrari, 47, in Darcy House on the priory estate.
 
 About 60 people were at the ceremony and another 60 joined them for the evening, The Sun reports. A friend told the paper that "even the guests didn't know it was a wedding".
+
+Reports say the TV personality Georgia Toffolo and the property developer Nick Candy were among the guests. George Cottrell, an adviser to Mr Farage, is reported to have been best man.
 
 The Seax had not seen a public statement from the couple, Reform UK or the priory by Friday afternoon.
 
