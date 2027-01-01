@@ -12879,6 +12879,42 @@
    "result": "live",
    "batch": "0101-1525-ellen-test",
    "note": "Groups desk 15:02 run Fri 1 Jan; OWNER TIMING 14:23 test post at 15:25 (went through, no limit message); owner's exact wording; composer The Seax; seen live on group feed"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798817350000,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1529-ellen-f",
+   "note": "Groups desk 15:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; crosspost of 4 (OWNER TIMING 14:23: at most 4); composer The Seax; checked my_posted/my_pending_content"
+  },
+  {
+   "g": "earls-colne-community-9521",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798817350000,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1529-ellen-f",
+   "note": "Groups desk 15:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; crosspost of 4 (OWNER TIMING 14:23: at most 4); composer The Seax; checked my_posted/my_pending_content"
+  },
+  {
+   "g": "what-s-going-on-in-and-aroun-3633",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798817350000,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "pending",
+   "batch": "0101-1529-ellen-f",
+   "note": "Groups desk 15:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; crosspost of 4 (OWNER TIMING 14:23: at most 4); composer The Seax; checked my_posted/my_pending_content"
+  },
+  {
+   "g": "burnham-on-crouch-community-group-boccg",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798817350000,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "pending",
+   "batch": "0101-1529-ellen-f",
+   "note": "Groups desk 15:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; crosspost of 4 (OWNER TIMING 14:23: at most 4); composer The Seax; checked my_posted/my_pending_content"
   }
  ],
  "joins": [
