@@ -12,13 +12,11 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Bas
 
 ## The story
 
-A 40-year-old woman reported missing from the Basildon area on New Year's Eve has been found.
+Selda Altunay, 40, who was reported missing from the Basildon area on New Year's Eve, has been found.
 
 Basildon District officers shared the news on Facebook at about 8.25am on Friday 1 January. They thanked people for "sharing and supporting our appeal".
 
 She was last seen at Laindon station on the afternoon of 31 December. Police had said they were worried about her and asked the public to look out for her.
-
-The Seax has removed her name and picture now that she has been found.
 
 ## Sources
 
