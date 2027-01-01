@@ -12996,6 +12996,15 @@
    "result": "live",
    "batch": "0101-1612-rochford-a",
    "note": "16:02 run, crosspost, 4-minute pace"
+  },
+  {
+   "g": "crimewatch-stanford-corringham",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798819783831,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1610-charges-e",
+   "note": "16:02 run, single, crime-group wording (a charge is the start of a court case)"
   }
  ],
  "joins": [
