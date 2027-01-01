@@ -13662,6 +13662,24 @@
    "result": "live",
    "batch": "0101-1717-farage-j",
    "note": "17:02 run, owner push 16:18, crosspost, owner wording B (village), priory picture"
+  },
+  {
+   "g": "billericay-discussion",
+   "s": "laindon-park-home-closure-order-70-reports-billericay-west-eviction-basildon-council",
+   "t": 1798826710730,
+   "h": "Laindon home shut for three months after more than 70 reports of trouble",
+   "result": "live",
+   "batch": "0101-1809-laindon-a",
+   "note": "18:02 run"
+  },
+  {
+   "g": "basildon-news-2648",
+   "s": "laindon-park-home-closure-order-70-reports-billericay-west-eviction-basildon-council",
+   "t": 1798826710730,
+   "h": "Laindon home shut for three months after more than 70 reports of trouble",
+   "result": "live",
+   "batch": "0101-1809-laindon-a",
+   "note": "18:02 run"
   }
  ],
  "joins": [
