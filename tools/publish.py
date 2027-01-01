@@ -614,19 +614,19 @@ def main():
         # owner, 1 Jan 2027 01:02: a story keeps its first "Published" time. A desk that re-times a live story with new words
         # gets "updated" instead (the missing Basildon woman story lost its 15:30 time this way).
         try:
-            with open(os.path.join(ROOT, "edition.json"), encoding="utf-8") as f:
-                _w = json.load(f)
-            _old = {x.get("id"): x for s in ("stories", "official", "courts", "community", "councilwatch") for x in _w.get(s) or [] if isinstance(x, dict)}
-            for s in ("stories", "official", "courts", "community", "councilwatch"):
-                for x in out.get(s) or []:
-                    o = _old.get(x.get("id")) if isinstance(x, dict) else None
-                    a, b = (parse_t(o.get("time")), parse_t(x.get("time"))) if o else (None, None)
-                    if a and b and b > a + timedelta(minutes=5) and a <= datetime.now(timezone.utc):
-                        new_words = (o.get("body"), o.get("summary")) != (x.get("body"), x.get("summary"))
-                        if new_words and not (parse_t(x.get("updated")) and parse_t(x.get("updated")) >= b):
-                            x["updated"] = x["time"]
-                        x["time"] = o["time"]
-                        print("PUBLISHED TIME KEPT:", x["id"])
+            with open(os.path.join(ROOT, "edition.json"), encoding="utf-8") as _f:
+                _w = json.load(_f)
+            _old = {_x.get("id"): _x for _sec in ("stories", "official", "courts", "community", "councilwatch") for _x in _w.get(_sec) or [] if isinstance(_x, dict)}
+            for _sec in ("stories", "official", "courts", "community", "councilwatch"):
+                for _x in out.get(_sec) or []:
+                    _o = _old.get(_x.get("id")) if isinstance(_x, dict) else None
+                    t_old, t_new = (parse_t(_o.get("time")), parse_t(_x.get("time"))) if _o else (None, None)
+                    if t_old and t_new and t_new > t_old + timedelta(minutes=5) and t_old <= datetime.now(timezone.utc):
+                        new_words = (_o.get("body"), _o.get("summary")) != (_x.get("body"), _x.get("summary"))
+                        if new_words and not (parse_t(_x.get("updated")) and parse_t(_x.get("updated")) >= t_new):
+                            _x["updated"] = _x["time"]
+                        _x["time"] = _o["time"]
+                        print("PUBLISHED TIME KEPT:", _x["id"])
         except (OSError, ValueError):
             pass
         refresh_front(out)
