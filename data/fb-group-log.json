@@ -12483,6 +12483,96 @@
    "result": "pending",
    "batch": "0101-1336-ellen-singles",
    "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, single (group not offered in the crosspost list); 1 or 2 Seax posts already waiting (owner allows up to 2 for this story); composer The Seax; seen in my_pending_content"
+  },
+  {
+   "g": "colchester-community-notice-board",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "pending",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "live",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "live",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "tiptree-community-group-4689",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "pending",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "spotted-in-colchester-7014",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "live",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "colchester-united-fc-supporters-6033",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "pending",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "colchester-community-group-uk-11k-4215",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "unconfirmed",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "mersea-locals-all-things-local-7516",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "pending",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "stanway-community-group-roup",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "live",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "layer-de-la-haye-voice-and-n-2213",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798810890000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "live",
+   "batch": "0101-1341-cufc-a",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
   }
  ],
  "joins": [
