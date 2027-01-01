@@ -12843,6 +12843,33 @@
    "result": "unconfirmed",
    "batch": "0101-1350-cufc-d",
    "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "whats-on-in-braintree-8711",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798811660000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "pending",
+   "batch": "0101-1354-cufc-e",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "colchester-essex-5409",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798811660000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "live",
+   "batch": "0101-1354-cufc-e",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+  },
+  {
+   "g": "colchester-community-group-1832",
+   "s": "s-preview-colchester-rotherham-2027-01-01",
+   "t": 1798811660000,
+   "h": "Colchester United v Rotherham called off because of waterlogged pitch",
+   "result": "live",
+   "batch": "0101-1354-cufc-e",
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
   }
  ],
  "joins": [
