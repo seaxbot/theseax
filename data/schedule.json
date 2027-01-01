@@ -184,7 +184,9 @@
    "at": "2027-01-01T06:00:00Z",
    "until": "2027-01-01T11:30:00Z",
    "repeat_until": "TAKEN DOWN",
-   "cmd": "python3 data/scheduled/2027-01-01-loughton-dispersal-takedown.py"
+   "cmd": "python3 data/scheduled/2027-01-01-loughton-dispersal-takedown.py",
+   "done": "2027-01-01T06:01:21Z",
+   "result": "\"endeavour\" (use everyday words, ops/style.md 0)\nbuild: 1048 story pages from this edition, 1776 in archive, 14 briefings, 28 files changed\nPUSHED ed52a39a (attempt 1, remote was 4cd5903)\n \nTAKEN DOWN"
   }
  ]
 }
