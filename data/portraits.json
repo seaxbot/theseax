@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "essex-police-17545-charges-2026-rachel-nolan"
+  ],
+  "match": "(?!x)x",
+  "name": "Chief Constable Rachel Nolan",
+  "label": "Picture",
+  "wide": "/img/people/essex-police-17545-charges-2026-rachel-nolan-wide.jpg",
+  "og": "/img/people/essex-police-17545-charges-2026-rachel-nolan-og.jpg",
+  "plainCaption": "Chief Constable Rachel Nolan. Picture: Essex Police",
+  "creator": "Essex Police",
+  "provider": "Essex Police",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.essex.police.uk/news/essex/news/news/2027/january/17500-charges-secured-in-2026/",
+  "addedBy": "Fast desk, 1 Jan 2027 (force's own picture from the article)"
+ },
+ {
+  "ids": [
    "harlow-firefighters-garage-fire-neighbour-garden-hose-stray-firework-new-year-2027"
   ],
   "match": "(?!x)x",
