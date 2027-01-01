@@ -12745,6 +12745,15 @@
    "result": "live",
    "batch": "1231-2308-carmeet-e",
    "note": "Groups desk 23:02 run Thu 31 Dec; 13:52 block; single; police facts only; story picture; composer The Seax; fbcheck OK; live at once"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798783484109,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "pending",
+   "batch": "0101-0605-hunt-a",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; single; owner Halstead wording; hounds picture; composer The Seax; fbcheck OK; submitted for admin approval"
   }
  ],
  "joins": [
