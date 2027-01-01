@@ -12915,6 +12915,24 @@
    "result": "pending",
    "batch": "0101-1529-ellen-f",
    "note": "Groups desk 15:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; crosspost of 4 (OWNER TIMING 14:23: at most 4); composer The Seax; checked my_posted/my_pending_content"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798817595000,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "pending",
+   "batch": "0101-1533-ellen-g",
+   "note": "Groups desk 15:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; crosspost of 2; composer The Seax; checked my_posted/my_pending_content"
+  },
+  {
+   "g": "radwinter-saffron-walden-7353",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798817595000,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0101-1533-ellen-g",
+   "note": "Groups desk 15:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; crosspost of 2; composer The Seax; checked my_posted/my_pending_content"
   }
  ],
  "joins": [
