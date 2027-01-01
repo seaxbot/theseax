@@ -35,17 +35,17 @@
   "ids": [
    "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027"
   ],
-  "name": "Map: share of adults who smoke in each Essex council area, 2023 to 2025",
-  "label": "",
-  "noCaption": true,
-  "wide": "/img/people/essex-health-check-2027-wide.jpg",
-  "og": "/img/people/essex-health-check-2027-og.jpg",
-  "creator": "",
-  "provider": "",
-  "license": "",
-  "licenseUrl": "",
-  "source": "",
-  "addedBy": "1 Jan 2027: weekend desk, Seax Analysis New Year health check; the feature's map chart as the main picture"
+  "name": "A lit cigarette in a glass ashtray",
+  "label": "Picture",
+  "plainCaption": "A lit cigarette. Photo: Tomasz Sienicki, via Wikimedia Commons, CC BY-SA 3.0 (cropped)",
+  "wide": "/img/people/essex-smoking-lit-cigarette-ashtray-wide.jpg",
+  "og": "/img/people/essex-smoking-lit-cigarette-ashtray-og.jpg",
+  "creator": "Tomasz Sienicki",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Papierosa_1_ubt_0069.jpeg",
+  "addedBy": "owner 1 Jan 2027 11:01: picture supplied for the smoking investigation, replacing the map as main picture"
  },
  {
   "match": "\\bAudley End\\b",
