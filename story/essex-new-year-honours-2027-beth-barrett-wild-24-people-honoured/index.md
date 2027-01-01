@@ -2,7 +2,7 @@
 
 **A police volunteer, a care home breakfast assistant and a husband and wife are on the King's list. Read all their stories.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Wednesday 30 December 2026, 22:30 (UK time). Section: News. Topic: Community.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Wednesday 30 December 2026, 22:30 (UK time). Updated: Friday 1 January 2027, 10:57. Section: News. Topic: Community.
 
 ## Key points
 
@@ -58,7 +58,7 @@ Assistant Chief Constable Glen Pavelin, who grew up in the village, has said Mr 
 
 ## Champions for children and schools
 
-**Sonia Shaljean, of Brightlingsea, MBE.** She founded Lads Need Dads in 2015 after 25 years working with men in criminal justice, domestic abuse, anger management and homelessness services. She had noticed how many had grown up without an involved father. Her organisation takes boys aged 11 to 15 through an 18-month programme of mentoring by trained male volunteers, outdoor activities, life skills and community volunteering. Those who finish become ambassadors for the boys who follow. About 15 per cent of the boys referred have a father who has died. She is a mother of three sons. Her honour is for services to boys without a father figure.
+**Sonia Shaljean, of Brightlingsea, MBE.** She founded Lads Need Dads in 2015 after 25 years working with men in criminal justice, domestic abuse, anger management and homelessness services. She had noticed how many had grown up without an involved father. Her organisation now runs a range of early help and mentoring programmes for boys aged 10 to 18 who are growing up without a consistent father figure, and supports their mothers and carers too. She says that for about 30 to 35 per cent of the boys it works with, their father has died. Its work has grown to include research and pressing for national policy to change, so that these boys are spotted and supported before they reach crisis. In 2026 she launched the findings of her international Churchill Fellowship at the Centre for Social Justice in Westminster. She is a mother of three sons. Her honour is for services to boys without a father figure.
 
 **Joanne Harrison, of Colchester, OBE.** She is co-chair of the National Network of Parent Carer Forums, the national voice for more than 150 local groups of parents of children with special educational needs and disabilities. She became involved through Essex Family Forum in 2019, chaired the Eastern Region forum and became the network's East of England director in 2023 and co-chair in 2024. She has given evidence to MPs on the Education Committee.
 
