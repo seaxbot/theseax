@@ -36,6 +36,8 @@ A report to councillors in October said fortnightly garden collections could sav
 
 Would you be happy with a rubbish collection every three weeks? Tell us at news@theseax.com.
 
+And finally, did you spot our fun 1980s reference? Can you name the presenter and the character in our picture? It's just for fun and there are no prizes. Email your answer to comp@theseax.com.
+
 ## Sources
 
 - [Rochford District Council](https://www.rochford.gov.uk/rochford-council-continues-to-explore-options-to-improve-waste-and-recycling-services)
