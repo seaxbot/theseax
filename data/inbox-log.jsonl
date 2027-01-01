@@ -198,3 +198,4 @@
 {"at":"2027-01-01T17:20:51Z","stage":"started"}
 {"at":"2027-01-01T17:21:17Z","stage":"inbox","unhandled":3}
 {"at":"2027-01-01T17:26:26Z","stage":"done","handled":2,"stories":[],"events":0,"flags":0,"left":1}
+{"at":"2027-01-01T20:20:56Z","stage":"started"}
