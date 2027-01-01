@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "s-preview-colchester-rotherham-2027-01-01"
+  ],
+  "match": "(?!x)x",
+  "name": "A large puddle beside the pitch at Colchester United's stadium",
+  "label": "Picture",
+  "plainCaption": "Standing water beside the pitch at Colchester United's stadium on Friday. Picture: Colchester United FC",
+  "wide": "/img/people/colchester-united-rotherham-postponed-waterlogged-pitch-wide.jpg",
+  "og": "/img/people/colchester-united-rotherham-postponed-waterlogged-pitch-og.jpg",
+  "creator": "Colchester United FC",
+  "provider": "Colchester United FC",
+  "license": "",
+  "licenseUrl": "",
+  "source": "Facebook, Colchester United FC, 1 Jan 2027",
+  "addedBy": "owner 1 Jan 2027 13:29: use pic"
+ },
+ {
+  "ids": [
    "essex-police-reform-joel-charles-new-year-message-2027"
   ],
   "match": "(?!x)x",
