@@ -72,7 +72,7 @@ def publish():
     held = cur.get("ownerUntil") and datetime.fromisoformat(cur["ownerUntil"].replace("Z", "+00:00")) > datetime.now(timezone.utc) + timedelta(minutes=5)
     if want in live() and not held and cur.get("id") != want:
         pins = [i for i in ok if i != want] + [cur.get("id")]
-        r = subprocess.run([sys.executable, "tools/setlead.py", want, Z(GO + timedelta(hours=3, minutes=30))], capture_output=True, text=True, env=dict(os.environ, FRONT_PIN=",".join(x for x in pins if x)))
+        r = subprocess.run([sys.executable, "tools/setlead.py", want, Z(GO + timedelta(hours=3, minutes=30))], capture_output=True, text=True, env=dict(os.environ, KEEP_PINS="1", FRONT_PIN=",".join(x for x in pins if x)))
         print(r.stdout[-200:])
     print(f"SHELF DONE: {len(ok)} of {len(d['items'])} live")
 

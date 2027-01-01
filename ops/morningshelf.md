@@ -1,5 +1,7 @@
 # The morning shelf: strong stories ready for 05:30
 
+OWNER LEAD FOR SAT 2 JAN 2027, 05:30 (owner, 1 Jan, 21:43: "Lead with this for 0530"): essex-police-facial-recognition-130-arrests-2026-pause-bias-january-2027 is on the shelf as the lead. Do not change the lead, drop it or edit it. Other stories may be added under it.
+
 NEW YEAR HONOURS 2027 (owner, 29 Dec 2026, strict): the Cabinet Office list reaches the inbox on Wed 30 Dec under embargo until 22:30 that night. No desk opens its attachments, publishes, posts, queues, shelves or commits anything from it, at any time, and no desk writes its own honours story on 30 Dec. The owner's own task handles the story. This repository is public.
 
 
