@@ -13014,6 +13014,15 @@
    "result": "pending",
    "batch": "0101-1614-charges-f",
    "note": "16:02 run, single, wording A (48 a day, up 11%, recorded crime also rose); submitted for admin approval"
+  },
+  {
+   "g": "loughton-essex-mums-and-dads",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798820330492,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "pending",
+   "batch": "0101-1619-health-g",
+   "note": "16:02 run, single, Essex-wide wording (smoking fell in 13 of 14, only Brentwood beats England on all four, see Epping Forest); cigarette picture; submitted for admin approval"
   }
  ],
  "joins": [
