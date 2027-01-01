@@ -456,7 +456,7 @@ Groups today (Fri 1 Jan): 133 of 250 (382 posts) at 20:1x.
 - Queue (21:00 build): 0 ready. Pitsea fail-to-stop petition still held (children's deaths, court case). No new weight 6+ story since 15:34 (Traitors story 21:00 is weight 4).
 - Notifications: no warning, no decline. New comments on posts in Maldon Essex Local, Your East Tilbury, Tiptree Community Group, Our Thurrock Community, Spotted in Clacton (UNFILTERED), Frinton talk, Spotted In Holland On Sea, Spotted in Jaywick: not opened, none replied to.
 - NEXT (22:02): recheck the big waiting groups above for room (Farage until midnight).
-Groups today (Fri 1 Jan): 134 of 250 (383 posts) at 21:1x.
+Groups today (Fri 1 Jan): 133 of 250 (383 posts) at 21:1x.
 
 # STANDING, NOT A TRIAL (owner, Wed 2 Dec 2026, 23:07): "let's continue with the Facebook posting like today until I say stop." Everything in the section below now runs every day with no end date. Only the owner stops it (or a Facebook freeze/block, as before).
 
