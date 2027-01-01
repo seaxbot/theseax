@@ -862,6 +862,17 @@ def uk_long(d):
 
 UPD_AGO_JS = """<script>(function(){var e=document.querySelector(".meta time.ago");if(!e)return;function f(){var m=Math.round((Date.now()-Date.parse(e.getAttribute("datetime")))/60000);if(isNaN(m)||m<0)return;var t;if(m<1)t="just now";else if(m<60)t=m+(m==1?" minute":" minutes")+" ago";else if(m<2880){var h=Math.round(m/60);t=h+(h==1?" hour":" hours")+" ago";}else{var d=Math.round(m/1440);t=d+" days ago";}e.textContent=t;}f();setInterval(f,60000);})();</script>"""
 
+# an old page that is no longer rebuilt adds the year itself once the year has turned
+YEAR_JS = """<script>document.querySelectorAll(".meta time").forEach(function(e){var y=(e.getAttribute("datetime")||"").slice(0,4),x=e.textContent;if(y&&y!=new Date().getFullYear()&&/[a-z]/i.test(x)&&x.indexOf(y)<0)e.textContent=x+" "+y})</script>"""
+
+def uk_stamp(d, same_day_as=None):
+    """owner, 1 Jan 2027: '09:30 1 Jan'; only the time when it is the same day as same_day_as; the year if it is not this year."""
+    u = d.astimezone(UK)
+    if same_day_as and same_day_as.astimezone(UK).date() == u.date():
+        return u.strftime("%H:%M")
+    yr = "" if u.year == datetime.now(UK).year else f" {u.year}"
+    return f"{u.strftime('%H:%M')} {u.day} {u.strftime('%b')}{yr}"
+
 def uk_day(d):
     u = d.astimezone(UK)
     return f"{u.strftime('%A')} {u.day} {u.strftime('%B')}"
@@ -2466,13 +2477,13 @@ def story_page(sec, it, more):
         extra = '<meta name="robots" content="noindex, follow">\n' + extra
     points = it.get("points") if isinstance(it.get("points"), list) else []
     meta = [f"<b>{E(place)}</b>"]
-    # owner, 21 Nov 2026: an updated story says clearly "Updated 2 hours ago" and then when it was first published;
-    # the relative time is filled in by the reader's browser (UPD_AGO_JS), with the full date as the fallback
-    if up and t and up > t + timedelta(minutes=5):
-        meta.append(f'<span class="upd" style="font-weight:700;color:#c8102e">Updated <time datetime="{iso(up)}">{E(uk_long(up))}</time></span>')
-        meta.append(f'<span>First published <time datetime="{iso(t)}">{E(uk_long(t))}</time></span>')
-    elif t:
-        meta.append(f'<time datetime="{iso(t)}">{E(uk_long(t))}</time>')
+    # owner, 1 Jan 2027: "Braintree · Published 09:30 1 Jan · Updated 12:45 · 2 min read". Updated shows only for real new
+    # information ("updated"), never for a reworded headline ("headlineAt"). The full date is in the tooltip.
+    _ru = parse_t(it.get("updated"))
+    if t:
+        meta.append(f'<span>Published <time datetime="{iso(t)}" title="{E(uk_long(t))}">{E(uk_stamp(t))}</time></span>')
+        if _ru and _ru > t + timedelta(minutes=5):
+            meta.append(f'<span class="upd" style="font-weight:700;color:#c8102e">Updated <time datetime="{iso(_ru)}" title="{E(uk_long(_ru))}">{E(uk_stamp(_ru, t))}</time></span>')
     if True:
         pass  # owner, 19 Dec 2026 09:12: no source credit line at the top of stories; the source box at the bottom stays.
     elif it.get("hideSource") is True:
@@ -2640,7 +2651,7 @@ def story_page(sec, it, more):
   {org}{cw_badge(it) if sec == "councilwatch" else ""}
   <h1>{E(title)}</h1>
   <!-- Article Start -->
-  <div class="meta">{' <span class="dot">·</span> '.join(meta)}</div>{UPD_AGO_JS if any('class="ago"' in m for m in meta) else ''}
+  <div class="meta">{' <span class="dot">·</span> '.join(meta)}</div>{UPD_AGO_JS if any('class="ago"' in m for m in meta) else ''}{YEAR_JS if t else ''}
   {share_bar(url, title)}
   {fig}
   {link_box(it)}

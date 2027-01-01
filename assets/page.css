@@ -198,4 +198,5 @@ html,body{max-width:100%;overflow-x:clip}
 /* 24 Dec 2026, second pass (cosmetic): tap colour on phones, and the section menu fades at the right edge on a phone to show it scrolls */
 html{-webkit-tap-highlight-color:rgba(200,16,46,.14)}
 @media (max-width:900px){nav.sec .wrap{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent)}}
-@media (max-width:600px){.meta{flex-direction:column;align-items:flex-start;gap:3px}.meta .dot{display:none}}
+/* owner, 1 Jan 2027: one running line on phones too: Braintree · Published 09:30 1 Jan · Updated 12:45 · 2 min read */
+@media (max-width:600px){.meta{font-size:13px;gap:4px 5px}}

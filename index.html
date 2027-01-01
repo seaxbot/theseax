@@ -4914,6 +4914,16 @@ function cleanStory(s){
 /* the time shown on a story: when it was posted, or later if it has since been updated or its headline changed
    (owner's rule, Nov 2026: a new headline moves the time shown). Ranking still uses newsTime, which ignores headline changes. */
 function lastUpd(s){ const b = +new Date(s.updated||0) || 0, c = +new Date(s.headlineAt||0) || 0, m = Math.max(b, c); return m ? new Date(m).toISOString() : ""; }
+/* owner, 1 Jan 2027: cards say "Published 9 hours ago" or "Updated 20 min ago"; the story itself says "Published 09:30 1 Jan · Updated 12:45".
+   Updated only for real new information (s.updated), never for a reworded headline (headlineAt). */
+function realUpd(s){ const a = +new Date(s.time||0) || 0, u = +new Date(s.updated||0) || 0; return a && u - a > 300000 ? s.updated : ""; }
+function agoLow(iso){ return ago(iso).replace(/^(Yesterday|Just now|Recently)$/, m => m.toLowerCase()); }
+function pubAgo(s){ const u = realUpd(s), x = u || s.time || ""; return `<span class="pub">${u ? "Updated" : "Published"} <span data-ago="${esc(x)}" data-low="1">${agoLow(x)}</span></span>`; }
+function stampUK(iso, same){ const d = new Date(iso), k = x => fmt(x,{day:"numeric",month:"short",year:"numeric"}), hm = fmt(d,{hour:"2-digit",minute:"2-digit"});
+  if(same && k(d) === k(new Date(same))) return hm;
+  const yr = fmt(d,{year:"numeric"}) === fmt(new Date(),{year:"numeric"}) ? "" : " " + fmt(d,{year:"numeric"});
+  return `${hm} ${fmt(d,{day:"numeric"})} ${fmt(d,{month:"short"})}${yr}`; }
+function pubLine(s){ if(!s.time) return ""; const u = realUpd(s); return `<span>Published ${esc(stampUK(s.time))}</span>${u ? `<span>·</span><span style="font-weight:700;color:#c8102e">Updated ${esc(stampUK(u, s.time))}</span>` : ""}`; }
 function shownT(s){ const a = +new Date(s.time||0) || 0, u = +new Date(lastUpd(s)||0) || 0; return u > a ? lastUpd(s) : (s.time || ""); }
 function newsTime(s){ const a = +new Date(s.time||0) || 0, b = +new Date(s.updated||0) || 0; return Math.max(a, b); }
 /* LIVE WEATHER (owner's request, 13 Nov 2026). The "now" reading used to be typed in by the newsroom and froze
@@ -5114,7 +5124,7 @@ function buildHero(){
         <h2><a href="${storyHref(s)}">${esc(s.headline)}</a></h2>
         <p>${esc(s.summary)}</p>
         ${s.points && s.points.length ? `<ul class="lp">${s.points.slice(0,2).map(p=>`<li>${esc(p)}</li>`).join("")}</ul>` : ""}
-        <div class="meta">${esc(s.place||"")} · <span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span> <a class="read" href="${storyHref(s)}">Read the story →</a></div>
+        <div class="meta">${esc(s.place||"")} · ${pubAgo(s)} <a class="read" href="${storyHref(s)}">Read the story →</a></div>
       </div>
     </div>`).join("");
   $("#dots").innerHTML = heroList.map((s,i) => `<button class="${i===0?"on":""}" data-slide="${i}" aria-label="Story ${i+1}: ${esc(s.headline)}"></button>`).join("");
@@ -5135,7 +5145,7 @@ function renderTopList(){
   const shown = new Set(heroList.map(s => s.id));
   const others = ED.stories.filter(inArea).filter(s => !shown.has(s.id)).slice(0,5);
   const pick = others.length >= 3 ? others : ED.stories.filter(inArea).slice(1,6);
-  $("#topList").innerHTML = pick.map(s => `<li><div><h4 aria-level="3"><a href="${storyHref(s)}">${esc(s.headline)}</a></h4><div class="m">${esc(s.place||"")} · <span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span></div></div></li>`).join("") || `<li><div class="m">No other stories for this area yet.</div></li>`;
+  $("#topList").innerHTML = pick.map(s => `<li><div><h4 aria-level="3"><a href="${storyHref(s)}">${esc(s.headline)}</a></h4><div class="m">${esc(s.place||"")} · ${pubAgo(s)}</div></div></li>`).join("") || `<li><div class="m">No other stories for this area yet.</div></li>`;
 }
 
 /* Card pictures load only as they come near the screen (owner's overnight push, 22 Nov 2026). The front page was
@@ -5156,7 +5166,7 @@ function cardHtml0(s, wide, art){
     ${portraitOf(s) ? `<div class="cart pp">${portraitArt(s,{credit:false})}</div>` : isRoseCrownStory(s) ? `<div class="cart">${roseCrownArt(s)}</div>` : isXmasCathedralStory(s) ? `<div class="cart">${xmasCathedralArt(s)}</div>` : isZooMap(s) || isStanstedMap(s) || isMerseaMap(s) || isFoodMap(s) || isOwnerMap(s) || isC2cMap(s) ? `<div class="cart">${storyMap(s,{aspect:wide ? 1/2.4 : 1/2, zoom:wide ? 820 : 760})}</div>` : isC2cStory(s) && isC2cBad(s) ? `<div class="cart">${breakingArt(s)}</div>` : isC2cPhoto(s) ? `<div class="cart">${c2cArt(s)}</div>` : isZooPhoto(s) ? `<div class="cart">${zooArt(s)}</div>` : isStanstedPhoto(s) ? `<div class="cart">${stanstedArt(s)}</div>` : isMerseaPhoto(s) ? `<div class="cart">${merseaArt(s)}</div>` : isFoodPhoto(s) ? `<div class="cart">${foodArt(s)}</div>` : isGasWorkStory(s) ? `<div class="cart">${gasArt(s)}</div>` : isDataCentreStory(s) ? `<div class="cart">${dataCentreArt(s)}</div>` : isRemembranceStory(s) ? `<div class="cart">${remembranceArt(s)}</div>` : isElizabethLineStory(s) ? `<div class="cart">${elizabethLineArt(s)}</div>` : isLiverpoolStStory(s) ? `<div class="cart">${liverpoolStArt(s)}</div>` : isGreaterAngliaStory(s) ? `<div class="cart">${greaterAngliaArt(s)}</div>` : isBusStory(s) ? `<div class="cart">${busArt(s)}</div>` : isPoolStory(s) ? `<div class="cart">${poolArt(s)}</div>` : isHomelessStory(s) ? `<div class="cart">${homelessArt(s)}</div>` : isDentalStory(s) ? `<div class="cart">${dentalArt(s)}</div>` : isPostOfficeStory(s) ? `<div class="cart">${postOfficeArt(s)}</div>` : isSecurityStory(s) ? `<div class="cart">${securityArt(s)}</div>` : isSouthendFireworksStory(s) ? `<div class="cart">${southendFireworksArt(s)}</div>` : isFrintonStory(s) ? `<div class="cart">${frintonArt(s)}</div>` : isFogRoadStory(s) ? `<div class="cart">${roadArt(s)}</div>` : isFogStory(s) ? `<div class="cart">${fogArt(s)}</div>` : !sportKindOf(s) && !isWeatherArtStory(s) && roadOf(s) ? `<div class="cart">${roadArt(s)}</div>` : !isWeatherArtStory(s) && isHarlowCollegeStory(s) ? `<div class="cart">${harlowCollegeArt(s)}</div>` : !isWeatherArtStory(s) && isColchesterCastleStory(s) ? `<div class="cart">${colchesterCastleArt(s)}</div>` : !isWeatherArtStory(s) && isCountyHallStory(s) ? `<div class="cart">${countyHallArt(s)}</div>` : !isWeatherArtStory(s) && isHarlowCouncilStory(s) ? `<div class="cart">${harlowCouncilArt(s)}</div>` : !isWeatherArtStory(s) && isHospitalStory(s) ? `<div class="cart">${hospitalArt(s)}</div>` : !isWeatherArtStory(s) && isPoliceStory(s) ? `<div class="cart">${policeArt(s)}</div>` : !isWeatherArtStory(s) && isFireStory(s) ? `<div class="cart">${fireArt(s)}</div>` : isAmbulanceStory(s) ? `<div class="cart">${ambulanceArt(s)}</div>` : isTiptreeStory(s) ? `<div class="cart">${tiptreeArt(s)}</div>` : isStateFayreStory(s) ? `<div class="cart">${stateFayreArt(s)}</div>` : !isWeatherArtStory(s) && isHistoryBookStory(s) ? `<div class="cart">${historyBookArt(s)}</div>` : !sportKindOf(s) && !isWeatherArtStory(s) && stockOf(s) ? `<div class="cart">${stockArt(s,{credit:false})}</div>` : !isWeatherArtStory(s) && isBreakingArtStory(s) ? `<div class="cart">${breakingArt(s)}</div>` : (art || s.kind === "community") && SPORT_PHOTO[sportKindOf(s)] && !clubColoursCard(s) ? `<div class="cart">${sportArt(s)}</div>` : art && clubOf(s) ? `<div class="cart">${clubArt(s,{aspect:2})}</div>` : !sportKindOf(s) && !clubOf(s) && !isWeatherArtStory(s) && townKeyOf(s) ? `<div class="cart">${townArt(s,{credit:false})}</div>` : !sportKindOf(s) && ["police","crime","appeal"].includes(iconKey(s)) ? `<div class="cart">${storyMap(s,{aspect:wide ? 1/2.4 : 1/2, zoom:wide ? 820 : 760})}</div>` : ""}
     <div class="body">
       <div class="kick"><span class="tg${s.breaking?" hot":""}">${s.breaking?"Breaking":esc(s.tag||"News")}</span></div>
-      <div class="meta"><span class="place">${esc(s.place||"Essex")}</span><span>·</span><span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span></div>
+      <div class="meta"><span class="place">${esc(s.place||"Essex")}</span><span>·</span>${pubAgo(s)}</div>
       ${s.org && s.kind ? `<div class="org-line k-${esc(s.kind)}"><i></i>${esc(s.org)}</div>` : ""}
       <h3>${esc(s.headline)}</h3>
       <p>${esc(s.summary)}</p>
@@ -5182,7 +5192,7 @@ function renderDesk(){
   const shown = DESK_ALL ? list : list.slice(0, 10);
   $("#deskFeed").innerHTML = list.length ? shown.map(s => `<a class="drow" href="${storyHref(s)}">
       <span class="org k-${esc(s.kind)}"><i></i>${esc(s.org)}</span>
-      <div><h4 aria-level="3">${esc(s.headline)}</h4><p>${esc(s.summary)}</p><div class="dm"><b>${esc(s.place||"Essex")}</b><span>·</span><span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span><span>·</span><span>${esc(s.tag||KIND_LABEL[s.kind]||"Public Services")}</span><span>·</span><span>${esc(hostOf(s.url))}</span></div></div>
+      <div><h4 aria-level="3">${esc(s.headline)}</h4><p>${esc(s.summary)}</p><div class="dm"><b>${esc(s.place||"Essex")}</b><span>·</span>${pubAgo(s)}<span>·</span><span>${esc(s.tag||KIND_LABEL[s.kind]||"Public Services")}</span><span>·</span><span>${esc(hostOf(s.url))}</span></div></div>
 </a>`).join("")
       + (list.length > shown.length ? `<button class="desk-more" data-deskall>Show all ${list.length} public service updates</button>` : "")
     : `<div class="empty">No official updates tagged for this area right now. Try All Essex.</div>`;
@@ -5465,7 +5475,7 @@ function renderStory(id){
     <div class="story-rule" style="--c:${iconColour(s)}"><span class="${s.breaking?"hot":""}">${s.breaking?"Breaking":esc(s.tag||"News")}</span><span>${esc(s.place||"Essex")}</span></div>
     ${s.org && s.kind ? `<div class="official-flag k-${esc(s.kind)}" style="margin-top:0"><i></i>${OFFICIAL_KINDS.has(s.kind) ? "Public Services" : s.kind === "feature" ? "Feature" : "Community"} · ${esc(s.org)}</div>` : ""}
     ${ownBanner(s)}<h1>${esc(s.headline)}</h1>
-    <div class="smeta"><b>${esc(s.place||"Essex")}</b><span>·</span>${(() => { /* owner, 21 Nov 2026: an updated story says clearly "Updated 2 hours ago", then when it was first published */ const upd = s.time && shownT(s) !== s.time && (+new Date(shownT(s)) - +new Date(s.time)) > 300000; return upd ? `<span style="font-weight:700;color:#c8102e">Updated <span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span></span>` : `<span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span>`; })()}${s.time?`<span>·</span><span>${(s.time && shownT(s) !== s.time && (+new Date(shownT(s)) - +new Date(s.time)) > 300000) ? "First published " : ""}${fmt(new Date(s.time),{weekday:"long",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}</span>`:""}${/* owner, 19 Dec 2026: no source credit line at the top of stories */ true ? "" : `<span>·</span><span>${(s.original === "report" || s.original === "data") ? ((s.original === "data" || s.credit === "analysis") ? "Analysis by The Seax · Data: " : "Reporting by The Seax · Source: ") + esc(String(s.source||"").replace(/^The Seax,? from (the )?/, "").replace(/^./, c => c.toUpperCase()) || s.source) : s.researched === true ? "First reported by " + esc(s.source) + " · Additional reporting by The Seax" : "Reported by " + esc(s.source)}</span>`}<span>·</span><span>${Math.max(1, Math.round(((s.summary||"") + " " + (s.body||[]).join(" ") + " " + (s.points||[]).join(" ")).split(/\s+/).length / 200))} min read</span></div>
+    <div class="smeta"><b>${esc(s.place||"Essex")}</b><span>·</span>${pubLine(s)}${/* owner, 19 Dec 2026: no source credit line at the top of stories */ true ? "" : `<span>·</span><span>${(s.original === "report" || s.original === "data") ? ((s.original === "data" || s.credit === "analysis") ? "Analysis by The Seax · Data: " : "Reporting by The Seax · Source: ") + esc(String(s.source||"").replace(/^The Seax,? from (the )?/, "").replace(/^./, c => c.toUpperCase()) || s.source) : s.researched === true ? "First reported by " + esc(s.source) + " · Additional reporting by The Seax" : "Reported by " + esc(s.source)}</span>`}<span>·</span><span>${Math.max(1, Math.round(((s.summary||"") + " " + (s.body||[]).join(" ") + " " + (s.points||[]).join(" ")).split(/\s+/).length / 200))} min read</span></div>
     <div class="sharebar"><button data-sharestory="${esc(s.id)}" class="native-share">Share</button><a class="wa" href="https://wa.me/?text=${encodeURIComponent(s.headline + " https://theseax.com/story/" + s.id + "/")}" target="_blank" rel="noopener">WhatsApp</a><button data-copylink="${esc(s.id)}">Copy link</button><a href="${safeUrl(s.url)}" target="_blank" rel="noopener">Original report ↗</a></div>
     ${videoId(s) ? `<figure class="sart" style="--c:${iconColour(s)}"><div class="sart-img svid" data-vid="${videoId(s)}" role="button" tabindex="0" aria-label="Play video: ${esc(s.videoTitle||s.headline)}" style="position:relative;cursor:pointer">${storyArt(s,{aspect:1/1.85, zoom:760, credit:false})}<span aria-hidden="true" style="position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;background:rgba(204,0,0,.92);border-radius:14px;box-shadow:0 2px 12px rgba(0,0,0,.4);z-index:2"><span style="position:absolute;left:30px;top:15px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff"></span></span></div><figcaption><b>Video</b>: ${esc(s.videoTitle||"Watch the video")}${s.videoBy ? ". " + esc(s.videoBy) : ""}. <a href="https://www.youtube.com/watch?v=${videoId(s)}" target="_blank" rel="noopener">Watch on YouTube ↗</a></figcaption></figure>` : `<figure class="sart" style="--c:${iconColour(s)}"><div class="sart-img">${storyArt(s,{aspect:1/1.85, zoom:760, credit:false})}</div>${(portraitOf(s) && portraitOf(s).plainCaption) ? `<figcaption>${esc(portraitOf(s).plainCaption)}</figcaption>` : artCaption(s) ? `<figcaption>${(portraitOf(s) && portraitOf(s).caption) ? esc(portraitOf(s).caption) + ". " : ""}${artKick(s) ? `<b>${esc(artKick(s))}</b>${esc(artCaption(s))}` : `<small style="font-size:.8em;font-weight:400;opacity:.8">${esc(artCaption(s))}</small>`}</figcaption>` : ""}</figure>`}
     ${s.summary && !s.leadBare ? `<p class="standfirst" style="font-weight:700">${esc(s.summary)}</p>` : ""}<!-- bold summarising opening paragraph on every story (owner, 23 Nov 2026) -->
@@ -5538,7 +5548,7 @@ function renderCouncilWatch(){
   const card = s => `<a class="cw-card" href="${storyHref(s)}">
       <span class="cw-top"><span>${esc(s.councilName || s.org || "Essex council")}</span>${s.stage && CW_STAGE[s.stage] ? `<span class="cw-st ${esc(s.stage)}">${CW_STAGE[s.stage]}</span>` : ""}</span>
       <h3>${esc(s.headline)}</h3><p>${esc(s.summary)}</p>
-      <span class="cw-src">${esc(s.meeting || "")}${s.meeting ? " · " : ""}<span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span></span></a>`;
+      <span class="cw-src">${esc(s.meeting || "")}${s.meeting ? " · " : ""}${pubAgo(s)}</span></a>`;
   $("#cwCards").innerHTML = list.length ? list.slice(0, 4).map(card).join("")
     : `<div class="empty" style="grid-column:1/-1">${all.length ? "No Council Watch stories for this area yet. Try All Essex." : "The first Council Watch stories are on their way. Meanwhile, see what is coming up at your council."}</div>`;
   const rest = list.slice(4, 12);
@@ -5917,7 +5927,7 @@ function tickSecond(){
 let lastMinute = -1, lastDay = "";
 function tickMinute(){
   const n = new Date();
-  document.querySelectorAll("[data-ago]").forEach(el => el.textContent = ago(el.dataset.ago));
+  document.querySelectorAll("[data-ago]").forEach(el => el.textContent = el.dataset.low ? agoLow(el.dataset.ago) : ago(el.dataset.ago));
   document.querySelectorAll("[data-cd]").forEach(el => { const c = countdown(el.dataset.cd, el.dataset.allday==="1"); el.textContent = c; el.style.display = c ? "" : "none"; });
   updateLiveLine();
   const k = dayKey(n);
@@ -6178,7 +6188,7 @@ function buildHero(){
       ${s.leadBare ? "" : `<p class="lp-stand">${esc(s.summary)}</p>`}
       ${pts.length ? `<ul class="lp-pts">${pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>` : ""}
       ${leadChecker(s)}
-      <div class="lp-meta">${lastUpd(s) && new Date(lastUpd(s)) > new Date(s.time||0) ? `<span class="lp-upd">Updated ${esc(hhmm(lastUpd(s)))}</span>` : `<span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span>`}<a class="lp-read" href="${storyHref(s)}">Read the story</a></div>
+      <div class="lp-meta">${realUpd(s) ? `<span class="lp-upd">${pubAgo(s)}</span>` : pubAgo(s)}<a class="lp-read" href="${storyHref(s)}">Read the story</a></div>
     </div>
     <a class="lp-map" href="${storyHref(s)}" style="--c:${pillar(s)}" aria-label="${artKick(s) === "Club" ? "Club colours" : artKick(s) === "Sport" ? "Illustration" : artKick(s) === "Photo" ? "Photo" : artKick(s) === "Breaking" ? "Breaking news picture" : artCaption(s) ? "Map" : "Picture"}: ${esc(artCaption(s) || s.headline || "")}">${flashBadge(s)}${anim || storyArt(s,{zoom:430,aspect:1.05})}${frontCap(s) ? `<span class="mcap"${artKick(s) ? "" : ' style="font-size:10.5px;font-weight:400;padding:3px 7px;opacity:.85"'}>${artKick(s) ? `<b>${artKick(s)}</b> ` : ""}${esc(frontCap(s))}</span>` : ""}${clipOf(s) ? '<span class="lp-play"><i></i><b>Watch the video</b></span>' : ""}</a>`;
   lpBox.classList.toggle("bare", !!s.leadBare);
@@ -6197,7 +6207,7 @@ function buildHero(){
       <div class="sec-map" style="position:relative">${flashBadge(x)}${storyArt(x,{zoom:340,aspect:.5,label:false,credit:false})}</div>
       <div class="sec-body">${ownBanner(x, "sm")}${flashOn(x) ? '<span class="flash flash-in"><i></i>Breaking</span>' : ""}<span class="kick2">${x.exclusive ? '<i class="hotdot"></i><b class="exk">Exclusive</b>' : esc(x.tag||"News")}<em>${esc(x.place||"Essex")}</em></span>
       <h3>${esc(x.headline)}</h3><p>${esc(x.summary)}</p>
-      <div class="m"><span data-ago="${esc(shownT(x))}">${ago(shownT(x))}</span></div></div></a>`).join("");
+      <div class="m">${pubAgo(x)}</div></div></a>`).join("");
   renderPkg(lead && lead.id);
   renderToday();
 }
@@ -6442,7 +6452,7 @@ function renderNews(){
   $("#moreNews").innerHTML = rest.length ? `<h4 class="mn-h" aria-level="3">More Essex news</h4><ol class="mn" id="mnList" data-total="${rest.length}">${(window.SEAX_MN_ALL ? rest : rest.slice(0, window.innerWidth < 860 ? 8 : 14)).map(s => compactRow(s)).join("")}</ol><div class="show-all" id="mnMore"></div>` : "";
 }
 function compactRow(s, label){
-  return `<li style="--c:${pillar(s)}"><a href="${storyHref(s)}"><span class="mk">${esc(label || s.tag || "News")}</span><b>${esc(s.headline)}</b><span class="mm">${esc(s.place||"Essex")} · <span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span></span></a></li>`;
+  return `<li style="--c:${pillar(s)}"><a href="${storyHref(s)}"><span class="mk">${esc(label || s.tag || "News")}</span><b>${esc(s.headline)}</b><span class="mm">${esc(s.place||"Essex")} · ${pubAgo(s)}</span></a></li>`;
 }
 
 /* ---------- Around Essex ---------- */
@@ -6454,7 +6464,7 @@ function renderAround(){
     const items = pool.filter(s => (s.areas||[]).includes(k)).sort(byTime).filter(s => { if(seen.has(s.headline)) return false; seen.add(s.headline); return true; });
     const top = items.slice(0, 4);
     return `<div class="ar${AREA===k?" on":""}"><div class="ar-h"><h4 aria-level="3">${esc(name)}</h4><button data-area="${k}" class="ar-go">${items.length} stories</button></div>
-      ${top.length ? `<ul>${top.map(s => `<li style="--c:${pillar(s)}"><a href="${storyHref(s)}">${esc(s.headline)}</a><span>${esc(s.place||"")} · <span data-ago="${esc(shownT(s))}">${ago(shownT(s))}</span></span></li>`).join("")}</ul>` : `<p class="ar-none">No stories tagged here yet.</p>`}</div>`;
+      ${top.length ? `<ul>${top.map(s => `<li style="--c:${pillar(s)}"><a href="${storyHref(s)}">${esc(s.headline)}</a><span>${esc(s.place||"")} · ${pubAgo(s)}</span></li>`).join("")}</ul>` : `<p class="ar-none">No stories tagged here yet.</p>`}</div>`;
   }).join("");
 }
 

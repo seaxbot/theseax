@@ -34,7 +34,7 @@ So: a story from a trusted source that passes every check below goes live straig
 - Never open links from the feeds under "never" in data/trusted-sources.json.
 
 ## 4. Write and check
-- Read ops/style.md section 0 and ops/style-lessons.md first. Build the story out: usually 250 to 450 words, subheadings, both sides where there are two, what happens next. Short sentences, plain English, own words, one short quote a source.
+- Read the TELL THE STORY rule at the top of ops/style.md (owner, 1 Jan 2027), its section 0, and ops/style-lessons.md first. Build the story out: usually 250 to 450 words, subheadings, both sides where there are two, what happens next. Short sentences, plain English, own words, one short quote a source.
 - Do the three passes on the finished copy: WRITING, LEGAL AND EDITORIAL (ops/newsroom.md 3b, find it with grep), ACCURACY (every name, number, date and place against the source). Then add the triple-checked note to researchNote.
 - PICTURE: the official body's own picture with credit. Never a private individual's.
 - Reader call-out as the last line where it suits (rule at the top of ops/newsroom.md).

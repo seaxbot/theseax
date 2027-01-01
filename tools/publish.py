@@ -611,6 +611,24 @@ def main():
             if isinstance(out.get("front"), list):
                 out["front"] = [i for i in out["front"] if i not in tkn]
         refresh_weather(out)
+        # owner, 1 Jan 2027 01:02: a story keeps its first "Published" time. A desk that re-times a live story with new words
+        # gets "updated" instead (the missing Basildon woman story lost its 15:30 time this way).
+        try:
+            with open(os.path.join(ROOT, "edition.json"), encoding="utf-8") as f:
+                _w = json.load(f)
+            _old = {x.get("id"): x for s in ("stories", "official", "courts", "community", "councilwatch") for x in _w.get(s) or [] if isinstance(x, dict)}
+            for s in ("stories", "official", "courts", "community", "councilwatch"):
+                for x in out.get(s) or []:
+                    o = _old.get(x.get("id")) if isinstance(x, dict) else None
+                    a, b = (parse_t(o.get("time")), parse_t(x.get("time"))) if o else (None, None)
+                    if a and b and b > a + timedelta(minutes=5) and a <= datetime.now(timezone.utc):
+                        new_words = (o.get("body"), o.get("summary")) != (x.get("body"), x.get("summary"))
+                        if new_words and not (parse_t(x.get("updated")) and parse_t(x.get("updated")) >= b):
+                            x["updated"] = x["time"]
+                        x["time"] = o["time"]
+                        print("PUBLISHED TIME KEPT:", x["id"])
+        except (OSError, ValueError):
+            pass
         refresh_front(out)
         # owner, 1 Jan 2027 00:37: the masthead says "Last Updated xx:xx", so any real change, from any desk, must move the time
         # (edition publishes used to keep the old one). Weather-only changes do not count.

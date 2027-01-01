@@ -130,6 +130,10 @@ JARGON = re.compile(r"\b(?:utilis(?:e|ed|es|ing)|commenc(?:e|ed|es|ing)|in order
                     r"aforementioned|going forward|in excess of|a number of|on a daily basis|at this moment in time|"
                     r"ascertain|expedite|leverag(?:e|ed|es|ing)|stakeholders?|deliverables?|ongoing basis)\b", re.I)
 MIN_WORDS = 150
+# owner, 1 Jan 2027: stories must read like a reporter's, not a machine's (ops/style.md, TELL THE STORY)
+MACHINE = re.compile(r"\b(?:testament to|underscor(?:e|es|ed|ing)|serves? as a (?:stark |timely )?reminder|plays? an? (?:vital|crucial|pivotal) role|"
+                     r"marks? a significant (?:step|milestone|moment)|highlights? the (?:importance|need)|remains to be seen|rich tapestry|"
+                     r"nestled|delv(?:e|es|ing) into|sheds? light on|a beacon of)\b", re.I)
 
 def _sentences(p):
     p = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", p)  # markdown links count as their words
@@ -164,6 +168,9 @@ def style_problems(it, body=None):
     jar = sorted({m.group(0).lower() for m in JARGON.finditer(unquoted)})
     if jar:
         probs.append("officialese: " + ", ".join(f'"{j}"' for j in jar[:6]) + " (use everyday words, ops/style.md 0)")
+    mach = sorted({m.group(0).lower() for m in MACHINE.finditer(unquoted)})
+    if mach:
+        probs.append("machine-sounding: " + ", ".join(f'"{j}"' for j in mach[:6]) + " (say it as a reporter would, top of ops/style.md)")
     sid = str(it.get("id") or "")
     words_n = sum(len(p.split()) for p in body)
     exempt = (it.get("linkOnly") or it.get("summaryOnly") or sid.startswith(("o-", "c-", "ct-", "s-", "sp-"))
