@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports"
+  ],
+  "match": "(?!x)x",
+  "name": "St Osyth Priory from the air",
+  "label": "Picture",
+  "wide": "/img/people/st-osyth-priory-aerial-wide.jpg",
+  "og": "/img/people/st-osyth-priory-aerial-og.jpg",
+  "creator": "St Osyth Priory",
+  "provider": "St Osyth Priory",
+  "plainCaption": "St Osyth Priory from the air. Picture: St Osyth Priory",
+  "license": "",
+  "licenseUrl": "",
+  "source": "St Osyth Priory wedding brochure 2026, page 2, supplied by the owner",
+  "addedBy": "owner, 1 Jan 2027 15:48 (\"Use this pic as the main pic headline\")"
+ },
+ {
+  "ids": [
    "rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january"
   ],
   "match": "(?!x)x",
@@ -8895,8 +8912,7 @@
  },
  {
   "ids": [
-   "clacton-mp-nigel-farage-state-funded-armed-security-threats",
-   "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports"
+   "clacton-mp-nigel-farage-state-funded-armed-security-threats"
   ],
   "match": "(?!x)x",
   "name": "Nigel Farage",
