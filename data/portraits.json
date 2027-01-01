@@ -1,6 +1,23 @@
 [
  {
   "ids": [
+   "rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january"
+  ],
+  "match": "(?!x)x",
+  "name": "A Rochford Norse crew member emptying a green garden waste bin",
+  "label": "Picture",
+  "plainCaption": "A Rochford Norse crew member empties a garden waste bin. Picture: Rochford District Council",
+  "wide": "/img/people/rochford-garden-waste-norse-wide.jpg",
+  "og": "/img/people/rochford-garden-waste-norse-og.jpg",
+  "creator": "Rochford District Council",
+  "provider": "Rochford District Council",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://www.facebook.com/RochfordDistrictCouncil",
+  "addedBy": "fast desk 1 Jan 2027 (reused: same council's bin crews)"
+ },
+ {
+  "ids": [
    "s-preview-colchester-rotherham-2027-01-01"
   ],
   "match": "(?!x)x",
