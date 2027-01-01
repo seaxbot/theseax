@@ -12552,9 +12552,9 @@
    "s": "s-preview-colchester-rotherham-2027-01-01",
    "t": 1798810890000,
    "h": "Colchester United v Rotherham called off because of waterlogged pitch",
-   "result": "pending",
+   "result": "unconfirmed",
    "batch": "0101-1341-cufc-a",
-   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording"
+   "note": "Groups desk 13:38 run Fri 1 Jan; OWNER PUSH 13:35 (Colchester United match off); owner's wording | 1 Jan 19:05 check: not in pending, published or declined lists; treated as removed (match-off post, approval never came before kick-off)."
   },
   {
    "g": "stanway-community-group-roup",
@@ -13716,6 +13716,15 @@
    "result": "live",
    "batch": "0101-1817-charges-x",
    "note": "18:02 run"
+  },
+  {
+   "g": "colchester-community-group-uk-11k-4215",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798830438973,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "pending",
+   "batch": "0101-1907-health-colch",
+   "note": "19:02 run, single, Colchester figure (smoking 7.8%, down from 12.3%), submitted for admin approval"
   }
  ],
  "joins": [
