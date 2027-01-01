@@ -1,6 +1,38 @@
 [
  {
   "ids": [
+   "harlow-firefighters-garage-fire-neighbour-garden-hose-stray-firework-new-year-2027"
+  ],
+  "match": "(?!x)x",
+  "name": "A Harlow firefighter tackles the garage fire",
+  "label": "Picture",
+  "plainCaption": "A Harlow firefighter puts out the last of the garage fire. Picture: Essex County Fire and Rescue Service",
+  "wide": "/img/people/harlow-firefighters-garage-fire-neighbour-garden-hose-stray-firework-new-year-2027-wide.jpg",
+  "og": "/img/people/harlow-firefighters-garage-fire-neighbour-garden-hose-stray-firework-new-year-2027-og.jpg",
+  "creator": "Essex County Fire and Rescue Service",
+  "provider": "Essex County Fire and Rescue Service",
+  "license": "",
+  "licenseUrl": "",
+  "source": "Facebook, Harlow Fire Station, 1 Jan 2027",
+  "addedBy": "owner 1 Jan 2027 10:49"
+ },
+ {
+  "ids": [
+   "southend-priory-park-bandstand-new-years-day-concert-postponed-9-january-2027"
+  ],
+  "match": "Priory Park [Bb]andstand",
+  "name": "The bandstand in Priory Park, Southend",
+  "wide": "/img/people/southend-priory-park-bandstand-new-years-day-concert-postponed-9-january-2027-wide.jpg",
+  "og": "/img/people/southend-priory-park-bandstand-new-years-day-concert-postponed-9-january-2027-og.jpg",
+  "creator": "Roger W Haworth",
+  "provider": "Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Priory_Park_bandstand_-_geograph.org.uk_-_1929837.jpg",
+  "addedBy": "owner story 1 Jan 2027"
+ },
+ {
+  "ids": [
    "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027"
   ],
   "name": "Map: share of adults who smoke in each Essex council area, 2023 to 2025",
