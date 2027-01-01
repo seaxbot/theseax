@@ -1,6 +1,6 @@
 # Stanford-le-Hope Havens Hospices shop to close in February
 
-**Havens Hospices is closing its King Street charity shop in Stanford-le-Hope, less than a year after it reopened following a crash.**
+**Havens Hospices is shutting its King Street charity shop in Stanford-le-Hope. It reopened only last February after a crash.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Stanford-le-Hope, Thurrock, Essex, England. Published: Friday 1 January 2027, 13:30 (UK time). Section: News. Topic: Community.
 
