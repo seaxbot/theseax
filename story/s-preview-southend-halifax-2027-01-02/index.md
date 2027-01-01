@@ -1,6 +1,6 @@
-# Southend United go to FC Halifax Town aiming to stay second
+# Southend United chase third win in a row at FC Halifax Town
 
-**Kieron Dyer's side are unbeaten in ten games against Halifax, who have one of the meanest defences in the National League.**
+**A win could eat into leaders Boreham Wood's big advantage. Halifax have not beaten Southend in their last ten meetings.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Southend-on-Sea, Essex, England. Published: Friday 1 January 2027, 18:20 (UK time). Section: Sport. Topic: Football.
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Sou
 
 ## The story
 
-Southend United start 2027 away to FC Halifax Town at the Shay on Saturday 2 January, as they try to hold on to second place in the National League. Southend have 48 points from 25 games, 11 behind leaders Boreham Wood and four clear of third-placed Carlisle United. Halifax are tenth on 38 points.
+Southend United start 2027 looking for a third win in a row when they visit FC Halifax Town at the Shay on Saturday 2 January. They will stay second in the National League whatever the result, so the target is the team above them. Southend have 48 points from 25 games, 11 behind Boreham Wood, who have a game in hand. Third-placed Carlisle United are four points back, and Halifax are tenth on 38.
 
 Southend won both their Christmas games, beating Hornchurch 2-1 at Roots Hall and winning 3-0 at Sutton United, where Sahid Kamara scored twice. Halifax lost 2-1 at home to Scunthorpe United in their last game of 2026. They were unbeaten in their other four December games, and have let in only 29 league goals. Southend are unbeaten in ten games against them, and won 6-2 at the Shay last season.
 
