@@ -1,6 +1,6 @@
 # Essex law graduate Maddy bids for £120,000 prize on The Traitors
 
-**The 24-year-old thinks the other players will underestimate her. The BBC One hit is back and continues on Saturday night.**
+**The 24-year-old says people underestimate her when they first meet. The BBC One hit is back and continues on Saturday night.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Essex, Essex, England. Published: Friday 1 January 2027, 21:00 (UK time). Section: News. Topic: TV.
 
@@ -11,17 +11,17 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## The story
 
-Maddy knows what strangers see first: the hair extensions, the fake tan, "your typical blonde Essex girl".
+"I look like your typical blonde Essex girl," says Maddy, who describes herself as having hair extensions and wearing fake tan.
 
-What they may not guess is that she has a law degree. The assistant buyer is hoping that mistake will help her win The Traitors, which returned to BBC One on New Year's Day.
+She believes people make assumptions because of that, and overlook how bright she is. Maddy has a law degree, and the assistant buyer hopes being underestimated will help her win The Traitors, which returned to BBC One on New Year's Day.
 
 She is the only one of the 23 players listed as coming from Essex, and the youngest. They have gathered at a castle in the Scottish Highlands, where Claudia Winkleman is once again in charge and up to £120,000 is at stake.
 
-Her plan is to act the ditzy blonde while keeping a close eye on everyone else. She had hoped to be a Traitor, because they can cause the most trouble. She did not get her wish: Maddy starts the game as a Faithful.
+Maddy says she will play up to the stereotype, acting naive while keeping a close eye on everyone else. She had hoped to be a Traitor, because she thinks they can cause the most trouble. She did not get her wish: Maddy starts the game as a Faithful.
 
 That could yet change, as Traitors have been able to recruit new members in past series. If the call comes, she thinks she would be hard to catch. "I genuinely don't have a tell, and it's amazing," she said before the series began.
 
-She does admit to one weak spot. Maddy gets defensive, and says anyone who wrongly accuses her can expect some personal, and perhaps unfair, accusations in return.
+By her own account, she can be defensive. Maddy says anyone who wrongly accuses her can expect some personal, and perhaps unfair, accusations in return.
 
 If she wins, the money would go towards a house and a trip to see her brother in Australia.
 
