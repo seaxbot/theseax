@@ -1,0 +1,56 @@
+[
+ {
+  "url": "https://fingertips.phe.org.uk/",
+  "status": 200,
+  "final": "https://fingertips.phe.org.uk/",
+  "title": "Fingertips | Department of Health and Social Care"
+ },
+ {
+  "url": "https://fingertips.phe.org.uk/profile/tobacco-control",
+  "status": 200,
+  "final": "https://fingertips.phe.org.uk/profile/tobacco-control",
+  "title": "Smoking Profile | Fingertips | Department of Health and Social Care"
+ },
+ {
+  "url": "https://fingertips.phe.org.uk/profile/physical-activity",
+  "status": 200,
+  "final": "https://fingertips.phe.org.uk/profile/obesity-physical-activity-nutrition",
+  "title": "Obesity, physical activity and nutrition | Fingertips | Department of Health and Social Care"
+ },
+ {
+  "url": "https://fingertips.phe.org.uk/profile/local-alcohol-profiles",
+  "status": 200,
+  "final": "https://fingertips.phe.org.uk/profile/local-alcohol-profiles",
+  "title": "Alcohol Profile | Fingertips | Department of Health and Social Care"
+ },
+ {
+  "url": "https://www.essexwellbeingservice.co.uk/services/stop-smoking",
+  "status": 200,
+  "final": "https://www.essexwellbeingservice.co.uk/support/stop-smoking",
+  "title": "Stop Smoking - Essex Wellbeing ServiceEssex Wellbeing Service"
+ },
+ {
+  "url": "https://essex.gov.uk/adult-social-care-and-health/health-and-wellbeing-services/stop-smoking",
+  "status": 200,
+  "final": "https://www.essex.gov.uk/adult-social-care-and-health/disabilities-and-health-conditions/health-and-wellbeing-services/get-0",
+  "title": "Get help to stop smoking | Essex County Council"
+ },
+ {
+  "url": "https://www.thurrock.gov.uk/help-to-stop-smoking",
+  "status": 200,
+  "final": "https://www.thurrock.gov.uk/help-to-stop-smoking/stopping-smoking",
+  "title": "Stopping smoking | Help to stop smoking | Thurrock Council"
+ },
+ {
+  "url": "https://southend.everyonehealth.co.uk/services/stop-smoking-service/",
+  "status": 200,
+  "final": "https://southend.everyonehealth.co.uk/services/stop-smoking-service/",
+  "title": "Stop Smoking Service - Everyone Health Southend-on-Sea"
+ },
+ {
+  "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries",
+  "status": 200,
+  "final": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries",
+  "title": "Smoking habits in the UK and its constituent countries - Office for National Statistics"
+ }
+]

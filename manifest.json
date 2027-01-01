@@ -1,0 +1,347 @@
+{
+ "_at": "2027-01-01T10:30:30Z",
+ "files": [
+  {
+   "file": "raw/ft_area_types.json",
+   "url": "https://fingertips.phe.org.uk/api/area_types",
+   "bytes": 5642,
+   "sha256": "7a0a05d397735447fde8ff5999fba498c2b8e4cb4e5a4c9cb989943d1555c29d"
+  },
+  {
+   "file": "raw/ft_meta_92443.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=92443",
+   "bytes": 11477,
+   "sha256": "7e4bcb0b266f17f3d299d6ddaf0b1b9f11395e0659693e5ebf01e189621f06d2"
+  },
+  {
+   "file": "raw/ft_data_92443_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92443&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 11917631,
+   "sha256": "d6d0fafa653df566a6c0c49b5816efd7141c8e6e259a377d29c9c3232bf89089"
+  },
+  {
+   "file": "raw/ft_data_92443_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92443&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 12274556,
+   "sha256": "0a77c82c094da051c340f28f6489a40392685e63145d869a5c2aaf4381507478"
+  },
+  {
+   "file": "raw/ft_data_92443_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92443&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 6519150,
+   "sha256": "4b68fe5cd48e725b9f6503f28fd5bb59017b24f003bdfe3e84246712958d296e"
+  },
+  {
+   "file": "raw/ft_meta_92445.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=92445",
+   "bytes": 7129,
+   "sha256": "0eba0fc87bbfaef0e17d00e63f2114483913ef257a59bf5de841c2b3c137ca21"
+  },
+  {
+   "file": "raw/ft_data_92445_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92445&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 1677968,
+   "sha256": "297f86ea8d5996d6ce92557f502b0a05d5f5745de49a48a9ac929b462ed0d04a"
+  },
+  {
+   "file": "raw/ft_data_92445_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92445&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 1735626,
+   "sha256": "9c980b459550c32e6a4205911800eb964b74b06a69216fe44128e0ec35e38f61"
+  },
+  {
+   "file": "raw/ft_data_92445_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92445&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 940875,
+   "sha256": "052856f99cffbccd885cd276933e1a8ed772b9912bcd444982fd5710b0a9ba05"
+  },
+  {
+   "file": "raw/ft_meta_93748.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93748",
+   "bytes": 13317,
+   "sha256": "484c3a8d9631fc1385a4ad502bc5df7f209aba8839fae31fba5438fb60551b18"
+  },
+  {
+   "file": "raw/ft_data_93748_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93748&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 305565,
+   "sha256": "f3c4e2dacad0c4710a2e5b8c494bf387b3a42453738de7d9a42d41c1b1aa27b6"
+  },
+  {
+   "file": "raw/ft_meta_93014.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93014",
+   "bytes": 11175,
+   "sha256": "c037efcbb3ff925d955f2aef292995b9aea525ab8e5ab195fbdf6d2541e397a1"
+  },
+  {
+   "file": "raw/ft_data_93014_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93014&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 930956,
+   "sha256": "11fc86a003b85d4a442d76f4ada0c38ed6aa73e9f318ec403c48a66327744dee"
+  },
+  {
+   "file": "raw/ft_data_93014_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93014&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 954780,
+   "sha256": "1d798c821eaf5210ef2491dd79e5596faba9e0462a6669e5fce0dd5b5c534e39"
+  },
+  {
+   "file": "raw/ft_data_93014_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93014&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 599026,
+   "sha256": "5ffd306af406b6fd281bacc2bf8ee7a68f2ae63eee06e5089624fb3823d87961"
+  },
+  {
+   "file": "raw/ft_meta_93015.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93015",
+   "bytes": 11658,
+   "sha256": "8670bf9e47fd0999016d1701149437466b417251d74c03263b5d5d58abef0c5e"
+  },
+  {
+   "file": "raw/ft_data_93015_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93015&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 938506,
+   "sha256": "148e257f7af7df10ec5d281fc0570314fc5855a9051a5905d212916c7d86b044"
+  },
+  {
+   "file": "raw/ft_data_93015_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93015&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 962500,
+   "sha256": "bc69b204c375eb2b63c0134acd293784b282d90407b3ebc70c43ad9b700699db"
+  },
+  {
+   "file": "raw/ft_data_93015_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93015&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 603934,
+   "sha256": "e7b2ec7304de472b6723794822f88eb1572d250f611d9ce32b90aa6d80434728"
+  },
+  {
+   "file": "raw/ft_meta_93088.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93088",
+   "bytes": 30469,
+   "sha256": "552df220e0c51999430106fe7495f1cd14aff8653572eb64708facd375e4b2b0"
+  },
+  {
+   "file": "raw/ft_data_93088_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93088&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 1184357,
+   "sha256": "f7efc1763368332dbd93a428b8157db7ff73adc0ce12833c78ad57a8e19e6f76"
+  },
+  {
+   "file": "raw/ft_data_93088_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93088&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 1213324,
+   "sha256": "914ced4ddfa722a5c1821915fb6dec0ae77b6f83be3e5394befb181dc2de2d8c"
+  },
+  {
+   "file": "raw/ft_data_93088_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93088&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 759177,
+   "sha256": "99dea2ea518c414f4014d25ff806e1fbaf8b14241ed6664d7e3789cca7041d3a"
+  },
+  {
+   "file": "raw/ft_meta_93764.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93764",
+   "bytes": 21280,
+   "sha256": "c757531391fab9c855cee1e9d13435f9c6e2b8a3c6c16448bcc0a6d3f5314c6f"
+  },
+  {
+   "file": "raw/ft_data_93764_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93764&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 2693978,
+   "sha256": "709a2e7f16c365a574e9d0af05a15388a4fe9ba0d1d86c713ff4a77e9843fba1"
+  },
+  {
+   "file": "raw/ft_data_93764_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93764&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 2693799,
+   "sha256": "29267f02ba2aaa5d0d4f4704b677122e18a2845963ef46be24041e352c086b74"
+  },
+  {
+   "file": "raw/ft_data_93764_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93764&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 1591254,
+   "sha256": "b259fe068890fcd335cd455e79d85e472c6ef956633f20803d18df94f2d96885"
+  },
+  {
+   "file": "raw/ft_meta_93763.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93763",
+   "bytes": 14101,
+   "sha256": "5afc9a1da6556f7922b8b3d4c768d3b127ac30f4f63208686e858b0ee688713e"
+  },
+  {
+   "file": "raw/ft_data_93763_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93763&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 2737917,
+   "sha256": "c6d89d71abc2f571f85d52cc928fde442c38eff9e095d3ce9c416ae564e479e4"
+  },
+  {
+   "file": "raw/ft_data_93763_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93763&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 2796924,
+   "sha256": "f620e118b48e2f6085258f55d1573f1d1dc67493f2582de08f0cbc847f910ff6"
+  },
+  {
+   "file": "raw/ft_data_93763_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93763&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 1619801,
+   "sha256": "c2594cba7368240497e4afb8018294b21f6ee9b1c5f1ef0fbced629900d1d431"
+  },
+  {
+   "file": "raw/ft_meta_91380.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=91380",
+   "bytes": 11008,
+   "sha256": "3e43e789486b7b4981b3013aa15849f4cd5dc628a0db338839c4b7cfe95dc367"
+  },
+  {
+   "file": "raw/ft_data_91380_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=91380&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 6095645,
+   "sha256": "a375dc322424703daf22410b66352296d2709b24ea69450c1e0dde7c7bc04610"
+  },
+  {
+   "file": "raw/ft_data_91380_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=91380&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 6059169,
+   "sha256": "6421369b752eb1cad2a42dc551a362c4b6f1a6f8a6c3559d85bdd373dcfad76a"
+  },
+  {
+   "file": "raw/ft_data_91380_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=91380&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 3417341,
+   "sha256": "48d718158b1054d78032bf411c40546fff846c9b72af51bb42fa11ba59d9486c"
+  },
+  {
+   "file": "raw/ft_meta_90366.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=90366",
+   "bytes": 8527,
+   "sha256": "a0c24df965cadaef727c7d82489d22e518fc7f2d4e6135d770e03fd474709b56"
+  },
+  {
+   "file": "raw/ft_data_90366_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=90366&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 27458254,
+   "sha256": "c9065f7a491a114d51abb76211b2f6b47a7ec18c4c9e6a8d0adb0afd77435ed6"
+  },
+  {
+   "file": "raw/ft_data_90366_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=90366&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 14264382,
+   "sha256": "4663feb99d0a855e47123a66264457cad00b459231c24f3379503261bd694bb4"
+  },
+  {
+   "file": "raw/ft_meta_92901.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=92901",
+   "bytes": 9048,
+   "sha256": "3c823babd42000c9353208e6ef963ea899638bd9b6f1043ae8735c13c074f207"
+  },
+  {
+   "file": "raw/ft_data_92901_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92901&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 3556524,
+   "sha256": "363cc4180ddbaa30bb792a8c9098e76b81a9597855c2903409f90fc5943877ff"
+  },
+  {
+   "file": "raw/ft_data_92901_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92901&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 1842856,
+   "sha256": "7082752cb46d1917c9a02a144f92bf188d1a66360821bd9136c01739db31f044"
+  },
+  {
+   "file": "raw/ft_meta_93505.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93505",
+   "bytes": 6196,
+   "sha256": "3d7c6757c9e08e92143537311a4d3cf450e54fed03ee2a8b773a4a95a4f1309b"
+  },
+  {
+   "file": "raw/ft_data_93505_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93505&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 790070,
+   "sha256": "f0776bbfde7d639ba5d3ef7ebf70d6be3fc954ee4c720ffdd29d2d4fb3d9f07d"
+  },
+  {
+   "file": "raw/ft_meta_93506.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93506",
+   "bytes": 464,
+   "sha256": "975a7ba1192827f2b6f0639eecf615da9ac45dc7a0eea081bef5003cde421a34"
+  },
+  {
+   "file": "raw/ft_data_93506_default.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93506",
+   "bytes": 376,
+   "sha256": "f417d1f3e9482875aee1ec388a61560bf7a22a856a280c314ec482963c236b26"
+  },
+  {
+   "file": "raw/ft_meta_93085.csv",
+   "url": "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93085",
+   "bytes": 14775,
+   "sha256": "88289e189462a026614f3bb2b7e1bbc69dc08ed9b9fecc086f4fc1c2d0777ee5"
+  },
+  {
+   "file": "raw/ft_data_93085_at501.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93085&child_area_type_id=501&parent_area_type_id=15",
+   "bytes": 1231310,
+   "sha256": "13cd1e6e313712fac31663bf27b95555e9ba0dce265cd35c4b612c8c3691fcc9"
+  },
+  {
+   "file": "raw/ft_data_93085_at401.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93085&child_area_type_id=401&parent_area_type_id=15",
+   "bytes": 1290864,
+   "sha256": "c379ab0d40764a138c4cbce242472e0b48a2d8b5d5fda7958409c628d7fdcf37"
+  },
+  {
+   "file": "raw/ft_data_93085_at502.csv",
+   "url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93085&child_area_type_id=502&parent_area_type_id=15",
+   "bytes": 656602,
+   "sha256": "0116d75a0d5521c857d9bdaf78cee434c1b0f8a3f1b0a8d53643f2f5a7e10398"
+  },
+  {
+   "file": "pages/ons_smoking_dataset.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries"
+  },
+  {
+   "file": "raw/ons_smoking_dataset_smokinghabitstheukanditsconstituentcountries2020q1.xls",
+   "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2011to2019andquarter1jantomar2020/smokinghabitstheukanditsconstituentcountries2020q1.xls",
+   "bytes": 2237440,
+   "sha256": "dea276c1ef950c7eeadb59640c822cdd3156c6e8251b6d852c12a8ff83940c59"
+  },
+  {
+   "file": "raw/ons_smoking_dataset_adultsmokinghabitsintheukanditsconstituentcountries.xls",
+   "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2015/adultsmokinghabitsintheukanditsconstituentcountries.xls",
+   "bytes": 1294848,
+   "sha256": "161767abd3cad76241e5eb015b0e38e69ecdded138dda7d37e4bd8d7eb72e063"
+  },
+  {
+   "file": "raw/ons_smoking_dataset_2016apssmokingprevalence.xls",
+   "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2016/2016apssmokingprevalence.xls",
+   "bytes": 1033728,
+   "sha256": "b43e9c18b958e12df0199d7a36c198e2a3ca5e38434560def7fd651430078e5f"
+  },
+  {
+   "file": "pages/ons_smoking_bulletin.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/latest"
+  },
+  {
+   "file": "pages/ons_ecig_dataset.html",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain"
+  },
+  {
+   "file": "raw/ons_ecig_dataset_2014ecigarettetablesforpublicationtcm77433596.xls",
+   "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2014/2014ecigarettetablesforpublicationtcm77433596.xls",
+   "bytes": 28672,
+   "sha256": "a47977c391c8c20619334a6da0c6e93fba26fa4bc416bf8dd21e2a0460ae391a"
+  },
+  {
+   "file": "raw/ons_ecig_dataset_2015ecigarettetablesforpublicationtcm77433594.xls",
+   "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2015/2015ecigarettetablesforpublicationtcm77433594.xls",
+   "bytes": 48128,
+   "sha256": "04440642fcea8352c6eb468d4dfbe098eb25f293ae77afec28cceb3a8272bb5e"
+  },
+  {
+   "file": "raw/ons_ecig_dataset_ecigarettereferencetablegreatbritain.xls",
+   "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2015final/ecigarettereferencetablegreatbritain.xls",
+   "bytes": 211456,
+   "sha256": "47c1064da1453a9867628055040a9c91ee654f3f39d6588e70d48e179453cab2"
+  }
+ ]
+}

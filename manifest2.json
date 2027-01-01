@@ -1,0 +1,38 @@
+[
+ {
+  "file": "raw2/ons_smoking_2025.xlsx",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2025/smokinghabitsintheukanditsconstituentcountries202609221121.xlsx",
+  "bytes": 2868480,
+  "sha256": "bada384b88cb19aa79b8a0196e1c03f0002a5230f03d096477d161b005ef8fa1"
+ },
+ {
+  "file": "raw2/ons_smoking_2024.xlsx",
+  "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2024/smokinghabitsintheukanditsconstituentcountries2024v3.xlsx",
+  "bytes": 2136471,
+  "sha256": "0b39df2ac053dc0c9d83aee59b930f223b685d7b341e053dbb8fae3fe8688b8c"
+ },
+ {
+  "file": "raw2/ons_els_all_datasets.xlsx",
+  "url": "https://www.ons.gov.uk/explore-local-statistics/files/all-datasets.xlsx",
+  "bytes": 9202136,
+  "sha256": "5dac924aec3ea6840772ad34317aeb7f7bfe6d6e7eff33ed500aff29487ad4f8"
+ },
+ {
+  "file": "raw2/ons_els_obesity_all.csv",
+  "url": "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/adult-obesity-prevalence.csv?time=all",
+  "bytes": 223617,
+  "sha256": "3e4d888c52afc14cd5fb866db33e8d876ed54802a024a5aadf1165a4622b8664"
+ },
+ {
+  "file": "raw2/sport_england_2024_25_report.pdf",
+  "url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-04/Active%20Lives%20Adult%20Survey%20November%202024-25%20Report_.pdf?VersionId=eNbVPPXI6E4LS5ozt489Yr_FnGdH84zQ",
+  "bytes": 2594863,
+  "sha256": "12316adb61407d1470cc12a1f3891227ace09a466a04bdb49272fd7689415f16"
+ },
+ {
+  "file": "raw2/ons_smoking_bulletin_2025.html",
+  "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2025",
+  "bytes": 90648,
+  "sha256": "3ed54897c2dd629861d3d1d6988db82a1c795b15a4aeefd98952cfa79c6b962a"
+ }
+]

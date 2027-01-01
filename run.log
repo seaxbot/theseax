@@ -1,0 +1,77 @@
+saved ft_area_types.json 5642
+saved ft_meta_92443.csv 11477
+saved ft_data_92443_at501.csv 11917631
+saved ft_data_92443_at401.csv 12274556
+saved ft_data_92443_at502.csv 6519150
+saved ft_meta_92445.csv 7129
+saved ft_data_92445_at501.csv 1677968
+saved ft_data_92445_at401.csv 1735626
+saved ft_data_92445_at502.csv 940875
+saved ft_meta_93748.csv 13317
+saved ft_data_93748_at502.csv 305565
+saved ft_meta_93014.csv 11175
+saved ft_data_93014_at501.csv 930956
+saved ft_data_93014_at401.csv 954780
+saved ft_data_93014_at502.csv 599026
+saved ft_meta_93015.csv 11658
+saved ft_data_93015_at501.csv 938506
+saved ft_data_93015_at401.csv 962500
+saved ft_data_93015_at502.csv 603934
+saved ft_meta_93088.csv 30469
+saved ft_data_93088_at501.csv 1184357
+saved ft_data_93088_at401.csv 1213324
+saved ft_data_93088_at502.csv 759177
+saved ft_meta_93764.csv 21280
+saved ft_data_93764_at501.csv 2693978
+saved ft_data_93764_at401.csv 2693799
+saved ft_data_93764_at502.csv 1591254
+saved ft_meta_93763.csv 14101
+saved ft_data_93763_at501.csv 2737917
+saved ft_data_93763_at401.csv 2796924
+saved ft_data_93763_at502.csv 1619801
+saved ft_meta_91380.csv 11008
+saved ft_data_91380_at501.csv 6095645
+saved ft_data_91380_at401.csv 6059169
+saved ft_data_91380_at502.csv 3417341
+saved ft_meta_90366.csv 8527
+saved ft_data_90366_at501.csv 27458254
+saved ft_data_90366_at502.csv 14264382
+saved ft_meta_92901.csv 9048
+saved ft_data_92901_at501.csv 3556524
+saved ft_data_92901_at502.csv 1842856
+saved ft_meta_93505.csv 6196
+saved ft_data_93505_at502.csv 790070
+saved ft_meta_93506.csv 464
+saved ft_data_93506_default.csv 376
+saved ft_meta_93085.csv 14775
+saved ft_data_93085_at501.csv 1231310
+saved ft_data_93085_at401.csv 1290864
+saved ft_data_93085_at502.csv 656602
+ons_smoking_dataset links ['/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2011to2019andquarter1jantomar2020/smokinghabitstheukanditsconstituentcountries2020q1.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2015/adultsmokinghabitsintheukanditsconstituentcountries.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2016/2016apssmokingprevalence.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2017/2017apstables.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2018/smokinghabitstheukanditsconstituentcountries2018final.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2019/smokinghabitstheukanditsconstituentcountries2019final.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2021/smokinghabitsintheukanditsconstituentcountries1.xlsx', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2022/smokinghabitsintheukanditsconstituentcountries.xlsx', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2023/smokinghabitsintheukanditsconstituentcountries.xlsx', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries/2024/smokinghabitsintheukanditsconstituentcountries2024v3.xlsx']
+saved ons_smoking_dataset_smokinghabitstheukanditsconstituentcountries2020q1.xls 2237440
+saved ons_smoking_dataset_adultsmokinghabitsintheukanditsconstituentcountries.xls 1294848
+saved ons_smoking_dataset_2016apssmokingprevalence.xls 1033728
+retry 0 https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain HTTP Error 429: Too Many Requests
+retry 1 https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain HTTP Error 429: Too Many Requests
+ons_ecig_dataset links ['/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2014/2014ecigarettetablesforpublicationtcm77433596.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2015/2015ecigarettetablesforpublicationtcm77433594.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2015final/ecigarettereferencetablegreatbritain.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2016/2016ecigarettegreatbritainfinal.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2017/2017gbopnecig.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2018/ecigaretteuseingreatbritain2018final.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2019/ecigaretteuseingreatbritain2019final.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2020/ecigaretteuseingreatbritain2020.xls', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2021/ecigaretteuseingreatbritain.xlsx', '/file?uri=/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/ecigaretteuseingreatbritain/2022/ecigaretteuseingreatbritain.xlsx']
+saved ons_ecig_dataset_2014ecigarettetablesforpublicationtcm77433596.xls 28672
+saved ons_ecig_dataset_2015ecigarettetablesforpublicationtcm77433594.xls 48128
+saved ons_ecig_dataset_ecigarettereferencetablegreatbritain.xls 211456
+done 58
+saved ons_smoking_2025.xlsx 2868480
+retry 0 ons_smoking_2024.xlsx HTTP Error 429: Too Many Requests
+retry 1 ons_smoking_2024.xlsx HTTP Error 429: Too Many Requests
+saved ons_smoking_2024.xlsx 2136471
+saved ons_els_all_datasets.xlsx 9202136
+saved ons_els_obesity_all.csv 223617
+saved sport_england_2024_25_report.pdf 2594863
+saved ons_smoking_bulletin_2025.html 90648
+{'url': 'https://fingertips.phe.org.uk/', 'status': 200, 'final': 'https://fingertips.phe.org.uk/', 'title': 'Fingertips | Department of Health and Social Care'}
+{'url': 'https://fingertips.phe.org.uk/profile/tobacco-control', 'status': 200, 'final': 'https://fingertips.phe.org.uk/profile/tobacco-control', 'title': 'Smoking Profile | Fingertips | Department of Health and Social Care'}
+{'url': 'https://fingertips.phe.org.uk/profile/physical-activity', 'status': 200, 'final': 'https://fingertips.phe.org.uk/profile/obesity-physical-activity-nutrition', 'title': 'Obesity, physical activity and nutrition | Fingertips | Department of Health and Social Care'}
+{'url': 'https://fingertips.phe.org.uk/profile/local-alcohol-profiles', 'status': 200, 'final': 'https://fingertips.phe.org.uk/profile/local-alcohol-profiles', 'title': 'Alcohol Profile | Fingertips | Department of Health and Social Care'}
+{'url': 'https://www.essexwellbeingservice.co.uk/services/stop-smoking', 'status': 200, 'final': 'https://www.essexwellbeingservice.co.uk/support/stop-smoking', 'title': 'Stop Smoking - Essex Wellbeing ServiceEssex Wellbeing Service'}
+{'url': 'https://essex.gov.uk/adult-social-care-and-health/health-and-wellbeing-services/stop-smoking', 'status': 200, 'final': 'https://www.essex.gov.uk/adult-social-care-and-health/disabilities-and-health-conditions/health-and-wellbeing-services/get-0', 'title': 'Get help to stop smoking | Essex County Council'}
+{'url': 'https://www.thurrock.gov.uk/help-to-stop-smoking', 'status': 200, 'final': 'https://www.thurrock.gov.uk/help-to-stop-smoking/stopping-smoking', 'title': 'Stopping smoking | Help to stop smoking | Thurrock Council'}
+{'url': 'https://southend.everyonehealth.co.uk/services/stop-smoking-service/', 'status': 200, 'final': 'https://southend.everyonehealth.co.uk/services/stop-smoking-service/', 'title': 'Stop Smoking Service - Everyone Health Southend-on-Sea'}
+{'url': 'https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries', 'status': 200, 'final': 'https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/datasets/smokinghabitsintheukanditsconstituentcountries', 'title': 'Smoking habits in the UK and its constituent countries - Office for National Statistics'}
