@@ -5760,9 +5760,9 @@ function renderNewYear(){
   const el = document.getElementById("nybox"); if(!el) return;
   const now = Date.now(), x = NY, on = o => !o.until || now < +new Date(o.until);
   if(!(x && now >= +new Date(x.from) && now < +new Date(x.until))){ if(!el.hidden){ el.hidden = true; el.innerHTML = ""; } return; }
-  const cards = (x.cards||[]).filter(on), also = (x.also||[]).filter(on), cs = (NYS && NYS.councils) || [];
+  const cards = (x.cards||[]).filter(on).map(c => ({...c, lines: (c.lines||[]).filter(l => typeof l === "string" || on(l)).map(l => typeof l === "string" ? l : l.t)})).filter(c => c.lines.length), also = (x.also||[]).filter(on), cs = (NYS && NYS.councils) || [];
   const sp = ((NYF && NYF.items) || []).filter(f => f && f.id && now >= +new Date(f.from) && now < +new Date(f.until))[0];
-  const key = (sp ? sp.id : "") + "|" + cards.length + "|" + also.length + "|" + cs.length + "|" + new Date().getUTCDate();
+  const key = (sp ? sp.id : "") + "|" + cards.map(c => c.lines.length).join(",") + "|" + also.length + "|" + cs.length + "|" + new Date().getUTCDate();
   if(!el.hidden && el.dataset.k === key) return;
   const was = (el.querySelector("select") || {}).value || "";
   el.dataset.k = key; el.hidden = false;

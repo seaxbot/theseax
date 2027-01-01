@@ -47,14 +47,14 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
     if not d:
         return None, None
     today = NOW.date()
-    if not ((today.month == 12) or (today.month == 1 and today.day <= 10)):
+    if not ((today.month == 12) or (today.month == 1 and today.day <= 17)):
         return None, None
     url = f"{SITE}/christmas-services/"
     yr = d.get("year", "2026")
     checked = _d(d.get("checked")) or NOW
     chk = checked.strftime("%-d %B %Y")
-    title = f"Essex Christmas {yr}: bin collections, tips, pharmacies and trains"
-    desc = (f"Christmas and New Year {yr} in Essex, council by council: bin collection changes, office closures, "
+    title = "Essex New Year 2027: bin collections, tips, pharmacies and trains"
+    desc = ("New Year and January 2027 in Essex, council by council: changed bin days, council offices, "
             "recycling centre opening times, libraries, pharmacies, trains and buses, from official sources.")
     cs = d["councils"]
     md = [f"# {title}", "", f"Last checked: {chk}. Published by The Seax (theseax.com). Every entry links to the official source.", "", d["intro"], "", "## Key dates", ""] + [f"- {k}" for k in d["keyDates"]] + [""]
@@ -63,10 +63,10 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
     body.append('<div class="xsv-keys"><b>Key dates</b><ul>' + "".join(f"<li>{E(k)}</li>" for k in d["keyDates"]) + "</ul></div>")
     # owner, 17 Dec 07:41: ask readers to keep it as a handy link and share it with friends and family
     _u = SITE + "/christmas-services/"
-    _t = "Essex at Christmas: bin days, tips, pharmacies and trains for every council area"
+    _t = "Essex New Year bin days, tips, pharmacies and trains for every council area"
     import urllib.parse as _up
     body.append('<div class="xsv-share" style="margin:14px 0;padding:14px 16px;border:2px solid #7a0f1f;border-radius:10px;background:#fff7f2">'
-                '<b style="display:block;font-size:17px;margin-bottom:4px">Keep this page handy over Christmas</b>'
+                '<b style="display:block;font-size:17px;margin-bottom:4px">Keep this page handy in January</b>'
                 '<span>Bookmark it or save it to your phone\'s home screen, and share it with friends and family so nobody misses a changed bin day or a closed tip.</span>'
                 '<span style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">'
                 f'<a style="background:#1877f2;color:#fff;padding:7px 12px;border-radius:6px;text-decoration:none;font-weight:700" href="https://www.facebook.com/sharer/sharer.php?u={_up.quote(_u + "?ref=share-fb")}" target="_blank" rel="noopener">Share on Facebook</a>'
@@ -78,7 +78,7 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
                 + '<a href="#recycling-centres">Recycling centres</a><a href="#libraries">Libraries</a><a href="#trains">Trains</a><a href="#buses">Buses</a><a href="#health">Pharmacies and health</a></nav>')
     body.append('<h2 id="bins">Bin collections and council services by area</h2>')
     for c in cs:
-        s = [f'<section class="xsv-area" id="{E(c["id"])}"><h3>{E(c["name"])}: Christmas bin collections and council services</h3>',
+        s = [f'<section class="xsv-area" id="{E(c["id"])}"><h3>{E(c["name"])}: New Year bin collections and council services</h3>',
              f'<p class="xsv-places">{E(c["council"])} · {E(c["places"])}</p>']
         md += [f"## {c['name']} ({c['council']})", "", f"Covers: {c['places']}", ""]
         if c.get("binTable"):
@@ -97,7 +97,7 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
         s.append("</section>")
         body.append("".join(s))
         ans = " ".join(([("Usual day to collection day: " + "; ".join(f"{a} to {b}" for a, b in c["binTable"]) + ".")] if c.get("binTable") else []) + c.get("bins", []))
-        faq.append((f"When are bin collections in {c['name']} over Christmas {yr}?", ans))
+        faq.append((f"When are bin collections in {c['name']} after New Year 2027?", ans))
     r = d["recycling"]
     rows = sorted(r["centres"].items())
     body.append('<h2 id="recycling-centres">Recycling centres (tips)</h2><p>' + E(r["intro"]) + "</p>"
@@ -105,14 +105,14 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
                 + "".join(f"<tr><td>{E(n)}</td><td>{E(a)}</td><td>{E(cl or 'Open every day')}</td></tr>" for n, (a, cl) in rows)
                 + "</tbody></table>" + links_html(E, [r["link"]]))
     md += ["## Recycling centres (tips)", "", r["intro"], "", "| Centre | Address | Also closed every |", "|---|---|---|"] + [f"| {n} | {a} | {cl or 'Open every day'} |" for n, (a, cl) in rows] + ["", f"Source: [{r['link']['name']}]({r['link']['url']})", ""]
-    faq.append(("Are Essex recycling centres open on Boxing Day?", r["intro"]))
+    faq.append(("Are Essex recycling centres open on New Year's Day?", r["intro"]))
     for key, hid, h2 in (("libraries", "libraries", "Libraries"), ("trains", "trains", "Trains"), ("buses", "buses", "Buses"), ("health", "health", "Pharmacies, GPs and health")):
         sec = d[key]
         body.append(f'<h2 id="{hid}">{E(h2)}</h2>' + "".join(f"<p>{E(x)}</p>" for x in sec["items"]) + links_html(E, sec.get("links")))
         md += [f"## {h2}", ""] + [f"- {x}" for x in sec["items"]] + [""] + [f"Source: [{l['name']}]({l['url']})" for l in sec.get("links", [])] + [""]
-    faq.append(("Are trains running between Essex and London over Christmas 2026?", " ".join(d["trains"]["items"][:3])))
-    faq.append(("How do I find a pharmacy open on Christmas Day in Essex?", " ".join(d["health"]["items"][1:3])))
-    faq.append(("Are buses running in Essex on Boxing Day?", d["buses"]["items"][0]))
+    faq.append(("Are trains running between Essex and London at New Year 2027?", " ".join(d["trains"]["items"][:3])))
+    faq.append(("How do I find a pharmacy open on New Year's Day in Essex?", " ".join(d["health"]["items"][1:3])))
+    faq.append(("Are buses running in Essex on New Year's Day?", " ".join(d["buses"]["items"][:2])))
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": title, "description": desc, "url": url, "inLanguage": "en-GB",
          "datePublished": "2026-12-17T09:30:00Z", "dateModified": checked.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -130,11 +130,11 @@ def build(root, E, head, foot, newsletter_box, SITE, NOW):
     html = head(f"{title} · The Seax", desc, url, "/img/og/christmas-services.jpg", "article", extra, "Illustration: wheelie bins, a pharmacy, a train and a bus by a Christmas tree") + f"""<main class="wrap prose xsv">
 {STYLE}
 <div class="kick"><span><a href="/whats-on/christmas/">Christmas in Essex</a></span><span>Service guide</span></div>
-<h1>Essex at Christmas {E(yr)}: bins, tips, pharmacies and trains</h1>
+<h1>Essex New Year 2027: bins, tips, pharmacies and trains</h1>
 <figure style="margin:10px 0 14px"><img src="/img/xmas-services-front.jpg" width="1200" height="675" alt="Illustration: wheelie bins, a recycling centre, a pharmacy, a train and a bus by a Christmas tree" style="width:100%;height:auto;border-radius:10px;display:block"></figure>
 <p class="standfirst">{E(d["intro"])}</p>
-<p class="xsv-src"><b>Last checked: {E(chk)}.</b> Councils are still publishing their plans; we add them as they appear. Spotted a change? Email {'<a href="mailto:news@theseax.com?subject=Christmas%20services%20guide">news@theseax.com</a>'}.</p>
+<p class="xsv-src"><b>Bin days, tips, trains and buses last checked: {E(chk)}.</b> Spotted a change? Email {'<a href="mailto:news@theseax.com?subject=Christmas%20services%20guide">news@theseax.com</a>'}.</p>
 {"".join(body)}
-<p><a href="/whats-on/christmas/">Things to do this Christmas in Essex →</a> · <a href="/">Go to the live front page →</a></p>
+<p><a href="/">Go to the live front page →</a></p>
 </main>""" + newsletter_box() + foot() + "</body></html>\n"
     return html, "\n".join(md) + "\n"
