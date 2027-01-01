@@ -1,65 +1,56 @@
 {
  "_note": "The Weekend (owner's section, 21 Nov 2026): a prominent weekend feature shown on the front page just below the lead, between 'from' and 'until' (UTC), then it hides itself. The feature story is not repeated in the lead slots, News grid or the Only on The Seax row while the section is up. 'tiles' must not repeat facts in the headline. 'checker' mounts the neighbourhood crime checker beside the feature. The newsroom never edits this file. A 'more' card with \"keepOut\": true keeps that story out of the News lists while the section is up (owner, 12 Dec 2026). 'more' (owner, 27 Nov 2026: 'we need 3 bits'): two further pieces shown beside the feature, each {id or href, kicker, headline, image, alt, dek, cta}.",
- "from": "2026-12-25T17:00:00Z",
- "until": "2026-12-28T00:00:00Z",
+ "from": "2027-01-01T17:00:00Z",
+ "until": "2027-01-04T05:00:00Z",
  "title": "The Weekend Read",
  "feature": {
-  "id": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
+  "id": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
   "kicker": "The big read",
-  "headline": "Nine Essex council areas recycle a smaller share than 10 years ago",
-  "image": "/img/people/rochford-garden-waste-norse-wide.jpg",
-  "alt": "A Rochford Norse crew member empties a green garden waste bin. Picture: Rochford District Council",
-  "dek": "As the wrapping paper piles up, our map of official figures shows how much your council recycles, how that has changed, and what can go in the bin at Christmas.",
+  "headline": "Thurrock does worse than England on smoking, exercise and weight",
+  "image": "/img/people/essex-health-check-2027-wide.jpg",
+  "alt": "Map of Essex council areas shaded by the share of adults who smoke, 2023 to 2025, from 3.4% in Rochford to 13.9% in Uttlesford",
+  "dek": "As the new tobacco law starts, our New Year health check shows how many adults smoke, exercise and carry extra weight where you live. Check your own area.",
   "tiles": [
    {
-    "n": "57.8%",
-    "t": "of Maldon's household waste recycled",
-    "c": "The highest share in Essex",
+    "n": "3.4%",
+    "t": "of adults in Rochford smoke",
+    "c": "The fewest in Essex, about one in 30",
     "dir": "flat"
    },
    {
-    "n": "33.8%",
-    "t": "recycled by Brentwood's bin rounds",
-    "c": "The lowest, down from 48.6% ten years ago",
+    "n": "13 of 14",
+    "t": "Essex areas where smoking has fallen",
+    "c": "Since 2019 to 2021. Uttlesford is the exception",
     "dir": "flat"
    },
    {
-    "n": "27,485",
-    "t": "fly-tips recorded by Essex councils",
-    "c": "The most in 13 years of records",
+    "n": "75.3%",
+    "t": "of Braintree adults are overweight or obese",
+    "c": "The highest share in Essex. England: 64.6%",
     "dir": "flat"
    }
   ],
   "cta": "Read the full analysis",
-  "checker": "/data/waste/essex-2026.json",
-  "checkerType": "waste"
+  "checker": "/data/health/essex-2027.json",
+  "checkerType": "health"
  },
  "more": [
   {
-   "id": "essex-claimant-count-november-2026-council-areas",
+   "id": "essex-recycling-rates-fly-tipping-council-areas-analysis-2026",
    "kicker": "Check your area",
-   "headline": "Unemployment claims: how your area compares",
-   "image": "/img/people/essex-jobs-claimant-count-laptop-wide.jpg",
-   "alt": "A man looking at job listings on a laptop",
-   "dek": "Claims rose in 13 of Essex's 14 council areas in the year to November. Southend was the only one where they fell.",
-   "cta": "Read the story"
-  },
-  {
-   "id": "southend-hornchurch-chelmsford-braintree-boxing-day-derby-results-2026",
-   "kicker": "Weekend sport",
-   "headline": "Boxing Day football: the Essex results",
-   "image": "/img/sport/football-4.jpg",
-   "alt": "Library photo: football",
-   "dek": "Wins for Southend United and Braintree Town, and defeats for Colchester United and Billericay Town.",
-   "cta": "Read the results"
+   "headline": "How much does your council recycle?",
+   "image": "/img/people/rochford-garden-waste-norse-wide.jpg",
+   "alt": "A Rochford Norse crew member empties a green garden waste bin. Picture: Rochford District Council",
+   "dek": "Nine of Essex's 14 council areas recycle a smaller share than 10 years ago. See where yours ranks.",
+   "cta": "Read the analysis"
   },
   {
    "href": "/whats-on/christmas/",
    "kicker": "Out and about",
-   "headline": "Light trails to visit after Christmas",
+   "headline": "Last weekend for many pantos and light trails",
    "image": "/img/people/christmas-in-essex-guide-wide.jpg",
    "alt": "Christmas lights",
-   "dek": "Trails at Hylands, Hyde Hall and Colchester Zoo are still running. Find one near you.",
+   "dek": "Cinderella in Chelmsford, Aladdin in Basildon and Snow White in Harlow end on Sunday 3 January. Hylands' light trail ends on Saturday.",
    "cta": "Find an event"
   }
  ]

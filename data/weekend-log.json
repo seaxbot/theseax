@@ -52,5 +52,14 @@
   "data": "Defra local authority collected waste 2024/25 (published 31 Mar 2026) and fly-tipping statistics 2024/25 (published 25 Feb 2026)",
   "from": "2026-12-25T17:00:00Z",
   "until": "2026-12-28T07:00:00Z"
+ },
+ {
+  "weekend": "2027-01-02",
+  "id": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+  "headline": "Thurrock does worse than England on smoking, exercise and weight",
+  "topic": "adult smoking, physical inactivity, overweight and alcohol-related hospital admissions by council area (New Year health check, smoke-free generation law)",
+  "data": "OHID Fingertips: ONS Annual Population Survey smoking 2023 to 2025 (ONS 2025 edition, 6 Oct 2026), Sport England Active Lives Nov 2024 to Nov 2025, alcohol-related admissions 2024/25",
+  "from": "2027-01-01T17:00:00Z",
+  "until": "2027-01-04T05:00:00Z"
  }
 ]
