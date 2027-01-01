@@ -3738,6 +3738,17 @@
   "none": "no road named",
   "sig": "[[], \"Southminster\", null]"
  },
+ "stanford-le-hope-havens-hospices-king-street-shop-to-close-february-2027": {
+  "after": 0,
+  "h": 750,
+  "kicker": "Where it happened",
+  "made": "2027-01-01T15:42:41Z",
+  "road": "King Street",
+  "sig": "[[\"King Street\"], \"Stanford-le-Hope\", null]",
+  "src": "/img/maps/stanford-le-hope-havens-hospices-king-street-shop-to-close-february-2027.svg",
+  "town": "Stanford-le-Hope",
+  "w": 1200
+ },
  "stanford-le-hope-wanted-man-found-bedroom-wardrobe-christmas-eve-recalled-prison": {
   "none": "no road named",
   "sig": "[[], \"Stanford-le-Hope\", null]"
