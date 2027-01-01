@@ -13005,6 +13005,15 @@
    "result": "live",
    "batch": "0101-1610-charges-e",
    "note": "16:02 run, single, crime-group wording (a charge is the start of a court case)"
+  },
+  {
+   "g": "laindon-residents-community",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798820057139,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "pending",
+   "batch": "0101-1614-charges-f",
+   "note": "16:02 run, single, wording A (48 a day, up 11%, recorded crime also rose); submitted for admin approval"
   }
  ],
  "joins": [
