@@ -1,43 +1,39 @@
-# Colchester United host bottom club Rotherham on New Year's Day
+# Colchester United v Rotherham called off because of waterlogged pitch
 
-**A win would put the U's ten points clear of Rotherham United, who have one win in six League Two games.**
+**The U's were due to kick off at 3pm on New Year's Day. Tickets and parking permits will be valid for the new date.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 31 December 2026, 18:20 (UK time). Section: Sport. Topic: Football.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Colchester, Essex, England. Published: Thursday 31 December 2026, 18:20 (UK time). Updated: Friday 1 January 2027, 13:29. Section: Sport. Topic: Football.
 
 ## Key points
 
-- The U's start the day five points clear of the bottom two
-- Jack Payne scored twice against Crawley on Tuesday
-- Rotherham came back from 2-0 down at Accrington
+- The club shared a picture of a large puddle beside the pitch
+- No new date has been set
+- Rotherham are bottom of League Two
 
 ## The story
 
-Colchester United play Rotherham United in League Two at the JobServe Community Stadium on Friday 1 January, with a 3pm kick-off.
+Colchester United's New Year's Day match against Rotherham United has been postponed because the pitch is waterlogged.
 
-The U's are 19th with 24 points from 22 games. Rotherham are bottom with 17 points, though they have a game in hand.
+The club announced it on Facebook at about 1.25pm on Friday 1 January, just over an hour and a half before the League Two game was due to start at the JobServe Community Stadium.
 
-## Form
+## If you have a ticket
 
-Danny Cowley's side beat 10-man Crawley Town 3-0 on Tuesday night, with Jack Payne scoring twice. That ended a run of two defeats, against Fleetwood Town and Barnet.
+Keep hold of it. The club says all tickets and parking permits bought for the match will be valid when it is played.
 
-Rotherham drew 3-3 at Accrington Stanley on the same night, after trailing 2-0 at half-time. Before that they lost four league games in a row.
+No new date has been set. The club says it will give details "in due course".
 
-Former Colchester striker Ray Crawford told the Yellow Advertiser the Crawley and Rotherham games were "must-wins".
+## What it means for the table
 
-## Team news
+The U's stay 19th for now, with 24 points from 22 games. Rotherham are bottom with 17 points and have played one game fewer.
 
-Neither club has put injury news in writing that we could find. Preview site Football Lowdown says Teddy Bishop, Ellis Iandolo and Oscar Thorn have missed Colchester's recent games. It says Rotherham's Tom Bradshaw has missed their last two.
+Danny Cowley's side were hoping to build on Tuesday's 3-0 win over Crawley Town, when Jack Payne scored twice.
 
-The Stats Zone lists the game as live in the UK on Sky Sports+.
-
-Going to the game? Send your photos to news@theseax.com.
+Is your match off today too? Tell us at news@theseax.com.
 
 ## Sources
 
-- [Football Lowdown](https://footballlowdown.com/previews/colchester-united-v-rotherham-united-2027-01-01)
+- [Colchester United](https://www.facebook.com/colchesterunited)
 - [Colchester United: Crawley match report](https://www.cu-fc.com/matches/mens-team/2026/g2648607/)
-- [Yellow Advertiser: Ray Crawford previews the festive games](https://www.yellowad.co.uk/ray-crawford-previews-colchester-uniteds-festive-fixtures/)
-- [The Stats Zone: preview](https://www.thestatszone.com/colchester-vs-rotherham-preview-team-news-prediction-257823)
 - [Colchester United: League Two table](https://www.cu-fc.com/matches/table/)
 
 ---
