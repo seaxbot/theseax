@@ -2337,3 +2337,13 @@ Composer The Seax every time, fbcheck OK, legal check x3, story picture or card 
 COMMENTS: Laindon residents hotel death post, one comment "Bad place that" (nothing to act on). Spotted in Jaywick (Bishop's message) has 13 comments; saffron walden residents one comment; nothing flagged.
 LEFT: almost every eligible group has had today's stories, or is full (2+ waiting), single-town only, or used its own daily slot. Tendring shoplifter bans and the Colchester arrest/charge stories not posted (arrests and active cases).
 Groups today (Thu 31 Dec): 147 of 250 (484 posts).
+
+# GROUPS DESK NOTE (31 Dec 23:1x, 23:02 run, Thu): 5 POST CLICKS, 5 GROUP POSTS (4 LIVE, 1 PENDING). NO WARNING, NO RATE LIMIT.
+Composer The Seax every time, fbcheck OK, legal check x3 (police facts only), story picture (blue lights) in every preview, clicks at least 1 minute apart (23:04 to 23:09). No crosspost option showed in the group composer this run (only Photo/video, Tag people, Check in, Feeling; audience chip disabled), so all singles.
+- SELDA: EPBasildon 23:03: still the Fenchurch Street train update, no "found". No group in reach (Essex Is United 3 waiting; Essex breaking news 2 waiting + review, rechecked 23:11).
+- FINCKEN: nothing in reach (same two groups). Gosfield and Halstead Fincken post now APPROVED and live (no comments in notifications).
+- NEW STORY, LOUGHTON CAR MEET DISPERSAL ORDER (22:48, police wording, order ends 6am Fri): Loughton Life LIVE, Loughton Essex Mums and Dads PENDING, Epping community group UK 4300 LIVE, Waltham Abbey community safety LIVE, Loughton community LIVE. Left out: Chigwell Row (2 waiting), Epping Forest Life (2 waiting), Epping Community Group Essex (5 waiting + review), Everything Epping Forest (rival outlet, 2 waiting), Loughton Mums & Dads and Everyone (sister rule), Loughton Essex Group (recommendations group; 1 post stuck since 2 Dec). Do NOT post it after 6am Fri: the order will have ended.
+- COLCHESTER v ROTHERHAM PREVIEW: no room. Colchester Community Group UK 11K (1 waiting, "one at a time"), Colchester Community Notice Board (2 waiting).
+- APPROVALS LOGGED: Gosfield and Halstead (Fincken, baby names), Loughton Essex Mums and Dads (baby names), Maldon Essex Local (year in review).
+- HUNT PUSH (top block) starts at 06:02 Fri; story not live before 05:30. Nothing done for it this run.
+Groups today (Thu 31 Dec): 148 of 250 (524 posts).
