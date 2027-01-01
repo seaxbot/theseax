@@ -2802,6 +2802,10 @@
   "town": "Jaywick",
   "w": 1200
  },
+ "laindon-park-home-closure-order-70-reports-billericay-west-eviction-basildon-council": {
+  "none": "no road named",
+  "sig": "[[], \"Billericay\", null]"
+ },
  "lakeside-boots-40000-sq-ft-flagship-upsize": {
   "none": "no road named",
   "sig": "[[], \"Thurrock\", null]"
