@@ -7,3 +7,4 @@
 
 - 19 Dec 2026 (owner: "repetition here"): the points box must never repeat figures already in the summary. Use it for facts the summary does not give (dates covered, comparisons, what to do).
 - 25 Dec 2026 (weekend desk): Defra recycling rates for Essex's 12 district councils exclude the county's tips, while Southend and Thurrock include theirs; say so, and compare rubbish-per-household only between districts.
+- 1 Jan 2027 (weekend desk): ONS smoking survey samples are only 50 to 250 people a year in most Essex districts; use OHID's three-year combined figures and its better/worse test, never single-year district rankings.
