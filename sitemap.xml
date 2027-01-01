@@ -8,6 +8,7 @@
 <url><loc>https://theseax.com/corrections/</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://theseax.com/briefing/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://theseax.com/story/the-seax-launches/</loc><lastmod>2026-11-09</lastmod><priority>0.5</priority></url>
+<url><loc>https://theseax.com/story/laindon-park-home-closure-order-70-reports-billericay-west-eviction-basildon-council/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://theseax.com/story/clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://theseax.com/story/rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://theseax.com/story/stanford-le-hope-havens-hospices-king-street-shop-to-close-february-2027/</loc><lastmod>2027-01-01</lastmod></url>
@@ -1774,8 +1775,8 @@
 <url><loc>https://theseax.com/news/education/</loc><lastmod>2026-12-28</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/weather/</loc><lastmod>2026-12-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/sport/</loc><lastmod>2026-12-31</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/basildon/</loc><lastmod>2026-12-31</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
-<url><loc>https://theseax.com/news/billericay/</loc><lastmod>2026-12-28</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/basildon/</loc><lastmod>2027-01-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
+<url><loc>https://theseax.com/news/billericay/</loc><lastmod>2027-01-01</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/wickford/</loc><lastmod>2026-12-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/grays/</loc><lastmod>2026-12-30</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
 <url><loc>https://theseax.com/news/tilbury/</loc><lastmod>2026-12-26</lastmod><changefreq>hourly</changefreq><priority>0.8</priority></url>
