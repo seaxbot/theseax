@@ -11174,18 +11174,54 @@
    "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
    "t": 1798801918349,
    "h": "Thurrock does worse than England on smoking, exercise and weight",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-1117-health-maldon",
-   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture"
+   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture; crosspost seen in my_posted_content at 11:16 (live)"
   },
   {
    "g": "southminster-community-uncensored-4058",
    "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
    "t": 1798801918349,
    "h": "Thurrock does worse than England on smoking, exercise and weight",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-1117-health-maldon",
-   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture"
+   "note": "Groups desk 11:02 run Fri 1 Jan; Maldon wording (smoking 12.6% to 6.0%, lowest alcohol rate); crosspost; composer The Seax; cigarette picture; crosspost seen in my_posted_content at 11:16 (live)"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802014595,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1115-health-thurrock",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Thurrock wording (only area clearly worse on all three, better on alcohol); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802014595,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1115-health-thurrock",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Thurrock wording (only area clearly worse on all three, better on alcohol); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802014595,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1115-health-thurrock",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Thurrock wording (only area clearly worse on all three, better on alcohol); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802014595,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1115-health-thurrock",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Thurrock wording (only area clearly worse on all three, better on alcohol); crosspost; composer The Seax; cigarette picture"
   }
  ],
  "joins": [
