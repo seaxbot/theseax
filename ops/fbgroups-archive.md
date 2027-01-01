@@ -2481,3 +2481,15 @@ Groups today (Fri 1 Jan): 132 of 250 (372 posts) at 17:21.
 - NEXT (19:02): recheck the big waiting groups for room (Essex Is United, Chelmsford Gossip, Colchester community page, Chelmsford 8655, Chigwell Row, Mersea Locals, Wickford Village Group); little else can take the Farage or lead stories today.
 Groups today (Fri 1 Jan): 132 of 250 (378 posts) at 18:2x.
 
+
+# GROUPS DESK NOTE (1 Jan 19:02 run, Fri): FARAGE STILL HAS NO GROUP IN REACH. 3 POST CLICKS, 3 GROUP POSTS (ALL PENDING ADMIN APPROVAL). NO WARNING, NO RATE LIMIT.
+- Composer The Seax every time, fbcheck OK, legal check x3, clicks about 19:07, 19:08:30 and 19:10 (over a minute apart). Chrome reachable.
+- ELLEN NEWTON: EPChelmsford, our story and Facebook search "Ellen Newton found" checked 19:03: still missing, no update. No new group for the appeal.
+- FARAGE (71 groups): no new group. Checked live 19:04 to 19:06: Essex Is United (3 waiting), Chelmsford Gossip (3), Colchester community page (3, review pending), Chelmsford Community Group Essex 8655 (4, review pending), Chelmsford and Maldon Community (3), Chigwell Row (2, review pending), Wickford Village Group (2). Every other group without it is barred by its own rules or waiting posts.
+- MERSEA LOCALS ALL THINGS LOCAL (7,000): the 13:41 match-off post is in neither pending, published nor declined: logged "unconfirmed" and the group set OFF under the standing decline rule (its other 12 Seax posts went live; the post was probably dropped after kick-off). Owner may switch it back on.
+- HEALTH CHECK (now 84 groups), singles with each area's own figure, all PENDING admin approval: Colchester Community Group (UK) 11K (Colchester smoking 7.8%, down from 12.3%), Halstead and the surrounding villages (Braintree district 9.4%, from 14.9%; alcohol stays below England), UNITED THURROCK FORUM (Thurrock 13.3% against England's 10.3%, the only area clearly worse on all three).
+- ALSO CHECKED AND BLOCKED BY WAITING POSTS: Colchester Community Notice Board (2), Layer de la Haye (1), Stanway (1), Colchester (Essex) (1), Rayleigh peoples (1), Billericay discussion (1), BASILDON NEWS (1), Kelvedon Hatch (1), East Tilbury-Tilbury-Chadwell (3, review), Southend Notice Board (3), My Southend on Sea (1), Wickford & Basildon Update (1), Waltham Abbey (2, review).
+- NOT POSTED: Pitsea fail-to-stop petition (held: children's deaths and a court case); Stanford-le-Hope hospice shop and Southend bandstand concert (weight 4). No new story since 18:05.
+- Notifications: no warning, no decline seen.
+- NEXT (20:02): recheck the big waiting groups above for room for Farage (until midnight) and the health check; little else is free today.
+Groups today (Fri 1 Jan): 132 of 250 (381 posts) at 19:12.
