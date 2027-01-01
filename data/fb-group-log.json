@@ -11645,6 +11645,33 @@
    "result": "live",
    "batch": "0101-1209-health-maldon",
    "note": "Groups desk 12:02 run Fri 1 Jan; Maldon wording (biggest fall in smoking, lowest alcohol admissions); crosspost; composer The Seax; cigarette picture; both seen in my_posted_content (live)"
+  },
+  {
+   "g": "local-community-harwich-dovercourt-0360",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798805259664,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1208-health-tendring",
+   "note": "Groups desk 12:02 run Fri 1 Jan; Tendring wording (1,015 alcohol admissions, only area clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "dovercourt-harwich-clacton-colchester-no-rules",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798805259664,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1208-health-tendring",
+   "note": "Groups desk 12:02 run Fri 1 Jan; Tendring wording (1,015 alcohol admissions, only area clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "holland-on-sea-community-news-7337",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798805259664,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1208-health-tendring",
+   "note": "Groups desk 12:02 run Fri 1 Jan; Tendring wording (1,015 alcohol admissions, only area clearly above England); crosspost; composer The Seax; cigarette picture"
   }
  ],
  "joins": [
