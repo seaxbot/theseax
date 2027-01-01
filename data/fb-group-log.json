@@ -13263,7 +13263,7 @@
    "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
    "t": 1798821063869,
    "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-1636-farage-d",
    "note": "16:02 run, owner push 16:18, crosspost, owner wording A reordered, priory picture"
   },
@@ -13311,6 +13311,69 @@
    "result": "live",
    "batch": "0101-1636-farage-d",
    "note": "16:02 run, owner push 16:18, crosspost, owner wording A reordered, priory picture"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798821211978,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "live",
+   "batch": "0101-1640-farage-e",
+   "note": "16:02 run, owner push 16:18, crosspost, owner wording B (Elizabeth I), priory picture"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798821211978,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "live",
+   "batch": "0101-1640-farage-e",
+   "note": "16:02 run, owner push 16:18, crosspost, owner wording B (Elizabeth I), priory picture"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798821211978,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "live",
+   "batch": "0101-1640-farage-e",
+   "note": "16:02 run, owner push 16:18, crosspost, owner wording B (Elizabeth I), priory picture"
+  },
+  {
+   "g": "tiptree-network-6614",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798821211978,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "live",
+   "batch": "0101-1640-farage-e",
+   "note": "16:02 run, owner push 16:18, crosspost, owner wording B (Elizabeth I), priory picture"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798821211978,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "live",
+   "batch": "0101-1640-farage-e",
+   "note": "16:02 run, owner push 16:18, crosspost, owner wording B (Elizabeth I), priory picture"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798821211978,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "live",
+   "batch": "0101-1640-farage-e",
+   "note": "16:02 run, owner push 16:18, crosspost, owner wording B (Elizabeth I), priory picture"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798821211978,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "live",
+   "batch": "0101-1640-farage-e",
+   "note": "16:02 run, owner push 16:18, crosspost, owner wording B (Elizabeth I), priory picture"
   }
  ],
  "joins": [
