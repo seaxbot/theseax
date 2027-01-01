@@ -11669,9 +11669,27 @@
    "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
    "t": 1798805259664,
    "h": "Thurrock does worse than England on smoking, exercise and weight",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-1208-health-tendring",
-   "note": "Groups desk 12:02 run Fri 1 Jan; Tendring wording (1,015 alcohol admissions, only area clearly above England); crosspost; composer The Seax; cigarette picture"
+   "note": "Groups desk 12:02 run Fri 1 Jan; Tendring wording (1,015 alcohol admissions, only area clearly above England); crosspost; composer The Seax; cigarette picture; crosspost notice seen (live)"
+  },
+  {
+   "g": "rayleigh-group-for-action",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798805326486,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1210-health-rochford",
+   "note": "Groups desk 12:02 run Fri 1 Jan; Rochford/Castle Point wording (3.4% smokers, 71.0% and 69.6% overweight); crosspost; composer The Seax; cigarette picture; both seen in my_posted_content (live)"
+  },
+  {
+   "g": "rayleigh-rochford-castlepoint-streetlife",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798805326486,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1210-health-rochford",
+   "note": "Groups desk 12:02 run Fri 1 Jan; Rochford/Castle Point wording (3.4% smokers, 71.0% and 69.6% overweight); crosspost; composer The Seax; cigarette picture; both seen in my_posted_content (live)"
   }
  ],
  "joins": [
