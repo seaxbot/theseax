@@ -1,5 +1,21 @@
 [
  {
+  "match": "\\bAudley End\\b",
+  "notMatch": "\\b(station|train\\w*|rail\\w*|line|Greater Anglia|bus|buses|Miniature|died|dies|death|dead|body|drown\\w*|killed|fatal\\w*|crash\\w*|collision|injur\\w*|court|jailed|charged|arrest\\w*|assault\\w*|stabb\\w*|murder\\w*|fire|blaze|police|missing|theft|burgl\\w*)\\b",
+  "name": "Audley End House in winter sunshine under a dark sky",
+  "label": "Picture",
+  "plainCaption": "Audley End House, near Saffron Walden",
+  "wide": "/img/people/audley-end-house-winter-light-wide.jpg",
+  "og": "/img/people/audley-end-house-winter-light-og.jpg",
+  "creator": "",
+  "provider": "",
+  "license": "",
+  "licenseUrl": "",
+  "source": "",
+  "addedBy": "owner, 1 Jan 2027 00:31: \"use this for audley end stories\" (the house and gardens; not the station, trains, crime, deaths or fires). No credit given",
+  "generic": true
+ },
+ {
   "ids": [
    "halstead-braintree-councillor-malcolm-fincken-labour-suspended-posts-december-2026"
   ],
