@@ -13363,9 +13363,9 @@
    "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
    "t": 1798787273060,
    "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
-   "result": "pending",
+   "result": "live",
    "batch": "0101-0718-hunt-k",
-   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; host of crosspost batch (3 groups); submitted for admin approval"
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; host of crosspost batch (3 groups); submitted for admin approval; 07:15 notification: an admin approved it"
   },
   {
    "g": "real-stanford-le-hope-2564",
@@ -13411,6 +13411,24 @@
    "result": "live",
    "batch": "0101-0726-hunt-l",
    "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording (word order varied); hounds picture; composer The Seax; fbcheck OK; crosspost from Wickford & Basildon Updates; my_posted_content shows it"
+  },
+  {
+   "g": "official-spotted-in-clacton-7531",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798787578819,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "pending",
+   "batch": "0101-0712-hunt-m",
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording (two sentences); hounds picture; composer The Seax; fbcheck OK; host of crosspost batch (2 groups); submitted for admin approval (now 2 Seax posts waiting)"
+  },
+  {
+   "g": "the-clacton-on-sea-community-page-0627",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798787578852,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "live",
+   "batch": "0101-0712-hunt-m",
+   "note": "Groups desk 07:02 run Fri 1 Jan; hunt OWNER PUSH; owner 'everywhere else' wording (two sentences); hounds picture; composer The Seax; fbcheck OK; crosspost from Official Spotted in Clacton; notifications: crossposted, then 'An admin approved your post'"
   }
  ],
  "joins": [
