@@ -56,9 +56,9 @@ for a in AREAS:
 for key in ("smoke", "inactive", "overweight", "alcohol"):
     order = sorted(D["areas"], key=lambda k: -D["areas"][k][key]["v"])
     for i, k in enumerate(order): D["areas"][k][key + "Rank"] = i + 1
-HELP = {"essex": {"name": "Essex Wellbeing Service", "text": "Free support to stop smoking from Essex County Council's Essex Wellbeing Service, including a coach, an online course and nicotine replacement therapy.", "url": "https://www.essexwellbeingservice.co.uk/services/stop-smoking"},
+HELP = {"essex": {"name": "Essex Wellbeing Service", "text": "Free support to stop smoking from Essex County Council's Essex Wellbeing Service, including a coach, an online course and nicotine replacement therapy.", "url": "https://www.essexwellbeingservice.co.uk/support/stop-smoking"},
         "Southend": {"name": "Southend Stop Smoking Service", "text": "A free 12-week programme, face to face or by phone, for anyone 16 or over who lives, works or has a GP in Southend. Call 0333 005 0095.", "url": "https://southend.everyonehealth.co.uk/services/stop-smoking-service/"},
-        "Thurrock": {"name": "Thurrock Council's Stop Smoking Service", "text": "Free one-to-one support, with nicotine replacement, vape kits or medication where available. Call 0800 292 2299.", "url": "https://www.thurrock.gov.uk/help-to-stop-smoking"}}
+        "Thurrock": {"name": "Thurrock Council's Stop Smoking Service", "text": "Free one-to-one support, with nicotine replacement, vape kits or medication where available. Call 0800 292 2299.", "url": "https://www.thurrock.gov.uk/help-to-stop-smoking/stopping-smoking"}}
 for k in D["areas"]: D["areas"][k]["help"] = HELP.get(k, HELP["essex"])
 os.makedirs("data/health", exist_ok=True)
 json.dump(D, open("data/health/essex-2027.json", "w"), ensure_ascii=False, separators=(",", ":"))
