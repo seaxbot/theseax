@@ -1,8 +1,10 @@
 {
- "at": "2027-01-01T14:28:44Z",
+ "at": "2027-01-01T15:30:42Z",
  "policeRead": true,
  "newestPolice": "2027-01-01T12:19:00Z",
- "published": [],
+ "published": [
+  "rochford-3-2-1-bin-collections-option-no-decision-norse-plan-7-january"
+ ],
  "policeAlert": "",
- "note": "Snow warning to 3pm today: clear it after 3pm. M87771 left in the queue: page could not be opened (fetch permission timed out) and no official confirmation found yet."
+ "note": "Left in the queue, pages could not be opened (fetch permission timed out): M87771, M3d0a3, Mf9975. Snow warning already cleared at 14:59."
 }
