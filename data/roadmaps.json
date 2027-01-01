@@ -2571,6 +2571,10 @@
   "none": "no road named",
   "sig": "[[], \"Harlow\", null]"
  },
+ "harlow-firefighters-garage-fire-neighbour-garden-hose-stray-firework-new-year-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Harlow\", null]"
+ },
  "harlow-fourth-avenue-canons-brook-motorcyclist-seriously-injured-appeal": {
   "none": "5 different roads called Fourth Avenue near Harlow: not sure which",
   "sig": "[[\"Fourth Avenue\"], \"Harlow\", null]"
@@ -3542,6 +3546,10 @@
   "src": "/img/maps/southend-popworld-warrior-square-serious-assault-cctv-appeal.svg",
   "town": "Southend",
   "w": 1200
+ },
+ "southend-priory-park-bandstand-new-years-day-concert-postponed-9-january-2027": {
+  "none": "no road named",
+  "sig": "[[], \"Southend\", null]"
  },
  "southend-queensway-new-road-layout-open-summer-2027": {
   "none": "no road named",
