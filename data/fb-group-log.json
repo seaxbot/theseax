@@ -12428,6 +12428,42 @@
    "result": "pending",
    "batch": "0101-1334-ellen-e",
    "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording; posted where 1 or 2 Seax posts already waiting (owner allowed up to 2 for this story); crosspost; composer The Seax; checked my_posted/my_pending_content"
+  },
+  {
+   "g": "crimewatch-colchester-surrounding-areas",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798810403710,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1336-charges-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; weight 7 Essex-wide; wording C for crime and safety groups (around 900 knife crime; a charge is the start of a court case, force has not said how many led to convictions); crosspost; composer The Seax; arrest picture; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "waltham-abbey-community-safety-4703",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798810403710,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1336-charges-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; weight 7 Essex-wide; wording C for crime and safety groups (around 900 knife crime; a charge is the start of a court case, force has not said how many led to convictions); crosspost; composer The Seax; arrest picture; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "crimewatch-chelmsford-local-areas",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798810403710,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1336-charges-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; weight 7 Essex-wide; wording C for crime and safety groups (around 900 knife crime; a charge is the start of a court case, force has not said how many led to convictions); crosspost; composer The Seax; arrest picture; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "essex-police-17545-charges-2026-rachel-nolan",
+   "t": 1798810403710,
+   "h": "Essex Police brought 17,545 charges in 2026, up 11% in a year",
+   "result": "live",
+   "batch": "0101-1336-charges-c",
+   "note": "Groups desk 13:02 run Fri 1 Jan; weight 7 Essex-wide; wording C for crime and safety groups (around 900 knife crime; a charge is the start of a court case, force has not said how many led to convictions); crosspost; composer The Seax; arrest picture; all seen in my_posted_content (live)"
   }
  ],
  "joins": [
