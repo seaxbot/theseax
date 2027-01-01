@@ -2,7 +2,7 @@
 
 **The council says councillors will not be asked to approve a new collection system when they meet on Thursday.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Rochford, Essex, England. Published: Friday 1 January 2027, 15:29 (UK time). Section: Courts. Topic: Council.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Rochford, Essex, England. Published: Friday 1 January 2027, 15:29 (UK time). Section: News. Topic: Council.
 
 ## Key points
 
