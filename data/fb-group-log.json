@@ -12913,9 +12913,9 @@
    "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
    "t": 1798784057142,
    "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-0613-hunt-d",
-   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck; 06:17 crosspost notification / admin approval seen"
   },
   {
    "g": "colchester-essex-5409",
@@ -12949,18 +12949,108 @@
    "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
    "t": 1798784057277,
    "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-0613-hunt-d",
-   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck; 06:17 crosspost notification / admin approval seen"
   },
   {
    "g": "mersea-locals-1004",
    "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
    "t": 1798784057310,
    "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
-   "result": "unconfirmed",
+   "result": "live",
    "batch": "0101-0613-hunt-d",
-   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck"
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from saffron walden residents; awaiting crosspost notification, recheck; 06:17 crosspost notification / admin approval seen"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784283955,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "live",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; host of crosspost batch (9 groups); owner 'everywhere else' wording; hounds picture; composer The Seax; fbcheck OK; live at once"
+  },
+  {
+   "g": "our-essex-8000",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784283991,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "now-thats-what-i-call-essex-community-4182",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784284028,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784284059,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "we-love-southendonsea-nsea",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784284090,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "we-love-leigh-on-sea-nsea",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784284124,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784284160,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "frinton-talk",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784284196,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "spotted-st-osyth",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784284232,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
+  },
+  {
+   "g": "spotted-in-holland-on-sea-8313",
+   "s": "castle-hedingham-new-years-day-hunt-parade-protest-2027",
+   "t": 1798784284267,
+   "h": "Castle Hedingham hunt to ride out on New Year's Day as protesters gather",
+   "result": "unconfirmed",
+   "batch": "0101-0617-hunt-e",
+   "note": "Groups desk 06:02 run Fri 1 Jan; hunt OWNER PUSH; crosspost from Essex UK Community; awaiting crosspost notification, recheck"
   }
  ],
  "joins": [
