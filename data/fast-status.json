@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T08:29:37Z",
+ "at": "2027-01-01T09:29:12Z",
  "policeRead": true,
  "newestPolice": "2026-12-31T16:00:00Z",
  "published": [],
  "policeAlert": "",
- "note": "M469de, M24bb4, M81465 (Thurrock Nub News) left in the queue: pages refused (PROVENANCE_REQUIRED) at 08:22, no official confirmation found by search. Do not WebFetch their queue addresses again."
+ "note": "M469de, M24bb4, M81465 (Thurrock Nub News) skipped and marked done at 09:22: pages could not be opened in two runs and no official confirmation was found by search."
 }
