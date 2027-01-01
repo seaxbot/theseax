@@ -1,14 +1,31 @@
 [
  {
   "ids": [
+   "essex-police-reform-joel-charles-new-year-message-2027"
+  ],
+  "match": "(?!x)x",
+  "name": "Joel Charles shaking hands with Roger Hirst",
+  "label": "Picture",
+  "plainCaption": "Joel Charles, left, with Commissioner Roger Hirst in February 2026. Picture: Office of the Police, Fire and Crime Commissioner for Essex",
+  "wide": "/img/people/essex-police-reform-joel-charles-new-year-message-2027-wide.jpg",
+  "og": "/img/people/essex-police-reform-joel-charles-new-year-message-2027-og.jpg",
+  "creator": "Office of the Police, Fire and Crime Commissioner for Essex",
+  "provider": "Office of the Police, Fire and Crime Commissioner for Essex",
+  "license": "",
+  "licenseUrl": "",
+  "source": "https://essex.pfcc.police.uk/news/new-deputy-police-fire-and-crime-commissioner-confirmed-by-panel",
+  "addedBy": "owner story 1 Jan 2027 12:39 (official release picture)"
+ },
+ {
+  "ids": [
    "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027"
   ],
   "match": "(?!x)x",
   "name": "Ellen Newton, and a CCTV image of her in a dark checked top and dark trousers",
   "label": "Picture",
   "plainCaption": "Ellen Newton, and the image Essex Police released of what she was wearing. Pictures: Essex Police",
-  "wide": "/img/people/chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027-wide.jpg",
-  "og": "/img/people/chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027-og.jpg",
+  "wide": "/img/people/chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027-v2-wide.jpg",
+  "og": "/img/people/chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027-v2-og.jpg",
   "creator": "Essex Police",
   "provider": "Essex Police",
   "license": "",
