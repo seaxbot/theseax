@@ -12465,6 +12465,24 @@
    "result": "live",
    "batch": "0101-1336-charges-c",
    "note": "Groups desk 13:02 run Fri 1 Jan; weight 7 Essex-wide; wording C for crime and safety groups (around 900 knife crime; a charge is the start of a court case, force has not said how many led to convictions); crosspost; composer The Seax; arrest picture; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "takeley-and-canfield-matters-3082",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810578056,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "pending",
+   "batch": "0101-1336-ellen-singles",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, single (group not offered in the crosspost list); 1 or 2 Seax posts already waiting (owner allows up to 2 for this story); composer The Seax; seen in my_pending_content"
+  },
+  {
+   "g": "essex-breaking-news-9464",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798810578056,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "pending",
+   "batch": "0101-1336-ellen-singles",
+   "note": "Groups desk 13:02 run Fri 1 Jan; OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, single (group not offered in the crosspost list); 1 or 2 Seax posts already waiting (owner allows up to 2 for this story); composer The Seax; seen in my_pending_content"
   }
  ],
  "joins": [
