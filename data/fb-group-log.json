@@ -13734,6 +13734,15 @@
    "result": "pending",
    "batch": "0101-1909-health-halstead",
    "note": "19:02 run, single, Braintree district figure (smoking 9.4%, from 14.9%); in my_pending_content"
+  },
+  {
+   "g": "united-thurrock-forum",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798830630000,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "pending",
+   "batch": "0101-1910-health-thurrock",
+   "note": "19:02 run, single, Thurrock figures (13.3% smoking vs 10.3% England); in my_pending_content"
   }
  ],
  "joins": [
