@@ -11591,6 +11591,33 @@
    "result": "live",
    "batch": "0101-1136-health-harlow",
    "note": "Groups desk 11:02 run Fri 1 Jan; Harlow wording (27.7% inactive, clearly above England); single; composer The Seax; cigarette picture; live at once"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798803272391,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1135-health-county",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (smoking fell in 13 of 14, seven areas clearly more overweight); crosspost; composer The Seax; cigarette picture; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798803272391,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1135-health-county",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (smoking fell in 13 of 14, seven areas clearly more overweight); crosspost; composer The Seax; cigarette picture; all seen in my_posted_content (live)"
+  },
+  {
+   "g": "mersea-locals-1004",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798803272391,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1135-health-county",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (smoking fell in 13 of 14, seven areas clearly more overweight); crosspost; composer The Seax; cigarette picture; all seen in my_posted_content (live)"
   }
  ],
  "joins": [
