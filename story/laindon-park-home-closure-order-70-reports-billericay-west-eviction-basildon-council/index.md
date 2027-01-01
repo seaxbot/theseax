@@ -28,7 +28,7 @@ That case took months. After what the council calls a complex investigation, Bas
 
 The council has not given either address or named anyone involved. It says eviction is always a last resort.
 
-They are the latest in a run of similar cases. Last month The Seax reported that [another Laindon Park tenant had been evicted](https://theseax.com/story/basildon-council-eviction-laindon-park-closure-order-fryerns-new-asb-policy/) on 26 November, a week after a home in Fryerns was closed. The council has since agreed a new anti-social behaviour policy, which runs until 2029.
+They are the latest in a run of similar cases. Last month The Seax reported that [a Laindon Park tenant had been evicted](https://theseax.com/story/basildon-council-eviction-laindon-park-closure-order-fryerns-new-asb-policy/) on 26 November, a week after a home in Fryerns was closed. The council has since agreed a new anti-social behaviour policy, which runs until 2029.
 
 Residents can report problems [on the council's website](https://www5.basildon.gov.uk/report/AntiSocialBehaviour). In an emergency, call 999.
 
