@@ -11384,6 +11384,78 @@
    "result": "unconfirmed",
    "batch": "0101-1123-health-mixed",
    "note": "Groups desk 11:02 run Fri 1 Jan; Essex-wide wording (only Brentwood beats England on all four, Thurrock worse on three); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "wickford-local",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802550173,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1126-health-basildon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "basildon-localsconnect-7987",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802550173,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1126-health-basildon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802550173,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1126-health-basildon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802550173,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1126-health-basildon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "wickford-discussion-group-3159",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802550173,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1126-health-basildon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "wickford-chinwag-6275",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802550173,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1126-health-basildon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "billericay-community-support",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802550173,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1126-health-basildon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802550173,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1126-health-basildon",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Basildon wording (74.6% overweight, clearly above England); crosspost; composer The Seax; cigarette picture"
   }
  ],
  "joins": [
