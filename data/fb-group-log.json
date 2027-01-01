@@ -11492,6 +11492,60 @@
    "result": "unconfirmed",
    "batch": "0101-1129-health-castlepoint",
    "note": "Groups desk 11:02 run Fri 1 Jan; Castle Point wording (69.6% overweight); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "chelmsford-community-hub-7158",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802788654,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-1131-health-chelmsford",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Chelmsford wording (better on exercise and alcohol); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "new-beaulieu-residents-group-0734",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802788654,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1131-health-chelmsford",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Chelmsford wording (better on exercise and alcohol); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802788654,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1131-health-chelmsford",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Chelmsford wording (better on exercise and alcohol); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "north-chelmsford-community",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802788654,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1131-health-chelmsford",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Chelmsford wording (better on exercise and alcohol); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "great-waltham-grapevine-7605",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802788654,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1131-health-chelmsford",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Chelmsford wording (better on exercise and alcohol); crosspost; composer The Seax; cigarette picture"
+  },
+  {
+   "g": "chelmsford-social",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798802788654,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "unconfirmed",
+   "batch": "0101-1131-health-chelmsford",
+   "note": "Groups desk 11:02 run Fri 1 Jan; Chelmsford wording (better on exercise and alcohol); crosspost; composer The Seax; cigarette picture"
   }
  ],
  "joins": [
