@@ -14237,6 +14237,15 @@
    "result": "live",
    "batch": "0101-farage-2306-single",
    "note": "groups desk 23:02 run, owner push 16:18, single (22:16 pending watch), priory picture"
+  },
+  {
+   "g": "my-southend-on-sea-1291",
+   "s": "clacton-mp-nigel-farage-marries-laure-ferrari-st-osyth-priory-reports",
+   "t": 1798844991280,
+   "h": "Nigel Farage marries in secret at St Osyth Priory, The Sun reports",
+   "result": "pending",
+   "batch": "0101-farage-2310-single",
+   "note": "groups desk 23:02 run, owner push 16:18, single, submitted to admins for approval (1 older Seax post also waiting), priory picture"
   }
  ],
  "joins": [
