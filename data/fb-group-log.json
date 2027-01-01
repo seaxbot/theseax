@@ -13743,6 +13743,15 @@
    "result": "pending",
    "batch": "0101-1910-health-thurrock",
    "note": "19:02 run, single, Thurrock figures (13.3% smoking vs 10.3% England); in my_pending_content"
+  },
+  {
+   "g": "the-hutton-brentwood-discuss-7770",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798833873500,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "live",
+   "batch": "0101-2006-hc-brentwood",
+   "note": "20:02 run, single, Brentwood angle (only area beating England on all four; about one adult in 24 smokes; fewest inactive adults); live at once"
   }
  ],
  "joins": [
