@@ -434,17 +434,6 @@ At 12:14:55 a Post click (mild Christmas Day story, single from Spotted in Harlo
 This run before the block (4 Post clicks, 12:05 to 12:12, 3 minutes apart, fbcheck OK, composer The Seax): Christmas page single to Laindon residents (approved, live); Southend Christmas guide to The original City of Southend + Our Southend (both live; fact: Stock Road and Leigh Marshes tips shut 25, 26 Dec, 1 Jan); Wethersfield council leader letter from Your East Tilbury + Our Thurrock, West Thurrock, Spotted in Frinton (live, crosspost notices) and Frinton talk, Spotted St Osyth, Saffron Walden Community, Canvey Island chat (UNCONFIRMED: no crosspost notice by 12:16, possibly hit by the limit). Approvals logged: Our Southend Christmas page, Gosfield Wethersfield. KELLY still held (09:34 summary change, owner to confirm). Big pending-blocked groups re-checked 12:03 to 12:13: still pending in Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, South Ockendon News, Westcliff, Wickford Chit Chat, spotted in clacton and surrounding, East Tilbury-Tilbury-Chadwell, Epping Forest Life (2), Rayleigh peoples group, News Around Basildon.
 NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unconfirmed Wethersfield groups in my_posted_content, then post at the gentler pace set at the top of this file.
 
-# GROUPS DESK NOTE (1 Jan 20:02 run, Fri): FARAGE STILL HAS NO GROUP IN REACH. 1 POST CLICK, 1 GROUP POST (LIVE). NO WARNING, NO RATE LIMIT.
-- Composer The Seax, fbcheck OK, legal check x3, story picture in the preview. Chrome reachable.
-- ELLEN NEWTON: EPChelmsford, our story and Facebook search "Ellen Newton found" checked about 20:03: still missing, no update. No new group for the appeal.
-- FARAGE (71 groups): no new group. Checked live about 20:03 to 20:05: Essex Is United (3 waiting), Chelmsford Gossip (3), Colchester community page (3, review pending), Chelmsford Community Group Essex 8655 (4, review pending), Chelmsford and Maldon Community (3), Chigwell Row (2, review pending), Wickford Village Group (2); at about 20:15 East Tilbury-Tilbury-Chadwell-Grays (3, review), Southend Notice Board (3), Waltham Abbey (2, review).
-- HEALTH CHECK (now 85 groups): about 20:06 single to The Hutton Brentwood Discussion and Business Page (7.4K, no written rules, nothing pending), LIVE at once. Brentwood angle: the only area beating England on all four measures, about one adult in 24 smokes, fewest inactive adults.
-- APPROVED since 19:02 (log updated to live): Halstead and the surrounding villages (health check; nothing left pending there, older pending posts logged live), Chelmsford Crime Watch (Ellen appeal).
-- NOT POSTED: the lead (Essex Police charges) had no free group under the standing caps (3 a day, nothing waiting); Chelmsford Crime Watch left out (perWeek 2, Chelmsford-only rule). Pitsea fail-to-stop petition still held (children's deaths, court case). No new story since 18:05.
-- Notifications: no warning, no decline. New comments on Farage posts (Basildon laindon, OFFICIAL SPOTTED IN CLACTON, Spotted: St. Osyth, Spotted in Jaywick, Holland on sea) and on posts in Your Southend, Maldon Essex Local, Witham Community Group, Your East Tilbury: not opened, none replied to.
-- NEXT (21:02): recheck the big waiting groups above for room (Farage until midnight).
-Groups today (Fri 1 Jan): 133 of 250 (382 posts) at 20:1x.
-
 # GROUPS DESK NOTE (1 Jan 21:02 run, Fri): FARAGE STILL HAS NO GROUP IN REACH. 1 POST CLICK, 1 GROUP POST (LIVE). NO WARNING, NO RATE LIMIT.
 - Composer The Seax, fbcheck OK, legal check x3, story picture (cigarette) in the preview. Chrome reachable.
 - ELLEN NEWTON: EPChelmsford and Facebook search "Ellen Newton found" checked about 21:05: still missing, only the original appeal. No new group for the appeal.
@@ -624,3 +613,13 @@ NO LIMIT ON DECLINES OR REMOVALS (owner, 29 Nov 2026: "unpause facebook groups a
 - Before adding a group, read its "Group by" banner and rules.
 - Re-check "hold" groups with no post box once a month.
 - Re-audit all groups every few months.
+
+# GROUPS DESK NOTE (1 Jan 23:02 run, Fri): 6 POST CLICKS, ALL SINGLES, 6 FARAGE GROUP POSTS (4 LIVE, 2 PENDING). NO TRAITORS GROUP IN REACH. NO WARNING, NO RATE LIMIT.
+- Composer The Seax every time, fbcheck OK, legal check x3 ("The Sun reports" in every post, no view, no guests), priory-from-the-air picture in every preview, at least 4 minutes between Post clicks. Chrome reachable.
+- ELLEN NEWTON: EPChelmsford checked about 23:03: no found update. No new group for the appeal.
+- 22:16 PENDING WATCH: at 23:03 Leigh-on-Sea 506 and mersea locals still showed the Traitors post pending. So no crossposts this run, singles only. Singles in groups that normally publish at once went live at once; the two that went pending (My Southend on Sea, Wickford Chinwag) are admin-approval groups. No Facebook message.
+- FARAGE (now 77 groups): 23:05 Chelmsford community hub (live); 23:09 My Southend on Sea (pending, 1 older Seax post also waiting there); 23:14 Maldon juicy Gossip 3.2K (live); 23:18 The Real Stanford Le Hope (live); 23:22 Wickford Discussion Group (live); 23:26 Wickford Chinwag (pending).
+- TRAITORS (52 groups, unchanged): no eligible group left tonight. Rechecked live 23:15: Essex Is United (3 waiting), UNITED THURROCK FORUM (1), Colchester (Essex) (1), Colchester Community group 1832 (1), Billericay discussion (1); Wickford Chit Chat & Adverts (1 old post waiting since Nov). Other free groups are out by their own rules or area, or already at 3 Seax posts today.
+- Notifications: no warning, no decline. Comments on posts in OFFICIAL SPOTTED IN CLACTON, Gosfield and Halstead, Maldon Essex Local, Clacton On Sea Community Page, Frinton talk, Tiptree Community Group: not opened, none replied to. Shares in Tiptree Network and Spotted in Clacton (UNFILTERED).
+- NEXT (Sat 06:02): Traitors push runs on until 20:00 Sat; check the live story first (episode two at 8pm). Farage push ended at midnight.
+Groups today (Fri 1 Jan): 133 of 250 (441 posts) at 23:27.

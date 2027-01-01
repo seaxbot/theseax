@@ -2493,3 +2493,14 @@ Groups today (Fri 1 Jan): 132 of 250 (378 posts) at 18:2x.
 - Notifications: no warning, no decline seen.
 - NEXT (20:02): recheck the big waiting groups above for room for Farage (until midnight) and the health check; little else is free today.
 Groups today (Fri 1 Jan): 132 of 250 (381 posts) at 19:12.
+
+# GROUPS DESK NOTE (1 Jan 20:02 run, Fri): FARAGE STILL HAS NO GROUP IN REACH. 1 POST CLICK, 1 GROUP POST (LIVE). NO WARNING, NO RATE LIMIT.
+- Composer The Seax, fbcheck OK, legal check x3, story picture in the preview. Chrome reachable.
+- ELLEN NEWTON: EPChelmsford, our story and Facebook search "Ellen Newton found" checked about 20:03: still missing, no update. No new group for the appeal.
+- FARAGE (71 groups): no new group. Checked live about 20:03 to 20:05: Essex Is United (3 waiting), Chelmsford Gossip (3), Colchester community page (3, review pending), Chelmsford Community Group Essex 8655 (4, review pending), Chelmsford and Maldon Community (3), Chigwell Row (2, review pending), Wickford Village Group (2); at about 20:15 East Tilbury-Tilbury-Chadwell-Grays (3, review), Southend Notice Board (3), Waltham Abbey (2, review).
+- HEALTH CHECK (now 85 groups): about 20:06 single to The Hutton Brentwood Discussion and Business Page (7.4K, no written rules, nothing pending), LIVE at once. Brentwood angle: the only area beating England on all four measures, about one adult in 24 smokes, fewest inactive adults.
+- APPROVED since 19:02 (log updated to live): Halstead and the surrounding villages (health check; nothing left pending there, older pending posts logged live), Chelmsford Crime Watch (Ellen appeal).
+- NOT POSTED: the lead (Essex Police charges) had no free group under the standing caps (3 a day, nothing waiting); Chelmsford Crime Watch left out (perWeek 2, Chelmsford-only rule). Pitsea fail-to-stop petition still held (children's deaths, court case). No new story since 18:05.
+- Notifications: no warning, no decline. New comments on Farage posts (Basildon laindon, OFFICIAL SPOTTED IN CLACTON, Spotted: St. Osyth, Spotted in Jaywick, Holland on sea) and on posts in Your Southend, Maldon Essex Local, Witham Community Group, Your East Tilbury: not opened, none replied to.
+- NEXT (21:02): recheck the big waiting groups above for room (Farage until midnight).
+Groups today (Fri 1 Jan): 133 of 250 (382 posts) at 20:1x.
