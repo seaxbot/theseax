@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/health-snapshot.yml", "tools/datadesk/health_snapshot.py", "tools/datadesk/health_snapshot2.py"]
+    paths: [".github/workflows/health-snapshot.yml", "tools/datadesk/health_snapshot.py", "tools/datadesk/health_snapshot2.py", "tools/datadesk/health_linkcheck.py"]
 permissions:
   contents: write
 concurrency: health-snapshot
@@ -21,6 +21,7 @@ jobs:
           true
           python3 -u tools/datadesk/health_snapshot.py /tmp/ws 2>&1 | tee /tmp/ws-run.log
           python3 -u tools/datadesk/health_snapshot2.py /tmp/ws 2>&1 | tee -a /tmp/ws-run.log
+          python3 -u tools/datadesk/health_linkcheck.py /tmp/ws 2>&1 | tee -a /tmp/ws-run.log
       - name: Save to the data branch
         if: always()
         run: |
