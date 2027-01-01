@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T19:28:46Z",
+ "at": "2027-01-01T20:28:41Z",
  "policeRead": true,
  "newestPolice": "2027-01-01T12:19:00Z",
  "published": [],
  "policeAlert": "",
- "note": "19:22 run: pages again could not be opened (fetch permission timed out). Left in the queue, no official confirmation found: M5ffc6, Mf9975. Five official items skipped as already covered, old or outside Essex, judged from titles and search results only. Flood alerts NOT checked this run. Owner already emailed about the fetch problem at 15:30 on 1 Jan."
+ "note": "20:22 run: police page read, nothing new. Thurrock Nub News pages still could not be opened (fetch permission timed out) and a search found no official confirmation. Left in the queue: M5ffc6, Mf9975. Flood page: only a stored copy from 06:18 on 1 Jan was available, showing no Essex warnings or alerts; current position not confirmed. Owner already emailed about the fetch problem at 15:30 on 1 Jan."
 }
