@@ -13725,6 +13725,15 @@
    "result": "pending",
    "batch": "0101-1907-health-colch",
    "note": "19:02 run, single, Colchester figure (smoking 7.8%, down from 12.3%), submitted for admin approval"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "essex-smoking-exercise-weight-council-areas-new-year-health-check-2027",
+   "t": 1798830477685,
+   "h": "Thurrock does worse than England on smoking, exercise and weight",
+   "result": "pending",
+   "batch": "0101-1909-health-halstead",
+   "note": "19:02 run, single, Braintree district figure (smoking 9.4%, from 14.9%); in my_pending_content"
   }
  ],
  "joins": [
