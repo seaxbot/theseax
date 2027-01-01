@@ -14093,6 +14093,51 @@
    "result": "live",
    "batch": "0101-traitors-2212-maldon",
    "note": "groups desk 22:02 run, owner push 21:22"
+  },
+  {
+   "g": "canvey-island-chat",
+   "s": "essex-maddy-24-the-traitors-series-five-bbc-one-law-degree",
+   "t": 1798841812000,
+   "h": "Essex law graduate Maddy bids for £120,000 prize on The Traitors",
+   "result": "live",
+   "batch": "0101-traitors-2216-south-essex",
+   "note": "groups desk 22:02 run, owner push 21:22"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "essex-maddy-24-the-traitors-series-five-bbc-one-law-degree",
+   "t": 1798841812000,
+   "h": "Essex law graduate Maddy bids for £120,000 prize on The Traitors",
+   "result": "live",
+   "batch": "0101-traitors-2216-south-essex",
+   "note": "groups desk 22:02 run, owner push 21:22"
+  },
+  {
+   "g": "wickford-unhinged-5785",
+   "s": "essex-maddy-24-the-traitors-series-five-bbc-one-law-degree",
+   "t": 1798841812000,
+   "h": "Essex law graduate Maddy bids for £120,000 prize on The Traitors",
+   "result": "pending",
+   "batch": "0101-traitors-2216-south-essex",
+   "note": "groups desk 22:02 run, owner push 21:22"
+  },
+  {
+   "g": "peoples-of-basildon-3155",
+   "s": "essex-maddy-24-the-traitors-series-five-bbc-one-law-degree",
+   "t": 1798841812000,
+   "h": "Essex law graduate Maddy bids for £120,000 prize on The Traitors",
+   "result": "pending",
+   "batch": "0101-traitors-2216-south-essex",
+   "note": "groups desk 22:02 run, owner push 21:22"
+  },
+  {
+   "g": "essex-locals-connected",
+   "s": "essex-maddy-24-the-traitors-series-five-bbc-one-law-degree",
+   "t": 1798841812000,
+   "h": "Essex law graduate Maddy bids for £120,000 prize on The Traitors",
+   "result": "pending",
+   "batch": "0101-traitors-2216-south-essex",
+   "note": "groups desk 22:02 run, owner push 21:22"
   }
  ],
  "joins": [
