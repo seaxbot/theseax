@@ -2,7 +2,7 @@
 
 **The chief constable says more victims are getting justice. But recorded crime in the county has also gone up over the past year.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 1 January 2027, 12:19 (UK time). Section: Courts. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Friday 1 January 2027, 12:19 (UK time). Section: News. Topic: Police.
 
 ## Key points
 
