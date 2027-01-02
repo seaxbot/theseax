@@ -1,29 +1,22 @@
-# Brentwood: police appeal to find missing Laura Gadson, 40
+# Brentwood woman reported missing on New Year's Eve is found
 
-**She was last seen leaving home on New Year's Eve to go to the Essex Arms pub. Officers say they are worried about her.**
+**Essex Police have thanked people for sharing their appeal to find the 40-year-old.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: Brentwood, Essex, England. Published: Saturday 2 January 2027, 08:53 (UK time). Section: News. Topic: Police.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: Brentwood, Essex, England. Published: Saturday 2 January 2027, 08:53 (UK time). Updated: Saturday 2 January 2027, 10:45. Section: News. Topic: Police.
 
 ## Key points
 
-- Call 999 and quote incident 11 of 2 January
-- 5ft 5in and slim, with long black hair
+- Police posted the news on Saturday morning
+- She had last been seen on the afternoon of 31 December
+- The appeal is over
 
 ## The story
 
-Essex Police are asking for help to find Laura Gadson, who is missing from Brentwood.
+Laura Gadson, 40, who was reported missing from Brentwood, has been found.
 
-The 40-year-old was last seen at about 3pm on Thursday 31 December, when she left her home to go to the pub in the town.
+Essex Police said on Facebook at about 10.45am on Saturday 2 January that they were no longer looking for her. "She has been located," the force said. "Thank you for sharing our appeal."
 
-## What she looks like
-
-Police describe Laura as slim and 5ft 5in tall. Her long black hair is usually in a bun or a ponytail.
-
-"We need to find her to make sure she's ok," the force said in an appeal shared on Facebook early on Saturday.
-
-## If you have seen her
-
-Anyone who has seen Laura, is with her or has any information about where she is should call 999. Quote incident 11 of 2 January.
+Officers had asked for help overnight because they were worried about her. She had last been seen leaving home on New Year's Eve.
 
 ## Sources
 
