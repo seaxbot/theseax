@@ -1,0 +1,61 @@
+food ok
+contracts ok
+petitions ok
+prices FAILED HTTPError HTTP Error 403: Forbidden
+crime ok
+insolvency: total 61 first entry keys ['author', 'category', 'content', 'f:familyName', 'f:name', 'f:notice-code', 'f:status', 'id', 'link', 'published', 'title', 'updated']
+{"id": "https://www.thegazette.co.uk/id/notice/5286692", "f:status": "published", "f:notice-code": "2509", "f:name": "Jemma", "f:familyName": "Raymond", "title": "Marisabel PAWLEY-GARCIA", "link": [{"@href": "https://www.thegazette.co.uk/id/notice/5286692", "@rel": "self"}, {"@href": "https://www.thegazette.co.uk/notice/5286692"}, {"@href": "https://www.thegazette.co.uk/notice/5286692/data.ttl", "@rel": "alternate", "@title": "TURTLE", "@type": "text/turtle"}, {"@href": "https://www.thegazette.co.uk/notice/5286692/data.jsonld", "@rel": "alternate", "@title": "JSON-LD", "@type": "application/json"}, {"@href": "https://www.thegazette.co.uk/notice/5286692/data.rdf", "@rel": "alternate", "@title": "RDF/XML", "@type": "application/rdf+xml"}, {"@href": "https://www.thegazette.co.uk/notice/5286692/data.ttl?view=linked-data", "@rel": "alternate", "@title": "TURTLE", "@type": "text/turtle"}, {"@href": "https://www.thegazette.co.uk/notice/5286692/data.json?view=linked-data", "@rel": "alternate", "@title": "JSON-SIMPLE", "@type": "application/json"}, {"@href": "https://www.thegazette.co.uk/notice/5286692/data.rdfjson?view=linked-data", "@rel": "alternate", "@title": "JSON-RDF", "@type": "application/rdf+json"}, {"@href": "https://www.thegazette.co.uk/notice/5286692/data.rdf?view=linked-data", "@rel": "alternate", "@title": "RDF/XML", "@type": "application/rdf+xml"}, {"@href": "https://www.thegazette.co.uk/notice/5286692/data.xml?view=linked-data", "@rel": "alternate", "@title": "XML", "
+insolvency ok
+elections: count 5920 first item keys ['by_election_reason', 'cancellation_reason', 'cancelled', 'children', 'created', 'current', 'division', 'elected_role', 'election_id', 'election_subtype', 'election_title', 'election_type', 'group', 'identifier_type', 'metadata', 'modified', 'organisation', 'poll_open_date', 'replaced_by', 'replaces', 'requires_voter_id', 'seats_contested', 'tags', 'timetable', 'voting_system']
+elections: sample {"election_id": "local.aberdeen-city.airyhallbroomhillgarthdee.2027-05-06", "election_title": "Aberdeen City local election Airyhall/Broomhill/Garthdee", "poll_open_date": "2027-05-06", "timetable": {"notice_of_election_deadline": "2027-03-24", "close_of_nominations": "2027-04-02", "sopn_publish_deadline": "2027-04-05", "registration_deadline": "2027-04-19", "postal_vote_application_deadline": "2027-04-20", "proxy_vote_application_deadline": "2027-04-27", "vac_application_deadline": null, "replacement_pack_start_date": "2027-04-29"}, "election_type": {"name": "Local elections", "election_type": "local"}, "election_subtype": null, "organisation": {"official_identifier": "ABE", "organisation_t
+elections ok
+THE SEAX DATA DESK  |  collected Saturday 02 January 2027, 11:44 UTC
+Official open data, worked out for Essex. Leads for the newsroom: read ops/newsroom.md (DATA DESK) before writing.
+
+== FOOD HYGIENE (Food Standards Agency) ==
+  Ratings of 0 or 1 first seen by the desk in the last 40 hours (inspected in the last 45 days): 1
+  - RATING 1 | Tonys Best Charcoal Grill | Restaurant/Cafe/Canteen | 32 Spa Road, Hockley, Essex SS5 4PH | Rochford | inspected 26 November 2026 | https://ratings.food.gov.uk/business/1767168
+  Share of rated premises with a rating of 0, 1 or 2, by council (highest first):
+  - Rochford: 5.2% (was 5.0% on 18 December 2026) | zero-rated 3, one-rated 17, two-rated 9 of 561 rated | rated 5: 83.6%
+  - Tendring: 3.9% (was 4.0% on 18 December 2026) | zero-rated 4, one-rated 19, two-rated 24 of 1198 rated | rated 5: 66.2%
+  - Southend-On-Sea: 3.2% (was 3.1% on 18 December 2026) | zero-rated 2, one-rated 11, two-rated 31 of 1392 rated | rated 5: 71.1%
+  - Basildon: 2.8% (was 2.7% on 18 December 2026) | zero-rated 2, one-rated 20, two-rated 13 of 1229 rated | rated 5: 81.3%
+  - Epping Forest: 2.5% (was 2.6% on 18 December 2026) | zero-rated 0, one-rated 16, two-rated 8 of 943 rated | rated 5: 84.8%
+  - Thurrock: 2.5% | zero-rated 0, one-rated 15, two-rated 15 of 1181 rated | rated 5: 73.0%
+  - Braintree: 1.5% (was 1.6% on 18 December 2026) | zero-rated 0, one-rated 9, two-rated 9 of 1188 rated | rated 5: 85.1%
+  - Uttlesford: 1.4% | zero-rated 0, one-rated 5, two-rated 4 of 655 rated | rated 5: 88.7%
+  - Harlow: 1.1% (was 1.0% on 18 December 2026) | zero-rated 0, one-rated 5, two-rated 2 of 626 rated | rated 5: 81.2%
+  - Brentwood: 1.0% (was 1.1% on 18 December 2026) | zero-rated 0, one-rated 7, two-rated 0 of 695 rated | rated 5: 82.6%
+  - Chelmsford: 1.0% (was 0.9% on 18 December 2026) | zero-rated 0, one-rated 9, two-rated 5 of 1466 rated | rated 5: 91.9%
+  - Maldon: 1.0% | zero-rated 1, one-rated 3, two-rated 2 of 599 rated | rated 5: 88.8%
+  - Castle Point: 0.8% | zero-rated 0, one-rated 3, two-rated 1 of 501 rated | rated 5: 92.8%
+  - Colchester: 0.8% (was 0.7% on 18 December 2026) | zero-rated 3, one-rated 5, two-rated 3 of 1462 rated | rated 5: 91.2%
+
+== CONTRACT AWARDS (Find a Tender and Contracts Finder, last 8 days) ==
+  New awards by Essex public bodies or for work in Essex: 0 (from 156 UK award notices scanned)
+
+== PARLIAMENT PETITIONS (the 25 biggest open petitions) ==
+  Essex signs these far MORE than the typical UK constituency (ratio = median Essex seat / median UK seat):
+  - x11.0 | Fund NHS fast-track pathway for all hyper-aggressive rare cancers | Essex 2,991 of 38,426 signatures | top: Rayleigh and Wickford 442 (UK rank 5 of 648) | https://petition.parliament.uk/petitions/785682
+  - x2.59 | Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations | Essex 4,276 of 79,916 signatures | top: Clacton 544 (UK rank 10 of 650) | https://petition.parliament.uk/petitions/781048
+  - x1.82 | Permanent driving ban on intoxicated drivers guilty of causing death | Essex 2,610 of 102,598 signatures | top: Chelmsford 318 (UK rank 77 of 650) | https://petition.parliament.uk/petitions/771401
+  - x1.68 | Launch a public inquiry into the regulation of animal experimentation | Essex 3,029 of 70,583 signatures | top: Clacton 270 (UK rank 4 of 650) | https://petition.parliament.uk/petitions/778680
+  - x1.56 | Require all restaurants to provide non-religiously slaughtered meat options | Essex 1,395 of 34,631 signatures | top: Epping Forest 160 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/785354
+  - x1.32 | Require asylum seekers & foreign criminals to be detained on remote UK islands | Essex 1,529 of 38,062 signatures | top: Braintree 170 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/778453
+  - x1.26 | Launch a public inquiry into illegal migration in the UK | Essex 3,807 of 101,976 signatures | top: Clacton 308 (UK rank 2 of 650) | https://petition.parliament.uk/petitions/773633
+  - x0.97 | Abolish the BBC TV Licence and Introduce a Subscription-Only BBC | Essex 6,904 of 243,154 signatures | top: Clacton 548 (UK rank 9 of 650) | https://petition.parliament.uk/petitions/782764
+  Essex signs these far LESS:
+  Most new Essex signatures since the last run:
+  - +134 | Stop using public money to fund animal experiments | https://petition.parliament.uk/petitions/783326
+  - +96 | Social media ban for under-13s, not under-16s | https://petition.parliament.uk/petitions/784856
+  - +58 | Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations | https://petition.parliament.uk/petitions/781048
+  - +36 | Fund NHS fast-track pathway for all hyper-aggressive rare cancers | https://petition.parliament.uk/petitions/785682
+  - +32 | Abolish the BBC TV Licence and Introduce a Subscription-Only BBC | https://petition.parliament.uk/petitions/782764
+== COMPANY INSOLVENCY NOTICES MENTIONING ESSEX (The Gazette, last 8 days; companies only) ==
+  New notices: 4. LEADS ONLY: read ops/newsroom.md 2k vi before using any of them.
+  - Appointment of liquidators | ARJIN LTD | published 1 January 2027 | …Office Holder/s: Zain Iqbal , of COOPER YOUNG & PARTNERS LTD and, 109 Snakes Lane , Woodford Green , … | https://www.thegazette.co.uk/notice/5286905
+  - Appointment of liquidators | V&H RECOVERY LTD | published 31 December 2026 | …Office Holder/s: Zain Iqbal , of COOPER YOUNG & PARTNERS LTD and, 109 Snakes Lane , Woodford Green , … | https://www.thegazette.co.uk/notice/5286760
+  - Meetings of creditors | ARJIN LTD | published 1 January 2027 | …ase contact: Zain Iqbal , ( 25034 ), COOPER YOUNG & PARTNERS LTD, 109 Snakes Lane , Woodford Green , … | https://www.thegazette.co.uk/notice/5286904
+  - Meetings of creditors | V&H RECOVERY LTD | published 31 December 2026 | …ove-named Company, duly convened, and held at Hunter House , 109 Snakes Lane West , Woodford Green , … | https://www.thegazette.co.uk/notice/5286750
+
+== RECORDED CRIME BY NEIGHB
