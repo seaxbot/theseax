@@ -13450,6 +13450,24 @@
    "result": "live",
    "batch": "0102-facial-1414-x5",
    "note": "groups desk 14:02 run, crosspost of 5 from Spotted St Osyth; both sides in the hook (police and campaigners)"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798899368256,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1416-x2",
+   "note": "groups desk 14:02 run, crosspost of 2 from Braintree Hub - Community Group; Wickford Chat group is back-on (Debden Broadway and Maldon Residents not offered in the crosspost list)"
+  },
+  {
+   "g": "wickford-chat-group-9041",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798899368296,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "pending",
+   "batch": "0102-ice-1416-x2",
+   "note": "groups desk 14:02 run, crosspost of 2 from Braintree Hub - Community Group; Wickford Chat group is back-on (Debden Broadway and Maldon Residents not offered in the crosspost list)"
   }
  ],
  "joins": [
