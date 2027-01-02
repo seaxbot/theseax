@@ -2897,3 +2897,16 @@ NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unco
 - Notifications: no warning, no decline. "An admin approved your post in The Clacton On Sea Community Page" (about 08:27; log's only pending post there is the 30 Dec coroner post, not confirmed). Comments in OFFICIAL SPOTTED IN CLACTON and Maldon Essex Local: not opened, none replied to.
 - NEXT (09:02): holiday and recall to other general groups with nothing today; Traitors only if a fitting group frees up (check the live story after 8pm: episode two); Ellen recheck first.
 Groups today (Sat 2 Jan): 30 of 250 (30 posts) at 08:39.
+
+# GROUPS DESK NOTE (2 Jan 09:02 run, Sat): 10 POST CLICKS, ALL SINGLES, 10 GROUPS (9 LIVE, 1 PENDING). NO WARNING, NO RATE LIMIT.
+- Composer The Seax every time, fbcheck OK, my_pending_content empty in every group before posting, legal check x3 (one hook reworded before posting: "summer" taken out, the story does not say it), story picture in every preview, at least 4 minutes between Post clicks. Chrome reachable. Queue ignored (built 01:52, over 2 hours old).
+- NEW MISSING PERSON APPEAL, LAURA GADSON, 40, BRENTWOOD (story 08:53, weight 8): EPBrentwood checked about 09:05: the appeal is its newest post, no found update. Police facts only, no reason or health, pub not named. 09:08 Brentwood locals UK, 09:12 Billericay Community Support, 09:24 Essex UK Community (all live). Skipped: Kelvedon Hatch & the Brentwood Parishes (Purleigh post still pending), Basildon & surroundings crimewatch (2 pending), CrimeWatch Essex (3 pending), Brentwood & Billericay Community Hub (3 pending + review), Hutton Brentwood Discussion and Shenfield & Hutton (one post a week, already used), Ongar (Ongar only). BEFORE EVERY FURTHER POST of this appeal check EPBrentwood and our story for a found update.
+- ELLEN NEWTON: our story unchanged (no found update); no new group for the appeal this run.
+- TRAITORS (53 groups, unchanged): still no free group that fits.
+- FACIAL RECOGNITION (the lead): 09:20 Spotted in Colchester (PENDING admin approval; Colchester angle, police claim and campaigners' view).
+- NEXT RAINCOAT RECALL: 09:16 Halstead Community and Street Watch, 09:28 Silver End News & Events, 09:36 Canvey Island chat, 09:45 Burnham Juicy Gossip (all live).
+- HOLIDAY BOOKINGS: 09:32 Braintree Hub 2264, 09:40 Coggeshall essex 4914 (both live).
+- APPROVED: notifications showed two "admin approved your post in Spotted in Colchester"; my_pending_content there was empty, so the 31 Dec year-in-review and 1 Jan Farage posts are now logged live.
+- Notifications: no warning, no decline. Comments in Witham Community Group, Maldon Essex Local, Spotted St Osyth, OFFICIAL SPOTTED IN CLACTON: not opened, none replied to.
+- NEXT (10:02): Laura Gadson appeal to any Brentwood-side or crime group whose pending post has cleared (recheck EPBrentwood first); holiday and recall to other general groups with nothing today; Traitors only if a fitting group frees up (check the live story after 8pm); Ellen recheck first.
+Groups today (Sat 2 Jan): 38 of 250 (40 posts) at 09:46.
