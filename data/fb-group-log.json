@@ -12766,6 +12766,15 @@
    "result": "live",
    "batch": "0102-recall-1017-single",
    "note": "groups desk 10:02 run, single"
+  },
+  {
+   "g": "corringham-and-stanford-le-hope-together",
+   "s": "thurrock-dispersal-order-cars-racing-lakeside-aveley-grays-2-january-2027",
+   "t": 1798885260000,
+   "h": "Reports of 50 cars 'racing' at Lakeside led to Thurrock dispersal order",
+   "result": "live",
+   "batch": "0102-dispersal-1021-single",
+   "note": "groups desk 10:02 run, single"
   }
  ],
  "joins": [
