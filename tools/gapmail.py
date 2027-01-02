@@ -20,7 +20,10 @@ for f in files:
     for g in x["drafts"]: drafts[(g.get("story") or {}).get("id") or g["event"]] = g
     for g in x["leads"]: leads[g["event"]] = g
 live = {s.get("id") for k in ("stories", "courts", "community", "official") for s in json.load(open("edition.json")).get(k) or [] if isinstance(s, dict)}
-drafts = {k: v for k, v in drafts.items() if k not in live}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gapsame
+ed = json.load(open("edition.json"))
+drafts = {k: v for k, v in drafts.items() if k not in live and not gapsame.same(v.get("story") or {}, ed)}
 json.dump(files, open(PEND, "w"))
 e = lambda s: html.escape(str(s or ""))
 a = lambda s: f'<a href="{e(s.get("url"))}">{e(s.get("name") or s.get("url"))}</a>' if str(s.get("url") or "").startswith("http") else e(s.get("name"))
