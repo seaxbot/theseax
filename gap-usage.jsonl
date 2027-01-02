@@ -1,0 +1,10 @@
+{"t": "2027-01-02T12:32Z", "model": "claude-haiku-5-5", "input_tokens": 52398, "output_tokens": 143, "cache_write": 0, "cache_read": 0, "searches": 0}
+{"t": "2027-01-02T12:33Z", "model": "claude-haiku-5-5", "input_tokens": 52468, "output_tokens": 2252, "cache_write": 0, "cache_read": 0, "searches": 0}
+{"t": "2027-01-02T12:33Z", "model": "claude-sonnet-5-6", "input_tokens": 18331, "output_tokens": 982, "cache_write": 0, "cache_read": 0, "searches": 1}
+{"t": "2027-01-02T12:36Z", "model": "claude-haiku-5-5", "input_tokens": 52456, "output_tokens": 3820, "cache_write": 0, "cache_read": 0, "searches": 0}
+{"t": "2027-01-02T12:36Z", "model": "claude-sonnet-5-6", "input_tokens": 19375, "output_tokens": 869, "cache_write": 0, "cache_read": 0, "searches": 1}
+{"t": "2027-01-02T12:36Z", "model": "claude-sonnet-5-6", "input_tokens": 6235, "output_tokens": 282, "cache_write": 0, "cache_read": 0, "searches": 0}
+{"t": "2027-01-02T12:40Z", "model": "claude-sonnet-5-6", "input_tokens": 46214, "output_tokens": 5280, "cache_write": 0, "cache_read": 0, "searches": 0}
+{"t": "2027-01-02T12:41Z", "model": "claude-sonnet-5-6", "input_tokens": 181960, "output_tokens": 4169, "cache_write": 0, "cache_read": 0, "searches": 4}
+{"t": "2027-01-02T12:41Z", "model": "claude-sonnet-5-6", "input_tokens": 46885, "output_tokens": 1334, "cache_write": 0, "cache_read": 0, "searches": 2}
+{"t": "2027-01-02T12:41Z", "model": "claude-sonnet-5-6", "input_tokens": 96600, "output_tokens": 1292, "cache_write": 0, "cache_read": 0, "searches": 4}
