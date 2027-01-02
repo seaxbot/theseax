@@ -12856,6 +12856,15 @@
    "result": "pending",
    "batch": "0102-golf-1225",
    "note": "groups desk 12:20 run, crosspost; admin approval"
+  },
+  {
+   "g": "braintree-community-hub-no-s-1970",
+   "s": "earls-colne-golf-course-greens-damaged-electric-scooter-january-2027",
+   "t": 1798892875783,
+   "h": "Colne Valley Golf Club greens damaged by e-scooter",
+   "result": "live",
+   "batch": "0102-golf-1228-single",
+   "note": "groups desk 12:20 run, single; first post since BACK ON 2 Jan"
   }
  ],
  "joins": [
