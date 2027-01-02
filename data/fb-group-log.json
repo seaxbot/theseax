@@ -13468,6 +13468,24 @@
    "result": "pending",
    "batch": "0102-ice-1416-x2",
    "note": "groups desk 14:02 run, crosspost of 2 from Braintree Hub - Community Group; Wickford Chat group is back-on (Debden Broadway and Maldon Residents not offered in the crosspost list)"
+  },
+  {
+   "g": "chelmsford-community-uk-3332",
+   "s": "next-lilo-and-stitch-raincoat-recall-pfas-essex-parents-january-2027",
+   "t": 1798899559571,
+   "h": "Next recalls Lilo and Stitch raincoat over 'serious chemical risk'",
+   "result": "live",
+   "batch": "0102-recall-1419-x2",
+   "note": "groups desk 14:02 run, crosspost of 2 from Chelmsford Community (UK) 3332 (product safety recall counts as a public safety item, so not held for Wednesday; preview is the official recall graphic, not AI)"
+  },
+  {
+   "g": "kelvedon-tiptree-feering-gro-0210",
+   "s": "next-lilo-and-stitch-raincoat-recall-pfas-essex-parents-january-2027",
+   "t": 1798899559611,
+   "h": "Next recalls Lilo and Stitch raincoat over 'serious chemical risk'",
+   "result": "pending",
+   "batch": "0102-recall-1419-x2",
+   "note": "groups desk 14:02 run, crosspost of 2 from Chelmsford Community (UK) 3332 (product safety recall counts as a public safety item, so not held for Wednesday; preview is the official recall graphic, not AI)"
   }
  ],
  "joins": [
