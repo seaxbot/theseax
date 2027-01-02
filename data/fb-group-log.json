@@ -14300,6 +14300,15 @@
    "result": "live",
    "batch": "0102-thurrock-0609-single",
    "note": "groups desk 06:02 run, single, map preview"
+  },
+  {
+   "g": "south-woodham-ferrers-community-chat",
+   "s": "chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027",
+   "t": 1798870436636,
+   "h": "Chelmsford: police appeal to find missing Ellen Newton, 36",
+   "result": "live",
+   "batch": "0102-ellen-0613-single",
+   "note": "groups desk 06:02 run, OWNER PUSH 13:05 (Ellen Newton), owner's exact wording, single, her two pictures, still missing at 06:03 (EPChelmsford, our story)"
   }
  ],
  "joins": [
