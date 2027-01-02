@@ -159,7 +159,7 @@
    "id": "morning-shelf-summer",
    "daily": "04:30",
    "cmd": "python3 tools/shelf.py publish",
-   "done": "2027-01-01T04:31:08Z",
+   "done": "2027-01-02T04:31:08Z",
    "result": "too early, waits for 05:30 UK time"
   },
   {
