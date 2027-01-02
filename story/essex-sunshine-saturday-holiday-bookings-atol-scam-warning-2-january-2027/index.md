@@ -2,7 +2,7 @@
 
 **Saturday 2 January is one of the busiest days of the year for holiday bookings. The Civil Aviation Authority is warning people to watch for scams and hidden costs.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 2 January 2027, 06:00 (UK time). Section: Courts. Topic: Travel.
+Published by The Seax (https://theseax.com/), independent Essex news. Published: Saturday 2 January 2027, 06:00 (UK time). Section: News. Topic: Travel.
 
 ## Key points
 
