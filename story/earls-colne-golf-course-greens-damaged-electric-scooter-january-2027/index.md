@@ -50,9 +50,9 @@ Do you use the footpath, or play the course? Tell us at news@theseax.com.
 
 ## Sources
 
+- [Colne Valley Golf Club](https://www.colnevalleygolfclub.co.uk/about-colne-valley-golf-club/)
 - [GOV.UK: electric scooter rules](https://www.gov.uk/electric-scooter-rules)
 - [GOV.UK: guidance on powered transporters](https://www.gov.uk/government/publications/powered-transporters/information-sheet-guidance-on-powered-transporters)
-- [Colne Valley Golf Club](https://www.colnevalleygolfclub.co.uk/about-colne-valley-golf-club/)
 
 ---
 Story page: https://theseax.com/story/earls-colne-golf-course-greens-damaged-electric-scooter-january-2027/
