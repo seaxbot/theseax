@@ -13306,6 +13306,15 @@
    "result": "declined",
    "batch": "0102-ice-1339",
    "note": "groups desk 13:02 run, crosspost; found in Declined at 13:41 (back-on group, first new refusal: wait 7 days)"
+  },
+  {
+   "g": "thurrock-mums-and-dads",
+   "s": "next-lilo-and-stitch-raincoat-recall-pfas-essex-parents-january-2027",
+   "t": 1798897381143,
+   "h": "Next recalls Lilo and Stitch raincoat over 'serious chemical risk'",
+   "result": "pending",
+   "batch": "0102-recall-1342-single",
+   "note": "groups desk 13:02 run, single; back-on group, submitted for admin approval"
   }
  ],
  "joins": [
