@@ -14,17 +14,6 @@
  ],
  "items": [
   {
-   "id": "https://theseax.com/story/east-tilbury-level-crossing-residents-council-meeting-bridge-january-2027/",
-   "url": "https://theseax.com/story/east-tilbury-level-crossing-residents-council-meeting-bridge-january-2027/",
-   "title": "East Tilbury residents urged to fill council meeting over level crossing",
-   "summary": "A campaigner says closed barriers cut the village off for about four hours a day. He wants a guaranteed bridge before many more homes are built.",
-   "content_text": "A campaigner says closed barriers cut the village off for about four hours a day. He wants a guaranteed bridge before many more homes are built.",
-   "date_published": "2027-01-02T12:30:26Z",
-   "tags": [
-    "News"
-   ]
-  },
-  {
    "id": "https://theseax.com/story/east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027/",
    "url": "https://theseax.com/story/east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027/",
    "title": "East Tilbury villagers asked to fill council gallery over level crossing waits",
@@ -32,7 +21,7 @@
    "content_text": "A resident who tracks the trains says two crossings are shut at the same time for more than four hours a day. He wants a bridge before new homes are built.",
    "date_published": "2027-01-02T12:13:35Z",
    "tags": [
-    "Courts"
+    "News"
    ]
   },
   {
@@ -669,6 +658,17 @@
    "summary": "A police volunteer, a care home breakfast assistant and a husband and wife are on the King's list. Read all their stories.",
    "content_text": "A police volunteer, a care home breakfast assistant and a husband and wife are on the King's list. Read all their stories.",
    "date_published": "2026-12-30T22:30:37Z",
+   "tags": [
+    "News"
+   ]
+  },
+  {
+   "id": "https://theseax.com/story/braintree-100-household-energy-payment-bands-a-to-d-2027/",
+   "url": "https://theseax.com/story/braintree-100-household-energy-payment-bands-a-to-d-2027/",
+   "title": "Braintree households in bands A to D due £100 energy payment",
+   "summary": "Direct debit payers should be paid automatically. Others will get a letter on giving bank details between 5 January and 31 March.",
+   "content_text": "Direct debit payers should be paid automatically. Others will get a letter on giving bank details between 5 January and 31 March.",
+   "date_published": "2026-12-30T20:22:33Z",
    "tags": [
     "News"
    ]

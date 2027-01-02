@@ -2,7 +2,7 @@
 
 **A resident who tracks the trains says two crossings are shut at the same time for more than four hours a day. He wants a bridge before new homes are built.**
 
-Published by The Seax (https://theseax.com/), independent Essex news. Place: East Tilbury, Thurrock, Essex, England. Published: Saturday 2 January 2027, 12:13 (UK time). Section: Courts. Topic: Transport.
+Published by The Seax (https://theseax.com/), independent Essex news. Place: East Tilbury, Thurrock, Essex, England. Published: Saturday 2 January 2027, 12:13 (UK time). Section: News. Topic: Transport.
 
 ## Key points
 
