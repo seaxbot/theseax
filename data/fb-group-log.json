@@ -12793,6 +12793,15 @@
    "result": "pending",
    "batch": "0102-leighfolk-1029-single",
    "note": "groups desk 10:02 run, single"
+  },
+  {
+   "g": "spotted-in-frinton-9934",
+   "s": "essex-sunshine-saturday-holiday-bookings-atol-scam-warning-2-january-2027",
+   "t": 1798885980000,
+   "h": "Booking a 2027 holiday today? Check these things before you pay",
+   "result": "live",
+   "batch": "0102-holiday-1033-single",
+   "note": "groups desk 10:02 run, single"
   }
  ],
  "joins": [
