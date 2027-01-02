@@ -14,7 +14,9 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ear
 
 Someone riding an electric scooter has carved tracks into the course at Colne Valley Golf Club in Earls Colne, according to a post on the village's Facebook page.
 
-Beccy Barker Smith shared pictures on New Year's Day under the words "Sad start to the new year". They show a wide ring gouged into one green and a scar running up to a hole. Looping tyre marks cover a stretch of grass elsewhere on the course.
+Beccy Barker Smith shared pictures on New Year's Day under the words "Sad start to the new year".
+
+They show a wide ring gouged into one green and a scar running up to a hole. Looping tyre marks cover a stretch of grass elsewhere on the course.
 
 ## What does the post say happened?
 
