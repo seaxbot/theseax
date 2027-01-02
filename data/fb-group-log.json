@@ -13189,6 +13189,51 @@
    "result": "live",
    "batch": "0102-hmo-1327-single",
    "note": "groups desk 13:02 run, single; back-on group, in the feed at once"
+  },
+  {
+   "g": "silver-end-news-and-events",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896675387,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1330",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "beaulieu-springfield-community-1517",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896675432,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1330",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "coggeshall-essex-4914",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896675474,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1330",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "essex-uk-community-2437",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896675513,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1330",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "saffron-walden-community-1044",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896675549,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1330",
+   "note": "groups desk 2 Jan 13:02 run"
   }
  ],
  "joins": [
