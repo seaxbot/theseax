@@ -12784,6 +12784,15 @@
    "result": "live",
    "batch": "0102-holiday-1025-single",
    "note": "groups desk 10:02 run, single"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "leigh-folk-festival-2027-applications-deadline-extended-17-january",
+   "t": 1798885740000,
+   "h": "Leigh Folk Festival gives musicians until 17 January to apply to play",
+   "result": "pending",
+   "batch": "0102-leighfolk-1029-single",
+   "note": "groups desk 10:02 run, single"
   }
  ],
  "joins": [
