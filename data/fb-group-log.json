@@ -13180,6 +13180,15 @@
    "result": "live",
    "batch": "0102-golf-1324",
    "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "shoebury-community-group-1895",
+   "s": "southend-shared-houses-hmo-10-per-cent-limit-draft-local-plan-january-2027",
+   "t": 1798896443904,
+   "h": "Southend: three neighbourhoods have nine in 10 of city's shared houses",
+   "result": "live",
+   "batch": "0102-hmo-1327-single",
+   "note": "groups desk 13:02 run, single; back-on group, in the feed at once"
   }
  ],
  "joins": [
