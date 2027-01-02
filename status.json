@@ -1,0 +1,21 @@
+{
+ "at": "2027-01-02T13:54:30+00:00",
+ "pages": [
+  {
+   "month": "december 2026",
+   "url": "https://www.nmc.org.uk/concerns-nurses-midwives/hearings/hearings-sanctions/hearings-december-2026/",
+   "rows": 98,
+   "essex": 3
+  },
+  {
+   "month": "january 2027",
+   "url": "https://www.nmc.org.uk/concerns-nurses-midwives/hearings/hearings-sanctions/hearings-january-2027/",
+   "rows": 65,
+   "essex": 3
+  }
+ ],
+ "rowsSeen": 163,
+ "essexRows": 11,
+ "docsFetched": 0,
+ "errors": []
+}
