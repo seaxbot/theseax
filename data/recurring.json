@@ -1,0 +1,9 @@
+{
+ "_about": "Jobs the dispatcher starts at set UK times, because GitHub's own timers run late (owner, 2 Jan 2027). days: 0 is Monday. late: minutes after the slot it may still start.",
+ "jobs": [
+  {"workflow": "bulletin.yml", "times": ["06:40"], "days": [0,1,2,3,4,5,6], "late": 25, "inputs": {"slot": "am"}},
+  {"workflow": "bulletin.yml", "times": ["16:40"], "days": [0,1,2,3,4,6], "late": 25, "inputs": {"slot": "pm"}},
+  {"workflow": "bulletin.yml", "times": ["18:20"], "days": [5], "late": 25, "inputs": {"slot": "pm"}},
+  {"workflow": "gapdesk.yml", "times": ["07:00","09:00","11:00","13:00","15:00","17:00","19:00","21:00"], "days": [0,1,2,3,4,5,6], "late": 60, "inputs": {}}
+ ]
+}

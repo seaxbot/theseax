@@ -37,8 +37,9 @@ jobs:
           mkdir -p /tmp/q
           if git fetch -q --depth 1 origin fb-queue; then git show FETCH_HEAD:usage.jsonl > /tmp/q/usage.jsonl 2>/dev/null || true; fi
           if git fetch -q --depth 1 origin feed-data; then git show FETCH_HEAD:triage-usage.jsonl > /tmp/triage-usage.jsonl 2>/dev/null || true; fi
+          if git fetch -q --depth 1 origin gap-data; then git show FETCH_HEAD:gap-usage.jsonl > /tmp/gap-usage.jsonl 2>/dev/null || true; fi
           # Hard stop under the owner's $99.50 monthly API credit (resets on the 6th)
-          python3 tools/apispend.py check /tmp/q/usage.jsonl /tmp/triage-usage.jsonl || exit 0
+          python3 tools/apispend.py check /tmp/q/usage.jsonl /tmp/triage-usage.jsonl /tmp/gap-usage.jsonl || exit 0
           python3 -u tools/fbqueue.py /tmp/q
       - name: Save to the fb-queue branch
         run: |

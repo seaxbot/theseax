@@ -1,0 +1,47 @@
+name: Gap desk (Claude API credits)
+# Owner, 2 Jan 2027: scan NewsNow every 2 hours for stories we are missing, stand them up, write drafts. On GitHub and the
+# monthly API credits, not his Claude plan. Started by the dispatcher (data/recurring.json) because GitHub's own timers run late.
+# PUBLIC REPOSITORY: findings are encrypted before they are saved, and the log prints counts only.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/gapdesk.yml", "tools/gapdesk.py"]
+permissions:
+  contents: write
+  id-token: write
+concurrency: gapdesk
+jobs:
+  gaps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: cat data/anthropic-wif.env >> "$GITHUB_ENV"
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            require('fs').writeFileSync('/tmp/gha-jwt', await core.getIDToken('https://api.anthropic.com'));
+      - name: Find gaps and stand them up
+        env:
+          ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-jwt
+        run: |
+          mkdir -p /tmp/feeds /tmp/state /tmp/out
+          git fetch -q --depth 1 origin feed-data && git archive FETCH_HEAD newsnow.json items.json triage-usage.jsonl | tar -x -C /tmp/feeds
+          if git fetch -q --depth 1 origin gap-data; then git archive FETCH_HEAD | tar -x -C /tmp/state; fi
+          if git fetch -q --depth 1 origin fb-queue; then git show FETCH_HEAD:usage.jsonl > /tmp/fbq-usage.jsonl 2>/dev/null || true; fi
+          python3 tools/apispend.py check /tmp/state/gap-usage.jsonl /tmp/feeds/triage-usage.jsonl /tmp/fbq-usage.jsonl || exit 0
+          pip install -q anthropic
+          python3 -u tools/gapdesk.py /tmp/feeds /tmp/state /tmp/out
+      - name: Encrypt and save to the gap-data branch
+        run: |
+          cd /tmp/state
+          if [ -f /tmp/out/findings.json ] && python3 -c "import json,sys;d=json.load(open('/tmp/out/findings.json'));sys.exit(0 if d['drafts'] or d['leads'] else 1)"; then
+            openssl cms -encrypt -binary -aes256 -outform PEM -in /tmp/out/findings.json -out "findings-$(date -u +%Y%m%d-%H%M).pem" "$GITHUB_WORKSPACE/data/gapdesk.crt"
+          fi
+          find . -name 'findings-*.pem' | sort | head -n -24 | xargs -r rm -f
+          [ -f gap-usage.jsonl ] && tail -n 3000 gap-usage.jsonl > u && mv u gap-usage.jsonl
+          rm -rf .git; git init -q -b gap-data; git config user.name "The Seax gap desk"; git config user.email "seaxbot@users.noreply.github.com"
+          git add -A && git commit -qm "Gaps $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gap-data

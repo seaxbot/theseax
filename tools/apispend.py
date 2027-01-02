@@ -4,7 +4,7 @@
 Owner, 19 Dec 2026 01:03: "stay under $99.50 worth... it resets on 6th of every month".
 Every job that calls the Claude API runs `python3 tools/apispend.py check LOG...` first and skips its call if this
 exits non-zero. LOG files are the jobs' usage logs (one JSON line per call with t, input_tokens, output_tokens):
-feed-data:triage-usage.jsonl and fb-queue:usage.jsonl. Spend is also paced: each UTC day may use only an even
+feed-data:triage-usage.jsonl, fb-queue:usage.jsonl and gap-data:gap-usage.jsonl. Spend is also paced: each UTC day may use only an even
 share of what is left until the next reset on the 6th (owner, 19 Dec 2026 01:10: "plan that out"). Prices: Claude Haiku 5.5, platform.claude.com pricing,
 19 Dec 2026 (USD per million tokens; prompts over 100k tokens cost five times as much).
 """
@@ -24,7 +24,14 @@ def month_start(now):
     return dt.datetime(y, m, 6, tzinfo=dt.timezone.utc)
 
 
+SONNET = {"in": 2.0, "out": 10.0, "write": 2.5, "read": 0.10, "search": 0.01}   # Sonnet 5.6, platform.claude.com, 2 Jan 2027
+
+
 def cost(u):
+    if "sonnet" in str(u.get("model", "")):
+        g = lambda k: u.get(k) or 0
+        tok = g("input_tokens") * SONNET["in"] + g("output_tokens") * SONNET["out"] + g("cache_write") * SONNET["write"] + g("cache_read") * SONNET["read"]
+        return (tok / 1e6 + g("searches") * SONNET["search"]) * MARGIN
     i, o = u.get("input_tokens") or 0, u.get("output_tokens") or 0
     pi, po = PRICE["big" if i > 100_000 else "small"]
     return (i * pi + o * po) / 1e6 * MARGIN
