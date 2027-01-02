@@ -11,7 +11,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Thu
 
 ## The story
 
-Essex Police have brought in a dispersal order in Thurrock after a large group of cars was reported driving dangerously in several places on New Year's night.
+Essex Police have brought in a dispersal order in Thurrock after a large group of cars was reported being driven antisocially in several places on New Year's night.
 
 The first calls came in at about 10.40pm on Friday, saying around 50 cars were "racing" at Lakeside retail park.
 
