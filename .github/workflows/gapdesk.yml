@@ -4,9 +4,6 @@ name: Gap desk (Claude API credits)
 # PUBLIC REPOSITORY: findings are encrypted before they are saved, and the log prints counts only.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [".github/workflows/gapdesk.yml", "tools/gapdesk.py"]
 permissions:
   contents: write
   id-token: write

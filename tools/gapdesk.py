@@ -168,8 +168,8 @@ style = open(os.path.join(ROOT, "ops", "style.md"), encoding="utf-8").read()
 m0 = re.search(r"(?ms)^#+ .*TELL THE STORY.*?(?=^#+ )", style); tell = (m0.group(0) if m0 else "")[:3500]
 def tools():
     loc = {"type": "approximate", "region": "Essex", "country": "GB", "timezone": "Europe/London"}
-    return [{"type": "web_search_20250305", "name": "web_search", "max_uses": 4, "blocked_domains": BANNED, "user_location": loc},
-            {"type": "web_fetch_20250910", "name": "web_fetch", "max_uses": 4, "blocked_domains": BANNED, "max_content_tokens": 7000}]
+    return [{"type": "web_search_20250305", "name": "web_search", "max_uses": 3, "blocked_domains": BANNED, "user_location": loc},
+            {"type": "web_fetch_20250910", "name": "web_fetch", "max_uses": 3, "blocked_domains": BANNED, "max_content_tokens": 5000}]
 def stand_up(g):
     its = [new[i] for i in g["items"] if isinstance(i, int) and 0 <= i < len(new)]
     tips = "\n".join(f"- {x['outlet']}: {x['title']} {x['summary']} {x.get('url','')}" for x in its)
@@ -229,6 +229,8 @@ for g in gaps:
     its = [new[i] for i in g["items"] if isinstance(i, int) and 0 <= i < len(new)]
     base = {"event": g.get("event"), "place": g.get("place"), "score": g.get("score"), "check": g.get("check"), "seenIn": sorted({x["outlet"] for x in its})}
     if jobs >= MAX_JOBS or day_spend() >= DAY_CAP or (g.get("score") or 0) < 5:
+        if (g.get("score") or 0) >= 6:   # worth a look: leave its headlines unseen, so the next run tries it
+            for x in its: seen.pop(key(x["title"]), None)
         findings["leads"].append({**base, "why": "Not looked into yet."}); continue
     jobs += 1
     try: r, read = stand_up(g)
