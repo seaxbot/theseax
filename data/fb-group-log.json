@@ -12892,6 +12892,15 @@
    "result": "live",
    "batch": "0102-ice-1233-single",
    "note": "groups desk 12:20 run, single"
+  },
+  {
+   "g": "halstead-things-going-on",
+   "s": "earls-colne-golf-course-greens-damaged-electric-scooter-january-2027",
+   "t": 1798893366004,
+   "h": "Colne Valley Golf Club greens damaged by e-scooter",
+   "result": "pending",
+   "batch": "0102-golf-1236-single",
+   "note": "groups desk 12:20 run, single; submitted for admin approval; first post since BACK ON 2 Jan"
   }
  ],
  "joins": [
