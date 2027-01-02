@@ -11,9 +11,11 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ess
 
 ## The story
 
-"I look like your typical blonde Essex girl," says Maddy, who describes herself as having hair extensions and wearing fake tan.
+"I look like your typical blonde Essex girl," says Maddy Travis, who describes herself as having hair extensions and wearing fake tan.
 
 She believes people make assumptions because of that, and overlook how bright she is. Maddy has a law degree, and the assistant buyer hopes being underestimated will help her win The Traitors, which returned to BBC One on New Year's Day.
+
+Before the show, she spent time at Backhouse Solicitors in Duke Street, Chelmsford.
 
 She is the only one of the 23 players listed as coming from Essex, and the youngest. They have gathered at a castle in the Scottish Highlands, where Claudia Winkleman is once again in charge and up to £120,000 is at stake.
 
