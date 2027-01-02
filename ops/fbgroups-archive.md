@@ -2504,3 +2504,13 @@ Groups today (Fri 1 Jan): 132 of 250 (381 posts) at 19:12.
 - Notifications: no warning, no decline. New comments on Farage posts (Basildon laindon, OFFICIAL SPOTTED IN CLACTON, Spotted: St. Osyth, Spotted in Jaywick, Holland on sea) and on posts in Your Southend, Maldon Essex Local, Witham Community Group, Your East Tilbury: not opened, none replied to.
 - NEXT (21:02): recheck the big waiting groups above for room (Farage until midnight).
 Groups today (Fri 1 Jan): 133 of 250 (382 posts) at 20:1x.
+
+# GROUPS DESK NOTE (1 Jan 21:02 run, Fri): FARAGE STILL HAS NO GROUP IN REACH. 1 POST CLICK, 1 GROUP POST (LIVE). NO WARNING, NO RATE LIMIT.
+- Composer The Seax, fbcheck OK, legal check x3, story picture (cigarette) in the preview. Chrome reachable.
+- ELLEN NEWTON: EPChelmsford and Facebook search "Ellen Newton found" checked about 21:05: still missing, only the original appeal. No new group for the appeal.
+- FARAGE (71 groups): no new group. Checked live about 21:08 to 21:12: Essex Is United (3 waiting), Chigwell Row (2, review pending), Colchester community page (3, review pending), Chelmsford Gossip (3), Chelmsford Community Group Essex 8655 (4, review pending), Chelmsford and Maldon Community (3), Wickford Village Group (2), East Tilbury-Tilbury-Chadwell-Grays (3, review), Southend Notice Board (3).
+- HEALTH CHECK (now 86 groups): about 21:16 single to Burnham-on-Crouch Community Group UNCENSORED (10.4K, nothing pending), LIVE at once. Maldon angle: biggest fall in smoking in Essex, 12.6% to 6.0%.
+- Queue (21:00 build): 0 ready. Pitsea fail-to-stop petition still held (children's deaths, court case). No new weight 6+ story since 15:34 (Traitors story 21:00 is weight 4).
+- Notifications: no warning, no decline. New comments on posts in Maldon Essex Local, Your East Tilbury, Tiptree Community Group, Our Thurrock Community, Spotted in Clacton (UNFILTERED), Frinton talk, Spotted In Holland On Sea, Spotted in Jaywick: not opened, none replied to.
+- NEXT (22:02): recheck the big waiting groups above for room (Farage until midnight).
+Groups today (Fri 1 Jan): 133 of 250 (383 posts) at 21:1x.

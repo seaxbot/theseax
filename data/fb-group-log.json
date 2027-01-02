@@ -14369,9 +14369,18 @@
    "s": "next-lilo-and-stitch-raincoat-recall-pfas-essex-parents-january-2027",
    "t": 1798872176438,
    "h": "Next recalls Lilo and Stitch raincoat over 'serious chemical risk'",
-   "result": "pending",
+   "result": "live",
    "batch": "0102-recall-0642-single",
-   "note": "groups desk 06:02 run, single, submitted to admins for approval, recall picture"
+   "note": "groups desk 06:02 run, single, submitted to admins for approval, recall picture; admin approved about 06:43 (notification)"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "thurrock-dispersal-order-cars-racing-lakeside-aveley-grays-2-january-2027",
+   "t": 1798872431507,
+   "h": "Thurrock: dispersal order after 50 cars reported 'racing' at Lakeside",
+   "result": "live",
+   "batch": "0102-thurrock-0646-single",
+   "note": "groups desk 06:02 run, single, map preview"
   }
  ],
  "joins": [

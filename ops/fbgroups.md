@@ -434,16 +434,6 @@ At 12:14:55 a Post click (mild Christmas Day story, single from Spotted in Harlo
 This run before the block (4 Post clicks, 12:05 to 12:12, 3 minutes apart, fbcheck OK, composer The Seax): Christmas page single to Laindon residents (approved, live); Southend Christmas guide to The original City of Southend + Our Southend (both live; fact: Stock Road and Leigh Marshes tips shut 25, 26 Dec, 1 Jan); Wethersfield council leader letter from Your East Tilbury + Our Thurrock, West Thurrock, Spotted in Frinton (live, crosspost notices) and Frinton talk, Spotted St Osyth, Saffron Walden Community, Canvey Island chat (UNCONFIRMED: no crosspost notice by 12:16, possibly hit by the limit). Approvals logged: Our Southend Christmas page, Gosfield Wethersfield. KELLY still held (09:34 summary change, owner to confirm). Big pending-blocked groups re-checked 12:03 to 12:13: still pending in Essex Is United (2), Epping Community Group (5), Maldon Essex Local, OFFICIAL SPOTTED IN CLACTON, Colchester Community Notice Board, South Ockendon News, Westcliff, Wickford Chit Chat, spotted in clacton and surrounding, East Tilbury-Tilbury-Chadwell, Epping Forest Life (2), Rayleigh peoples group, News Around Basildon.
 NEXT (owner unpaused at 12:20, posting from 13:00): first re-check the four unconfirmed Wethersfield groups in my_posted_content, then post at the gentler pace set at the top of this file.
 
-# GROUPS DESK NOTE (1 Jan 21:02 run, Fri): FARAGE STILL HAS NO GROUP IN REACH. 1 POST CLICK, 1 GROUP POST (LIVE). NO WARNING, NO RATE LIMIT.
-- Composer The Seax, fbcheck OK, legal check x3, story picture (cigarette) in the preview. Chrome reachable.
-- ELLEN NEWTON: EPChelmsford and Facebook search "Ellen Newton found" checked about 21:05: still missing, only the original appeal. No new group for the appeal.
-- FARAGE (71 groups): no new group. Checked live about 21:08 to 21:12: Essex Is United (3 waiting), Chigwell Row (2, review pending), Colchester community page (3, review pending), Chelmsford Gossip (3), Chelmsford Community Group Essex 8655 (4, review pending), Chelmsford and Maldon Community (3), Wickford Village Group (2), East Tilbury-Tilbury-Chadwell-Grays (3, review), Southend Notice Board (3).
-- HEALTH CHECK (now 86 groups): about 21:16 single to Burnham-on-Crouch Community Group UNCENSORED (10.4K, nothing pending), LIVE at once. Maldon angle: biggest fall in smoking in Essex, 12.6% to 6.0%.
-- Queue (21:00 build): 0 ready. Pitsea fail-to-stop petition still held (children's deaths, court case). No new weight 6+ story since 15:34 (Traitors story 21:00 is weight 4).
-- Notifications: no warning, no decline. New comments on posts in Maldon Essex Local, Your East Tilbury, Tiptree Community Group, Our Thurrock Community, Spotted in Clacton (UNFILTERED), Frinton talk, Spotted In Holland On Sea, Spotted in Jaywick: not opened, none replied to.
-- NEXT (22:02): recheck the big waiting groups above for room (Farage until midnight).
-Groups today (Fri 1 Jan): 133 of 250 (383 posts) at 21:1x.
-
 # GROUPS DESK NOTE (1 Jan 22:02 run, Fri): TRAITORS PUSH, 6 POST CLICKS, 30 GROUPS (17 LIVE, 13 PENDING). NO WARNING, NO RATE LIMIT.
 - Composer The Seax every time, fbcheck OK, legal check x3 (her words only, no Traitor/Faithful, no "no spoilers", no looks), Maddy picture in every preview, 5 groups a click. Chrome reachable.
 - ELLEN NEWTON: EPChelmsford and our story checked about 22:03: still missing, no update. No new group for the appeal.
@@ -623,3 +613,14 @@ NO LIMIT ON DECLINES OR REMOVALS (owner, 29 Nov 2026: "unpause facebook groups a
 - Notifications: no warning, no decline. Comments on posts in OFFICIAL SPOTTED IN CLACTON, Gosfield and Halstead, Maldon Essex Local, Clacton On Sea Community Page, Frinton talk, Tiptree Community Group: not opened, none replied to. Shares in Tiptree Network and Spotted in Clacton (UNFILTERED).
 - NEXT (Sat 06:02): Traitors push runs on until 20:00 Sat; check the live story first (episode two at 8pm). Farage push ended at midnight.
 Groups today (Fri 1 Jan): 133 of 250 (441 posts) at 23:27.
+
+# GROUPS DESK NOTE (2 Jan 06:02 run, Sat): 11 POST CLICKS, ALL SINGLES, 11 GROUPS (9 LIVE, 1 PENDING, 1 APPROVED). NO WARNING, NO RATE LIMIT.
+- Composer The Seax every time, fbcheck OK, legal check x3, story picture in every preview, at least 4 minutes between Post clicks. Chrome reachable. Queue ignored (built 01:52, over 2 hours old).
+- ELLEN NEWTON: EPChelmsford, our story and a Facebook search checked about 06:03: still missing, no found update. 06:13 South Woodham Ferrers Community Chat (live, owner's exact wording). Out: Chelmsford Gossip (3 waiting), I Love Stansted Mountfitchet (3 waiting: the log's "live" year-in-review post there is still pending).
+- THURROCK DISPERSAL ORDER (until 8am today, so no more after 08:00): 06:05 West Thurrock, 06:09 Your East Tilbury, 06:47 Our Thurrock Community (all live, map preview).
+- TRAITORS (53 groups): 06:17 We Love Leigh-on-Sea (live; its one Seax post today). Free general groups that fit are few: Essex Is United still has 3 waiting.
+- FACIAL RECOGNITION (the lead): 06:30 The original City of Southend On Sea Group, 06:34 Frinton talk, 06:38 Spotted in Jaywick (all live; Southend or Clacton angle, police claim and campaigners' view in every post).
+- NEXT RAINCOAT RECALL: 06:22 Essex Parents (pending), 06:26 Essex Kids (live), 06:42 Our Southend (admin approved about 06:43, live).
+- Notifications: no warning, no decline. Two "admin approved your post in Chelmsford Community (UK)" at about 06:46 (not matched to a log line). Comments in Clacton On Sea Community Page, Mersea Locals: not opened, none replied to.
+- NEXT (07:02): Traitors push until 20:00 (check the live story before wording after 8pm); facial recognition to Colchester and Southend-side groups with nothing waiting (Our Southend has had the recall); recall to Halstead Mummies, Essex UK Community and general town groups; Ellen recheck first.
+Groups today (Sat 2 Jan): 11 of 250 (11 posts) at 06:47.
