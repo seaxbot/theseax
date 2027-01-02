@@ -14291,6 +14291,15 @@
    "result": "live",
    "batch": "0102-thurrock-0606-single",
    "note": "groups desk 06:02 run, single, map preview"
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "thurrock-dispersal-order-cars-racing-lakeside-aveley-grays-2-january-2027",
+   "t": 1798870174126,
+   "h": "Thurrock: dispersal order after 50 cars reported 'racing' at Lakeside",
+   "result": "live",
+   "batch": "0102-thurrock-0609-single",
+   "note": "groups desk 06:02 run, single, map preview"
   }
  ],
  "joins": [
