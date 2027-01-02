@@ -15,6 +15,7 @@ jobs:
         with: { fetch-depth: 1 }
       - run: |
           python3 tools/rotate_fblog.py
+          python3 tools/trim_fbgroups.py
           git config user.name "The Seax scheduler"; git config user.email "seaxbot@users.noreply.github.com"
-          git add data/fb-group-log.json data/fb-group-log-archive.json
+          git add data/fb-group-log.json data/fb-group-log-archive.json ops/fbgroups.md ops/fbgroups-archive.md
           git diff --cached --quiet || (git commit -qm "Rotate Facebook groups log" && (git push -q || (git pull -q --rebase && git push -q)))
