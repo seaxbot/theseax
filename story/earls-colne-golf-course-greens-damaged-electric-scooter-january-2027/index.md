@@ -28,6 +28,8 @@ She described it as criminal damage. The post does not say whether it has been r
 
 The 18-hole parkland course is off Station Road and dates from 1991. The River Colne runs through it.
 
+It is a family-run business. Companies House lists Tom Smith and Jennifer Smith as the people with significant control of the company.
+
 ## How much could it cost?
 
 Each green would cost in the region of £80,000 to £90,000 to replace, she says. The Seax has not been able to check that figure independently.
@@ -53,6 +55,7 @@ Do you use the footpath, or play the course? Tell us at news@theseax.com.
 - [Colne Valley Golf Club](https://www.colnevalleygolfclub.co.uk/about-colne-valley-golf-club/)
 - [GOV.UK: electric scooter rules](https://www.gov.uk/electric-scooter-rules)
 - [GOV.UK: guidance on powered transporters](https://www.gov.uk/government/publications/powered-transporters/information-sheet-guidance-on-powered-transporters)
+- [Companies House: Colne Valley Golf Club Ltd](https://find-and-update.company-information.service.gov.uk/company/12980126/persons-with-significant-control)
 
 ---
 Story page: https://theseax.com/story/earls-colne-golf-course-greens-damaged-electric-scooter-january-2027/
