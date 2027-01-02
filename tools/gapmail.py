@@ -23,7 +23,7 @@ live = {s.get("id") for k in ("stories", "courts", "community", "official") for 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gapsame
 ed = json.load(open("edition.json"))
-drafts = {k: v for k, v in drafts.items() if k not in live and not gapsame.same(v.get("story") or {}, ed)}
+drafts = {k: v for k, v in drafts.items() if k not in live and not (gapsame.same(v.get("story") or {}, ed) or (0, 0, False))[2]}
 json.dump(files, open(PEND, "w"))
 e = lambda s: html.escape(str(s or ""))
 a = lambda s: f'<a href="{e(s.get("url"))}">{e(s.get("name") or s.get("url"))}</a>' if str(s.get("url") or "").startswith("http") else e(s.get("name"))

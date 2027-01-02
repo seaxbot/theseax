@@ -239,8 +239,8 @@ for g in gaps:
     if not r: findings["leads"].append({**base, "why": "The check gave no clear answer."}); continue
     if r.get("decision") == "draft":
         dup = gapsame.same(r.get("story") or {}, ed)
-        if dup: findings["dropped"].append({**base, "why": f"Already on the site: {dup[0]}"}); continue
-        p = problems(r)
+        if dup and dup[2]: findings["dropped"].append({**base, "why": f"Already on the site: {dup[0]}"}); continue
+        p = problems(r) + ([f"may repeat our story: {dup[1]}"] if dup else [])
         findings["drafts"].append({**base, "route": r.get("route"), "why": r.get("why"), "sources": r.get("sources"), "problems": p, "story": r.get("story")})
     elif r.get("decision") == "lead":
         findings["leads"].append({**base, "why": r.get("why"), "sources": r.get("sources")})
