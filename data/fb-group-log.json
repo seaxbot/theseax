@@ -13162,6 +13162,24 @@
    "result": "pending",
    "batch": "0102-ice-1321",
    "note": "groups desk 13:02 run, crosspost; held for admin approval"
+  },
+  {
+   "g": "earls-colne-3395",
+   "s": "earls-colne-golf-course-greens-damaged-electric-scooter-january-2027",
+   "t": 1798896267069,
+   "h": "Colne Valley Golf Club greens damaged by e-scooter",
+   "result": "live",
+   "batch": "0102-golf-1324",
+   "note": "groups desk 13:02 run, crosspost; back-on group, shown in the feed at once"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "earls-colne-golf-course-greens-damaged-electric-scooter-january-2027",
+   "t": 1798896267111,
+   "h": "Colne Valley Golf Club greens damaged by e-scooter",
+   "result": "live",
+   "batch": "0102-golf-1324",
+   "note": "groups desk 2 Jan 13:02 run"
   }
  ],
  "joins": [
