@@ -1,8 +1,10 @@
 {
- "at": "2027-01-02T09:29:04Z",
+ "at": "2027-01-02T10:31:40Z",
  "policeRead": true,
  "newestPolice": "2027-01-02T07:00:00Z",
- "published": [],
+ "published": [
+  "southend-shared-houses-hmo-10-per-cent-limit-draft-local-plan-january-2027"
+ ],
  "policeAlert": "",
- "note": "09:22 run: police page 1 read, nothing new. BBC, Nub News and Hello Rayo links still cannot be opened (fetch permission not answered). Done: M93e91 (M11 BMW appeal, already covered), M3fd50 (Hyrox, BBC the only source), Mf9975 (A128 crash, no injuries, one outlet only). Left in the queue, unread: M66fc8 (A127, looks like the covered Boxing Day crash but not confirmed), M21832, M77502, M5ffc6. Current flood position not checked. Owner already emailed about the fetch problem at 15:30 on 1 Jan."
+ "note": "10:22 run: police page 1 read, nothing new. Done: M21832 (HMOs, published with Southend detail), M77502 (Farage wedding, already covered, no on-record confirmation found), M5ffc6 (flood warning for drivers: page not readable; GOV.UK flood page at 07:14 showed no alerts for Essex), M66fc8 (A127: page not readable; searches and the police page show only the covered Boxing Day crash). Left in the queue: Mb9f3f (East Tilbury crossing, page not readable, no second source found). Nub News and Hello Rayo links still refused for fetch permission."
 }
