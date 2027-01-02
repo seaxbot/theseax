@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T10:31:40Z",
+ "at": "2027-01-02T12:28:48Z",
  "policeRead": true,
  "newestPolice": "2027-01-02T07:00:00Z",
  "published": [
-  "southend-shared-houses-hmo-10-per-cent-limit-draft-local-plan-january-2027"
+  "east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027"
  ],
  "policeAlert": "",
- "note": "10:22 run: police page 1 read, nothing new. Done: M21832 (HMOs, published with Southend detail), M77502 (Farage wedding, already covered, no on-record confirmation found), M5ffc6 (flood warning for drivers: page not readable; GOV.UK flood page at 07:14 showed no alerts for Essex), M66fc8 (A127: page not readable; searches and the police page show only the covered Boxing Day crash). Left in the queue: Mb9f3f (East Tilbury crossing, page not readable, no second source found). Nub News and Hello Rayo links still refused for fetch permission."
+ "note": "12:20 run: police page 1 read, nothing new. Published East Tilbury crossings from two readable outlets. Nub News links still refused for fetch permission."
 }
