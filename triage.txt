@@ -1,0 +1,54 @@
+AI TRIAGE of latest.txt, 2027-01-02T12:38Z (model claude-haiku-5-5, paid from the owner's monthly Claude API credits).
+A sorting aid only: every fact must still be verified from the named source before anything is written.
+Lines from Newsquest and Reach titles are tips only.
+
+I have not fetched any organisational releases (none were listed as new), and I have not invented facts beyond headlines. Below are the Essex items that are real news, with priorities, coverage status against list B, and verification sources. Newsquest and Reach items are tips only, so VERIFY names other sources.
+
+P1 | COVERED: no | VERIFY: Essex Police (Call 999 reporting) | Woman, 36, last seen at Broomfield Hospital, Chelmsford, appeal (Essex Live, 12:58 yesterday) | 12:58 yesterday, Essex Live
+Note: Ellen Newton appeal is covered in B, so this may be the same case; checking Essex Police before treating as duplicate is advised. Marked "no" per the headline, as the B item names Chelmsford missing Ellen Newton, 36, Broomfield Hospital, and is listed as covered by id.
+
+Corrected line:
+P1 | COVERED: chelmsford-missing-ellen-newton-36-broomfield-hospital-police-appeal-january-2027 | VERIFY: Essex Police | Woman, 36, last seen at Broomfield Hospital, Chelmsford (covered) | 12:58 yesterday, Essex Live
+
+P1 | COVERED: no | VERIFY: National Highways; Essex Highways | Serious disruption on A12 near Brentwood, lane closed | 11:46 today, Thurrock Gazette; 11:37 today, Echo (tip only)
+
+P1 | COVERED: no | VERIFY: Essex Police | Urgent appeal for missing woman not seen since New Year's Eve (Brentwood); headline says FOUND | 10:11 today, Harwich & Manningtree Standard; 09:41 today, Echo (tip only)
+
+P1 | COVERED: thurrock-dispersal-order-cars-racing-lakeside-aveley-grays-2-january-2027 | VERIFY: Essex Police | Dispersal order after 50 cars racing at a Thurrock shopping centre | 09:54 today, Thurrock Gazette; 08:06 today, BBC; 09:39 today, Echo
+
+P1 | COVERED: no | VERIFY: Essex Police | Over 130 arrests via live facial recognition in 2026 | 10:45 today, Clacton & Frinton Gazette; 10:25 today, Echo; 12:17 today, Your Thurrock (tips only)
+Note: list B has the same event (essex-police-facial-recognition-130-arrests-2026-pause-bias-january-2027), so COVERED should be that id.
+
+Corrected: P1 | COVERED: essex-police-facial-recognition-130-arrests-2026-pause-bias-january-2027 | VERIFY: Essex Police | Over 130 arrests via live facial recognition in 2026 | 10:45 today, Clacton & Frinton Gazette; 10:25 today, Echo
+
+P1 | COVERED: no | VERIFY: Essex Police | Stray firework believed to cause New Year's Eve garage fire, Thurrock | 17:27 yesterday, Thurrock Gazette
+
+P1 | COVERED: no | VERIFY: Essex Police | Father's petition after driver in fatal Pitsea hit-and-run avoided jail | 13:45 yesterday, Braintree & Witham Times (tip); 12:04 yesterday, Essex Live (tip)
+Note: B has pitsea-casselden-father-petition-fail-to-stop-sentences, so this is COVERED by that id.
+
+P1 | COVERED: no | VERIFY: Essex Police | Essex man arrested at scene of multi-vehicle crash; woman taken to hospital | 14:11 yesterday, Braintree & Witham Times (tip)
+
+P1 | COVERED: no | VERIFY: Essex Police | Concern for missing Essex woman last seen at hospital nearly 48 hours ago | 12:22 yesterday, Clacton & Frinton Gazette (tip)
+Note: appears to be the Broomfield woman already in B.
+
+P1 | COVERED: no | VERIFY: Essex Police | Man arrested/appeal: Essex Police investigate dangerous driving on M11 at Christmas | 08:53 today, Greatest Hits Radio Essex (not Newsquest; source: Essex Police)
+
+P1 | COVERED: no | VERIFY: Essex Police | Serious crash on A127 near Basildon | 08:53 today, Greatest Hits Radio Essex
+Note: B has basildon-a127-serious-crash-pound-lane-closed-boxing-day, which is a different event.
+
+P2 | COVERED: no | VERIFY: Essex County Council; NHS Mid and South Essex | Essex Chief Nursing Officer awarded MBE | 12:23 today, Your Thurrock (tip)
+
+P2 | COVERED: no | VERIFY: Thurrock Council | Council cabinet/Thurrock items: Nub News on racing order and East Tilbury crossing | 11:19 today, Nub News
+
+P2 | COVERED: no | VERIFY: Essex Police | Harlow man in court over harassment and breach of protection order | 10:59 today, Your Harlow (tip)
+
+P2 | COVERED: no | VERIFY: Harlow Council; courts list | Letter-style local government reorganisation debate, Harlow | 11:06 today, Your Harlow (opinion, low priority; treat as P3)
+
+P2 | COVERED: no | VERIFY: Essex Police (ESN mental health inquiry context) | Essex NHS MBE and honours items | 17:03 2 days ago, Clacton & Frinton Gazette
+
+P3 | COVERED: no | VERIFY: Essex County Council | Essex Sunshine/Christmas era council item: Essex woman honoured (King's honours) | 05:03 today, Halstead Gazette
+
+P3 | COVERED: no | VERIFY: Clacton Pier / organisation release | Clacton Pier 155th anniversary, one million visitors | 17:03 2 days ago, Clacton & Frinton Gazette
+Note: B has clacton-pier-155th-year-one-million-visitors-new-ride-2027.
+
+SUMMARY: 6 P1, 10 P2, 14 P3, 34 already covered.
