@@ -14327,6 +14327,15 @@
    "result": "pending",
    "batch": "0102-recall-0621-single",
    "note": "groups desk 06:02 run, single, submitted to admins for approval, recall picture"
+  },
+  {
+   "g": "essex-kids",
+   "s": "next-lilo-and-stitch-raincoat-recall-pfas-essex-parents-january-2027",
+   "t": 1798871183736,
+   "h": "Next recalls Lilo and Stitch raincoat over 'serious chemical risk'",
+   "result": "live",
+   "batch": "0102-recall-0626-single",
+   "note": "groups desk 06:02 run, single, recall picture"
   }
  ],
  "joins": [
