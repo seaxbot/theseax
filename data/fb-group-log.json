@@ -14543,6 +14543,15 @@
    "result": "live",
    "batch": "0102-recall-0834-single",
    "note": "groups desk 08:02 run, single"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "essex-sunshine-saturday-holiday-bookings-atol-scam-warning-2-january-2027",
+   "t": 1798879093000,
+   "h": "Booking a 2027 holiday today? Check these things before you pay",
+   "result": "live",
+   "batch": "0102-holiday-0838-single",
+   "note": "groups desk 08:02 run, single"
   }
  ],
  "joins": [
