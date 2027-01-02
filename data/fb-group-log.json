@@ -12883,6 +12883,15 @@
    "result": "live",
    "batch": "0102-ice-1230",
    "note": "groups desk 12:20 run, crosspost"
+  },
+  {
+   "g": "wickford-local",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798893184913,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1233-single",
+   "note": "groups desk 12:20 run, single"
   }
  ],
  "joins": [
