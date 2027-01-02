@@ -12838,6 +12838,24 @@
    "result": "live",
    "batch": "0102-hmo-1222-single",
    "note": "groups desk 12:20 run, single"
+  },
+  {
+   "g": "braintree-hub-community-group-9690",
+   "s": "earls-colne-golf-course-greens-damaged-electric-scooter-january-2027",
+   "t": 1798892720643,
+   "h": "Colne Valley Golf Club greens damaged by e-scooter",
+   "result": "live",
+   "batch": "0102-golf-1225",
+   "note": "groups desk 12:20 run, crosspost"
+  },
+  {
+   "g": "halstead-surrounding-villages-2712",
+   "s": "earls-colne-golf-course-greens-damaged-electric-scooter-january-2027",
+   "t": 1798892720681,
+   "h": "Colne Valley Golf Club greens damaged by e-scooter",
+   "result": "pending",
+   "batch": "0102-golf-1225",
+   "note": "groups desk 12:20 run, crosspost; admin approval"
   }
  ],
  "joins": [
