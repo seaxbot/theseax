@@ -2910,3 +2910,16 @@ Groups today (Sat 2 Jan): 30 of 250 (30 posts) at 08:39.
 - Notifications: no warning, no decline. Comments in Witham Community Group, Maldon Essex Local, Spotted St Osyth, OFFICIAL SPOTTED IN CLACTON: not opened, none replied to.
 - NEXT (10:02): Laura Gadson appeal to any Brentwood-side or crime group whose pending post has cleared (recheck EPBrentwood first); holiday and recall to other general groups with nothing today; Traitors only if a fitting group frees up (check the live story after 8pm); Ellen recheck first.
 Groups today (Sat 2 Jan): 38 of 250 (40 posts) at 09:46.
+
+# GROUPS DESK NOTE (2 Jan 10:02 run, Sat): 11 POST CLICKS, ALL SINGLES, 11 GROUPS (ALL LIVE; OUR SOUTHEND WAS HELD THEN APPROVED). NO WARNING, NO RATE LIMIT.
+- Composer The Seax every time, fbcheck OK, my_pending_content empty in every group before posting, legal check x3, story picture (or the order map) in every preview, at least 4 minutes between Post clicks. Chrome reachable. Queue not used.
+- LAURA GADSON (the lead): EPBrentwood checked about 10:03 and 10:39: the "worried about" appeal is still its newest post, our story unchanged. Police facts only, pub not named. 10:05 Billericay Locals Connected, 10:41 OUR ESSEX (both live). Still blocked by pending Seax posts (live check 10:03): Basildon & surroundings crimewatch (2, oldest Selda), CrimeWatch Essex (3), Kelvedon Hatch & the Brentwood Parishes (1, Purleigh), Essex Locals Connected (1, Traitors).
+- LEIGH FOLK FESTIVAL (new, 09:30, weight 5, apply by 17 Jan): 10:09 Southend Events (SS postcode events, max 2 event posts a week), 10:13 Essex Events & Days Out, 10:29 Our Southend (held, admin approved about 10:45). Events in Essex left out: its rule is "nice things to do" events only, no asking for things.
+- THURROCK DISPERSAL ORDER (past tense, ended 8am): 10:21 Corringham and Stanford le hope together (live, map preview).
+- NEXT RAINCOAT RECALL: 10:17 Spotted: St. Osyth, 10:37 Saffron Walden Community (both live).
+- HOLIDAY BOOKINGS: 10:25 All Things Canvey, 10:33 Spotted in Frinton, 10:46 Wickford chat and views (all live).
+- TRAITORS (53 groups, unchanged): no free group that fits.
+- ELLEN NEWTON: no new group for the appeal this run.
+- Notifications about 10:47: no warning, no decline. "Admin approved" in Brightlingsea NO RULES (2) and Spotted in Colchester (2, about 09:45, not re-checked: the 09:20 facial post may now be live). Comments in Wickford Local, OFFICIAL SPOTTED IN CLACTON, Witham Community Group, Gosfield and Halstead, Radwinter, Spotted in Clacton-on-Sea, Spotted St Osyth, Maldon Essex Local: not opened, none replied to.
+- NEXT (11:02): check Spotted in Colchester pending (facial post); Laura to any Brentwood-side or crime group once its pending post clears (recheck EPBrentwood first); Leigh Folk Festival to other Southend and What's On groups that allow it; holiday and recall to other general groups with nothing today; Traitors only if a fitting group frees up.
+Groups today (Sat 2 Jan): 48 of 250 (51 posts) at 10:47.

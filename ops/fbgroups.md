@@ -288,19 +288,6 @@ NO LIMIT ON DECLINES OR REMOVALS (owner, 29 Nov 2026: "unpause facebook groups a
 - Re-check "hold" groups with no post box once a month.
 - Re-audit all groups every few months.
 
-# GROUPS DESK NOTE (2 Jan 10:02 run, Sat): 11 POST CLICKS, ALL SINGLES, 11 GROUPS (ALL LIVE; OUR SOUTHEND WAS HELD THEN APPROVED). NO WARNING, NO RATE LIMIT.
-- Composer The Seax every time, fbcheck OK, my_pending_content empty in every group before posting, legal check x3, story picture (or the order map) in every preview, at least 4 minutes between Post clicks. Chrome reachable. Queue not used.
-- LAURA GADSON (the lead): EPBrentwood checked about 10:03 and 10:39: the "worried about" appeal is still its newest post, our story unchanged. Police facts only, pub not named. 10:05 Billericay Locals Connected, 10:41 OUR ESSEX (both live). Still blocked by pending Seax posts (live check 10:03): Basildon & surroundings crimewatch (2, oldest Selda), CrimeWatch Essex (3), Kelvedon Hatch & the Brentwood Parishes (1, Purleigh), Essex Locals Connected (1, Traitors).
-- LEIGH FOLK FESTIVAL (new, 09:30, weight 5, apply by 17 Jan): 10:09 Southend Events (SS postcode events, max 2 event posts a week), 10:13 Essex Events & Days Out, 10:29 Our Southend (held, admin approved about 10:45). Events in Essex left out: its rule is "nice things to do" events only, no asking for things.
-- THURROCK DISPERSAL ORDER (past tense, ended 8am): 10:21 Corringham and Stanford le hope together (live, map preview).
-- NEXT RAINCOAT RECALL: 10:17 Spotted: St. Osyth, 10:37 Saffron Walden Community (both live).
-- HOLIDAY BOOKINGS: 10:25 All Things Canvey, 10:33 Spotted in Frinton, 10:46 Wickford chat and views (all live).
-- TRAITORS (53 groups, unchanged): no free group that fits.
-- ELLEN NEWTON: no new group for the appeal this run.
-- Notifications about 10:47: no warning, no decline. "Admin approved" in Brightlingsea NO RULES (2) and Spotted in Colchester (2, about 09:45, not re-checked: the 09:20 facial post may now be live). Comments in Wickford Local, OFFICIAL SPOTTED IN CLACTON, Witham Community Group, Gosfield and Halstead, Radwinter, Spotted in Clacton-on-Sea, Spotted St Osyth, Maldon Essex Local: not opened, none replied to.
-- NEXT (11:02): check Spotted in Colchester pending (facial post); Laura to any Brentwood-side or crime group once its pending post clears (recheck EPBrentwood first); Leigh Folk Festival to other Southend and What's On groups that allow it; holiday and recall to other general groups with nothing today; Traitors only if a fitting group frees up.
-Groups today (Sat 2 Jan): 48 of 250 (51 posts) at 10:47.
-
 # GROUPS DESK NOTE (2 Jan 12:20 run, Sat): 11 POST CLICKS (3 CROSSPOSTS OF 2, 8 SINGLES), 14 GROUPS (7 LIVE, 6 PENDING, 1 UNCONFIRMED). NO WARNING, NO RATE LIMIT.
 - No 11:02 run note or posts in the log: that run seems not to have posted. Composer The Seax every time, fbcheck OK, my_pending_content checked before every click, legal check x3 (one golf hook rewritten before posting: the co-owner's "come forward" appeal is aimed at the riders, not volunteers), story picture in every preview (map for Thurrock), about 3 minutes between Post clicks. Chrome reachable. Queue not used.
 - READ THE 12:21 BACK-ON BLOCK AT THE TOP: 8 of today's posts went to groups it switched back on, one each, local stories first.
@@ -330,3 +317,17 @@ Groups today (Sat 2 Jan): 60 of 250 (65 posts) at 12:53.
 - Notifications about 13:47: no warning, no limit. Comments in OFFICIAL SPOTTED IN CLACTON, Witham and Silver End, Rochford Area Community, Frinton talk, Brentwood locals UK, Halstead, Gosfield and Halstead, Clacton On Sea Community Page: not opened, none replied to.
 - NEXT (14:02): check the 8 pending posts above; ice to groups with nothing today whose pending post has cleared (before the evening); East Tilbury to other Thurrock groups once their pending clears; new stories first.
 Groups today (Sat 2 Jan): 78 of 250 (106 posts) at 13:47.
+
+# GROUPS DESK NOTE (2 Jan 14:02 run, Sat): 12 POST CLICKS (7 CROSSPOSTS, 5 SINGLES), 28 GROUPS (18 LIVE, 10 PENDING). NO WARNING, NO RATE LIMIT, NO DECLINE.
+- Composer The Seax every time, fbcheck OK, my_pending_content checked in every group before ticking it, legal check x3, story picture (map for East Tilbury) in every preview, at least 3 minutes between Post clicks. Chrome reachable. Queue (12:32) over an hour old, not used. No new weight 6+ story since East Tilbury (12:28).
+- ELLEN NEWTON: EPChelmsford checked about 14:03 (newest post is facial recognition, no found post) and our story unchanged: still missing. No new group this run (big Chelmsford-side groups still have posts waiting).
+- ICE RISK TONIGHT: 14:06 The original City of Southend + Braintree Community Hub (No Silencing) + Shoebury (live), Rayne Essex (PENDING, back-on); 14:16 Braintree Hub - Community Group (live) + Wickford Chat group (approved about 14:16, live); 14:22 Basildon LocalsConnect + NEW Beaulieu (live), Everything Loughton (PENDING); singles: 14:27 Waltham Abbey Community Group (PENDING, Participation review NOT answered), 14:30 Wickford Community Forum (PENDING), 14:33 Maldon Residents Group (PENDING, Participation review NOT answered), 14:36 Debden Broadway (PENDING). No ice post after about 10am Sunday.
+- SUNSHINE SATURDAY HOLIDAYS (today only): 14:09 It All Happens In Harwich, Frinton talk, Spotted In Holland On Sea, Spotted in Jaywick (live), Witham and Silver End communities (PENDING).
+- FACIAL RECOGNITION (the lead; police and campaigners both in the hook): 14:12 Spotted St Osyth, Walton Frinton Kirby, Canvey Island news 24/7, Silver End & Witham CG (live), Burnham-on-Crouch UNCENSORED (PENDING).
+- RAINCOAT RECALL (product safety, so not held for Wednesday): 14:19 Chelmsford Community (UK) 3332 (live), Kelvedon Tiptree & Feering (PENDING).
+- EAST TILBURY CROSSING: 14:24 Corringham and Stanford le hope together + Little Thurrock Community Forum (live), Corringham Fobbing Homesteads (PENDING).
+- NOT OFFERED in any crosspost list (post singly or skip): Colchester City Community group, It's All Happening in Burnham, Chalkwell Community Page, Maldon juicy Gossip (3.2K), Debden Broadway, Maldon Residents, Waltham Abbey, Wickford Community Forum. Still blocked by pending Seax posts: Everything Epping Forest (2), plus the 13:02 list.
+- PARTICIPATION REVIEWS: Waltham Abbey and Maldon Residents both asked questions on posting ("do you live in Maldon?", "are you a business?", agree to rules). Not answered (never answer membership questions): posts sit pending until the owner decides.
+- Notifications about 14:34: no warning, no limit, no new decline or removal. Comments in Gosfield and Halstead, Rochford Area Community, OFFICIAL SPOTTED IN CLACTON, Halstead, Witham and Silver End, Wickford Local, Witham Community Group, Maldon Essex Local, Frinton talk, Brentwood locals UK: not opened, none replied to.
+- NEXT (15:02): check the 10 pending posts above; ice to any general group with nothing today whose pending post has cleared (before the evening); holiday post is today only; Traitors only if a fitting group frees up and not after 20:00; new stories first.
+Groups today (Sat 2 Jan): 88 of 250 (134 posts) at 14:37.
