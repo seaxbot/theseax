@@ -2536,3 +2536,14 @@ Groups today (Fri 1 Jan): 133 of 250 (435 posts) at 22:27. Every Traitors group 
 - Notifications: no warning, no decline. Comments on posts in OFFICIAL SPOTTED IN CLACTON, Gosfield and Halstead, Maldon Essex Local, Clacton On Sea Community Page, Frinton talk, Tiptree Community Group: not opened, none replied to. Shares in Tiptree Network and Spotted in Clacton (UNFILTERED).
 - NEXT (Sat 06:02): Traitors push runs on until 20:00 Sat; check the live story first (episode two at 8pm). Farage push ended at midnight.
 Groups today (Fri 1 Jan): 133 of 250 (441 posts) at 23:27.
+
+# GROUPS DESK NOTE (2 Jan 06:02 run, Sat): 11 POST CLICKS, ALL SINGLES, 11 GROUPS (9 LIVE, 1 PENDING, 1 APPROVED). NO WARNING, NO RATE LIMIT.
+- Composer The Seax every time, fbcheck OK, legal check x3, story picture in every preview, at least 4 minutes between Post clicks. Chrome reachable. Queue ignored (built 01:52, over 2 hours old).
+- ELLEN NEWTON: EPChelmsford, our story and a Facebook search checked about 06:03: still missing, no found update. 06:13 South Woodham Ferrers Community Chat (live, owner's exact wording). Out: Chelmsford Gossip (3 waiting), I Love Stansted Mountfitchet (3 waiting: the log's "live" year-in-review post there is still pending).
+- THURROCK DISPERSAL ORDER (until 8am today, so no more after 08:00): 06:05 West Thurrock, 06:09 Your East Tilbury, 06:47 Our Thurrock Community (all live, map preview).
+- TRAITORS (53 groups): 06:17 We Love Leigh-on-Sea (live; its one Seax post today). Free general groups that fit are few: Essex Is United still has 3 waiting.
+- FACIAL RECOGNITION (the lead): 06:30 The original City of Southend On Sea Group, 06:34 Frinton talk, 06:38 Spotted in Jaywick (all live; Southend or Clacton angle, police claim and campaigners' view in every post).
+- NEXT RAINCOAT RECALL: 06:22 Essex Parents (pending), 06:26 Essex Kids (live), 06:42 Our Southend (admin approved about 06:43, live).
+- Notifications: no warning, no decline. Two "admin approved your post in Chelmsford Community (UK)" at about 06:46 (not matched to a log line). Comments in Clacton On Sea Community Page, Mersea Locals: not opened, none replied to.
+- NEXT (07:02): Traitors push until 20:00 (check the live story before wording after 8pm); facial recognition to Colchester and Southend-side groups with nothing waiting (Our Southend has had the recall); recall to Halstead Mummies, Essex UK Community and general town groups; Ellen recheck first.
+Groups today (Sat 2 Jan): 11 of 250 (11 posts) at 06:47.
