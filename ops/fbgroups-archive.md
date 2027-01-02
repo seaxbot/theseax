@@ -2547,3 +2547,14 @@ Groups today (Fri 1 Jan): 133 of 250 (441 posts) at 23:27.
 - Notifications: no warning, no decline. Two "admin approved your post in Chelmsford Community (UK)" at about 06:46 (not matched to a log line). Comments in Clacton On Sea Community Page, Mersea Locals: not opened, none replied to.
 - NEXT (07:02): Traitors push until 20:00 (check the live story before wording after 8pm); facial recognition to Colchester and Southend-side groups with nothing waiting (Our Southend has had the recall); recall to Halstead Mummies, Essex UK Community and general town groups; Ellen recheck first.
 Groups today (Sat 2 Jan): 11 of 250 (11 posts) at 06:47.
+
+# GROUPS DESK NOTE (2 Jan 07:02 run, Sat): 10 POST CLICKS, ALL SINGLES, 10 GROUPS (ALL LIVE AT ONCE). NO WARNING, NO RATE LIMIT.
+- Composer The Seax every time, fbcheck OK, my_pending_content empty in every group before posting, legal check x3, story picture in every preview, at least 4 minutes between Post clicks. Chrome reachable. Queue ignored (built 01:52, over 2 hours old).
+- ELLEN NEWTON: EPChelmsford and our story checked about 07:04: no found update. No new group for the appeal this run.
+- TRAITORS (53 groups, unchanged): no free group left that fits. We Love Southend-on-Sea About says "solely focused on Southend-on-Sea", so it got the facial recognition story (Southend angle) instead. Free general groups are mostly local-only by their own rules (Burnham Chit Chat, Burnham uncensored, Wickford Local, Maldon Juicy Gossip 36k "keep posts to Maldon District").
+- SUNSHINE SATURDAY HOLIDAY BOOKINGS (new, 06:00, today only, CAA advice): 07:10 Kelvedon/Tiptree/Feering, 07:14 saffron walden residents, 07:22 Brentwood locals UK, 07:35 Bishops Stortford group, 07:44 NEW Beaulieu (all live).
+- NEXT RAINCOAT RECALL: 07:18 Halstead Mummies, 07:27 Chelmsford community hub, 07:31 Essex UK Community, 07:39 Tiptree Network (all live).
+- FACIAL RECOGNITION (the lead): 07:06 We Love Southend-on-Sea (live; its one post today).
+- Notifications: no warning, no decline. Comments in The Clacton On Sea Community Page, Mersea Locals, Spotted In Holland On Sea: not opened, none replied to.
+- NEXT (08:02): holiday story to more general groups with nothing today (Maldon-district ones only if local rules allow); facial recognition to Colchester and Clacton groups once their pending posts clear; Traitors only if a fitting group frees up (check the live story after 8pm); Ellen recheck first.
+Groups today (Sat 2 Jan): 21 of 250 (21 posts) at 07:45.

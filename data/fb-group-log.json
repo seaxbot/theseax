@@ -12790,9 +12790,9 @@
    "s": "leigh-folk-festival-2027-applications-deadline-extended-17-january",
    "t": 1798885740000,
    "h": "Leigh Folk Festival gives musicians until 17 January to apply to play",
-   "result": "pending",
+   "result": "live",
    "batch": "0102-leighfolk-1029-single",
-   "note": "groups desk 10:02 run, single"
+   "note": "groups desk 10:02 run, single; admin approved (notification about 10:45)"
   },
   {
    "g": "spotted-in-frinton-9934",
@@ -12819,6 +12819,15 @@
    "h": "Brentwood: police appeal to find missing Laura Gadson, 40",
    "result": "live",
    "batch": "0102-laura-1041-single",
+   "note": "groups desk 10:02 run, single"
+  },
+  {
+   "g": "wickford-chat-and-views",
+   "s": "essex-sunshine-saturday-holiday-bookings-atol-scam-warning-2-january-2027",
+   "t": 1798886760000,
+   "h": "Booking a 2027 holiday today? Check these things before you pay",
+   "result": "live",
+   "batch": "0102-holiday-1046-single",
    "note": "groups desk 10:02 run, single"
   }
  ],
