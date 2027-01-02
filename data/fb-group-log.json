@@ -12775,6 +12775,15 @@
    "result": "live",
    "batch": "0102-dispersal-1021-single",
    "note": "groups desk 10:02 run, single"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "essex-sunshine-saturday-holiday-bookings-atol-scam-warning-2-january-2027",
+   "t": 1798885500000,
+   "h": "Booking a 2027 holiday today? Check these things before you pay",
+   "result": "live",
+   "batch": "0102-holiday-1025-single",
+   "note": "groups desk 10:02 run, single"
   }
  ],
  "joins": [
