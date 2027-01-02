@@ -12916,9 +12916,9 @@
    "s": "thurrock-dispersal-order-cars-racing-lakeside-aveley-grays-2-january-2027",
    "t": 1798893721647,
    "h": "Reports of 50 cars 'racing' at Lakeside led to Thurrock dispersal order",
-   "result": "pending",
+   "result": "live",
    "batch": "0102-dispersal-1242-single",
-   "note": "groups desk 12:20 run, single; submitted for admin approval; first post since BACK ON 2 Jan; past-tense wording"
+   "note": "groups desk 12:20 run, single; submitted for admin approval; first post since BACK ON 2 Jan; past-tense wording; approved (notification seen 15:05 run)"
   },
   {
    "g": "langdon-hills-official-group-5388",
@@ -13006,9 +13006,9 @@
    "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
    "t": 1798895545947,
    "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
-   "result": "pending",
+   "result": "live",
    "batch": "0102-ice-1311",
-   "note": "groups desk 13:02 run, crosspost; back-on group, submitted for admin approval"
+   "note": "groups desk 13:02 run, crosspost; back-on group, submitted for admin approval; approved (notification seen 15:05 run)"
   },
   {
    "g": "it-all-happens-in-harwich-es-8825",
@@ -13576,6 +13576,42 @@
    "result": "pending",
    "batch": "0102-ice-1436-single",
    "note": "groups desk 14:02 run, single (not offered in crosspost lists); back-on; held for admin approval"
+  },
+  {
+   "g": "southend-crimewatch-0442",
+   "s": "essex-police-facial-recognition-130-arrests-2026-pause-bias-january-2027",
+   "t": 1798902544500,
+   "h": "Essex facial recognition led to 130 arrests in 2026 after pause over bias fears",
+   "result": "declined",
+   "batch": "0102-facial-1507",
+   "note": "groups desk 15:02 run, crosspost of 4 from Southend Crimewatch; police and campaigners both in the hook"
+  },
+  {
+   "g": "colchester-crimewatch-the-blocked-group-8472",
+   "s": "essex-police-facial-recognition-130-arrests-2026-pause-bias-january-2027",
+   "t": 1798902544500,
+   "h": "Essex facial recognition led to 130 arrests in 2026 after pause over bias fears",
+   "result": "pending",
+   "batch": "0102-facial-1507",
+   "note": "groups desk 15:02 run, crosspost of 4 from Southend Crimewatch; police and campaigners both in the hook"
+  },
+  {
+   "g": "maldon-juicy-gossip-group-36k",
+   "s": "essex-police-facial-recognition-130-arrests-2026-pause-bias-january-2027",
+   "t": 1798902544500,
+   "h": "Essex facial recognition led to 130 arrests in 2026 after pause over bias fears",
+   "result": "live",
+   "batch": "0102-facial-1507",
+   "note": "groups desk 15:02 run, crosspost of 4 from Southend Crimewatch; police and campaigners both in the hook"
+  },
+  {
+   "g": "official-spotted-brightlingsea-4774",
+   "s": "essex-police-facial-recognition-130-arrests-2026-pause-bias-january-2027",
+   "t": 1798902544500,
+   "h": "Essex facial recognition led to 130 arrests in 2026 after pause over bias fears",
+   "result": "pending",
+   "batch": "0102-facial-1507",
+   "note": "groups desk 15:02 run, crosspost of 4 from Southend Crimewatch; police and campaigners both in the hook"
   }
  ],
  "joins": [
