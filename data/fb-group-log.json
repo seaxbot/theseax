@@ -13315,6 +13315,15 @@
    "result": "pending",
    "batch": "0102-recall-1342-single",
    "note": "groups desk 13:02 run, single; back-on group, submitted for admin approval"
+  },
+  {
+   "g": "friends-of-southend",
+   "s": "leigh-folk-festival-2027-applications-deadline-extended-17-january",
+   "t": 1798897566238,
+   "h": "Leigh Folk Festival gives musicians until 17 January to apply to play",
+   "result": "pending",
+   "batch": "0102-leighfolk-1346-single",
+   "note": "groups desk 13:02 run, single; back-on group, submitted for admin approval"
   }
  ],
  "joins": [
