@@ -13234,6 +13234,15 @@
    "result": "live",
    "batch": "0102-ice-1330",
    "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "thurrock-essex-traffic-watch",
+   "s": "east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027",
+   "t": 1798896815558,
+   "h": "East Tilbury villagers asked to fill council gallery over level crossing waits",
+   "result": "live",
+   "batch": "0102-etilbury-1333-single",
+   "note": "groups desk 2 Jan 13:02 run"
   }
  ],
  "joins": [
