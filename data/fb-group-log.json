@@ -13126,6 +13126,42 @@
    "result": "live",
    "batch": "0102-ice-1317",
    "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896100367,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1321",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "spotted-in-clacton-unfiltered-5315",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896100405,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1321",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "all-things-canvey-4278",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896100439,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1321",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "our-southend-3387",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798896100474,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "pending",
+   "batch": "0102-ice-1321",
+   "note": "groups desk 13:02 run, crosspost; held for admin approval"
   }
  ],
  "joins": [
