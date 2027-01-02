@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T08:30:01Z",
+ "at": "2027-01-02T09:29:04Z",
  "policeRead": true,
  "newestPolice": "2027-01-02T07:00:00Z",
  "published": [],
  "policeAlert": "",
- "note": "08:22 run: police page 1 read, nothing new. BBC, Nub News and Hello Rayo links from the feed still cannot be opened directly (fetch permission not answered); pages found through a web search did open. Left in the queue: M3fd50 (Hyrox: new 2027 qualification is BBC only, needs a second source; 2026 background is on suffolknews.co.uk), M21832 (HMOs: BBC's own figures, government data file could not be opened), M77502 (BBC page not read, no official confirmation found), M5ffc6 and Mf9975 (not read, no official source found). Current flood position not checked. Live Thurrock dispersal story says the order began 12.15am; Your Thurrock and a BBC summary say 12.13am. Not changed, as the story was checked against the police post."
+ "note": "09:22 run: police page 1 read, nothing new. BBC, Nub News and Hello Rayo links still cannot be opened (fetch permission not answered). Done: M93e91 (M11 BMW appeal, already covered), M3fd50 (Hyrox, BBC the only source), Mf9975 (A128 crash, no injuries, one outlet only). Left in the queue, unread: M66fc8 (A127, looks like the covered Boxing Day crash but not confirmed), M21832, M77502, M5ffc6. Current flood position not checked. Owner already emailed about the fetch problem at 15:30 on 1 Jan."
 }
