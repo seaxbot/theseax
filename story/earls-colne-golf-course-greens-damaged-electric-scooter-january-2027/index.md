@@ -1,4 +1,4 @@
-# Colne Valley Golf Club greens damaged by e-scooter, post says
+# Colne Valley Golf Club greens damaged by e-scooter
 
 **A public appeal was made after marks were left on two nights running. Repairs could cost tens of thousands of pounds.**
 
