@@ -12964,6 +12964,42 @@
    "result": "live",
    "batch": "0102-etilbury-1305-single",
    "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "our-thurrock-community-1282",
+   "s": "east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027",
+   "t": 1798895341799,
+   "h": "East Tilbury villagers asked to fill council gallery over level crossing waits",
+   "result": "live",
+   "batch": "0102-etilbury-1308",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027",
+   "t": 1798895341838,
+   "h": "East Tilbury villagers asked to fill council gallery over level crossing waits",
+   "result": "live",
+   "batch": "0102-etilbury-1308",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "grays-discussion-page",
+   "s": "east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027",
+   "t": 1798895341879,
+   "h": "East Tilbury villagers asked to fill council gallery over level crossing waits",
+   "result": "pending",
+   "batch": "0102-etilbury-1308",
+   "note": "groups desk 13:02 run, crosspost; back-on group, pending admin approval"
+  },
+  {
+   "g": "east-tilbury-community-group-2197",
+   "s": "east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027",
+   "t": 1798895341942,
+   "h": "East Tilbury villagers asked to fill council gallery over level crossing waits",
+   "result": "declined",
+   "batch": "0102-etilbury-1308",
+   "note": "groups desk 13:02 run, crosspost; found in Declined at 13:10 (back-on group, first new refusal: wait 7 days)"
   }
  ],
  "joins": [
