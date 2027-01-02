@@ -12946,6 +12946,15 @@
    "result": "pending",
    "batch": "0102-ice-1248",
    "note": "groups desk 12:20 run, crosspost; admin approval; first post since BACK ON 2 Jan"
+  },
+  {
+   "g": "kelvedon-village-2181",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798894322923,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "unconfirmed",
+   "batch": "0102-ice-1251-single",
+   "note": "groups desk 12:20 run, single; Post click opened a Participation review (weekend business rule), answered truthfully as a news Page, then 'You joined Kelvedon Village'; post in neither pending nor published at 12:53. Do not repost."
   }
  ],
  "joins": [
