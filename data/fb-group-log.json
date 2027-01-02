@@ -14646,10 +14646,19 @@
   {
    "g": "billericay-locals-connected-4746",
    "s": "brentwood-missing-laura-gadson-40-essex-arms-police-appeal-january-2027",
-   "t": 1798884420000,
+   "t": 1798884300000,
    "h": "Brentwood: police appeal to find missing Laura Gadson, 40",
    "result": "live",
-   "batch": "0102-laura-1007-single",
+   "batch": "0102-laura-1005-single",
+   "note": "groups desk 10:02 run, single"
+  },
+  {
+   "g": "southend-events",
+   "s": "leigh-folk-festival-2027-applications-deadline-extended-17-january",
+   "t": 1798884540000,
+   "h": "Leigh Folk Festival gives musicians until 17 January to apply to play",
+   "result": "live",
+   "batch": "0102-leighfolk-1009-single",
    "note": "groups desk 10:02 run, single"
   }
  ],
