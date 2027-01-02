@@ -12829,6 +12829,15 @@
    "result": "live",
    "batch": "0102-holiday-1046-single",
    "note": "groups desk 10:02 run, single"
+  },
+  {
+   "g": "the-original-city-of-southen-9185",
+   "s": "southend-shared-houses-hmo-10-per-cent-limit-draft-local-plan-january-2027",
+   "t": 1798892578603,
+   "h": "Southend: three neighbourhoods have nine in 10 of city's shared houses",
+   "result": "live",
+   "batch": "0102-hmo-1222-single",
+   "note": "groups desk 12:20 run, single"
   }
  ],
  "joins": [
