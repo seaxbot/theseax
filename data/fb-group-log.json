@@ -13000,6 +13000,42 @@
    "result": "declined",
    "batch": "0102-etilbury-1308",
    "note": "groups desk 13:02 run, crosspost; found in Declined at 13:10 (back-on group, first new refusal: wait 7 days)"
+  },
+  {
+   "g": "official-spotted-brightlingsea-4774",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798895545947,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "pending",
+   "batch": "0102-ice-1311",
+   "note": "groups desk 13:02 run, crosspost; back-on group, submitted for admin approval"
+  },
+  {
+   "g": "it-all-happens-in-harwich-es-8825",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798895545985,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1311",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "saffron-walden-community-unc-2919",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798895546026,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "removed",
+   "batch": "0102-ice-1311",
+   "note": "groups desk 13:02 run, crosspost; found in Removed at 13:13 (back-on group, first new refusal: wait 7 days)"
+  },
+  {
+   "g": "witham-and-silver-end-commun-6566",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798895546064,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "pending",
+   "batch": "0102-ice-1311",
+   "note": "groups desk 13:02 run, crosspost; back-on group, pending admin approval"
   }
  ],
  "joins": [
