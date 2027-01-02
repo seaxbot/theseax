@@ -1,24 +1,24 @@
 # Colne Valley Golf Club greens damaged by e-scooter
 
-**A public appeal was made after marks were left on two nights running. Repairs could cost tens of thousands of pounds.**
+**The club's co-owner went public after marks were left on two nights running. Repairs could cost tens of thousands of pounds.**
 
 Published by The Seax (https://theseax.com/), independent Essex news. Place: Earls Colne, Essex, England. Published: Saturday 2 January 2027, 10:09 (UK time). Section: News. Topic: Crime.
 
 ## Key points
 
 - CCTV is to be set up at the course
-- The post says those responsible will be prosecuted
+- The club says it will prosecute
 - Private e-scooters cannot be ridden on public footpaths
 
 ## The story
 
-Someone riding an electric scooter has carved tracks into the course at Colne Valley Golf Club in Earls Colne, according to a post on the village's Facebook page.
+Someone riding an electric scooter has carved tracks into the course at Colne Valley Golf Club in Earls Colne, its co-owner says.
 
-Beccy Barker Smith shared pictures on New Year's Day under the words "Sad start to the new year".
+Beccy Barker Smith shared pictures on the village's Facebook page on New Year's Day, under the words "Sad start to the new year".
 
 They show a wide ring gouged into one green and a scar running up to a hole. Looping tyre marks cover a stretch of grass elsewhere on the course.
 
-## What does the post say happened?
+## What does the club say happened?
 
 A public footpath crosses the course. She said walkers and golfers normally "tick along quite nicely" and respect each other.
 
@@ -30,7 +30,7 @@ The 18-hole parkland course is off Station Road and dates from 1991. The River C
 
 ## How much could it cost?
 
-Each green would cost in the region of £80,000 to £90,000 to replace, the post says. The Seax has not been able to check that figure independently.
+Each green would cost in the region of £80,000 to £90,000 to replace, she says. The Seax has not been able to check that figure independently.
 
 Anyone with the money or manpower to help the greenkeepers put it right was invited to come forward, along with their parents if need be. Otherwise, riders were asked to stay off the course.
 
