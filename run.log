@@ -1,0 +1,13 @@
+page 1: 10 rows
+page 2: 10 rows
+page 3: 10 rows
+page 4: 10 rows
+page 5: 10 rows
+page 6: 10 rows
+page 7: 10 rows
+page 8: 10 rows
+page 9: 10 rows
+page 10: 10 rows
+page 11: 10 rows
+case url check: https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Giles -> 10 rows, finds GILES Lara Elizabeth Jean
+{"generated": "2027-01-02T13:54:12Z", "pagesRead": 11, "lastPage": 365, "rows": 99, "cases": 92, "caseUrlCheck": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Giles -> 10 rows, finds GILES Lara Elizabeth Jean", "errors": []}

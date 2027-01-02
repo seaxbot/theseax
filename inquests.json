@@ -1,0 +1,4424 @@
+{
+ "generated": "2027-01-02T13:54:12Z",
+ "source": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+ "pagesRead": 11,
+ "lastPage": 365,
+ "rows": [
+  {
+   "hearingDate": "2027-01-08",
+   "hearingTime": "10:00",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "8 January 2027 | 10:00 | Court Room 2, Seax House",
+   "name": "GILES Lara Elizabeth Jean",
+   "type": "Inquest Hearing",
+   "deathDate": "2025-12-24",
+   "deathRaw": "24 December 2025",
+   "age": "less than 1 day",
+   "place": "Basildon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "giles-lara-elizabeth-jean-2025-12-24"
+  },
+  {
+   "hearingDate": "2027-01-08",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "8 January 2027 | 10:00 | Court Room 1, Seax House",
+   "name": "DAVEY Eve Michaela",
+   "type": "Pre Inquest Review",
+   "deathDate": "2023-09-19",
+   "deathRaw": "19 September 2023",
+   "age": "65 Years",
+   "place": "Bishop's Stortford, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "davey-eve-michaela-2023-09-19"
+  },
+  {
+   "hearingDate": "2027-01-07",
+   "hearingTime": "11:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "7 January 2027 | 11:30 | Court Room 1, Seax House",
+   "name": "OWUSU Benjamin Akwetey",
+   "type": "Pre Inquest Review",
+   "deathDate": "2025-07-17",
+   "deathRaw": "17 July 2025",
+   "age": "19 Years",
+   "place": "Basildon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "owusu-benjamin-akwetey-2025-07-17"
+  },
+  {
+   "hearingDate": "2027-01-06",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "6 January 2027 | 10:00 | Court Room 1, Seax House",
+   "name": "WOOD Philip James",
+   "type": "Inquest Hearing",
+   "deathDate": "2026-07-20",
+   "deathRaw": "20 July 2026",
+   "age": "61 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "wood-philip-james-2026-07-20"
+  },
+  {
+   "hearingDate": "2027-01-05",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "5 January 2027 | 09:30 | Court Room 1, Seax House",
+   "name": "GREGSON Gillian Edith Joan",
+   "type": "Opening",
+   "deathDate": "2026-09-23",
+   "deathRaw": "23 September 2026",
+   "age": "86 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "gregson-gillian-edith-joan-2026-09-23"
+  },
+  {
+   "hearingDate": "2027-01-05",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "5 January 2027 | 09:30 | Court Room 1, Seax House",
+   "name": "SHADBOLT Stanley Charles",
+   "type": "Opening",
+   "deathDate": "2026-12-07",
+   "deathRaw": "7 December 2026",
+   "age": "83 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "shadbolt-stanley-charles-2026-12-07"
+  },
+  {
+   "hearingDate": "2027-01-05",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "5 January 2027 | 09:30 | Court Room 1, Seax House",
+   "name": "NORMAN David Adrian",
+   "type": "Opening",
+   "deathDate": "2026-12-02",
+   "deathRaw": "2 December 2026",
+   "age": "83 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "norman-david-adrian-2026-12-02"
+  },
+  {
+   "hearingDate": "2027-01-05",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "5 January 2027 | 09:30 | Court Room 1, Seax House",
+   "name": "POTTS Harry",
+   "type": "Opening",
+   "deathDate": "2026-09-20",
+   "deathRaw": "20 September 2026",
+   "age": "87 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "potts-harry-2026-09-20"
+  },
+  {
+   "hearingDate": "2027-01-05",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "5 January 2027 | 09:30 | Court Room 1, Seax House",
+   "name": "MAYHEW Linda",
+   "type": "Opening",
+   "deathDate": "2026-12-06",
+   "deathRaw": "6 December 2026",
+   "age": "77 Years",
+   "place": "Harwich, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "mayhew-linda-2026-12-06"
+  },
+  {
+   "hearingDate": "2027-01-05",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "5 January 2027 | 10:00 | Court Room 1, Seax House",
+   "name": "JORDAN Carl Wayne",
+   "type": "Inquest Hearing",
+   "deathDate": "2026-06-14",
+   "deathRaw": "14 June 2026",
+   "age": "42 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 1,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/",
+   "key": "jordan-carl-wayne-2026-06-14"
+  },
+  {
+   "hearingDate": "2027-01-05",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "5 January 2027 | 09:30 | Court Room 1, Seax House",
+   "name": "RENDELL Amy Jessica",
+   "type": "Opening",
+   "deathDate": "2026-12-19",
+   "deathRaw": "19 December 2026",
+   "age": "45 Years",
+   "place": "Billericay, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "rendell-amy-jessica-2026-12-19"
+  },
+  {
+   "hearingDate": "2027-01-04",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "4 January 2027 | 10:00 | Court Room 1, Seax House",
+   "name": "WILLIAMS Benjamin Joseph Paul",
+   "type": "Pre Inquest Review",
+   "deathDate": "2025-12-20",
+   "deathRaw": "20 December 2025",
+   "age": "33 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "williams-benjamin-joseph-paul-2025-12-20"
+  },
+  {
+   "hearingDate": "2027-01-04",
+   "hearingTime": "10:00",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "4 January 2027 | 10:00 | Court Room 2, Seax House",
+   "name": "BROWN Adam Nicholas Robin",
+   "type": "Inquest Hearing",
+   "deathDate": "2025-04-01",
+   "deathRaw": "1 April 2025",
+   "age": "25 Years",
+   "place": "Epping, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "brown-adam-nicholas-robin-2025-04-01"
+  },
+  {
+   "hearingDate": "2027-01-04",
+   "hearingTime": "09:30",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "4 January 2027 | 09:30 | Court Room 2, Seax House",
+   "name": "O'MAHONEY Patrick Bryan",
+   "type": "Opening",
+   "deathDate": "2026-12-08",
+   "deathRaw": "8 December 2026",
+   "age": "83 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "o-mahoney-patrick-bryan-2026-12-08"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "CRACKNELL Paul Robert",
+   "type": "Opening",
+   "deathDate": "2026-11-11",
+   "deathRaw": "11 November 2026",
+   "age": "57 Years",
+   "place": "Basildon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "cracknell-paul-robert-2026-11-11"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "BATEMAN Pandora Chantal Jacinta Louise",
+   "type": "Opening",
+   "deathDate": "2026-12-02",
+   "deathRaw": "2 December 2026",
+   "age": "40 Years",
+   "place": "Cambridge, Cambridgeshire",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "bateman-pandora-chantal-jacinta-louise-2026-12-02"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "CHAPMAN Stanley Benjamin",
+   "type": "Opening",
+   "deathDate": "2026-12-12",
+   "deathRaw": "12 December 2026",
+   "age": "79 Years",
+   "place": "Cambridge, Cambridgeshire",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "chapman-stanley-benjamin-2026-12-12"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "LARKE Jacqueline Elizabeth",
+   "type": "Opening",
+   "deathDate": "2026-12-03",
+   "deathRaw": "3 December 2026",
+   "age": "69 Years",
+   "place": "Rayleigh, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "larke-jacqueline-elizabeth-2026-12-03"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "SAMAIN Janet Edith",
+   "type": "Opening",
+   "deathDate": "2026-10-16",
+   "deathRaw": "16 October 2026",
+   "age": "62 Years",
+   "place": "Brentwood, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "samain-janet-edith-2026-10-16"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "ROUSE Stephen Roy",
+   "type": "Opening",
+   "deathDate": "2026-12-01",
+   "deathRaw": "1 December 2026",
+   "age": "65 Years",
+   "place": "Basildon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 2,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2",
+   "key": "rouse-stephen-roy-2026-12-01"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "JOHNY Joice",
+   "type": "Opening",
+   "deathDate": "2026-10-28",
+   "deathRaw": "28 October 2026",
+   "age": "39 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "johny-joice-2026-10-28"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "MITCHELL April",
+   "type": "Opening",
+   "deathDate": "2026-12-13",
+   "deathRaw": "13 December 2026",
+   "age": "54 Years",
+   "place": "Basildon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "mitchell-april-2026-12-13"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "ARROWSMITH Gerald",
+   "type": "Opening",
+   "deathDate": "2026-08-30",
+   "deathRaw": "30 August 2026",
+   "age": "40 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "arrowsmith-gerald-2026-08-30"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "BRACE Mark Leslie",
+   "type": "Opening",
+   "deathDate": "2026-10-12",
+   "deathRaw": "12 October 2026",
+   "age": "57 Years",
+   "place": "Clacton-on-Sea, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "brace-mark-leslie-2026-10-12"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "GOODMAN Denis Charles",
+   "type": "Opening",
+   "deathDate": "2026-09-12",
+   "deathRaw": "12 September 2026",
+   "age": "71 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "goodman-denis-charles-2026-09-12"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "BIRCHMORE Paul Steven",
+   "type": "Opening",
+   "deathDate": "2026-09-04",
+   "deathRaw": "4 September 2026",
+   "age": "52 Years",
+   "place": "Clacton-on-Sea, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "birchmore-paul-steven-2026-09-04"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "LYNCH Sean Brian",
+   "type": "Opening",
+   "deathDate": "2026-12-05",
+   "deathRaw": "5 December 2026",
+   "age": "57 Years",
+   "place": "Basildon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "lynch-sean-brian-2026-12-05"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "MACCARTHY Vera Beatrice Ohui",
+   "type": "Opening",
+   "deathDate": "2026-12-05",
+   "deathRaw": "5 December 2026",
+   "age": "60 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "maccarthy-vera-beatrice-ohui-2026-12-05"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "James Strachan Frederick REID James Strachan Frederick REID",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-09",
+   "deathRaw": "9 December 2026",
+   "age": "92 Years",
+   "place": "Braintree, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "james-strachan-frederick-reid-james-strachan-frederick-reid-2026-12-09"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "BEWLEY Valerie Christina",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-04",
+   "deathRaw": "4 December 2026",
+   "age": "87 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 3,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3",
+   "key": "bewley-valerie-christina-2026-12-04"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "COMPTON Charles Terence",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-06",
+   "deathRaw": "6 December 2026",
+   "age": "93 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "compton-charles-terence-2026-12-06"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "HUGHES Lilian Kathleen",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-05",
+   "deathRaw": "5 December 2026",
+   "age": "90 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "hughes-lilian-kathleen-2026-12-05"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "RAWLINSON Eric Peter",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-09",
+   "deathRaw": "9 December 2026",
+   "age": "94 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "rawlinson-eric-peter-2026-12-09"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "JOHNSON Joseph James",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-01",
+   "deathRaw": "1 December 2026",
+   "age": "42 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "johnson-joseph-james-2026-12-01"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "KELLY Eileen Barbara",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-04",
+   "deathRaw": "4 December 2026",
+   "age": "93 Years",
+   "place": "Epping, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "kelly-eileen-barbara-2026-12-04"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "DEAN Roger Denis",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-02",
+   "deathRaw": "2 December 2026",
+   "age": "85 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "dean-roger-denis-2026-12-02"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "DIPROSE Rita",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-06",
+   "deathRaw": "6 December 2026",
+   "age": "81 Years",
+   "place": "Grays, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "diprose-rita-2026-12-06"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "FRANKHAM Ernest Joseph",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-11-23",
+   "deathRaw": "23 November 2026",
+   "age": "98 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "frankham-ernest-joseph-2026-11-23"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "BUITENHUIS Frances Mary",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-03",
+   "deathRaw": "3 December 2026",
+   "age": "93 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "buitenhuis-frances-mary-2026-12-03"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "CHATTERS Rodney Paul Gregory",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-09-15",
+   "deathRaw": "15 September 2026",
+   "age": "72 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 4,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4",
+   "key": "chatters-rodney-paul-gregory-2026-09-15"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "HALLEY Keith Thomas",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-05",
+   "deathRaw": "5 December 2026",
+   "age": "78 Years",
+   "place": "Epping, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "halley-keith-thomas-2026-12-05"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "CUNNINGHAM David Hamilton",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-08-08",
+   "deathRaw": "8 August 2026",
+   "age": "74 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "cunningham-david-hamilton-2026-08-08"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "ROBBINS Mavis Doreen",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-06",
+   "deathRaw": "6 December 2026",
+   "age": "94 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "robbins-mavis-doreen-2026-12-06"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "NORTON Roy",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-12-13",
+   "deathRaw": "13 December 2026",
+   "age": "90 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "norton-roy-2026-12-13"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "BEADLE William",
+   "type": "Opening Inquest Hearing",
+   "deathDate": "2026-10-18",
+   "deathRaw": "18 October 2026",
+   "age": "86 Years",
+   "place": "Benfleet, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "beadle-william-2026-10-18"
+  },
+  {
+   "hearingDate": "2026-12-30",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "30 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "HANSARD Valerie Joan",
+   "type": "Opening",
+   "deathDate": "2026-12-04",
+   "deathRaw": "4 December 2026",
+   "age": "88 Years",
+   "place": "Cambridge, Cambridgeshire",
+   "conclusion": "",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "hansard-valerie-joan-2026-12-04"
+  },
+  {
+   "hearingDate": "2026-12-23",
+   "hearingTime": "09:30",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "23 December 2026 | 09:30 | Court Room 1, Seax House",
+   "name": "HARGREAVES Barbara Anne",
+   "type": "Opening",
+   "deathDate": "2026-11-26",
+   "deathRaw": "26 November 2026",
+   "age": "61 Years",
+   "place": "Basildon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "hargreaves-barbara-anne-2026-11-26"
+  },
+  {
+   "hearingDate": "2026-12-23",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "23 December 2026 | 10:00 | Court Room 1, Seax House",
+   "name": "MARTIN Terry James",
+   "type": "Inquest Hearing",
+   "deathDate": "2025-11-14",
+   "deathRaw": "14 November 2025",
+   "age": "57 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "martin-terry-james-2025-11-14"
+  },
+  {
+   "hearingDate": "2026-12-23",
+   "hearingTime": "09:30",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "23 December 2026 | 09:30 | Court Room 2, Seax House",
+   "name": "BROWN Adam Nicholas Robin",
+   "type": "Inquest Hearing",
+   "deathDate": "2025-04-01",
+   "deathRaw": "1 April 2025",
+   "age": "25 Years",
+   "place": "Epping, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "brown-adam-nicholas-robin-2025-04-01"
+  },
+  {
+   "hearingDate": "2026-12-21",
+   "hearingTime": "09:30",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "21 December 2026 | 09:30 | Court Room 2, Seax House",
+   "name": "HAYNES Christopher Richard",
+   "type": "Opening",
+   "deathDate": "2026-08-18",
+   "deathRaw": "18 August 2026",
+   "age": "77 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 5,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5",
+   "key": "haynes-christopher-richard-2026-08-18"
+  },
+  {
+   "hearingDate": "2026-12-21",
+   "hearingTime": "09:30",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "21 December 2026 | 09:30 | Court Room 2, Seax House",
+   "name": "MOSS Teresa Ann",
+   "type": "Opening",
+   "deathDate": "2026-11-22",
+   "deathRaw": "22 November 2026",
+   "age": "65 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "moss-teresa-ann-2026-11-22"
+  },
+  {
+   "hearingDate": "2026-12-21",
+   "hearingTime": "09:30",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "21 December 2026 | 09:30 | Court Room 2, Seax House",
+   "name": "DONOGHUE Winifred",
+   "type": "Opening",
+   "deathDate": "2026-11-23",
+   "deathRaw": "23 November 2026",
+   "age": "87 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "donoghue-winifred-2026-11-23"
+  },
+  {
+   "hearingDate": "2026-12-21",
+   "hearingTime": "09:30",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "21 December 2026 | 09:30 | Court Room 2, Seax House",
+   "name": "BLACKIE Susan Rosalinde",
+   "type": "Opening",
+   "deathDate": "2026-05-21",
+   "deathRaw": "21 May 2026",
+   "age": "83 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "blackie-susan-rosalinde-2026-05-21"
+  },
+  {
+   "hearingDate": "2026-12-21",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "21 December 2026 | 10:00 | Court Room 1, Seax House",
+   "name": "GREEN Terry",
+   "type": "Inquest Hearing",
+   "deathDate": "2026-02-11",
+   "deathRaw": "11 February 2026",
+   "age": "50 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "Natural causes",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "green-terry-2026-02-11"
+  },
+  {
+   "hearingDate": "2026-12-21",
+   "hearingTime": "10:00",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "21 December 2026 | 10:00 | Court Room 2, Seax House",
+   "name": "APPERLY Terry Paul",
+   "type": "Inquest Hearing",
+   "deathDate": "2026-03-14",
+   "deathRaw": "14 March 2026",
+   "age": "71 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "Natural causes",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "apperly-terry-paul-2026-03-14"
+  },
+  {
+   "hearingDate": "2026-12-18",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "18 December 2026 | 10:00 | Court Room 1, Seax House",
+   "name": "MUNRO Frederick James",
+   "type": "Inquest Hearing",
+   "deathDate": "2024-10-06",
+   "deathRaw": "6 October 2024",
+   "age": "40 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "munro-frederick-james-2024-10-06"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "JOHNSON Alan Robert Frederick",
+   "type": "Opening",
+   "deathDate": "2026-11-13",
+   "deathRaw": "13 November 2026",
+   "age": "85 Years",
+   "place": "Basildon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "johnson-alan-robert-frederick-2026-11-13"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Seax House",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Seax House",
+   "name": "TREVALLION David Graham",
+   "type": "Opening",
+   "deathDate": "2026-11-21",
+   "deathRaw": "21 November 2026",
+   "age": "75 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "trevallion-david-graham-2026-11-21"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "PERRYMAN Allison Jane",
+   "type": "Opening",
+   "deathDate": "2026-09-19",
+   "deathRaw": "19 September 2026",
+   "age": "59 Years",
+   "place": "Clacton-on-Sea, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "perryman-allison-jane-2026-09-19"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "MEAD Derick Raymond",
+   "type": "Opening",
+   "deathDate": "2026-06-26",
+   "deathRaw": "26 June 2026",
+   "age": "88 Years",
+   "place": "Benfleet, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 6,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6",
+   "key": "mead-derick-raymond-2026-06-26"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "TAYLOR Reece Paul Edward",
+   "type": "Opening",
+   "deathDate": "2026-09-24",
+   "deathRaw": "24 September 2026",
+   "age": "25 Years",
+   "place": "Maldon, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "taylor-reece-paul-edward-2026-09-24"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "AMOS Irene Ivy",
+   "type": "Opening",
+   "deathDate": "2026-10-26",
+   "deathRaw": "26 October 2026",
+   "age": "78 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "amos-irene-ivy-2026-10-26"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "LITTLECHILD Shane Thomas",
+   "type": "Opening",
+   "deathDate": "2026-12-02",
+   "deathRaw": "2 December 2026",
+   "age": "32 Years",
+   "place": "Saffron Walden, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "littlechild-shane-thomas-2026-12-02"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "GALE Michael James",
+   "type": "Opening",
+   "deathDate": "2026-11-06",
+   "deathRaw": "6 November 2026",
+   "age": "82 Years",
+   "place": "Southend-on-Sea, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "gale-michael-james-2026-11-06"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "FRENCH Roy Stewart",
+   "type": "Documentary",
+   "deathDate": "2025-11-08",
+   "deathRaw": "8 November 2025",
+   "age": "65 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Suicide",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "french-roy-stewart-2025-11-08"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "CASANOVAS Carlos",
+   "type": "Documentary",
+   "deathDate": "2026-08-08",
+   "deathRaw": "8 August 2026",
+   "age": "67 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "casanovas-carlos-2026-08-08"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "LINGWOOD Jack",
+   "type": "Documentary",
+   "deathDate": "2026-01-04",
+   "deathRaw": "4 January 2026",
+   "age": "32 Years",
+   "place": "Basildon, Essex",
+   "conclusion": "Suicide",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "lingwood-jack-2026-01-04"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "O'DONNELL Jimi Joe",
+   "type": "Documentary",
+   "deathDate": "2026-03-28",
+   "deathRaw": "28 March 2026",
+   "age": "42 Years",
+   "place": "Southend-on-Sea, Essex",
+   "conclusion": "Drug Related Death",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "o-donnell-jimi-joe-2026-03-28"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:03",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:03 | Court Room 3, Library Hub",
+   "name": "CARLO Elizabeth Alice",
+   "type": "Documentary",
+   "deathDate": "2026-04-18",
+   "deathRaw": "18 April 2026",
+   "age": "41 Years",
+   "place": "Southend-on-Sea, Essex",
+   "conclusion": "Suicide",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "carlo-elizabeth-alice-2026-04-18"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "WATERS Terence David",
+   "type": "Documentary",
+   "deathDate": "2026-06-03",
+   "deathRaw": "3 June 2026",
+   "age": "78 Years",
+   "place": "South Ockendon, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 7,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7",
+   "key": "waters-terence-david-2026-06-03"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "MASON Colin",
+   "type": "Documentary",
+   "deathDate": "2025-12-30",
+   "deathRaw": "30 December 2025",
+   "age": "58 Years",
+   "place": "Brentwood, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "mason-colin-2025-12-30"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "SMITHERS Christine Anne",
+   "type": "Documentary",
+   "deathDate": "2026-03-21",
+   "deathRaw": "21 March 2026",
+   "age": "78 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Drug Related Death",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "smithers-christine-anne-2026-03-21"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "CLARK James Robert Andrew",
+   "type": "Documentary",
+   "deathDate": "2026-02-13",
+   "deathRaw": "13 February 2026",
+   "age": "27 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Open",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "clark-james-robert-andrew-2026-02-13"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "WILSMORE Simon",
+   "type": "Documentary",
+   "deathDate": "2026-05-19",
+   "deathRaw": "19 May 2026",
+   "age": "60 Years",
+   "place": "Maldon, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "wilsmore-simon-2026-05-19"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "HOOK Peter Michael",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-25",
+   "deathRaw": "25 November 2026",
+   "age": "74 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "hook-peter-michael-2026-11-25"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:03",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:03 | Court Room 3, Library Hub",
+   "name": "JOHNSON Derek Charles",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-24",
+   "deathRaw": "24 November 2026",
+   "age": "90 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "johnson-derek-charles-2026-11-24"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "FRANKLIN Jean",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-25",
+   "deathRaw": "25 November 2026",
+   "age": "93 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "franklin-jean-2026-11-25"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "BROPHY Gerald Stephen",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-25",
+   "deathRaw": "25 November 2026",
+   "age": "72 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "brophy-gerald-stephen-2026-11-25"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "CLAPSON Alan John",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-25",
+   "deathRaw": "25 November 2026",
+   "age": "79 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "clapson-alan-john-2026-11-25"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "MAITLAND-WOOD Barbara Marjorie",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-27",
+   "deathRaw": "27 November 2026",
+   "age": "97 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 8,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8",
+   "key": "maitland-wood-barbara-marjorie-2026-11-27"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "BERRY Edward David Owen",
+   "type": "Opening Documentary",
+   "deathDate": "2026-07-07",
+   "deathRaw": "7 July 2026",
+   "age": "48 Years",
+   "place": "Billericay, Essex",
+   "conclusion": "Suicide",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "berry-edward-david-owen-2026-07-07"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "ROBINS Roland Geoffrey",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-24",
+   "deathRaw": "24 November 2026",
+   "age": "95 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "robins-roland-geoffrey-2026-11-24"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "NEWMAN David Bernard",
+   "type": "Opening Documentary",
+   "deathDate": "2026-07-08",
+   "deathRaw": "8 July 2026",
+   "age": "77 Years",
+   "place": "Benfleet, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "newman-david-bernard-2026-07-08"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "WARDLE Simon Thomas Edward",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-18",
+   "deathRaw": "18 November 2026",
+   "age": "58 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "wardle-simon-thomas-edward-2026-11-18"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "MARSHALL Josephine Mary",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-27",
+   "deathRaw": "27 November 2026",
+   "age": "91 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "marshall-josephine-mary-2026-11-27"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "GROVES Emma Louise",
+   "type": "Opening Documentary",
+   "deathDate": "2026-08-15",
+   "deathRaw": "15 August 2026",
+   "age": "47 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "groves-emma-louise-2026-08-15"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "HOOKER Christopher James",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-28",
+   "deathRaw": "28 November 2026",
+   "age": "53 Years",
+   "place": "Westcliff-on-Sea, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "hooker-christopher-james-2026-11-28"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "SAWFORD Christopher",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-21",
+   "deathRaw": "21 November 2026",
+   "age": "84 Years",
+   "place": "Harlow, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "sawford-christopher-2026-11-21"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "GENERY Sylvia May",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-28",
+   "deathRaw": "28 November 2026",
+   "age": "88 Years",
+   "place": "Colchester, Essex",
+   "conclusion": "Accident",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "genery-sylvia-may-2026-11-28"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "09:30",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "17 December 2026 | 09:30 | Court Room 3, Library Hub",
+   "name": "REDGRAVE David Thomas",
+   "type": "Opening Documentary",
+   "deathDate": "2026-11-28",
+   "deathRaw": "28 November 2026",
+   "age": "80 Years",
+   "place": "Southend-on-Sea, Essex",
+   "conclusion": "Industrial Disease",
+   "links": [],
+   "page": 9,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9",
+   "key": "redgrave-david-thomas-2026-11-28"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "17 December 2026 | 10:00 | Court Room 1, Seax House",
+   "name": "MUNRO Frederick James",
+   "type": "Inquest Hearing",
+   "deathDate": "2024-10-06",
+   "deathRaw": "6 October 2024",
+   "age": "40 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "munro-frederick-james-2024-10-06"
+  },
+  {
+   "hearingDate": "2026-12-17",
+   "hearingTime": "10:00",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "17 December 2026 | 10:00 | Court Room 2, Seax House",
+   "name": "LAWRENCE Jane",
+   "type": "Inquest Hearing",
+   "deathDate": "2025-02-14",
+   "deathRaw": "14 February 2025",
+   "age": "60 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "lawrence-jane-2025-02-14"
+  },
+  {
+   "hearingDate": "2026-12-16",
+   "hearingTime": "10:00",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "16 December 2026 | 10:00 | Court Room 2, Seax House",
+   "name": "LAWRENCE Jane",
+   "type": "Inquest Hearing",
+   "deathDate": "2025-02-14",
+   "deathRaw": "14 February 2025",
+   "age": "60 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "lawrence-jane-2025-02-14"
+  },
+  {
+   "hearingDate": "2026-12-15",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "15 December 2026 | 10:00 | Court Room 1, Seax House",
+   "name": "MUNRO Frederick James",
+   "type": "Inquest Hearing",
+   "deathDate": "2024-10-06",
+   "deathRaw": "6 October 2024",
+   "age": "40 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "munro-frederick-james-2024-10-06"
+  },
+  {
+   "hearingDate": "2026-12-15",
+   "hearingTime": "09:00",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "15 December 2026 | 09:00 | Court Room 2, Seax House",
+   "name": "MALIK Muhammad Ahmad Mahmood",
+   "type": "Pre Inquest Review",
+   "deathDate": "2023-01-08",
+   "deathRaw": "8 January 2023",
+   "age": "42 Years",
+   "place": "Wickford, Essex",
+   "conclusion": "",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "malik-muhammad-ahmad-mahmood-2023-01-08"
+  },
+  {
+   "hearingDate": "2026-12-15",
+   "hearingTime": "10:00",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "15 December 2026 | 10:00 | Court Room 2, Seax House",
+   "name": "LAWRENCE Jane",
+   "type": "Inquest Hearing",
+   "deathDate": "2025-02-14",
+   "deathRaw": "14 February 2025",
+   "age": "60 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "lawrence-jane-2025-02-14"
+  },
+  {
+   "hearingDate": "2026-12-14",
+   "hearingTime": "10:00",
+   "room": "Court Room 1",
+   "venue": "Seax House",
+   "hearingRaw": "14 December 2026 | 10:00 | Court Room 1, Seax House",
+   "name": "MUNRO Frederick James",
+   "type": "Inquest Hearing",
+   "deathDate": "2024-10-06",
+   "deathRaw": "6 October 2024",
+   "age": "40 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "munro-frederick-james-2024-10-06"
+  },
+  {
+   "hearingDate": "2026-12-14",
+   "hearingTime": "10:00",
+   "room": "Court Room 2",
+   "venue": "Seax House",
+   "hearingRaw": "14 December 2026 | 10:00 | Court Room 2, Seax House",
+   "name": "LAWRENCE Jane",
+   "type": "Inquest Hearing",
+   "deathDate": "2025-02-14",
+   "deathRaw": "14 February 2025",
+   "age": "60 Years",
+   "place": "Chelmsford, Essex",
+   "conclusion": "Narrative Conclusion",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "lawrence-jane-2025-02-14"
+  },
+  {
+   "hearingDate": "2026-12-14",
+   "hearingTime": "10:00",
+   "room": "Court Room 3",
+   "venue": "Library Hub",
+   "hearingRaw": "14 December 2026 | 10:00 | Court Room 3, Library Hub",
+   "name": "HARDCASTLE Paul",
+   "type": "Inquest Hearing",
+   "deathDate": "2026-01-12",
+   "deathRaw": "12 January 2026",
+   "age": "35 Years",
+   "place": "Ongar, Essex",
+   "conclusion": "Road Traffic Collision",
+   "links": [],
+   "page": 10,
+   "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10",
+   "key": "hardcastle-paul-2026-01-12"
+  }
+ ],
+ "cases": [
+  {
+   "key": "munro-frederick-james-2024-10-06",
+   "listedName": "MUNRO Frederick James",
+   "name": "Frederick James Munro",
+   "age": "40 Years",
+   "deathDate": "2024-10-06",
+   "deathRaw": "6 October 2024",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-14",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 4,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-14",
+   "lastHearing": "2026-12-18",
+   "firstSeen": "2026-11-16T18:27:29Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Munro"
+  },
+  {
+   "key": "lawrence-jane-2025-02-14",
+   "listedName": "LAWRENCE Jane",
+   "name": "Jane Lawrence",
+   "age": "60 Years",
+   "deathDate": "2025-02-14",
+   "deathRaw": "14 February 2025",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-14",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 4,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-14",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-09T21:21:51Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Lawrence"
+  },
+  {
+   "key": "hardcastle-paul-2026-01-12",
+   "listedName": "HARDCASTLE Paul",
+   "name": "Paul Hardcastle",
+   "age": "35 Years",
+   "deathDate": "2026-01-12",
+   "deathRaw": "12 January 2026",
+   "place": "Ongar, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-14",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    }
+   ],
+   "conclusion": "Road Traffic Collision",
+   "hearingDays": 1,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-14",
+   "lastHearing": "2026-12-14",
+   "firstSeen": "2026-12-09T21:21:51Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Hardcastle"
+  },
+  {
+   "key": "malik-muhammad-ahmad-mahmood-2023-01-08",
+   "listedName": "MALIK Muhammad Ahmad Mahmood",
+   "name": "Muhammad Ahmad Mahmood Malik",
+   "age": "42 Years",
+   "deathDate": "2023-01-08",
+   "deathRaw": "8 January 2023",
+   "place": "Wickford, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-15",
+     "time": "09:00",
+     "type": "Pre Inquest Review",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=10"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Pre Inquest Review"
+   ],
+   "firstHearing": "2026-12-15",
+   "lastHearing": "2026-12-15",
+   "firstSeen": "2026-11-13T15:38:56Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Malik"
+  },
+  {
+   "key": "clapson-alan-john-2026-11-25",
+   "listedName": "CLAPSON Alan John",
+   "name": "Alan John Clapson",
+   "age": "79 Years",
+   "deathDate": "2026-11-25",
+   "deathRaw": "25 November 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Clapson"
+  },
+  {
+   "key": "johnson-alan-robert-frederick-2026-11-13",
+   "listedName": "JOHNSON Alan Robert Frederick",
+   "name": "Alan Robert Frederick Johnson",
+   "age": "85 Years",
+   "deathDate": "2026-11-13",
+   "deathRaw": "13 November 2026",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Johnson"
+  },
+  {
+   "key": "perryman-allison-jane-2026-09-19",
+   "listedName": "PERRYMAN Allison Jane",
+   "name": "Allison Jane Perryman",
+   "age": "59 Years",
+   "deathDate": "2026-09-19",
+   "deathRaw": "19 September 2026",
+   "place": "Clacton-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Perryman"
+  },
+  {
+   "key": "maitland-wood-barbara-marjorie-2026-11-27",
+   "listedName": "MAITLAND-WOOD Barbara Marjorie",
+   "name": "Barbara Marjorie Maitland-Wood",
+   "age": "97 Years",
+   "deathDate": "2026-11-27",
+   "deathRaw": "27 November 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Maitland-Wood"
+  },
+  {
+   "key": "casanovas-carlos-2026-08-08",
+   "listedName": "CASANOVAS Carlos",
+   "name": "Carlos Casanovas",
+   "age": "67 Years",
+   "deathDate": "2026-08-08",
+   "deathRaw": "8 August 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-11-13T15:38:56Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Casanovas"
+  },
+  {
+   "key": "smithers-christine-anne-2026-03-21",
+   "listedName": "SMITHERS Christine Anne",
+   "name": "Christine Anne Smithers",
+   "age": "78 Years",
+   "deathDate": "2026-03-21",
+   "deathRaw": "21 March 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Drug Related Death",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Smithers"
+  },
+  {
+   "key": "hooker-christopher-james-2026-11-28",
+   "listedName": "HOOKER Christopher James",
+   "name": "Christopher James Hooker",
+   "age": "53 Years",
+   "deathDate": "2026-11-28",
+   "deathRaw": "28 November 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Hooker"
+  },
+  {
+   "key": "sawford-christopher-2026-11-21",
+   "listedName": "SAWFORD Christopher",
+   "name": "Christopher Sawford",
+   "age": "84 Years",
+   "deathDate": "2026-11-21",
+   "deathRaw": "21 November 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Sawford"
+  },
+  {
+   "key": "mason-colin-2025-12-30",
+   "listedName": "MASON Colin",
+   "name": "Colin Mason",
+   "age": "58 Years",
+   "deathDate": "2025-12-30",
+   "deathRaw": "30 December 2025",
+   "place": "Brentwood, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-11-13T15:38:56Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Mason"
+  },
+  {
+   "key": "newman-david-bernard-2026-07-08",
+   "listedName": "NEWMAN David Bernard",
+   "name": "David Bernard Newman",
+   "age": "77 Years",
+   "deathDate": "2026-07-08",
+   "deathRaw": "8 July 2026",
+   "place": "Benfleet, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Newman"
+  },
+  {
+   "key": "trevallion-david-graham-2026-11-21",
+   "listedName": "TREVALLION David Graham",
+   "name": "David Graham Trevallion",
+   "age": "75 Years",
+   "deathDate": "2026-11-21",
+   "deathRaw": "21 November 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 3",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Trevallion"
+  },
+  {
+   "key": "redgrave-david-thomas-2026-11-28",
+   "listedName": "REDGRAVE David Thomas",
+   "name": "David Thomas Redgrave",
+   "age": "80 Years",
+   "deathDate": "2026-11-28",
+   "deathRaw": "28 November 2026",
+   "place": "Southend-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Industrial Disease",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Redgrave"
+  },
+  {
+   "key": "johnson-derek-charles-2026-11-24",
+   "listedName": "JOHNSON Derek Charles",
+   "name": "Derek Charles Johnson",
+   "age": "90 Years",
+   "deathDate": "2026-11-24",
+   "deathRaw": "24 November 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:03",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Johnson"
+  },
+  {
+   "key": "mead-derick-raymond-2026-06-26",
+   "listedName": "MEAD Derick Raymond",
+   "name": "Derick Raymond Mead",
+   "age": "88 Years",
+   "deathDate": "2026-06-26",
+   "deathRaw": "26 June 2026",
+   "place": "Benfleet, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Mead"
+  },
+  {
+   "key": "berry-edward-david-owen-2026-07-07",
+   "listedName": "BERRY Edward David Owen",
+   "name": "Edward David Owen Berry",
+   "age": "48 Years",
+   "deathDate": "2026-07-07",
+   "deathRaw": "7 July 2026",
+   "place": "Billericay, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Suicide",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Berry"
+  },
+  {
+   "key": "carlo-elizabeth-alice-2026-04-18",
+   "listedName": "CARLO Elizabeth Alice",
+   "name": "Elizabeth Alice Carlo",
+   "age": "41 Years",
+   "deathDate": "2026-04-18",
+   "deathRaw": "18 April 2026",
+   "place": "Southend-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:03",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "Suicide",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Carlo"
+  },
+  {
+   "key": "groves-emma-louise-2026-08-15",
+   "listedName": "GROVES Emma Louise",
+   "name": "Emma Louise Groves",
+   "age": "47 Years",
+   "deathDate": "2026-08-15",
+   "deathRaw": "15 August 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Groves"
+  },
+  {
+   "key": "brophy-gerald-stephen-2026-11-25",
+   "listedName": "BROPHY Gerald Stephen",
+   "name": "Gerald Stephen Brophy",
+   "age": "72 Years",
+   "deathDate": "2026-11-25",
+   "deathRaw": "25 November 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Brophy"
+  },
+  {
+   "key": "amos-irene-ivy-2026-10-26",
+   "listedName": "AMOS Irene Ivy",
+   "name": "Irene Ivy Amos",
+   "age": "78 Years",
+   "deathDate": "2026-10-26",
+   "deathRaw": "26 October 2026",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Amos"
+  },
+  {
+   "key": "lingwood-jack-2026-01-04",
+   "listedName": "LINGWOOD Jack",
+   "name": "Jack Lingwood",
+   "age": "32 Years",
+   "deathDate": "2026-01-04",
+   "deathRaw": "4 January 2026",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "Suicide",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Lingwood"
+  },
+  {
+   "key": "clark-james-robert-andrew-2026-02-13",
+   "listedName": "CLARK James Robert Andrew",
+   "name": "James Robert Andrew Clark",
+   "age": "27 Years",
+   "deathDate": "2026-02-13",
+   "deathRaw": "13 February 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Open",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Clark"
+  },
+  {
+   "key": "franklin-jean-2026-11-25",
+   "listedName": "FRANKLIN Jean",
+   "name": "Jean Franklin",
+   "age": "93 Years",
+   "deathDate": "2026-11-25",
+   "deathRaw": "25 November 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Franklin"
+  },
+  {
+   "key": "o-donnell-jimi-joe-2026-03-28",
+   "listedName": "O'DONNELL Jimi Joe",
+   "name": "Jimi Joe O'Donnell",
+   "age": "42 Years",
+   "deathDate": "2026-03-28",
+   "deathRaw": "28 March 2026",
+   "place": "Southend-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "Drug Related Death",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=O%27Donnell"
+  },
+  {
+   "key": "marshall-josephine-mary-2026-11-27",
+   "listedName": "MARSHALL Josephine Mary",
+   "name": "Josephine Mary Marshall",
+   "age": "91 Years",
+   "deathDate": "2026-11-27",
+   "deathRaw": "27 November 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Marshall"
+  },
+  {
+   "key": "gale-michael-james-2026-11-06",
+   "listedName": "GALE Michael James",
+   "name": "Michael James Gale",
+   "age": "82 Years",
+   "deathDate": "2026-11-06",
+   "deathRaw": "6 November 2026",
+   "place": "Southend-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Gale"
+  },
+  {
+   "key": "hook-peter-michael-2026-11-25",
+   "listedName": "HOOK Peter Michael",
+   "name": "Peter Michael Hook",
+   "age": "74 Years",
+   "deathDate": "2026-11-25",
+   "deathRaw": "25 November 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Hook"
+  },
+  {
+   "key": "taylor-reece-paul-edward-2026-09-24",
+   "listedName": "TAYLOR Reece Paul Edward",
+   "name": "Reece Paul Edward Taylor",
+   "age": "25 Years",
+   "deathDate": "2026-09-24",
+   "deathRaw": "24 September 2026",
+   "place": "Maldon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Taylor"
+  },
+  {
+   "key": "robins-roland-geoffrey-2026-11-24",
+   "listedName": "ROBINS Roland Geoffrey",
+   "name": "Roland Geoffrey Robins",
+   "age": "95 Years",
+   "deathDate": "2026-11-24",
+   "deathRaw": "24 November 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Robins"
+  },
+  {
+   "key": "french-roy-stewart-2025-11-08",
+   "listedName": "FRENCH Roy Stewart",
+   "name": "Roy Stewart French",
+   "age": "65 Years",
+   "deathDate": "2025-11-08",
+   "deathRaw": "8 November 2025",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "Suicide",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=French"
+  },
+  {
+   "key": "littlechild-shane-thomas-2026-12-02",
+   "listedName": "LITTLECHILD Shane Thomas",
+   "name": "Shane Thomas Littlechild",
+   "age": "32 Years",
+   "deathDate": "2026-12-02",
+   "deathRaw": "2 December 2026",
+   "place": "Saffron Walden, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Littlechild"
+  },
+  {
+   "key": "wardle-simon-thomas-edward-2026-11-18",
+   "listedName": "WARDLE Simon Thomas Edward",
+   "name": "Simon Thomas Edward Wardle",
+   "age": "58 Years",
+   "deathDate": "2026-11-18",
+   "deathRaw": "18 November 2026",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Wardle"
+  },
+  {
+   "key": "wilsmore-simon-2026-05-19",
+   "listedName": "WILSMORE Simon",
+   "name": "Simon Wilsmore",
+   "age": "60 Years",
+   "deathDate": "2026-05-19",
+   "deathRaw": "19 May 2026",
+   "place": "Maldon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=8"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Wilsmore"
+  },
+  {
+   "key": "genery-sylvia-may-2026-11-28",
+   "listedName": "GENERY Sylvia May",
+   "name": "Sylvia May Genery",
+   "age": "88 Years",
+   "deathDate": "2026-11-28",
+   "deathRaw": "28 November 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Opening Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=9"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Genery"
+  },
+  {
+   "key": "waters-terence-david-2026-06-03",
+   "listedName": "WATERS Terence David",
+   "name": "Terence David Waters",
+   "age": "78 Years",
+   "deathDate": "2026-06-03",
+   "deathRaw": "3 June 2026",
+   "place": "South Ockendon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-17",
+     "time": "09:30",
+     "type": "Documentary",
+     "room": "Court Room 3",
+     "venue": "Library Hub",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=7"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Documentary"
+   ],
+   "firstHearing": "2026-12-17",
+   "lastHearing": "2026-12-17",
+   "firstSeen": "2026-11-20T18:33:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Waters"
+  },
+  {
+   "key": "haynes-christopher-richard-2026-08-18",
+   "listedName": "HAYNES Christopher Richard",
+   "name": "Christopher Richard Haynes",
+   "age": "77 Years",
+   "deathDate": "2026-08-18",
+   "deathRaw": "18 August 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-21",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-21",
+   "lastHearing": "2026-12-21",
+   "firstSeen": "2026-12-15T13:28:26Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Haynes"
+  },
+  {
+   "key": "blackie-susan-rosalinde-2026-05-21",
+   "listedName": "BLACKIE Susan Rosalinde",
+   "name": "Susan Rosalinde Blackie",
+   "age": "83 Years",
+   "deathDate": "2026-05-21",
+   "deathRaw": "21 May 2026",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-21",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-21",
+   "lastHearing": "2026-12-21",
+   "firstSeen": "2026-12-16T17:24:45Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Blackie"
+  },
+  {
+   "key": "moss-teresa-ann-2026-11-22",
+   "listedName": "MOSS Teresa Ann",
+   "name": "Teresa Ann Moss",
+   "age": "65 Years",
+   "deathDate": "2026-11-22",
+   "deathRaw": "22 November 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-21",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-21",
+   "lastHearing": "2026-12-21",
+   "firstSeen": "2026-12-15T13:28:26Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Moss"
+  },
+  {
+   "key": "green-terry-2026-02-11",
+   "listedName": "GREEN Terry",
+   "name": "Terry Green",
+   "age": "50 Years",
+   "deathDate": "2026-02-11",
+   "deathRaw": "11 February 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-21",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "Natural causes",
+   "hearingDays": 1,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-21",
+   "lastHearing": "2026-12-21",
+   "firstSeen": "2026-12-09T21:21:51Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Green"
+  },
+  {
+   "key": "apperly-terry-paul-2026-03-14",
+   "listedName": "APPERLY Terry Paul",
+   "name": "Terry Paul Apperly",
+   "age": "71 Years",
+   "deathDate": "2026-03-14",
+   "deathRaw": "14 March 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-21",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "Natural causes",
+   "hearingDays": 1,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-21",
+   "lastHearing": "2026-12-21",
+   "firstSeen": "2026-12-09T21:21:51Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Apperly"
+  },
+  {
+   "key": "donoghue-winifred-2026-11-23",
+   "listedName": "DONOGHUE Winifred",
+   "name": "Winifred Donoghue",
+   "age": "87 Years",
+   "deathDate": "2026-11-23",
+   "deathRaw": "23 November 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-21",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=6"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-21",
+   "lastHearing": "2026-12-21",
+   "firstSeen": "2026-12-16T02:28:18Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Donoghue"
+  },
+  {
+   "key": "brown-adam-nicholas-robin-2025-04-01",
+   "listedName": "BROWN Adam Nicholas Robin",
+   "name": "Adam Nicholas Robin Brown",
+   "age": "25 Years",
+   "deathDate": "2025-04-01",
+   "deathRaw": "1 April 2025",
+   "place": "Epping, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-23",
+     "time": "09:30",
+     "type": "Inquest Hearing",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 2,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-23",
+   "lastHearing": "2027-01-04",
+   "firstSeen": "2026-11-16T18:27:29Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Brown"
+  },
+  {
+   "key": "hargreaves-barbara-anne-2026-11-26",
+   "listedName": "HARGREAVES Barbara Anne",
+   "name": "Barbara Anne Hargreaves",
+   "age": "61 Years",
+   "deathDate": "2026-11-26",
+   "deathRaw": "26 November 2026",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-23",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-23",
+   "lastHearing": "2026-12-23",
+   "firstSeen": "2026-12-21T15:46:54Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Hargreaves"
+  },
+  {
+   "key": "martin-terry-james-2025-11-14",
+   "listedName": "MARTIN Terry James",
+   "name": "Terry James Martin",
+   "age": "57 Years",
+   "deathDate": "2025-11-14",
+   "deathRaw": "14 November 2025",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-23",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 1,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-23",
+   "lastHearing": "2026-12-23",
+   "firstSeen": "2026-12-09T21:21:51Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Martin"
+  },
+  {
+   "key": "mitchell-april-2026-12-13",
+   "listedName": "MITCHELL April",
+   "name": "April Mitchell",
+   "age": "54 Years",
+   "deathDate": "2026-12-13",
+   "deathRaw": "13 December 2026",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Mitchell"
+  },
+  {
+   "key": "compton-charles-terence-2026-12-06",
+   "listedName": "COMPTON Charles Terence",
+   "name": "Charles Terence Compton",
+   "age": "93 Years",
+   "deathDate": "2026-12-06",
+   "deathRaw": "6 December 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Compton"
+  },
+  {
+   "key": "cunningham-david-hamilton-2026-08-08",
+   "listedName": "CUNNINGHAM David Hamilton",
+   "name": "David Hamilton Cunningham",
+   "age": "74 Years",
+   "deathDate": "2026-08-08",
+   "deathRaw": "8 August 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Cunningham"
+  },
+  {
+   "key": "goodman-denis-charles-2026-09-12",
+   "listedName": "GOODMAN Denis Charles",
+   "name": "Denis Charles Goodman",
+   "age": "71 Years",
+   "deathDate": "2026-09-12",
+   "deathRaw": "12 September 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Goodman"
+  },
+  {
+   "key": "kelly-eileen-barbara-2026-12-04",
+   "listedName": "KELLY Eileen Barbara",
+   "name": "Eileen Barbara Kelly",
+   "age": "93 Years",
+   "deathDate": "2026-12-04",
+   "deathRaw": "4 December 2026",
+   "place": "Epping, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Kelly"
+  },
+  {
+   "key": "rawlinson-eric-peter-2026-12-09",
+   "listedName": "RAWLINSON Eric Peter",
+   "name": "Eric Peter Rawlinson",
+   "age": "94 Years",
+   "deathDate": "2026-12-09",
+   "deathRaw": "9 December 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Rawlinson"
+  },
+  {
+   "key": "frankham-ernest-joseph-2026-11-23",
+   "listedName": "FRANKHAM Ernest Joseph",
+   "name": "Ernest Joseph Frankham",
+   "age": "98 Years",
+   "deathDate": "2026-11-23",
+   "deathRaw": "23 November 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Frankham"
+  },
+  {
+   "key": "buitenhuis-frances-mary-2026-12-03",
+   "listedName": "BUITENHUIS Frances Mary",
+   "name": "Frances Mary Buitenhuis",
+   "age": "93 Years",
+   "deathDate": "2026-12-03",
+   "deathRaw": "3 December 2026",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Buitenhuis"
+  },
+  {
+   "key": "arrowsmith-gerald-2026-08-30",
+   "listedName": "ARROWSMITH Gerald",
+   "name": "Gerald Arrowsmith",
+   "age": "40 Years",
+   "deathDate": "2026-08-30",
+   "deathRaw": "30 August 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Arrowsmith"
+  },
+  {
+   "key": "larke-jacqueline-elizabeth-2026-12-03",
+   "listedName": "LARKE Jacqueline Elizabeth",
+   "name": "Jacqueline Elizabeth Larke",
+   "age": "69 Years",
+   "deathDate": "2026-12-03",
+   "deathRaw": "3 December 2026",
+   "place": "Rayleigh, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Larke"
+  },
+  {
+   "key": "james-strachan-frederick-reid-james-strachan-frederick-reid-2026-12-09",
+   "listedName": "James Strachan Frederick REID James Strachan Frederick REID",
+   "name": "James Strachan Frederick REID James Strachan Frederick REID",
+   "age": "92 Years",
+   "deathDate": "2026-12-09",
+   "deathRaw": "9 December 2026",
+   "place": "Braintree, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=James"
+  },
+  {
+   "key": "samain-janet-edith-2026-10-16",
+   "listedName": "SAMAIN Janet Edith",
+   "name": "Janet Edith Samain",
+   "age": "62 Years",
+   "deathDate": "2026-10-16",
+   "deathRaw": "16 October 2026",
+   "place": "Brentwood, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Samain"
+  },
+  {
+   "key": "johny-joice-2026-10-28",
+   "listedName": "JOHNY Joice",
+   "name": "Joice Johny",
+   "age": "39 Years",
+   "deathDate": "2026-10-28",
+   "deathRaw": "28 October 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Johny"
+  },
+  {
+   "key": "johnson-joseph-james-2026-12-01",
+   "listedName": "JOHNSON Joseph James",
+   "name": "Joseph James Johnson",
+   "age": "42 Years",
+   "deathDate": "2026-12-01",
+   "deathRaw": "1 December 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Johnson"
+  },
+  {
+   "key": "halley-keith-thomas-2026-12-05",
+   "listedName": "HALLEY Keith Thomas",
+   "name": "Keith Thomas Halley",
+   "age": "78 Years",
+   "deathDate": "2026-12-05",
+   "deathRaw": "5 December 2026",
+   "place": "Epping, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Halley"
+  },
+  {
+   "key": "hughes-lilian-kathleen-2026-12-05",
+   "listedName": "HUGHES Lilian Kathleen",
+   "name": "Lilian Kathleen Hughes",
+   "age": "90 Years",
+   "deathDate": "2026-12-05",
+   "deathRaw": "5 December 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Hughes"
+  },
+  {
+   "key": "brace-mark-leslie-2026-10-12",
+   "listedName": "BRACE Mark Leslie",
+   "name": "Mark Leslie Brace",
+   "age": "57 Years",
+   "deathDate": "2026-10-12",
+   "deathRaw": "12 October 2026",
+   "place": "Clacton-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Brace"
+  },
+  {
+   "key": "robbins-mavis-doreen-2026-12-06",
+   "listedName": "ROBBINS Mavis Doreen",
+   "name": "Mavis Doreen Robbins",
+   "age": "94 Years",
+   "deathDate": "2026-12-06",
+   "deathRaw": "6 December 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Robbins"
+  },
+  {
+   "key": "bateman-pandora-chantal-jacinta-louise-2026-12-02",
+   "listedName": "BATEMAN Pandora Chantal Jacinta Louise",
+   "name": "Pandora Chantal Jacinta Louise Bateman",
+   "age": "40 Years",
+   "deathDate": "2026-12-02",
+   "deathRaw": "2 December 2026",
+   "place": "Cambridge, Cambridgeshire",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Bateman"
+  },
+  {
+   "key": "cracknell-paul-robert-2026-11-11",
+   "listedName": "CRACKNELL Paul Robert",
+   "name": "Paul Robert Cracknell",
+   "age": "57 Years",
+   "deathDate": "2026-11-11",
+   "deathRaw": "11 November 2026",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Cracknell"
+  },
+  {
+   "key": "birchmore-paul-steven-2026-09-04",
+   "listedName": "BIRCHMORE Paul Steven",
+   "name": "Paul Steven Birchmore",
+   "age": "52 Years",
+   "deathDate": "2026-09-04",
+   "deathRaw": "4 September 2026",
+   "place": "Clacton-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Birchmore"
+  },
+  {
+   "key": "diprose-rita-2026-12-06",
+   "listedName": "DIPROSE Rita",
+   "name": "Rita Diprose",
+   "age": "81 Years",
+   "deathDate": "2026-12-06",
+   "deathRaw": "6 December 2026",
+   "place": "Grays, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Diprose"
+  },
+  {
+   "key": "chatters-rodney-paul-gregory-2026-09-15",
+   "listedName": "CHATTERS Rodney Paul Gregory",
+   "name": "Rodney Paul Gregory Chatters",
+   "age": "72 Years",
+   "deathDate": "2026-09-15",
+   "deathRaw": "15 September 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Chatters"
+  },
+  {
+   "key": "dean-roger-denis-2026-12-02",
+   "listedName": "DEAN Roger Denis",
+   "name": "Roger Denis Dean",
+   "age": "85 Years",
+   "deathDate": "2026-12-02",
+   "deathRaw": "2 December 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=4"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Dean"
+  },
+  {
+   "key": "norton-roy-2026-12-13",
+   "listedName": "NORTON Roy",
+   "name": "Roy Norton",
+   "age": "90 Years",
+   "deathDate": "2026-12-13",
+   "deathRaw": "13 December 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Norton"
+  },
+  {
+   "key": "lynch-sean-brian-2026-12-05",
+   "listedName": "LYNCH Sean Brian",
+   "name": "Sean Brian Lynch",
+   "age": "57 Years",
+   "deathDate": "2026-12-05",
+   "deathRaw": "5 December 2026",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Lynch"
+  },
+  {
+   "key": "chapman-stanley-benjamin-2026-12-12",
+   "listedName": "CHAPMAN Stanley Benjamin",
+   "name": "Stanley Benjamin Chapman",
+   "age": "79 Years",
+   "deathDate": "2026-12-12",
+   "deathRaw": "12 December 2026",
+   "place": "Cambridge, Cambridgeshire",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Chapman"
+  },
+  {
+   "key": "rouse-stephen-roy-2026-12-01",
+   "listedName": "ROUSE Stephen Roy",
+   "name": "Stephen Roy Rouse",
+   "age": "65 Years",
+   "deathDate": "2026-12-01",
+   "deathRaw": "1 December 2026",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Rouse"
+  },
+  {
+   "key": "bewley-valerie-christina-2026-12-04",
+   "listedName": "BEWLEY Valerie Christina",
+   "name": "Valerie Christina Bewley",
+   "age": "87 Years",
+   "deathDate": "2026-12-04",
+   "deathRaw": "4 December 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "Accident",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Bewley"
+  },
+  {
+   "key": "hansard-valerie-joan-2026-12-04",
+   "listedName": "HANSARD Valerie Joan",
+   "name": "Valerie Joan Hansard",
+   "age": "88 Years",
+   "deathDate": "2026-12-04",
+   "deathRaw": "4 December 2026",
+   "place": "Cambridge, Cambridgeshire",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Hansard"
+  },
+  {
+   "key": "maccarthy-vera-beatrice-ohui-2026-12-05",
+   "listedName": "MACCARTHY Vera Beatrice Ohui",
+   "name": "Vera Beatrice Ohui Maccarthy",
+   "age": "60 Years",
+   "deathDate": "2026-12-05",
+   "deathRaw": "5 December 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=3"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Maccarthy"
+  },
+  {
+   "key": "beadle-william-2026-10-18",
+   "listedName": "BEADLE William",
+   "name": "William Beadle",
+   "age": "86 Years",
+   "deathDate": "2026-10-18",
+   "deathRaw": "18 October 2026",
+   "place": "Benfleet, Essex",
+   "hearings": [
+    {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "type": "Opening Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=5"
+    }
+   ],
+   "conclusion": "Narrative Conclusion",
+   "hearingDays": 0,
+   "types": [
+    "Opening Inquest Hearing"
+   ],
+   "firstHearing": "2026-12-30",
+   "lastHearing": "2026-12-30",
+   "firstSeen": "2026-12-23T22:08:47Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Beadle"
+  },
+  {
+   "key": "williams-benjamin-joseph-paul-2025-12-20",
+   "listedName": "WILLIAMS Benjamin Joseph Paul",
+   "name": "Benjamin Joseph Paul Williams",
+   "age": "33 Years",
+   "deathDate": "2025-12-20",
+   "deathRaw": "20 December 2025",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-04",
+     "time": "10:00",
+     "type": "Pre Inquest Review",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Pre Inquest Review"
+   ],
+   "firstHearing": "2027-01-04",
+   "lastHearing": "2027-01-04",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Williams"
+  },
+  {
+   "key": "o-mahoney-patrick-bryan-2026-12-08",
+   "listedName": "O'MAHONEY Patrick Bryan",
+   "name": "Patrick Bryan O'Mahoney",
+   "age": "83 Years",
+   "deathDate": "2026-12-08",
+   "deathRaw": "8 December 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-04",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2027-01-04",
+   "lastHearing": "2027-01-04",
+   "firstSeen": "2026-12-31T14:43:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=O%27Mahoney"
+  },
+  {
+   "key": "rendell-amy-jessica-2026-12-19",
+   "listedName": "RENDELL Amy Jessica",
+   "name": "Amy Jessica Rendell",
+   "age": "45 Years",
+   "deathDate": "2026-12-19",
+   "deathRaw": "19 December 2026",
+   "place": "Billericay, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-05",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?page=2"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2027-01-05",
+   "lastHearing": "2027-01-05",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Rendell"
+  },
+  {
+   "key": "jordan-carl-wayne-2026-06-14",
+   "listedName": "JORDAN Carl Wayne",
+   "name": "Carl Wayne Jordan",
+   "age": "42 Years",
+   "deathDate": "2026-06-14",
+   "deathRaw": "14 June 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-05",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 1,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2027-01-05",
+   "lastHearing": "2027-01-05",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Jordan"
+  },
+  {
+   "key": "norman-david-adrian-2026-12-02",
+   "listedName": "NORMAN David Adrian",
+   "name": "David Adrian Norman",
+   "age": "83 Years",
+   "deathDate": "2026-12-02",
+   "deathRaw": "2 December 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-05",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2027-01-05",
+   "lastHearing": "2027-01-05",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Norman"
+  },
+  {
+   "key": "gregson-gillian-edith-joan-2026-09-23",
+   "listedName": "GREGSON Gillian Edith Joan",
+   "name": "Gillian Edith Joan Gregson",
+   "age": "86 Years",
+   "deathDate": "2026-09-23",
+   "deathRaw": "23 September 2026",
+   "place": "Harlow, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-05",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2027-01-05",
+   "lastHearing": "2027-01-05",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Gregson"
+  },
+  {
+   "key": "potts-harry-2026-09-20",
+   "listedName": "POTTS Harry",
+   "name": "Harry Potts",
+   "age": "87 Years",
+   "deathDate": "2026-09-20",
+   "deathRaw": "20 September 2026",
+   "place": "Colchester, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-05",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2027-01-05",
+   "lastHearing": "2027-01-05",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Potts"
+  },
+  {
+   "key": "mayhew-linda-2026-12-06",
+   "listedName": "MAYHEW Linda",
+   "name": "Linda Mayhew",
+   "age": "77 Years",
+   "deathDate": "2026-12-06",
+   "deathRaw": "6 December 2026",
+   "place": "Harwich, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-05",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2027-01-05",
+   "lastHearing": "2027-01-05",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Mayhew"
+  },
+  {
+   "key": "shadbolt-stanley-charles-2026-12-07",
+   "listedName": "SHADBOLT Stanley Charles",
+   "name": "Stanley Charles Shadbolt",
+   "age": "83 Years",
+   "deathDate": "2026-12-07",
+   "deathRaw": "7 December 2026",
+   "place": "Westcliff-on-Sea, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-05",
+     "time": "09:30",
+     "type": "Opening",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Opening"
+   ],
+   "firstHearing": "2027-01-05",
+   "lastHearing": "2027-01-05",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Shadbolt"
+  },
+  {
+   "key": "wood-philip-james-2026-07-20",
+   "listedName": "WOOD Philip James",
+   "name": "Philip James Wood",
+   "age": "61 Years",
+   "deathDate": "2026-07-20",
+   "deathRaw": "20 July 2026",
+   "place": "Chelmsford, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-06",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 1,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2027-01-06",
+   "lastHearing": "2027-01-06",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Wood"
+  },
+  {
+   "key": "owusu-benjamin-akwetey-2025-07-17",
+   "listedName": "OWUSU Benjamin Akwetey",
+   "name": "Benjamin Akwetey Owusu",
+   "age": "19 Years",
+   "deathDate": "2025-07-17",
+   "deathRaw": "17 July 2025",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-07",
+     "time": "11:30",
+     "type": "Pre Inquest Review",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Pre Inquest Review"
+   ],
+   "firstHearing": "2027-01-07",
+   "lastHearing": "2027-01-07",
+   "firstSeen": "2026-11-13T15:38:56Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Owusu"
+  },
+  {
+   "key": "davey-eve-michaela-2023-09-19",
+   "listedName": "DAVEY Eve Michaela",
+   "name": "Eve Michaela Davey",
+   "age": "65 Years",
+   "deathDate": "2023-09-19",
+   "deathRaw": "19 September 2023",
+   "place": "Bishop's Stortford, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-08",
+     "time": "10:00",
+     "type": "Pre Inquest Review",
+     "room": "Court Room 1",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 0,
+   "types": [
+    "Pre Inquest Review"
+   ],
+   "firstHearing": "2027-01-08",
+   "lastHearing": "2027-01-08",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Davey"
+  },
+  {
+   "key": "giles-lara-elizabeth-jean-2025-12-24",
+   "listedName": "GILES Lara Elizabeth Jean",
+   "name": "Lara Elizabeth Jean Giles",
+   "age": "less than 1 day",
+   "deathDate": "2025-12-24",
+   "deathRaw": "24 December 2025",
+   "place": "Basildon, Essex",
+   "hearings": [
+    {
+     "date": "2027-01-08",
+     "time": "10:00",
+     "type": "Inquest Hearing",
+     "room": "Court Room 2",
+     "venue": "Seax House",
+     "url": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/"
+    }
+   ],
+   "conclusion": "",
+   "hearingDays": 1,
+   "types": [
+    "Inquest Hearing"
+   ],
+   "firstHearing": "2027-01-08",
+   "lastHearing": "2027-01-08",
+   "firstSeen": "2026-12-30T14:31:39Z",
+   "caseUrl": "https://coroner.essex.gov.uk/inquests/search-for-an-inquest/?query=Giles"
+  }
+ ]
+}
