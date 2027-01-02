@@ -13270,6 +13270,42 @@
    "result": "live",
    "batch": "0102-ice-1336",
    "note": "groups desk 13:02 run, crosspost; back-on group"
+  },
+  {
+   "g": "rayleigh-life-2466",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798897258992,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "pending",
+   "batch": "0102-ice-1339",
+   "note": "groups desk 13:02 run, crosspost; back-on group, pending admin approval"
+  },
+  {
+   "g": "rayleigh-community-group-9138",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798897259031,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "pending",
+   "batch": "0102-ice-1339",
+   "note": "groups desk 13:02 run, crosspost; back-on group, pending admin approval"
+  },
+  {
+   "g": "caring-about-hockley-9741",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798897259071,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "pending",
+   "batch": "0102-ice-1339",
+   "note": "groups desk 13:02 run, crosspost; back-on group, pending admin approval"
+  },
+  {
+   "g": "secret-rayleigh-gossip",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798897259110,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "declined",
+   "batch": "0102-ice-1339",
+   "note": "groups desk 13:02 run, crosspost; found in Declined at 13:41 (back-on group, first new refusal: wait 7 days)"
   }
  ],
  "joins": [
