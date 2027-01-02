@@ -10,7 +10,7 @@ OWNER, Mon 28 Dec 2026, 17:55: "Is our planning desk doing enough to generate st
 ## 1. What to shelve
 - TWO OR THREE stories a night that will still be news at breakfast. Planning first: applications, committee papers, appeal decisions, land sales, Local Plans. Then council money and decisions, data stories, health, transport, business, and "what happens today" pieces from the diary.
 - One of them should be good enough to LEAD: it affects a lot of people, or is something no other outlet has.
-- Where to look: ops/newsroom.md 2h and 2k-PLAN, Council Watch (data/councilwatch and the edition's "councilwatch" list), the diary (python3 tools/diary.py due), the data desk digest, tools/fastqueue.py, and official releases that came in too late to do well today.
+- Where to look: ops/newsroom-timed.md 2h and 2k-PLAN, Council Watch (data/councilwatch and the edition's "councilwatch" list), the diary (python3 tools/diary.py due), the data desk digest, tools/fastqueue.py, and official releases that came in too late to do well today.
 - Not suitable: breaking news, police appeals, warnings and closures (publish those at once); anything under the HOLD list in ops/fastdesk.md section 5; anything embargoed. THIS REPOSITORY IS PUBLIC, so the shelf can be read before 05:30: use published sources only.
 - If nothing is good enough, shelve fewer. Never pad.
 
