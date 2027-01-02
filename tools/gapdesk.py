@@ -42,7 +42,7 @@ def load(p, d):
 def when(s):
     try: return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
     except ValueError: return None
-def key(title): return "b" + hashlib.sha256(re.sub(r"[^a-z0-9]+", " ", title.lower()).strip().encode()).hexdigest()[:16]
+def key(title): return "c" + hashlib.sha256(re.sub(r"[^a-z0-9]+", " ", title.lower()).strip().encode()).hexdigest()[:16]
 
 usage_path = os.path.join(state_dir, "gap-usage.jsonl")
 def day_spend():
@@ -108,7 +108,7 @@ for x in (load(os.path.join(feed_dir, "items.json"), {}).get("items") or {}).val
         items.append({"title": x["title"], "outlet": x["source"], "summary": str(x.get("summary") or "")[:220], "url": "" if BANNED_NAMES.search(x["source"]) else x.get("url", "")})
 new = [x for x in items if key(x["title"]) not in seen][:170]
 print(f"headlines: {len(items)} recent, {len(new)} not looked at before; site stories compared: {len(site)}")
-findings = {"at": iso, "drafts": [], "leads": [], "covered": 0}
+findings = {"at": iso, "drafts": [], "leads": [], "dropped": [], "covered": 0}
 def finish():
     json.dump(seen, open(os.path.join(state_dir, "gap-seen.json"), "w"))
     json.dump(findings, open(os.path.join(out_dir, "findings.json"), "w"), ensure_ascii=False, indent=1)
@@ -236,4 +236,5 @@ for g in gaps:
         findings["drafts"].append({**base, "route": r.get("route"), "why": r.get("why"), "sources": r.get("sources"), "problems": p, "story": r.get("story")})
     elif r.get("decision") == "lead":
         findings["leads"].append({**base, "why": r.get("why"), "sources": r.get("sources")})
+    else: findings["dropped"].append({**base, "why": r.get("why")})
 finish()

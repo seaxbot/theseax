@@ -37,7 +37,7 @@ jobs:
       - name: Encrypt and save to the gap-data branch
         run: |
           cd /tmp/state
-          if [ -f /tmp/out/findings.json ] && python3 -c "import json,sys;d=json.load(open('/tmp/out/findings.json'));sys.exit(0 if d['drafts'] or d['leads'] else 1)"; then
+          if [ -f /tmp/out/findings.json ] && python3 -c "import json,sys;d=json.load(open('/tmp/out/findings.json'));sys.exit(0 if d.get('verdicts') else 1)"; then
             openssl cms -encrypt -binary -aes256 -outform PEM -in /tmp/out/findings.json -out "findings-$(date -u +%Y%m%d-%H%M).pem" "$GITHUB_WORKSPACE/data/gapdesk.crt"
           fi
           find . -name 'findings-*.pem' | sort | head -n -24 | xargs -r rm -f
