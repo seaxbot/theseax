@@ -12955,6 +12955,15 @@
    "result": "unconfirmed",
    "batch": "0102-ice-1251-single",
    "note": "groups desk 12:20 run, single; Post click opened a Participation review (weekend business rule), answered truthfully as a news Page, then 'You joined Kelvedon Village'; post in neither pending nor published at 12:53. Do not repost."
+  },
+  {
+   "g": "your-east-tilbury-8475",
+   "s": "east-tilbury-level-crossing-closures-council-meeting-gallery-january-2027",
+   "t": 1798895113092,
+   "h": "East Tilbury villagers asked to fill council gallery over level crossing waits",
+   "result": "live",
+   "batch": "0102-etilbury-1305-single",
+   "note": "groups desk 2 Jan 13:02 run"
   }
  ],
  "joins": [
