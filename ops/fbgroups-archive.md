@@ -2526,3 +2526,13 @@ Groups today (Fri 1 Jan): 133 of 250 (383 posts) at 21:1x.
 - Notifications: no warning, no decline. Comments on posts in Tiptree Community Group, Maldon Essex Local, The Clacton On Sea Community Page: not opened, none replied to.
 Groups today (Fri 1 Jan): 133 of 250 (435 posts) at 22:27. Every Traitors group already had a Seax post today.
 
+
+# GROUPS DESK NOTE (1 Jan 23:02 run, Fri): 6 POST CLICKS, ALL SINGLES, 6 FARAGE GROUP POSTS (4 LIVE, 2 PENDING). NO TRAITORS GROUP IN REACH. NO WARNING, NO RATE LIMIT.
+- Composer The Seax every time, fbcheck OK, legal check x3 ("The Sun reports" in every post, no view, no guests), priory-from-the-air picture in every preview, at least 4 minutes between Post clicks. Chrome reachable.
+- ELLEN NEWTON: EPChelmsford checked about 23:03: no found update. No new group for the appeal.
+- 22:16 PENDING WATCH: at 23:03 Leigh-on-Sea 506 and mersea locals still showed the Traitors post pending. So no crossposts this run, singles only. Singles in groups that normally publish at once went live at once; the two that went pending (My Southend on Sea, Wickford Chinwag) are admin-approval groups. No Facebook message.
+- FARAGE (now 77 groups): 23:05 Chelmsford community hub (live); 23:09 My Southend on Sea (pending, 1 older Seax post also waiting there); 23:14 Maldon juicy Gossip 3.2K (live); 23:18 The Real Stanford Le Hope (live); 23:22 Wickford Discussion Group (live); 23:26 Wickford Chinwag (pending).
+- TRAITORS (52 groups, unchanged): no eligible group left tonight. Rechecked live 23:15: Essex Is United (3 waiting), UNITED THURROCK FORUM (1), Colchester (Essex) (1), Colchester Community group 1832 (1), Billericay discussion (1); Wickford Chit Chat & Adverts (1 old post waiting since Nov). Other free groups are out by their own rules or area, or already at 3 Seax posts today.
+- Notifications: no warning, no decline. Comments on posts in OFFICIAL SPOTTED IN CLACTON, Gosfield and Halstead, Maldon Essex Local, Clacton On Sea Community Page, Frinton talk, Tiptree Community Group: not opened, none replied to. Shares in Tiptree Network and Spotted in Clacton (UNFILTERED).
+- NEXT (Sat 06:02): Traitors push runs on until 20:00 Sat; check the live story first (episode two at 8pm). Farage push ended at midnight.
+Groups today (Fri 1 Jan): 133 of 250 (441 posts) at 23:27.
