@@ -14282,6 +14282,15 @@
    "result": "pending",
    "batch": "0101-farage-2326-single",
    "note": "groups desk 23:02 run, owner push 16:18, single, submitted to admins for approval, owner wording B reworded, priory picture"
+  },
+  {
+   "g": "west-thurrock-4522",
+   "s": "thurrock-dispersal-order-cars-racing-lakeside-aveley-grays-2-january-2027",
+   "t": 1798869917400,
+   "h": "Thurrock: dispersal order after 50 cars reported 'racing' at Lakeside",
+   "result": "live",
+   "batch": "0102-thurrock-0606-single",
+   "note": "groups desk 06:02 run, single, map preview"
   }
  ],
  "joins": [
