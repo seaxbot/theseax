@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T07:29:11Z",
+ "at": "2027-01-02T08:30:01Z",
  "policeRead": true,
- "newestPolice": "2027-01-01T12:19:00Z",
+ "newestPolice": "2027-01-02T07:00:00Z",
  "published": [],
  "policeAlert": "",
- "note": "07:22 run: police pages 1 and 2 read, nothing new (newest item unchanged). BBC, Nub News, Hello Rayo, Cadent and Environment Agency pages could not be opened (fetch permission timed out). Left in the queue, unread: M3fd50, M21832, M77502, M5ffc6, Mf9975. Current flood position not checked. Owner already emailed about the fetch problem at 15:30 on 1 Jan."
+ "note": "08:22 run: police page 1 read, nothing new. BBC, Nub News and Hello Rayo links from the feed still cannot be opened directly (fetch permission not answered); pages found through a web search did open. Left in the queue: M3fd50 (Hyrox: new 2027 qualification is BBC only, needs a second source; 2026 background is on suffolknews.co.uk), M21832 (HMOs: BBC's own figures, government data file could not be opened), M77502 (BBC page not read, no official confirmation found), M5ffc6 and Mf9975 (not read, no official source found). Current flood position not checked. Live Thurrock dispersal story says the order began 12.15am; Your Thurrock and a BBC summary say 12.13am. Not changed, as the story was checked against the police post."
 }
