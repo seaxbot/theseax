@@ -14606,6 +14606,15 @@
    "result": "live",
    "batch": "0102-recall-0928-single",
    "note": "groups desk 09:02 run, single"
+  },
+  {
+   "g": "braintree-hub-2264",
+   "s": "essex-sunshine-saturday-holiday-bookings-atol-scam-warning-2-january-2027",
+   "t": 1798882320000,
+   "h": "Booking a 2027 holiday today? Check these things before you pay",
+   "result": "live",
+   "batch": "0102-holiday-0932-single",
+   "note": "groups desk 09:02 run, single"
   }
  ],
  "joins": [
