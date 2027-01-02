@@ -12865,6 +12865,24 @@
    "result": "live",
    "batch": "0102-golf-1228-single",
    "note": "groups desk 12:20 run, single; first post since BACK ON 2 Jan"
+  },
+  {
+   "g": "chelmsford-community-uk-3332",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798893046419,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1230",
+   "note": "groups desk 12:20 run, crosspost; public safety item"
+  },
+  {
+   "g": "burnham-chit-chat-7597",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798893046453,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1230",
+   "note": "groups desk 12:20 run, crosspost"
   }
  ],
  "joins": [
