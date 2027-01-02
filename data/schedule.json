@@ -167,8 +167,8 @@
    "daily": "05:30",
    "repeat_until": "SHELF DONE",
    "cmd": "python3 tools/shelf.py publish",
-   "done": "2027-01-01T05:31:07Z",
-   "result": "SHELF DONE: 1 of 1 live"
+   "done": "2027-01-02T05:31:05Z",
+   "result": "ears in the summary and the point 1\nbuild: 1072 story pages from this edition, 1801 in archive, 14 briefings, 17 files changed\nPUSHED 89e20c9 (attempt 1, remote was 2a088fd)\n \n\nSHELF DONE: 2 of 2 live"
   },
   {
    "id": "hunt-second-2027-01-01",
