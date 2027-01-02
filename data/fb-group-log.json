@@ -13243,6 +13243,33 @@
    "result": "live",
    "batch": "0102-etilbury-1333-single",
    "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "burnham-on-crouch-community-uncensored",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798897055830,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1336",
+   "note": "groups desk 2 Jan 13:02 run"
+  },
+  {
+   "g": "walton-frinton-kirby-clacton-wich",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798897055876,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1336",
+   "note": "groups desk 13:02 run, crosspost; back-on group"
+  },
+  {
+   "g": "canvey-island-news-24-7-8435",
+   "s": "essex-weather-ice-risk-frost-minus-3-saturday-night-2-january-2027",
+   "t": 1798897055915,
+   "h": "Essex weather: Risk of ice tonight as temperatures fall to -3C",
+   "result": "live",
+   "batch": "0102-ice-1336",
+   "note": "groups desk 13:02 run, crosspost; back-on group"
   }
  ],
  "joins": [
