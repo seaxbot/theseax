@@ -14579,6 +14579,15 @@
    "result": "live",
    "batch": "0102-recall-0916-single",
    "note": "groups desk 09:02 run, single"
+  },
+  {
+   "g": "spotted-in-colchester-7014",
+   "s": "essex-police-facial-recognition-130-arrests-2026-pause-bias-january-2027",
+   "t": 1798881600000,
+   "h": "Essex facial recognition led to 130 arrests in 2026 after pause over bias fears",
+   "result": "pending",
+   "batch": "0102-facial-0920-single",
+   "note": "groups desk 09:02 run, single"
   }
  ],
  "joins": [
