@@ -14552,6 +14552,15 @@
    "result": "live",
    "batch": "0102-holiday-0838-single",
    "note": "groups desk 08:02 run, single"
+  },
+  {
+   "g": "brentwood-locals-uk-5482",
+   "s": "brentwood-missing-laura-gadson-40-essex-arms-police-appeal-january-2027",
+   "t": 1798880880000,
+   "h": "Brentwood: police appeal to find missing Laura Gadson, 40",
+   "result": "live",
+   "batch": "0102-laura-0908-single",
+   "note": "groups desk 09:02 run, single"
   }
  ],
  "joins": [
