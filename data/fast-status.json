@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T21:28:45Z",
+ "at": "2027-01-02T07:29:11Z",
  "policeRead": true,
  "newestPolice": "2027-01-01T12:19:00Z",
  "published": [],
  "policeAlert": "",
- "note": "21:22 run: police page read, nothing new. BBC and Thurrock Nub News pages could not be opened (fetch permission timed out). Searches found no official confirmation for the Thurrock items and no on-record confirmation of the Farage wedding, so that story stays as 'The Sun reports'. Left in the queue, unread: M77502, M5ffc6, Mf9975. Current flood position not checked. Owner already emailed about the fetch problem at 15:30 on 1 Jan."
+ "note": "07:22 run: police pages 1 and 2 read, nothing new (newest item unchanged). BBC, Nub News, Hello Rayo, Cadent and Environment Agency pages could not be opened (fetch permission timed out). Left in the queue, unread: M3fd50, M21832, M77502, M5ffc6, Mf9975. Current flood position not checked. Owner already emailed about the fetch problem at 15:30 on 1 Jan."
 }
