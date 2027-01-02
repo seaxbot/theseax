@@ -1,4 +1,4 @@
-# Earls Colne golf course greens damaged by e-scooter, post says
+# Colne Valley Golf Club greens damaged by e-scooter, post says
 
 **A public appeal was made after marks were left on two nights running. Repairs could cost tens of thousands of pounds.**
 
@@ -12,7 +12,7 @@ Published by The Seax (https://theseax.com/), independent Essex news. Place: Ear
 
 ## The story
 
-Someone riding an electric scooter has carved tracks into a golf course in Earls Colne, according to a post on the village's Facebook page.
+Someone riding an electric scooter has carved tracks into the course at Colne Valley Golf Club in Earls Colne, according to a post on the village's Facebook page.
 
 Beccy Barker Smith shared pictures on New Year's Day under the words "Sad start to the new year". They show a wide ring gouged into one green and a scar running up to a hole. Looping tyre marks cover a stretch of grass elsewhere on the course.
 
@@ -23,6 +23,8 @@ A public footpath crosses the course. She said walkers and golfers normally "tic
 But she said somebody had deliberately left the path on a scooter and damaged the nearby green. The first night was let go. After a second, she wrote, "we now need to make this public".
 
 She described it as criminal damage. The post does not say whether it has been reported to police, and nobody has been publicly identified.
+
+The 18-hole parkland course is off Station Road and dates from 1991. The River Colne runs through it.
 
 ## How much could it cost?
 
@@ -48,6 +50,7 @@ Do you use the footpath, or play the course? Tell us at news@theseax.com.
 
 - [GOV.UK: electric scooter rules](https://www.gov.uk/electric-scooter-rules)
 - [GOV.UK: guidance on powered transporters](https://www.gov.uk/government/publications/powered-transporters/information-sheet-guidance-on-powered-transporters)
+- [Colne Valley Golf Club](https://www.colnevalleygolfclub.co.uk/about-colne-valley-golf-club/)
 
 ---
 Story page: https://theseax.com/story/earls-colne-golf-course-greens-damaged-electric-scooter-january-2027/
