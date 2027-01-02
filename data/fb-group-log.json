@@ -12898,9 +12898,9 @@
    "s": "earls-colne-golf-course-greens-damaged-electric-scooter-january-2027",
    "t": 1798893366004,
    "h": "Colne Valley Golf Club greens damaged by e-scooter",
-   "result": "pending",
+   "result": "live",
    "batch": "0102-golf-1236-single",
-   "note": "groups desk 12:20 run, single; submitted for admin approval; first post since BACK ON 2 Jan"
+   "note": "groups desk 12:20 run, single; submitted for admin approval; first post since BACK ON 2 Jan; admin approved about 12:40 (notification)"
   },
   {
    "g": "eastwood-and-st-laurence-ess-1118",
@@ -12910,6 +12910,15 @@
    "result": "pending",
    "batch": "0102-hmo-1239-single",
    "note": "groups desk 12:20 run, single; submitted for admin approval; first post since BACK ON 2 Jan"
+  },
+  {
+   "g": "thurrock-essex-2344",
+   "s": "thurrock-dispersal-order-cars-racing-lakeside-aveley-grays-2-january-2027",
+   "t": 1798893721647,
+   "h": "Reports of 50 cars 'racing' at Lakeside led to Thurrock dispersal order",
+   "result": "pending",
+   "batch": "0102-dispersal-1242-single",
+   "note": "groups desk 12:20 run, single; submitted for admin approval; first post since BACK ON 2 Jan; past-tense wording"
   }
  ],
  "joins": [
